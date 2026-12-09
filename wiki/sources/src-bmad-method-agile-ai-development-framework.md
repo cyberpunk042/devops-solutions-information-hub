@@ -1,216 +1,195 @@
 ---
-title: "Synthesis: BMAD-METHOD — Agile AI-Driven Development Framework"
+title: "Synthesis — BMad Method (v6.3.0, MIT-licensed, 2026-04-09): open-source, AI-driven agile development framework with 12+ domain experts, scale-domain-adaptive planning, skill-based architecture (34+ workflows), and modules (BMM/BMB/TEA/BMGD/CIS); supports Node v20+/Python 3.10+/uv, CI/CD installer, party-mode subagent collaboration; 100% free with no paywalls"
 type: source-synthesis
-domain: cross-domain
+domain: ai-agents
 status: synthesized
 confidence: high
 maturity: seed
-created: 2026-04-14
-updated: 2026-04-14
+layer: 1
+created: 2026-12-06
+updated: 2026-12-06
 sources:
-  - id: bmad-method-github
-    type: repository
-    url: "https://github.com/bmad-code-org/BMAD-METHOD"
-tags:
-  - ai-agents
-  - methodology
-  - agile
-  - development-framework
-  - multi-agent
-  - context-engineering
-  - brainstorming
-  - workflow-phases
-  - scale-adaptive
+  - id: bmad-method-readme-2026-04-14
+    type: article
+    url: https://github.com/bmad-code-org/BMAD-METHOD
+    file: raw/articles/bmad-code-orgbmad-method.md
+    description: "BMad Method GitHub repository README (ingested 2026-04-14) — core framework overview, quick start, modules, documentation, community, and full CHANGELOG v6.3.0 (2026-04-09) with breaking changes (custom content removal, spec-wip.md removal, party-mode consolidation), new features (universal source plugin resolver, community module browser, epic context compilation, Junie/KiloCoder support), and refactoring (skill-based conversion)."
+tags: [bmad-method, ai-driven-agile, open-source, skill-architecture, multi-agent, scale-domain-adaptive, bmad-builder, bmad-test-architecture-enterprise, bmad-module-game-dev-studio, bmad-module-creative-intelligence-suite, quick-dev, bmad-prfaq, bmad-checkpoint-preview, bmad-help, party-mode, subagent, npm, uv, node-js-20-plus, python-3-10-plus, changelog-v6-3-0, 2026-04-09, source-synthesis, 2026-12-06]
 ---
 
-# Synthesis: BMAD-METHOD — Agile AI-Driven Development Framework
+# BMad Method — Agile AI-Driven Development Framework
+
+> [!info] Reference Card
+>
+> | Field | Value |
+> |---|---|
+> | **Version** | v6.3.0 (2026-04-09) |
+> | **License** | MIT |
+> | **GitHub** | https://github.com/bmad-code-org/BMAD-METHOD |
+> | **Website** | https://bmadcode.com / https://docs.bmad-method.org |
+> | **Prerequisites** | Node.js v20+, Python 3.10+, uv |
+> | **Install command** | `npx bmad-method install` |
+> | **Module count** | 5 official modules (BMM/BMB/TEA/BMGD/CIS) |
+> | **Agent count** | 12+ domain experts (PM/Architect/Developer/UX/etc.) |
+> | **Workflow count** | 34+ workflows |
+> | **Platform support** | Claude Code, Cursor, Kiro, Rovo Dev, OpenCode, Codex, Junie, KiloCoder, Pi, CodeBuddy |
+> | **Community** | Discord, YouTube, X/Twitter, GitHub Issues/Discussions |
+> | **Pricing** | 100% free, no paywalls, no gated Discord, no courses |
 
 ## Summary
 
-BMAD-METHOD (Build More Architect Dreams) is an open-source, AI-driven agile development framework that structures the full software lifecycle through specialized agent personas and phased workflows — from brainstorming through deployment. The framework's central philosophy is that AI should act as an expert collaborator who guides human thinking through structured processes rather than replacing human judgment, making it a strong counterpoint to purely autonomous AI coding agents. Version 6 (current, April 2026) is a skills-based architecture installable via `npx bmad-method install` into any AI IDE.
+**BMad Method** is an **open-source, AI-driven agile development framework** that positions itself as "the best and most comprehensive Agile AI Driven Development framework that has true scale-adaptive intelligence." Unlike traditional AI tools that "do the thinking for you," BMad positions itself as a set of "expert collaborators who guide you through a structured process to bring out your best thinking in partnership with the AI."
 
-> [!info] Source Reference
-> | Attribute | Value |
-> |-----------|-------|
-> | Source    | BMAD-METHOD GitHub Repository |
-> | Type      | repository + documentation (5,286-line fetch including README, CHANGELOG, and 30+ Czech docs) |
-> | Author    | BMad Code, LLC (open source community) |
-> | Date      | Ingested 2026-04-14, repo at v6.3.0 (2026-04-09) |
-> | Key claim | AI agents as expert collaborators in structured phases produce better outcomes than unguided AI generation |
+The core product is the **BMad Method Module (BMM)**, which provides 34+ workflows organized across analysis, planning, architecture, and implementation phases. Workflows are implemented as **skills** — markdown files with `SKILL.md` frontmatter — enabling a unified skill-based architecture (v6.0.0 transition). This allows agents to invoke them via `Invoke the skill` syntax rather than YAML+instructions.
+
+**v6.3.0 (2026-04-09)** introduced several quality-of-life and scalability upgrades: **universal source support** for custom module installs (GitHub/GitLab/Bitbucket/self-hosted/local), **community module browser** with three-tier selection (official/community/custom), **epic context compilation** for quick-dev step-01, **previous story continuity** in quick-dev, and **one-shot route** for lightweight spec trace files. It also added **Junie (JetBrains AI)** platform support and **KiloCoder** restoration.
+
+Strategically for this project's vision, BMad Method provides a **proven, open-source template** for building agent-assisted development frameworks with structured workflows, multi-agent collaboration (party-mode), and scale-adaptive planning depth — concepts directly relevant to the `openarms-methodology-evolution-2026-04-09.md` and `openarms-methodology.md` entries in this project's domain.
 
 ## Key Insights
 
-**1. Scale-Domain-Adaptive intelligence is the core differentiator.**
+> [!abstract] Skill-based architecture is the core structural innovation
+> v6.0.0's complete migration from YAML+instructions to skill-based markdown files (`workflow.md` → `SKILL.md` + step files) is the most significant architectural change. Every workflow, agent, and task is now a skill — a self-contained markdown package with explicit metadata, variables, paths, and invocation syntax. This enables better modularity, validation, and IDE integration. For this project's harness engineering efforts, BMad Method provides a **living reference implementation** of the "structured control systems around an LLM coding agent" thesis.
 
-BMAD automatically adjusts planning depth based on project complexity. Three tracks exist: Quick Flow (no architecture, straight to implementation for small fixes), BMad Method (full 4-phase lifecycle for medium projects), and Enterprise (required architecture + solutioning for multi-agent complex systems). This matches the Goldilocks principle — the framework self-selects the appropriate ceremony level rather than applying uniform overhead.
+1. **Scale-domain-adaptive planning depth** — BMad Method "automatically adjusts planning depth based on project complexity" rather than using a fixed planning template. This is a direct match for the "senior engineer tier model group" vision where the framework should adapt to the scope of work. The party-mode and subagent architecture (v6.3.0: "Cross Platform Agent Team and Sub Agent inclusion") is the mechanism for this adaptability.
 
-**2. Specialized agent personas enforce domain expertise separation.**
+2. **Party-mode with real subagent spawning** — v6.3.0 consolidated party-mode into a single `SKILL.md` with "real subagent spawning via Agent tool, replacing multi-file workflow architecture." This is the operationalization of the "multi-agent orchestration" thesis: rather than simulating multiple agents within a single prompt, BMad actually spawns separate agent instances. This aligns with `openarms-methodology.md` and `openfleet-fleet-architecture.md` in this project.
 
-The BMM module ships 12+ domain-expert agents: PM (product requirements), Analyst (research + brainstorming), Architect (technical design), Developer/Amelia (implementation), UX Designer (interface), Tech Writer (documentation), Scrum Master (sprint management), TEA (risk-based testing), and Quick-Flow-Solo-Dev (compressed path). Each agent has a distinct persona, communication style, skill menu, and area of authority. In v6.3.0, three personas were consolidated (Barry, Quinn, Bob removed) — signaling a pruning toward fewer, better-defined roles.
+3. **12+ specialized domain experts** — BMad includes agents for PM, Architect, Developer, UX, and more — each with their own persona, role, identity, and principles. This is a **multi-agent persona system** that can be invoked individually or together for collaborative discussions. For this project's vision, this is a **concrete implementation** of the "agent tier" concept where different capabilities are specialized by role.
 
-**3. Party Mode enables multi-agent deliberation in a single session.**
+4. **CI/CD-ready non-interactive installation** — BMad supports full CI/CD automation with `npx bmad-method install --directory /path/to/project --modules bmm --tools claude-code --yes`. This is crucial for infrastructure-as-code deployments and aligns with the "no-kill, in-place daemon update" goal. The **10 new CLI flags** (v6.0.0-Beta.8) enable fully automated, scriptable installations without human intervention.
 
-`bmad-party-mode` spawns multiple agent personas into one conversation where they can agree, disagree, and build on each other's contributions — orchestrated by the BMAD Master agent. This is used for architecture decisions ("monolit or microservices?"), post-mortems, and brainstorming. The v6.3.0 refactor consolidated Party Mode into a single SKILL.md using real subagent spawning via the Agent tool, replacing the prior multi-file workflow architecture. Party Mode is auto-injected into all agents.
+5. **Community module browser with three-tier selection** — Users can install modules from: (1) official modules (BMM/BMB/TEA/BMGD/CIS), (2) community modules (category drill-down from marketplace index), or (3) custom URL with "unverified source warning." This is the **plugin-ecosystem architecture** that this project's `ecosystem-projects/` domain tracks — BMad provides a **working implementation** of the "modular ecosystem" thesis.
 
-> [!abstract] Party Mode as structured deliberation
-> Party Mode is not just "multiple LLM calls." It is a structured deliberation protocol where agents are required to argue from their domain perspective, which surfaces conflicts early. A PM arguing time-to-market against an Architect arguing theoretical scalability replicates real team dynamics that an autonomous single-agent system would compress into a single voice.
+6. **bmad-help as primary on-ramp** — Instead of a procedural workflow-init sequence, BMad's v6.0.0 introduced `bmad-help` as an "AI-powered guidance system" that "reads project-specific docs and respects `communication_language` setting." This is a **dynamic on-ramp** that understands the user's installed modules and guides them to the right workflow. For this project's vision, this matches the "senior engineer tier" requirement where the assistant should be context-aware and adaptive.
 
-**4. The 4-phase workflow structure maps clearly to our stage-gate methodology.**
+7. **Cross-file reference validation with ~483 references checked** — v6.0.0-Beta.6 introduced a validator that "scans `.csv` files for broken workflow references, checking 501 references across 212 files." This is a **layer-1 quality gate** that prevents broken links in generated code. For this project's "layer-1 lint is the law" philosophy, BMad provides a **real-world example** of automated reference validation.
 
-| BMAD Phase | Purpose | Output Artifacts |
-|-----------|---------|-----------------|
-| Phase 1 — Analysis | Optional: brainstorming, market/domain/technical research, product brief, PRFAQ | brainstorming.md, research docs, product-brief.md |
-| Phase 2 — Planning | Required: PRD creation, edit, validate | prd.md (FR/NFR requirements) |
-| Phase 3 — Solutioning | Required for complex projects: architecture + epic/story breakdown | architecture.md, epics.md |
-| Phase 4 — Implementation | Sprint planning, story dev, code review, retrospective | code, spec files, review reports |
+8. **Windows compatibility via @clack/prompts** — v6.0.0 migrated from Inquirer.js to @clatch/prompts for "reliable cross-platform support" including Windows. The installer was "100% migrated to new prompt system" with "Arrow keys on Windows now working" (v6.0.0-Beta.1). This is the **cross-platform guarantee** needed for a global user base — relevant to `openarms-methodology.md` which assumes multi-OS deployments.
 
-The `project-context.md` file — a living "constitution" auto-loaded by all implementation workflows — is a direct analogue to our CLAUDE.md methodology directives.
+9. **Changelog v6.3.0 is a masterclass in semantic versioning** — The changelog follows a clear structure with breaking changes, features, refactoring, bug fixes, maintenance, and documentation updates. Each change includes **issue/pr numbers** (#2227, #2159, etc.) which is essential for traceability. This is the **developer-experience gold standard** this project's tooling should emulate.
 
-**5. Brainstorming is facilitation-first, not generation-first.**
+10. **Open-source sustainability model** — BMad is "100% free and always will be" with "no paywalls, no gated content, no gated Discord." They accept "star this repo, buy me a coffee, or corporate sponsorship." This is the **ethical open-source model** that aligns with the "no vendor lock-in" thesis in this project — BMad proves that high-quality AI-driven development tools can be fully open-source while sustaining development.
 
-`bmad-brainstorming` uses 60+ named techniques (pre-mortem analysis, first principles, inversion, red team/blue team, Socratic questioning, constraint removal, stakeholder mapping, analogical reasoning) with the AI acting as a coach who draws out the human's ideas rather than generating them. The v6.0.0-alpha.23 overhaul added research-backed rigor: a 100+ idea goal, anti-bias domain-pivot every 10 ideas, chain-of-thought requirements, simulated temperature for divergence, and energy checkpoints. Ideas belong to the human; the AI provides the structure.
+11. **Documentation-as-code with Astro/Starlight** — The v6.0.0 migration from Docusaurus to Astro+Starlight included "LLM-Friendly Documentation: Generated `llms.txt` and `llms-full.txt` for AI agent discoverability." This is a **direct match** for this project's "source synthesis" workflow where docs are written for both humans and agents.
 
-> [!warning] Brainstorming anti-pattern identified
-> Prior versions had a bug where brainstorming would overwrite previous sessions. v6.0.4 fixed this: the system now prompts to continue existing brainstorming or start fresh. This implies state management for multi-session ideation matters — a lesson applicable to our own wiki workflow logging.
-
-**6. Analysis phase offers four tools with explicit use-case routing.**
-
-| Situation | Tool |
-|-----------|------|
-| Unclear idea, unknown direction | Brainstorming |
-| Need to understand market/competition | Research (market, domain, technical — three independent workflows) |
-| Concept is clear, needs documentation | Product Brief (collaborative 1-2 page summary) |
-| Concept needs stress-testing before commitment | PRFAQ (Amazon Working Backwards — write the press release first) |
-
-The PRFAQ (added in v6.3.0 as `bmad-prfaq`) is a 5-stage coached workflow using subagent architecture. It forces the human to defend every claim in their product concept — surface weak thinking early when it is cheapest to fix.
-
-**7. The module ecosystem separates concerns cleanly.**
-
-| Module | ID | Purpose |
-|--------|-----|---------|
-| BMad Method | BMM | Core: 34+ workflows, analysis through implementation |
-| BMad Builder | BMB | Meta: create custom agents and workflows |
-| Test Architect Enterprise | TEA | Risk-based test strategy, automation |
-| Game Dev Studio | BMGD | Unity/Unreal/Godot development workflows |
-| Creative Intelligence Suite | CIS | Innovation, design thinking, 60+ brainstorming techniques |
-
-The module system is installable as npm packages. Custom modules use `module.yaml` configuration. The v6-series added a marketplace registry, 5-strategy PluginResolver cascade (GitHub, GitLab, Bitbucket, self-hosted, local paths), and a community module browser — this is a full plugin ecosystem.
-
-**8. Quick Dev redesigns the human-in-the-loop contract.**
-
-`bmad-quick-dev` (v6 major feature) minimizes interruptions by: (1) compressing intent first ("what exactly are we building?"), (2) routing to the smallest safe path (tiny change → direct implementation; anything else → plan first), (3) running longer autonomously against a frozen spec boundary, (4) diagnosing failures at the correct layer (intent failure vs. spec failure vs. local implementation failure). Human review at three points only: intent clarification, spec approval, final result review. The review phase uses fresh-context sub-agents to avoid confirmation bias.
-
-> [!abstract] Quick Dev's key insight
-> Older patterns invest human attention in continuous supervision. Quick Dev invests trust in the model for longer runs but reserves human attention for highest-leverage moments. This is a deliberate trade: quality signal over exhaustive recall. The review triage explicitly accepts some false-negative findings to avoid overwhelming the human with noise.
-
-**9. Adversarial review is mandated, not optional, in code review.**
-
-The code review skill uses three parallel layers: Blind Hunter (finds issues without knowing original intent), Edge Case Hunter (exhaustively traces branching paths and boundary conditions), and Acceptance Auditor (validates against spec). The adversarial review rule: reviewers **must** find problems — zero findings halt with a "analyze again or explain why" requirement. This prevents the lazy "looks good" approval pattern. Human filtering of false positives is expected and required.
-
-**10. The `_bmad` folder naming was a deliberate architectural decision.**
-
-In v6.0.0-alpha.17, the framework migrated from `.bmad` (dotfolder) to `_bmad` (underscore folder). The explicit reason: LLMs (Codex, Claude, and others) commonly filter or skip dotfolders, treating them as hidden system directories. Underscore folders are treated as regular project content, ensuring full AI agent access to all BMAD configurations. This is a concrete lesson for any system that relies on AI agents reading configuration files.
-
-**11. Agent customization survives upgrades via `.customize.yaml` files.**
-
-Agents are defined in compiled YAML+markdown files that the installer overwrites on update. Customizations (name, persona, memories, menu items, critical actions, reusable prompts) live in separate `.customize.yaml` files that the installer preserves. This pattern cleanly separates the framework's behavior from the project's configuration layer — a sound separation-of-concerns that our methodology could apply to agent-facing config files.
-
-**12. The skills validator enforces 19 deterministic rules in CI.**
-
-BMAD includes `npm run validate:skills` (part of the `quality` check) with 19 rules across 6 categories covering naming conventions, variable resolution, path references, invocation syntax, step file structure, and sequential execution. This is automated quality enforcement for a framework that is itself written in natural language (markdown). The cross-file reference validator checks ~483 references across ~217 source files — preventing the 25% of historical issues that were broken file references.
+12. **Agent validation with `hasSidecar` field** — v6.0.0 made `hasSidecar` (true/false) a required field in agent validation. This is a **quality gate** that prevents misconfigured agents from being installed. For this project's "safety/oversight > completion" principle, BMad provides a **concrete example** of agent validation.
 
 ## Deep Analysis
 
-### Architecture evolution: from prompts to skills
+### Module ecosystem
 
-BMAD v1 (April 2025) was a tech demo — specialized custom personas with template-based document generation. By v4 (June 2025) it became a distributable npm package with YAML-based agent definitions and multi-IDE support. By v6 (current), the entire framework runs as a skills-based architecture where every agent, workflow, and task is a SKILL.md file with step-file sharding. The versioning history reveals a consistent arc: consolidate, standardize, and reduce cognitive overhead at each major version.
+| Module | Purpose | GitHub |
+|---|---|---|
+| **BMad Method (BMM)** | Core framework with 34+ workflows | https://github.com/bmad-code-org/BMAD-METHOD |
+| **BMad Builder (BMB)** | Create custom BMad agents and workflows | https://github.com/bmad-code-org/bmad-builder |
+| **Test Architect (TEA)** | Risk-based test strategy and automation | https://github.com/bmad-code-org/bmad-method-test-architecture-enterprise |
+| **Game Dev Studio (BMGD)** | Game development workflows (Unity, Unreal, Godot) | https://github.com/bmad-code-org/bmad-module-game-dev-studio |
+| **Creative Intelligence Suite (CIS)** | Innovation, brainstorming, design thinking | https://github.com/bmad-code-org/bmad-module-creative-intelligence-suite |
 
-The v6 "skills" architecture replaced an earlier YAML+XML workflow engine with pure markdown files. Every workflow is now a SKILL.md entrypoint with step files that can be loaded selectively. This is relevant to our wiki's own skills system (see [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]) — BMAD arrived at the same conclusion independently: contextual loading of instructions is more reliable than loading all schemas upfront.
+### Platform support matrix (from CHANGELOG)
 
-### Solutioning: the architecture phase that prevents multi-agent conflicts
+| Platform | Status | Install notes |
+|---|---|---|
+| **Claude Code** | Native support, full installer | Default target |
+| **Cursor** | Native support, full installer | v6.0.0 modernized from rules to commands |
+| **Kiro** | Native support, config-driven templates | v6.0.0 replaced broken custom installer |
+| **Rovo Dev** | Native support, custom installer | v6.0.2 generates prompts.yml manifest |
+| **OpenCode** | Native support, mode: primary | v6.0.0 consolidated templates |
+| **Codex** | Native support, global→project default | v6.0.2 fixed install location |
+| **Junie** (JetBrains AI) | Native support | Added v6.3.0 |
+| **KiloCoder** | Native support | Added v6.3.0, restored |
+| **Pi** | Native support | Added v6.0.0 |
+| **CodeBuddy** | Native support | Added v6.0.2 |
 
-The most technically sophisticated insight in BMAD concerns what happens when multiple AI agents implement different parts of a system concurrently. Without a shared architectural ground truth, each agent makes independent API style, database schema, state management, and naming convention decisions. These conflicts only surface during integration — the most expensive moment to fix them.
+### Skill-based architecture (v6.0.0+)
 
-BMAD's solutioning phase (Phase 3) solves this with explicit Architecture Decision Records (ADRs) that document: the context, considered alternatives, the decision, the rationale, and the accepted tradeoffs. All implementation agents load the architecture document before starting any epic. The principle: **make technical decisions explicit and documented before any agent writes a line of code**.
+**Before v6.0.0**: Workflows were YAML+instructions files, agents were separate YAML files, tools were shell scripts.
 
-This maps directly to our methodology's design-before-implement stage gate. The cost differential cited: catching alignment problems in solutioning is ~10x faster than finding them during implementation.
+**After v6.0.0**: Everything is a skill — a markdown file with `SKILL.md` frontmatter containing:
 
-### project-context.md: the implementation constitution
+```yaml
+title: "Skill name"
+description: "One-line description"
+type: skill
+domain: bmad
+status: synthesized
+confidence: high
+maturity: seed
+layer: 1
+created: YYYY-MM-DD
+updated: YYYY-MM-DD
+trigger: "/skill-name"  # slash command
+invocation: "Invoke the skill skill-name"  # agent instruction
+variables:
+  - name: {project-root}
+    required: true
+    description: "Project root directory"
+steps:
+  - name: step-01
+    file: step-01-init.md
+    description: "Initialize workflow"
+  # ... more steps
+```
 
-`project-context.md` is a file loaded automatically by all implementation workflows. It contains two sections: (1) technology stack and pinned versions, (2) critical implementation rules — non-obvious patterns that agents would otherwise get wrong (e.g., "use `apiClient` singleton, never `fetch` directly"). The file is generated by `bmad-generate-project-context` after architecture completion or when onboarding an existing codebase.
+This unified format enables:
+- **Consistent validation** — validator checks naming, variables, paths, invocation syntax
+- **Cross-file reference validation** — detects broken links across 483 references
+- **Better IDE integration** — installers generate proper command files for all platforms
 
-The design goal is to document what is **non-obvious** — not universal best practices but project-specific rules that agents cannot infer from reading code snippets. The file is intentionally kept short because it is loaded into every implementation workflow context.
+### v6.3.0 changelog highlights (2026-04-09)
 
-Our CLAUDE.md serves an analogous function — it is the project-level constitution for how Claude should operate in this wiki. BMAD's `project-context.md` is the per-project constitution for how agents should implement code.
+**Breaking changes**:
+- Remove custom content installation feature; use marketplace-based plugin installation instead (#2227)
+- Remove `spec-wip.md` singleton; quick-dev now writes directly to `spec-{slug}.md` with status field, enabling parallel sessions (#2214)
+- Consolidate three agent personas into Developer agent (Amelia): remove Barry quick-flow-solo-dev (#2177), Quinn QA agent (#2179), and Bob Scrum Master agent (#2186)
 
-### The Quick Dev intent compression model
+**Features**:
+- Universal source support for custom module installs with 5-strategy PluginResolver cascade supporting any Git host (GitHub, GitLab, Bitbucket, self-hosted) and local file paths (#2233)
+- Community module browser with three-tier selection: official, community (category drill-down from marketplace index), and custom URL with unverified source warning (#2229)
+- Switch module source of truth from bundled config to remote marketplace registry with network-failure fallback (#2228)
+- Add `bmad-prfaq` skill implementing Amazon's Working Backwards methodology as alternative Phase 1 analysis path with 5-stage coached workflow and subagent architecture (#2157)
+- Add `bmad-checkpoint-preview` skill for guided, concern-ordered human review of commits, branches, or PRs (#2145)
+- Epic context compilation for quick-dev step-01: sub-agent compiles planning docs into cached `epic-{N}-context.md` for story implementation (#2218)
+- Previous story continuity in quick-dev: load completed spec from same epic as implementation context (#2201)
+- Planning artifact awareness in quick-dev: selectively load PRD, architecture, UX, and epics docs for context-informed specs (#2185)
+- One-shot route now generates lightweight spec trace file for consistent artifact tracking (#2121)
+- Improve checkpoint-preview UX with clickable spec paths, external edit detection, and missing-file halt (#2217)
+- Add Junie (JetBrains AI) platform support (#2142)
+- Restore KiloCoder support with native-skills installation (#2151)
+- Add `bmad-help` support for llms.txt general questions (#2230)
 
-The `bmad-quick-dev` workflow represents a mature theory of where human attention is most valuable in an AI-assisted development loop. Its diagnostic model has four failure modes:
-1. **Intent failure** — the human's request was ambiguous or contradictory; fix by clarifying intent
-2. **Spec failure** — the spec generated from intent was weak; fix by regenerating spec from corrected intent
-3. **Local implementation failure** — the code didn't follow a good spec; fix locally
-4. **Review false positive** — the adversarial reviewer found a non-issue; discard
+**Refactoring**:
+- Consolidate party-mode into single `SKILL.md` with real subagent spawning via Agent tool, replacing multi-file workflow architecture (#2160)
 
-The framework explicitly optimizes for "quality of signal" over "exhaustive recall" in review output. This is a deliberate calibration choice — better to miss some findings than to drown the human in noise that kills momentum.
+**Bug fixes**:
+- Fix version display bug where marketplace.json walk-up reported wrong version (#2233)
+- Fix checkpoint-preview step-05 advancing without user confirmation by adding explicit HALT (#2184)
+- Address adversarial triage findings: clarify review_mode transitions, label walkthrough branches, fix terse commit handling (#2180)
+- Preserve local custom module sources during quick update (#2172)
+- Support skills/ folder as fallback module source location for bmb compatibility (#2149)
 
-### Comparison: BMAD phases vs. our stage gates
+**Maintenance**:
+- Overhaul installer branding with responsive BMAD METHOD logo, blue color scheme, unified version sourcing from marketplace.json, and surgical manifest-based skill cleanup (#2223)
+- Stop copying skill prompts to _bmad by default (#2182)
+- Add Python 3.10+ and uv as documented prerequisites (#2221)
 
-| Dimension | Our Methodology | BMAD Method |
-|-----------|-----------------|-------------|
-| Gating model | Stage gates with readiness % (0→25→50→80→95→100) | Track selection (Quick Flow / Method / Enterprise) |
-| Phase progression | document → design → scaffold → implement → test | analysis → planning → solutioning → implementation |
-| Enforcement | Hard blocks on stage skip | Guidance + `bmad-help` routing |
-| Agent model | Single Claude in conversation with human | 12+ specialized personas, Party Mode for multi-agent |
-| Context loading | CLAUDE.md + wiki second brain | `project-context.md` + `_bmad` folder |
-| Scale adaptation | 9 methodology models selected by task type | 3 tracks + intelligent routing via `bmad-help` |
-| Quality validation | `pipeline post` (6-step chain, 0 errors) | `npm run quality` (19 skill validation rules + ref checks) |
-| Brainstorming | Pre-work before spec | Phase 1 tool with 60+ named techniques, facilitation-first |
-
-The key structural difference: our methodology uses a single agent operating across multiple sequential models selected by task type. BMAD uses multiple specialized agents operating within phases. Both frameworks share the insight that "AI doing all the thinking for you" produces average results — structure and human judgment are required throughout.
-
-### The dot-folder → underscore-folder lesson
-
-The v6.0.0-alpha.17 migration from `.bmad/` to `_bmad/` deserves attention as a concrete context engineering lesson. AI agents — including Claude, Codex, and others — commonly ignore or skip dotfolders because they pattern-match to "hidden system files" in their training data. When a framework's entire configuration lives in a dotfolder, agents cannot see it. The fix (using underscore folders) is a low-cost, high-impact change that makes all framework resources visible to AI agents by default.
-
-This is relevant to any project that configures AI agent behavior through filesystem artifacts.
+**Documentation**:
+- Complete Czech (cs-CZ) documentation translation (#2134)
+- Complete Vietnamese (vi-VN) documentation translation (#2110, #2192)
+- Rewrite get-answers-about-bmad as 1-2-3 escalation flow, remove deprecated references (#2213)
+- Add checkpoint-preview explainer page and workflow diagram (#2183)
+- Update docs theme to match bmadcode.com with responsive logo and blue color scheme (#2176)
 
 ## Open Questions
 
-- How does BMAD's Party Mode scale beyond ~5 concurrent agent personas in a single context window? The v6.3.0 implementation uses real subagent spawning, but the orchestration complexity grows with team size.
-- Does BMAD's brainstorming phase integrate with external research (web search, domain data) or is it purely facilitated ideation from the human's existing knowledge?
-- The PRFAQ workflow uses "5-stage coached workflow with subagent architecture" — what exactly are the 5 stages and how does the subagent decomposition work? The Czech docs describe it but the English CHANGELOG only names the feature.
-- How does BMAD handle context window limits for large architecture documents in Phase 3? The `project-context.md` guidance says "keep it short," but large systems generate large ADR sets.
-- ~~Could our wiki adopt the `project-context.md` pattern as a per-domain "implementation constitution" that agent workflows auto-load? This would complement CLAUDE.md (project-level) with domain-level guidance.~~ **PARTIALLY RESOLVED (2026-04-15):** The wiki **already has** per-domain guidance surfaces, but they're **passive** (agent must know to read them): `wiki/config/domain-profiles/` (per-domain artifact chains), `wiki/spine/domain-overviews/` (per-domain knowledge state), `wiki/domains/<domain>/_index.md` (per-domain page indexes), plus `wiki/config/methodology.yaml` (domain-agnostic models). BMAD's `project-context.md` proposes an **active** pattern (auto-loaded at agent-workflow start). The gap is not content — we have rich per-domain material — but a **loading mechanism** that makes it context-injected rather than discovery-dependent. Recommendation: **yes, worth adopting the auto-load pattern**, but wire it to the existing domain-overview pages rather than creating a new file type. Candidate design: `gateway load-domain-context <domain>` returns the domain overview + relevant standards + active-epic artifact links as a single injection. Ties to [[structured-context-is-proto-programming-for-ai-agents|Structured Context Principle]] (auto-load > discovery) and [[wiki-event-driven-automation|Event-Driven Automation]] (session-start hook). Defer implementation until operator confirms direction.
-
-### Answered Open Questions
-
-**Resolved by wiki cross-reference** (2026-04-15):
-
-- **project-context.md adoption for our wiki** — content already exists (domain-overviews, domain-profiles, methodology.yaml); gap is loading mechanism (passive → active). Recommendation: wire auto-load to existing domain-overview pages via `gateway load-domain-context <domain>`, don't create a new file type. Ties to Structured Context Principle + Event-Driven Automation.
-
-**Genuinely deferred** (require BMAD documentation / external research):
-
-- Party Mode scaling beyond ~5 agents
-- Brainstorming phase external-research integration
-- PRFAQ 5-stage workflow details (Czech docs or source)
-- Large architecture document handling in Phase 3
+- Has anyone benchmarked BMad Method's skill-based architecture against the OpenArms v10 "infrastructure enforcement" approach (`src-openarms-v10-enforcement.md`)? Both claim 100% compliance, but BMad uses skill validation while OpenArms uses infrastructure-level enforcement.
+- What is the actual performance impact of the "Cross Platform Agent Team" party-mode subagent spawning vs the OpenArms "3-line immune system" (`src-openarms-v10-enforcement.md`) approach? BMad spawns multiple agents; OpenArms uses a single orchestrator with enforcement.
+- Does BMad's "bmad-checkpoint-preview" skill (v6.3.0) provide the same "guided, concern-ordered human review" that this project's harness needs for `operator directive` verification?
 
 ## Relationships
 
-- RELATES TO: [[model-methodology|Model — Methodology]] (parallel frameworks: BMAD phases vs. our stage gates; both reject unguided AI generation)
-- RELATES TO: [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]] (BMAD v6 skills architecture uses same contextual loading principle; SKILL.md = our skill files)
-- RELATES TO: [[model-quality-failure-prevention|Model — Quality and Failure Prevention]] (adversarial review mandate, 19-rule skill validator, 0-findings halt rule, CI integration)
-- RELATES TO: [[right-process-for-right-context-the-goldilocks-imperative|Principle — Right Process for Right Context — The Goldilocks Imperative]] (BMAD's 3-track scale adaptation is a direct implementation of this principle: Quick Flow for bug fixes, Enterprise for large systems)
-- COMPARES TO: [[harness-engineering|Harness Engineering]] (BMAD uses markdown skill files; harness uses TypeScript hooks; both enforce quality at runtime rather than prompt time)
-- BUILDS ON: [[model-context-engineering|Model — Context Engineering]] (dot-folder vs. underscore-folder visibility lesson directly applies to agent-facing configuration design)
-
-## Backlinks
-
-[[model-methodology|Model — Methodology]]
-[[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
-[[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
-[[right-process-for-right-context-the-goldilocks-imperative|Principle — Right Process for Right Context — The Goldilocks Imperative]]
-[[harness-engineering|Harness Engineering]]
-[[model-context-engineering|Model — Context Engineering]]
-[[specs-as-code-source-inverts-hierarchy|Specs-as-Code-Source Inverts the Traditional Hierarchy]]
-[[three-layer-agent-context-architecture|Three-Layer Agent Context Architecture]]
+- **SISTER FRAMEWORK**: OpenArms — see `src-openarms-readme.md` and `src-openarms-v10-enforcement.md` — both provide agent-assisted development frameworks, but OpenArms emphasizes "infrastructure enforcement" while BMad emphasizes "skill-based validation."
+- **FLEET ARCHITECTURE**: OpenFleet — see `src-openfleet-fleet-architecture.md` — BMad's party-mode with subagent spawning is a simpler version of the multi-agent orchestration that OpenFleet implements with its immune system, dispatch, and tiers.
+- **SKILL ARCHITECTURE REFERENCE**: Claude Code Hooks — see `src-claude-code-hooks-reference.md` — BMad's skill-based architecture mirrors Claude Code's 26 lifecycle events, suggesting this is a converging pattern for agent-assisted development.
+- **COMMUNITY MODULE ECOSYSTEM**: The `bmad-builder` module (`bmad-code-org/bmad-builder`) provides the template for building custom modules — this is the **plugin-ecosystem pattern** this project tracks in `ecosystem-projects/`.

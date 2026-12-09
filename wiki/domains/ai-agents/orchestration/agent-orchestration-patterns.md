@@ -173,5 +173,7 @@ Cross-referencing the `Harness Engineering` and `Plan Execute Review Cycle` page
 [[src-plannotator|Plannotator — Interactive Plan & Code Review for AI Agents]]
 [[spec-driven-development|Spec-Driven Development]]
 [[src-autobe-compiler-verified-backend-generation|Synthesis — AutoBE: Compiler-Verified Backend Generation]]
+[[src-building-the-agentic-cloud-everything-we-launched-during-agents-week-2026|Synthesis — Building the Agentic Cloud: Everything Launched During Agents Week 2026]]
+[[src-secure-private-networking|Synthesis — Cloudflare Mesh: Secure Private Networking for AI Agents]]
 [[src-pydantic-ai-typed-agent-framework|Synthesis — Pydantic AI: Typed Agent Framework]]
 [[task-lifecycle-stage-gating|Task Lifecycle Stage-Gating]]

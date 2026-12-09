@@ -174,3 +174,4 @@ After startup, Suricata runs as a non-root user (configured via `run-as` in 12.1
 [[Suricata IPS Mode for Linux]]
 [[M005 — First specialized feature module]]
 [[Epic — root-ghostproxy SFIF Rollout]]
+[[src-suricata-ips-linux-nfqueue-afpacket|Synthesis: Suricata IPS/Inline Mode for Linux — NFQUEUE and Layer-2 Deployment Options]]

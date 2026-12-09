@@ -13,7 +13,7 @@ import argparse
 import json
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, date, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Set
 
@@ -102,6 +102,13 @@ def build_manifest(wiki_dir: Path) -> Dict[str, Any]:
         raw_rels = parse_relationships(rel_text)
 
         relationships: List[Dict[str, Any]] = []
+        # Convert any date objects in tags to strings (YAML parses dates as date objects)
+        def _sanitize_tag(val: Any) -> str:
+            if isinstance(val, datetime):
+                return val.strftime("%Y-%m-%d")
+            if isinstance(val, date):
+                return val.strftime("%Y-%m-%d")
+            return str(val) if not isinstance(val, str) else val
         for rel in raw_rels:
             for target in rel["targets"]:
                 relationships.append({"verb": rel["verb"], "target": target})
@@ -117,7 +124,7 @@ def build_manifest(wiki_dir: Path) -> Dict[str, Any]:
             "created": created,
             "updated": updated,
             "last_reviewed": last_reviewed,
-            "tags": tags,
+            "tags": [_sanitize_tag(t) for t in tags],
             "sources": sources,
             "layer": layer,
             "maturity": maturity,
@@ -135,7 +142,7 @@ def build_manifest(wiki_dir: Path) -> Dict[str, Any]:
             domain_data[domain]["relationship_count"] += len(relationships)
 
         # Update tag index
-        for tag in tags:
+        for tag in [_sanitize_tag(t) for t in tags]:
             tag_index.setdefault(tag, []).append(slug)
 
     # Orphaned reference detection

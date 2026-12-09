@@ -144,3 +144,5 @@ If M005 picks Suricata-first:
 [[M005 — First specialized feature module]]
 [[Epic — root-ghostproxy SFIF Rollout]]
 [[PolarProxy synthesis]]
+[[src-2-quickstart-guide-mdash-suricata-900-dev-documentation|Synthesis: Suricata 9.0.0-dev quickstart guide]]
+[[src-suricata-ips-linux-nfqueue-afpacket|Synthesis: Suricata IPS/Inline Mode for Linux — NFQUEUE and Layer-2 Deployment Options]]

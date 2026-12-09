@@ -197,6 +197,7 @@ Tools:
 [[openarms|OpenArms]]
 [[plan-execute-review-cycle|Plan Execute Review Cycle]]
 [[skills-architecture-is-dominant-extension-pattern|Skills Architecture Is the Dominant LLM Extension Pattern]]
+[[src-secure-private-networking|Synthesis — Cloudflare Mesh: Secure Private Networking for AI Agents]]
 [[src-context-mode|Synthesis — Context Mode — MCP Sandbox for Context Saving]]
 [[src-playwright-mcp-visual-testing|Synthesis — Playwright MCP for Visual Development Testing]]
 [[wsl2-development-patterns|WSL2 Development Patterns]]

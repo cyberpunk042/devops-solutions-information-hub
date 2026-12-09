@@ -281,7 +281,7 @@ The gateway (`tools/gateway.py`) unifies CLI + MCP into one engine. It demonstra
 [[e022-m003-what-do-i-need-upgrade|E022-M003 — Gateway What-Do-I-Need Upgrade (Module Design)]]
 [[e023-gateway-wide-output-contract-audit|E023 — Gateway-Wide Output Contract Audit]]
 [[execution-mode-is-consumer-property-not-project-property|Execution Mode Is a Consumer Property, Not a Project Property — Guard Against Conflation Drift]]
-[[first-consumer-integration-reveals-systematic-gaps-between-k|First consumer integration reveals systematic gaps between knowledge and tooling]]
+[[src-openarms-lesson-knowledge-tooling-gap|First consumer integration reveals systematic gaps between knowledge and tooling]]
 [[gateway-output-contract|Gateway Output Contract — What Good Tool Output Looks Like]]
 [[mcp-runtime-signaling|MCP Runtime Signaling — Integration Guide for Consumers]]
 [[mcp-vs-cli-decision-vs-lesson|MCP vs CLI — Decision Artifact vs Lesson Artifact]]
@@ -290,3 +290,4 @@ The gateway (`tools/gateway.py`) unifies CLI + MCP into one engine. It demonstra
 [[src-cavemem-cross-agent-persistent-memory-julius-brussee|Synthesis — Cavemem: Cross-Agent Persistent Memory for AI Coding Assistants (Julius Brussee, MIT-Licensed, Compressed-at-Rest SQLite + FTS5 + Vector Index + MCP Progressive Disclosure)]]
 [[src-cline-agentic-coding-ide-extension|Synthesis — Cline — Agentic Coding IDE Extension with Plan/Act, Skills, Hooks, MCP]]
 [[src-firecrawl-web-scraper-for-ai-agents|Synthesis — Firecrawl: Web Scraper API for AI Agents (Search · Scrape · Agent · Change-Tracking)]]
+[[src-unsloth-aiunsloth|Synthesis — Unsloth — Unified Local AI Interface for Inference, Training, and Studio]]

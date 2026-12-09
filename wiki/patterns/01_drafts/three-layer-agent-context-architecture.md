@@ -189,8 +189,8 @@ The 500-line ceiling per skill file is a per-file limit, not an aggregate limit.
 
 ## Backlinks
 
-[[Synthesis — SKILL.md vs CLAUDE.md vs AGENTS.md]]
-[[src-bmad-method-agile-ai-development-framework|Synthesis: BMAD-METHOD — Agile AI-Driven Development Framework]]
+[[src-skillmd-vs-claudemd-vs-agentsmd-compared-termdock|Synthesis — SKILL.md vs CLAUDE.md vs AGENTS.md]]
+[[Synthesis: BMAD-METHOD — Agile AI-Driven Development Framework]]
 [[model-claude-code|Model — Claude Code]]
 [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
 [[model-context-engineering|Model — Context Engineering]]
@@ -201,3 +201,5 @@ The 500-line ceiling per skill file is a per-file limit, not an aggregate limit.
 [[root-documentation-map|Root Documentation Map — Repository-Level Files]]
 [[src-anthropic-effective-harnesses-long-running-agents|Synthesis — Anthropic — Effective Harnesses for Long-Running Agents]]
 [[src-cline-agentic-coding-ide-extension|Synthesis — Cline — Agentic Coding IDE Extension with Plan/Act, Skills, Hooks, MCP]]
+[[src-nousresearchhermes-agent|Synthesis — Hermes Agent — Self-Improving AI Agent with Learning Loop]]
+[[src-unsloth-aiunsloth|Synthesis — Unsloth — Unified Local AI Interface for Inference, Training, and Studio]]

@@ -1,0 +1,19 @@
+Running post-ingestion chain...
+  [1/6] Rebuilding domain indexes...
+  [2/6] Regenerating manifest.json...
+  [3/6] Validating pages...
+  [4/6] Regenerating wikilinks...
+  [5/6] Running lint checks...
+
+  ┌─────────────────────────────────────┐
+  │       Post-Ingestion Report          │
+  ├─────────────────────────────────────┤
+  │  Indexes rebuilt:                2 │
+  │  Pages:                       1169 │
+  │  Relationships:               4648 │
+  │  Validation errors:              0 │
+  │  Backlinks updated:              0 │
+  │  Lint issues:                 1096 │
+  └─────────────────────────────────────┘
+
+  Status: PASS

@@ -563,3 +563,4 @@ The roadmap is honest about what's prototype vs product. Anyone adopting RLM as 
 [[mcp-vs-cli-for-tool-integration|Decision — MCP vs CLI for Tool Integration]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[AI Model Provider Harness Decision Matrix]]
+[[src-multica-aimultica|Synthesis — Multica: Humans and AI Agents, Side by Side (Open-Source Managed Agents Platform)]]

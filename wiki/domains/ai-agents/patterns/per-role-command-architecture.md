@@ -221,3 +221,5 @@ A per-role extension to frontmatter that doesn't exist yet: `roles: [researcher,
 [[wiki-ingestion-pipeline|Wiki Ingestion Pipeline]]
 [[per-role-command-design-decisions|Decision — Per-Role Command Design Decisions]]
 [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
+[[src-artemgetmannclaude-slash-commands|Source — Claude Code Slash Commands — artemgetmann/claude-slash-commands]]
+[[src-building-effective-ai-agents-anthropic|Synthesis: Building Effective AI Agents (Anthropic)]]

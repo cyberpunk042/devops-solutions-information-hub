@@ -171,7 +171,7 @@ The lesson is most immediately actionable in greenfield projects, feature develo
 
 [[src-github-spec-kit-specification-driven-development|Synthesis — GitHub Spec Kit: Specification-Driven Development]]
 [[src-openspec-spec-driven-development-framework|Synthesis: OpenSpec — Spec-Driven Development Framework]]
-[[src-bmad-method-agile-ai-development-framework|Synthesis: BMAD-METHOD — Agile AI-Driven Development Framework]]
+[[Synthesis: BMAD-METHOD — Agile AI-Driven Development Framework]]
 [[model-methodology|Model — Methodology]]
 [[spec-driven-development|Spec-Driven Development]]
 [[if-you-can-verify-you-converge|Lesson — If You Can Verify, You Converge]]

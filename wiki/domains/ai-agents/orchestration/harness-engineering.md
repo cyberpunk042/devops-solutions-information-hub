@@ -253,4 +253,4 @@ The cost asymmetry is why autonomous systems need proactive enforcement. In an i
 [[src-playwright-mcp-visual-testing|Synthesis — Playwright MCP for Visual Development Testing]]
 [[src-pydantic-ai-typed-agent-framework|Synthesis — Pydantic AI: Typed Agent Framework]]
 [[src-superpowers-end-of-vibe-coding|Synthesis — Superpowers Plugin — End of Vibe Coding (Full Tutorial)]]
-[[src-bmad-method-agile-ai-development-framework|Synthesis: BMAD-METHOD — Agile AI-Driven Development Framework]]
+[[src-building-effective-ai-agents-anthropic|Synthesis: Building Effective AI Agents (Anthropic)]]

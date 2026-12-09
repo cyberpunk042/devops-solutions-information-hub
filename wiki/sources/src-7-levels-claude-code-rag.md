@@ -305,3 +305,4 @@ At low document counts and solo-operator scale, this difference may not manifest
 [[model-mcp-cli-integration|Model — MCP and CLI Integration]]
 [[model-llm-wiki|Model — LLM Wiki]]
 [[cli-tools-beat-mcp-for-token-efficiency|CLI Tools Beat MCP for Token Efficiency]]
+[[src-artemgetmannclaude-slash-commands|Source — Claude Code Slash Commands — artemgetmann/claude-slash-commands]]

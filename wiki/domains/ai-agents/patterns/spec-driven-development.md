@@ -241,4 +241,5 @@ The heuristic: "use the lightest level that still makes the change verifiable." 
 [[src-autobe-compiler-verified-backend-generation|Synthesis — AutoBE: Compiler-Verified Backend Generation]]
 [[src-shanraisshan-claude-code-best-practice|Synthesis — Claude Code Best Practice (shanraisshan)]]
 [[src-pydantic-ai-typed-agent-framework|Synthesis — Pydantic AI: Typed Agent Framework]]
+[[src-building-effective-ai-agents-anthropic|Synthesis: Building Effective AI Agents (Anthropic)]]
 [[task-type-artifact-matrix|Task Type Artifact Matrix]]

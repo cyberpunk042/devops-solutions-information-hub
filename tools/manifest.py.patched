@@ -1,0 +1,50 @@
+        sections = parse_sections(body)
+        rel_text = sections.get("Relationships", "")
+        raw_rels = parse_relationships(rel_text)
+
+        relationships: List[Dict[str, Any]] = []
+        for rel in raw_rels:
+            for target in rel["targets"]:
+                relationships.append({"verb": rel["verb"], "target": target})
+
+        # Convert any date objects in tags to strings (YAML parses dates as date objects)
+        def _sanitize_tag(val: Any) -> str:
+            if isinstance(val, datetime):
+                return val.strftime("%Y-%m-%d")
+            if isinstance(val, date):
+                return val.strftime("%Y-%m-%d")
+            return str(val) if not isinstance(val, str) else val
+
+        sanitized_tags = [_sanitize_tag(t) for t in tags]
+
+        page_record: Dict[str, Any] = {
+            "path": str(md_file.relative_to(wiki_dir)),
+            "slug": slug,
+            "title": title,
+            "type": page_type,
+            "domain": domain,
+            "status": status,
+            "confidence": confidence,
+            "created": created,
+            "updated": updated,
+            "last_reviewed": last_reviewed,
+            "tags": sanitized_tags,
+            "sources": sources,
+            "layer": layer,
+            "maturity": maturity,
+            "derived_from": derived_from,
+            "aliases": aliases,
+            "relationships": relationships,
+        }
+        pages_meta.append(page_record)
+
+        # Update domain index
+        if domain:
+            if domain not in domain_data:
+                domain_data[domain] = {"page_count": 0, "relationship_count": 0}
+            domain_data[domain]["page_count"] += 1
+            domain_data[domain]["relationship_count"] += len(relationships)
+
+        # Update tag index
+        for tag in sanitized_tags:
+            tag_index.setdefault(tag, []).append(slug)

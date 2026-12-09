@@ -120,3 +120,6 @@ These notes feed directly into the Suricata module's scaffold-stage decisions; t
 
 ## Relationships
 
+## Backlinks
+
+[[src-suricata-ips-linux-nfqueue-afpacket|Synthesis: Suricata IPS/Inline Mode for Linux — NFQUEUE and Layer-2 Deployment Options]]

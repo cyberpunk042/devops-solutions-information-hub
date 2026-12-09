@@ -152,5 +152,7 @@ Cross-referencing `OpenFleet`: OpenArms's `sessions_send` is a synchronous withi
 [[claude-code|Claude Code]]
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 [[E002-ecosystem-integration|Ecosystem Integration Interfaces]]
+[[src-openarms-lesson-knowledge-tooling-gap|First consumer integration reveals systematic gaps between knowledge and tooling]]
 [[four-project-ecosystem|Four-Project Ecosystem]]
 [[gateway-centric-routing|Gateway-Centric Routing]]
+[[src-openarms-lesson-harness-turncount-misnamed|Source — OpenArms Harness turnCount Variable Counts Streaming Events, Not Conversational Turns]]

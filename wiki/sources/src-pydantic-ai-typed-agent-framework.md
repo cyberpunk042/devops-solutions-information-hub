@@ -199,3 +199,5 @@ Pydantic AI's async-first design means it integrates cleanly with FastAPI, Starl
 [[agent-orchestration-patterns|Agent Orchestration Patterns]]
 [[model-ecosystem|Model — Ecosystem Architecture]]
 [[src-autobe-compiler-verified-backend-generation|Synthesis — AutoBE: Compiler-Verified Backend Generation]]
+[[src-multica-aimultica|Synthesis — Multica: Humans and AI Agents, Side by Side (Open-Source Managed Agents Platform)]]
+[[src-mksglu-context-mode|Synthesis: mksglu/context-mode — MCP Server for Context Window Optimization]]

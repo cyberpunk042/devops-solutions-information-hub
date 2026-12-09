@@ -229,7 +229,7 @@ The following wiki pages link to or reference these root-level docs:
 ## Backlinks
 
 [[three-layer-agent-context-architecture|Three-Layer Agent Context Architecture]]
-[[Synthesis — SKILL.md vs CLAUDE.md vs AGENTS.md]]
+[[src-skillmd-vs-claudemd-vs-agentsmd-compared-termdock|Synthesis — SKILL.md vs CLAUDE.md vs AGENTS.md]]
 [[model-claude-code|Model — Claude Code]]
 [[model-markdown-as-iac|Model — Markdown as IaC — Design.md and Agent Configuration]]
 [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]

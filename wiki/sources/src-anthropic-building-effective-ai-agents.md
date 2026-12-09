@@ -190,3 +190,4 @@ The post is qualitative throughout. "Most successful implementations" — how ma
 [[methodology-is-a-framework-not-a-fixed-pipeline|Methodology Is a Framework, Not a Fixed Pipeline]]
 [[structured-context-is-proto-programming-for-ai-agents|Structured Context Is Proto-Programming]]
 [[src-claude-agent-sdk-and-managed-agents|Synthesis — Claude Agent SDK and Managed Agents]]
+[[src-multica-aimultica|Synthesis — Multica: Humans and AI Agents, Side by Side (Open-Source Managed Agents Platform)]]

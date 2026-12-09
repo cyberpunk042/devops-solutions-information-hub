@@ -110,6 +110,7 @@ Cross-referencing `AICP` and `OpenFleet`: the AICP page documents that 9 models 
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[open-model-evaluation-framework|Open-Model Evaluation Framework — How to Look at a New Model Announcement]]
 [[src-27-questions-llm-selection|Source — 27 Questions to Ask Before Choosing an LLM]]
+[[src-unslothaiunsloth|Source — Unsloth (AI Model Training & Inference)]]
 [[concept-speculative-decoding-block-diffusion|Speculative Decoding via Block Diffusion]]
 [[src-airllm-layer-wise-inference-nvme-ssd-offload|Synthesis — AirLLM: Layer-Wise Inference with NVMe SSD Offload]]
 [[src-hrm-trm-tiny-recursion-models|Synthesis — HRM and TRM: Tiny Recursive Models Beat LLMs on ARC-AGI]]

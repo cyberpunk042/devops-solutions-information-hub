@@ -5,7 +5,7 @@ domain: log
 status: active
 confidence: high
 created: 2026-04-09
-updated: 2026-07-19
+updated: 2026-12-09
 sources: []
 tags: [log, directives, sessions]
 ---
@@ -20,6 +20,33 @@ Operator directives, session summaries, and task completion notes.
 |------|-------|------|------|
 | 2026-04-17 | [Walkthrough C (OpenFleet) ground-truth verification 2026-04-17](walkthrough-c-openfleet-ground-truth-verification-2026-04.md) | session | `contributed`, `correction` |
 | 2026-04-27 | [rlm-qwen3-8b-v0-1-released-on-huggingface-mit-license](rlm-qwen3-8b-v0-1-released-on-huggingface-mit-license.md) | session | `contributed`, `remark` |
+| 2026-12-09T09:00:00-0500 | [sovereign-os upkeep 2026-12-09](ops/upkeep-2026-12-09.md) | note | `ops`, `upkeep`, `sovereign-os` |
+| 2026-12-08T03:35:00-0500 | [sovereign-os upkeep 2026-12-08](ops/upkeep-2026-12-08.md) | note | `ops`, `upkeep`, `sovereign-os` |
+| 2026-12-07T19:35:00-0500 | [sovereign-os upkeep 2026-12-07](ops/upkeep-2026-12-07.md) | note | `ops`, `upkeep`, `sovereign-os` |
+| 2026-12-05T09:00:00-0500 | [sovereign-os upkeep 2026-12-05](ops/upkeep-2026-12-05.md) | note | `ops`, `upkeep`, `sovereign-os` |
+| 2026-12-03T15:20:00-0500 | [sovereign-os upkeep 2026-12-03](ops/upkeep-2026-12-03.md) | note | `ops`, `upkeep`, `sovereign-os` |
+| 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
+| 2026-12-09T13:51:17-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-09.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-08T23:51:04-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-08.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-07T23:50:59-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-07.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-06T23:50:58-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-06.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-05T23:50:56-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-05.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-04T23:50:53-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-04.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-03T23:50:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-03.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-09T12:52:43-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-09T125701.md) | note | `ops`, `alert`, `sovereign` |
+| 2026-12-09T11:28:16-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-09T112816.md) | note | `ops`, `alert`, `sovereign` |
+| 2026-12-03T15:02:25-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-03T150242.md) | note | `ops`, `alert`, `sovereign` |
+| 2026-12-09T00:02:41-0500 | [Health log 2026-12-09](ops/health-2026-12-09.md) | note | `ops`, `healthwatch`, `sovereign` |
+| 2026-12-08T00:02:40-0500 | [Health log 2026-12-08](ops/health-2026-12-08.md) | note | `ops`, `healthwatch`, `sovereign` |
+| 2026-12-07T00:02:11-0500 | [Health log 2026-12-07](ops/health-2026-12-07.md) | note | `ops`, `healthwatch`, `sovereign` |
+| 2026-12-06T00:00:55-0500 | [Health log 2026-12-06](ops/health-2026-12-06.md) | note | `ops`, `healthwatch`, `sovereign` |
+| 2026-12-05T00:00:52-0500 | [Health log 2026-12-05](ops/health-2026-12-05.md) | note | `ops`, `healthwatch`, `sovereign` |
+| 2026-12-04T00:00:50-0500 | [Health log 2026-12-04](ops/health-2026-12-04.md) | note | `ops`, `healthwatch`, `sovereign` |
+| 2026-12-03T15:03:00-0500 | [Health log 2026-12-03](ops/health-2026-12-03.md) | note | `ops`, `healthwatch`, `sovereign` |
+| 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
+| 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
+| 2026-12-09T13:51:17-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/BACKLOG.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-17 | [Gateway identity parser fragility + forwarder contribute-target bug (2026-04-17)](gateway-identity-parser-fragility-forwarder-contribute-tar.md) | session | `contributed`, `remark` |
 | 2026-04-25 | [E008 epic — internal stack-vs-format inconsistency caused 2-day wrong-path execution](e008-epic-—-internal-stack-vs-format-inconsistency-caused-2-.md) | session | `contributed`, `correction` |
@@ -213,6 +240,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-05-04 | [2026-05-04 Session Log — Custom-Tailored Senior-Engineer-Tier Model Group Mission Initiated (Root-Cause Pain Point Identified via root-ghostproxy Bootstrap)](2026-05-04-session-log-custom-tailored-model-mission-and-root-ghostproxy-pain-point.md) | session | `session`, `log`, `custom-model-mission`, `senior-engineer-tier`, `moe-group`, `intelligence-layer`, `behavioral-alignment`, `root-ghostproxy`, `pain-point-root-cause`, `post-anthropic`, `mission-2026-05-04`, `day-arc`, `post-compaction` |
 | 2026-05-04 | [2026-05-04 Session Handoff (Pre-Compaction) — Trust-Layer Arc Continuation + Spec-Driven Convergence Arc + Caveman Ecosystem Complete (3 of 3 Tools Ingested)](2026-05-04-session-handoff-pre-compaction.md) | session | `handoff`, `session`, `2026-05-04`, `pre-compaction`, `trust-layer`, `spec-driven-convergence`, `caveman-ecosystem`, `multi-arc`, `registered-corrections` |
 | 2026-05-04 | [2026-05-04 — New-Machine Context Load + Adaptation Findings (ghostproxy bootstrap, fresh Debian 13)](2026-05-04-new-machine-context-load-and-adaptation-findings.md) | session | `session`, `log`, `new-machine`, `ghostproxy`, `debian-13`, `fresh-clone`, `adaptation`, `p4-instances`, `root-ghostproxy`, `hook-stacking`, `alignment-overhead` |
+| 2026-05-04 | [2026-05-04 — Custom-Tailored Model Group (MoE + Intelligence Layer) + root-ghostproxy Triggering Pain Point](2026-05-04/system/2026-05-04-custom-tailored-model-group-and-root-ghostproxy-pain-point.md) | directive | `operator-directive`, `model-customization`, `moe`, `root-ghostproxy`, `intelligence-layer`, `pain-point-analysis` |
 | 2026-04-30 | [2026-04-30 Session Log — Trust-Layer Arc: Tamper-Proof Inference Pipeline (Cypher + Decypher + Compression for 80–90% Space Saved on Large Context)](2026-04-30-session-log-trust-layer-arc-tamper-proof-inference-cypher-decypher-compression.md) | session | `session`, `log`, `trust-layer`, `fourth-layer`, `tamper-proof`, `cypher`, `decypher`, `compression`, `caveman`, `wenyan`, `rlm`, `markdown-rules`, `python-isolation`, `triton`, `gpu`, `anti-vendor-lock-in`, `post-anthropic`, `mission-2026-04-30`, `day-arc`, `do-not-undermine`, `80-90-space-saved` |
 | 2026-04-28 | [2026-04-28 Session Log — Post-Anthropic 3-Layer Stack Assembly (Multica Adoption + Operator Behavioral Corrections)](2026-04-28-session-log-post-anthropic-3-layer-stack-assembly-multica-adoption.md) | session | `session`, `log`, `post-anthropic`, `3-layer-stack`, `multica`, `ollama-cloud`, `rtx-3090`, `operator-corrections`, `deviation-pattern`, `register-vs-research`, `mission-2026-04-28`, `day-arc` |
 | 2026-04-28 | [2026-04-28 Session Handoff](2026-04-28-session-handoff.md) | session | `handoff`, `session`, `2026-04-28`, `multica`, `post-anthropic`, `registered-corrections` |
