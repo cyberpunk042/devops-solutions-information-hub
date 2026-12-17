@@ -181,5 +181,7 @@ Cross-referencing `Immune System Rules` and `Four-Project Ecosystem`: the orches
 [[src-harness-engineering|Synthesis — Claude Code Harness Engineering]]
 [[src-secure-private-networking|Synthesis — Cloudflare Mesh: Secure Private Networking for AI Agents]]
 [[src-gemma4-searxng-openclaw|Synthesis — Gemma 4 + SearXNG for Free Private OpenClaw]]
+[[src-openfleet-immune-system|Synthesis — OpenFleet Immune System — Three Lines of Defense, Doctor Cycle, and 5 Named Diseases]]
 [[task-lifecycle-stage-gating|Task Lifecycle Stage-Gating]]
 [[wiki-backlog-pattern|Wiki Backlog Pattern]]
+[[src-jontsai-openclaw-command-center|jontsai/openclaw-command-center — OpenClaw Command Center Dashboard]]

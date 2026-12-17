@@ -1,199 +1,143 @@
 ---
-title: "Synthesis — Agents that Remember: Introducing Agent Memory — Cloudflare"
+title: "Source — Agents that Remember: Introducing Agent Memory"
 type: source-synthesis
 domain: ai-agents
 status: synthesized
 confidence: high
 maturity: seed
-layer: 1
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-05-06
+updated: 2026-05-06
 sources:
-  - id: cloudflare-agent-memory
+  - id: cloudflare-agent-memory-2026
     type: article
     url: https://blog.cloudflare.com/introducing-agent-memory/
-    file: raw/articles/agents-that-remember-introducing-agent-memory.md
-    description: "Cloudflare documentation introducing Agent Memory, a managed service that gives AI agents persistent memory, allowing them to recall what matters, forget what doesn't, and get smarter over time."
     author: Tyson Trautmann, Rob Sutter
-    published: 2026-04-17
-    ingested: 2026-05-06
-tags: [agent-memory, cloudflare, ai-agents, persistent-memory, retrieval-augmentation, 2026, source-synthesis]
+    outlet: Cloudflare Blog
+tags:
+  - agent-memory
+  - persistent-memory
+  - context-rot
+  - cloudflare
+  - managed-service
+  - retrieval-augmented-memory
+  - agent-harness
 ---
 
-# Synthesis — Agents that Remember: Introducing Agent Memory
+# Source — Agents that Remember: Introducing Agent Memory
 
 ## Summary
 
-Cloudflare's **Agent Memory** is a managed service that gives AI agents persistent memory, allowing them to recall what matters, forget what doesn't, and get smarter over time. Rather than relying on ever-growing context windows (which cause context rot and degrade model quality), Agent Memory extracts information from conversations at compaction time and stores it in a retrievable format. Agents can then query this memory at runtime without bloating their context window. The service is built on Cloudflare Workers, using Durable Objects for storage, Vectorize for vector search, and Workers AI for LLM inference. It provides four key operations: `ingest` (bulk extraction at compaction), `remember` (explicit storage by the model), `recall` (search with synthesized answer), and `forget` (remove specific memories).
+Cloudflare's Agent Memory is a managed service that extracts information from agent conversations and makes it available when needed, without filling the context window. It gives AI agents persistent memory, allowing them to recall what matters, forget what doesn't, and get smarter over time. The service addresses the unsolved problem of context rot—where aggressive pruning loses information agents need later—by decoupling memory storage from the context window.
+
+The architecture uses a retrieval-based approach with five parallel retrieval channels fused via Reciprocal Rank Fusion (RRF). Memories are stored as classified facts, events, instructions, and tasks, each with a normalized topic key for supersession chains. The ingestion pipeline runs deterministically with content-addressed IDs, verification against source transcripts, and async vectorization with query-anchored embedding prepending.
 
 ## Key Insights
 
-### 1. The Context Rot Problem
+1. **Context rot is not solved by larger windows.** Even with million-token context, quality degrades on full-context retention. Agent Memory preserves knowledge on compaction instead of discarding it permanently.
 
-As context windows grow past one million tokens, the quality of model outputs degrades due to noise, token budget pressure, and diminishing returns on context. Discarding information during compaction causes permanent loss of valuable knowledge. Agent Memory solves this by preserving knowledge on compaction instead of losing it.
+2. **Retrieval quality requires multiple channels.** No single retrieval method works best for all queries. Cloudflare runs full-text search, exact fact-key lookup, raw message search, direct vector search, and HyDE vector search in parallel, then fuses with RRF.
 
-### 2. Managed Service Architecture
+3. **Memory classification enables intelligent supersession.** By classifying memories into Facts, Events, Instructions, and Tasks—and keying Facts and Instructions by normalized topic—old memories are superseded rather than deleted, creating forward-pointing chains.
 
-Agent Memory is a Cloudflare Worker that coordinates three systems:
-- **Durable Object**: Stores raw messages and classified memories (SQLite-backed)
-- **Vectorize**: Provides vector search over embedded memories
-- **Workers AI**: Runs LLMs (Llama 4 Scout 17B for extraction, Nemotron 3 120B for synthesis)
+4. **The ingestion pipeline is deterministic and idempotent.** Content-addressed IDs (SHA-256 hash truncated to 128 bits) mean re-ingesting the same conversation produces identical memories, eliminating duplicate storage and enabling safe retries.
 
-Each memory profile maps to its own Durable Object instance and Vectorize index, ensuring strong tenant isolation.
+5. **Synthesis is delegated from the primary agent.** The agent sees only constrained tools: recall, remember, forget, list. The actual storage strategy and query design remain outside the agent's context, preventing token burn on retrieval strategy.
 
-### 3. Two-Pipeline Architecture
-
-The service separates ingestion and retrieval:
-
-**Ingestion Pipeline** (when harness compacts context):
-- Deterministic ID generation: SHA-256 hash of session ID + role + content (truncated to 128 bits) → idempotent re-ingestion
-- Parallel full pass (chunks at ~10K characters, 2-message overlap, up to 4 chunks concurrently)
-- Detail pass for longer conversations (9+ messages) extracts concrete values missed by broad extraction
-- Verification: 8 checks covering entity identity, object identity, location context, temporal accuracy, organizational context, completeness, relational context, and inference validity
-- Classification into 4 types: **Facts** (atomic stable knowledge), **Events** (time-bound occurrences), **Instructions** (procedures/workflows), **Tasks** (ephemeral current work)
-- Supersession: Facts and instructions get normalized topic keys; new memory with same key supersedes old (version chain)
-- Asynchronous vectorization: Embeddings prepended with search queries to bridge declarative memory vs interrogative queries
-
-**Retrieval Pipeline** (when agent searches):
-- Query analysis + embedding run concurrently
-- Five retrieval channels in parallel: full-text search (Porter stemming), exact fact-key lookup, raw message search, direct vector search, HyDE (Hypothetical Document Embedding) vector search
-- Reciprocal Rank Fusion (RRF) merges results with weights: fact-key highest, full-text/HyDE/direct vectors weighted by signal strength, raw messages as safety net
-- Synthesis model generates natural-language answer; temporal queries handled deterministically via regex/arithmetic (not LLM)
-
-### 4. Four Operations
-
-Agent Memory exposes a constrained API that keeps memory logic out of the agent's main context:
-
-```javascript
-// Get a profile — an isolated memory store shared across sessions, agents, users
-const profile = await env.MEMORY.getProfile("my-project");
-
-// Ingest — extract memories from a conversation (typically at compaction)
-await profile.ingest([
-  { role: "user", content: "Use pnpm, not npm. And dark mode by default." },
-  { role: "assistant", content: "Got it — pnpm and dark mode as default." },
-], { sessionId: "session-001" });
-
-// Remember — store a single memory explicitly (direct tool use by the model)
-const memory = await profile.remember({
-  content: "API rate limit increased to 10,000 req/s per zone after the April 10 incident.",
-  sessionId: "session-001",
-});
-
-// Recall — retrieve memories and get a synthesized answer
-const results = await profile.recall("What package manager does the user prefer?");
-console.log(results.result); // "The user prefers pnpm over npm."
-```
-
-### 5. Memory Types and Supersession
-
-Facts and instructions are keyed and supersede when a new memory has the same topic key, creating a version chain with a forward pointer. Tasks are excluded from the vector index (leaner) but remain discoverable via full-text search. Events are time-bound and don't supersede.
-
-### 6. Shared Memory Across Agents, People, and Tools
-
-A memory profile doesn't have to belong to a single agent. A team can share a profile so that knowledge learned by one person's coding agent is available to everyone: coding conventions, architectural decisions, tribal knowledge that would otherwise be lost during context pruning. A code review bot and a coding agent can share memory so that review feedback shapes future code generation.
-
-### 7. Your Memories Are Yours
-
-Agent Memory is a managed service, but your data is yours. Every memory is exportable. Cloudflare is committed to making it easy to leave — the knowledge your agents accumulate can move with you if your needs change. This vendor-neutrality is essential for long-term trust.
-
-### 8. Use Cases at Cloudflare
-
-Cloudflare uses Agent Memory internally for:
-- **Coding agent memory**: Internal OpenCode plugin wires Agent Memory for in-session compaction and across-session persistence. The shared profile means agents know what other team members have already learned.
-- **Agentic code review**: The reviewer remembers which comments were relevant in past reviews, which patterns were flagged but kept intentionally. Reviews get less noisy over time.
-- **Chat bots**: Internal chat bot ingests message history, lurks and remembers new messages, then answers questions based on previous conversations.
+6. **Model selection is nuanced.** Llama 4 Scout (17B) handles structured classification tasks efficiently; Nemotron 3 (120B MoE) is used for synthesis where larger reasoning capacity improves natural-language answer quality. Bigger isn't always better.
 
 ## Deep Analysis
 
-### Agent Memory vs. Existing Approaches
+### Architecture Components
 
-Existing agentic memory systems vary widely:
-- **Managed services** (Agent Memory, etc.) handle extraction and retrieval in the background
-- **Self-hosted frameworks** (LangChain, LlamaIndex, etc.) require you to run the memory pipeline
-- **Constrained APIs** (Agent Memory) vs **raw database access** (gives model full query power, burns tokens on storage strategy)
-- **In-context storage** (fits everything into context window) vs **retrieval-based** (Agent Memory uses retrieval to surface only relevant items)
+Agent Memory is implemented as a Cloudflare Worker coordinating three primitives:
 
-Agent Memory's opinionated, constrained API + retrieval architecture is the right default for production workloads because:
-- Tighter ingestion and retrieval pipelines are superior to raw filesystem access
-- Better cost and performance characteristics
-- Stronger foundation for complex reasoning (temporal logic, supersession, instruction following)
+- **Durable Objects (DO):** SQLite-backed storage for raw messages and classified memories. Each memory profile gets its own DO instance for strong tenant isolation without infrastructure overhead.
 
-### Implementation Considerations
+- **Vectorize:** Vector search index over embedded memories. Vectors are created asynchronously after classification.
 
-**Model selection insight**: A bigger, more powerful model isn't always better. Cloudflare uses:
-- **Llama 4 Scout (17B, 16-expert MoE)** for extraction, verification, classification, and query analysis
-- **Nemotron 3 (120B MoE, 12B active parameters)** for synthesis
+- **Workers AI:** LLM and embedding models deployed on Cloudflare's network. All AI calls use session affinity headers for prompt caching benefits.
 
-Scout handles structured classification tasks efficiently; Nemotron's larger reasoning capacity improves natural-language answer quality.
+### The Ingestion Pipeline
 
-**Compute isolation**: Each memory profile gets its own Durable Object with SQLite-backed store, providing strong isolation without infrastructure overhead. DO's getByName() addressing means any request can reach the right memory profile by name.
+1. **Deterministic ID generation.** Content-addressed SHA-256 IDs make re-ingestion idempotent.
 
-### Vectorization and Embedding Strategy
+2. **Two-pass extraction.** Full pass chunks messages at ~10K characters with 2-message overlap; detail pass focuses on concrete values (names, prices, versions) that broad extraction misses.
 
-The embedding text prepends the 3-5 search queries generated during classification to the memory content itself. This bridges the gap between how memories are written (declaratively: "user prefers dark mode") and how they're searched (interrogatively: "what theme does the user want?").
+3. **Verification.** Eight checks covering entity identity, object identity, location context, temporal accuracy, organizational context, completeness, relational context, and inference validity.
 
-### Temporal Computation Handling
+4. **Classification.** Memories tagged as Facts (atomic, stable), Events (temporal), Instructions (procedures), or Tasks (ephemeral). Facts and Instructions keyed for supersession.
 
-Models are unreliable at date math and temporal computation. Agent Memory handles this deterministically via regex and arithmetic during the synthesis stage, not by asking the LLM to compute dates.
+5. **Storage and async vectorization.** INSERT OR IGNORE prevents duplicates; vectors prepended with 3-5 search queries bridge declarative writing and interrogative search.
 
-### Background Processing
+### The Retrieval Pipeline
 
-Vectorization runs asynchronously after the main response returns. Cloudflare sees opportunities to improve memory storage by asynchronously replaying and strengthening connections (similar to how the human brain consolidates memories during sleep) and is currently testing various strategies.
+1. **Query analysis + embedding.** Produces ranked topic keys, full-text search terms with synonyms, and HyDE (hypothetical document embedding).
+
+2. **Five parallel channels.** Full-text (Porter stemming), exact fact-key, raw message, direct vector, HyDE vector search.
+
+3. **RRF fusion.** Fact-key matches weighted highest; vectors weighted by signal strength; raw message matches included as safety net with low weight.
+
+4. **Synthesis.** Top candidates passed to LLM to generate natural-language answer. Temporal computations handled deterministically via regex/arithmetic, not LLM.
+
+### Agent Integration Pattern
+
+```typescript
+export default {
+  async fetch(request: Request, env: Env): Promise<Response> {
+    const profile = await env.MEMORY.getProfile("my-project");
+    
+    // Bulk ingestion at compaction
+    await profile.ingest(conversationHistory, { sessionId: "session-001" });
+    
+    // Direct tool use by model
+    const memory = await profile.remember({ 
+      content: "API rate limit increased to 10,000 req/s",
+      sessionId: "session-001" 
+    });
+    
+    // Recall for retrieval
+    const results = await profile.recall("What package manager does the user prefer?");
+    console.log(results.result); // "The user prefers pnpm over npm."
+    
+    return Response.json({ ok: true });
+  }
+};
+```
+
+### Use Cases at Cloudflare
+
+1. **Coding agent memory.** OpenCode plugin with Agent Memory shares knowledge across team members, preventing repeated questions and mistake repetition.
+
+2. **Agentic code review.** Reviewer remembers past feedback patterns, staying quiet on previously flagged but intentionally kept patterns—reviews get less noisy over time.
+
+3. **Chat bots.** Internal chat bot lingers, ingests messages, and answers based on previous conversations.
+
+### Design Principles
+
+- **Retrieval-based over raw filesystem access.** Tight ingestion and retrieval pipelines are superior to giving agents raw DB access, which burns tokens on storage strategy.
+
+- **Managed service with exportable data.** Your memories are yours—every memory is exportable. Trust is earned by making leaving easy.
+
+- **Shared memory across agents, people, and tools.** A memory profile doesn't belong to a single agent; teams can share profiles so knowledge accumulates as durable team asset.
 
 ## Open Questions
 
-- How does Agent Memory's supersession model handle conflicting facts from different sources? Is there a conflict resolution mechanism?
-- What happens to memories when a session ID is reused vs. a new session ID created for the same logical user?
-- Can Agent Memory be integrated with non-Cloudflare agent frameworks? The REST API suggests yes, but how mature is that integration?
-- Does the export capability support full migration to another memory system, or just individual memory access?
+- How does the supersession chain behave under concurrent modifications to the same topic key? Is there conflict resolution or last-write-wins?
+- What is the actual latency P99 for recall with large memory profiles (10K+ memories)? Does vector search scale linearly?
+- Are there plans to expose programmatic querying beyond the constrained tool interface? The document mentions it's "useful for edge cases."
 
 ## Relationships
 
-- RELATES TO: [[model-agents|Model — Agents]] (Agent Memory is a memory layer for AI agents)
-- RELATES TO: [[model-retrieval-augmented-generation|Model — Retrieval Augmented Generation]] (Agent Memory uses retrieval-based architecture, though optimized for agent-specific patterns)
-- RELATES TO: [[model-openclaw|Model — OpenClaw]] (Agent Memory demonstrates production-scale agent memory patterns relevant to OpenClaw ecosystem)
-- RELATES TO: [[model-harness-engineering|Model — Harness Engineering]] (Agent Memory provides infrastructure for harness-level context management)
-- RELATES TO: [[model-ai-sdk|Model — AI SDK]] (Vercel's AI SDK includes tools like `bash-tool` for AI-interactive docs; Agent Memory serves a similar role for persistent state)
-- FEEDS INTO: [[pattern-agent-context-lifecycle|Pattern — Agent Context Lifecycle]] (Agent Memory formalizes the compaction stage of agent context lifecycle)
-- FEEDS INTO: [[pattern-persistent-memory|Pattern — Persistent Memory]] (Agent Memory operationalizes persistent memory for agents)
-
-## Key Takeaways
-
-1. **Persistent memory ≠ growing context window**: Agent Memory preserves knowledge across compaction without bloating context, avoiding context rot
-2. **Managed service with vendor-neutrality**: Cloudflare provides the service but makes memories exportable, enabling trust through easy migration
-3. **Two-pipeline architecture**: Separation of ingestion (extraction → verification → classification → supersession) and retrieval (multi-channel RRF fusion → synthesis) enables optimization
-4. **Constrained API surface**: The model interacts with memory via `ingest`/`remember`/`recall`/`forget` tools, not raw database queries, preventing token waste on storage strategy
-5. **Shared memory across agents**: Memory profiles can be shared across people, agents, and tools, turning ephemeral knowledge into durable team assets
-
-## Implementation Guidance
-
-To integrate Agent Memory (or similar persistent memory) into an agent system:
-
-1. **Define memory profile structure**: Create isolated memory stores per project/team/agent, not one global memory
-2. **At compaction time**: Ship conversation history to memory service for `ingest` before discarding context
-3. **At tool call time**: Provide `remember` and `recall` tools to the model so it can explicitly store and query memories
-4. **At response time**: Include `recall` results as context without exceeding token limits (only top-k relevant memories)
-5. **Periodic review**: Export and audit memories to ensure quality and catch drift or incorrect supersession chains
-
-For OpenClaw or similar self-hosted systems, similar patterns apply:
-- Extract memories at compaction (not loss)
-- Store in a dedicated memory store (database/file/DO)
-- Provide constrained tools for `remember`/`recall`/`forget`
-- Use retrieval (not raw context) to surface memories at query time
-
-## References
-
-- Original article: https://blog.cloudflare.com/introducing-agent-memory/
-- Cloudflare Agents documentation: https://developers.cloudflare.com/agents/
-- Cloudflare Agents SDK memory: https://developers.cloudflare.com/agents/concepts/memory/
+- RELATES TO: [[agent-harness|Concept — Agent Harness]]
+- RELATES TO: [[context-rot|Concept — Context Rot]]
+- RELATES TO: [[retrieval-augmented-memory|Concept — Retrieval-Augmented Memory]]
+- RELATES TO: [[managed-agents|Concept — Managed Agents]]
+- FEEDS INTO: [[agent-memory-pattern|Pattern — Agent Memory]]
 
 ## Backlinks
 
-[[Model — Agents]]
-[[Model — Retrieval Augmented Generation]]
-[[Model — OpenClaw]]
-[[Model — Harness Engineering]]
-[[Model — AI SDK]]
-[[Pattern — Agent Context Lifecycle]]
-[[Pattern — Persistent Memory]]
+[[Concept — Agent Harness]]
+[[Concept — Context Rot]]
+[[Concept — Retrieval-Augmented Memory]]
+[[Concept — Managed Agents]]
+[[Pattern — Agent Memory]]

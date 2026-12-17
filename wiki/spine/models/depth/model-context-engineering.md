@@ -434,7 +434,7 @@ Full analysis: [[execution-mode-is-consumer-property-not-project-property|Execut
 [[gateway-output-contract|Gateway Output Contract — What Good Tool Output Looks Like]]
 [[harness-engineering-is-the-dominant-performance-lever|Harness Engineering Is the Dominant Performance Lever]]
 [[model-per-project-assistant-profile|Model — Per-Project Assistant Profile]]
-[[profile-as-coordination-bundle|Profile as Coordination Bundle]]
+[[src-profile-as-coordination-bundle|Profile as Coordination Bundle]]
 [[progressive-structural-enrichment-in-agent-config|Progressive Structural Enrichment in Agent Config]]
 [[src-claude-code-prompt-patch-rebalancing|Source — Claude Code Prompt Patch: Rebalancing System Prompt Instructions]]
 [[src-openarms-vision|Source — OpenArms Vision: AI That Actually Does Things]]

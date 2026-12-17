@@ -153,5 +153,5 @@ If extended (add a new model as default candidate):
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[Decision — LocalAI over Ollama/vLLM]]
 [[Decision — 4-Tier Router with Profiles]]
-[[single-active-backend-with-lru-eviction|Single-Active Backend with LRU Eviction]]
+[[src-single-active-backend-with-lru-eviction|Single-Active Backend with LRU Eviction]]
 [[Decision — Asymmetric KV Cache Quantization]]

@@ -151,5 +151,5 @@ This decision is **AICP-specific but transferable in shape**. Any project facing
 ## Backlinks
 
 [[model-local-ai|Model — Local AI ($0 Target)]]
-[[profile-as-coordination-bundle|Profile as Coordination Bundle]]
+[[src-profile-as-coordination-bundle|Profile as Coordination Bundle]]
 [[Decision — Skills as Primary Extension Pattern]]

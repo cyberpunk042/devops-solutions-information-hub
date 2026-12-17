@@ -371,3 +371,8 @@ Developed using [AICP](https://github.com/cyberpunk042/devops-expert-local-ai) �
 > | **Type** | README documentation |
 > | **Ingested** | 2026-04-18 |
 > | **Source** | https://github.com/openfleet/openfleet |
+
+## Backlinks
+
+[[src-openfleet-claude|Synthesis — OpenFleet CLAUDE.md — Claude Code Delta for Agent Orchestration]]
+[[src-openfleet-immune-system|Synthesis — OpenFleet Immune System — Three Lines of Defense, Doctor Cycle, and 5 Named Diseases]]

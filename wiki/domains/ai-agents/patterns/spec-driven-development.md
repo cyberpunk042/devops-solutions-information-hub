@@ -242,4 +242,5 @@ The heuristic: "use the lightest level that still makes the change verifiable." 
 [[src-shanraisshan-claude-code-best-practice|Synthesis — Claude Code Best Practice (shanraisshan)]]
 [[src-pydantic-ai-typed-agent-framework|Synthesis — Pydantic AI: Typed Agent Framework]]
 [[src-building-effective-ai-agents-anthropic|Synthesis: Building Effective AI Agents (Anthropic)]]
+[[src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a|Synthesis: How Senior Engineers Actually Build With AI in 2026]]
 [[task-type-artifact-matrix|Task Type Artifact Matrix]]

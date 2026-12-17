@@ -434,6 +434,7 @@ The 7-level framework also validates the architectural choice to use a wiki + wi
 [[model-markdown-as-iac|Model — Markdown as IaC — Design.md and Agent Configuration]]
 [[root-documentation-map|Root Documentation Map — Repository-Level Files]]
 [[2026-04-24-session-handoff-brain-refactor-rules-and-hooks|Session Handoff 2026-04-24 — Brain Refactor: Rules Layer, Hook Layer, Model Update]]
+[[src-the-7-levels-of-claude-code-amp-rag|Source Synthesis — The 7 Levels of Claude Code & RAG]]
 [[src-openarms-vision|Source — OpenArms Vision: AI That Actually Does Things]]
 [[src-vercel-opensrc-toolkit|Source — vercel-labs/opensrc: Source Code Access Toolkit for AI Agents]]
 [[stage-aware-skill-injection|Stage-Aware Skill Injection]]

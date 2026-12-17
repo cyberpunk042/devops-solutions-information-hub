@@ -96,7 +96,7 @@ BrowseComp-Plus preserves BrowseComp's query structure while replacing the live 
 
 ## Backlinks
 
-[[src-241215204-longbench-v2-towards-deeper-understanding-and-reasoning-on-realistic-l|LongBench v2 — Bai Tu Zhang et al.]]
+[[LongBench v2 — Bai Tu Zhang et al.]]
 [[OOLONG — Evaluating Long-Context Reasoning and Aggregation Capabilities]]
 [[7 Levels of RAG with Claude Code]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]

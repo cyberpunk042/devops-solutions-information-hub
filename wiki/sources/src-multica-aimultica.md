@@ -308,3 +308,4 @@ Each profile gets its own config directory (`~/.multica/profiles/<name>/`), daem
 [[src-anthropic-building-effective-ai-agents|Synthesis — Anthropic — Building Effective AI Agents — 5 Canonical Workflow Patterns]]
 [[src-pydantic-ai-typed-agent-framework|Synthesis — Pydantic AI: Typed Agent Framework]]
 [[src-rlm-recursive-language-models-mit-oasys|Synthesis — RLM (Recursive Language Models): Task-Agnostic Inference for Near-Infinite Contexts via REPL + Recursion (MIT OASYS, Dec 2025)]]
+[[src-multica-project-management-for-human-agent-teams|Synthesis: Multica — Project Management for Human + Agent Teams (Open-Source Managed Agents Platform)]]

@@ -74,3 +74,7 @@ The `mksglu/context-mode` repository (https://github.com/mksglu/context-mode) is
 ---
 
 <!-- project: path:/home/jfortin/devops-solutions-information-hub -->
+
+## Backlinks
+
+[[src-2026-04-08-user-directive-ingestion-queue|User Directive — 2026-04-08 — Ingestion Queue & Strategy]]

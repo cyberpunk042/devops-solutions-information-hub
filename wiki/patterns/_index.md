@@ -27,6 +27,8 @@ See also: [[cross-domain-patterns|Cross-Domain Patterns]] for the meta-analysis 
 
 ## Pages
 
+- [Single-Active Backend with LRU Eviction](00_inbox/single-active-backend-with-lru-eviction.md) — When multi-model AI inference is constrained by a fixed resource (VRAM, RAM, file handles, license seats) that any on...
+- [Three Permission Modes (Think / Edit / Act) — Operator-Selected AI Authority Tiers](00_inbox/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers.md) — A robust AI orchestration platform exposes **three tiers of authority** that the operator selects per session: **Thin...
 - [13-Gate Pipeline Composability with Second-Brain 5-Tier Maturity + MCP Tool Layer](01_drafts/13-gate-pipeline-composability-with-second-brain-5-tier-maturity-and-mcp-tool-layer.md) — The 13-gate pipeline (per piece #1) is a single-project enforcement substrate; the second-brain (this wiki) is a mult...
 - [Active-Task Anchor and Drift-Detection Gate — Structural Enforcement of the Mature Sidetrack-Detection Lesson](01_drafts/active-task-anchor-and-drift-detection-gate-design.md) — The mature `sidetrack-detection-and-recovery` lesson at 03_validated prescribes a 4-part structural fix: (1) active-t...
 - [Agent Execution Cost Optimization Stack](01_drafts/agent-execution-cost-optimization-stack.md) — Agent execution cost is reducible through a five-layer optimization stack (3 original + 2 added with Opus 4
@@ -135,4 +137,4 @@ See also: [[cross-domain-patterns|Cross-Domain Patterns]] for the meta-analysis 
 
 ## Tags
 
-`day-arc-2026-05-08`, `multi-day-pain-point-resolution`, `pattern`, `implementation-spec`, `hook-implementation`, `stress-test-scenario-spec`, `test-plan`, `p1-specialization`, `mission-2026-05-06`, `pre-action-gate`, `structural-enforcement-design`, `enforcement`, `aicp`, `openfleet`, `13-gate-pipeline`, `contributed`, `openarms`, `hook-design-spec`, `python-implementation`, `agent-authored`
+`day-arc-2026-05-08`, `multi-day-pain-point-resolution`, `pattern`, `implementation-spec`, `hook-implementation`, `stress-test-scenario-spec`, `test-plan`, `p1-specialization`, `mission-2026-05-06`, `pre-action-gate`, `aicp`, `structural-enforcement-design`, `transferable`, `enforcement`, `openfleet`, `13-gate-pipeline`, `contributed`, `openarms`, `hook-design-spec`, `python-implementation`

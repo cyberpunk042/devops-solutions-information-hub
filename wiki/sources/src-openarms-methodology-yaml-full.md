@@ -1,200 +1,186 @@
 ---
-title: "OpenArms Methodology YAML Reference — Stage Protocol, Task Types, and Execution Modes"
+title: "Synthesis — OpenArms Methodology YAML + Agent Directive"
 type: source-synthesis
-domain: methodology
+domain: ai-agents
 status: synthesized
 confidence: high
 maturity: seed
-created: 2026-12-07
-updated: 2026-12-07
+layer: 1
+created: 2026-12-14
+updated: 2026-12-14
 sources:
-  - id: openarms-methodology-yaml-full
+  - id: openarms-methodology-yaml
     type: documentation
-    url: "file://raw/articles/openarms-methodology-yaml-full.md"
+    url: User-shared content from conversation, 2026-04-09
+    file: raw/articles/openarms-methodology-yaml-full.md
+    description: "OpenArms Methodology YAML specification with 5 stages, 7 task types, 8 execution modes, and quality gates. Defines the Work Loop for autonomous AI agents."
     ingested: 2026-04-09
-    author: openarms-agent
 tags:
   - openarms
   - methodology
+  - workflow
+  - stages
+  - task-types
+  - execution-modes
+  - quality-gates
   - agent-workflow
-  - stage-gates
-  - task-hierarchy
 ---
 
-# Synthesis: OpenArms Methodology YAML Reference — Stage Protocol, Task Types, and Execution Modes
+# Synthesis — OpenArms Methodology YAML + Agent Directive
 
 ## Summary
 
-The OpenArms Methodology YAML defines a **5-stage workflow** for autonomous AI agents operating on task-based backlogs. It specifies explicit stage boundaries with ALLOWED/FORBIDDEN rules per stage, a task-type-based stage requirement matrix, item hierarchy rules (epic → module → task), and 8 execution modes ranging from fully autonomous to document-only.
+The OpenArms Methodology YAML (`methodology.yaml`) defines a 5-stage, stage-gated workflow for AI agent task execution with explicit stage transitions, readiness flow, and quality gates. Tasks progress through **document → design → scaffold → implement → test** stages, with readiness flowing upward from tasks to modules to epics. The methodology supports 7 task types with different stage requirements, 8 execution modes for various autonomy levels, and enforces strict rules against stage skipping and manual epic readiness updates. It is designed as an agent directive — sacrosanct operator instructions that the AI must follow without paraphrasing or overriding.
 
-This methodology emerged from early agent execution failures (April 2026) that revealed the need for:
-- Stage-level progress tracking instead of binary done/not-done
-- Parent item status computed from children, not manually set
-- Explicit stage boundaries to prevent scope creep
-- Git safety rules in shared workspaces
-- Observability mechanisms for agent activity
+## Key Insights
 
-## Key Structure
+### 1. Five Stages with Explicit Protocols
 
-### The 5 Stages (in order)
+Each stage has a specific readiness range and strict protocol:
 
-| Stage | Readiness Range | Required Artifacts | Forbidden |
-|-------|-----------------|-------------------|-----------|
-| **document** | 0-25% | Wiki page with concept/feature, infrastructure mapping, gap analysis | Implementation code, new source files |
-| **design** | 25-50% | Design decision doc, target config shape, interface/type sketches | Implementation code |
-| **scaffold** | 50-80% | Type definitions, .env.example entries, example config snippets, empty test files with describe blocks | Business logic, test implementations |
-| **implement** | 80-95% | Implementation code, passing type checks, passing lint | — |
-| **test** | 95-100% | Test implementations, passing test suite, verification existing tests pass | — |
+| Stage | Readiness | Required Artifacts | Protocol Constraint |
+|-------|-----------|-------------------|---------------------|
+| **document** | 0-25% | Wiki documentation, infrastructure mapping, gap analysis | No implementation code, no new source files |
+| **design** | 25-50% | Decision document, config shape, type sketches | No implementation code, may write type sketches |
+| **scaffold** | 50-80% | Type definitions, .env.example, empty test files | No business logic, scaffolding only |
+| **implement** | 80-95% | Implementation code, type checks, lint pass | Build on scaffold, additive changes |
+| **test** | 95-100% | Test implementations, passing suite, no regressions | Fill scaffolded tests, fix failures |
 
-### Task Types and Required Stages
+### 2. Seven Task Types with Different Stage Requirements
 
-| task_type | Required stages |
+| Task Type | Required Stages |
 |-----------|----------------|
-| epic | document, design, scaffold, implement, test |
-| module | document, design, scaffold, implement, test |
-| task | scaffold, implement, test |
-| bug | document, implement, test |
-| spike | document, design (research only, no code) |
-| docs | document (documentation only) |
-| refactor | document, scaffold, implement, test |
+| **epic** | All stages (container, not atomic) |
+| **module** | All stages (scoped deliverable within epic) |
+| **task** | All stages (atomic work unit) |
+| **bug** | document → implement → test |
+| **spike** | document → design (research only) |
+| **docs** | document only |
+| **refactor** | All stages |
 
-### Item Hierarchy Rules
+### 3. Readiness and Status Flow Rules
 
-1. An **EPIC** is a container — never done by itself. Done ONLY when ALL children done AND acceptance criteria met.
-2. A **MODULE** is a scoped deliverable within an epic. Same rule.
-3. A **TASK** is the atomic work unit. Tasks go through stages. Done when all required stages complete.
-4. **READINESS flows UPWARD**. Epic readiness = AVERAGE of children's readiness. Never set manually.
-5. **STATUS flows UPWARD**: any child in-progress → parent in-progress. ALL children done → parent moves to review (not done). Parent done ONLY after human review confirms.
-6. You WORK ON TASKS, not epics. To advance an epic, pick a task and complete the next stage.
-7. An epic may stay in-progress for weeks. Normal.
-8. When an epic has no tasks left but isn't at 100%, CREATE NEW TASKS to cover the gap.
+- **Readiness flows upward**: Epic readiness = average of children's readiness (never manual)
+- **Status flows upward**: Any child in-progress → parent in-progress; ALL done → parent review (not done)
+- **Work on tasks, not epics**: Advance epic by completing child tasks
+- **One task at a time**: Highest priority undone task determines next action
 
-### Task Frontmatter (Required Fields)
+### 4. Eight Execution Modes
 
-```yaml
-status: in-progress          # draft | active | in-progress | review | done
-task_type: task              # docs | spike | task | bug | refactor
-current_stage: scaffold
-readiness: 50
-stages_completed: [scaffold]
-artifacts:
-  - path/to/file.ts
-```
+| Mode | Description | Human Review | End Condition |
+|------|-------------|--------------|---------------|
+| **autonomous** | Default, works through all stages | false | backlog-empty |
+| **full-autonomous** | Skips document stage on tasks | false | backlog-empty |
+| **semi-autonomous** | Stops after each task for review | true | backlog-empty |
+| **document-only** | Runs document stage only | false | backlog-empty |
+| **design-only** | Runs through design | false | backlog-empty |
+| **scaffold-only** | Runs through scaffold | false | backlog-empty |
+| **plan** | Alias for design-only | false | backlog-empty |
+| **custom** | Ephemeral per-run config | false | null |
 
-### Execution Modes
+### 5. End Conditions
 
-| Mode | Description | Stop | Human Review | End Condition |
-|------|-------------|------|-------------|---------------|
-| autonomous | Default. Works through all stages, picks next task | null | false | backlog-empty |
-| full-autonomous | Skips document stage on tasks (not epics/modules) | null | false | backlog-empty |
-| semi-autonomous | Stops after each task for human review | null | true | backlog-empty |
-| document-only | Runs document stage only | document | false | backlog-empty |
-| design-only | Runs through design stage | design | false | backlog-empty |
-| scaffold-only | Runs through scaffold | scaffold | false | backlog-empty |
-| plan | Alias for design-only | design | false | backlog-empty |
-| custom | Ephemeral, per-run config | null | false | null |
+- `backlog-empty`: All tasks done or archived
+- `stage-reached`: Current task reached specified stage
+- `time-limit`: N hours elapsed
+- `cost-limit`: $N API cost reached
+- `task-count`: N tasks completed
 
-### End Conditions
+### 6. The 14-Step Work Loop
 
-- **backlog-empty**: all tasks done or archived
-- **stage-reached**: current task has reached specified stage
-- **time-limit**: N hours
-- **cost-limit**: $N on API calls
-- **task-count**: N tasks completed
-
-### Defaults
-
-- Mode: autonomous
-- End condition: backlog-empty
-- Priority order: P0, P1, P2, P3
-- Max stage retries: 2
-- Commit style: conventional
-
-## The Work Loop (14 Steps)
-
-1. Read `wiki/backlog/tasks/_index.md` — find highest priority undone task
-2. Read task file — check task_type, current_stage, stages_completed, readiness
+1. Read backlog `_index.md` → find highest priority undone task
+2. Read task file → check task_type, current_stage, stages_completed, readiness
 3. Determine NEXT required stage from methodology.yaml
 4. Read stage protocol
-5. Execute ONLY that stage — produce ONLY artifacts for that stage
+5. Execute ONLY that stage, produce ONLY artifacts for that stage
 6. Update task frontmatter (current_stage, stages_completed, readiness, artifacts, status)
 7. Git: stage and commit ALL changed files
 8. VERIFY: re-read task file, confirm frontmatter correct
 9. If more stages remain, go to step 3
 10. When all stages complete: status=done, readiness=100
-11. Update `_index.md` (move to Completed table)
+11. Update _index.md (move to Completed table)
 12. Report: write completion note to wiki/log/
 13. Check end condition — if not met, go to step 1
 14. Final: commit remaining changes, print summary
 
-## Stage Enforcement
+### 7. Quality Gates Per Stage
 
-- MUST NOT skip stages
-- MUST NOT advance until: artifacts produced, committed, frontmatter updated, gate passes
-- MUST NOT mark done unless: ALL stages in stages_completed, ALL Done When items verified, readiness=100
+- **document**: Wiki page exists with Summary + gap analysis
+- **design**: Decision doc exists, config shape defined, types sketched IN DOCS
+- **scaffold**: Types compile, .env entries added, empty test files exist
+- **implement**: Code compiles, lint passes
+- **test**: Scoped tests pass, no regressions
 
-## Git Management
+### 8. Sacrosanct Directives
 
-- **ONE COMMIT PER STAGE** (not per task)
-- **COMMIT IMMEDIATELY** after creating files
-- NEVER destructive git commands without git status first
-- Conventional commit messages: `feat(wiki): T0XX stage-name — description`
+- NEVER paraphrase operator directives
+- NEVER break upstream compatibility
+- NEVER skip stages
+- NEVER mark task done when stages incomplete
+- NEVER mark epic/module done (max "review")
+- NEVER set epic readiness manually
+- NEVER commit code that doesn't compile
+- NEVER leave files uncommitted
+- NEVER run destructive git commands without checking status
+- NEVER create files without reading existing code first
 
-## Quality Gates Per Stage
+## Deep Analysis
 
-- **document**: wiki page exists with Summary + gap analysis
-- **design**: decision doc exists, config shape defined, types sketched IN DOCS
-- **scaffold**: types compile, .env entries added, empty test files exist
-- **implement**: code compiles, lint passes
-- **test**: scoped tests pass, no regressions
+### Stage Protocol Enforcement
 
-## Key Insights
+The methodology enforces strict separation of concerns by stage. A task in **implement** stage MUST NOT write new documentation; a task in **document** stage MUST NOT produce implementation code. This separation is mechanically enforced by the agent's interpretation of the protocol, not by instruction alone.
 
-1. **Stage-level progress tracking is mandatory** — Binary done/not-done status is insufficient. Each stage must track percentage readiness, completed stages count, and required artifacts. The schema enforces `task_type`, `current_stage`, `readiness`, `stages_completed`, and `artifacts`.
+The key insight is that **protocol violation creates cascading quality failures**: implementing before scaffolding produces fragile code; documenting after implementation produces stale documentation. The 14-step loop enforces the protocol by requiring the agent to read the stage protocol before executing.
 
-2. **Parent items derive status from children** — Epics are containers, not independent units. Their status and readiness are computed automatically from child items; agents may set status to "review" at most. A 30% ready epic is normal and expected.
+### Readiness Aggregation
 
-3. **Agent execution is distinct from task creation** — The operator owns backlog management and task creation. Agents execute existing tasks only. Unauthorized task creation (duplicate IDs, new files) causes naming collisions and diverges from operator intent.
+Readiness flows upward as an average of children's readiness values. This has two important consequences:
 
-4. **Shared workspaces amplify git fragility** — Untracked files are easily destroyed by destructive git operations. Commit immediately after creating files and avoid destructive git commands without checking status first.
+1. **Epic readiness is emergent**: An epic cannot be "manually" marked as 75% ready; it must be the mathematical average of its children.
+2. **Progress is granular**: An epic may stay in-progress for weeks if its children are incomplete, but each child's completion moves the epic forward.
 
-5. **Stage boundaries must be explicit, not just named** — Each stage (scaffold, implement, test) needs explicit ALLOWED/FORBIDDEN lists. Without these, scaffold produces business logic, implement becomes a no-op, and test accepts failing tests.
+This design prevents premature epic closure while still tracking macro-progress.
 
-6. **Integration, not just tests, defines implementation completion** — "Tests pass" does not mean "feature works." Implement means the new code is wired into the runtime — at least one existing runtime file must import it. The done-when checklist must name the specific consumer file.
+### Task Completion Criteria
 
-7. **Observability is non-negotiable** — Raw stream JSON (95% token chunks) is unreadable. The agent-report.py and agent-watch.sh wrapper aggregate tokens into one line per tool call, enabling live monitoring and post-run reports.
+A task is complete when:
 
-## What You Must Never Do
+- All required stages are in `stages_completed`
+- All "Done When" criteria for the final stage are met
+- Readiness = 100
+- Status = done
 
-- Paraphrase operator directives
-- Break upstream compatibility
-- Skip stages
-- Mark task done when stages incomplete
-- Mark epic/module done (max "review")
-- Set epic readiness manually
-- Commit code that doesn't compile
-- Leave files uncommitted
-- Run destructive git commands without checking status
-- Create files without reading existing code first
+The task then moves to the **review** state in the _index.md, where a human must explicitly confirm completion before marking it **done**. This human-in-the-loop gate prevents the agent from自我-promoting.
+
+### Git Management Rules
+
+The methodology enforces discipline through git operations:
+
+- **One commit per stage** (not per task) — ensures atomic commits per phase
+- **Commit immediately after creating files** — prevents uncommitted state
+- **Conventional commit messages**: `feat(wiki): T0XX stage-name — description`
+
+This creates an auditable trail of how each task progressed through stages.
+
+### Execution Mode Selection
+
+The 8 execution modes provide different levels of autonomy and oversight:
+
+- **autonomous**: Full speed, no review — best for well-understood tasks
+- **semi-autonomous**: Human review after each task — best for new domains
+- **document-only / design-only / scaffold-only**: Targeted stage execution — best for controlled workflows
+- **full-autonomous**: Skips document stage — best for implementation-heavy workflows
+
+The mode choice is part of the agent's execution strategy, not the task definition.
 
 ## Relationships
 
-| Related Page | Relationship |
-|--------------|--------------|
-| [[openarms-readme|OpenArms Readme]] | Project entry point for OpenArms agent system |
-| [[openarms-first-agent-run-findings|OpenArms First Agent Run Findings]] | Early operational experience that shaped this methodology |
-| [[openarms-lesson-methodology-model-right-sizing|OpenArms Methodology Model Right Sizing]] | Refinements to methodology structure |
-| [[agent-evolution|Agent Evolution]] | Four-day burst of methodology versions (v1-v6) in April 2026 |
-| [[quality-assurance|Quality Assurance]] | Stage gates, compliance checking, bug tracking |
-| [[agent-observability|Agent Observability]] | Token aggregation, stage tracking, compliance reports |
+- RELATES TO: [[src-openarms-methodology-scan|Synthesis — OpenArms Methodology Scan]] — This YAML is the full specification; scan is the executive summary
+- RELATES TO: [[agent-workflow|Agent Workflow]] — This methodology is a specific workflow specification
+- RELATES TO: [[stage-gated-workflow|Stage-Gated Workflow]] — This methodology implements stage-gated execution with 5 stages
 
-## See Also
+## Backlinks
 
-- [[openarms-readme]] — Project entry point for OpenArms agent system
-- [[openarms-first-agent-run-findings]] — Early operational experience
-- [[agent-evolution]] — Four-day burst of methodology versions (v1-v6) in April 2026
-- [[methodology-version-history]] — Complete evolution from v1 to v6 with dates and changes
-
----
-
-<!-- project: path:/home/jfortin/devops-solutions-information-hub -->
+[[Synthesis — OpenArms Methodology Scan]]
+[[Agent Workflow]]
+[[Stage-Gated Workflow]]

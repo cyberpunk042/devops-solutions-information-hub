@@ -170,4 +170,4 @@ If migrated to TurboQuant turbo3 (when available):
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[Decision — Qwen3-8B as Main Reasoning Model]]
 [[Decision — LocalAI over Ollama/vLLM]]
-[[single-active-backend-with-lru-eviction|Single-Active Backend with LRU Eviction]]
+[[src-single-active-backend-with-lru-eviction|Single-Active Backend with LRU Eviction]]

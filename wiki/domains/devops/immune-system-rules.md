@@ -160,6 +160,7 @@ This is a model for how operational knowledge should flow in any multi-project e
 [[identity-profile|OpenFleet — Identity Profile]]
 [[shallow-ingestion-is-systemic-not-isolated|Shallow Ingestion Is Systemic, Not Isolated]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
+[[src-openfleet-immune-system|Synthesis — OpenFleet Immune System — Three Lines of Defense, Doctor Cycle, and 5 Named Diseases]]
 [[task-lifecycle-stage-gating|Task Lifecycle Stage-Gating]]
 [[task-type-artifact-matrix|Task Type Artifact Matrix]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
