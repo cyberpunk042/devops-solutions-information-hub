@@ -118,8 +118,6 @@ The one risk: if local model quality issues produce a batch of subtly incorrect 
 [[E001-local-inference-engine|Local Inference Engine (Subsystem 3)]]
 [[model-knowledge-evolution|Model — Knowledge Evolution]]
 [[model-local-ai|Model — Local AI ($0 Target)]]
-[[src-27-questions-llm-selection|Source — 27 Questions to Ask Before Choosing an LLM]]
-[[src-kimi-k2-6-claude-code-ollama-cloud-joe-njenga-medium|Source — I Tried Kimi k2.6 on Claude Code (And Forgot Opus 4.6 Exists)]]
 [[src-airllm-layer-wise-inference-nvme-ssd-offload|Synthesis — AirLLM: Layer-Wise Inference with NVMe SSD Offload]]
 [[src-gpt-oss-openai-open-weight-moe|Synthesis — gpt-oss: OpenAI's Apache-2.0 Open-Weight MoE Models (20b + 120b)]]
 [[T001-test-openai-backend|Test OpenAI backend with LocalAI]]

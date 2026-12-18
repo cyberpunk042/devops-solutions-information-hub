@@ -1,133 +1,451 @@
 ---
-title: "Synthesis — Suricata.yaml Configuration Reference — Suricata 9.0.0-dev"
+title: "Suricata.yaml Configuration Reference"
+aliases:
+  - "Synthesis — 12.1. Suricata.yaml — Suricata 9.0.0-dev documentation"
 type: source-synthesis
-domain: security
+domain: infrastructure
 status: synthesized
 confidence: high
 maturity: seed
-layer: 1
-created: 2026-12-04
-updated: 2026-12-04
+created: 2026-12-18
+updated: 2026-12-18
 sources:
-  - id: suricata-suricata-yaml-reference
+  - id: 121-suricatayaml-mdash-suricata-900-dev-documentation
     type: article
     url: https://docs.suricata.io/en/latest/configuration/suricata-yaml.html
-    file: raw/articles/121-suricatayaml-mdash-suricata-900-dev-documentation.md
-    description: "Complete Suricata.yaml configuration reference documenting every option for Suricata 9.0.0-dev, including detection engine, threading, outputs, and network capture configuration."
-    author: Suricata Project
-    published: 2026-05-04
+    title: "12.1. Suricata.yaml — Suricata 9.0.0-dev documentation"
     ingested: 2026-05-04
-tags: [suricata, intrusion-detection, nids, network-security, configuration, security, source-synthesis]
+tags:
+  - suricata
+  - ids
+  - ips
+  - network-security
+  - configuration
+  - yaml
+  - intrusion-detection
+relationships:
+  - verb: complements
+    targets:
+      - Quickstart Guide to Suricata IDS/IPS
+      - Suricata Installation
+      - Suricata Performance
 ---
-
-# Synthesis — Suricata.yaml Configuration Reference
 
 ## Summary
 
-This reference documents the complete **Suricata.yaml configuration structure** for Suricata 9.0.0-dev, the community-driven network intrusion detection and prevention system. Suricata uses YAML for all configuration, with the main `suricata.yaml` file serving as the primary entry point that can include separate configuration files. The configuration spans packet acquisition, detection engine tuning, threading and CPU affinity, multiple output formats (fast.log, EVE JSON, stats,pcap-log), and application-layer parser settings for protocols including HTTP, SMB, FTP, SSH, SMTP, DNS, and more.
+Comprehensive reference documentation for `suricata.yaml`, the primary configuration file for Suricata IDS/IPS. Covers all configuration sections from basic engine settings through detection engine, threading/CPU affinity, flow/stream handling, application layer parsers, logging outputs (fast.log, EVE JSON, stats), and advanced options. This synthesis captures the essential configuration options, their purposes, and best practices for production deployments.
+
+---
+
+## Configuration Sections Overview
+
+### 1. Basic Engine Settings (12.1.1–12.1.5)
+
+| Option | Purpose | Default/Example |
+|--------|---------|-----------------|
+| `max-pending-packets` | Number of packets processed simultaneously (tradeoff: performance vs. memory) | `1024` |
+| `runmode` | Engine mode: `autofp` (automatic flow partitioning), `workers` (manual), `custom` | `autofp` |
+| `default-packet-size` | Expected maximum packet size (affects memory allocation) | `1514` |
+| `run-as` | User/group for dropping privileges after startup | `suri:suri` |
+| `pid-file` | Path to PID file when running in daemon mode | `/var/run/suricata.pid` |
+
+### 2. Action Order (12.1.6)
+
+Signature action priority determines which action executes when multiple rules match:
+
+```yaml
+action-order:
+  - pass       # Stop scanning, log flow details
+  - drop       # IPS inline: block packet immediately
+  - reject     # IPS inline: send reset/ICMP, block, alert
+  - alert      # Log alert, allow packet
+```
+
+### 3. Packet Alert Queue (12.1.7)
+
+Controls alerts per packet when rules trigger:
+
+- `packet-alert-max`: Maximum alerts per packet (default: `15`)
+- Overflow behavior: Higher-priority rules replace lower-priority ones
+- Stats: `detect.alert_queue_overflow` (discarded) and `detect.alerts_suppressed` (noalert rules)
+
+### 4. Configuration Splitting (12.1.8)
+
+Use `!include` for modular configuration:
+
+```yaml
+outputs: !include outputs.yaml
+```
+
+Or include entire files:
+
+```yaml
+include: host_1.yaml
+```
+
+Later definitions override included ones.
+
+### 5. Event Outputs (12.1.9)
+
+#### 5.1 Logging Directory
+`default-log-dir: /var/log/suricata`
+
+#### 5.2 Stats Configuration
+```yaml
+stats:
+  enabled: yes
+  interval: 8  # seconds
+  decoder-events: yes
+  stream-events: no
+```
+
+#### 5.3 Output Types
+
+| Output | Type | Deprecated | Notes |
+|--------|------|------------|-------|
+| `fast` | Line-based alerts | No | Single-line alerts, fast.log |
+| `eve-log` | JSON structured output | No | Main structured output (EVE) |
+| `http-log` | HTTP requests | **Yes (8.0)** | Use eve-log http type instead |
+| `tls-log` | TLS events | **Yes (8.0)** | Use eve-log tls type instead |
+| `syslog` | Syslog forwarding | **Yes (8.0)** | Use eve-log with syslog filetype |
+| `pcap-log` | Packet capture | No | Save packets for analysis |
+| `alert-debug` | Verbose alerts | No | Detailed alert info, performance hit |
+
+#### 5.4 EVE JSON Output
+
+Key configuration options:
+
+```yaml
+eve-log:
+  enabled: yes
+  filetype: regular  # or syslog, unix_dgram, unix_stream, redis
+  filename: eve.json
+  threaded: false    # multi-threaded output
+  buffer-size: 0     # buffering bytes (0 = no buffer)
+  community-id: false
+  community-id-seed: 0
+  xff:
+    enabled: no
+    mode: extra-data
+    deployment: reverse
+    header: X-Forwarded-For
+  types:
+    - alert
+    - dns
+    - tls
+    - http
+    - files
+    - stats
+    - flow
+```
+
+EVE supports many event types: alert, anomaly, dns, tls, http, files, smtp, dnp3, websocket, ftp, rdp, nfs, smb, tftp, ike, dcerpc, krb5, bittorrent, ssh, arp, ntp, snmp, rfb, sip, quic, dhcp, mqtt, http2, pgsql, frame, metadata, stream.
+
+#### 5.5 File-store (File Extraction)
+
+```yaml
+file-store:
+  version: 2
+  enabled: no
+  dir: filestore
+  force-hash: [sha256]  # SHA256 required for version 2
+```
+
+### 6. Detection Engine (12.1.10)
+
+#### 6.1 Inspection Configuration
+```yaml
+detect:
+  profile: medium  # low/medium/high, or custom-values
+  custom-values:
+    toclient-groups: 3
+    toserver-groups: 25
+    sgh-mpm-context: auto  # auto/full/single
+  inspection-recursion-limit: 3000
+  stream-tx-log-limit: 4
+  guess-applayer-tx: no
+  grouping:
+    tcp-priority-ports: [53, 80, 139, 443, 445, 1433, 3306, 3389, 6666, 6667, 8080]
+    udp-priority-ports: [53, 135, 5060]
+```
+
+#### 6.2 Prefilter Engines
+```yaml
+detect.prefilter:
+  default: mpm  # or auto
+```
+
+MPM (Multi-Pattern-Matcher) is the primary prefilter. Use `fast_pattern` keyword in rules.
+
+#### 6.3 Thresholding
+```yaml
+detect.thresholds:
+  hash-size: 16384
+  memcap: 16mb
+```
+
+#### 6.4 Pattern Matcher
+```yaml
+mpm-algo: ac  # or hs (Hyperscan for x86_64), ac-ks
+```
+
+### 7. Threading & CPU Affinity (12.1.11)
+
+#### 7.1 Thread Modules
+- Packet acquisition
+- Decode & stream application layer
+- Detection
+- Outputs
+
+#### 7.2 Basic Threading
+```yaml
+threading:
+  set-cpu-affinity: yes
+  autopin: no  # NUMA-aware pinning
+  detect-thread-ratio: 1.5  # threads per CPU core
+  stack-size: 8MB
+```
+
+#### 7.3 CPU Affinity Sets
+
+```yaml
+cpu-affinity:
+  management-cpu-set:
+    cpu: [0]
+  receive-cpu-set:
+    cpu: [0]
+  worker-cpu-set:
+    cpu: ["all"]
+    mode: "exclusive"  # balanced or exclusive
+    prio:
+      low: [0]
+      medium: ["1-2"]
+      high: [3]
+      default: "medium"
+  verdict-cpu-set:
+    cpu: [0]
+    prio:
+      default: "high"
+```
+
+#### 7.4 Interface-Specific Affinity
+
+```yaml
+interface-specific-cpu-set:
+  - interface: "enp4s0f0"
+    cpu: [1, 3, 5, 7, 9]
+    mode: "exclusive"
+    prio:
+      high: ["all"]
+      default: "medium"
+```
+
+#### 7.5 NUMA-Aware Pinning
+
+Enable `autopin: yes` to automatically use CPUs from the same NUMA node as the network interface (requires `hwloc` dependency).
+
+### 8. IP Defrag (12.1.12)
+
+```yaml
+defrag:
+  memcap: 32mb
+  hash-size: 65536
+  trackers: 65535
+  max-frags: 65535
+  prealloc: yes
+  timeout: 60  # seconds
+```
+
+### 9. Flow & Stream Handling (12.1.13)
+
+#### 9.1 Flow Settings
+```yaml
+flow:
+  memcap: 33554432  # 32MB
+  hash-size: 65536
+  prealloc: 10000
+  emergency-recovery: 30  # percentage of prealloc flows
+```
+
+#### 9.2 Flow Timeouts
+
+```yaml
+flow-timeouts:
+  default:
+    new: 30
+    established: 300
+  tcp:
+    new: 60
+    established: 3600
+    closed: 120
+  udp:
+    new: 30
+    established: 300
+```
+
+#### 9.3 Stream Engine
+```yaml
+stream:
+  memcap: 64mb
+  checksum-validation: yes
+  prealloc-sessions: 32768
+  midstream: false
+  midstream-policy: drop-flow
+  async-oneside: false
+  inline: no  # IPS inline mode
+  drop-invalid: yes
+  bypass: no
+```
+
+### 10. Application Layer Parsers (12.1.15)
+
+```yaml
+app-layer:
+  protocols:
+    ftp: yes
+    http:  # libhtp config
+    smtp: yes
+    ssh: yes
+    tls: yes
+    dns: yes
+    mqtt: yes
+    dcerpc: yes
+    smb: yes
+    modbus: yes
+```
+
+### 11. Engine Logging (12.1.16)
+
+```yaml
+logging:
+  default-log-level: notice
+  default-output-filter:
+  outputs:
+    - file:  # specific file outputs
+```
+
+### 12. Packet Acquisition (12.1.17)
+
+Supported capture modes:
+- af-packet (Linux)
+- DPDK (Data Plane Development Kit)
+- Pf-ring
+- NFQ (Netfilter Queue)
+- IPFW
+
+### 13. Rules (12.1.18)
+
+```yaml
+rules:
+  - suricata.rules
+threshold-file: /etc/suricata/threshold.config
+classifications: /etc/suricata/classification.config
+rule-vars:  # custom rule variables
+host-os-policy:  # OS-specific handling
+```
+
+### 14. Advanced Options (12.1.21)
+
+- `stacktrace: no` - Enable stack trace logging
+
+### 15. Configuration Hardening (12.1.22)
+
+- `lua: no` - Disable Lua scripting for security
+
+---
+
+## Key Configuration Patterns
+
+### IDS vs IPS Mode
+
+**IDS (passive monitoring):**
+```yaml
+stream:
+  inline: no
+```
+
+**IPS (inline blocking):**
+```yaml
+stream:
+  inline: yes
+  drop-invalid: yes
+```
+
+### High-Performance Setup
+
+1. Set `max-pending-packets` appropriately for CPU count
+2. Use `detect-thread-ratio: 1.5` for oversubscription
+3. Enable `autopin: yes` on NUMA systems
+4. Use `mpm-algo: hs` (Hyperscan) on x86_64
+5. Configure `prealloc` values for flow/stream engines
+
+### Modular Configuration
+
+Split `suricata.yaml` into multiple files:
+
+```yaml
+include: /etc/suricata/hosts/primary.yaml
+outputs: !include /etc/suricata/outputs.yaml
+```
+
+---
+
+## Deprecation Notes
+
+The following output modules are deprecated and will be removed in Suricata 9.0:
+
+- `http-log` — use eve-log http type
+- `tls-log` — use eve-log tls type
+- `syslog` — use eve-log with `filetype: syslog`
+
+---
 
 ## Key Insights
 
-1. **Configuration Organization** — The Suricata.yaml file can be split across multiple YAML files using `include` and `!include` directives, enabling modular configuration management (e.g., separating outputs into `outputs.yaml` and per-host settings into `host_1.yaml`).
+1. **Configuration structure is hierarchical and modular**: The `suricata.yaml` file uses nested YAML sections (e.g., `detect`, `threading`, `app-layer.protocols`), with each section containing sub-options. The `!include` directive enables splitting configuration into multiple files, supporting team collaboration and environment-specific overrides.
 
-2. **Packet Processing Tradeoffs** — `max-pending-packets` controls concurrent packet processing (1 to 100,000+), directly trading memory usage for throughput. `default-packet-size` (typically 1514 bytes) affects performance when larger packets arrive.
+2. **IDS vs IPS mode requires stream engine tuning**: In passive IDS mode (`stream.inline: no`), Suricata inspects traffic chunks. In inline IPS mode (`stream.inline: yes`), it uses sliding window inspection and can drop packets. The `drop-invalid` and `bypass` options control behavior for invalid packets and flow exhaustion.
 
-3. **Action Priority Order** — Rule actions are processed in priority order: `pass`, `drop`, `reject`, `alert`. This ensures pass rules are evaluated first and drop/reject decisions take precedence over alerts.
+3. **Threading model balances parallelism and locality**: Suricata creates four thread modules (packet acquisition, decode/stream, detection, outputs). CPU affinity settings (`cpu-affinity` with `management-cpu-set`, `receive-cpu-set`, `worker-cpu-set`, `verdict-cpu-set`) allow dedicated cores per module. The `autopin` option (requires `hwloc`) automatically pins worker threads to NUMA-local CPUs for reduced memory latency on multi-socket systems.
 
-4. **EVE JSON Output (Extensible Event Format)** — The primary structured logging output supporting JSON format for integration with log aggregation tools like Logstash. Supports multiple event types including alerts, DNS, TLS, HTTP, files, stats, and anomaly records.
+4. **MPM prefilter is critical for high-throughput performance**: The Multi-Pattern-Matcher (MPM) stage filters rules before full inspection. Use `mpm-algo: hs` (Hyperscan) on x86_64 for best speed. Rules with the `fast_pattern` keyword guide MPM selection. The `inspection-recursion-limit` and `sgh-mpm-context` options balance memory usage against detection accuracy.
 
-5. **Detection Engine Tuning** — `detect.profile` controls memory vs performance balance (`low`, `medium`, `high`, or `custom-values`). `inspection-recursion-limit` prevents infinite loops in buggy rule patterns.
+5. **EVE JSON is the primary structured output**: While legacy outputs (fast.log, http-log, tls-log, syslog) exist, EVE (`eve-log`) is the modern, extensible JSON format. It supports many event types (alert, dns, tls, http, files, stats, flow) and integrates with log pipelines (Elasticsearch, Loki, Splunk). The `threaded` and `buffer-size` options help manage throughput under load.
 
-6. **Threaded Architecture** — Suricata uses four thread modules: packet acquisition, decode/stream, detection, and outputs. CPU affinity settings allow dedicated cores per thread set (management, receive, worker, verdict) for predictable performance.
+6. **Flow engine memory must be sized for peak connections**: The flow engine tracks all connections (flow = protocol+src_ip+dst_ip+src_port+dst_port). Key settings: `flow.memcap` (total memory), `flow.prealloc` (pre-allocated flows to prevent DoS), and `flow-timeouts` per protocol (shorter timeouts free memory faster). The emergency-recovery threshold determines when aggressive flow pruning begins.
 
-7. **Multi-Pattern Matcher (MPM)** — The `mpm-algo` setting (`ac`, `hs`, `ac-ks`) controls pattern matching performance. On x86_64, Hyperscan (`hs`) provides best performance.
+7. **App-layer parser selection affects performance**: Each parser (HTTP, SMTP, TLS, SSH, DNS, etc.) consumes CPU and memory. Disable unused parsers in `app-layer.protocols` to reduce overhead. The `stream.reassembly.depth` controls how much of a stream is reconstructed for inspection—lower values reduce memory but may miss alerts in large transfers.
 
-8. **Deprecated Logging Modules** — Several log outputs are deprecated in Suricata 8.0+ and scheduled for removal in 9.0: `tls-log`, `http-log`, `syslog`. Migration to EVE JSON output is recommended.
+8. **Profile-based detection tuning**: The `detect.profile` option (`low`, `medium`, `high`) sets default values for group counts and recursion limits. `low` minimizes memory at the cost of speed; `high` maximizes speed at the cost of memory. The `custom-values` section allows fine-tuning of `toclient-groups`, `toserver-groups`, and `sgh-mpm-context` for specific network topologies.
 
-## Deep Analysis
+9. **Hot reloading enables rule updates without restart**: Send `SIGUSR2` to the Suricata process or use `suricata-control reload` to reload rules without dropping packets. This is essential for production deployments where rule updates are frequent. The `--pidfile` command-line option forces PID file creation in non-daemon mode.
 
-### Output Configuration Categories
+10. **Configuration validation is mandatory before deployment**: Always run `suricata -c suricata.yaml -T` to test configuration syntax and validate that all referenced files exist. The post-ingestion chain validates wiki pages but does not replace Suricata's own config test.
 
-The configuration supports numerous output types, each with `enabled`/`filename`/`append` controls:
-
-| Output Type | Purpose | Deprecated |
-|-------------|---------|------------|
-| `fast` | Single-line alert log | No |
-| `eve-log` | Structured JSON with multiple event types | No |
-| `http-log` | Line-based HTTP request log | Yes (8.0) |
-| `tls-log` | Line-based TLS handshake log | Yes (8.0) |
-| `pcap-log` | Packet capture files for forensics | No |
-| `alert-debug` | Verbose alert metadata | No |
-| `stats` | Engine statistics log | No |
-| `syslog` | System log integration | Yes (8.0) |
-| `file-store` | Extracted files to disk | No |
-
-### Detection Engine Parameters
-
-The detection engine grouping and prefiltering configuration:
-
-- **Detection profile**: `low` (minimal memory), `medium` (balanced), `high` (maximum performance), or `custom-values`
-- **MPM context**: `sgh-mpm-context` can be `auto`, `full` (one MPM per signature group head), or `single` (shared MPM across all groups)
-- **Prefilter engines**: Default is `mpm` (fast_pattern); can be set to `auto` for automatic selection
-- **Inspection recursion limit**: Prevents infinite loops (default: 3000)
-
-### Threading and CPU Affinity
-
-Thread configuration supports several modes:
-
-- **Runmodes**: `autofp` (automatic flow partitioning) or `workers` (dedicated threads per function)
-- **CPU affinity sets**:
-  - `management-cpu-set`: Flow managers, flow recyclers
-  - `receive-cpu-set`: Packet receive and decode
-  - `worker-cpu-set`: Stream TCP, detection, output
-  - `verdict-cpu-set`: IPS verdict and respond/reject
-- **Interface-specific affinity**: Per-interface CPU pinning available for multi-NUMA deployments
-
-### Application Layer Parsers
-
-Configurable protocol parsers include:
-- HTTP (libhtp), SMB, FTP, DCERPC, SSH, SMTP, DNS
-- HTTP2, MQTT, Modbus, NFC, PostgreSQL, RDP, RTP, SIP, SNMP, TFTP, VXLAN
-
-Each parser has extended configuration options for logging, metadata extraction, and performance tuning.
-
-## Open Questions
-
-1. **NUMA-aware configuration** — How should interface-specific CPU affinity interact with cross-NUMA memory access patterns for high-throughput deployments?
-
-2. **Hyperscan dependency** — What is the migration path for Suricata deployments on non-x86_64 architectures where Hyperscan may not be available?
-
-3. **EVE JSON versioning** — With multiple output formats (DNS v1/v2), how are backward compatibility and version upgrades handled in the JSON schema?
-
-4. **Conditional PCAP logging** — How does the `conditional` setting (alerts/tagged) affect memory usage and packet buffering compared to unconditional logging?
+---
 
 ## Relationships
 
-- **ENABLES** [[network-security]] — Core configuration reference for Suricata-based IDS/IPS deployments
-- **RELATED** [[infrastructure-security]] — Complements infrastructure hardening guides with runtime configuration examples
-- **SOURCES** [[nids-ips]] — Complete configuration reference for network-based intrusion detection systems
-- **ENABLES** [[security-automation]] — Template configuration for automated security tool deployment
+- **Prerequisite for**: [[Quickstart Guide to Suricata IDS/IPS]] — basic setup after understanding config options
+- **Complements**: [[Suricata Performance]] — advanced tuning (threading, runmodes)
+- **Related to**: [[Suricata Installation]] — config file location and structure
+- **Related to**: [[Suricata Rules]] — signature loading and classification
 
-## Key Takeaways
+---
 
-1. **Modular config management** — Splitting `suricata.yaml` into multiple files via includes enables team specialization and environment-specific overrides
-2. **Performance tunability** — Packet queue depth, MPM algorithms, and threading model allow optimization for different hardware profiles
-3. **Log flexibility** — Multiple output formats support different integration needs (human-readable fast.log, machine-processable EVE JSON, forensic pcap files)
-4. **Protocol coverage** — Native support for modern protocols (HTTP2, MQTT, QUIC) and legacy systems (SSH, SMTP, SMB)
-5. **Deprecation cycle** — Line-based outputs (tls-log, http-log, syslog) being replaced by EVE JSON, requiring migration planning
+## Notes
 
-## Implementation Guidance
+1. **YAML format**: The configuration file uses YAML 1.1 format; indentation is significant
+2. **Validation**: Run `suricata -c suricata.yaml -T` to test configuration syntax
+3. **Hot reloading**: Use `suricata-control reload` or send `SIGUSR2` to reload rules without restart
+4. **Default config**: The source repository includes `suricata.yaml` as the example configuration
+5. **Environment variables**: Use `${VAR}` syntax for variable substitution in some versions
 
-Organizations deploying Suricata should:
+---
 
-1. **Start with medium profile** — Use `detect.profile: medium` as baseline, adjust to `high` only when CPU-bound
-2. **Use EVE JSON primarily** — Configure eve-log as primary output; enable legacy formats only for specific integrations
-3. **Enable conditional PCAP** — Use `conditional: alerts` in production to limit storage while retaining forensic data
-4. **Tune MPM for architecture** — Set `mpm-algo: hs` on x86_64, `ac` elsewhere
-5. **Separate outputs** — Extract `outputs` section to dedicated file for easier maintenance
-6. **Set stream-depth** — Configure `stream.reassembly.depth` based on available RAM to prevent memory exhaustion
+## Backlinks
 
-## References
-
-- Original documentation: https://docs.suricata.io/en/latest/configuration/suricata-yaml.html
-- Suricata project: https://suricata.io/
+- [[Quickstart Guide to Suricata IDS/IPS]]
+- [[Suricata Installation]]
+- [[Suricata Rules]]
+- [[Suricata Performance]]

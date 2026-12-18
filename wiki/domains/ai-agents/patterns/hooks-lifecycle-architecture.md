@@ -178,7 +178,7 @@ The 5-layer scope hierarchy (user → project → local → plugins → policies
 [[src-context-mode|Synthesis — Context Mode — MCP Sandbox for Context Saving]]
 [[claude-code-best-practices|Claude Code Best Practices]]
 [[claude-code|Claude Code]]
-[[src-plannotator|Plannotator — Interactive Plan & Code Review for AI Agents]]
+[[Plannotator — Interactive Plan & Code Review for AI Agents]]
 [[per-role-command-architecture|Per-Role Command Architecture]]
 [[design-md-pattern|Design.md Pattern]]
 [[agent-orchestration-patterns|Agent Orchestration Patterns]]

@@ -162,4 +162,4 @@ Use when ALL apply:
 
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 [[per-backend-circuit-breaker-with-failover-chain|Per-Backend Circuit Breaker with Failover Chain]]
-[[src-profile-as-coordination-bundle|Profile as Coordination Bundle]]
+[[profile-as-coordination-bundle|Profile as Coordination Bundle]]

@@ -168,7 +168,7 @@ The technique is not universal:
 
 ## Backlinks
 
-[[src-bitnet-b158-ternary-llm|Synthesis — BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference]]
+[[Synthesis — BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference]]
 [[Synthesis — Zen 5 Single-Cycle 512-bit AVX-512]]
 [[local-llm-quantization|Local LLM Quantization]]
 [[concept-speculative-decoding-block-diffusion|Speculative Decoding via Block Diffusion]]

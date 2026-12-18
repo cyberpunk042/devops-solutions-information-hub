@@ -1,246 +1,258 @@
 ---
-title: "Synthesis — Hardware Build Scenarios: Local K2.6 Inference Platforms (2026)"
+title: "Synthesis — AICP Hardware Build Scenarios — Local K2.6 Inference Platforms"
 aliases:
-  - "Synthesis — Hardware Upgrade Paths for K2.6"
-  - "Hardware Cost Analysis — K2.6 Inference"
+  - "Synthesis — AICP Hardware Build Scenarios — Local K2.6 Inference Platforms"
+  - "AICP Hardware Build Scenarios — K2.6 Local Inference"
 type: source-synthesis
-domain: infrastructure
+domain: ai-infrastructure
 status: synthesized
 confidence: high
 maturity: seed
-layer: 1
-created: 2026-12-04
-updated: 2026-12-04
+created: 2026-12-17
+updated: 2026-12-17
 sources:
-  - id: doc-aicp-hardware-build-scenarios-2026-04-24
+  - id: aicp-hardware-build-scenarios-2026-04-24
     type: documentation
     file: raw/articles/aicp-hardware-build-scenarios-2026-04-24.md
-    description: "Comprehensive hardware upgrade path analysis for running Kimi K2.6 Q2 locally. Covers five tiers (Tier 0–4), CAD pricing with 2026 retail reality, 5-year TCO, break-even vs cloud spend, and decision matrix by operator profile."
-    authors:
-      - Claude Opus 4.7 (author, under operator order)
-    published: 2026-04-24
     ingested: 2026-04-23
-    institutions:
-      - AICP project
+    url: "devops-expert-local-ai:docs/HARDWARE-BUILD-SCENARIOS-2026-04-24.md"
 tags:
   - hardware
-  - kimi-k2-6
-  - tier-analysis
-  - cost-benefit
-  - local-inference
-  - aicp
-  - 2026-04-24
-  - source-synthesis
+  - infrastructure
+  - inference
+  - tiered-platforms
+  - k26
+  - cost-analysis
 ---
 
-# Synthesis — Hardware Build Scenarios: Local K2.6 Inference Platforms (2026)
+# AICP Hardware Build Scenarios — Local K2.6 Inference Platforms
 
 ## Summary
 
-This synthesis documents a five-tier hardware upgrade path analysis for running Kimi K2.6 Q2 locally. Starting from the operator's baseline workstation (Tier 0: ~0.3 tok/s, not usable interactively), the analysis builds up to datacenter-class capability (Tier 4: 100+ tok/s). Key findings: smart cloud routing alone drops monthly spend from $540 CAD to $41 CAD; hardware only pays back at sustained cloud spend > $250 CAD/mo (Tier 1) or > $450 CAD/mo (Tier 2). For the operator's current usage profile, staying on Tier 0 + smart cloud routing is economically optimal. Hardware investment makes sense only if fleet work scales to 5+ concurrent users or the operator values sovereignty more than pure cost.
-
-## Source Reference
-
-> [!info] Source card
->
-> | Field | Value |
-> |-------|-------|
-> | **Title** | Hardware Build Scenarios — Local K2.6 Inference Platforms |
-> | **Type** | Documentation (operator directive cost analysis) |
-> | **Author** | Claude Opus 4.7 (under operator order) |
-> | **Date** | 2026-04-24 |
-> | **Institution** | AICP project |
-> | **Models** | Kimi K2.6 Q2 (Unsloth GGUF, 318 GB) |
-> | **Scope** | Hardware tiers, CAD pricing (2026), 5-year TCO, break-even analysis |
-
-## Key Insights
-
-### 1. Tiered Upgrade Path (0–4)
-
-| Tier | Cost (CAD) | K2.6 Throughput | Best For | Stop If… |
-|------|-----------|-----------------|----------|----------|
-| 0 (current) | $0 | 0.3–1 tok/s | Sovereignty fallback | Cloud usage < $250 CAD/mo |
-| 1 | $15–19k | 5–8 tok/s | Mixed cloud+local, occasional primary | Cloud usage ~$250–500 CAD/mo |
-| 2 | $26–32k | 15–25 tok/s | Primary local tier, small fleet host | Cloud usage $450–1000 CAD/mo |
-| 3 | $65–78k | 30–50 tok/s | Multi-user, small-swarm, revenue-attributable | Sustained > $1000 CAD/mo cloud |
-| 4 | $200k+ | 100+ tok/s | Full Moonshot spec, not personal | Never for personal use |
-
-**Throughput assumes K2.6 Q2 inference via llama.cpp or similar.**
-
-### 2. Smart Cloud Routing Alone Achieves 92% Cost Reduction
-
-**Operator baseline**: $540 CAD/mo (prior Anthropic pattern)  
-**Smart routing mix**: $41 CAD/mo (Ollama Cloud Pro + OpenRouter for private work)  
-**Savings**: ~$6,000 CAD/year, **92% reduction** without hardware investment.
-
-### 3. Break-Even Cloud Spend per Tier
-
-| Tier | Build Cost | Break-even cloud $/mo | Net 5-yr TCO |
-|------|-----------|------------------------|--------------|
-| 0 | $0 | — | ~$1,500 (electricity only) |
-| 1 | $15–19k | ~$250 CAD/mo | ~$15,350 ($3,070/yr) |
-| 2 | $26–32k | ~$430–450 CAD/mo | ~$26,400 ($5,280/yr) |
-| 3 | $65–78k | ~$885–995 CAD/mo | ~$59,700 ($11,940/yr) |
-
-### 4. Tier 2 is the "Sweet Spot" for Operators Valuing Sovereignty
-
-- **5-year TCO**: ~$26,400 CAD
-- **Throughput**: 15–25 tok/s single user, 2–3 concurrent
-- **Memory bandwidth**: ~330 GB/s (3.4× Tier 1)
-- **Upgrade path**: Drop in H100 later, add more RAM/GPUs
-- **Best choice if**: You consistently run 2–3 concurrent users or value independence from cloud providers more than pure cost.
-
-### 5. ASUS Pro WS TRX50-SAGE + Threadripper Pro 7965WX Recommended
-
-- **Strengths**: 8-channel DDR5, 128 PCIe 5.0 lanes, ECC, multi-GPU (7 slots), 10 Gb LAN
-- **Trade-off vs Intel Xeon W-3400**: No AMX (10× INT8 matmul speedup on Intel), but better for multi-GPU/workstation use
-- **For pure K2.6 inference with AMX-aware llama.cpp**: Xeon W-3400 edges out by ~20%
-- **For mixed workstation + K2.6 + future-proofing**: Threadripper Pro wins
-
-### 6. When Tier 3 Makes Sense
-
-- Sustained 5+ concurrent users/agents
-- Revenue-attributable work (client billing, SaaS)
-- Agent swarm economics (300+ agents pay per-token at cloud, cheaper locally)
-- The $45k+ premium over Tier 2 only pays if you use it.
-
-## Cost Scenarios (CAD/5yr)
-
-| Scenario | Description | 5-year spend |
-|----------|-------------|--------------|
-| A — smart cloud only | Ollama Cloud ($27/mo) + OpenRouter for private | ~$5,400 |
-| B — Tier 1 + minimal cloud | Tier 1 hardware ($17k) + overflow cloud | ~$16,700 |
-| C — Tier 2 + minimal cloud | Tier 2 hardware ($32k) + overflow cloud | ~$27,400 |
-| D — old pattern | Current hardware + $540/mo cloud | ~$33,900 |
-| E — Anthropic-heavy | Current hardware + $800/mo cloud | ~$49,500 |
-
-**Ranked cheapest to most expensive: A < B < C < D < E**
-
-## Deep Analysis
-
-### Tier 0 — Current Workstation (Baseline)
-
-| Component | Spec | Performance |
-|-----------|------|-------------|
-| CPU | Intel i7-7800X (Skylake-X) | 0.3 tok/s CPU-only |
-| GPU | RTX 2080 Ti + RTX 2080 (19 GB VRAM) | Cold load ~10 min |
-| RAM | 64 GB DDR4-2666 | ~85 GB/s bandwidth |
-| Storage | WD_BLACK SN770 1TB NVMe (PCIe 3.0) | ~3 GB/s practical |
-| Platform | X299 (PCIe 3.0 only) | Major bottleneck |
-
-**Verdict**: Technically runs, mission minimum reached, NOT usable interactively.
-
-### Tier 1 — "Local K2.6 Viable" (~$17k CAD)
-
-**Target**: 5–8 tok/s single user, ~20× speedup over Tier 0
-
-Build (consumer CPU):
-- Motherboard: Z790 DDR5 or W680 DDR5 ($450)
-- CPU: i9-14900K ($850)
-- RAM: 192 GB DDR5-6000 ($1,800)
-- GPU: 2× RTX 5090 32 GB ($8,000)
-- Storage: 2× 2TB PCIe 5.0 NVMe RAID 0 ($1,500)
-- PSU/Cooling/Case: $1,650
-- **Pre-tax subtotal**: ~$13–17k CAD
-- **Total with tax (13% HST)**: ~$15–19k CAD
-
-**What you gain**:
-- PCIe 5.0 (4× NVMe bandwidth, 2× GPU bandwidth)
-- VRAM: 19 GB → 64 GB
-- Memory bandwidth: ~96 GB/s
-- Expected K2.6: 5–8 tok/s
-
-**Limitations**:
-- Consumer boards: dual-channel only, max 192 GB RAM, no third GPU
-- No ECC RAM (consumer build)
-
-### Tier 2 — "The Sweet Spot" (~$32k CAD)
-
-**Target**: 15–25 tok/s, 2–3 concurrent users
-
-Build:
-- Motherboard: ASUS Pro WS TRX50-SAGE WIFI ($2,200)
-- CPU: AMD Threadripper Pro 7965WX ($4,000)
-- RAM: 256 GB DDR5-5200 ECC RDIMM ($10,000)
-- GPU: 2× RTX 5090 32 GB ($8,000)
-- Storage: 4× 2TB PCIe 5.0 NVMe ($2,000)
-- PSU/Cooling/Case: $1,650
-- Assembly/shipping: $500
-- **Pre-tax subtotal**: ~$28,500 CAD
-- **Total with tax (13% HST)**: ~$32,200 CAD
-
-**Savings variants**:
-- 1× RTX 5090: −$4,000 → ~$28k
-- 192 GB RAM: −$2,500 → ~$29.5k
-- Both: ~$25.5k all-in
-
-### Tier 3 — "Datacenter-at-Home" (~$65–78k CAD)
-
-**Target**: 30–50 tok/s, 5–8 concurrent, small swarm
-
-Build:
-- Motherboard: ASUS Pro WS TRX50-SAGE WIFI ($2,200)
-- CPU: Threadripper Pro 7985WX (64c) ($5,500)
-- RAM: 512 GB DDR5-5200 ECC RDIMM ($20,000)
-- GPU: 1× H100 80 GB (used ~$30k, new ~$40k) + 1× RTX 5090 ($4,000)
-- Storage: 8× 2TB PCIe 5.0 NVMe ($4,000)
-- Enterprise PSU/Cooling/Case: $3,000
-- Assembly: $800
-- **Total all-in**: ~$65–78k CAD
-
-**When Tier 3 makes sense**:
-- 5+ concurrent users/agents
-- Revenue-attributable work
-- Agent swarm scale (10–30+ concurrent workflows)
-
-### Tier 4 — "Full Moonshot Spec" (~$200k+ CAD)
-
-- 2–8× H100/H200 GPUs
-- 1–2 TB RAM
-- Dual-socket server (Xeon Platinum/EPYC)
-- 100 Gb networking
-- Not realistic for personal use.
-
-## Decision Matrix by Operator Profile
-
-### If your cloud spend (smart routing) is:
-
-| Monthly cloud spend | Recommended action |
-|---------------------|--------------------|
-| < $100 CAD/mo | Stay on Tier 0 + cloud |
-| $100–$250 CAD/mo | Tier 1 if sovereignty matters |
-| $250–$450 CAD/mo | Tier 1 economically justified |
-| $450–$1,000 CAD/mo | Tier 2 pays back over 5 years |
-| > $1,000 CAD/mo | Tier 3 if volume sustained |
-
-### Operator's baseline: $540 CAD/mo (prior), ~$41 CAD/mo (smart routing)
-
-- **If cloud usage stays < $250 CAD/mo**: Tier 0 stays cheapest (no hardware payback)
-- **If fleet scales past $450 CAD/mo**: Tier 2 becomes cost-neutral over 5 years
-
-### Immediate recommendation if no decision required:
-
-**Stay on Tier 0 + smart cloud routing.** Drop from $540 → $41 CAD/mo. Revisit in 6 months if usage volume hits Tier 1/2 break-even or fleet scales.
-
-### If sovereignty/mission outweighs cost:
-
-**Go Tier 2 at ~$28k all-in** (1× RTX 5090 + 192 GB RAM variant). 15–25 tok/s local K2.6, upgradeable GPU/RAM later. Locks in ~$5,280/yr cost for 5 years.
-
-## Relationships
-
-- **RELATES TO** [[aicp-cloud-spend-scenarios-2026-04-24]] — Cloud economics analysis (OpenRouter vs Ollama Cloud vs Local)
-- **RELATES TO** [[aicp-postmortem-2026-04-24-k26-local-wrong-path]] — Why prior local K2.6 path failed
-- **RELATES TO** [[aicp-session-2026-04-24-handoff]] — Current local K2.6 state and tuning pending
-- **RELATES TO** [[local-inference]] — llama-server requirements and tuning
-- **RELATES TO** [[ollama-cloud]] — Ollama Cloud Pro specifications
-- **RELATES TO** [[openrouter]] — OpenRouter pricing and provider routing
-
-## What This Doesn't Cover
-
-- **Smart cloud routing strategy** — `CLOUD-SPEND-SCENARIOS-2026-04-24.md`
-- **Local K2.6 tuning needs** — `SESSION-2026-04-24-HANDOFF.md`
-- **AICP backend implementation tasks** — Future epic (E013?)
+Comprehensive four-tier analysis of local K2.6 Q2 inference hardware build paths (CAD pricing, 2026 retail reality), with performance benchmarks, 5-year TCO calculations, and decision frameworks for operator profile alignment. Companion to `CLOUD-SPEND-SCENARIOS-2026-04-24.md`.
 
 ---
 
-*Synthesis completed 2026-12-04 per research-agent protocol.*
+## The Four Tiers
+
+### Tier 0 — Baseline (Current Workstation)
+
+| Component | Spec |
+|-----------|------|
+| CPU | Intel i7-7800X (Skylake-X, 6c/12t) |
+| Platform | X299 (PCIe 3.0 only) |
+| RAM | 64 GB DDR4-2666 (~85 GB/s bandwidth) |
+| GPU | RTX 2080 Ti (11 GB) + RTX 2080 (8 GB) = 19 GB VRAM |
+| Storage | WD_BLACK SN770 1TB NVMe (~3 GB/s) |
+| Value if sold | ~$1,500-2,000 CAD |
+
+**Performance**: ~0.3 tok/s CPU-only (mmap streaming); cold load ~10 min; warm inference 38s/10 tokens.
+
+**Verdict**: technically runs, NOT usable interactively.
+
+---
+
+### Tier 1 — "Local K2.6 viable" (~$16-19k CAD)
+
+**Target**: 5–8 tok/s single user (20× speedup over Tier 0)
+
+**Key specs**:
+- CPU: Intel i9-14900K or Xeon W-2495X
+- RAM: 192 GB DDR5-6000 (dual-channel consumer, 4-ch workstation)
+- GPU: 2× RTX 5090 32 GB
+- Platform: PCIe 5.0 (4× NVMe bandwidth, 2× GPU bandwidth)
+
+**Trade-offs**:
+- No ECC RAM on consumer build
+- Single-user only; concurrent serving degrades
+- Cannot evolve to Tier 2 (different socket/platform)
+
+**Upgrade path**: Add more RAM (up to 192 GB cap); cannot add more GPUs on consumer boards.
+
+---
+
+### Tier 2 — "The sweet spot" (~$32k CAD all-in)
+
+**Target**: 15–25 tok/s single user, 2–3 concurrent (80× speedup over Tier 0)
+
+**Key specs**:
+- CPU: AMD Threadripper Pro 7965WX (24c, 8-ch DDR5, PCIe 5.0)
+- RAM: 256 GB DDR5-5200 ECC RDIMM (~330 GB/s bandwidth)
+- GPU: 2× RTX 5090 32 GB
+- Storage: 4× 2 TB PCIe 5.0 NVMe
+
+**What you gain**:
+- 3.4× memory bandwidth over Tier 1 (330 vs 96 GB/s)
+- 128 PCIe 5.0 lanes vs ~20 on consumer Z790
+- ECC memory (critical for 24/7 operation)
+- 1 TB RAM ceiling (full expert cache support)
+
+**Trade-offs**:
+- No AMX (AMD ecosystem). Intel Xeon W-3400 Sapphire Rapids would edge out Threadripper on AMX-accelerated inference by ~20–40%.
+- 7965WX is entry-tier Threadripper Pro; more cores available at higher cost
+- Single GPU inference primarily — multi-GPU tensor-parallel with mixed VRAM isn't great for llama.cpp
+
+**Savings variants** (down to ~$25.7k CAD):
+- 1× RTX 5090 instead of 2: −$4,000
+- 192 GB RAM (6× 32GB) instead of 256 GB: −$2,500
+- Both: −$6,500
+
+**Alternative**: Intel Xeon W-3400 Sapphire Rapids
+- +10–20% K2.6 throughput (AMX instructions)
+- Older platform (launched 2023)
+- Fewer cores at same price tier
+
+---
+
+### Tier 3 — "Datacenter-at-home" (~$65-80k CAD)
+
+**Target**: 30–50 tok/s single user, 5–8 concurrent (150× speedup over Tier 0)
+
+**Key specs**:
+- CPU: Threadripper Pro 7985WX (64c) or 7995WX (96c)
+- RAM: 512 GB DDR5-5200 ECC RDIMM
+- Primary GPU: 1× H100 80 GB HBM3 (~2 TB/s bandwidth)
+- Secondary GPU: 1× RTX 5090 32 GB
+- Storage: 8× 2 TB PCIe 5.0 NVMe
+
+**What you gain**:
+- H100 80 GB HBM3 = ~2 TB/s on-GPU memory bandwidth
+- Enough VRAM for full 64K context + hot experts + KV cache
+- 1 TB RAM ceiling (comfortable for full expert cache)
+- Small agent swarm feasible (10–30 concurrent workflows)
+
+**Trade-offs**:
+- Still can't match Moonshot's 300-agent swarm (Tier 4)
+- H100 consumer market thin; depreciation risk 40-60%
+- Power draw: 700-900W sustained; serious cooling + UPS needed
+- Noise: H100 fans are loud
+- Depreciation: H100 resale in 2-3 years may drop 40-60% as H200/B200 saturate market
+
+**When Tier 3 makes sense**:
+- You consistently serve 5+ concurrent users/agents
+- Your work has a direct revenue attribution (client billable, SaaS)
+- You're building a small AI service for a team
+- The $45k+ premium over Tier 2 buys capability you will measurably use
+
+---
+
+## 5-Year Total Cost of Ownership
+
+| Tier | Build cost | Electricity 5yr | Maintenance 5yr | Residual @ 5yr (35%) | **Net 5yr TCO** | **$/yr amortized** |
+|------|------------|-----------------|-----------------|----------------------|-----------------|--------------------|
+| Tier 0 (current) | $0 | $1,500 | $0 | $0 | **~$1,500** | $300 |
+| Tier 1 (~$17k) | $17,000 | $1,800 | $2,500 | −$5,950 | **~$15,350** | **$3,070** |
+| Tier 2 (~$32k) | $32,000 | $2,100 | $3,500 | −$11,200 | **~$26,400** | **$5,280** |
+| Tier 3 (~$78k) | $78,000 | $3,500 | $5,500 | −$27,300 | **~$59,700** | **$11,940** |
+
+### Break-even cloud spend (CAD/month)
+
+| Tier | Break-even monthly cloud spend |
+|------|-------------------------------|
+| Tier 1 | ~$256 CAD/mo |
+| Tier 2 | ~$440 CAD/mo |
+| Tier 3 | ~$995 CAD/mo |
+
+---
+
+## Decision Matrix — Operator Profile
+
+| Monthly cloud spend | Recommended action |
+|---------------------|-------------------|
+| **< $100 CAD/mo** | Stay on Tier 0 + cloud. Hardware cannot pay back. |
+| **$100 – $250 CAD/mo** | Consider Tier 1 if you want sovereignty/offline capability. Economically marginal. |
+| **$250 – $450 CAD/mo** | Tier 1 economically justified. Consider Tier 2 if growth expected. |
+| **$450 – $1,000 CAD/mo** | Tier 2 pays back over 5 years. Hardware becomes net-cheaper. |
+| **> $1,000 CAD/mo** | Tier 3 economically justified if volume sustained. |
+
+### Operator's baseline context (from source doc)
+
+- Prior spend: $540 CAD/mo (unsmart routing, Anthropic-heavy)
+- With smart routing (Scenario B): ~$41 CAD/mo → Tier 0 stays cheapest
+- With fleet scaling (Scenario C): ~$63 CAD/mo → still Tier 0 cheapest
+- Only toward Scenario D (300-agent swarm) does hardware make economic sense
+
+---
+
+## Recommendations by Profile
+
+### If you want to stop this conversation with a decision NOW
+
+**Stay on Tier 0 + switch to smart cloud routing.** That drops your bill from $540 → $41 CAD/mo. The $32k Tier 2 spend saved goes further in investment than in hardware depreciation at your current usage level.
+
+Check back in 6 months: has actual usage volume hit Tier 1/2 break-even? Is fleet work scaling? Has sovereignty-critical work grown to 30%+? If yes to any, revisit Tier 2. If no, Tier 0 continues to be the cheapest answer.
+
+### If hardware investment is justified regardless of cost
+
+**Go Tier 2 at ~$28k all-in (savings variant: 1× RTX 5090 + 192 GB RAM).** Gives you 15-25 tok/s local K2.6, room to upgrade GPU/RAM later, locks in ~$5,280/yr cost for 5 years.
+
+Avoid jumping straight to Tier 3 unless you have concrete evidence you'll hit 5+ concurrent-user throughput or agent-swarm scale.
+
+### If fleet work is actively scaling (10+ agents 24/7)
+
+**Tier 2 at full $32k, or Tier 3 if you've proven the volume for 6 months.** The economic math flips in favor of hardware above $450/mo cloud spend.
+
+---
+
+## Summary Table
+
+| Tier | Cost (CAD all-in) | K2.6 tok/s | Best for | Stop here if... |
+|------|-------------------|------------|----------|-----------------|
+| Tier 0 (current) | $0 | 0.3–1 | Sovereignty fallback only | Cloud usage < $250/mo |
+| Tier 1 | $15–19k | 5–8 | Mixed cloud+local, occasional primary | Cloud usage ~$250-500/mo |
+| Tier 2 | $26–32k | 15–25 | Primary local tier, small fleet host | Cloud usage $450-1000/mo or fleet scaling |
+| Tier 3 | $65–78k | 30–50 | Multi-user, small-swarm, revenue-attributable | Sustained > $1000/mo cloud |
+| Tier 4 | $200k+ | 100+ | Full Moonshot spec, not realistic for personal | Never for personal use |
+
+---
+
+## What This Doesn't Cover
+
+Out of scope (covered elsewhere):
+
+- **Smart cloud routing strategy and OpenRouter/Ollama Cloud economics** → `CLOUD-SPEND-SCENARIOS-2026-04-24.md`
+- **Current local K2.6 state and tuning needs** → `SESSION-2026-04-24-HANDOFF.md`
+- **Why Tier 0's current state is what it is** → `POSTMORTEM-2026-04-24-k26-local-wrong-path.md`
+- **Specific AICP code changes needed to wire up `ollama_cloud` backend** → Future epic (E013?)
+
+---
+
+## Relationships
+
+- **SOURCE_OF**: [[CLOUD-SPEND-SCENARIOS-2026-04-24.md]]
+- **SOURCE_OF**: [[SESSION-2026-04-24-HANDOFF.md]]
+- **SOURCE_OF**: [[POSTMORTEM-2026-04-24-k26-local-wrong-path.md]]
+- **EVIDENCE_FOR**: operator directives around hardware investment decisions
+- **EVIDENCE_FOR**: [[E013 Track A tasks A2-A8]] (if hardware procurement is required)
+
+---
+
+## Key Insights
+
+1. **Tier 0 is economically optimal below ~$250/mo cloud spend** — hardware cannot pay back at current usage levels.
+
+2. **Tier 2 is the sweet spot for serious local inference** — 15-25 tok/s, ECC RAM, 8-channel DDR5, room to grow GPU/RAM.
+
+3. **Tier 3 only justified for multi-user revenue workloads** — the $30-45k premium over Tier 2 buys 30-50 tok/s and small-agent-swarm capability.
+
+4. **Time-weighted factors matter more than raw performance** — next-gen hardware (Blackwell consumer, Granite Rapids Xeon, Zen 5 Threadripper) likely 2× performance at similar price; buying today pays 2× effective cost per unit of 2027-perf.
+
+5. **Cloud prices drop 30-50% per year** — model commoditization means today's $500/mo may be $250/mo next year; capital lock-in may not pay off.
+
+---
+
+## Action Items (if hardware procurement required)
+
+- Re-evaluate in 6 months if usage volume hits Tier 1/2 break-even thresholds
+- If proceeding to Tier 2: order ASUS Pro WS TRX50-SAGE WIFI + Threadripper Pro 7965WX + 2× RTX 5090 + 256 GB DDR5-5200 ECC RDIMM
+- Budget for 2000W+ PSU, server-grade cooling, and proper UPS
+- Plan for H100 80GB upgrade path if moving to Tier 3
+
+---
+
+## Backlinks
+
+- [[CLOUD-SPEND-SCENARIOS-2026-04-24.md]]
+- [[SESSION-2026-04-24-HANDOFF.md]]
+- [[POSTMORTEM-2026-04-24-k26-local-wrong-path.md]]
+- [[E013]] (epic)

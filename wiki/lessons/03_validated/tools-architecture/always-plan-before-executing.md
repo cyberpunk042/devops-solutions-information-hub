@@ -154,6 +154,4 @@ Even at the individual agent level, Claude Code's best practices recommend using
 [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]]
 [[never-synthesize-from-descriptions-alone|Never Synthesize from Descriptions Alone]]
 [[new-content-must-integrate-into-existing-pages|New Content Must Integrate Into Existing Pages]]
-[[src-plannotator|Plannotator — Interactive Plan & Code Review for AI Agents]]
-[[src-secure-private-networking|Synthesis — Cloudflare Mesh: Secure Private Networking for AI Agents]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]

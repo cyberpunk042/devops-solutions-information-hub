@@ -14,6 +14,7 @@ Choice frameworks with alternatives, rationale, and reversibility assessment.
 
 ## Pages
 
+- [Decision: 4-tier router with configurable profiles over hardcoded routing](00_inbox/4-tier-router-with-profiles.md) — AICP routes inference requests through a 4-tier escalation chain (local LocalAI → fleet peer → OpenRouter free tier →...
 - [Decision — 4-Tier Router with Configurable Profiles over Hardcoded Routing](01_drafts/4-tier-router-with-profiles-over-hardcoded-routing.md) — AICP routes inference requests through a 4-tier escalation chain (local LocalAI → fleet peer → OpenRouter free tier →...
 - [Decision: Adopt Multica as Orchestrator Layer in the Post-Anthropic Stack (2026-04-28)](01_drafts/adopt-multica-as-orchestrator-layer-post-anthropic-stack-2026-04.md) — Adopt **Multica** (multica-ai/multica, Apache 2
 - [Decision — AICP Active-State Mechanism: `.aicp/state.yaml` Per-Repo with Git-Branch Fallback](01_drafts/aicp-active-state-mechanism-for-hooks.md) — To enable Layer B PreToolUse stage-gate hooks (block writes to forbidden paths per the active task's `current_stage`)...
@@ -46,4 +47,4 @@ Choice frameworks with alternatives, rationale, and reversibility assessment.
 
 ## Tags
 
-`decision`, `aicp`, `design-decisions`, `transferable`, `pattern`, `hooks`, `architecture`, `skills`, `stage-gate`, `claude-code`, `mcp`, `methodology`, `versioning`, `local-first`, `qwen3`, `runtime`, `localai`, `infrastructure`, `quality-tiers`, `composition`
+`decision`, `aicp`, `transferable`, `design-decisions`, `pattern`, `architecture`, `hooks`, `skills`, `local-first`, `stage-gate`, `claude-code`, `mcp`, `methodology`, `versioning`, `router`, `profiles`, `qwen3`, `runtime`, `localai`, `infrastructure`

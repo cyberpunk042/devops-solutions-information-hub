@@ -104,5 +104,5 @@ All decisions are easy to reverse. They're design guidelines, not infrastructure
 [[harness-engineering|Harness Engineering]]
 [[agent-orchestration-patterns|Agent Orchestration Patterns]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
-[[src-plannotator|Plannotator — Interactive Plan & Code Review for AI Agents]]
+[[Plannotator — Interactive Plan & Code Review for AI Agents]]
 [[extension-system-operational-decisions|Decision — Extension System Operational Decisions]]

@@ -1,195 +1,218 @@
 ---
-title: "Synthesis: Setting up IPS/inline for Linux with Suricata"
+title: "Suricata IPS/inline Setup for Linux"
+aliases:
+  - "Synthesis — 23.2. Setting up IPS/inline for Linux — Suricata 9.0.0-dev documentation"
 type: source-synthesis
 domain: infrastructure
 status: synthesized
 confidence: high
 maturity: seed
-created: 2026-12-10
-updated: 2026-12-10
+layer: 1
+created: 2026-12-18
+updated: 2026-12-18
 sources:
-  - id: suricata-ips-linux-setup
-    type: documentation
-    url: "https://docs.suricata.io/en/latest/ips/setting-up-ipsinline-for-linux.html"
+  - id: 232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation
+    type: article
+    url: https://docs.suricata.io/en/latest/ips/setting-up-ipsinline-for-linux.html
+    title: "23.2. Setting up IPS/inline for Linux — Suricata 9.0.0-dev documentation"
+    ingested: 2026-05-04
 tags:
   - suricata
   - ips
   - inline
-  - network-security
   - netfilter
-  - iptables
+  - nfqueue
   - nftables
+  - iptables
   - af-packet
   - dpdk
   - netmap
-  - layer-1
-layer: 1
+  - network-security
+relationships:
+  - verb: COMPLEMENTS
+    targets:
+      - "[[src-121-suricatayaml-mdash-suricata-900-dev-documentation|Suricata Configuration]]"
+      - "[[src-3-installation-mdash-suricata-900-dev-documentation|Suricata Installation]]"
 ---
-
-# Synthesis: Setting up IPS/inline for Linux with Suricata
 
 ## Summary
 
-A practical guide to deploying Suricata in inline IPS (Intrusion Prevention System) mode on Linux, covering three major infrastructure approaches: Netfilter (iptables/nftables) for Layer-3 inline, and Layer-2 modes via AF_PACKET, DPDK, and Netmap. The guide is essential for root-ghostproxy's M005 Suricata-first deployment path, providing concrete commands, configuration snippets, and topology guidance for each approach.
+Official guide for running Suricata in inline IPS mode on Linux, covering the two main families of approaches: Netfilter-based queueing (iptables/NFQUEUE and nftables at layer 3) and layer-2 inline copying via AF_PACKET, DPDK, or Netmap capture methods. Details queue routing rules, load-balanced multi-queue fanout with the `bypass` option, paired-interface `copy-mode: ips` configurations, MTU/offload constraints, `stream.inline` blocking requirements, and eBPF load balancing for multi-threaded AF_PACKET IPS.
 
-> [!info] Source Reference
-> | Attribute | Value |
-> |-----------|-------|
-> | Source | `docs.suricata.io/en/latest/ips/setting-up-ipsinline-for-linux.html` |
-> | Suricata version target | 9.0.0-dev (development branch) |
-> | Type | documentation (IPS setup guide) |
-> | Maintainer | Open Information Security Foundation (OISF) |
-> | Built with | Sphinx + Read the Docs theme |
-> | Ingested | 2026-12-10 |
+> [!info] Source reference card
+> - **Source:** Suricata 9.0.0-dev documentation, chapter 23.2 (OISF)
+> - **URL:** https://docs.suricata.io/en/latest/ips/setting-up-ipsinline-for-linux.html
+> - **Subject:** Inline IPS deployment on Linux (Netfilter, AF_PACKET, DPDK, Netmap)
+> - **Key decision:** Netfilter queueing for L3 gateway/host protection vs. layer-2 copy-mode IPS for bridge-style inline placement
+
+## Setting up IPS with Netfilter (Layer 3)
+
+Prerequisite: compile Suricata with NFQ support and verify with `suricata --build-info` that NFQ is listed. Run Suricata with the `-q` option selecting queue number(s), e.g.:
+
+```bash
+sudo suricata -c /etc/suricata/suricata.yaml -q 0
+```
+
+### Iptables configuration
+
+First decide which traffic to inspect — two scenarios (combinable):
+
+| Scenario | Use case | Chain |
+|----------|----------|-------|
+| `forward` | Suricata is a gateway protecting computers behind it | `FORWARD` |
+| `host` | Suricata protects the computer it runs on | `INPUT` + `OUTPUT` |
+
+Simplest gateway rule — all forwarded traffic goes to Suricata:
+
+```bash
+sudo iptables -I FORWARD -j NFQUEUE
+```
+
+Host scenario:
+
+```bash
+sudo iptables -I INPUT -j NFQUEUE
+sudo iptables -I OUTPUT -j NFQUEUE
+```
+
+Queue numbers can be specified (default 0). Selection filters narrow what is inspected, e.g. TCP only (`-p tcp`) or traffic on/out of port 80 (`--sport 80` / `--dport 80`). Verify with `sudo iptables -vnL` (packet counters show if rules match). For IPv6, prefix all commands with `ip6tables`; both families can run simultaneously. Multi-interface gateway example:
+
+```bash
+sudo iptables -I FORWARD -i eth0 -o eth1 -j NFQUEUE
+sudo iptables -I FORWARD -i eth1 -o eth0 -j NFQUEUE
+```
+
+> [!warning] Stopping Suricata cuts traffic
+> If Suricata is stopped while NFQUEUE rules remain, queued traffic does not pass. To restore normal internet operation, first delete all iptables rules (`sudo iptables -F`).
+
+### NFtables configuration
+
+NFtables lets firewall rules and IPS coexist by creating a dedicated IPS chain evaluated after the firewalling rules. With a main table named `filter`:
+
+```
+nft > add chain filter IPS { type filter hook forward priority 10 ;}
+```
+
+Queue all forwarded packets: `nft > add rule filter IPS queue`, or restrict to an interface pair (`iif eth0 oif eth1 queue` plus the reverse direction).
+
+### NFQUEUE advanced options
+
+Full queuing syntax:
+
+```
+nft add rule filter IPS queue num 3 - 5 options fanout , bypass
+```
+
+This sends matching packets to 3 load-balanced queues (3 through 5); on the Suricata side specify each queue: `suricata -q 3 -q 4 -q 5`. Two options:
+
+- **`fanout`** — with load balancing, maps packets to queues by CPU ID instead of connection hash; improves performance when there is one queue per CPU (requires queue count > 1).
+- **`bypass`** — by default, packets destined for a Netfilter queue with no listening userspace program are dropped. With `bypass`, the queue rule behaves like ACCEPT when nothing is listening, so the link stays up even if Suricata is down — at the cost of losing blocking while Suricata is not running.
+
+## Setting up IPS at Layer 2
+
+### AF_PACKET IPS mode
+
+AF_PACKET supports an IPS/Tap copy mode: no iptables/nftables configuration is needed — Suricata copies packets from one interface to the other. Two network interfaces must be dedicated. Example IPS between `eth0` and `eth1`:
+
+```yaml
+af-packet:
+  - interface: eth0
+    threads: 1
+    defrag: no
+    cluster-type: cluster_flow
+    cluster-id: 98
+    copy-mode: ips
+    copy-iface: eth1
+    buffer-size: 64535
+  - interface: eth1
+    threads: 1
+    cluster-id: 97
+    defrag: no
+    cluster-type: cluster_flow
+    copy-mode: ips
+    copy-iface: eth0
+    buffer-size: 64535
+```
+
+> [!warning] AF_PACKET IPS constraints
+> - MTU on both interfaces must be equal — the copy is direct and oversized packets are dropped by the kernel.
+> - Set different `cluster-id` values on both interfaces to avoid conflict.
+> - NIC offloads creating datagrams larger than the physical layer (GRO, LRO, TSO) cause dropped packets, since the transmit path cannot handle them.
+> - Set `stream.inline` to `auto` or `yes` so Suricata switches to blocking mode.
+
+`copy-mode` values: `ips` (the `drop` keyword is honored and matching packets are dropped) and `tap` (no drop occurs; Suricata acts as a bridge).
+
+#### Multi-threaded AF_PACKET with eBPF load balancing
+
+Defrag cannot be used (it would generate too-big frames), so in-kernel load balancing is incorrect: an IP-only fragment will not reach the same thread as the full-featured packet of the same flow because port information is missing. The solution is eBPF load balancing for IP-pair load balancing without fragmentation:
+
+```yaml
+af-packet:
+  - interface: eth0
+    threads: 16
+    defrag: no
+    cluster-type: cluster_ebpf
+    ebpf-lb-file: /usr/libexec/suricata/ebpf/lb.bpf
+    cluster-id: 98
+    copy-mode: ips
+    copy-iface: eth1
+    buffer-size: 64535
+  - interface: eth1
+    threads: 16
+    cluster-id: 97
+    defrag: no
+    cluster-type: cluster_ebpf
+    ebpf-lb-file: /usr/libexec/suricata/ebpf/lb.bpf
+    copy-mode: ips
+    copy-iface: eth0
+    buffer-size: 64535
+```
+
+The eBPF file `/usr/libexec/suricata/ebpf/lb.bpf` may not be present on disk (see the docs' eBPF/XDP material).
+
+### DPDK IPS mode
+
+DPDK IPS mode works like AF_PACKET IPS mode using two interfaces: packets received on `0000:3b:00.1` are transmitted by `0000:3b:00.0` and vice versa; packets are not altered in this mode. A configuration snippet sets, per interface: `threads: 4`, `promisc: true`, `multicast: true`, `checksum-checks: true`, `checksum-checks-offload: true`, `mempool-size: 262143`, `mempool-cache-size: 511`, `rx/tx-descriptors: 4096`, `copy-mode: ips`, `copy-iface` pointing at the paired NIC, and `mtu: 3000`.
+
+Considerations:
+
+- Paired interfaces must be configured with the **same thread count**.
+- **MTU must be the same** on both paired interfaces.
+- DPDK also requires CPU affinity in the configuration file; for best performance, pin every Suricata worker to a separate CPU core not shared with any other Suricata thread (e.g. management threads):
+
+```yaml
+threading:
+  set-cpu-affinity: yes
+  cpu-affinity:
+    management-cpu-set:
+      cpu: [0]
+    worker-cpu-set:
+      cpu: [2, 4, 6, 8, 10, 12, 14, 16]
+```
+
+### Netmap IPS mode
+
+Netmap IPS also uses paired interfaces: packets received on one interface of a pair are inspected by Suricata and transmitted on the other. `threads: auto` (default) creates one thread per NIC queue; a fixed value like `threads: 1` restricts it. Two-interface example mirrors the AF_PACKET pattern with `copy-mode: ips` / `copy-iface` between `enp6s0f0` and `enp6s0f1`.
+
+**Host stack mode** (interface name contains `^`, e.g. `enp6s0f0^`) does not require a second physical NIC: packets pass through the host OS network protocol stack via a pair of host-stack-mode rings (RX and TX), so other host applications (e.g. a firewall) can still use the traffic. Suricata receives from the rings and, in IPS mode, places packets to transmit back into them. Suricata uses zero-copy mode when `runmode` is `workers`.
+
+Same cautions as AF_PACKET IPS apply: NIC offloads producing oversized datagrams (GRO, LRO, TSO) cause dropped packets, and `stream.inline` must be `auto` or `yes` (default `auto`) for blocking mode.
 
 ## Key Insights
 
-> [!abstract] IPS requires two interfaces or a copy-mode configuration — no single-interface inline
-> Inline IPS cannot work with a single interface; it needs either a pair of physical interfaces (one for inbound, one for outbound) or a host-stack mode that copies and transmits on the same interface. The mode selection determines the topology and required configuration.
-
-1. **Netfilter (iptables/nftables) IPS at Layer-3:**
-   - Requires Suricata compiled with NFQ support (`suricata --build-info` must list NFQ).
-   - Run with `-q` to specify queue numbers: `sudo suricata -c /etc/suricata/suricata.yaml -q 0`.
-   - **iptables example** (gateway scenario):
-     ```bash
-     sudo iptables -I FORWARD -j NFQUEUE
-     sudo iptables -I INPUT -j NFQUEUE
-     sudo iptables -I OUTPUT -j NFQUEUE
-     ```
-   - **iptables filtering** (TCP only, port 80):
-     ```bash
-     sudo iptables -I INPUT -p tcp --sport 80 -j NFQUEUE
-     sudo iptables -I OUTPUT -p tcp --dport 80 -j NFQUEUE
-     ```
-   - IPv6 uses `ip6tables` instead of `iptables`.
-   - **nftables** requires a dedicated chain:
-     ```nft
-     add chain filter IPS { type filter hook forward priority 10; }
-     add rule filter IPS queue
-     ```
-
-2. **NFQUEUE advanced options (iptables/nftables):**
-   - **Load balancing**: queue `num 3-5` distributes across queues 3–5.
-   - **fanout**: uses CPU ID instead of connection hash for mapping packets → queues (improves multi-core scaling).
-   - **bypass**: packet moves on to next table if no userspace listener (prevents downtime when Suricata is down but disables blocking).
-
-3. **AF_PACKET IPS mode (Layer-2 bridge):**
-   - No iptables/nftables rules needed; Suricata copies packets between a pair of interfaces.
-   - Requires two physical interfaces (e.g., eth0, eth1); Suricata acts as a transparent bridge.
-   - Configuration via `af-packet` block in `suricata.yaml`:
-     ```yaml
-     af-packet:
-       - interface: eth0
-         cluster-id: 98
-         copy-mode: ips
-         copy-iface: eth1
-       - interface: eth1
-         cluster-id: 97
-         copy-mode: ips
-         copy-iface: eth0
-     ```
-   - **Critical constraints**: MTU must match on both interfaces; disable GRO/LRO/TSO offloading.
-
-4. **DPDK IPS mode (high-performance Layer-2):**
-   - Similar to AF_PACKET: pair of interfaces, packets copied from one to the other.
-   - Requires DPDK userspace driver binding for NICs.
-   - Example NIC pair configuration:
-     ```yaml
-     dpdk:
-       eal-params: proc-type: primary
-       interfaces:
-         - interface: 0000:3b:00.1
-           copy-mode: ips
-           copy-iface: 0000:3b:00.0
-         - interface: 0000:3b:00.0
-           copy-mode: ips
-           copy-iface: 0000:3b:00.1
-     ```
-   - Requires CPU affinity per worker thread for best performance.
-
-5. **Netmap IPS mode (kernel-bypass, Layer-2):**
-   - Uses pairs of interfaces (or host-stack mode with `^` suffix for same-interface bridging).
-   - Host-stack mode allows other OS apps to see the same packets after Suricata.
-   - Example with host-stack (single interface):
-     ```yaml
-     netmap:
-       - interface: enp6s0f0
-         copy-mode: ips
-         copy-iface: enp6s0f0^
-     ```
-
-> [!warning] stream.inline must be set to `auto` or `yes` for blocking
-> In all IPS modes, Suricata will not drop packets unless `stream.inline` is enabled in `suricata.yaml`. The documentation explicitly recommends `auto` as default.
-
-> [!tip] Copy-mode semantics
-> `copy-mode: ips` honors Suricata's `drop` keyword and blocks matching packets; `copy-mode: tap` allows packets to continue (passive monitoring, no blocking).
-
-## Deep Analysis
-
-### 1. Netfilter vs. AF_PACKET tradeoffs
-
-| Aspect | Netfilter (iptables) | AF_PACKET |
-|--------|---------------------|-----------|
-| Layer | Layer-3 (IP routing path) | Layer-2 (Ethernet bridge) |
-| Dependencies | Standard Linux netfilter | Kernel af-packet support |
-| Complexity | Requires iptables/nft rules | Pure Suricata config |
-| Performance | Moderate (netfilter hook overhead) | High (kernel bypass) |
-| Use case | Gateway protecting downstream hosts | Transparent inline bridge |
-
-For root-ghostproxy's likely M005 gateway deployment, Netfilter is simpler to prototype; AF_PACKET is better for a high-throughput transparent bridge.
-
-### 2. Multi-queue scaling
-
-The pipeline supports multi-queue load balancing (e.g., `queue num 3-5`). To match, Suricata must be invoked with multiple `-q` options:
-```bash
-sudo suricata -q 3 -q 4 -q 5
-```
-Or with `fanout`:
-```bash
-sudo suricata -q 3 -q 4 -q 5 -q 6 fanout
-```
-Each queue can be processed by a separate Suricata worker thread, scaling across CPU cores.
-
-### 3. Interface MTU alignment (AF_PACKET & Netmap)
-
-MTU mismatch causes dropped packets. If upstream devices send jumbo frames (9000 bytes) and the interfaces only support 1500-byte MTU, packets are truncated or dropped silently. Verify with:
-```bash
-ip link show eth0
-ip link show eth1
-```
-Set MTU identically on both pair members:
-```bash
-sudo ip link set dev eth0 mtu 1500
-sudo ip link set dev eth1 mtu 1500
-```
-
-### 4. Host-stack mode caveats (Netmap)
-
-Host-stack mode (`enp6s0f0^`) allows Suricata to inspect and forward packets while other OS services (e.g., firewall, SSH, DNS) also receive them. This is useful for:
-- Running both IPS and IDS on the same interface
-- Testing without full bridge topology
-- Integrating with other host-based security tools
-
-## Open Questions
-
-- **Production-grade fail-open design**: How to configure the gateway so traffic flows even if Suricata crashes? NFQUEUE's `bypass` helps, but is there a systemd-level health check + fallback routing?
-- **Rule sync in IPS mode**: Does `suricata-update` safely apply new rules while the IPS is inline, or does it require a restart that briefly breaks connectivity?
-- **Hardware offload compatibility**: Which NIC offloads (GRO, LRO, TSO, checksum offload) must be disabled for each IPS mode to avoid silent drops?
-- **Firewall coexistence**: How to coordinate iptables/nftables rules (stateful session tracking) with Suricata's IPS blocking to avoid rule ordering conflicts?
-- **Performance tuning**: What are the recommended thread counts, ring buffer sizes, and memory pools for each IPS mode under typical firewall throughput (e.g., 1Gbps vs 10Gbps)?
+1. **Two distinct inline architectures**: Netfilter queueing (L3, keeps the kernel stack in control, flexible per-flow steering via iptables/nft rules) vs. layer-2 copy-mode IPS (bridge-style, Suricata itself copies frames between paired interfaces, no firewall rules needed). Choose based on whether Suricata sits as a gateway/host filter or as an inline bridge.
+2. **Bypass is the availability lever**: without `bypass`, a dead Suricata process blackholes queued traffic (packets to an unlistened queue are dropped); with it, the link fails open but blocking silently disappears — an explicit availability-vs-security trade-off.
+3. **Layer-2 IPS has strict physical constraints**: equal MTU on paired interfaces and disabled oversized-offloads (GRO/LRO/TSO) are mandatory, because the direct copy path cannot transmit frames larger than the physical MTU.
+4. **Blocking mode is a configuration decision, not automatic**: `stream.inline: auto|yes` must be set so Suricata honors `drop` in IPS mode; `copy-mode: tap` deliberately degrades to bridge-only monitoring.
+5. **Scaling layer-2 IPS needs eBPF load balancing**: with `defrag: no`, kernel flow clustering misroutes IP fragments (no port info), so `cluster_ebpf` with an IP-pair load-balancer keeps fragments and full packets on the same thread.
+6. **DPDK IPS demands explicit resource budgeting**: identical thread counts and MTU on paired NICs, dedicated worker cores isolated from management threads, and sized mempools/descriptors — the performance ceiling is higher but so is the configuration surface.
 
 ## Relationships
 
-- BUILDS ON: [[src-suricata|Suricata source-synthesis (Layer 0)]]
-- BUILDS ON: [[src-suricata-install-quickstart|Synthesis: Suricata install + quickstart (Layer-1 instance)]]
-- BUILDS ON: [[src-suricata-yaml-configuration|Synthesis: Suricata YAML configuration (Layer-1)]]
-- USED BY: [[root-ghostproxy-m005-first-specialized-feature-module|M005 — First specialized feature module]]
-- RELATES TO: [[src-polarproxy|PolarProxy synthesis]]
+- COMPLEMENTS: [[src-121-suricatayaml-mdash-suricata-900-dev-documentation|Suricata Configuration]] — inline behaviour is governed by `stream.inline`, `af-packet`/`dpdk`/`netmap` sections, and `copy-mode` settings documented in the suricata.yaml reference
+- COMPLEMENTS: [[src-3-installation-mdash-suricata-900-dev-documentation|Suricata Installation]] — Netfilter/DPDK operation requires building Suricata with NFQ/DPDK support
 
 ## Backlinks
 
-[[Suricata source-synthesis (Layer 0)]]
-[[src-suricata-install-quickstart|Synthesis: Suricata install + quickstart (Layer-1 instance)]]
-[[Synthesis: Suricata YAML configuration (Layer-1)]]
-[[M005 — First specialized feature module]]
-[[PolarProxy synthesis]]
+[[Suricata Configuration]]
+[[src-3-installation-mdash-suricata-900-dev-documentation|Suricata Installation]]

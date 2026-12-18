@@ -439,5 +439,4 @@ When adding a new model: create the page via the model-builder skill (`/build-mo
 [[methodology-artifact-taxonomy-research|Synthesis — Methodology Artifact Taxonomy — Full Spectrum Research]]
 [[src-fowler-structured-prompt-driven-development-spdd|Synthesis — Structured Prompt-Driven Development (SPDD): Thoughtworks' REASONS Canvas + Workflow for Governable AI-Assisted Delivery (Wei Zhang + Jessie Jie Xia, martinfowler.com 2026-04-28)]]
 [[src-awesome-design-md|Synthesis — awesome-design-md — 58 Design Systems for AI Agents]]
-[[src-juliusbrusseecavekit|Synthesis — cavekit (JuliusBrussee, MIT-licensed, v4.0.0 2026-05-04; first public preview v3 2026-04-14): distilled spec-driven development with one durable spec file, three commands, no sub-agents; Caveman encoding (~75% token reduction), pipe-table task/bug tracking, backprop reflex that turns every test failure into spec improvement]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]

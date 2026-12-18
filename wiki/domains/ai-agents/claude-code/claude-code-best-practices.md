@@ -183,7 +183,6 @@ This temporal split explains why Boris's "prototype over PRD" advice doesn't con
 [[model-markdown-as-iac|Model — Markdown as IaC — Design.md and Agent Configuration]]
 [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
 [[per-role-command-architecture|Per-Role Command Architecture]]
-[[src-plannotator|Plannotator — Interactive Plan & Code Review for AI Agents]]
 [[rework-prevention|Rework Prevention]]
 [[skills-architecture-is-dominant-extension-pattern|Skills Architecture Is the Dominant LLM Extension Pattern]]
 [[skills-architecture-patterns|Skills Architecture Patterns]]

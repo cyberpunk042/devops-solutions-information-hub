@@ -1,170 +1,208 @@
 ---
-title: "Synthesis — Cloud Spend Scenarios: OpenRouter vs Ollama Cloud vs Local (K2.6, 2026)"
-aliases:
-  - "Synthesis — Cloud Access Paths for K2.6"
-  - "Cloud Spend Comparison — K2.6"
+title: "Synthesis — AICP Cloud Spend Scenarios (2026-04-24): K2.6 Access-Path Economics, Smart-Routing Scenarios, 92% Reduction vs Prior Baseline"
 type: source-synthesis
 domain: ai-infrastructure
 status: synthesized
 confidence: high
 maturity: seed
-layer: 1
-created: 2026-12-04
-updated: 2026-12-04
+created: 2026-12-18
+updated: 2026-12-18
 sources:
-  - id: doc-aicp-cloud-spend-scenarios-2026-04-24
+  - id: aicp-cloud-spend-scenarios-2026-04-24
     type: documentation
     file: raw/articles/aicp-cloud-spend-scenarios-2026-04-24.md
-    description: "Cost analysis comparing OpenRouter (pay-per-token), Ollama Cloud Pro (flat-rate), and local llama-server for accessing Kimi K2.6 and GLM 4.7. Covers breakeven math, volume-based scenarios, privacy considerations, and routing recommendations."
-    authors:
-      - Claude Opus 4.7 (author, under operator order)
-    published: 2026-04-24
     ingested: 2026-04-23
-    institutions:
-      - AICP project
+    url: "devops-expert-local-ai:docs/CLOUD-SPEND-SCENARIOS-2026-04-24.md"
+    description: "Clean cost analysis of the three cloud/local access paths for K2.6 (and GLM 4.7, other cloud models) from the AICP (AI Cloud Platform) operator analysis of 2026-04-24: OpenRouter pay-per-token vs Ollama Cloud flat-rate vs local llama-server, with breakeven math, workload-to-path routing rules, four projected spend scenarios, and a 5-year cloud-only projection. Standalone economics reference — no mission/hardware bias."
 tags:
-  - cloud-cost
-  - kimi-k2-6
-  - ollama-cloud
-  - openrouter
-  - llama-server
-  - routing-strategy
-  - privacy
   - aicp
-  - 2026-04-24
-  - source-synthesis
+  - cost-analysis
+  - kimi-k2-6
+  - openrouter
+  - ollama-cloud
+  - cloud-routing
+  - token-economics
+  - sovereignty
+  - ai-infrastructure
+  - budget-planning
+relationships:
+  - verb: COMPARES TO
+    targets:
+      - Kimi K2.6 Access Paths — OpenRouter vs Ollama Cloud vs Local KTransformers
+  - verb: RELATES TO
+    targets:
+      - Synthesis — AICP Hardware Build Scenarios — Local K2.6 Inference Platforms
+  - verb: BUILDS ON
+    targets:
+      - Synthesis — AICP Hardware Build Scenarios — Local K2.6 Inference Platforms
 ---
 
-# Synthesis — Cloud Spend Scenarios: OpenRouter vs Ollama Cloud vs Local (K2.6, 2026)
+# Synthesis — AICP Cloud Spend Scenarios (2026-04-24): K2.6 Access-Path Economics, Smart-Routing Scenarios, 92% Reduction vs Prior Baseline
+
+> [!info] Source Reference
+>
+> | Attribute | Value |
+> |-----------|-------|
+> | Title | CLOUD-SPEND-SCENARIOS-2026-04-24 |
+> | Project | AICP (AI Cloud Platform), operator stack `devops-expert-local-ai` |
+> | Date | 2026-04-24 |
+> | Type | Strategic cost-analysis document (standalone economics reference) |
+> | Scope | K2.6 + GLM 4.7 + other cloud models, three access paths |
+> | Companions | `HARDWARE-BUILD-SCENARIOS-2026-04-24.md`, `SESSION-2026-04-24-HANDOFF.md`, `MODEL-ECOSYSTEM-FULL-MAP-2026-04-24.md`, `SCALING-PROJECTION-5YR-2026-04-24.md` |
+> | Prior baseline | ~$540 CAD/mo (Anthropic Opus sub + one other AI sub/API), currently disabled |
 
 ## Summary
 
-This synthesis documents a detailed cost analysis of three access paths for K2.6 and GLM 4.7 inference: **OpenRouter** (pay-per-token), **Ollama Cloud Pro** (flat-rate $27 CAD/mo), and **local llama-server** (electricity-only). The analysis identifies a 92% cost reduction opportunity (~$492 CAD/yr vs prior $6,480 CAD/yr baseline) through smart routing without hardware investment. Key findings: OpenRouter is cheapest at low volume (<1M tokens/mo), Ollama Cloud wins above ~5–6M output tokens/mo, and local serves sovereignty-critical work. The operator's prior $540/mo pattern implies ~112M tokens/mo, where Ollama Cloud would cost only ~$27/mo — a 20× savings. Critical guardrail: Ollama Cloud's shared pool makes it unsuitable for employer/ client work, even when cost-advantaged.
+This AICP document is a clean, bias-free economic analysis of the three paths to reaching K2.6 (and other cloud models): **OpenRouter** (pay-per-token), **Ollama Cloud Pro** (flat-rate), and **local llama-server** (electricity only). It establishes the token-volume breakeven math (~5.6M output tokens/mo between flat-rate and per-token), maps workload types to allowed paths under an operator privacy rule (no employer/client work through Ollama Cloud's shared pool), projects four realistic spend scenarios ($10–600+ CAD/mo), and shows that **smart cloud routing cuts the operator's prior $540/mo baseline to ~$41/mo at the active-developer profile — a 92% reduction ($2,460 over 5 years vs $32,400)** — with the single highest-ROI action being the switch from single-provider habit to smart-routed tiering, zero hardware required.
 
-## Source Reference
+---
 
-> [!info] Source card
+## The Three Access Paths
+
+### Path A — OpenRouter (pay-per-token)
+
+- **K2.6 pricing**: $0.80 USD/M input + $3.50 USD/M output ≈ $1.10 / $4.80 CAD; typical 30/70 in/out mix → **~$4 CAD per 1M tokens**
+- **Catalog**: 300+ models (GPT-5, Claude, Llama, Qwen, others) at varying prices
+- **AICP integration**: already shipped as `k2_6_openrouter` backend (E011-m002 done)
+- **Privacy posture**: medium — can pin specific providers via OpenRouter routing options
+- **Swarm support**: passes through Moonshot's native swarm API
+
+### Path B — Ollama Cloud Pro (flat-rate)
+
+- **Price**: $20 USD/mo ≈ **$27 CAD/mo**, unlimited K2.6 + GLM 4.7 + Kimi K2.6-Coder + other Ollama cloud models
+- **Throughput**: shared pool, datacenter-class
+- **AICP integration**: not yet built — needs an `ollama_cloud` backend adapter (`OLLAMA_API_KEY` already in operator's `.env`)
+- **Privacy posture**: LOW — shared pool, opaque provider routing; the brain's source article frames it as "prototyping only"
+- **Swarm support**: untested — flagged as unknown
+
+### Path C — Local llama-server (current deployment)
+
+- **Cost**: electricity only (~$300 CAD/yr at 24/7 operation)
+- **Throughput**: ~0.3 tok/s today on X299 + 64 GB hardware; expected ~1–3 tok/s after tuning
+- **AICP integration**: `k2_6_local` backend enabled and operational (cold call needs >600 s timeout)
+- **Privacy posture**: HIGH — never leaves the machine
+- **Swarm support**: full model capability exposed
+
+---
+
+## Breakeven Math
+
+The $27 CAD/mo flat rate buys the equivalent of ~5.6M output tokens/mo at OpenRouter's ~$4.80 CAD/M output pricing; at a typical 30/70 mix that's **~8M total tokens/month breakeven**.
+
+> [!abstract] Volume-based cost comparison (CAD, output tokens)
 >
-> | Field | Value |
-> |-------|-------|
-> | **Title** | Cloud Spend Scenarios — K2.6 via OpenRouter vs Ollama Cloud vs Local |
-> | **Type** | Documentation (operator directive cost analysis) |
-> | **Author** | Claude Opus 4.7 (under operator order) |
-> | **Date** | 2026-04-24 |
-> | **Institution** | AICP project |
-> | **Models** | Kimi K2.6, GLM 4.7, Kimi K2.6-Coder |
-> | **Scope** | Cost, throughput, privacy, routing decisions |
+> | Output tokens/mo | OpenRouter | Ollama Cloud | Cheaper | Delta |
+> |---|---|---|---|---|
+> | 1M | $4.80 | $27 | OpenRouter | −$22.20 |
+> | 3M | $14.40 | $27 | OpenRouter | −$12.60 |
+> | **5.6M (breakeven)** | **$27** | **$27** | tie | $0 |
+> | 30M | $144 | $27 | Ollama Cloud | −$117 |
+> | 50M | $240 | $27 | Ollama Cloud | −$213 |
+> | 100M | $480 | $27 | Ollama Cloud | −$453 |
+
+Calibration anchors from the doc: light chat ≈ 100k–500k output/mo; a heavy Claude-Code day (8×200k sessions) ≈ 48M/mo; one 24/7 fleet agent ≈ 3.6M/mo; ten fleet agents ≈ 36M/mo; a 300-agent one-shot swarm ≈ 12M tokens per task.
+
+Takeaways: <1M/mo → OpenRouter cheaper; 1–5M/mo → roughly tie (slight OR edge); >6M/mo → Ollama Cloud wins by a lot; >50M/mo → Ollama Cloud is 9–20× cheaper. The operator's prior $540/mo baseline, if it had been all K2.6, implied ~112M tokens/mo — deep into Ollama-Cloud-advantage territory (would have been ~$27/mo, a 20× saving).
+
+---
+
+## Privacy / Sovereignty Routing Rules
+
+The doc encodes an operator rule captured in the brain's comparison page:
+
+> [!warning] "Do not use Ollama Cloud for employer-adjacent work with private repos, regardless of cost math."
+>
+> Ollama Cloud is a shared inference pool with opaque provider routing; a single misrouted session could send private-repo context through it. **Route by session context, not preference or cost alone.** The anti-pattern to avoid is "default Ollama Cloud to always on" — the flat rate makes it cheap and `ollama launch` makes it trivially easy, which is exactly what creates the risk.
+
+Authoritative workload → path mapping:
+
+| Workload | Allowed paths |
+|---|---|
+| Wiki research, open-source reading, general learning | Any (Ollama Cloud, OpenRouter, Local) |
+| Personal prototypes, experimental builds | Ollama Cloud (best $/token at volume) |
+| AICP development (operator's own stack) | OpenRouter preferred (per-request cost visibility helps self-measurement) |
+| Employer work, private repos, client code | OpenRouter with pinned vetted provider, OR Local |
+| Monetizable work, audit-requiring sessions | OpenRouter with pinned provider |
+| Offline / travel / outage resilience | Local only |
+| 300-agent swarm orchestration | OpenRouter (swarm passes through) or Local (Ollama Cloud untested) |
+| Large batch experimentation, no sensitive data | Ollama Cloud (cheapest at volume) |
+
+---
+
+## Projected Spend Scenarios (smart routing)
+
+| Scenario | Profile | Monthly tokens | Routing mix | Monthly cost |
+|---|---|---|---|---|
+| A — Light personal | ex-current habit, occasional dev | ~2M | 100% OpenRouter K2.6 | ~$10 |
+| B — Active developer (likely real use) | daily AICP dev + fleet experiments + occasional client work | ~15M | 70% Ollama Cloud / 20% OR pinned (~$14) / 10% Local | ~$41 |
+| C — Fleet-scaled (10 agents daily) | AICP + 10 fleet agents | ~50M | 80% Ollama Cloud / 15% OR (~$36) / 5% Local | ~$63 |
+| D — Heavy swarm + enterprise (theoretical) | 300-agent runs + multi-user + enterprise | ~300M | 50% Ollama Cloud / 40% OR (~$576) / 10% Local | ~$600+ |
+
+At Scenario D only, local hardware investment starts to make serious economic sense; at A, B, and C it does not.
+
+### 5-year cloud-only projection
+
+| Scenario | Monthly | 5-year cost (CAD) |
+|---|---|---|
+| A: Light personal | $10 | $600 |
+| B: Active developer | $41 | $2,460 |
+| C: Fleet-scaled | $63 | $3,780 |
+| D: Heavy swarm/enterprise | $600+ | $36,000+ |
+| Prior baseline (unchanged) | $540 | $32,400 |
+
+> [!tip] Smart routing (Scenario B) delivers a **92% reduction** from the prior pattern — $2,460 over 5 years vs $32,400.
+
+Annual comparison at realistic use: Anthropic-only $6,480/yr; OpenRouter-only ~$720; Ollama-Cloud-only $324; smart-routing mix **$492**. At heavy use (Scenario C): $6,480+ / ~$2,160 / $324 / **$756**.
+
+---
+
+## Action Plan and Decision Tree
+
+**Immediate — stop the cost bleed**: (1) don't renew the Anthropic Opus subscription when it lapses (~$240/mo saved); (2) activate Ollama Cloud Pro ($27/mo) for personal/AICP/research; (3) keep OpenRouter K2.6 for client/sovereignty-required work with a specific provider pinned via the `:provider` routing modifier; (4) keep local K2.6 running as sovereignty fallback (no recurring cost).
+
+**Medium — enable routing**: build AICP's `ollama_cloud` backend adapter (mirroring `k2_6_openrouter`, pointing at `https://api.ollama.com` or `localhost:11434` via `ollama launch`); add it to `config/default.yaml` backends + tier_map; route by complexity + privacy context (wiki/research/prototype → `ollama_cloud`; AICP dev → `k2_6_openrouter` for cost visibility; client/private → `k2_6_local` first, fallback `k2_6_openrouter` with provider pin); document per-session profile routing.
+
+**Long — monitor and adjust**: track monthly token volume per tier (`aicp --routing-report`, E011-m005); add OpenRouter overflow if Ollama volume exceeds what the flat rate sustains (they may throttle at very high volume); if the local tier sits <5% of requests, reconsider keeping the 53 GB RSS llama-server running when Windows needs memory.
+
+The doc's per-session decision tree: employer/client/monetizable → OpenRouter pinned or Local; heavy volume (>5M output this session) → Ollama Cloud Pro; need per-request audit trail → OpenRouter; offline/sovereignty-mandatory → Local only; otherwise AICP dev → OpenRouter (cost visibility), research/prototype/volume → Ollama Cloud Pro.
+
+---
 
 ## Key Insights
 
-### 1. Breakeven at ~5.6M Output Tokens/Month
+1. **Cost and privacy are separate axes; route on both.** The flat-rate path is cheapest at volume but LOW privacy; the itemized path costs more but supports pinned providers and audit trails. The doc refuses to collapse them into one "best path" — workload class decides first, volume decides second.
 
-Ollama Cloud Pro's $27 CAD/mo flat rate equals OpenRouter's blended cost (~$4.80 CAD per M output tokens) at approximately **5.6M output tokens per month** (or ~8M total tokens with 30%/70% input/output mix). Below this threshold, OpenRouter is cheaper; above it, Ollama Cloud wins decisively.
+> [!tip] The single highest-ROI action from the entire analysis: switch from single-provider habit to smart-routed cloud-only tiering. Saves ~$6,000 CAD/year with zero hardware risk, preserves the mission (K2.6 everywhere, no Anthropic dependency), and keeps options open for hardware later.
 
-### 2. Volume-Based Cost Classification
+2. **Flat-rate beats per-token only above ~5.6M output tokens/mo** — below that, pay-per-token is strictly cheaper, and "flat rate is always cheaper" is false for light users.
 
-| Monthly output tokens | Cheapest path | Cost (CAD) |
-|-----------------------|---------------|-----------|
-| 100k–1M | OpenRouter | $0.48–$4.80 |
-| 3M–5M | Roughly tied | $14.40–$24 |
-| >6M | Ollama Cloud | $27 flat |
-| >50M | Ollama Cloud | 9–20× cheaper than OpenRouter |
+3. **The prior $540/mo baseline was ~20× overpriced for the actual workload** if that spend was K2.6-class volume; the baseline measured habit, not tokens.
 
-The operator's prior $540/mo baseline (~112M tokens/mo) places them deep in Ollama Cloud's advantage zone.
+4. **The "always on" anti-pattern is a privacy incident waiting to happen** — convenience (flat rate + trivial launch command) is precisely what makes accidental misrouting likely.
 
-### 3. Privacy-Sovereignty Routing Rules
+5. **Local throughput reality gates sovereignty claims** — at 0.3–1 tok/s on current hardware, most work still goes to cloud anyway; local is a fallback tier, not a daily driver, until hardware improves (see the companion hardware analysis for when that happens).
 
-**Strict separation**:
-- **Personal/research/prototypes**: Ollama Cloud (best $/token, flat rate absorbs volume)
-- **AICP dev (self-projects)**: OpenRouter preferred (per-request cost visibility)
-- **Client/private/employer work**: OpenRouter with pinned provider OR Local (Ollama Cloud forbidden)
-- **Offline/travel/resilience**: Local only
-- **300-agent swarm**: OpenRouter (native swarm API) or Local (Ollama Cloud untested)
+6. **Scope boundary**: this doc answers only "which cloud path per session" — the hardware-buy question, local-state question, and the 2-day wrong-path postmortem are explicitly deferred to the three companion documents.
 
-> **Prohibition**: Ollama Cloud is forbidden for employer/client/monetizable work regardless of cost, as its shared pool has opaque routing and the Njenga source article explicitly labels it "prototyping only."
+---
 
-### 4. Smart Routing Mix Achieves 92% Reduction
+## Open Questions
 
-**Operator baseline**: $540 CAD/mo (Anthropic Opus + another subscription) → $6,480 CAD/yr  
-**Smart routing mix (Scenario B)**: $41 CAD/mo → $492 CAD/yr  
-**Savings**: ~$6,000 CAD/year with zero hardware risk.
+> [!question] Untested assumptions carried by the doc (Requires: monitoring data)
+>
+> - Does Ollama Cloud throttle or degrade at sustained very-high volume (fleet scale)? The doc assumes overflow to OpenRouter may be needed but has no measurement.
+> - Is Ollama Cloud's swarm support functional at all? Flagged "untested" — relevant to any 300-agent orchestration plan.
+> - Will the `ollama_cloud` AICP backend adapter (medium-term action) actually get built, and does routing-by-context hold up in practice?
 
-### 5. Local Hardware Not Yet Economically Compelling
-
-At realistic use profiles (A–C, up to ~50M tokens/mo), cloud-only smart routing is cheaper than hardware investment. Only at Scenario D (>300M tokens/mo) does local start to make economic sense — though it remains an option for sovereignty, not cost.
-
-## Cost Scenarios (CAD/yr)
-
-| Scenario | Description | Monthly tokens | Monthly cost | Annual cost |
-|----------|-------------|----------------|--------------|-------------|
-| A | Light personal (2M output) | 2M | ~$10 | $600 |
-| B | Active developer (15M output) | 15M | ~$41 | $492 |
-| C | Fleet-scaled (50M output) | 50M | ~$63 | $756 |
-| D | Heavy swarm/enterprise (300M+) | 300M+ | ~$600+ | $7,200+ |
-| Baseline | Prior Anthropic pattern | ~112M | $540 | $6,480 |
-
-## Deep Analysis
-
-### Access Path Profiles
-
-| Path | Model coverage | Cost model | Throughput | Privacy | AICP backend |
-|------|----------------|-----------|------------|---------|--------------|
-| OpenRouter | 300+ models | Pay-per-token (~$4.80 CAD/M output) | Per-request, variable | Medium (provider pin possible) | `k2_6_openrouter` enabled |
-| Ollama Cloud Pro | K2.6, GLM 4.7, Kimi K2.6-Coder | Flat $27 CAD/mo | Shared pool | Low (shared pool, opaque routing) | `ollama_cloud` not yet built |
-| Local llama-server | K2.6 only | Electricity (~$300 CAD/yr) | ~0.3 tok/s (unoptimized), ~1-3 tok/s (tuned) | High (never leaves machine) | `k2_6_local` enabled |
-
-### Routing Decision Tree
-
-```
-Starting a session. Does the workload involve:
-
-├── Employer repos / client code / monetizable output?
-│   ├── YES → OpenRouter K2.6 with vetted provider
-│   │        OR Local K2.6 (offline / sovereignty)
-│   └── NO → continue
-│
-├── Expected heavy volume (> 5M output tokens this session)?
-│   ├── YES → Ollama Cloud Pro (best $/token above breakeven)
-│   └── NO → continue
-│
-├── Need per-request cost tracking / audit trail?
-│   ├── YES → OpenRouter (itemized visibility)
-│   └── NO → continue
-│
-├── Working offline / no internet / sovereignty mandatory?
-│   ├── YES → Local K2.6 only
-│   └── NO → continue
-│
-└── Default for personal/research/AICP dev:
-    → OpenRouter K2.6 for AICP dev (cost visibility)
-    → Ollama Cloud Pro for research/prototype/volume
-```
-
-### AICP Implementation Tasks
-
-1. **Immediate** — Stop cost bleed:
-   - Don't renew Anthropic Opus (saves ~$240/mo)
-   - Activate Ollama Cloud Pro ($27 CAD/mo)
-   - Keep OpenRouter K2.6 for client/sovereignty work (with provider pin)
-   - Keep local K2.6 as sovereignty fallback
-
-2. **Medium** — Enable routing:
-   - Build `ollama_cloud` backend adapter (mirrors `k2_6_openrouter`)
-   - Add `ollama_cloud` to `config/default.yaml` backends + tier_map
-   - Update tier_map to route by complexity + privacy context
-   - Document per-session routing policy in AICP
-
-3. **Long** — Monitor and adjust:
-   - Track monthly token volume per tier (`aicp --routing-report`)
-   - If Ollama Cloud volume exceeds flat-rate sustainability, add OpenRouter overflow
-   - If local tier <5% utilization, reconsider keeping 53GB llama-server running
+---
 
 ## Relationships
 
-- **ENABLES** [[aicp-routing]] — Smart routing requires backend adapter and tier_map configuration
-- **RELATES TO** [[aicp-postmortem-2026-04-24-k26-local-wrong-path]] — Local K2.6 context from postmortem
-- **RELATES TO** [[aicp-hardware-build-scenarios-2026-04-24]] — Hardware feasibility vs cloud routing
-- **RELATES TO** [[aicp-session-2026-04-24-handoff]] — Current state of local K2.6 and token balances
-- **SOURCES** [[local-inference]] — Local llama-server requirements and tuning
-- **SOURCES** [[ollama-cloud]] — Ollama Cloud Pro specifications and limitations
-- **SOURCES** [[openrouter]] — OpenRouter pricing and provider routing modifiers
+- COMPARES TO: [[kimi-k2-6-access-paths-openrouter-ollama-cloud-local|Kimi K2.6 Access Paths — OpenRouter vs Ollama Cloud vs Local KTransformers]] — this doc is the 2026-04-24 standalone economics that the comparison page operationalizes as a per-session decision flow
+- RELATES TO: [[src-aicp-hardware-build-scenarios-2026-04-24|Synthesis — AICP Hardware Build Scenarios]] — companion document; hardware break-even cloud spend (~$256–995 CAD/mo by tier) is the other half of the build-vs-rent question
+- BUILDS ON: [[src-aicp-hardware-build-scenarios-2026-04-24|Synthesis — AICP Hardware Build Scenarios]] — the cloud-economics baseline against which hardware TCO is judged
+
+## Backlinks
+
+[[kimi-k2-6-access-paths-openrouter-ollama-cloud-local|Kimi K2.6 Access Paths — OpenRouter vs Ollama Cloud vs Local KTransformers]]
+[[Synthesis — AICP Hardware Build Scenarios]]

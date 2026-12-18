@@ -120,4 +120,4 @@ All decisions are easy to reverse:
 [[hooks-lifecycle-architecture|Hooks Lifecycle Architecture]]
 [[claude-code-skills|Claude Code Skills]]
 [[claude-code-best-practices|Claude Code Best Practices]]
-[[src-plannotator|Plannotator — Interactive Plan & Code Review for AI Agents]]
+[[Plannotator — Interactive Plan & Code Review for AI Agents]]

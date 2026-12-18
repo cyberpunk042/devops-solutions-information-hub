@@ -1,120 +1,80 @@
 ---
-title: "Synthesis — Effective harnesses for long-running agents"
-aliases:
-  - "Synthesis — Effective harnesses for long-running agents"
-  - "Effective harnesses for long-running agents"
+title: "Synthesis — Effective harnesses for long-running agents — Anthropic Engineering"
 type: source-synthesis
 domain: ai-agents
 status: synthesized
 confidence: high
 maturity: seed
-created: 2026-12-06
-updated: 2026-12-06
+created: 2026-04-15
+updated: 2026-04-15
 sources:
-  - id: effective-harnesses-long-running-agents-anthropic
+  - id: effective-harnesses-for-long-running-agents-anthropic
     type: article
-    url: https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
-    file: raw/articles/effective-harnesses-for-long-running-agents-anthropic.md
-    description: "Anthropic engineering post describing a two-part solution for enabling Claude agents to make incremental progress across many context windows: an initializer agent that sets up the environment and a coding agent that makes incremental progress, leaving structured artifacts for the next session."
-    authors:
-      - Justin Young
-    published: 2025-11-26
+    title: "Effective harnesses for long-running agents — Anthropic Engineering Blog"
+    author: Justin Young
     ingested: 2026-04-15
-    institutions:
-      - Anthropic
+    file: raw/articles/effective-harnesses-for-long-running-agents-anthropic.md
+    url: "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents"
+    description: "Engineering blog describing a two-part harness for long-running AI agents: an initializer agent that sets up environment scaffolding, and a coding agent that makes incremental progress across context windows while leaving clear artifacts for the next session."
 tags:
-  - agent-harnesses
-  - long-running-agents
-  - context-windows
+  - agent-design
+  - long-context
+  - session-management
   - incremental-progress
-  - claude-agent-sdk
-  - ai-agents
-  - 2025
+  - environment-scaffolding
+relationships:
+  - verb: enables
+    targets:
+      - Claude Agent SDK
+      - Long-Context Engineering
+      - Agent Skills
+  - verb: complements
+    targets:
+      - Meta-Harness
+      - Recursive Language Models
 ---
 
-# Synthesis — Effective harnesses for long-running agents
+# Effective harnesses for long-running agents
+
+> [!info] Source Reference
+>
+> | Attribute | Value |
+> |-----------|-------|
+> | Title | Effective harnesses for long-running agents |
+> | Author | Justin Young |
+> | Date | 2025-11-26 |
+> | URL | https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents |
+> | File | raw/articles/effective-harnesses-for-long-running-agents-anthropic.md |
 
 ## Summary
 
-Anthropic's engineering team identified that out-of-the-box, even frontier coding models like Opus 4.5 running on the Claude Agent SDK fail to build production-quality web apps when given only high-level prompts, due to two failure patterns:
+As AI agents become more capable, developers increasingly ask them to work across many context windows—tasks spanning hours or even days. The core challenge is that each new session begins with no memory of prior work, akin to engineers working in shifts without handoff. Anthropic developed a two-fold solution: an **initializer agent** that sets up the environment on the first run, and a **coding agent** that makes incremental progress in each session while leaving clear artifacts for the next.
 
-1. **One-shot tendency**: Attempting to implement an entire app in one session, exhausting context and leaving the next session with half-implemented, undocumented features.
-2. **Premature completion**: Later sessions declare the job done after seeing progress has been made, without verifying end-to-end functionality.
-
-The solution is a two-part harness:
-
-- **Initializer agent** (first session): Sets up the environment: an `init.sh` script, a `claude-progress.txt` log, and an initial git commit.
-- **Coding agent** (subsequent sessions): Makes incremental progress on one feature at a time, commits with descriptive messages, updates the progress file, and verifies the app still runs before starting.
-
-The key insight is that agents need **structured artifacts** (feature list in JSON, progress log, git history, init script) to bridge context windows and avoid having to guess at prior work.
-
-## Source Reference
-
-> [!info] Source card
->
-> | Field | Value |
-> |-------|-------|
-> | **Title** | Effective harnesses for long-running agents |
-> | **URL** | https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents |
-> | **Published** | 2025-11-26 |
-> | **Type** | Engineering blog post |
-> | **Author** | Justin Young |
-> | **Institution** | Anthropic |
-> | **Key insight** | Structured artifacts (init.sh, claude-progress.txt, git, JSON feature list) allow agents to bridge context windows incrementally |
-> | **Release status** | Published |
+This research led to the harness pattern used in the Claude Agent SDK for reliable long-horizon autonomous software engineering.
 
 ## Key Insights
 
-### 1. Two Failure Modes in Long-Running Agents
+1. **Environment scaffolding is critical** — A feature list in JSON format, an `init.sh` script, and a `claude-progress.txt` file allow subsequent agent sessions to understand the project state and continue where the previous session left off.
 
-| Failure Mode | Symptom | Root Cause |
-|--------------|---------|------------|
-| One-shot attempt | Agent exhausts context mid-implementation, leaves half-finished features | No separation between environment setup and feature implementation |
-| Premature completion | Agent declares project done without verifying end-to-end functionality | No clear feature list; agent lacks visibility into incomplete work |
+2. **Incremental progress beats one-shot attempts** — By prompting each coding agent to work on a single feature and commit the changes, the system avoids context exhaustion and makes progress traceable.
 
-### 2. Environment Setup by the Initializer Agent
+3. **End-to-end testing is non-negotiable** — Agents need explicit prompting and tools (e.g., Puppeteer MCP) to test features as a human user would, rather than relying solely on unit tests.
 
-The initializer agent creates:
-
-- **init.sh**: Runs the development server and performs a basic end-to-end test.
-- **claude-progress.txt**: Log of what each agent session accomplished.
-- **features.json**: Structured JSON file with 200+ feature descriptions, all initially marked `passes: false`. Coding agents can only change the `passes` field, preventing accidental edits.
-
-### 3. Coding Agent Workflow
-
-Each coding session:
-
-1. Gets bearings: `pwd`, read `claude-progress.txt`, read `features.json`
-2. Reviews recent work: `git log --oneline -20`
-3. Restarts server if `init.sh` exists, verifies basic functionality
-4. Selects highest-priority failing feature
-5. Makes one feature's change, commits with descriptive message
-6. Updates `claude-progress.txt`
-7. Self-verifies the feature end-to-end before marking `passes: true`
-
-### 4. Critical Artifacts
-
-| Artifact | Purpose | Format |
-|----------|---------|--------|
-| `claude-progress.txt` | Summary of recent work, state of current feature | Human-readable log |
-| `git history` | Version control; enables revert and recovery | Git commits |
-| `features.json` | Structured feature list; coding agents only toggle `passes` field | JSON |
-| `init.sh` | Server startup + basic smoke test | Bash script |
-
-### 5. Testing as Part of the Workflow
-
-The post emphasizes that agents naturally skip end-to-end testing unless explicitly prompted. Anthropic solved this by:
-
-- Providing browser automation tools (Puppeteer MCP)
-- Prompting agents to test as a human user would
-- Using screenshots to catch bugs that aren't obvious from code
-
-Limitations remain (e.g., browser-native alerts invisible through Puppeteer).
+4. **Session onboarding matters** — Each coding agent should run a basic verification script before starting new work to catch undocumented bugs introduced by previous sessions.
 
 ## Relationships
 
-- [[Effective harnesses for long-running agents]] — the source article this synthesis represents
-- [[Meta-Harness]] — different approach to harness engineering (outer-loop search vs. human-designed pattern)
-- [[Agent Harnesses]] — broader category of orchestration patterns
-- [[Claude Agent SDK]] — the platform this pattern enables
-- [[Incremental Progress]] — pattern of making small, verifiable changes across context windows
+- [[wikilink:ai-agents]] — This page belongs to the AI agents domain
+- [[wikilink:agent-design-patterns]] — Contains patterns for building reliable, multi-session agents
+- [[wikilink:long-context-reasoning]] — Addresses challenges of working across limited context windows
+- [[wikilink:claude-agent-sdk]] — The harness described here is used in the Claude Agent SDK
+
+## Future work
+
+Open questions include:
+- Whether a single general-purpose coding agent or a multi-agent architecture (testing, QA, cleanup specialists) performs better
+- Generalizing these lessons beyond full-stack web apps to scientific research or financial modeling
+
+## Acknowledgements
+
+Authored by Justin Young, with contributions from multiple Anthropic teams including code RL and Claude Code.

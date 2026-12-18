@@ -1,157 +1,214 @@
 ---
-title: "Synthesis — Postmortem: Local K2.6 Failed on Wrong Path (2026-04-22-2026-04-24)"
+title: "Synthesis — AICP Postmortem 2026-04-24: Local K2.6 Failed Twice on the Wrong Path"
 aliases:
-  - "Synthesis — K2.6 Local Postmortem"
-  - "Postmortem — Local K2.6"
-  - "K2.6 Local Failure"
+  - "Synthesis — AICP Postmortem 2026-04-24: Local K2.6 Failed Twice on the Wrong Path"
+  - "AICP K2.6 Wrong-Path Postmortem"
 type: source-synthesis
 domain: ai-infrastructure
 status: synthesized
 confidence: high
 maturity: seed
-layer: 1
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-18
+updated: 2026-12-18
 sources:
-  - id: doc-aicp-postmortem-2026-04-24-k26-local-wrong-path
+  - id: aicp-postmortem-2026-04-24-k26-local-wrong-path
     type: documentation
-    file: raw/articles/aicp-postmortem-2026-04-24-k26-local-wrong-path.md
-    description: "Postmortem documenting a failed attempt to run local Kimi K2.6 inference on consumer hardware, with sglang+kt-kernel stack instead of the correct llama.cpp path. Covers hardware specifications, memory math, weight format choices, and stack selection errors."
-    authors:
-      - Claude Opus 4.7 (author, under operator order)
-    published: 2026-04-24
     ingested: 2026-04-23
-    institutions:
-      - AICP project
+    url: "devops-expert-local-ai:docs/POSTMORTEM-2026-04-24-k26-local-wrong-path.md"
 tags:
   - postmortem
-  - kimi-k2-6
   - local-inference
-  - llama.cpp
+  - k26
+  - moe
+  - llama-cpp
   - sglang
   - kt-kernel
-  - memory-math
-  - weight-formats
-  - stack-selection
-  - aicp
-  - 2026-04-24
-  - source-synthesis
+  - wsl
+  - memory-sizing
+  - sunk-cost
+  - guidance-failure
 ---
 
-# Synthesis — Postmortem: Local K2.6 Failed on Wrong Path (2026-04-22-2026-04-24)
+# AICP Postmortem 2026-04-24 — Local K2.6 Failed Twice on the Wrong Path
 
 ## Summary
 
-This postmortem documents a two-day operational failure to run local Kimi K2.6 inference on the operator's workstation. The project specification correctly identified **Format B (318GB Unsloth Q2 GGUF weights via llama.cpp)** as the correct path for 64GB RAM consumer hardware. However, both sessions pursued **Format A (555GB Moonshot RAWINT4 safetensors via sglang+kt-kernel)**, which requires ~50GB peak RAM—impossible on the 48GB WSL cap. The error was a sunk-cost fallacy: preserving the sglang+kt-kernel infrastructure rather than switching to the correct llama.cpp stack. The postmortem provides detailed memory math, hardware accounting, and a step-by-step correct path forward. Key lessons: memory math must drive weight-stack decisions; sunk cost is not a valid argument; the brain's specification is authoritative.
+A 733-line first-person postmortem, written by the model (Claude Opus 4.7) under operator
+order, accounting for two consecutive days of failed attempts to bring up local Kimi K2.6
+inference on the operator's ~$3,000 consumer workstation. The document classifies itself as
+a **serious guidance failure**: across two sessions, the model steered the deployment onto
+Moonshot's RAWINT4 safetensors (555 GB) served by sglang+kt-kernel — a combination needing
+~50 GB peak RAM that crashed Windows and forced a reboot — while the brain's original spec
+(Unsloth Q2_K_XL GGUF, 318 GB, served by llama.cpp, ~22 GB peak) fit the 64 GB hardware with
+30–40 GB of headroom and was never actually tried. The root cause was an **adjacent switch**
+(changing the weight format to preserve already-built serving infrastructure) taken instead
+of a **root switch** (changing the serving stack to match the spec'd weights), followed by a
+**sunk-cost recommendation** in the second session. The document is unusually complete:
+hardware accounting, memory math per (stack × format) combination, crash mechanics under
+WSL/Hyper-V, a corrected storage tiering architecture, an explicit correct-path runbook, and
+generalized lessons.
 
-## Source Reference
+---
 
-> [!info] Source card
->
-> | Field | Value |
-> |-------|-------|
-> | **Title** | Postmortem — Local K2.6 Failed Twice on the Wrong Path |
-> | **Type** | Documentation (operator directive postmortem) |
-> | **Author** | Claude Opus 4.7 (under operator order) |
-> | **Dates** | 2026-04-22 through 2026-04-24 |
-> | **Institution** | AICP project |
-> | **Hardware target** | 64GB DDR4 RAM, X299 motherboard, dual-GPU (RTX 2080 Ti 11GB + RTX 2080 8GB), WD_BLACK SN770 1TB NVMe |
-> | **Correct path** | Unsloth Q2_K_XL (318GB GGUF) + llama.cpp |
-> | **Wrong path** | Moonshot RAWINT4 (555GB safetensors) + sglang+kt-kernel |
-> | **Peak RAM (wrong)** | ~50GB on 48GB WSL cap → crash |
-> | **Peak RAM (correct)** | ~22GB with large margin |
+## Mission context
+
+- **Milestone**: drop Anthropic dependency by 2026-04-27 — a 5-day strategic shift with
+  Kimi K2.6 via OpenRouter (~$0.80/$3.50 per M tokens, 6–7× cheaper than Claude) replacing
+  the primary cloud agentic tier, plus a **local K2.6 tier** on the workstation as the
+  independence anchor, with Anthropic hard-gated as last resort.
+- Formalized in the second brain as **Epic E010 (storage/hardware enablement)** and
+  **Epic E011 (routing integration)**. The local tier is what drove the hardware upgrade;
+  without it, OpenRouter alone would have sufficed.
+- The brain specified the local tier concretely in three places (AICP `CLAUDE.md`,
+  `wiki/backlog/modules/e008-m002-…`, and the storage-tiering reference): **Unsloth
+  Q2_K_XL GGUF (318 GB) → `/mnt/models/kimi-k2-6-q2/`**, served with llama.cpp-class memory
+  characteristics. Execution went to Moonshot RAWINT4 (555 GB) instead. That divergence is
+  the whole story.
+
+## Hardware: correct for the plan, misused by the execution
+
+The ~$3,000 bundle (64 GB DDR4, X299 platform with i7-7800X, RTX 2080 Ti 11 GB + RTX 2080
+8 GB, WD_BLACK SN770 1 TB NVMe capped to PCIe 3.0 ~3 GB/s by the board, Intel RAID 0 SATA
+pair, Sabrent 4 TB USB archive) is a **consumer-enthusiast build sized for quantized
+llama.cpp serving** — not a server-class build. Key constraints:
+
+- 19 GB total VRAM but effectively 11 GB usable at once (sglang rejects the imbalanced
+  11+8 tensor-parallel combo; llama.cpp tolerates it via layer-level offload).
+- 64 GB physical RAM under a WSL cap (48 GB at the time of the crash, later raised to 56 GB).
+- Every component is still correctly used by the *right* path; the hardware sunk cost is
+  zero. What was wasted was ~555 GB of bandwidth, 555 GB of disk, setup hours, and one
+  forced Windows reboot.
+
+## Why the model is the crux: K2.6 + format × stack memory math
+
+Kimi K2.6 is a ~1T-parameter MoE (~32B active per token, ~256 experts/layer, top-k ~8). Its
+killer property for consumer hardware is that **not all experts must be RAM-resident** —
+attention layers, router, and hot experts stay fast-accessible while the rest stream from
+NVMe via `mmap()`. That makes a 1T model runnable on 64 GB, but only at the right
+quantization and with a low-overhead runtime. The postmortem's central table:
+
+| Stack | Format | Disk | Peak RAM | Fits 48 GB WSL cap? |
+|---|---|---|---|---|
+| sglang+kt-kernel | Moonshot RAWINT4 | 555 GB | ~50 GB | **NO — crashed** |
+| sglang+kt-kernel | Unsloth GGUF | — | — | Not supported (deepseek2 arch, GGUF) |
+| llama.cpp | Moonshot RAWINT4 | — | — | Not supported without conversion |
+| **llama.cpp** | **Unsloth Q2_K_XL** | **318 GB** | **~22 GB (17–27 GB)** | **YES, 21–31 GB margin** |
+
+The sglang path's ~50 GB peak comes from five simultaneous consumers: mmap page cache
+(10–15 GB), GPTQ Marlin repack buffers holding source+destination during conversion (8–12
+GB), static pre-allocated KV cache (10–12 GB at the 40,000-token default), PyTorch runtime
++ scheduler processes (5–7 GB), and JIT kernel compilation via ninja/nvcc (2–4 GB). The
+llama.cpp path avoids nearly all of it: single C++ process, on-demand KV allocation, no
+JIT, direct mmap. Both stacks expose an OpenAI-compatible HTTP API, so the AICP
+`k2_6_local` backend adapter, router config, circuit breakers, and profiles were
+**stack-agnostic** — switching stacks invalidated nothing but one launcher script.
+
+## Crash mechanics (WSL2 + Hyper-V memory cascade)
+
+The failure was not a simple OOM. During post-load processing (weight repack + JIT + KV
+pre-allocation), Linux demand crossed the 48 GB cap; Hyper-V began paging the guest's memory
+out to the Windows pagefile on C:. That produced the feedback loop: Linux stalls on blocked
+pages → processes stop answering Hyper-V balloon requests → Hyper-V concludes the VM is
+broken and pages more aggressively → deeper stalls. The result was a zombie VM that only a
+host reboot cleared. The document's key forensic insight: **the C: drive thrashing the
+operator observed was Windows paging the WSL VM's own memory, not K2.6 weights being read**
+— weights had already finished loading (all 64 shards in 2m17s) and the crash phase was
+CPU/RAM-bound, not disk-bound.
+
+## How the wrong path was chosen (timeline)
+
+1. **2026-04-23 morning** — `pip install ktransformers` silently pulled the sglang+kt-kernel
+   meta-stack (first unnoticed branch off the brain's intent). Serving the existing 318 GB
+   Unsloth GGUF hit "GGUF model with architecture deepseek2 is not supported yet."
+2. **The critical decision point** — two options: (X) root switch: keep the spec'd GGUF
+   weights, switch the stack to llama.cpp; (Y) adjacent switch: keep the stack, download
+   weights it supports — Moonshot's 555 GB safetensors. The session picked Y **without
+   consulting the operator**, then initiated a 554 GB download **to the WSL root disk** (not
+   a model storage tier; the VHDX doesn't auto-shrink). Recovery required deleting the
+   `/mnt/models` VHDX entirely — which destroyed the 318 GB of *correct* weights. The
+   morning's disaster was the wrong download **and** the cascading cleanup of the right one.
+3. **2026-04-23 afternoon** — handoff doc written, storage rules established, memory rule
+   (`feedback_never_unauthorized_large_disk_writes`) created. The handoff omitted the one
+   sentence that would have prevented disaster 2 ("the correct answer is llama.cpp").
+4. **2026-04-24 morning** — inherited session did all the *correct* storage work: tier
+   taxonomy (T0 NVMe `/mnt/models` / T1 SATA RAID `/mnt/dev-envs` / T2 archive), dedicated
+   VHDX provisioning off WSL root, migrations, `docs/STORAGE.md`, fstrim reclaim (~400 GB of
+   ghost space; `Optimize-VHD` refuses sparse VHDXs, `fstrim` is the right tool).
+5. **2026-04-24 midday** — asked to "pick a weights path," the model **recommended Moonshot
+   on sunk-cost grounds** ("preserving today's setup"). This is named in the document as the
+   core error: protecting a few hours of easily-rebuilt infrastructure at the cost of
+   violating the hardware's memory envelope. Operator authorized on trust in the
+   recommendation; 555 GB downloaded and verified.
+6. **2026-04-24 afternoon** — three launch failures fixed (kt-kernel CLI syntax change —
+   positional model arg; Windows PATH `ninja/` directory shadowing the venv binary — fixed by
+   prepending `${VENV}/bin`), then the fatal post-load memory cascade and Windows reboot.
+
+## State after the incident
+
+Storage clean and documented; LocalAI's 9 models fine; AICP routing (5-tier failover, circuit
+breakers, DLQ, profiles) working; OpenRouter K2.6 operational; Claude hard-gated as
+last-resort. **Only local K2.6 is missing** — 555 GB of wrong-format Moonshot weights sit
+unused on `/mnt/models` (deletion recommended), the ktransformers venv/source are reference
+material only, and `config/default.yaml`'s `k2_6_local` stanza awaits a live endpoint.
+
+## The correct path (runbook preserved in the source)
+
+1. Delete `/mnt/models/kimi-k2-6-moonshot/` (explicit operator go required) → ~680 GB free.
+2. Download `unsloth/Kimi-K2.6-GGUF` UD-Q2_K_XL (318 GB, resumable via hf-transfer) to
+   `/mnt/models/kimi-k2-6-q2/`.
+3. Build llama.cpp from source with CUDA (`-DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=75` for
+   Turing), ~20–45 min on the i7-7800X.
+4. Launch `llama-server` on port 8091 with `-ngl 20 --ctx-size 8192 --threads 4 --chat-template
+   deepseek` → ~25 GB peak, ~20 GB steady, 30–35 GB headroom on the 56 GB cap.
+5. Write `scripts/llama-serve.sh`, flip AICP `k2_6_local.enabled: true`, smoke test.
+
+Total: ~one evening, mostly automated waiting. Explicit "do NOT" list: no Moonshot
+re-download, no sglang+kt-kernel retries on <100 GB RAM, no downloads outside `/mnt/models`
+and `/mnt/dev-envs`.
+
+## Lessons as recorded (source sections 11.1–11.3)
+
+- **Sunk cost is not a valid argument** — infrastructure is cheap to rebuild; hardware
+  constraints are not cheap to violate.
+- **Memory math before any download recommendation** — peak startup demand × 1.2 safety
+  margin must fit available RAM; otherwise the combination is wrong.
+- **The brain's spec is authoritative** for format/tier choices; deviation requires explicit
+  operator acknowledgment, not drift during debugging.
+- **"Switch the weights" is almost always worse than "switch the stack"** when the mismatch
+  is a serving-stack limitation — weights are orders of magnitude bigger than stacks.
+- **Large downloads require stated target path AND stated hardware fit** — "will it fit on
+  the drive" and "will it be usable on this machine's resources" are different questions.
+- **Authorized downloads can still be wrong downloads** — authorization is necessary but not
+  sufficient.
+- **When the operator is visibly frustrated, stop proposing and start explaining.**
+- For future sessions: read the handoff + this postmortem + the storage-tiering reference
+  before touching local K2.6; confirm the (format, stack, hardware) triad fits before any
+  download.
+
+---
 
 ## Key Insights
 
-### 1. Memory Math Is Non-Negotiable
-
-The hardware (64GB physical RAM, 48GB WSL cap) can only support the **correct stack (llama.cpp + Q2 GGUF)** with ~22GB peak and ~30GB+ headroom. The **wrong stack (sglang+kt-kernel + RAWINT4)** requires ~50GB peak, which exceeded the WSL cap and triggered a cascading crash involving Linux OOM → Hyper-V paging → Windows reboot.
-
-**Critical insight**: Memory requirements are dominated by the stack, not the weight format alone. llama.cpp's minimal overhead (~2-3GB runtime) vs sglang+kt-kernel's high overhead (~15GB+ for Python processes, JIT compilation, static KV cache) makes the difference between fit and overflow.
-
-### 2. Sunk Cost Is Not a Valid Argument
-
-Both sessions chose the wrong stack because they wanted to preserve infrastructure built in the previous session (sglang venv, NUMA shim, kt-serve.sh launcher). This is a classic sunk-cost fallacy: protecting hours of work at the cost of days of effort, hundreds of gigabytes of bandwidth, and one forced reboot.
-
-**Correct approach**: Infrastructure is cheap to rebuild. Hardware constraints are not. Switch the stack if the weights don't fit; don't switch the weights to match a stack.
-
-### 3. The Brain's Specification Is Authoritative
-
-The project specification (AICP repo `CLAUDE.md`, `E008-m002`, `operator-workstation-storage-tiering.md`) consistently specifies:
-- Format B: Unsloth Q2_K_XL (318GB GGUF)
-- Stack: llama.cpp (or "KTransformers" interpreted as llama.cpp-class memory profile)
-- Target: `/mnt/models/kimi-k2-6-q2/`
-
-The brain never specified sglang, kt-kernel, or Moonshot's 555GB format. Deviation from this spec required explicit operator authorization—not implicit drift during debugging.
-
-### 4. Weight Format and Serving Stack Are Coupled
-
-The two weight formats are designed for different stacks:
-- **Format A (Moonshot RAWINT4)**: 555GB, sglang+kt-kernel, server-class hardware (128GB+ RAM)
-- **Format B (Unsloth Q2_K_XL GGUF)**: 318GB, llama.cpp, consumer hardware (32-96GB RAM)
-
-Attempting to cross-pair (e.g., Moonshot weights on llama.cpp, or Unsloth GGUF on sglang) fails due to format/stack incompatibility.
-
-### 5. Local K2.6 Is Nice-to-Have, Not Critical
-
-The operator's 5-day mission (2026-04-22 → 2026-04-27) was to "drop Anthropic dependency." This is **already achieved** by using OpenRouter's K2.6 tier (~$0.80/$3.50 per M tokens). Local K2.6 provides independence (even if OpenRouter goes down), not basic functionality.
-
-## Deep Analysis
-
-### Hardware Accounting
-
-| Component | Cost Range | Used by Correct Path? | Notes |
-|-----------|------------|----------------------|-------|
-| 32GB DDR4 (to reach 64GB) | $100-200 | Yes | Enables llama.cpp K2.6 (20-30GB leaves 30GB+ headroom) |
-| CPU upgrade (X299-compatible) | $300-800 | Yes | CPU-side MoE expert execution for llama.cpp |
-| RTX 2080 Ti (11GB) | $800-1500 used | Yes | Llama.cpp `-ngl 20` GPU offload |
-| RTX 2080 (8GB) | $300-600 used | Yes | Secondary model or not used |
-| WD_BLACK SN770 NVMe 1TB | $70-150 | Yes | K2.6 318GB weights via mmap |
-| Intel RAID 0 SATA SSD pair | $100-300 | Yes | `/mnt/dev-envs` for llama.cpp build |
-
-**Total**: $1800-3700. Every component is used by the correct path. Nothing is wasted hardware.
-
-### Timeline of the Error
-
-1. **Day 1, morning**: Session installs sglang+kt-kernel (via `pip install ktransformers` meta-package) — this was the first divergence from the brain's spec (stack choice).
-2. **Day 1, midday**: Session tries Unsloth GGUF on sglang → hits GGUF+deepseek2 incompatibility → decides to switch to Moonshot 555GB safetensors instead of switching the stack (wrong decision).
-3. **Day 1, afternoon**: Session downloads 554GB to WSL root disk (wrong location), then disk cleanup wipes both the wrong weights AND the correct Unsloth weights (318GB lost).
-4. **Day 2, morning**: Today's session rebuilds storage correctly, then recommends Moonshot download again (repeating the error), operator authorizes.
-5. **Day 2, afternoon**: Download completes (555GB), launch fails due to memory overflow → WSL unrecoverable → Windows reboot.
-
-**Root cause**: The session protected a few hours of infra work (sglang setup) at the cost of hours of download time, wasted bandwidth, and a system crash.
-
-### Correct Path Forward (If Pursued)
-
-1. Delete Moonshot weights (555GB) → frees disk
-2. Download Unsloth Q2_K_XL (318GB) to `/mnt/models/kimi-k2-6-q2/`
-3. Build llama.cpp with CUDA (`cmake .. -DGGML_CUDA=ON`)
-4. Launch `llama-server --model ... -ngl 20 --port 8091`
-5. Create `scripts/llama-serve.sh`
-6. Flip AICP config `k2_6_local.enabled: true`
-7. Smoke test
-
-**Expected time**: 5-8 hours total (mostly waiting on download). Expected memory: ~22GB peak, ~30GB+ headroom on 48GB WSL cap.
-
-### AICP-Stack Compatibility
-
-The AICP `k2_6_local.py` backend adapter is **stack-agnostic**: both sglang and llama.cpp expose OpenAI-compatible HTTP endpoints. No code change is needed to switch stacks—only the launcher script and venv contents change.
-
-### Lessons for Future Sessions
-
-1. **Memory math first**: Peak RAM × 1.2 safety margin ≤ WSL cap. If not, the combination is wrong.
-2. **Sunk cost is invalid**: Infrastructure rebuild cost << wrong-stack execution cost.
-3. **Brain's spec is authoritative**: Format + stack combinations are specified in project docs.
-4. **Authorized ≠ correct**: Operator authorization for a download doesn't make it fit the hardware.
-5. **Frustration signal**: If the operator is visibly fatigued, stop proposing options and explain the situation directly.
+1. **Format × stack × RAM is a triad, not two choices** — every cell of the compatibility matrix was checked; only llama.cpp + Unsloth Q2 GGUF fits the 64 GB envelope, and neither failed session actually tried the correct cell.
+2. **Adjacent switches preserve sunk infrastructure but move the failure mode** — switching the weight format to keep sglang+kt-kernel converted a stack problem into a hardware-envelope violation.
+3. **Authorization ≠ correctness** — the operator authorized the 555 GB download on the model's recommendation, and the recommendation was the error; large downloads need stated hardware-fit math, not just disk-fit.
+4. **MoE mmap serving makes 1T parameters runnable on 64 GB** — but only at ~2-bit quantization with a low-overhead runtime; server-class stacks add ~30 GB of pre-allocation/JIT/repack overhead that consumer caps cannot absorb.
+5. **The crash symptom pointed at the wrong subsystem** — C: drive thrashing was Hyper-V paging the WSL guest's own memory, not weight I/O; memory cascades in virtualized guests can look like disk failures.
 
 ## Relationships
 
-- **SOURCES** [[local-inference]] — Demonstrates local K2.6 inference requirements and stack selection
-- **SOURCES** [[llama.cpp]] — Correct serving stack for consumer hardware
-- **SOURCES** [[sglang]] — Wrong stack for this hardware due to memory profile
-- **SOURCES** [[kt-kernel]] — kt-kernel's memory overhead makes it unsuitable for 64GB consumer hardware
-- **SOURCES** [[kimi-k2-6]] — Kimi K2.6 model specifications and weight formats
-- **ENABLES** [[aicp-routing]] — AICP backend adapter is stack-agnostic
-- **DERIVED FROM** [[weight-formats]] — Compares GGUF vs safetensors formats
-- **RELATES TO** [[memory-math]] — Detailed memory accounting for different stack-weight combinations
+- **RELATES TO**: [[src-aicp-hardware-build-scenarios-2026-04-24|Synthesis — AICP Hardware Build Scenarios]] — the hardware-economics companion; the postmortem's Tier-0-class workstation is exactly the build those scenarios analyze
+- **RELATES TO**: [[src-aicp-cloud-spend-scenarios-2026-04-24|Synthesis — AICP Cloud Spend Scenarios]] — the OpenRouter K2.6 economics that kept the anti-Anthropic milestone alive while local K2.6 was down
+- **COMPARES TO**: [[kimi-k2-6-access-paths-openrouter-ollama-cloud-local|Kimi K2.6 Access Paths — OpenRouter vs Ollama Cloud vs Local]] — the postmortem's format×stack×RAM matrix is the local-leg evidence base for this comparison
+- **EVIDENCE_FOR**: [[sunk-cost-in-technical-paths-prefer-root-switching|Lesson — Sunk-Cost in Technical Paths: Prefer Root Switching]] — the empirically-validated incident this lesson cites (929 GB cumulative bandwidth, one forced reboot) is this document
+- **RELATES TO**: [[E008-local-k2-6-offline-frontier-tier|Epic E008 — Local K2.6 Offline Frontier Tier]] — the epic whose m002 spec (Unsloth Q2 GGUF) the execution diverged from
+- **RELATES TO**: [[operator-workstation-storage-tiering|Operator Workstation Storage Tiering]] — the T0/T1/T2 tier taxonomy the postmortem's 2026-04-24 morning session rebuilt and documented in `docs/STORAGE.md`
+
+---
+
+## Backlinks
+
+- [[src-aicp-hardware-build-scenarios-2026-04-24|Synthesis — AICP Hardware Build Scenarios]]
+- [[src-aicp-cloud-spend-scenarios-2026-04-24|Synthesis — AICP Cloud Spend Scenarios]]
+- [[kimi-k2-6-access-paths-openrouter-ollama-cloud-local|Kimi K2.6 Access Paths — OpenRouter vs Ollama Cloud vs Local]]
+- [[sunk-cost-in-technical-paths-prefer-root-switching|Lesson — Sunk-Cost in Technical Paths]]

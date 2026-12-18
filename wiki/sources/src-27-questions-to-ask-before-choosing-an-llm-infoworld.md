@@ -1,106 +1,60 @@
 ---
-title: "27 Questions to Ask Before Choosing an LLM — InfoWorld"
+title: 27 Questions to Ask Before Choosing an LLM
 type: source-synthesis
 domain: llm
-status: synthesized
+status: draft
 confidence: high
-created: 2026-04-14
+created: 2026-12-17
 updated: 2026-12-17
 sources:
-  - id: infoworld-llm-questions-2026
+  - id: 27-questions-to-ask-before-choosing-an-llm-infoworld
     type: article
-    url: "https://www.infoworld.com/article/4152738/27-questions-to-ask-before-choosing-an-llm.html"
+    url: https://www.infoworld.com/article/4152738/27-questions-to-ask-before-choosing-an-llm.html
+    title: "27 Questions to Ask Before Choosing an LLM — InfoWorld"
+    author: Peter Wayner
+    ingested: 2026-04-14
 tags:
   - llm-evaluation
   - model-selection
   - technical-specs
-  - compliance
   - cost-analysis
-  - infoworld
-layer: 0
----
-
-# 27 Questions to Ask Before Choosing an LLM — InfoWorld
-
-Source: [[https://www.infoworld.com/article/4152738/27-questions-to-ask-before-choosing-an-llm.html|27 Questions to Ask Before Choosing an LLM — InfoWorld]]
-
-> **Author**: Peter Wayner  
-> **Ingested**: 2026-04-14  
-> **Type**: article  
-> **Publication**: InfoWorld
-
+  - compliance
+relationships:
+  - verb: complements
+    targets:
+      - LLM Architecture
+      - Model Evaluation Framework
 ---
 
 ## Summary
 
-InfoWorld's framework for comprehensive LLM evaluation spans six categories—Performance & Technical Specs, Capabilities & Features, Licensing & Availability, Cost & Environment, Legal & Compliance, and Implementation Considerations—ensuring that organizations match models to specific use cases rather than adopting a one-size-fits-all approach. The core thesis is that not every application requires the same LLM—evaluation must be tailored to the specific use case.
-
----
+A comprehensive evaluation framework for selecting large language models, organized into six categories: performance & technical specs, capabilities & features, licensing & availability, cost & environment, legal & compliance, and implementation considerations. Each of the 27 questions addresses a specific dimension that organizations should evaluate before committing to a model.
 
 ## Key Insights
 
-- **Holistic evaluation**: A single checklist of 27 questions covers performance, capabilities, licensing, cost/environment, legal/compliance, and implementation considerations.
-- **Use-case alignment**: The core thesis is that not every application requires the same LLM—evaluation must be tailored to the specific use case.
-- **Operational factors matter**: Environmental impact, renewable energy use, and geographic location are real-world concerns that influence selection beyond pure technical specs.
-- **Compliance is non-negotiable**: Six questions (20–25) focus on legal and compliance requirements including training data provenance, copyright, auditability, indemnification, and data sovereignty.
-
----
-
-## All 27 Questions
-
 ### Performance & Technical Specs
-
-1. **Model Size** — Parameter count indicating encoded information capacity
-2. **Hardware Compatibility** — Whether the model fits and runs on available infrastructure
-3. **Time to First Token (TTFT)** — Speed for interactive, real-time applications
-4. **Rate Limits** — Processing capacity constraints from providers or hardware
-5. **Context Window Size** — Maximum prompt length the model can handle
+- **Model Size** (parameter count) indicates encoded information capacity but must be balanced against available hardware
+- **Time to First Token (TTFT)** is critical for interactive, real-time applications where latency matters
+- **Context Window Size** determines maximum prompt length — essential for long-document processing or complex multi-turn conversations
 
 ### Capabilities & Features
-
-6. **Reasoning vs. Speed Balance** — Tradeoff between iterative thinking and response time
-7. **Model Stability** — Consistency in avoiding divergent, nonsensical outputs
-8. **Knowledge Cutoff Date** — Training data recency for embedded facts
-9. **Fine-tuning Support** — Ability to conduct domain-specific additional training
-10. **Supported Media Types** — Input/output formats (text, images, PDFs, etc.)
-11. **Prompting Structure** — How the model responds to different prompt formats
-12. **Tool Use Capability** — Integration with external functions, databases, APIs
-13. **Agentic Features** — Multi-model coordination and reasoning capabilities
-
-### Licensing & Availability
-
-14. **Open Source Status** — Access to model weights and freedom to modify
-15. **Guaranteed Lifespan** — Commitment to ongoing support and availability
-16. **Batch Architecture Support** — Discounted delayed processing options
+- **Reasoning vs. Speed Tradeoff**: Iterative thinking (step-by-step reasoning) improves accuracy but increases response time
+- **Tool Use Capability** enables integration with external functions, databases, and APIs — crucial for agentic workflows
+- **Agentic Features** allow multi-model coordination and complex reasoning patterns beyond basic completion
 
 ### Cost & Environment
-
-17. **Pricing Model** — Cost structure relative to usage frequency
-18. **Environmental Impact** — Electricity and water consumption per response
-19. **Renewable Energy Use** — Whether infrastructure uses clean power sources
+- **Environmental Impact** measures electricity and water consumption per response — increasingly important for sustainability goals
+- **Renewable Energy Use** indicates whether infrastructure uses clean power sources, affecting ESG compliance
 
 ### Legal & Compliance
+- **Training Data Provenance** determines whether synthetic data was used, affecting model reliability and bias
+- **Indemnification Guarantees** provide contractual protection against infringement claims — essential for enterprise deployment
 
-20. **Training Data Provenance** — Whether synthetic data was used in development
-21. **Copyright Issues in Training Set** — Potential pirated or unlicensed content
-22. **Third-party Audit Availability** — Independent verification of training data
-23. **Indemnification Guarantees** — Contractual protection against infringement claims
-24. **Compliance Requirements** — SOC2, HIPAA, GDPR adherence capabilities
-25. **Geographic Location** — Physical server location relative to data regulations
-
-### Implementation Considerations
-
-26. **Human-in-the-Loop Support** — Capability for human oversight in reasoning processes
-27. **Model Quirks** — Distinctive behavioral patterns affecting usability
-
----
+### Implementation
+- **Human-in-the-Loop Support** enables human oversight in reasoning processes, critical for high-stakes decisions
+- **Model Quirks** are distinctive behavioral patterns that affect usability — must be documented for each model
 
 ## Relationships
 
-- RELATES TO: [[src-18-claude-code-token-hacks-in-18-minutes.txt|18 Claude Code Token Hacks in 18 Minutes]]
-
----
-
-## Backlinks
-
-[[src-18-claude-code-token-hacks-in-18-minutes.txt|18 Claude Code Token Hacks in 18 Minutes]]
+- **LLM Architecture** [[COMPLEMENTS]]: These questions provide evaluation criteria that complement architectural decision frameworks
+- **Model Evaluation Framework** [[BUILDS ON]]: This synthesis aggregates industry-standard evaluation questions into a practical checklist

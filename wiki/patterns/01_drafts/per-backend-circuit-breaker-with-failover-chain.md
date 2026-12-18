@@ -176,6 +176,6 @@ Use when ALL apply:
 ## Backlinks
 
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
-[[src-profile-as-coordination-bundle|Profile as Coordination Bundle]]
-[[src-single-active-backend-with-lru-eviction|Single-Active Backend with LRU Eviction]]
+[[profile-as-coordination-bundle|Profile as Coordination Bundle]]
+[[single-active-backend-with-lru-eviction|Single-Active Backend with LRU Eviction]]
 [[per-day-jsonl-dlq-with-retry-budget|Per-Day JSONL DLQ with Retry Budget]]

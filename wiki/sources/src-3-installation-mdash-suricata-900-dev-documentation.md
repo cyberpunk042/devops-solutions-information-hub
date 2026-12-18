@@ -1,60 +1,51 @@
 ---
-title: "Synthesis: Suricata 9.0.0-dev installation guide"
+title: "Suricata Installation"
+aliases:
+  - "Synthesis — 3. Installation — Suricata 9.0.0-dev documentation"
 type: source-synthesis
-domain: security
+domain: infrastructure
 status: synthesized
 confidence: high
 maturity: seed
-created: 2026-12-04
-updated: 2026-12-04
+layer: 1
+created: 2026-12-18
+updated: 2026-12-18
 sources:
-  - id: suricata-900-dev-installation
-    type: documentation
-    url: "https://docs.suricata.io/en/latest/install.html"
+  - id: 3-installation-mdash-suricata-900-dev-documentation
+    type: article
+    url: https://docs.suricata.io/en/latest/install.html
+    title: "3. Installation — Suricata 9.0.0-dev documentation"
+    ingested: 2026-05-04
 tags:
   - suricata
-  - installation
   - ids
   - ips
-  - security
-  - layer-1
+  - installation
   - network-security
-  - suricata-9
-layer: 1
+  - intrusion-detection
+  - build
+relationships:
+  - verb: COMPLEMENTS
+    targets:
+      - "[[src-2-quickstart-guide-mdash-suricata-900-dev-documentation|Quickstart Guide to Suricata IDS/IPS]]"
+      - "[[src-121-suricatayaml-mdash-suricata-900-dev-documentation|Suricata Configuration]]"
 ---
-
-# Synthesis: Suricata 9.0.0-dev installation guide
 
 ## Summary
 
-Distills the official Suricata 9.0.0-dev `install.html` documentation into the concrete commands, dependencies, and auto-setup options needed to install Suricata on various Linux distributions and Windows. This is a Layer-1 instance for root-ghostproxy's M005 Suricata module work — the real `apt`/`dnf`/`cargo` commands, the real `./configure` flags, and the real `make install-*` variants. The canonical reference for the installation path remains `src-suricata-install-quickstart.md`; this page captures the 9.0.0-dev-specific version for precise version alignment.
+Official installation guide for Suricata 9.0.0-dev, covering the two main install paths — compiling from source (recommended for control) and distribution binary packages — plus dependency lists for Ubuntu/Debian and RPM-based distros, common `./configure` options, the auto-setup make targets (`install-conf`, `install-rules`, `install-full`), Rust toolchain handling, and pointers to advanced/GIT-based installation guides.
 
-> [!info] Source Reference
-> | Attribute | Value |
-> |-----------|-------|
-> | Source | `docs.suricata.io/en/latest/install.html` |
-> | Suricata version target | 9.0.0-dev (development branch) |
-> | Type | documentation (installation guide) |
-> | Maintainer | Open Information Security Foundation (OISF) |
-> | Built with | Sphinx + Read the Docs theme |
-> | Ingested | 2026-05-04 |
+> [!info] Source reference card
+> - **Source:** Suricata 9.0.0-dev documentation, chapter 3 (OISF)
+> - **URL:** https://docs.suricata.io/en/latest/install.html
+> - **Subject:** Installing Suricata from source or binary packages
+> - **Example release used in docs:** Suricata 8.0.3 source tarball
 
-## Key Insights
+## Source vs Binary Install Paths
 
-> [!abstract] Canonical installation path: source compilation with configure, then binary packages for convenience
-> The official documentation recommends source installation for most control over Suricata, but binary packages offer a convenient alternative for quick setups. Auto-setup scripts (`make install-conf`, `make install-rules`, `make install-full`) streamline configuration and rule deployment.
+The docs frame the choice as: binary packages for convenience and package management; **Source** for people familiar with compiling their own software, because it "gives the most control over the Suricata installation." Source tarballs should be verified first (see the docs' "Verifying Suricata Source Distribution Files" chapter).
 
-1. **Source installation gives the most control over Suricata installation** — enables customization of build options, paths, and features.
-2. **Binary packages are available on Ubuntu (PPA), Debian (official repos/backports), and RPM-based distros (COPR)** — convenient for quick setups without compiling.
-3. **Auto-setup scripts combine installation with configuration and rule deployment** — `make install-full` produces a ready-to-run Suricata.
-
-## Installation Methods
-
-### Source Installation
-
-Installing from source gives the most control over the Suricata installation. The source distribution files should be verified before building (see [[wikilink:31-appendix-Verifying-Suricata-Source-Distribution-Files]]).
-
-Basic steps using Suricata 8.0.3 as an example:
+### Basic source build
 
 ```bash
 tar xzvf suricata-8.0.3.tar.gz
@@ -64,85 +55,116 @@ make
 make install
 ```
 
-This installs Suricata into `/usr/local/bin/`, uses default configuration in `/usr/local/etc/suricata/`, and outputs logs to `/usr/local/var/log/suricata`.
+Default install locations with no configure flags:
 
-#### Common configure options
+| Component | Default location |
+|-----------|------------------|
+| Binary | `/usr/local/bin/` |
+| Configuration | `/usr/local/etc/suricata/` |
+| Logs/output | `/usr/local/var/log/suricata` |
 
-| Option | Description |
-|--------|-------------|
-| `--disable-gccmarch-native` | Do not optimize the binary for the hardware it is built on (for portability or VM use) |
-| `--prefix=/usr/` | Installs Suricata binary into `/usr/bin/` (default: `/usr/local/`) |
-| `--sysconfdir=/etc` | Installs configuration files into `/etc/suricata/` (default: `/usr/local/etc/suricata/`) |
-| `--localstatedir=/var` | Sets up logging into `/var/log/suricata/` (default: `/usr/local/var/log/suricata`) |
-| `--enable-geoip` | Enables GeoIP support for detection |
-| `--enable-dpdk` | Enables DPDK packet capture method |
+## Common Configure Options
 
-#### Dependencies and compilation
+| Flag | Effect |
+|------|--------|
+| `--disable-gccmarch-native` | Do not optimize the binary for the build hardware; use for portable binaries or VMs |
+| `--prefix=/usr/` | Install binary into `/usr/bin/` instead of `/usr/local/` |
+| `--sysconfdir=/etc` | Install configuration into `/etc/suricata/` |
+| `--localstatedir=/var` | Log into `/var/log/suricata/` |
+| `--enable-geoip` | Enable GeoIP support for detection |
+| `--enable-dpdk` | Enable the DPDK packet capture method |
 
-**Ubuntu/Debian:**
+Compilation concurrency: `make -j8` (choose `-j` to suit the build machine). Two install targets beyond plain `make install`:
+
+- `make install` — binary only
+- `make install-full` — also installs configuration and rulesets
+
+## Dependencies and Compilation
+
+### Ubuntu/Debian (minimal)
 
 ```bash
 sudo apt -y install autoconf automake build-essential cargo \
-libjansson-dev libpcap-dev libpcre2-dev libtool \
-libyaml-dev make pkg-config rustc zlib1g-dev
+  libjansson-dev libpcap-dev libpcre2-dev libtool \
+  libyaml-dev make pkg-config rustc zlib1g-dev
 ```
 
-**CentOS, AlmaLinux, RockyLinux, Fedora, etc.:**
+### RPM-based (CentOS, AlmaLinux, RockyLinux, Fedora, etc.)
+
+Requires enabling EPEL and a power-tools/CRB repository first:
+
+```bash
+sudo dnf -y update
+sudo dnf -y install epel-release dnf-plugins-core
+# AlmaLinux 8 / RockyLinux 8
+sudo dnf config-manager --set-enabled powertools
+# AlmaLinux 9 / RockyLinux 9
+sudo dnf config-manager --set-enabled crb
+# Oracle Linux 8 / 9
+sudo dnf config-manager --set-enabled ol8_codeready_builder
+sudo dnf config-manager --set-enabled ol9_codeready_builder
+```
+
+Then the minimal dependency set:
 
 ```bash
 sudo dnf install -y dnf-plugins-core epel-release
 sudo dnf install -y cargo gcc jansson-devel libpcap-devel \
-libyaml-devel make pcre2-devel zlib-devel
+  libyaml-devel make pcre2-devel zlib-devel
 ```
 
-**Compilation steps:**
+### Windows
 
-```bash
-./configure
-make -j8
-make install           # install compiled binary
-make install-full      # also install configuration and rulesets
-```
+The docs defer to a separate "Building on Windows" guide.
 
-**Rust support:** Rust packages can be found in package managers, but some distributions don't provide Rust or provide outdated versions. Install directly from Rust project if needed, plus `cbindgen`.
+## Rust Support
 
-#### Auto-Setup
+> [!warning] Rust toolchain versions
+> Rust packages exist in package managers but some distros ship outdated Rust. If the version is insufficient, install Rust from the Rust project directly (rustup), then:
+> 1. Install `cbindgen` if missing or too old: `cargo install --force cbindgen`
+> 2. Ensure cargo is on `PATH`: `export PATH="~/.cargo/bin:${PATH}"` (persist in `~/.bashrc`)
 
-Suricata provides auto-setup features:
+## Auto-Setup Make Targets
 
-- `./configure && make && sudo make install-conf` — installs and sets up directories and `suricata.yaml`
-- `./configure && make && sudo make install-rules` — installs and downloads latest ruleset from Emerging Threats
-- `./configure && make && sudo make install-full` — combines both above (ready-to-run installation)
+Suricata ships convenience targets that go beyond a plain install:
 
-### Binary packages
+| Target | What it does |
+|--------|--------------|
+| `sudo make install-conf` | Regular `make install`, then automatically creates/sets up all necessary directories and `suricata.yaml` |
+| `sudo make install-rules` | Regular `make install`, then downloads and sets up the latest Emerging Threats ruleset available for Suricata |
+| `sudo make install-full` | Combines `install-conf` + `install-rules` for a ready-to-run, configured and set-up Suricata |
 
-Suricata is available as binary packages on various distributions for convenient installation without compiling:
+> [!tip] Fastest path to a running Suricata from source
+> `./configure && make && sudo make install-full` yields a configured Suricata with a working config file and the latest ET rules — no manual `suricata.yaml` authoring or rule download needed.
 
-- **Ubuntu:** PPA repositories (see [[wikilink:3-2-1-Ubuntu-Package-Installation]])
-- **Debian:** Official repositories and backports (see [[wikilink:3-2-2-Debian-Package-Installation]])
-- **RPM-based (CentOS, AlmaLinux, RockyLinux, Fedora, etc.):** COPR repositories (see [[wikilink:3-2-3-RPM-Installation]])
-- **Other distributions:** See [[wikilink:3-2-4-Other-Package-Installations]] (Arch Linux and others)
+## Binary Packages
 
-### Advanced Installation
+Suricata is available as binary packages across major distributions, offered as a convenient way to install and manage Suricata without compiling:
 
-For Ubuntu, follow [[wikilink:Installation-from-GIT]]. Other installation guides for installing from GIT and for other operating systems are available at [[wikilink:https://redmine.openinfosecfoundation.org/projects/suricata/wiki/Suricata_Installation]] (note: some may be outdated).
+- **Ubuntu:** PPA repositories (see the docs' "Ubuntu Package Installation")
+- **Debian:** official repositories and backports
+- **RPM-based distros:** COPR repositories
+- **Other:** Arch Linux and others
 
-## See also
+For Ubuntu specifically, an "Installation from GIT" guide exists; general GIT/other-OS installation guides live on the OISF redmine wiki (the docs note these "may be somewhat outdated").
 
-- [[wikilink:Suricata]]
-- [[wikilink:Security]]
-- [[wikilink:IDS]]
-- [[wikilink:IPS]]
-- [[wikilink:src-2-quickstart-guide-mdash-suricata-900-dev-documentation]]
-- [[wikilink:src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation]]
+## Key Insights
+
+1. **Two install philosophies, one toolchain reality**: binary packages trade control for convenience, while source builds trade build effort for control over configure flags, paths, and enabled features (GeoIP, DPDK). Both are first-class in the docs.
+2. **Source builds now require a Rust toolchain**: `cargo`/`rustc` appear in every minimal dependency list, and the docs dedicate a subsection to installing/refreshing Rust (plus `cbindgen`) when distro packages are too old — Rust is a hard build dependency of modern Suricata.
+3. **RPM distros need repo enablement before dependencies**: EPEL plus powertools/CRB (or Oracle codeready builder) must be enabled first; the dependency list alone will fail otherwise.
+4. **`install-full` is the operational sweet spot from source**: it automates config directories, `suricata.yaml`, and the Emerging Threats ruleset download, producing a ready-to-run deployment.
+5. **Portability flag matters for VMs**: `--disable-gccmarch-native` prevents the binary being optimized for the build host's CPU — relevant when the compiled binary will run elsewhere or in a VM.
+6. **Path layout is configurable at build time**: `--prefix`, `--sysconfdir`, and `--localstatedir` decide where binaries, config, and logs land; the FHS-style layout (`/usr`, `/etc`, `/var`) is the recommended production arrangement versus the `/usr/local` defaults.
 
 ## Relationships
 
-| Relationship | Target |
-|--------------|--------|
-| source | [[wikilink:src-2-quickstart-guide-mdash-suricata-900-dev-documentation]] |
-| source | [[wikilink:src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation]] |
+- COMPLEMENTS: [[src-2-quickstart-guide-mdash-suricata-900-dev-documentation|Quickstart Guide to Suricata IDS/IPS]] — the quickstart's PPA install and first-run steps assume an installation like the one documented here
+- COMPLEMENTS: [[src-121-suricatayaml-mdash-suricata-900-dev-documentation|Suricata Configuration]] — installation places `suricata.yaml`; configuration governs its contents
 
----
+## Backlinks
 
-*Ingested from Suricata 9.0.0-dev documentation, 2026-05-04*
+[[src-2-quickstart-guide-mdash-suricata-900-dev-documentation|Quickstart Guide to Suricata IDS/IPS]]
+[[Suricata Configuration]]
+[[src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation|Suricata IPS/inline Setup for Linux]]
+[[src-oisfsuricata|Suricata — Project, QA Process, Security Policy and Library Embedding]]

@@ -206,5 +206,5 @@ Each of these is a candidate; when any crosses from observation to validated ins
 [[Quality Standards]]
 [[machine-specific-config-in-vcs-is-aspirational-portability|Machine-Specific Config in Version Control Is Aspirational Portability]]
 [[mandatory-without-verification-is-not-enforced|Mandatory Without Verification Is Not Enforced — Skill-Layer Instance of Infrastructure > Instructions]]
-[[src-openarms-lesson-schema-aspirationalism|Schema aspirationalism — defining required sections you never validate produces false confidence]]
+[[schema-aspirationalism-defining-required-sections-you-neve|Schema aspirationalism — defining required sections you never validate produces false confidence]]
 [[structural-compliance-is-not-operational-compliance|Structural Compliance Is Not Operational Compliance — Compliance Checkers Measure Presence, Not Depth]]

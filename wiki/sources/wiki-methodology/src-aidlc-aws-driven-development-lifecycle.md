@@ -331,7 +331,7 @@ AIDLC's "minimum viable input" before kicking off:
 [[model-sfif-architecture|Model — SFIF and Architecture]]
 [[Synthesis: BMAD-METHOD]]
 [[Synthesis: OpenSpec — Spec-Driven Development]]
-[[Synthesis — GitHub Spec Kit]]
+[[src-github-spec-kit|Synthesis — GitHub Spec Kit]]
 [[src-qwen3-6-27b-2-bit-26-tool-calls-unsloth-discussion|Synthesis — Unsloth Qwen3.6-27B 2-bit]]
 [[context-compaction-is-a-reset-event|Context Compaction Is a Reset Event]]
 [[Principle — Infrastructure Over Instructions]]

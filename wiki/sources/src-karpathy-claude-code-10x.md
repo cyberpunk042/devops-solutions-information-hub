@@ -1,158 +1,299 @@
 ---
-title: "Synthesis — Karpathy's LLM Wiki / Claude Code 10x Knowledge System"
-aliases:
-  - "Synthesis — Karpathy's LLM Wiki"
-  - "LLM Wiki"
-  - "Claude Code 10x"
-  - "Knowledge System"
+title: "Synthesis — Karpathy's LLM Wiki: Building a Personal Knowledge Base with Claude Code"
 type: source-synthesis
 domain: ai-agents
 status: synthesized
 confidence: high
 maturity: seed
-created: 2026-12-09
-updated: 2026-12-09
+created: 2026-12-17
+updated: 2026-12-17
 sources:
   - id: karpathy-claude-code-10x
     type: transcript
-    url: "https://www.youtube.com/watch?v=..."
+    title: "Karpathy Claude Code 10x - YouTube Transcript"
+    author: YouTube Transcript
+    ingested: 2026-04-27
+    file: raw/transcripts/karpathy-claude-code-10x.txt
+    description: "Transcript of YouTube video demonstrating Andrej Karpathy's LLM knowledge base approach — using Obsidian, Claude Code, and raw/wiki folder structure to build compounding knowledge systems. Shows practical implementation of the 'LLM wiki' pattern for personal knowledge management."
 tags:
-  - ai-agents
-  - knowledge-system
+  - llm-knowledge-base
+  - personal-knowledge-management
   - obsidian
-  - llm-wiki
-  - auto-index
-  - second-brain
-  - carpathy
   - claude-code
+  - knowledge-compounding
+  - second-brain
+  - karpathy-pattern
+  - raw-wiki-architecture
+relationships:
+  - verb: builds-on
+    targets:
+      - LLM Knowledge Base Architecture
+  - verb: enables
+    targets:
+      - Executive Assistant
+      - YouTube Knowledge System
+  - verb: compares-to
+    targets:
+      - Semantic Search RAG
 ---
-
-# Synthesis — Karpathy's LLM Wiki / Claude Code 10x Knowledge System
 
 ## Summary
 
-Andrej Karpathy's "LLM Wiki" method (April 2026) is a minimal, agent-driven personal knowledge base that replaces expensive RAG infrastructure with a simple Obsidian vault, a `raw/` folder for source documents, and a `wiki/` folder populated automatically by an LLM agent (e.g., Claude Code). The core idea: feed raw documents into the `raw/` folder, let the agent read, chunk, summarize, build backlinks, and index them into `wiki/`, then query the structured wiki instead of raw documents. Users report 95% token reduction and 5-minute setup. The architecture includes `wiki/index.md` (tool/technique/entity hubs), `wiki/log.md` (operation history), and an optional `wiki/hot.mmd` (recently accessed summary cache). This method is not a semantic-search replacement but a *complementary* low-latency, relationship-rich alternative that excels at scales under ~100k documents before token costs outweigh infrastructure savings.
+Andrej Karpathy's "LLM Knowledge Base" approach provides a simple yet powerful method for building compounding knowledge systems using raw/wiki folder architecture. The core idea is to give raw source documents to Claude Code (or any capable LLM), which then organizes them into a structured wiki with automatic indexing, relationship mapping, and queryable summaries. This replaces traditional semantic search/RAG with a file-based knowledge system that compounds over time.
+
+Key components:
+- **Raw folder**: Accepts unprocessed source documents (PDFs, articles, transcripts)
+- **Wiki folder**: Auto-generated structured knowledge with relationships
+- **Index files**: Queryable lists of tools, techniques, concepts, sources
+- **Log files**: Operation history for auditing changes
+- **cloud.md**: Project configuration explaining the system
+
+The approach emphasizes simplicity — no vector databases or embeddings required. Instead, it uses markdown files with clear relationships that LLMs can navigate efficiently.
+
+---
 
 ## Key Insights
 
-1. **The core innovation is replacing semantic search + vector DB with structured markdown + links.** Instead of embedding documents, building a vector index, and running similarity search on queries, Karpathy's LLM Wiki uses *links* as the structural primitive. The LLM agent creates a wiki of interlinked markdown files, an `index.md` that catalogs every concept/tool, and a `log.md` for operation history. Queries are served by reading the index and following links, yielding a *semantic graph* built organically by the agent rather than a static vector embedding. (karpathy-claude-code-10x)
+### 1. Raw/Wiki Architecture — The Core Pattern
 
-2. **Setup is five minutes, no vector DB required.** The operator's demo shows creating an Obsidian vault, adding a `raw/` and `wiki/` folder, pasting Karpathy's prompt into Claude Code, and dropping source files into `raw/`. The agent then runs automatically when instructed to ingest. The entire stack is markdown files — no external dependencies beyond an LLM API. This eliminates the need for embedding models, vector stores, chunking pipelines, or infrastructure operations. (karpathy-claude-code-10x)
-
-3. **95% token reduction is real in practice.** One X user turned 383 scattered files and over 100 meeting transcripts into a compact wiki and dropped token usage by 95% when querying with Claude. By replacing raw context with a curated, indexed wiki, the agent reads *only what it needs* from the wiki structure instead of scanning every source file. The `hot.mmd` cache can further limit context by storing just the last few hundred words of recent activity. (karpathy-claude-code-10x)
-
-4. **The agent auto-chunks and builds relationships without explicit prompting.** When the operator told Claude Code to ingest an article, it automatically produced 25 wiki pages covering people, organizations, concepts, and relationships — including an `index.md` that serves as a hub for all tools (e.g., MCP servers, permission modes, WAT framework) and a `log.md` tracking every ingest operation. No explicit chunking rules were provided; the agent inferred structure from document content and created backlinks automatically. (karpathy-claude-code-10x)
-
-5. **Two vault types: research index vs personal second brain.** Karpathy runs two separate vaults. One is a YouTube transcript index (public-facing research knowledge base) with subfolders like `analysis/`, `concepts/`, `entities/`, `sources/`, and `index.md` linking to every tool or concept. The other is a personal "Herk Brain" for private business/employee/quarterly initiatives, integrated with an executive assistant that reads the `wiki/` folder to stay up to date. The operator customized the schema for each use case — flat for personal notes, structured for YouTube transcripts. (karpathy-claude-code-10x)
-
-6. **Hot cache is optional but powerful for executive assistants.** The personal brain vault includes a `wiki/hot.mmd` (or `hot.md`) that stores a short summary of the most recent context (e.g., "What was the last thing Nate gave me?"). The executive assistant reads this cache first, then falls back to full wiki scan only when needed. This avoids crawling the entire wiki on every turn while keeping the assistant current. The YouTube transcript vault omits `hot.mmd` because it's query-only and recent activity is less critical. (karpathy-claude-code-10x)
-
-7. **Linting is automated via LLM health checks.** Karpathy runs periodic LLM prompts that scan the wiki for inconsistent data, impute missing relationships via web searches, and suggest new article candidates from discovered gaps. This creates a self-maintaining system where the LLM acts as both librarian and quality controller — flagging inconsistencies, proposing填补s, and identifying interesting new connections for future ingestion. (karpathy-claude-code-10x)
-
-8. **LLM Wiki complements, not replaces, semantic search.** For small-to-medium collections (hundreds to low hundreds of thousands of pages), the LLM Wiki is faster, cheaper, and richer in relationships than embedding-based RAG. For enterprise-scale (millions of documents), vector-based RAG remains more cost-effective because token costs for agent-led querying scale linearly with context size, while embedding-based retrieval decouples index size from per-query compute. The operator's chart (generated by Claude Code) shows a crossover point where traditional RAG wins on cost. (karpathy-claude-code-10x)
-
-9. **Obsidian is optional but useful for visualization.** The vault is just markdown files — Obsidian is used purely for the graph view and visual relationship exploration, not for core functionality. Users can run queries directly against the filesystem or via CLI tools. Obsidian's "Graph View" makes it easy to see hubs (e.g., OpenAI linked to dozens of articles) and orphaned nodes, but it is not required for the system to operate. (karpathy-claude-code-10x)
-
-10. **The agent can operate batch or on-demand.** The operator ingested 36 YouTube transcripts in a single batch (14 minutes) and added single articles on-demand (10 minutes per article). The choice depends on use case: batch for initial population, incremental on-demand for ongoing ingestion. The `log.md` tracks every ingest operation, enabling debugging and auditability. (karpathy-claude-code-10x)
-
-11. **Vague prompts enable customization.** Karpathy intentionally left the prompt vague so users could adapt it to their own context — personal second brain vs. public research index, flat vs. nested folders, different schemas. The operator showed how tweaking the initial instruction ("this is for my personal second brain" vs. "this is a YouTube transcript index") steered the agent's folder and schema choices. This flexibility is core to the method's adoption across personal, team, and open-source use cases. (karpathy-claude-code-10x)
-
-## Deep Analysis
-
-### The architecture in practice
-
-Karpathy's LLM Wiki is a *workflow*, not a product. The core file tree is:
+The fundamental structure separates raw inputs from processed outputs:
 
 ```
 vault/
-├── raw/             # Source documents (PDF, HTML, text, transcripts)
-├── wiki/            # Agent-populated markdown wiki
-│   ├── index.md     # Tool/technique/entity hubs (auto-generated)
-│   ├── log.md       # Ingestion operation history (auto-generated)
-│   ├── hot.mmd      # Optional recent-activity cache (manual/agent)
-│   ├── analysis/    # User-defined or agent-inferred subfolders
-│   ├── concepts/    # …
-│   ├── entities/    # …
-│   └── sources/     # Original source references
-└── .claw.md         # Project README / instructions for the agent
+├── raw/                 # Source documents (PDFs, articles, transcripts)
+├── wiki/                # Auto-generated structured knowledge
+│   ├── index/           # Queryable indexes (tools, techniques, concepts, sources)
+│   ├── log/             # Operation history
+│   ├── analysis/        # Analysis files
+│   ├── concepts/        # Concept pages
+│   ├── entities/        # Entity pages
+│   └── sources/         # Source synthesis pages
+└── cloud.md             # Project configuration
 ```
 
-When the user says "ingest this article", the agent:
+This separation enables:
+- **Non-destructive processing**: Raw files are never modified
+- **Automatic regeneration**: Wiki can be rebuilt from raw sources at any time
+- **Clear provenance**: Every wiki page can trace back to its source
 
-1. Reads the source in `raw/`.
-2. Infers the key entities (people, companies, tools, concepts).
-3. Splits the content into logical pages (e.g., one page per entity or concept).
-4. Creates backlinks between related pages.
-5. Updates `index.md` with new entries and relationships.
-6. Appends to `log.md`.
-7. Optionally updates `hot.mmd`.
+### 2. Claude Code as the Knowledge Processor
 
-The result is a *living index* that grows and evolves with new material.
+Claude Code acts as the knowledge processing engine:
 
-### Cost profile: why 95% token reduction
+1. **Data ingestion**: Load raw documents into the raw folder
+2. **Automatic synthesis**: Claude Code reads sources and creates wiki pages
+3. **Relationship mapping**: Automatically discovers and creates connections
+4. **Index maintenance**: Updates index files with new content
+5. **Gap detection**: Identifies missing information that requires additional research
 
-Traditional RAG cost per query = embedding inference + vector search + retrieval + LLM context + LLM inference.
+The key is providing clear context: "You are now my LLM wiki agent. Implement this exact idea file as my complete second brain."
 
-LLM Wiki cost per query = read `index.md` + follow links (read N pages) + LLM inference.
+### 3. Index as a Query Accelerator
 
-The savings come from:
-- No embedding inference (no model loaded).
-- No vector DB storage or compute.
-- LLM reads *only* what it needs (the index and selected linked pages), not every raw document.
-- The `hot.mmd` cache can reduce the average number of pages read per turn.
+Instead of searching through entire documents, the index provides:
+- **Direct navigation**: Click on a tool/concept to jump to its page
+- **Discoverability**: See what's already been processed at a glance
+- **Query targeting**: LLMs can read the index first, then selectively access relevant pages
 
-In the user's example, 383 scattered files became ~20 wiki pages. Instead of embedding 383 files, the agent reads 20 pages when answering a question — hence the 95% token drop.
+The index categorizes content by:
+- **Tools**: MCP servers, extensions, applications
+- **Techniques**: Methods, workflows, frameworks
+- **Concepts**: Abstract ideas and patterns
+- **Sources**: Original documents with their summaries
 
-### Crossover point and scalability limits
+### 4. Hot Cache for Performance Optimization
 
-Karpathy's method shines at *small-to-medium* scales:
+For frequently-accessed context, a `hot.mmd` file stores recent interactions:
 
-- **< 1k pages**: Overhead of vector DB setup outweighs benefits; LLM Wiki is trivial to set up and query.
-- **1k–100k pages**: LLM Wiki remains competitive; indexing speed + relationship richness win.
-- **> 100k pages**: Token costs for query-time reading of indexes and linked pages begin to exceed vector DB inference cost; traditional RAG or knowledge graphs become more economical.
+```
+# Hot Cache
+- Most recent conversation summary
+- Current project focus
+- Recent decisions or insights
+```
 
-The crossover depends on:
-- Query frequency (high frequency → token costs dominate).
-- Page depth (deep link chains → more pages read per query).
-- LLM rate limits and cost (cheaper models → LLM Wiki wins longer).
+This avoids expensive searches across the entire wiki for context that's likely to be relevant. Use hot cache for executive assistants; optional for knowledge repositories where speed matters less.
 
-For personal knowledge bases and small team projects, the LLM Wiki is almost certainly the right choice.
+### 5. Cost Efficiency — Token Reduction Through Structure
 
-### Relationship richness vs vector similarity
+One X user demonstrated dramatic cost savings:
+- **Input**: 383 scattered files and 100+ meeting transcripts
+- **Result**: Compact wiki with 95% token reduction in queries
+- **Mechanism**: Indexes and summaries allow targeted context instead of full document loads
 
-Semantic search returns results based on *statistical similarity* (vector distance). LLM Wiki returns results based on *explicit links* (authoritative relationships).
+The LLM can read the index, identify relevant pages, and load only those instead of searching through all documents via vector similarity.
 
-Example: A semantic search for "OpenAI" might return documents that *mention* OpenAI but are primarily about different topics. The LLM Wiki returns the `OpenAI` page, which links to every document where OpenAI is a primary subject, plus related pages (e.g., "model spec", "Sora", "ChatGPT") because the agent created those links during ingestion.
+### 6. Linting for Quality Assurance
 
-For research and knowledge curation, the *explicit graph* is often more useful than statistical similarity.
+Karpathy runs automated health checks on the wiki:
+- **Inconsistency detection**: Find conflicting information
+- **Missing data imputation**: Fill gaps with web searches
+- **Connection discovery**: Suggest new relationships between pages
+
+These linting operations can be scheduled daily or weekly to maintain quality over time.
+
+### 7. Scalability Boundaries — Wiki vs. RAG
+
+The LLM wiki pattern excels at small-to-medium scale:
+- **Ideal**: Hundreds to thousands of pages
+- **Optimal**: Projects under 100,000 words
+- **Transition point**: At millions of documents, semantic search becomes more practical
+
+The tradeoff is infrastructure complexity vs. maintenance overhead:
+- **Wiki approach**: No vector database, embeddings, or chunking pipeline — just markdown files
+- **Semantic search**: Requires embedding model, vector database, and maintenance for re-embedding when content changes
+
+---
+
+## Deep Analysis
+
+### LLM Wiki vs. Semantic Search RAG — A Comparative Framework
+
+| Dimension | LLM Knowledge Wiki | Semantic Search RAG |
+|-----------|-------------------|---------------------|
+| **Indexing** | Human-readable links + auto-generated indexes | Vector similarity search |
+| **Context access** | Follow links, read specific pages | Retrieve similar chunks by embedding |
+| **Infrastructure** | Obsidian + markdown files | Vector database + embedding model |
+| **Maintenance** | Run linting, add articles | Re-embed when content changes |
+| **Cost** | Only token costs | Embedding + storage + token costs |
+| **Discoverability** | Explicit relationships visible | Hidden in embedding space |
+
+The wiki approach makes relationships **explicit and visible**, enabling human review and debugging. Semantic search hides relationships in vector space, making them opaque but scalable.
+
+### The Role of LLM Intelligence in Knowledge Organization
+
+The LLM wiki approach assumes the model possesses:
+- **Semantic understanding**: Recognize relationships between concepts
+- **Contextual awareness**: Know where information belongs
+- **Structural reasoning**: Design appropriate folder hierarchies
+- **Gap detection**: Identify missing or inconsistent information
+
+This shifts knowledge organization from manual curation to guided automation — the LLM handles the heavy lifting, humans provide oversight.
+
+### Portability and Transferability
+
+Because the system is file-based, it's highly portable:
+- **Export**: Copy the wiki folder to another location
+- **Import**: Share with others who can run the same LLM workflow
+- **Migration**: Move between different LLM providers without changing structure
+
+The `cloud.md` file serves as the "recipe" that tells any capable LLM how to operate within the system.
+
+---
 
 ## Open Questions
 
-- **Synchronization with external tools**: How does `clippings` (the default Obsidian Web Clipper folder) sync with `raw/`? The operator changed the extension's default to `raw/`, but does this require manual configuration each time?
-- **Conflict resolution**: If two articles introduce conflicting facts, how does the agent detect and flag inconsistencies? The linting prompts suggest automated detection, but the fix flow (human review? auto-correction?) is not detailed.
-- **Version history**: Does `log.md` track changes to existing pages (edits, re-chunks), or just new ingestions? A full edit history may be needed for auditability in collaborative settings.
-- **Non-English content**: The method assumes the agent speaks the source language fluently. Karpathy's demo is English; how does it degrade for low-resource languages?
-- **Persistent state**: Does the agent remember past ingestions across sessions, or does it re-read the entire vault on each run? If not, the `log.md` might need to be queried by the agent to avoid reprocessing.
-- **Scale-out**: Can multiple agents share a single `wiki/` folder (e.g., one per domain)? What prevents race conditions or schema conflicts in a multi-agent setup?
+1. **Cross-vault relationships**: Can knowledge systems be meaningfully connected across separate vaults? What conventions enable this?
+
+2. **Version control**: How should wiki evolution be tracked? Git history? Operation logs? Both?
+
+3. **Concurrency control**: What happens when multiple LLMs attempt to update the same wiki simultaneously?
+
+4. **Semantic drift**: Over time, relationships may become outdated. How can the system detect and correct this?
+
+5. **Hybrid approaches**: Can wiki indexing be used to improve RAG retrieval quality by providing structured context for embeddings?
+
+---
+
+## Implementation Notes
+
+### Setting Up a New LLM Knowledge Wiki
+
+1. **Create vault structure**:
+   ```
+   mkdir my-wiki && cd my-wiki
+   mkdir -p raw wiki/index wiki/log
+   touch cloud.md
+   ```
+
+2. **Configure cloud.md**:
+   ```markdown
+   # LLM Knowledge Wiki Configuration
+   
+   This is a personal knowledge base for [topic].
+   Use raw/wiki architecture with automatic synthesis.
+   
+   ## Project Context
+   - Purpose: [research/personal/business]
+   - Domain: [ai-agents/llm/development/etc]
+   - Scale: [small/medium/large]
+   
+   ## Workflow
+   1. Drop sources into `raw/`
+   2. Ask Claude Code to "ingest new sources"
+   3. Review index updates in `wiki/index/`
+   ```
+
+3. **Start ingesting**:
+   - Place raw documents in `raw/`
+   - Run: "Hey, I just threw in [document]. Can you please go ahead and ingest that?"
+   - Add context: "This project is specifically for [topic]. Help me keep it organized."
+
+### Recommended Folder Structure
+
+```
+wiki/
+├── index/               # Queryable indexes
+│   ├── tools.mmd
+│   ├── techniques.mmd
+│   ├── concepts.mmd
+│   ├── sources.mmd
+│   └── domain/          # Domain-specific sub-indexes
+├── analysis/            # Analysis files
+├── concepts/            # Concept pages
+├── entities/            # Entity pages
+├── sources/             # Source synthesis pages
+└── hot.mmd              # Recent context cache (optional)
+```
+
+### Linting Workflow
+
+Schedule periodic health checks:
+```bash
+# Daily at 9 AM
+0 9 * * * cd /path/to/wiki && python3 -m tools.pipeline lint
+```
+
+Or use Claude Code directly:
+```
+"Hey, run a health check on this wiki. Find inconsistencies, missing data, and interesting connections."
+```
+
+---
 
 ## Relationships
 
-- BUILDS ON: [[concept-llm-wiki|LLM Wiki]] (core concept: structured markdown + links vs vector DB)
-- RELATES TO: [[src-obsidian-claude-code-the-second-brain-setup-that-actually-works|Obsidian Claude Code Second Brain]] (same Obsidian-based personal knowledge base)
-- RELATES TO: [[src-rethinking-ai-agents-the-rise-of-harness-engineering|Rethinking AI Agents: The Rise of Harness Engineering]] (agent orchestration patterns for knowledge ingestion)
-- FEEDS INTO: [[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Master Spec]] (knowledge-system tier could leverage LLM Wiki for tiered indexing)
-- RELATES TO: [[src-llm-architecture-gallery-raschka|LLM Architecture Gallery]] (context on retrieval vs generation efficiency tradeoffs)
+- **Six-File Context Methodology** [[BUILDS ON]]: The LLM wiki uses a similar raw/wiki structure with automatic synthesis, extending it to personal knowledge management rather than project documentation.
 
-## Source Notes
+- **Executive Assistant** [[ENABLES]]: The hot cache mechanism provides fast access to recent context, essential for executive assistant workflows where response time matters.
 
-This synthesis draws from the YouTube transcript of Karpathy's "Claude Code 10x" video, which demonstrates the full workflow: Obsidian vault creation, Claude Code agent setup, raw source ingestion, and index exploration. The operator provided his own variants (personal brain vs YouTube index), confirming the method's adaptability.
+- **YouTube Knowledge System** [[RELATES TO]]: Karpathy demonstrated the pattern with a YouTube knowledge base, processing 36 videos into 23 wiki pages in 14 minutes.
 
-Confidence is **high** for the architectural description (vault structure, agent prompts, workflow), cost profile (95% token reduction claim), and scalability limits (crossover at ~100k pages). Confidence is **medium** for exact prompt wording (Karpathy left it vague) and linting automation (described conceptually but not with runnable examples).
+- **Semantic Search RAG** [[COMPARES TO]]: The LLM wiki approach competes with semantic search by using explicit relationships instead of vector similarity, trading some scalability for transparency and lower infrastructure costs.
 
-## Backlinks
+- **Personal Knowledge Management** [[RELATES TO]]: The system provides a practical implementation of the "second brain" concept, enabling compounding knowledge growth.
 
-[[src-karpathy-claude-code-10x|LLM Wiki]]
-[[Obsidian Claude Code Second Brain]]
-[[Rethinking AI Agents: The Rise of Harness Engineering]]
-[[SAIN-01 Sovereign Node Master Spec]]
-[[LLM Architecture Gallery]]
+---
+
+## Limitations Acknowledged in Source
+
+The transcript acknowledges several limitations:
+
+1. **Scalability ceiling**: Wiki approach works well for hundreds to thousands of pages but becomes less practical at millions of documents where semantic search scales better.
+
+2. **Computational cost**: While infrastructure costs are minimal (only markdown files), token costs for processing can accumulate with large batches.
+
+3. **No vector search**: For very large corpora, vector similarity search may be faster than reading indexes and following links.
+
+4. **LLM-dependent quality**: The system's effectiveness depends on the LLM's ability to understand relationships and structure content appropriately.
+
+5. **Single-wiki limitation**: Each vault is isolated; cross-vault relationships require manual linking or additional infrastructure.
+
+---
+
+## References
+
+- Karpathy, A. (2026). LLM Knowledge Bases — Personal Knowledge Management. [Tweet thread with implementation details]
+- Claude Code Documentation. Obsidian Integration and MCP Servers.
+- Obsidian Documentation. Linking, Graph View, and Custom Workflows.
+- RAG vs. LLM Wiki comparison: Token efficiency and infrastructure tradeoffs.

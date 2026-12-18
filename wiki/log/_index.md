@@ -5,7 +5,7 @@ domain: log
 status: active
 confidence: high
 created: 2026-04-09
-updated: 2026-12-17
+updated: 2026-12-18
 sources: []
 tags: [log, directives, sessions]
 ---
@@ -22,7 +22,8 @@ Operator directives, session summaries, and task completion notes.
 | 2026-04-08 | [User Directive — MCP Cost Analysis](user-directive-mcp-cost-analysis.md) | directive | `directive`, `mcp`, `cost-analysis`, `cli-vs-mcp`, `skills` |
 | 2026-12-13 | [Three Permission Modes (Think / Edit / Act) — Operator-Selected AI Authority Tiers](three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers.md) | directive | `pattern`, `modes`, `permission`, `authority`, `aicp`, `backend-ai-platform-python`, `transferable`, `principle` |
 | 2026-04-27 | [rlm-qwen3-8b-v0-1-released-on-huggingface-mit-license](rlm-qwen3-8b-v0-1-released-on-huggingface-mit-license.md) | session | `contributed`, `remark` |
-| 2026-12-17T09:00:00-0500 | [sovereign-os upkeep 2026-12-17](ops/upkeep-2026-12-17.md) | note | `ops`, `upkeep`, `sovereign-os` |
+| 2026-12-18 09:00:00-05:00 | [sovereign-os upkeep 2026-12-18](ops/upkeep-2026-12-18.md) | note | `ops`, `upkeep`, `sovereign-os` |
+| 2026-12-17T09:10:00-0500 | [sovereign-os upkeep 2026-12-17](ops/upkeep-2026-12-17.md) | note | `ops`, `upkeep`, `sovereign-os` |
 | 2026-12-16T09:00:00-0500 | [sovereign-os upkeep 2026-12-16](ops/upkeep-2026-12-16.md) | note | `ops`, `upkeep`, `sovereign-os` |
 | 2026-12-11T09:00:00-0500 | [sovereign-os upkeep 2026-12-11](ops/upkeep-2026-12-11.md) | note | `ops`, `upkeep`, `sovereign-os` |
 | 2026-12-10T09:00:00-0500 | [sovereign-os upkeep 2026-12-10](ops/upkeep-2026-12-10.md) | note | `ops`, `upkeep`, `sovereign-os` |
@@ -31,6 +32,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-07T19:35:00-0500 | [sovereign-os upkeep 2026-12-07](ops/upkeep-2026-12-07.md) | note | `ops`, `upkeep`, `sovereign-os` |
 | 2026-12-05T09:00:00-0500 | [sovereign-os upkeep 2026-12-05](ops/upkeep-2026-12-05.md) | note | `ops`, `upkeep`, `sovereign-os` |
 | 2026-12-03T15:20:00-0500 | [sovereign-os upkeep 2026-12-03](ops/upkeep-2026-12-03.md) | note | `ops`, `upkeep`, `sovereign-os` |
+| 2026-12-18T13:45:42-0500 | [Ops daily digest 2026-12-18](ops/reports/digest-2026-12-18.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-17T09:06:57-0500 | [Ops daily digest 2026-12-17](ops/reports/digest-2026-12-17.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-16T08:00:00-0500 | [Ops daily digest 2026-12-16](ops/reports/digest-2026-12-16.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-15T08:00:00-0500 | [Ops daily digest 2026-12-15](ops/reports/digest-2026-12-15.md) | note | `ops`, `digest`, `sovereign` |
@@ -40,7 +42,8 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-17T09:09:06-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-17.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-18T13:40:10-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-18.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-17T23:54:10-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-17.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-16T23:54:04-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-16.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-15T23:53:55-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-15.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-14T23:53:46-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-14.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -55,9 +58,12 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-05T23:50:56-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-05.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-04T23:50:53-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-04.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-03T23:50:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-03.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-18T13:10:08-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-18T131508.md) | note | `ops`, `alert`, `sovereign` |
+| 2026-12-17T15:29:32-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-17T153432.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-09T12:52:43-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-09T125701.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-09T11:28:16-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-09T112816.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-03T15:02:25-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-03T150242.md) | note | `ops`, `alert`, `sovereign` |
+| 2026-12-18T00:04:35-0500 | [Health log 2026-12-18](ops/health-2026-12-18.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-17T00:04:26-0500 | [Health log 2026-12-17](ops/health-2026-12-17.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-16T00:04:23-0500 | [Health log 2026-12-16](ops/health-2026-12-16.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-15T00:04:11-0500 | [Health log 2026-12-15](ops/health-2026-12-15.md) | note | `ops`, `healthwatch`, `sovereign` |
@@ -73,7 +79,8 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-05T00:00:52-0500 | [Health log 2026-12-05](ops/health-2026-12-05.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-04T00:00:50-0500 | [Health log 2026-12-04](ops/health-2026-12-04.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-03T15:03:00-0500 | [Health log 2026-12-03](ops/health-2026-12-03.md) | note | `ops`, `healthwatch`, `sovereign` |
-| 2026-12-17 09:00:00+00:00 | [sovereign-os backlog analyst — 2026-12-17](ops/backlog-2026-12-17.md) | note | `backlog`, `analyst`, `milestone` |
+| 2026-12-18T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-18](ops/backlog-2026-12-18.md) | note | `backlog`, `analyst`, `sovereignty`, `AVX-512` |
+| 2026-12-18T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-18](ops/backlog-2026-12-17.md) | note | `backlog`, `analyst`, `sovereignty`, `AVX-512` |
 | 2026-12-16 07:00:00-05:00 | [Backlog analysis — unrecorded milestones (2026-12-16)](ops/backlog-2026-12-16.md) | note | `backlog`, `unrecorded`, `milestone`, `prod-verification` |
 | 2026-12-15 07:00:00-05:00 | [Backlog analysis — unrecorded milestones (2026-12-15)](ops/backlog-2026-12-15.md) | note | `backlog`, `unrecorded`, `milestone`, `prod-verification` |
 | 2026-12-15 07:00:00-05:00 | [Backlog analysis — unrecorded milestones (2026-12-15)](ops/backlog-2026-12-14.md) | note | `backlog`, `unrecorded`, `milestone`, `prod-verification` |
@@ -82,9 +89,9 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-11.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
-| 2026-12-17T09:06:57-0500 | [Ops daily digest 2026-12-17](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-17T09:09:06-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
-| 2026-12-17 09:00:00+00:00 | [sovereign-os backlog analyst — 2026-12-17](ops/BACKLOG.md) | note | `backlog`, `analyst`, `milestone` |
+| 2026-12-18T13:45:42-0500 | [Ops daily digest 2026-12-18](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
+| 2026-12-18T13:40:10-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-18T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-18](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereignty`, `AVX-512` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
 | 2026-04-17 | [Gateway identity parser fragility + forwarder contribute-target bug (2026-04-17)](gateway-identity-parser-fragility-forwarder-contribute-tar.md) | session | `contributed`, `remark` |

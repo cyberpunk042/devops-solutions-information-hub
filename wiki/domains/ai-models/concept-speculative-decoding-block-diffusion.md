@@ -169,7 +169,7 @@ The three can stack: deploy a Q4-quantized target with fp8 KV cache and a block-
 
 ## Backlinks
 
-[[src-dflash-block-diffusion-spec-dec|Synthesis — DFlash: Block-Diffusion Flash Speculative Decoding]]
+[[Synthesis — DFlash: Block-Diffusion Flash Speculative Decoding]]
 [[SAIN-01 Sovereign Node Spec]]
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[local-llm-quantization|Local LLM Quantization]]

@@ -323,4 +323,3 @@ Evolved pages organize into maturity-based subfolders: `00_inbox → 01_drafts �
 [[model-sfif-architecture|Model — SFIF and Architecture]]
 [[pattern-page-standards|Pattern Page Standards]]
 [[src-firecrawl-web-scraper-for-ai-agents|Synthesis — Firecrawl: Web Scraper API for AI Agents (Search · Scrape · Agent · Change-Tracking)]]
-[[src-arxiv-meta-harness-outer-loop-search|Synthesis — Meta-Harness — End-to-End Optimization of Model Harnesses via Outer-Loop Search]]

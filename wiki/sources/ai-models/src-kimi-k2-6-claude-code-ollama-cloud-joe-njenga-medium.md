@@ -93,5 +93,5 @@ The author's approach of using cheaper models for prototyping and trusted models
 [[model-registry|Model Registry]]
 [[Ollama Cloud]]
 [[Claude Code Harness]]
-[[src-structured-prompt-driven-development-spdd|Structured Prompt-Driven Development]]
+[[src-fowler-structured-prompt-driven-development-spdd|Structured Prompt-Driven Development]]
 [[Anthropic Managed Agents]]

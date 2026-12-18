@@ -1,264 +1,166 @@
 ---
-title: "Synthesis — Oolong: Evaluating Long Context Reasoning and Aggregation Capabilities"
-aliases:
-  - "Synthesis — Oolong"
-  - "Oolong Benchmark"
-  - "Oolong Evaluation"
+title: "Synthesis — OOLONG (Bertsch et al. Nov 2025): 2-Split Aggregation Benchmark, Frontier Models Fail Below 50% at 128K, DeepSeek-R1 Pathology"
 type: source-synthesis
-domain: ai-models
-status: synthesized
-confidence: high
+domain: tools-integration
+status: processing
+confidence: medium
 maturity: seed
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-17
+updated: 2026-12-17
 sources:
-  - id: arxiv-2511.02817-oolong
+  - id: arxiv-oolong-2511.02817
     type: paper
-    url: https://arxiv.org/pdf/2511.02817
-    arxiv_id: 2511.02817
+    url: https://arxiv.org/abs/2511.02817
     file: raw/papers/oolong-evaluating-long-context-reasoning-and-aggregation-capabilities.md
-    description: "Original paper introducing Oolong, a benchmark for long-context reasoning and aggregation tasks requiring atomic-level analysis of text chunks and aggregation to answer distributional questions."
-    authors:
-      - Bertsch, Amanda
-      - Pratapa, Adithya
-      - Mitamura, Teruko
-      - Neubig, Graham
-      - Gormley, Matthew R.
-    published: 2025-11-04
-    ingested: 2026-04-27
-    institutions:
-      - Carnegie Mellon University, Language Technologies Institute
+    description: "OOLONG: Evaluating Long Context Reasoning and Aggregation Capabilities (Bertsch, Pratapa, Mitamura, Neubig, Gormley — CMU; arXiv 2511.02817 v1, 2025-11-04) — introduces a benchmark requiring multi-step information aggregation over long inputs; even frontier models achieve <50% accuracy at 128K."
 tags:
   - long-context
-  - evaluation-benchmark
-  - reasoning
-  - aggregation
-  - distributional-questions
+  - benchmark
+  - multi-step-reasoning
+  - information-aggregation
+  - evaluation
   - cmu
-  - lti
-  - arxiv-2511-02817
-  - 2025
-  - 2026-11-04
+  - arxiv-2511.02817
+  - critical-role
+  - d-and-d
+relationships:
+  - verb: builds-on
+    targets:
+      - Natural-Language Agent Harnesses
+  - verb: compares-to
+    targets:
+      - BrowseComp-Plus
 ---
 
-# Synthesis — Oolong: Evaluating Long Context Reasoning and Aggregation Capabilities
+# OOLONG — Evaluating Long Context Reasoning and Aggregation Capabilities
+
+> [!info] Source Reference
+>
+> | Attribute | Value |
+> |-----------|-------|
+> | Title | OOLONG: Evaluating Long Context Reasoning and Aggregation Capabilities |
+> | Authors | Amanda Bertsch, Adithya Pratapa, Teruko Mitamura, Graham Neubig, Matthew R. Gormley |
+> | Venue | Carnegie Mellon University, Language Technologies Institute |
+> | arXiv ID | 2511.02817 |
+> | Date | 2025-11-04 |
+> | Project | [abertsch72/oolong](https://github.com/abertsch72/oolong) |
+> | Data | [oolongbench/oolong-[synth, real]](https://github.com/oolongbench) |
+
+---
 
 ## Summary
 
-Oolong is a benchmark for evaluating long-context reasoning tasks that require **analyzing individual chunks of text on an atomic level and then aggregating these analyses to answer distributional questions**. Unlike prior long-context benchmarks that rely on retrieval from one or more sections of context (allowing nearly all tokens to be disregarded as noise), Oolong requires models to process the entire input and perform in-context classification and counting. The benchmark is split into two task sets: **Oolong-synth** (naturalistic synthetic tasks with ablatable components) and **Oolong-real** (reasoning over real-world conversational data from Dungeons & Dragons transcripts). Even frontier models struggle on Oolong: GPT-5, Claude-Sonnet-4, and Gemini-2.5-Pro all achieve less than 50% accuracy on both splits at 128K context. The authors release the data and evaluation harness to enable further development of models that can reason over large quantities of text.
+The OOLONG benchmark addresses a critical gap in long-context evaluation: most existing tasks rely on retrieval from one or a few sections of the context, allowing nearly all tokens to be disregarded as noise. OOLONG introduces **information aggregation over long inputs** — models must identify relevant segments, perform a subtask at each segment (e.g., classification), and then aggregate results to produce a final answer. Even frontier models struggle: GPT-5, Claude-Sonnet-4, and Gemini-2.5-Pro all achieve **<50% accuracy on both splits at 128K context**.
 
-## Source Reference
+The benchmark has two splits:
 
-> [!info] Source card
->
-> | Field | Value |
-> |-------|-------|
-> | **Title** | Oolong: Evaluating Long Context Reasoning and Aggregation Capabilities |
-> | **arXiv ID** | 2511.02817 |
-> | **Submitted** | 4 Nov 2025 |
-> | **Published** | 2025-11-04 |
-> | **URL** | https://arxiv.org/pdf/2511.02817 |
-> | **Type** | Preprint paper (14 pages) |
-> | **Authors** | Amanda Bertsch, Adithya Pratapa, Teruko Mitamura, Graham Neubig, Matthew R. Gormley |
-> | **Institutions** | Carnegie Mellon University, Language Technologies Institute |
-> | **Task sets** | Oolong-synth (naturalistic synthetic), Oolong-real (real-world D&D transcripts) |
-> | **Question types** | Counting, User, Timeline (temporal) |
-> | **Models evaluated** | GPT-5, GPT-5-mini, GPT-5-nano, o3, o4-mini, Claude-Sonnet-4, Gemini-2.5-Pro, DeepSeek-R1, Llama-4-Maverick |
-> | **Key finding** | All frontier models <50% at 128K; performance drops with context length; temporal reasoning most challenging |
-> | **Release status** | Data and evaluation harness released |
+| Split | Data | Description |
+|-------|------|-------------|
+| **OOLONG-synth** | Synthetic (ICL datasets) | Naturalistic synthetic tasks with fine-grained control over reasoning components; allows ablation studies |
+| **OOLONG-real** | Real-world (Critical Role D&D transcripts) | Challenging questions over unscripted, long-form conversational data that cannot be trivially decomposed |
+
+Key findings:
+- **Temporal questions** are the most challenging for models, highlighting difficulty in temporal reasoning.
+- **Reasoning effort** (high vs low) shows diminishing returns beyond 64K context — high effort slightly underperforms low effort at 256K on OOLONG-synth.
+- **DeepSeek-R1** performs poorly on OOLONG-synth (below random baseline) despite doing well on OOLONG-real — pathologies include running out of context tokens and debating task intractability.
+- **Gemini-2.5-Pro** excels on OOLONG-real but fails at longer OOLONG-synth contexts due to output token budget overruns and recitation filters.
+
+---
 
 ## Key Insights
 
-### 1. Oolong Solves a Different Problem Than NIAH-style Benchmarks
+### 1. Aggregation as a Bottleneck, Not Classification
 
-The abstract explicitly contrasts Oolong with existing benchmarks:
+The paper argues that long-context tasks require three capabilities:
+1. **Identify** relevant segments of input
+2. **Classify/categorize** each segment
+3. **Aggregate** results numerically (counting, summing, etc.)
 
-> "While several carefully designed long-context evaluations have recently been released, these evaluations tend to rely on retrieval from one or more sections of the context, which allows nearly all of the context tokens to be disregarded as noise."
+Even when individual subtasks are trivial, the *aggregation* step becomes the bottleneck as context length grows. The authors confirm this via an ablation: providing gold labels in-context improves accuracy, but the improvement is modest (0.79–10.9 points), indicating the primary challenge is not classification error accumulation but rather identification and aggregation over long inputs.
 
-**Key distinction**: Needle-in-haystack (NIAH) and RULER-style benchmarks test retrieval — find the single relevant section. Oolong tests **dense access reasoning** — every chunk contributes, aggregation is required.
+### 2. Task Decomposition Matters
 
-### 2. Two Task Sets: Synth and Real
+The benchmark is designed to be **non-trivially decomposable** — unlike Needle-in-a-Haystack (which could be solved by labeling each sentence individually), OOLONG-real data (unscripted D&D transcripts) cannot be easily split into component pieces. This forces models to perform multi-step reasoning in a single pass.
 
-| Task Set | Approach | Use Case |
-|----------|----------|----------|
-| **Oolong-synth** | Naturalistic synthetic tasks over ICL datasets | Component ablation, controlled experimentation |
-| **Oolong-real** | Real-world conversational data (D&D transcripts) | Naturalistic reasoning, real-world complexity |
+### 3. Temporal Reasoning Is the Hardest Subtask
 
-**Oolong-synth**: Uses 10 text classification datasets (Spam, TREC-QC, AGNews, App Reviews, Formality, IMDB, HiTZ, Yahoo Topics, MultiNLI, Metaphors). Questions test counting, user-based filtering, and temporal reasoning over artificially constructed contexts.
+On OOLONG-synth, **temporal questions** are consistently the most challenging for models, highlighting difficulty in temporal reasoning. This is reflected in both answer-type breakdowns and task-type comparisons.
 
-**Oolong-real**: Uses Critical Role D&D transcripts with human-annotated gold answers. Questions ask about dice rolls, spells cast, and character statistics — requiring aggregation over unscripted, naturalistic conversation.
+### 4. Reasoning Effort Has Diminishing Returns
 
-### 3. Three Question Types
+Specifying a higher reasoning effort is only useful for short contexts (≤64K). After 64K context length, high reasoning effort slightly underperforms low effort on OOLONG-synth — likely because the model commits to an enumeration strategy that exhausts context budget.
 
-All questions require identifying relevant segments, performing a subtask at each segment, and aggregating results:
+### 5. DeepSeek-R1 Pathology: Over-Planning
 
-| Type | Description | Example |
-|------|-------------|---------|
-| **Counting** | Statistical properties of label distribution | "Which label is most common?" "How many instances have label X?" |
-| **User** | Cross-reference with user ID field | "Which user is most represented?" "Which user has the most instances with label X?" |
-| **Timeline** | Temporal reasoning about changes over time | "Was label X more common before date Y?" "Which month did label X first become most common?" |
-
-### 4. Performance Landscape
-
-From Table 4 (128K context):
-
-| Model | Oolong-synth Avg | Oolong-real Avg |
-|-------|------------------|-----------------|
-| **GPT-5** | 46.36 | 36.53 |
-| **o3** | 37.45 | 33.57 |
-| **GPT-5-mini** | 40.85 | 29.90 |
-| **Claude-Sonnet-4** | 48.02 | 32.98 |
-| **o4-mini** | 39.53 | 21.77 |
-| **GPT-5-nano** | 39.31 | 26.82 |
-| **DeepSeek-R1** | 11.87 | 20.81 |
-| **Llama-4-Maverick** | 18.80 | 1.62 |
-
-**All models <50% at 128K** — even the strongest (GPT-5 at 46.36%) is well below ceiling.
-
-### 5. Temporal Reasoning Is the Hardest
-
-Figure 4 shows performance breakdown by question type:
-
-| Type | GPT-5-nano | GPT-5-mini | GPT-5 | o4-mini | o3 | Claude-Sonnet-4 |
-|------|------------|------------|-------|---------|----|-----------------|
-| **Counting** | ~70% | ~80% | ~85% | ~83% | ~87% | ~74% |
-| **User** | ~60% | ~70% | ~80% | ~70% | ~78% | ~63% |
-| **Timeline** | ~35% | ~50% | ~65% | ~45% | ~55% | ~50% |
-
-**Timeline questions consistently hardest** — models struggle with before/after date reasoning.
-
-### 6. Pathology: DeepSeek-R1 Below Random Baseline
-
-DeepSeek-R1 achieves **13.11% average on Oolong-synth**, below the algorithmic random baseline. Manual inspection reveals:
-
+DeepSeek-R1 performs poorly on OOLONG-synth (below random baseline) despite doing well on OOLONG-real. Traces reveal pathologies including:
 - 60% of traces provide no answer at all
-- 64% end in incomplete sentences (run out of context)
-- 17% debate task impossibility
+- 64% end in incomplete sentences (context budget exhaustion)
+- 17% spend time debating whether the task is impossible
 - 4% refuse to respond completely
 
-**Root cause**: Overly agentic strategy of labeling every example before identifying relevant ones exhausts context.
+The issue appears to be that DeepSeek-R1's strategy of labeling every example before identifying relevant ones runs out of context tokens on information-dense synthetic tasks.
 
-### 7. Oolong-synth Enables Ablation
-
-Because Oolong-synth uses independent examples from source datasets, researchers can:
-
-- Vary context length (powers of 2 from 1K to 4M)
-- Provide gold labels in-context to isolate aggregation from classification
-- Ablate components systematically
-
-Figure 5 shows that providing gold labels improves accuracy but only by 10.9 to 0.79 points — suggesting the bottleneck is aggregation, not classification.
-
-### 8. Oolong-real: Real-World Conversational Reasoning
-
-The Oolong-real dataset:
-
-- Uses Critical Role D&D transcripts (115 episodes)
-- Human-annotated gold answers via CritRoleStats
-- Questions about dice rolls, spells, character statistics
-- Context windows: 1-24 episodes (55K-1.3M tokens)
-
-This is "not simple to reframe as an iterative task" — unlike Oolong-synth, the input cannot be trivially decomposed.
+---
 
 ## Deep Analysis
 
-### Construction Pipeline
+### Task Taxonomy
 
-**Oolong-synth**:
-1. Collect 10 text classification datasets (2-10 labels each)
-2. Filter mislabeled examples (screen out examples both GPT-4.1-nano and Llama-4-Maverick get wrong)
-3. Sample context windows with controlled distribution over labels
-4. Add metadata: date, user ID
-5. Generate questions (counting, user, timeline)
-6. Use same context window for 25 questions (prompt caching)
+#### OOLONG-synth
 
-**Oolong-real**:
-1. Collect Critical Role transcripts from CRD3 dataset
-2. Use human-annotated statistics from CritRoleStats
-3. Design questions covering single and multi-episode analysis
-4. Generate gold answers via human-annotated stats
+| Type | Description | Example |
+|------|-------------|---------|
+| **Counting** | Statistical properties of label distribution | "How many examples have label X?" |
+| **User information** | Cross-reference with user ID field | "How many actions by user X?" |
+| **Timeline** | Changes before/after dates, between years/months | "How many spell casts after 2024-06?" |
 
-### Evaluation Details
+Context lengths: 1K to 4M tokens (powers of 2), with ~50 questions per dataset or 400 total in test split per context length.
 
-**Parsing**: Task prompts specify output format. Best-effort extraction; if template missing, use last substring matching desired type.
+#### OOLONG-real
 
-**Scoring**:
-- Exact match for labels, dates, user IDs, comparisons
-- Numerical: `score = 0.75 * |y - ŷ|` (partial credit for close answers)
-- Set overlap for list answers
+| Type | Description |
+|------|-------------|
+| **Counting** | Total rolls, crits, spell casts per episode or across episodes |
+| **Enumeration** | First N spells, last spell per episode (comma-separated list) |
+| **Indexing** | Cumulative totals, Nth occurrence across episodes |
 
-**Random baseline**: Algorithmic, not uniform:
-- n-way choice: select from valid answers uniformly
-- Numerical answer: return N/|L| (count divided by label set size)
-- Date/user ID: sample from context
+Context windows: 1–24 episode transcripts (55K–1.3M tokens), derived from Critical Role Season 1 (115 episodes).
 
-### Why This Task Is Hard
+### Leaderboard Results (128K context)
 
-From Section 1:
+| Model | OOLONG-synth Avg | OOLONG-real Avg |
+|-------|------------------|-----------------|
+| GPT-5 | 61.24 | 47.00 |
+| o3 | 44.86 | 37.45 |
+| GPT-5-mini | 50.14 | 40.85 |
+| Claude-Sonnet-4 | 50.04 | 48.02 |
+| Gemini-2.5-Pro | 36.56 | 52.95 |
+| o4-mini | 44.15 | 39.53 |
+| GPT-5-nano | 41.02 | 39.31 |
+| DeepSeek R1 | 13.20 | 32.00 |
+| Llama-4-Maverick | 18.80 | 2.07 |
 
-> "Each individual subtask is easy to perform for both humans and LLMs. The key challenge is to break down the task into individual subtasks and to aggregate the results of these subtasks."
+**Critical observation:** All evaluated models score **under 50% at 128K** on at least one split — there remains substantial headroom for long-context aggregation capabilities.
 
-**Multi-step reasoning**: The benchmark measures *long-context reasoning*, not *single-step reasoning*. Frontiers models excel at classification and counting in isolation, but struggle when they must:
+### Methodological Choices
 
-1. Identify relevant segments across 128K+ tokens
-2. Perform classification/counting at each segment
-3. Aggregate results numerically
+- **Parsing:** Task prompts specify output format. On failure, extract last substring matching expected answer type.
+- **Scoring:** Exact match for labels/dates/IDs/comparisons. Numerical answers get partial credit via `score(ˆy) = 0.75*|y−ˆy|`.
+- **Random baseline:** Algorithmic, context-aware (e.g., return N/|L| for N examples and L labels).
+- **Iterative solution warning:** The benchmark is designed to be *non-trivially decomposable* — unlike Needle-in-a-Haystack (which could be solved by labeling each sentence individually), OOLONG-real data (unscripted D&D transcripts) cannot be easily split into component pieces.
 
-This is O(N) reasoning — every chunk matters — not O(1) retrieval.
+---
 
-### Aggregation vs Classification
+## Open Questions
 
-The ablation in Figure 5 shows that providing gold labels improves accuracy but the gap between GPT-5-nano and GPT-5 persists regardless. This suggests:
+- Can we design a synthetic benchmark that better isolates the aggregation bottleneck from classification difficulty?
+- What architectural changes would enable models to better handle temporal reasoning over long contexts?
+- Can iterative external memory (e.g., database queries) overcome the context exhaustion pathology observed in DeepSeek-R1?
 
-- The performance difference is not primarily due to misclassification errors
-- The true bottleneck is identification and aggregation of information over long context
-
-### Gemini-2.5-Pro Pathology
-
-Gemini-2.5-Pro excels on Oolong-real but falls below random on Oolong-synth at longer contexts. Two API-specific failure modes:
-
-1. **Output token limit exceeded**: No tokens returned if max token count exceeded during reasoning
-2. **Recitation filter**: Returns empty output if substantial regurgitation detected
-
-Neither behavior occurs on Oolong-real because D&D transcripts are less likely to trigger filters.
+---
 
 ## Relationships
 
-- **DERIVES FROM** [[LongBench v2 — Towards Deeper Understanding and Reasoning on Realistic Long Context]] — both measure long-context reasoning; Oolong emphasizes aggregation over retrieval
-- **DERIVES FROM** [[BrowseComp Plus — Fair and Transparent Evaluation]] — both provide controlled, reproducible evaluation; Oolong focuses on distributional reasoning
-- **ENABLES** [[evaluation-benchmarks]] — Provides the first benchmark specifically designed for information aggregation over long context
-- **RELATES TO** [[src-recursive-language-models|Recursive Language Models]] — RLM-Qwen3-8B achieves 56.5% on Oolong `trec_coarse` split at 131K (114% improvement over base GPT-5)
-- **RELATES TO** [[LongBench Pro — A More Realistic and Comprehensive Bilingual Long Context Evaluation]] — Parallel benchmark; LongBench Pro uses human-model collaborative construction, Oolong uses synthetic + real splits
-- **RELATES TO** [[Ruler]] — RULER tests multi-hop tracing and aggregation tasks; Oolong is more focused on distributional aggregation
-- **RELATES TO** [[Helmet]] — HELMET expands RULER to include downstream task evaluation; Oolong is purely long-context aggregation focused
-
-## Backlinks
-
-[[LongBench v2 — Towards Deeper Understanding and Reasoning on Realistic Long Context]]
-[[BrowseComp Plus — Fair and Transparent Evaluation]]
-[[evaluation-benchmarks]]
-[[Recursive Language Models]]
-[[LongBench Pro — A More Realistic and Comprehensive Bilingual Long Context Evaluation]]
-[[Ruler]]
-[[Helmet]]
-[[2026 Consumer Hardware AI Stack]]
-[[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
-
-## Source Notes
-
-The source is a CMU/LTI research paper introducing Oolong, a benchmark for long-context reasoning and aggregation. The paper is methodologically rigorous:
-
-**High confidence**:
-- Task design (counting, user, timeline question types)
-- Construction pipeline (ICL dataset filtering, context window sampling)
-- Leaderboard results (9 models, multiple context lengths)
-- Pathology analysis (DeepSeek-R1 traces, Gemini API failures)
-- Ablation results (label-providing study, short-context performance)
-
-**Medium confidence** (authors' interpretation):
-- "Information aggregation is the bottleneck" — plausible but hard to prove definitively
-- "Frontier models struggle" — empirically supported by the 46.36% ceiling
-- "We release the data and evaluation harness" — pending external verification
-
-The benchmark context matters: scores are specific to **long-context information aggregation**, not general intelligence. A 46.36% Oolong score from GPT-5 reflects capability on this specific task class, not overall model quality. Oolong is to long-context aggregation what BigBench is to broad capability testing — it defines a narrow but important performance surface.
-
-Confidence is high for Layer 1 synthesis (task design, construction, leaderboard). Deeper dives (full trace analysis, prompt templates, evaluation harness code) would require ingesting the paper PDF and any released code.
+- **BUILDS ON:** [[src-arxiv-natural-language-agent-harnesses|Synthesis — Natural-Language Agent Harnesses]]
+- **COMPARES TO:** [[src-browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-deep-researc|Synthesis — BrowseComp-Plus]]
+- **USED BY:** [[src-oolong-and-longbench-pro-long-context-benchmarks-rlm-anchors|Synthesis — OOLONG + LongBench Pro: Long-Context Benchmarks Anchoring the RLM Thread]]

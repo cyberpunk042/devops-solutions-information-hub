@@ -191,3 +191,6 @@ Three ways to reach K2.6: **OpenRouter** (pay-per-token cloud), **Ollama Cloud**
 [[second-brain-custom-model-strategy|Second-Brain Custom Model Strategy]]
 [[Model — Local AI]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]
+[[src-aicp-perspective-ai-infrastructure-decision-2026-04-24|Synthesis — AICP AI Infrastructure Decision Framework (2026-04-24): Hardware as Capability Insurance, Not Cost Optimization]]
+[[src-aicp-cloud-spend-scenarios-2026-04-24|Synthesis — AICP Cloud Spend Scenarios (2026-04-24): K2.6 Access-Path Economics, Smart-Routing Scenarios, 92% Reduction vs Prior Baseline]]
+[[src-aicp-model-ecosystem-full-map-2026-04-24|Synthesis — AICP Model Ecosystem Full Map (2026-04-24): Verified Provider Pricing, Corrected Hallucinations, and the Real Cost of Every Access Tier]]

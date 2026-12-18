@@ -1,217 +1,277 @@
 ---
-title: "Synthesis — Claude Agent SDK Python Reference"
+title: "Claude Agent SDK — Python Reference"
 type: source-synthesis
 domain: ai-agents
 status: synthesized
 confidence: high
 maturity: seed
-layer: 1
-created: 2026-12-04
-updated: 2026-12-04
+created: 2026-12-18
+updated: 2026-12-18
 sources:
-  - id: agent-sdk-python-reference
-    type: documentation
-    url: "https://code.claude.com/docs/en/agent-sdk/python"
-    file: raw/articles/agent-sdk-reference-python-claude-code-docs.md
-    description: "Claude Agent SDK Python Reference documentation — core functions, ClaudeSDKClient class, ClaudeAgentOptions configuration, session management, hooks, and agent definitions."
-    author: Anthropic
-    published: 2026-04-14
+  - id: agent-sdk-reference-python-claude-code-docs
+    type: article
+    title: "Claude Agent SDK — Python Reference"
     ingested: 2026-04-14
+    file: raw/articles/agent-sdk-reference-python-claude-code-docs.md
+    url: "https://code.claude.com/docs/en/agent-sdk/python"
+    description: "Python SDK reference for Claude Agent SDK, covering core functions, session management, configuration options, and MCP server integration."
 tags:
   - claude-agent-sdk
   - python-sdk
   - agent-sdk
-  - anthropic
-  - agent-orchestration
-  - mcp
-  - hooks
-  - permissions
+  - mcp-server
   - session-management
-  - tool-use
+  - permission-system
+  - hook-events
+relationships:
+  - verb: is-documentation-for
+    targets:
+      - Claude Agent SDK
+  - verb: relates-to
+    targets:
+      - MCP
+      - Claude Code
 ---
 
-# Synthesis — Claude Agent SDK Python Reference
+# Claude Agent SDK — Python Reference
+
+> [!info] Source Reference
+>
+> | Attribute | Value |
+> |-----------|-------|
+> | Title | Claude Agent SDK — Python Reference |
+> | URL | https://code.claude.com/docs/en/agent-sdk/python |
+> | File | raw/articles/agent-sdk-reference-python-claude-code-docs.md |
+> | Ingested | 2026-04-14 |
 
 ## Summary
 
-The Claude Agent SDK (`claude-agent-sdk` Python package) is the official interface for embedding Claude-powered agents into applications. It exposes two interaction patterns — stateless `query()` for one-off tasks and stateful `ClaudeSDKClient` for continuous conversations — backed by comprehensive configuration via `ClaudeAgentOptions`. The SDK manages agent sessions, tools, permissions, hooks, thinking/effort quality knobs, named sub-agents, and MCP server integration. This synthesis documents the complete programmatic surface available to harness engineers.
+The Claude Agent SDK for Python provides a programmatic interface for building AI agents that integrate with Claude models. It offers two primary programming models:
 
-> [!info] Source Reference
-> | Attribute | Value |
-> |-----------|-------|
-> | Source | Claude Agent SDK Python Reference |
-> | URL | `https://code.claude.com/docs/en/agent-sdk/python` |
-> | Type | Official Anthropic documentation |
-> | Date | Ingested 2026-04-14 |
-> | Key claim | Two interaction patterns serve fundamentally different use cases: stateless `query()` for pipelines, stateful `ClaudeSDKClient` for long sessions |
+1. **`query()`** — Stateless, one-off interactions that return an `AsyncIterator[Message]`
+2. **`ClaudeSDKClient`** — Stateful session management for continuous conversations with support for interrupts, rewinds, and multiple turns
+
+The SDK supports configurable tools via the `@tool()` decorator, custom MCP servers via `create_sdk_mcp_server()`, and comprehensive permission and hook systems for fine-grained control over agent behavior.
 
 ## Key Insights
 
-**1. Stateless `query()` versus stateful `ClaudeSDKClient` — architectural decision point.**
+### 1. Two Programming Models for Different Use Cases
 
-`query()` creates a new session per call and returns an `AsyncIterator[Message]`. It is appropriate for one-off agent tasks where state continuity is neither needed nor wanted — pipeline stages, CI jobs, or independent queries. `ClaudeSDKClient` maintains a conversation session across multiple exchanges, supports interrupts, file rewinding, and live MCP server management. Choosing between them is the first architectural decision — conflating them creates either resource leaks (sessions left open) or context loss (session closed too early).
+The SDK provides two complementary approaches:
 
-**2. `ClaudeAgentOptions` is the entire programmatic configuration surface in one object.**
+- **`query()`**: Stateless, stateless-per-call. Returns `AsyncIterator[Message]`. Best for one-off questions, independent tasks, fresh starts each time. No conversation history across calls.
 
-The options object has twelve distinct concern areas: `tools`, `allowed_tools`, `system_prompt`, `mcp_servers`, `permission_mode`, `model`, `max_turns`, `max_budget_usd`, `can_use_tool`, `hooks`, `agents`, `thinking`, `effort`, `setting_sources`, `sandbox`, and `plugins`. This single object is the complete contract between the harness and the agent runtime. Understanding each field and its interaction effects is the central competency of harness engineering.
+- **`ClaudeSDKClient`**: Stateful session management. Maintains conversation context across multiple exchanges. Supports:
+  - Interrupts (`interrupt()`)
+  - File rewinds (`rewind_files()`)
+  - Model switching per request (`set_model()`)
+  - Task control (`stop_task()`)
+  - MCP server management (`reconnect_mcp_server()`, `toggle_mcp_server()`)
 
-**3. The eight built-in Managed Agents tools are identical to what Claude Code uses internally.**
+Use `query()` for simple, isolated tasks. Use `ClaudeSDKClient` when you need multi-turn conversations or agent state persistence.
 
-`bash`, `read`, `write`, `edit`, `glob`, `grep`, `web_fetch`, `web_search` — these are the same tools exposed to Claude Code's internal execution engine and to this wiki's pipeline tooling. The SDK-side `@tool` decorator and `create_sdk_mcp_server()` function allow custom tools to appear in the same namespace, making the tool surface extensible to any Python function.
+### 2. Flexible Tool Configuration and MCP Integration
 
-**4. The permission system is a five-mode spectrum from fully supervised to fully autonomous.**
+The SDK decouples tool definition from execution:
 
-`default` — standard approval flow. `acceptEdits` — auto-approve file edits only. `plan` — plan before acting. `dontAsk` — auto-approve all `allowed_tools`. `bypassPermissions` — unrestricted. The `can_use_tool` callback is a sixth escape hatch: a Python function called before every tool execution, returning `PermissionResultAllow` (optionally with mutated input) or `PermissionResultDeny` (with interrupt signal).
+- **`@tool()` decorator**: Type-safe tool registration with `name`, `description`, and `input_schema`
+- **`create_sdk_mcp_server()`**: Creates an in-process MCP server for custom tools
+- **MCP server configs**: Support for stdio (local process), SSE (Server-Sent Events), and HTTP transports
 
-**5. Ten hook event types map directly onto the agent execution lifecycle.**
+This separation allows agents to use pre-configured tools (via `tools` preset) or define custom tools dynamically.
 
-`PreToolUse`, `PostToolUse`, `PostToolUseFailure`, `UserPromptSubmit`, `Stop`, `SubagentStop`, `PreCompact`, `Notification`, `SubagentStart`, `PermissionRequest`. These are instrumentation points on the agent's complete execution cycle. `PreCompact` is particularly notable: it fires before context is trimmed, allowing the harness to inject a summary or checkpoint before memory is lost.
+### 3. Comprehensive Permission and Hook System
 
-**6. `AgentDefinition` enables named sub-agents with isolated capability profiles.**
+Fine-grained control over agent behavior:
 
-The `agents` field in `ClaudeAgentOptions` accepts a dict of `AgentDefinition` objects, each specifying `description`, `prompt`, `tools`, `model` (sonnet/opus/haiku/inherit), `skills`, `memory` scope, and `mcpServers`. This enables multi-agent topologies entirely within a single SDK session — a coordinator agent can delegate to a specialized sub-agent with a smaller tool set and a cheaper model.
+- **Permission modes**: `"default"`, `"acceptEdits"`, `"plan"`, `"dontAsk"`, `"bypassPermissions"` control when the agent asks for user approval
+- **Custom permission callback**: `can_use_tool` receives tool usage request and returns `PermissionResultAllow` or `PermissionResultDeny`
+- **Hook events**: 10 event types (PreToolUse, PostToolUse, Stop, etc.) with pattern matching and timeouts enable observability and custom logic
 
-**7. `effort` and `thinking` are orthogonal quality knobs with cost implications.**
+### 4. Session Management and Message Types
 
-`effort` (`low`/`medium`/`high`/`max`) controls how hard the model tries within its token budget. `thinking` (`adaptive`/`enabled`/`disabled`) controls whether extended chain-of-thought reasoning is activated. These fields belong in harness configuration, not ad-hoc prompt modification.
+The SDK provides robust session lifecycle management:
 
-**8. Session lifecycle management is explicit and type-safe.**
+- **Session operations**: `list_sessions()`, `get_session_messages()`, `get_session_info()`, `rename_session()`, `tag_session()`
+- **ResultMessage structure**: Includes `subtype`, `duration_ms`, `num_turns`, `total_cost_usd`, `result`, and `structured_output`
+- **Content blocks**: TextBlock, ThinkingBlock, ToolUseBlock, ToolResultBlock for message composition
 
-`ClaudeSDKClient` is a context manager (`async with ClaudeSDKClient() as client:`) that maintains the subprocess connection. `.reconnect_mcp_server()` and `.toggle_mcp_server()` allow runtime MCP reconfiguration without restarting the agent. The `ResultMessage` terminal event contains `total_cost_usd` and `num_turns` for observability and cost accounting.
+## Core Functions
 
-## Deep Analysis
+### `query()`
+Creates a new session for each interaction. Returns an `AsyncIterator[Message]` that yields messages as they arrive as they're produced by the model. Best for one-off questions and independent tasks.
 
-### Interaction Patterns — query() vs ClaudeSDKClient
+### `@tool()` Decorator
+Defines MCP tools with full type safety. Requires:
+- `name`: Tool identifier
+- `description`: Human-readable purpose
+- `input_schema`: Type or JSON schema for input
+- `annotations`: Optional metadata (e.g., tool categories)
+
+### `create_sdk_mcp_server()`
+Creates an in-process MCP server for custom tools. Configurable with server name, version, and a list of tools.
+
+### Session Management Functions
+Synchronous operations:
+- `list_sessions()` — Enumerate all sessions
+- `get_session_messages(session_id)` — Retrieve conversation history
+- `get_session_info(session_id)` — Get session metadata
+- `rename_session(session_id, new_name)` — Update display name
+- `tag_session(session_id, tags)` — Add/remove tags
+
+## ClaudeSDKClient Class
+
+Stateful client that maintains conversation sessions across multiple exchanges:
+
+| Method | Purpose |
+|--------|---------|
+| `connect(prompt=None)` | Initialize client, optionally with a prompt |
+| `query(prompt, session_id="default")` | Send query to existing session |
+| `receive_messages()` | Async iterator for incoming messages |
+| `receive_response()` | Async iterator for assistant responses |
+| `interrupt()` | Halt a long-running task |
+| `set_permission_mode(mode)` | Change permission policy |
+| `set_model(model)` | Override default model per request |
+| `rewind_files(user_message_id)` | Remove uploaded files from session |
+| `get_mcp_status()` | Check MCP server health |
+| `reconnect_mcp_server(server_name)` | Restart disconnected server |
+| `toggle_mcp_server(server_name, enabled)` | Enable/disable server |
+| `stop_task(task_id)` | Cancel a specific task |
+| `disconnect()` | Clean shutdown |
+
+**Context manager support:** `async with ClaudeSDKClient() as client:`
+
+### Session Reuse: `query()` vs `ClaudeSDKClient`
 
 | Feature | `query()` | `ClaudeSDKClient` |
 |---------|-----------|-------------------|
-| Session lifecycle | New session per call | Reuses same session |
-| Conversation memory | Single exchange | Accumulates across exchanges |
-| Interrupt support | No | Yes — `.interrupt()` |
-| Continue a chat | No | Yes — `.query()` again |
-| File rewind | No | Yes — `.rewind_files()` |
-| MCP runtime control | No | Yes — toggle/reconnect servers |
-| Async iterator | Yes — via `async for` | Yes — via `.receive_messages()` |
-| Use case | Pipelines, one-shot CI | IDE integration, long sessions |
+| Session | New each call | Reused across calls |
+| Conversation | Single exchange | Multi-turn |
+| Interrupts | Not available | Available |
+| Continue Chat | No | Yes |
 
-`query()` accepts either a plain `str` prompt or an `AsyncIterable[dict]` for streaming multi-part prompts. This makes it suitable for pipeline stages where the prompt is constructed dynamically from earlier outputs.
+## ClaudeAgentOptions Configuration
 
-### ClaudeAgentOptions — Full Configuration Surface
+Key configuration fields:
 
-| Field | Description |
-|-------|-------------|
-| `tools` | Tool configuration or preset |
-| `allowed_tools` | Auto-approve list |
-| `system_prompt` | Custom or preset system prompt |
-| `mcp_servers` | MCP server configs |
-| `permission_mode` | `default`, `acceptEdits`, `plan`, `dontAsk`, `bypassPermissions` |
-| `model` | `sonnet`, `opus`, `haiku`, or `inherit` |
-| `max_turns` | Circuit breaker on runaway agent loops |
-| `max_budget_usd` | Hard cost cap per session |
-| `can_use_tool` | Dynamic per-tool Python callback |
-| `hooks` | Event hooks (`PreToolUse`, `PostToolUse`, etc.) |
-| `agents` | Named `AgentDefinition` objects |
-| `thinking` | `adaptive`, `enabled`, `disabled` |
-| `effort` | `low`, `medium`, `high`, `max` |
-| `setting_sources` | `["user", "project", "local"]` |
-| `sandbox` | Sandbox execution settings |
-| `plugins` | Plugin configurations |
+| Field | Type | Description |
+|-------|------|-------------|
+| `tools` | Tool config or preset | Tool configuration |
+| `allowed_tools` | List[str] | Auto-approve tool list |
+| `system_prompt` | str or preset | Custom prompt or preset |
+| `mcp_servers` | List[MCP config] | MCP server definitions |
+| `permission_mode` | string | "default", "acceptEdits", "plan", "dontAsk", "bypassPermissions" |
+| `model` | string | Claude model to use (sonnet/opus/haiku) |
+| `max_turns` | int | Turn limit |
+| `max_budget_usd` | float | Cost cap |
+| `can_use_tool` | Callable | Custom permission callback |
+| `hooks` | List[HookMatcher] | Event hooks (PreToolUse, PostToolUse, Stop, etc.) |
+| `agents` | Dict[str, AgentDefinition] | Named agent definitions |
+| `thinking` | string | "adaptive", "enabled", "disabled" |
+| `effort` | string | "low", "medium", "high", "max" |
+| `setting_sources` | List[string] | ["user", "project", "local"] |
+| `sandbox` | dict | Sandbox settings |
+| `plugins` | List[Plugin config] | Plugin configurations |
 
-### Built-in Toolset
+## Message Types
 
-The eight built-in Managed Agents tools (`agent_toolset_20260401`):
+Message variants:
+- `UserMessage` — User input
+- `AssistantMessage` — Assistant response
+- `SystemMessage` — System-level events
+- `ResultMessage` — Operation results
+- `StreamEvent` — Streaming events
+- `RateLimitEvent` — Rate limit exceeded
 
-| Tool | Operation |
-|------|-----------|
-| `bash` | Execute bash commands in a shell session |
-| `read` | Read a file from the local filesystem |
-| `write` | Write a file to the local filesystem |
-| `edit` | Perform string replacement in a file |
-| `glob` | Fast file pattern matching |
-| `grep` | Text search using regex patterns |
-| `web_fetch` | Fetch content from a URL |
-| `web_search` | Search the web for information |
+### ResultMessage Structure
+```python
+@dataclass
+class ResultMessage:
+    subtype: str              # "success", "error", etc.
+    duration_ms: int
+    is_error: bool
+    num_turns: int
+    session_id: str
+    total_cost_usd: float | None
+    result: str | None
+    structured_output: Any = None
+```
 
-Selective configuration uses a `default_config.enabled: false` plus an explicit list pattern to create whitelisted-only toolsets.
+## Content Block Types
 
-### Custom Tool Contract
+`ContentBlock` variants:
+- `TextBlock` — Text content
+- `ThinkingBlock` —Thinking trace
+- `ToolUseBlock` — Tool invocation
+- `ToolResultBlock` — Tool execution result
 
-1. **Declaration at agent creation time** — `type: custom`, `name`, `description` (3-4+ sentences recommended), `input_schema` (JSON Schema object)
-2. **Claude emits structured `ToolUseBlock`** — contains `tool_name` and `input` dict validated against the declared schema
-3. **Application executes the operation** — any Python function, external API call, database query
-4. **Application returns `ToolResultBlock`** — success or error, serialized content
+## Permission System
 
-Best practices:
-- Extremely detailed descriptions increase tool selection accuracy more than any other factor
-- Consolidate related operations into one tool with an `action` parameter
-- Namespace by resource (`db_query`, `storage_read`, `cache_invalidate`)
-- Return only high-signal data
+`PermissionMode` options:
+- `"default"` — Ask for permission before tool use
+- `"acceptEdits"` — Auto-approve edits, ask for other tools
+- `"plan"` — Plan mode (no tool execution)
+- `"dontAsk"` — Auto-approve all
+- `"bypassPermissions"` — Full bypass (developer mode)
 
-### Hook System — Ten Lifecycle Events
+Custom permission handler via `can_use_tool` callback returns:
+- `PermissionResultAllow(updated_input)` — Grant with optional modifications
+- `PermissionResultDeny(message, interrupt)` — Deny with optional interrupt
 
-| Event | Fires when | Harness use case |
-|-------|------------|------------------|
-| `PreToolUse` | Before any tool is executed | Audit logging, dry-run mode, input validation |
-| `PostToolUse` | After successful tool execution | Result caching, metrics, follow-up actions |
-| `PostToolUseFailure` | After tool execution fails | Error escalation, retry logic, alerting |
-| `UserPromptSubmit` | When user submits a prompt | Input sanitization, rate limiting |
-| `Stop` | When agent session stops normally | Cleanup, result persistence, cost reporting |
-| `SubagentStart` | When a named sub-agent is invoked | Sub-agent telemetry, capability audit |
-| `SubagentStop` | When a named sub-agent completes | Sub-agent result aggregation |
-| `PreCompact` | Before context window is compacted | Checkpoint injection, summary generation |
-| `Notification` | When agent emits a notification | User-facing alerting, monitoring integration |
-| `PermissionRequest` | When agent requests a permission | Escalation routing, approval workflows |
+## Hook Events
 
-Hooks are defined via `HookMatcher` objects with three fields: `matcher` (pattern to match tool name or event type), `callback` (Python async function), and `timeout` (max execution time).
+HookEvent types (used with `HookMatcher` pattern + callback + timeout):
+- `PreToolUse` — Before tool invocation
+- `PostToolUse` — After successful tool execution
+- `PostToolUseFailure` — After tool failure
+- `UserPromptSubmit` — User prompt received
+- `Stop` — Task stopped
+- `SubagentStop` — Sub-agent stopped
+- `PreCompact` — Before context compaction
+- `Notification` — General notification
+- `SubagentStart` — Sub-agent started
+- `PermissionRequest` — Permission requested
 
-### AgentDefinition — Named Sub-Agents
+## AgentDefinition
 
 ```python
 @dataclass
 class AgentDefinition:
-    description: str          # Human-readable purpose statement
-    prompt: str               # System prompt for this sub-agent
-    tools: list[str] | None   # Tool whitelist (subset of parent's tools)
-    model: Literal["sonnet", "opus", "haiku", "inherit"] | None
-    skills: list[str] | None  # Skill file references
-    memory: Literal["user", "project", "local"] | None
-    mcpServers: list[str | dict] | None  # MCP servers scoped to sub-agent
+    description: str
+    prompt: str
+    tools: list[str] | None = None
+    model: Literal["sonnet", "opus", "haiku", "inherit"] | None = None
+    skills: list[str] | None = None
+    memory: Literal["user", "project", "local"] | None = None
+    mcpServers: list[str | dict] | None = None
 ```
 
-Named agents create a hierarchical capability model within a single SDK session.
+## MCP Server Configs
 
-### MCP Server Configuration Options
+| Config Type | Transport | Description |
+|-------------|-----------|-------------|
+| `McpStdioServerConfig` | stdio | Local process via stdin/stdout |
+| `McpSSEServerConfig` | SSE | Server-Sent Events endpoint |
+| `McpHttpServerConfig` | HTTP | HTTP endpoint with headers |
 
-| Config Type | Transport | Use case |
-|-------------|-----------|----------|
-| `McpStdioServerConfig` | Local process | In-process tools, local binaries |
-| `McpSSEServerConfig` | Server-Sent Events | Remote server, streaming required |
-| `McpHttpServerConfig` | HTTP | Remote server, request-response sufficient |
+## ThinkingConfig Modes
 
-All three share `url` or `command`/`args` fields plus optional `headers` dict for auth.
+- `adaptive` — Model decides when to enable extended thinking
+- `enabled` — Always think with configurable `budget_tokens`
+- `disabled` — No extended thinking
 
-## Open Questions
+## Error Types
 
-- What is the versioning strategy for `agent_toolset_20260401`? Will a `20261001` toolset appear, and what migration path exists?
-- How does `setting_sources: ["user", "project", "local"]` interact with `ClaudeAgentOptions` when both specify conflicting values for the same field?
-- What is the maximum number of named `AgentDefinition` objects supported per session before context overhead becomes prohibitive?
-- How does `PreCompact` interact with structured output requirements?
-- Is `bypassPermissions` mode available in API-hosted Managed Agents sessions, or is it SDK-only?
+| Error | Description |
+|-------|-------------|
+| `ClaudeSDKError` | Base exception class |
+| `CLINotFoundError` | CLI executable not found |
+| `CLIConnectionError` | CLI connection failed |
+| `ProcessError` | Process execution error |
+| `CLIJSONDecodeError` | Malformed JSON response |
 
 ## Relationships
 
-- **PROVIDES** [[claude-agent-sdk|Claude Agent SDK]] — The official programmatic interface for embedding Claude agents
-- **RELATES TO** [[anthropic-building-effective-ai-agents|Synthesis — Anthropic — Building Effective AI Agents — 5 Canonical Workflow Patterns]]
-- **RELATES TO** [[anthropic-effective-harnesses-long-running-agents|Synthesis — Anthropic — Effective Harnesses for Long-Running Agents]]
-- **RELATES TO** [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
-- **RELATES TO** [[model-claude-code|Model — Claude Code]]
-- **FEEDS INTO** [[harness-engineering-is-the-dominant-performance-lever|Harness Engineering Is the Dominant Performance Lever]]
-
-## Backlinks
-
-[[claude-agent-sdk|Claude Agent SDK]]
-[[anthropic-building-effective-ai-agents|Synthesis — Anthropic — Building Effective AI Agents — 5 Canonical Workflow Patterns]]
-[[anthropic-effective-harnesses-long-running-agents|Synthesis — Anthropic — Effective Harnesses for Long-Running Agents]]
-[[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
-[[model-claude-code|Model — Claude Code]]
-[[harness-engineering-is-the-dominant-performance-lever|Harness Engineering Is the Dominant Performance Lever]]
+- **Claude Agent SDK** [[IS DOCUMENTATION FOR]]: This page documents the Python SDK for the Claude Agent SDK
+- **MCP** [[RELATES TO]]: SDK supports MCP servers via `create_sdk_mcp_server()` and MCP server configs
+- **Claude Code** [[RELATES TO]]: SDK integrates with Claude Code for agent tool usage

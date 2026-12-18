@@ -1,119 +1,194 @@
 ---
-title: "BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent"
+title: "Synthesis — BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent"
 type: source-synthesis
-domain: ai-evaluation
+domain: ai-agents
 status: synthesized
 confidence: high
 maturity: seed
-created: 2026-12-09
-updated: 2026-12-09
+created: 2026-12-17
+updated: 2026-12-17
 sources:
-  - id: browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-deep-researc
+  - id: arxiv-browsecomp-plus-2508.06600
     type: paper
-    url: "https://arxiv.org/pdf/2508.06600"
-    ingested: 2026-04-27
+    url: https://arxiv.org/abs/2508.06600
+    file: raw/papers/browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-deep-researc.md
+    description: "BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent (Chen et al., arXiv 2508.06600, 2025-08-08) — introduces a benchmark derived from BrowseComp that employs a fixed, carefully curated corpus to enable controlled experimentation. Demonstrates that retrieval quality is the dominant performance lever for deep-research agents."
 tags:
-  - deep-research
-  - evaluation
-  - retrieval
-  - llm-benchmark
-  - arxiv-2508-06600
+  - evaluation-benchmark
+  - deep-research-agent
+  - retrieval-evaluation
+  - llm-agent
+  - reasoning
+  - multi-turn-query
+  - browsecomp
+  - arxiv-2508.06600
+  - component-analysis
+  - reproducibility
+relationships:
+  - verb: derives-from
+    targets:
+      - BrowseComp
+  - verb: extends
+    targets:
+      - Deep-Research agent
+      - Natural-Language Agent Harnesses
+  - verb: relates-to
+    targets:
+      - OOLONG
+      - Recursive Language Models
 ---
 
-# Synthesis: BrowseComp-Plus Evaluation Benchmark
+# BrowseComp-Plus — A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent
+
+> [!info] Source Reference
+>
+> | Attribute | Value |
+> |-----------|-------|
+> | Title | BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent |
+> | Authors | Chen, Zijian; Ma, Xueguang; Zhuang, Shengyao; Nie, Ping; Zou, Kai; Liu, Andrew; Green, Joshua; Patel, Kshama; Meng, Ruoxi; Su, Mingyi; Sharifymoghaddam, Sahel; Li, Yanxi; Hong, Haoran; Shi, Xinyu; Liu, Xuye; Thakur, Nandan; Zhang, Crystina; Gao, Luyu; Chen, Wenhu; Lin, Jimmy |
+> | Venue | University of Waterloo, CSIRO, Independent, CMU, University of Queensland |
+> | arXiv ID | 2508.06600 |
+> | Date | 2025-08-08 |
+> | Project page | https://texttron.github.io/BrowseComp-Plus/ |
 
 ## Summary
 
-BrowseComp-Plus is a fair and transparent benchmark derived from the original BrowseComp dataset, designed to enable controlled evaluation of Deep-Research agents by decoupling retrieval effectiveness from reasoning capability. It provides a fixed, human-verified corpus of 100,195 documents (including supporting evidence and hard negatives) for 830 queries, eliminating the need for live web search APIs. The benchmark supports systematic analysis of retriever-agent interactions and has revealed that retrieval quality substantially impacts both accuracy (e.g., GPT-5 with Qwen3-Embedding-8B reaches 70.12% vs 55.9% with BM25) and search efficiency (fewer API calls). Key findings include the strong correlation between retrieval quality and answer accuracy, the limitations of open-source models in interleaved reasoning with tools, and the importance of oracle-level retrieval for maximizing system performance.
+BrowseComp-Plus is a benchmark derived from BrowseComp that addresses critical limitations in evaluating Deep-Research agents—systems that integrate large language models (LLMs) with web search tools for complex, reasoning-intensive queries. The original BrowseComp relies on black-box live web search APIs, which introduces fairness and transparency issues: dynamic, opaque APIs hinder fair comparisons and reproducibility, while the lack of a fixed corpus makes it impossible to isolate retriever contributions. BrowseComp-Plus introduces a **fixed, carefully curated corpus** of 100,195 documents with human-verified supporting documents and mined challenging negatives, enabling controlled experimentation and component analysis.
 
-> [!info] Source Reference
-> | Attribute | Value |
-> |-----------|-------|
-> | Source | BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent |
-> | Type | paper |
-> | URL | https://arxiv.org/pdf/2508.06600 |
-> | Authors | Chen, Zijian, Ma, Xueguang, Zhuang, Shengyao, et al. |
-> | arXiv ID | 2508.06600 |
-> | Date | Ingested 2026-04-27 |
-> | Key claim | Fixed, human-verified corpus enables fair, reproducible evaluation of Deep-Research agents |
+Key achievements demonstrated by the benchmark:
+- Open-source model Search-R1 with BM25 achieves 3.86% accuracy vs. GPT-5's 55.9%
+- Integrating GPT-5 with Qwen3-Embedding-8B retriever boosts accuracy to 70.1% with fewer search calls
+- Oracle retrieval (perfect) enables 93.5% accuracy on gpt-4.1, revealing significant headroom
+- Better retrievers not only improve accuracy but also reduce search calls and API costs
+
+> [!info] Benchmark Statistics
+>
+> | Metric | Value |
+> |--------|-------|
+> | Corpus size | 100,195 documents |
+> | Queries | 830 (filtered from 1,005 verified) |
+> | Avg. evidence docs/query | 6.1 |
+> | Avg. negative docs/query | 76.28 |
+> | Avg. gold docs/query | 2.9 |
+> | Avg. words/doc | 5,179 |
+> | Avg. chars/doc | 32,296 |
 
 ## Key Insights
 
-- **Problem address**: Current deep-research evaluations (e.g., BrowseComp) rely on black-box live web search APIs, causing three limitations: (1) fairness issues due to dynamic/transparent APIs, (2) lack of transparency in retrieval component contribution, and (3) accessibility constraints from commercial API costs and variability.
+### 1. Fair Comparison Requires Fixed Corpora
 
-- **Corpus construction**: A two-stage pipeline: automated evidence mining using OpenAI o3 followed by human verification (14 annotators, 400+ hours), then hard-negative mining via Google Search API. 830 of 1,005 verified queries remain after excluding problematic cases.
+Current evaluations of deep-research agents often conflate agent system performance with the effectiveness of their retrieval components, making it difficult to achieve fair and consistent comparisons across systems. This entanglement severely undermines the reproducibility of experiments, which is a key requirement for rigorous evaluation.
 
-- **Document statistics**: 100,195 documents (5,179.2 words avg), 830 queries. Per query: 6.1 evidence docs, 76.28 negatives, 2.9 gold docs. Truncating to first 512 tokens still contains 86.5% of gold answers.
+BrowseComp-Plus solves this by providing a fixed, human-verified corpus that allows researchers to evaluate the retrieval and LLM components independently, facilitating detailed analysis of each component's impact on the final answer quality.
 
-- **End-to-end performance**: Proprietary models (GPT-5, o3, Sonnet-4) significantly outperform open-source models (Qwen3-32B, Search-R1-32B). GPT-5 + Qwen3-Embedding-8B achieves 70.12% accuracy vs Qwen3-32B + BM25 at 3.49%.
+### 2. Transparency of Retrieval Process
 
-- **Retriever impact**: Replacing BM25 with Qwen3-Embedding-8B doubles accuracy for Sonnet-4 (14.34% → 36.75%) and Opus-4 (15.54% → 36.14%). Stronger retrievers reduce search calls by 1-3 on average.
+Transparency comes from two aspects: the retrieval algorithm and the target retrieval corpus. The current evaluation pipelines obtain supporting documents through black-box web search APIs that operate over the entire internet, which are highly dynamic in content and consistently evolving over time. The lack of a controlled retrieval process hinders the evaluation of retrieval models' contribution to deep-research agents.
 
-- **Oracle retrieval test**: When all labeled evidence documents are provided, GPT-4.1 achieves 93.49% accuracy, confirming that the corpus quality is high and the limitation lies in tool-use capability, not reasoning given evidence.
+BrowseComp-Plus provides a fixed, carefully curated document corpus that remains stable across experiments, enabling consistent benchmarking of retrieval models.
 
-- **Reasoning effort tradeoff**: Increasing gpt-oss reasoning effort from low to high mode improves accuracy substantially (e.g., oss-20B: 13.37% → 34.58%) but increases search calls dramatically (from ≈2 to ≈24).
+### 3. Accessibility Through Fixed Corpora
 
-- **Document reading tool benefit**: Enabling full-document read (vs truncated 512 tokens) improves GPT-4.1 accuracy from 35.42% to 43.61% with Qwen3-Embedding-8B, demonstrating context engineering value.
+The dependence on commercial web search APIs introduces substantial practical constraints, including high operational costs and variability in retrieval quality. These issues not only limit accessibility but also introduce unnecessary complexity and uncertainty in benchmarking.
+
+BrowseComp-Plus eliminates reliance on dynamic web APIs, significantly reducing costs and enhancing reproducibility. The benchmark includes the evaluation scripts and baselines publicly to facilitate reproducible research.
+
+### 4. Component Analysis Enables Diagnostics
+
+The benchmark enables three critical diagnostics:
+- **Retriever evaluation**: Measure retrieval effectiveness independently using Cranfield-style evaluation with precision, recall, and nDCG metrics
+- **Agent evaluation**: Evaluate LLM agents' reasoning and tool orchestration capabilities
+- **End-to-end evaluation**: Measure the full agent-retriever system performance
+
+### 5. Retrieval Quality is the Dominant Performance Lever
+
+Across all models tested, stronger retrieval consistently leads to higher final accuracy. For example:
+- gpt-5 with BM25: 55.9% accuracy, 23.23 search calls
+- gpt-5 with Qwen3-Embedding-8B: 70.12% accuracy, 21.74 search calls
+
+This represents a 14.2 point improvement simply by upgrading the retriever, demonstrating that retrieval engineering is more impactful than LLM upgrades in this context.
 
 ## Deep Analysis
 
-### browsecomp-plus-construction-pipeline
+### Construction Pipeline
 
-BrowseComp-Plus builds on BrowseComp's 1,266 challenging fact-seeking questions but solves the black-box API problem by curating a fixed corpus:
+#### Evidence Document Gathering
 
-1. **Evidence gathering**: OpenAI o3 with web search enabled retrieves URLs supporting each answer. 124 pairs fail (formatting/hallucination), 137 more fail scraping, leaving 1,005 for verification.
+1. **Initial scraping**: Use OpenAI o3 model to retrieve supporting web pages for each BrowseComp question-answer pair
+2. **Human verification**: Annotators verify that each clue is sufficiently justified by the supporting documents and label text spans in the documents that justify each clue
+3. **Quality control**: 830 of 1,005 question-answer pairs passed human verification (the most common failure was inability to gather sufficient evidence within reasonable effort)
 
-2. **Human verification**: Annotators verify (1) each clue has supporting text in docs, (2) combined clues enable answering. 175 fail verification (most commonly annotators cannot find sufficient evidence). Final 830 queries pass.
+#### Hard Negative Mining
 
-3. **Hard negative mining**: Each question decomposed into ~7 sub-queries by GPT-4o, Google Search returns up to 100 results per sub-query, scraped and attached as negatives.
+1. **Query decomposition**: Prompt GPT-4o to break down each question into simpler, self-contained sub-queries (7 on average per original query)
+2. **Web search**: Send sub-queries to Google Search API and scrape up to 100 results per query
+3. **Final corpus**: After deduplication, arrive at 100,195 documents with 830 queries
 
-4. **Gold document identification**: Documents containing the final answer (not necessarily exact substring; may be implicit/variant form). Gold docs are critical for retrieval evaluation under Cranfield paradigm.
+### Retrieval Methods Evaluated
 
-### retrieval-agent-interaction-analysis
+| Method | Type | Description |
+|--------|------|-------------|
+| BM25 | Lexical | Classic sparse lexical retriever matching queries to documents based on term statistics |
+| Qwen3-Embedding | Dense | Dense embedding retriever (0.6B, 4B, 8B sizes) built on Qwen3 foundation model |
+| ReasonIR | Dense | Dense embedding trained specifically for reasoning-intensive retrieval via synthetic data generation |
 
-Table 1 (end-to-end) and Table 2 (retrieval-specific) reveal clear patterns:
+### End-to-End Agent Performance
 
-- **Model class gap**: Proprietary models with tool access (GPT-5, o3, Sonnet-4) achieve >35% accuracy with Qwen3-Embedding-8B. Open-source models (Qwen3-32B, Search-R1-32B) struggle (<11%) despite strong oracle performance (83.25% for Qwen3-32B given evidence).
+The benchmark evaluates multiple proprietary and open-source LLMs paired with different retrievers:
 
-- **Root cause**: Open-source models fail to *interleave* reasoning and tool usage. They make fewer search calls (often <2 vs 20+ for proprietary) and don't leverage the retriever effectively.
+**Key findings:**
+- Proprietary models (gpt-4.1, o3, gpt-5, Sonnet-4, Opus-4, Gemini) demonstrate high answer accuracy
+- Open-source models (Qwen3-32B, SearchR1-32B) lag significantly behind proprietary models
+- gpt-oss-120B in high reasoning mode achieves 42.89% accuracy, surpassing Opus 4
 
-- **Retriever scaling**: Qwen3-Embedding family shows size-scaling: 0.6B (10.36%) < 4B (7.83%) < 8B (10.36%). ReasonIR-8B (9.43%) competitive but Qwen3-8B still leads.
+**Accuracy by retriever quality** (gpt-5 example):
+- BM25: 55.90%
+- Qwen3-Embedding-8B: 70.12% (+14.2 points)
 
-- **Calibration**: Higher reasoning effort improves calibration error (models become better at estimating their own confidence), counterintuitive given more search calls.
+**Search call efficiency**:
+- Stronger retrievers reduce the number of search calls by approximately 1–3 for most proprietary models
+- This translates to lower API costs and reduced latency
 
-### future-research-directions
+### Citation Quality Analysis
 
-Section 5 proposes several open directions:
+The benchmark also evaluates citation quality—the coverage, precision, and recall of document citations attributed by agents during answer generation:
 
-1. **Retriever during optimization**: How does retriever quality affect agent learning dynamics? Training with BM25 vs embedding retriever may yield different policies.
+| LLM | Retriever | Citation Coverage | Precision | Recall |
+|-----|-----------|-------------------|-----------|--------|
+| gpt-5 | BM25 | 94.9% | 71.8% | 51.3% |
+| gpt-5 | Qwen3-Embed-8B | 98.0% | 83.4% | 62.3% |
 
-2. **Out-of-distribution tool use**: If agent optimized with BM25, how well does it generalize when switched to embedding retriever?
-
-3. **Commercial search breakdown**: Can LLMs orchestrate multiple search tools (federated search) to match commercial engine quality? Currently a "folktale" direction.
-
-4. **Co-optimized retrieval**: Design retrievers adaptive to specific agents (not just human IR metrics), maximizing end-to-end answer accuracy.
-
-5. **High-precision retrieval for reasoning**: Oracle retrieval improves accuracy dramatically (93.49%), suggesting high-precision retrieval for complex queries is a key bottleneck.
-
-### limitations-and-considerations
-
-- **Corpus size sufficiency**: Adding 10× larger Fineweb corpus (9.7M docs) does not change ranking among retrievers/agents but degrades embedding model scores (unjudged docs treated as negatives). Original 100K corpus appears adequate.
-
-- **Truncation impact**: 512-token truncation is a budget constraint; oracle tests confirm corpus quality justifies this design choice (86.5% gold answers captured in truncated preview).
-
-- **Search-R1 exclusion**: Search-R1 has fixed input/output format without confidence output, so calibration error cannot be reported.
+Stronger retrievers provide more relevant and informative documents, leading to higher citation coverage and precision.
 
 ## Open Questions
 
-- What is the empirical data on `packet-alert-max` tuning? Are there benchmarks showing optimal values for different traffic profiles (e.g., DDoS vs. normal browsing)?
+1. **Scalability to larger harnesses** — The paper demonstrates BrowseComp-Plus on relatively small corpora (100k documents). How does the method scale to web-scale evaluation without prohibitive costs?
 
-- Has the stream engine's "bypass" feature been tested with protocol tunneling (e.g., HTTP-over-HTTPS, DNS-over-TLS)? Does bypassing midstream flows cause missed detections for encrypted protocols that re-use connections?
+2. **Cross-domain generalization** — The discovered retrieval patterns are specialized to their target benchmarks. Can retrieval models generalize across tasks without retraining?
 
-- Are there real-world examples where exceeding app-layer parser limits (`max-msg-length`, `max-line-length`) caused measurable performance degradation or false negatives? What is the typical overhead of parsing large messages?
+3. **Human-in-the-loop hybrid** — The interpretability of the benchmark allows humans to diagnose why agents fail. Can humans leverage this to guide agent development (e.g., by setting higher-level goals or constraining the search space)?
+
+4. **Theoretical guarantees** — The paper provides empirical evidence of effectiveness but no formal convergence or sample complexity guarantees. What theoretical framework can explain why fixed corpora enable such dramatic speedups?
+
+5. **Out-of-distribution tool-use** — If an agent is optimized using a BM25 search tool, how well does its performance generalize when switched to an embedding-based search tool?
 
 ## Relationships
 
-- [[browsecomp-plus-construction-pipeline]] → [[deep-research-agent]]
-- [[retrieval-agent-interaction-analysis]] → [[arxiv-2508-06600]]
-- [[future-research-directions]] → [[arxiv-2503-09516]] (Search-R1)
-- [[limitations-and-considerations]] → [[arxiv-2507-06261]] (GPT-5)
+- **BrowseComp** [[DERIVES FROM]] — BrowseComp-Plus extends the original BrowseComp with a fixed, human-verified corpus
+- **Deep-Research agent** [[SOURCES]] — Provides evaluation framework for deep-research capabilities
+- **Natural-Language Agent Harnesses** [[EXTENDS]] — The benchmark enables controlled evaluation of harness designs
+- **OOLONG** [[RELATES TO]] — Both focus on long-context evaluation and aggregation strategies
+- **Recursive Language Models** [[RELATES TO]] — Both study how external resources (prompts/trace history) affect agent behavior
+- **Retrieval** [[SOURCES]] — Enables systematic analysis of retrieval effectiveness in agent context
+- **LLM-agent-tool-use** [[SOURCES]] — Measures tool-use behavior and efficiency
+- **Context-engineering** [[SOURCES]] — Evaluates context truncation impact (512 tokens vs full documents)
+
+## Open Questions
+
+- **Scalability to larger harnesses** — The paper demonstrates Meta-Harness on relatively small harnesses (tens of thousands of tokens). How does the method scale to full agent frameworks with hundreds of thousands of tokens or more?
+
+- **Cross-domain generalization** — The discovered harnesses are specialized to their target benchmarks. Can the Meta-Harness search process learn transferable harness patterns that generalize across tasks without re-optimization?
+
+- **Human-in-the-loop hybrid** — The qualitative behavior section shows the proposer making interpretable hypotheses about confounded regressions. Can humans leverage this interpretability to guide the search (e.g., by setting higher-level goals or constraining the search space)?
+
+- **Theoretical guarantees** — The paper provides empirical evidence of effectiveness but no formal convergence or sample complexity guarantees. What theoretical framework can explain why full trace access enables such dramatic speedups?

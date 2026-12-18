@@ -170,7 +170,6 @@ Avoid or simplify this pattern when:
 [[methodology-standards-initiative-infrastructure|Methodology Standards Initiative — Infrastructure Analysis]]
 [[model-automation-pipelines|Model — Automation and Pipelines]]
 [[model-claude-code|Model — Claude Code]]
-[[src-plannotator|Plannotator — Interactive Plan & Code Review for AI Agents]]
 [[rework-prevention|Rework Prevention]]
 [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
 [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]

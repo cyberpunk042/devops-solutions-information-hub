@@ -177,7 +177,6 @@ The harness-owned-loop pattern is now **field-validated**, not just project-vali
 [[identity-profile|OpenFleet — Identity Profile]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle — Infrastructure Over Instructions for Process Enforcement]]
 [[readiness-vs-progress|Readiness vs Progress — Two-Dimensional Work Tracking]]
-[[src-anthropic-effective-harnesses-long-running-agents|Synthesis — Anthropic — Effective Harnesses for Long-Running Agents]]
 [[src-openarms-v10-enforcement|Synthesis — OpenArms v10 — Infrastructure Enforcement and Agent Behavior]]
 [[src-openfleet-fleet-architecture|Synthesis — OpenFleet Fleet Architecture — Immune System, Dispatch, and Tiers]]
 [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]]

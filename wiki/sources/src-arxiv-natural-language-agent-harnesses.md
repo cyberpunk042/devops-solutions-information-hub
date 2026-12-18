@@ -1,189 +1,360 @@
 ---
-title: "Synthesis — Natural-Language Agent Harnesses (NLAH) — Externalizing Harness Logic as Editable Artifacts"
-aliases:
-  - "Synthesis — Natural-Language Agent Harnesses (NLAH) — Externalizing Harness Logic as Editable Artifacts"
-  - "Synthesis — NLAH"
-  - "NLAH"
-  - "Natural-Language Agent Harnesses"
+title: "Synthesis — Natural-Language Agent Harnesses (Pan, Zou, Guo, Ni, Zheng Mar 2026): Externalizing Agent Control Logic as Portable Natural-Language Artifacts"
 type: source-synthesis
 domain: ai-agents
-layer: 1
 status: synthesized
 confidence: high
-maturity: growing
-created: 2026-04-15
-updated: 2026-04-15
+maturity: seed
+created: 2026-12-17
+updated: 2026-12-17
 sources:
-  - id: nlah-arxiv
+  - id: arxiv-natural-language-agent-harnesses-2603.25723
     type: paper
-    url: https://arxiv.org/pdf/2603.25723
+    url: https://arxiv.org/abs/2603.25723
     file: raw/papers/natural-language-agent-harnesses.md
-    title: "Natural-Language Agent Harnesses"
-    authors: "Linyue Pan, Lexiao Zou, Shuo Guo, Jingchen Ni, Hai-Tao Zheng (Tsinghua University; Harbin Institute of Technology, Shenzhen)"
-    arxiv_id: "2603.25723"
-    ingested: 2026-04-15
-tags: [arxiv, nlah, natural-language-harness, intelligent-harness-runtime, harness-portability, controllerless-agents, durable-artifacts, harness-engineering]
+    description: "Natural-Language Agent Harnesses (Pan, Zou, Guo, Ni, Zheng — Tsinghua/Shanghai Tech; arXiv 2603.25723, 2026-03-26) — proposes NLAHs: portable natural-language representations of harness control executed under a shared Intelligent Harness Runtime (IHR). Demonstrates behavioral realism, module ablation, and code-to-text migration on coding/computer-use benchmarks."
+tags:
+  - harness-engineering
+  - agent-control
+  - portable-artifacts
+  - shared-runtime
+  - code-to-text-migration
+  - arxiv-2603.25723
+  - tsinghua
+  - shenzhen
+relationships:
+  - verb: builds-on
+    targets:
+      - Agent Memory
+      - Agent Skills
+      - Long-Context Engineering
+      - Context Folding
+  - verb: enables
+    targets:
+      - Meta-Harness
+      - Self-Evolving Agent Systems
+  - verb: compares-to
+    targets:
+      - Recursive Language Models
+      - OpenProse
+      - Lobster
+      - AutoHarness
 ---
 
-# Synthesis — Natural-Language Agent Harnesses (NLAH) — Externalizing Harness Logic as Editable Artifacts
+# Natural-Language Agent Harnesses — Externalizing Agent Control Logic as Portable Natural-Language Artifacts
+
+> [!info] Source Reference
+>
+> | Attribute | Value |
+> |-----------|-------|
+> | Title | Natural-Language Agent Harnesses |
+> | Authors | Linyue Pan, Lexiao Zou, Shuo Guo, Jingchen Ni, Hai-Tao Zheng |
+> | Institutions | Shenzhen International Graduate School (Tsinghua), Harbin Institute of Technology (Shenzhen) |
+> | arXiv ID | 2603.25723 |
+> | Date | 2026-03-26 |
+> | PDF | https://arxiv.org/pdf/2603.25723 |
 
 ## Summary
 
-Tsinghua + Harbin Institute of Technology paper (March 2026, arxiv 2603.25723) that argues harness design is buried in controller code and runtime conventions, making it hard to transfer, compare, or study scientifically. The proposal: **Natural-Language Agent Harnesses (NLAHs)** express harness behavior in editable natural language (not code), executed by an **Intelligent Harness Runtime (IHR)** through "explicit contracts, durable artifacts, and lightweight adapters." Evaluated across coding and computer-use benchmarks via three studies: operational viability, module ablation, and code-to-text harness migration. The thesis: harnesses become first-class scientific objects when their high-level control logic is portable text, not embedded code. Direct alignment with this wiki's "infrastructure as readable artifact" stance — `methodology.yaml` is a portable text artifact for stage gates; `wiki/config/templates/` are portable text artifacts for page structure; this wiki's [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop]] pattern is an NLAH-style externalization. NLAH formalizes what production harnesses (OpenArms, Cline, Claude Agent SDK) are converging toward.
+Agent performance increasingly depends on _harness engineering_ — the orchestration layer that structures multi-step reasoning, tool use, memory, delegation, and stopping beyond any single model call. Yet harness design is usually buried in controller code and runtime-specific conventions, making it hard to transfer, compare, and study as a scientific object.
 
-## Source Reference
+This paper introduces **Natural-Language Agent Harnesses (NLAHs)** — structured natural-language representations of harness control bound to explicit contracts and artifact carriers — and the **Intelligent Harness Runtime (IHR)**, a shared runtime that interprets NLAHs directly while cleanly separating the runtime charter from task-family harness logic.
 
-> [!info] Source card
+Key achievements:
+- **Operational viability**: NLAHs can be executed under IHR with meaningful benchmark performance
+- **Module ablation**: Once patterns are explicit, they can be composed and ablated at the pattern level
+- **Code-to-text migration**: Native code harnesses can be faithfully reconstructed as natural-language harnesses under a shared runtime
+
+> [!abstract] The thesis in one sentence
 >
-> | Field | Value |
-> |-------|-------|
-> | Authors | Pan Linyue, Zou Lexiao, Guo Shuo, Ni Jingchen, Zheng Hai-Tao |
-> | Affiliations | Shenzhen International Graduate School, Tsinghua University; Harbin Institute of Technology (Shenzhen) |
-> | arxiv ID | 2603.25723 |
-> | URL | [arxiv.org/pdf/2603.25723](https://arxiv.org/pdf/2603.25723) |
-> | Length | ~68KB extracted (full paper) |
-> | Type | Academic paper (March 2026) |
-> | Companion | [[src-arxiv-meta-harness-outer-loop-search\|Meta-Harness paper (Stanford)]] — same month, same domain, complementary direction |
+> The harness design-pattern layer inside agent systems — the orchestration logic governing multi-step control, contracts, roles, and state semantics — should be externalized as a portable, inspectable, and executable natural-language artifact under shared runtime assumptions, enabling fair comparison, clean ablation, and systematic harness engineering.
+
+---
 
 ## Key Insights
 
-### 1. The Problem — Harnesses Are Buried, Not Studied
+### 1. The Problem: Harness Logic Is Hidden and Incomparable
 
-> "Agent performance increasingly depends on harness engineering, yet harness design is usually buried in controller code and runtime-specific conventions, making it hard to transfer, compare, and study as a scientific object."
+Most agent systems scatter harness logic across controller code, framework defaults, tool adapters, verifier scripts, and runtime-specific assumptions. As a result:
+- **Transfer is difficult**: Harnesses are tightly coupled to their runtime
+- **Comparison is unfair**: Two systems differing by one design choice often differ simultaneously in prompts, tool mediation, artifact conventions, verification gates, and state semantics
+- **Ablation is impossible**: It is hard to isolate and test individual harness components
 
-This is the paper's framing: harness design has become the dominant performance lever (see also [[src-rethinking-ai-agents-harness-engineering-rise|Rethinking AI Agents]] for the 6× quote), but the harness itself is invisible — it's controller code, runtime conventions, framework defaults. You can't compare two harnesses scientifically because you can't see them as discrete objects. NLAH is the proposal to externalize.
+This collapses evaluation into controller-bundle comparisons rather than module-level evidence.
 
-### 2. NLAH — Harness Behavior as Editable Natural Language
+### 2. The Thesis: Externalize the Pattern Layer as Executable Natural Language
 
-The core proposal: express the high-level control logic of an agent harness in **editable natural language**, separate from the runtime code that executes it. This is harness-as-document, not harness-as-program. Maps directly to:
+The paper argues that the high-level control logic of an agent harness can be externalized as a portable executable artifact — not by replacing code for deterministic hooks, but by making the orchestration layer explicit and portable.
 
-- **CLAUDE.md** — natural-language behavioral spec read by Claude Code
-- **methodology.yaml** — partly machine-readable, partly natural-language (descriptions, gate checks)
-- **wiki/config/templates/** — natural-language scaffolds with embedded structure
-- **OpenArms agent-directive.md** (historical) — natural-language harness specification
-- **BMAD persona files** — natural-language role specifications
+The key distinction from prior work:
+- **AGENTS.md / skill bundles**: Package reusable local conventions and procedures — feasible, but not executable as harness-wide contracts
+- **NLAHs**: Make harness-wide contracts, role boundaries, state semantics, failure handling, and runtime-facing adapters first-class and jointly executable under a shared runtime
 
-The pattern already exists in production. NLAH formalizes it as a research object.
+### 3. Core Components of an NLAH
 
-### 3. IHR — Intelligent Harness Runtime
+An NLAH must expose the following explicit components:
 
-Three primitives:
-- **Explicit contracts** — what the harness expects from the model and the environment, stated in NL
-- **Durable artifacts** — files/state that survive across LLM calls (parallel to Anthropic's `claude-progress.txt` + `feature_list.json` from [[src-anthropic-effective-harnesses-long-running-agents|Effective Harnesses]])
-- **Lightweight adapters** — minimal code that translates between the NL harness and the runtime (model API, tool calls, file system)
+| Component | Description |
+|-----------|-------------|
+| **Contracts** | Required inputs and outputs, format constraints, validation gates, permission boundaries, retry and stop rules |
+| **Roles** | Role prompts (solver, verifier, researcher, orchestrator) with non-overlapping responsibilities |
+| **Stage structure** | Explicit workload topology (e.g., `plan → execute → verify → repair`) |
+| **Adapters and scripts** | Named hooks for deterministic actions (tests, verifiers, retrieval, parsing) |
+| **State semantics** | What persists across steps (artifacts, ledgers, child workspaces) and how it is reopened (paths, manifests) |
+| **Failure taxonomy** | Named failure modes that drive recovery (missing artifact, wrong path, verifier failure, tool error, timeout) |
 
-The runtime is "lightweight" by design — most of the behavior lives in the NL harness itself, not in the runtime code. This is **inversion of control** at the harness level: code adapts to harness, not vice versa. Same shape as the wiki's "config drives tooling, not the reverse" stance — `methodology.yaml` is the spec; the pipeline is a thin adapter.
+### 4. Intelligent Harness Runtime (IHR)
 
-### 4. Three Evaluation Studies
+Because NLAHs are written in natural language, executing them requires interpretation. IHR therefore places an LLM **inside** the runtime loop: at each step it reads (i) the harness, (ii) current state and environment, and (iii) the runtime charter, and then selects the next action consistent with contracts and budgets.
 
-| Study | What it tests | Why it matters |
-|-------|--------------|---------------|
-| **Operational viability** | Can NL-expressed harnesses actually run production tasks? | Establishes the approach is not just theoretical |
-| **Module ablation** | Which harness modules contribute most to performance? | Makes the harness scientifically dissectible — answers "what's load-bearing" |
-| **Code-to-text harness migration** | Can existing code-buried harnesses be translated to NLAH form? | Shows backward path — production systems can adopt without rewrite |
+IHR decomposes into three components:
+1. **In-loop LLM** — interprets harness logic
+2. **Backend** — provides terminal tools and a first-class multi-agent interface (e.g., spawning child agents)
+3. **Runtime charter** — defines the semantics of contracts, state, orchestration, and child lifecycle
 
-The migration study is the practical lever. If existing harnesses can be migrated to NLAH form, the paper's contribution becomes a *transition framework*, not a *new paradigm*. Adoption-friendly.
+The runtime separates the **runtime charter** (shared policy) from the **harness logic** (task-family specific control).
 
-### 5. Coding + Computer-Use Benchmarks
+### 5. Control vs. Runtime: A Clear Boundary
 
-Evaluated on coding tasks (where ground truth is tests passing) and computer-use tasks (where ground truth is end-state checks). Same domains where Anthropic's "Building Effective Agents" found agents work best — verifiable loops. Convergent evidence with [[if-you-can-verify-you-converge|If You Can Verify, You Converge]]: domains with deterministic verifiers are where agentic systems (and their harnesses) can be measured and improved.
+The boundary between harness and runtime is analytical rather than absolute:
+- **Harness logic** lives in the NLAH: stages, artifact contracts, verifiers, roles
+- **Runtime services** live in IHR: tool adapters, sandboxing, child lifecycle
 
-### 6. The Implicit Argument — Harnesses as Open-Source Artifacts
+This separation enables controlled ablations and fair comparison: same runtime, different harnesses.
 
-If NLAH succeeds as a paradigm, harnesses become shareable artifacts. A team can publish "our NLAH for SWE-bench" the same way they publish a model checkpoint. The runtime is generic; the harness is the IP. This would dramatically accelerate the field's progress on harness design — the same way model-card publishing accelerated model design.
+### 6. Code-to-Text Migration Is Feasible
 
-For this wiki specifically: `methodology.yaml` + the standards pages + the templates directory IS the NLAH for "managing a knowledge wiki via Claude Code." If we packaged it cleanly, sister projects could adopt it as a reference NLAH. This is the [[super-model|Super-Model]]'s adoption-tier argument made operational.
+The paper demonstrates paired migration studies where native code harnesses are reconstructed as NLAHs under IHR. On OSWorld:
+- **Native OS-Symphony**: 30.4% success rate
+- **NLAH reconstruction**: 47.2% success rate (+16.8 points)
 
-### 7. Why This Paper and Meta-Harness Together
+More importantly, the migration is **behaviorally meaningful** rather than just numerical:
+- Native harness: desktop control loop with occasional GUI repair
+- NLAH harness: contract-first runtime flow with durable state and artifact-backed closure
 
-The two arxiv papers in this cluster are complementary:
+This shift reflects the key insight: **reliability mechanisms relocate from local screen repair to durable runtime state and artifact-backed closure**.
 
-| Aspect | NLAH | Meta-Harness |
-|--------|------|-------------|
-| Direction | **Externalize** harness as readable NL artifact | **Optimize** harness via outer-loop search |
-| Authorship style | Single-team proposal | Stanford team with Khattab (DSPy) + Finn (Stanford ML) |
-| Output | Portable harness format + runtime | Discovery system that produces better harnesses |
-| Adoption fit | Production teams writing harnesses by hand | Teams that can run search at scale |
+### 7. Module Effects Concentrate on the Solved Frontier
 
-NLAH is the **representation**; Meta-Harness is the **search**. Together they suggest a research direction: optimize NLAH-formatted harnesses via outer-loop search, get the best of both. Neither paper directly references the other (both March 2026), but they're complementary primitives.
+Module ablation studies (RQ2) reveal three key patterns:
+1. **Module effects are frontier-focused**: Most tasks are either solved robustly by nearly all conditions or remain unsolved across conditions; informative differences come from boundary cases that flip under changed control logic
+2. **Twoqualitatively different families**:
+   - **Self-evolution**: Tightens the solve loop itself (e.g., disciplined acceptance-gated attempt loop)
+   - **File-backed state / evidence-backed answering**: Improves process structure and auditability more than semantic repair ability
+3. **More explicit structure ≠ better performance**: Dynamic orchestration is behaviorally real (changes which SWE instances are solved) but mostly acts as a solved-set replacer rather than expanding the frontier
 
-### 8. Connection to Spec-Driven Development
+### 8. Runtime + Harness Logic Are Behaviorally Real
 
-The "harness as natural-language artifact" thesis is the same shape as **spec-driven development** ([[src-openspec-spec-driven-development-framework|OpenSpec]], [[src-github-spec-kit-specification-driven-development|spec-kit]], [[src-bmad-method-agile-ai-development-framework|BMAD]]) — externalize the controlling logic as readable text, let the model regenerate executions from the spec. NLAH is spec-driven applied to AGENT BEHAVIOR rather than CODE GENERATION. The same lesson: when the spec is the source of truth, the artifact (code, harness, page) becomes regenerable output.
+RQ1 experiments show that removing the runtime skill (RTS) or harness skill (HS) changes system behavior dramatically:
+- **Full IHR**: Much larger tokens, calls, and runtime than either ablation
+- **~90% of prompt/completion tokens occur in delegated child agents**, not the parent thread
 
-This strengthens the [[specs-as-code-source-inverts-hierarchy|Specs-as-Code-Source Inverts the Hierarchy]] draft lesson — NLAH is a 4th data point alongside spec-kit + OpenSpec + BMAD.
+The added budget reflects multi-stage exploration, candidate comparison, artifact handoff, and extra verification — not prompt decoration.
 
-## Cross-Reference Integration
-
-### Convergent Evidence (strengthens existing pages)
-
-| Existing Page | How NLAH Reinforces It |
-|---------------|------------------------|
-| [[harness-engineering-is-the-dominant-performance-lever\|Harness Engineering Lesson]] (new) | Academic formalization of the discipline. The thesis "harness as scientific object" is the strongest framing of "harness matters." |
-| [[harness-owned-loop-deterministic-agent-execution\|Harness-Owned Loop]] | Production pattern that NLAH formalizes academically. The wiki was already doing NLAH-style externalization without the name. |
-| [[specs-as-code-source-inverts-hierarchy\|Specs-as-Code-Source Inverts]] (draft) | 4th instance of "externalize the spec, regenerate the artifact" — applied to harness behavior instead of code. |
-| [[methodology.yaml]] config | The wiki's methodology.yaml IS an NLAH (partial). Validates the design choice. |
-| [[structured-context-is-proto-programming-for-ai-agents\|Structured Context Is Proto-Programming]] | NLAH IS structured context as proto-programming for the harness layer. Direct alignment. |
-| [[src-arxiv-meta-harness-outer-loop-search\|Meta-Harness synthesis]] (sibling) | Companion paper. Different angle (search vs representation), same field. |
-| [[if-you-can-verify-you-converge\|If You Can Verify, You Converge]] (draft) | Coding + computer-use benchmarks = verifiable loops. Same convergence point. |
-
-### What This Adds
-
-- **Vocabulary**: "NLAH" and "IHR" as terms for what production harnesses are doing
-- **Research grounding**: a citable academic source for the wiki's "harness-as-artifact" stance
-- **Migration path**: code-to-text harness migration as a way to adopt NLAH from existing systems
-
-### Gap — Limited Section Read
-
-The PDF extraction captured the abstract clearly but the ablation tables and migration case studies require deeper read for full quantification. The abstract's claims are strong but specific numbers (how much performance gain from NLAH vs equivalent code harness?) need the body for confidence. Marked as a follow-up read for the canonical Harness Engineering lesson.
+---
 
 ## Deep Analysis
 
-### Why NLAH Matters for This Wiki Specifically
+### RQ1 vs. RQ3: Behavioral Effect vs. Migration Fidelity
 
-The wiki has been DOING NLAH without naming it:
+**RQ1 (Behavioral Effect)** tests whether the shared runtime charter and harness logic materially change agent behavior and task outcomes under fixed budgets.
 
-| Wiki artifact | NLAH role |
-|---------------|-----------|
-| `AGENTS.md` (159 lines) | Harness-level cross-tool spec |
-| `CLAUDE.md` (107 lines) | Tool-specific harness delta |
-| `methodology.yaml` (~520 lines) | Stage-gate harness encoded as YAML + NL |
-| `wiki/spine/standards/*.md` | Quality-bar harness for content |
-| `wiki/config/templates/*.md` | Structural harness for new content |
-| `wiki/config/contribution-policy.yaml` | Trust-tier harness for write-back |
+Key finding: **Process metrics move much more than resolved rate**. On SWE-bench Verified, TRAE and Live-SWE stay within a narrow performance band (72.8%–76.0%), but Full IHR produces much larger changes in tokens, calls, and runtime.
 
-NLAH gives this work a **research framing** and **vocabulary**. The wiki can cite NLAH as the academic foundation for what it has independently developed. This is how grassroots production patterns + academic research converge.
+This is strong evidence that the runtime charter plus harness logic are **behaviorally real controls** rather than prompt decoration.
 
-### The Externalization Threshold
+**RQ3 (Code-to-Text Migration)** tests paired equivalence between native code harnesses and reconstructed NLAHs.
 
-NLAH argues harnesses become studyable when externalized. The corollary: a harness buried in code is **invisible to operators**, even your own. When the operator can't read the harness, the operator can't reason about it, can't critique it, can't improve it. This is the same argument the wiki makes for [[infrastructure-over-instructions-for-process-enforcement|Infrastructure Over Instructions]] — but applied to the harness level.
+Key finding: **Functional equivalence, not identical traces**. The NLAH reconstruction reaches comparable or better end-task performance (47.2% vs 30.4% on OSWorld), with behavioral differences reflecting relocation of reliability mechanisms rather than loss of orchestration.
 
-For sister-project agents (OpenFleet, OpenArms): if the harness is in JS/TS controllers buried in 30+ files, the agent can't reason about its own constraints. If the harness is in `harness.md` + `methodology.yaml`, the agent reads its own constitution. NLAH formalizes this argument.
+### NLAHs vs. RLMs: Different Levels of Abstraction
 
-### The Lightweight Adapter Principle
+This paper on NLAHs externalizes **harness behavior** as portable natural-language artifacts executed through a shared runtime (IHR).
 
-IHR's "lightweight adapters" principle is important: keep the runtime SMALL, the harness LARGE. The opposite (heavyweight runtime, sparse harness) creates lock-in — the harness logic ends up in runtime quirks. The lightweight adapter principle is the inverse of framework lock-in (which Anthropic's [[src-anthropic-building-effective-ai-agents|Building Effective Agents]] post warns against).
+In contrast, [Recursive Language Models (Zhang, Kraska, Khattab Dec 2025)](src-arxiv-recursive-language-models.md) externalize the **prompt itself** as an environment variable that the LLM can programmatically examine and decompose.
 
-This wiki's `tools/pipeline.py` is a relatively heavyweight runtime today (~thousand lines across modules). The NLAH lens suggests a refactor direction: push more behavior into `methodology.yaml` (NLAH), keep `pipeline.py` as adapter (IHR). Not urgent but worth noting in the architectural roadmap.
+Both approaches share a philosophical alignment:
+- **Externalize control logic**: Rather than burying it in controller code or implicit runtime conventions
+- **Shared runtime semantics**: Provide shared assumptions that enable fair comparison and clean ablation
+- **Portable artifacts**: Treat the core abstraction (NLAH harness, RLM prompt) as first-class research artifacts
+
+The key difference is level of abstraction:
+- **NLAHs** operate at the harness orchestration level (stages, contracts, roles, adapters, failure taxonomy)
+- **RLMs** operate at the inference-time computation level (prompt decomposition, recursive self-calls, symbolic manipulation)
+
+Together, they suggest a future where both harness logic and inference-time strategies are portable, inspectable, and ablatable artifacts.
+
+### NLAHs vs. AutoHarness: Specification vs. Discovery
+
+AutoHarness treats **harness synthesis** as an optimization target, automatically producing code harnesses that improve agent behavior.
+
+NLAHs take a complementary approach: they **specify** harness behavior as portable natural-language artifacts. AutoHarness discovers harnesses automatically; NLAHs make discovered or manually designed harnesses portable and comparable.
+
+### NLAHs vs. Meta-Harness: Manual vs. Automated Search
+
+While NLAHs make harness design explicit and portable, they do not automate the search over harness representations.
+
+[Meta-Harness](src-meta-harness-end-to-end-optimization-of-model-harnesses.md) addresses this gap by **automatically discovering** harnesses via outer-loop agentic search over the NLAH space.
+
+### NLAHs and Self-Evolving Agents
+
+The paper relates to recent work on memory and self-evolution: externalized control patterns enable agents to improve over time. NLAHs formalize this by making the harness itself a manipulable artifact — a natural substrate for self-evolution where agents can propose, test, and adopt new harness patterns.
+
+---
+
+## Open Questions
+
+1. **Theoretical guarantees**: The paper provides empirical evidence of effectiveness but no formal convergence or sample complexity guarantees. What theoretical framework can explain why explicit harness modules improve performance?
+
+2. **Cross-domain generalization**: The discovered harnesses are specialized to their target benchmarks (SWE-bench Verified, OSWorld). Can the harness search process learn transferable harness patterns that generalize across tasks without re-optimization?
+
+3. **Human-in-the-loop hybrid**: The NLAH representation is explainable and debuggable (it makes interpretable stage transitions and role assignments). Can humans leverage this interpretability to guide harness design (e.g., by specifying high-level goals or constraining the search space)?
+
+4. **Scalability to deeper orchestration**: Current experiments use fixed harness structures. Future work should investigate dynamically changing harness structure mid-task based on runtime feedback.
+
+5. **Tool-adaptor portability**: The paper uses backend-specific adapters (e.g., Codex CLI tools). Can adapter logic be externalized as portable NLAH components, enabling cross-backend harness reuse?
+
+---
 
 ## Relationships
 
-- RELATES TO: [[src-arxiv-meta-harness-outer-loop-search|Synthesis — Meta-Harness — Outer-Loop Search]]
-- FEEDS INTO: [[harness-engineering-is-the-dominant-performance-lever|Lesson — Harness Engineering Is the Dominant Performance Lever]]
-- RELATES TO: [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop]]
-- RELATES TO: [[specs-as-code-source-inverts-hierarchy|Specs-as-Code-Source Inverts the Hierarchy]]
-- RELATES TO: [[structured-context-is-proto-programming-for-ai-agents|Structured Context Is Proto-Programming for AI Agents]]
-- RELATES TO: [[infrastructure-over-instructions-for-process-enforcement|Infrastructure Over Instructions for Process Enforcement]]
-- RELATES TO: [[model-claude-code|Model — Claude Code]]
-- RELATES TO: [[src-rethinking-ai-agents-harness-engineering-rise|Synthesis — Rethinking AI Agents (YouTube)]]
+- **Agent Memory** [[BUILDS ON]] — Recent work on memory and self-evolution shows that externalized control patterns can be decisive. NLAHs formalize this by treating the harness as a portable, manipulable artifact.
+
+- **Agent Skills** [[BUILDS ON]] — AGENTS.md and skill bundles show that practical systems can package repository-local conventions in portable text. NLAHs extend this from reusable local guidance to executable harness-level control.
+
+- **Long-Context Engineering** [[BUILDS ON]] — Long-horizon autonomy fails when critical state remains implicit. NLAHs make state explicit via file-backed state modules with path-addressable artifacts.
+
+- **Context Folding** [[BUILDS ON]] — Context compaction work treats explicit context management as essential. NLAHs externalize state to durable artifacts, improving stability under truncation and branching.
+
+- **Recursive Language Models** [[COMPARES TO]] — RLMs externalize the prompt as an environment variable that the LLM can programmatically examine and decompose. NLAHs externalize harness behavior as portable natural-language artifacts executed through a shared runtime. Both approaches share the philosophy of externalizing control logic as portable artifacts.
+
+- **Meta-Harness** [[ENABLES]] — While NLAHs make harness design explicit and portable, Meta-Harness automatically discovers harnesses via outer-loop agentic search over the NLAH space.
+
+- **AutoHarness** [[COMPARES TO]] — AutoHarness treats harness synthesis as an optimization target, automatically producing code harnesses. NLAHs make harness behavior explicit as portable natural-language artifacts, enabling fair comparison and module ablation.
+
+- **OpenProse / Lobster** [[COMPARES TO]] — These systems expose workflow/specification systems close to natural-language authoring. NLAHs differ by interpreting harness logic directly (via IHR) rather than compiling to a runtime-owned intermediate representation.
+
+- **Self-Evolving Agent Systems** [[ENABLES]] — NLAHs provide a natural substrate for self-evolution where agents can propose, test, and adopt new harness patterns.
+
+---
+
+## Implementation Notes
+
+The paper's implementation uses:
+- **Backend**: Codex CLI v0.114.0 with terminal tools and multi-agent interface (`spawn_agent`, `wait_agent`)
+- **Runtime**: IHR with in-loop LLM (GPT-5.4), backend tools, and runtime charter (fixed runtime skill)
+- **Harness skills**: Benchmark-specific harness logic (TRAE, Live-SWE, OS-Symphony)
+
+The key insight is that this simple factorization — runtime charter + harness skill + backend — enables controlled ablations of shared runtime policy versus benchmark-specific harness logic.
+
+---
+
+## Limitations Acknowledged in Source
+
+The paper acknowledges several limitations:
+
+1. **Natural language is less precise than code** — Some harness mechanisms cannot be recovered faithfully from text, especially when they rely on hidden service-side state, proprietary schedulers, or training-induced behaviors not observable from released artifacts.
+
+2. **Runtime contamination** — A strong shared runtime charter may absorb part of the behavior that one might otherwise attribute to harness text, making attribution ambiguous.
+
+3. **Module-level ablation is not strict causal identification** — Textual representations can introduce confounds such as instruction salience and prompt length.
+
+4. **Performance tradeoffs** — NLAHs may be less efficient than optimized native code harnesses for certain tasks, particularly when the harness logic is highly deterministic.
+
+5. **Domain specialization** — Harnesses discovered or designed for one domain (e.g., SWE-bench) may not generalize well to other domains without adaptation.
+
+---
+
+## References
+
+- Pan, L., Zou, L., Guo, S., Ni, J., & Zheng, H.-T. (2026). Natural-Language Agent Harnesses. arXiv:2603.25723.
+
+- Anthropic. (2024). Building effective agents. Engineering blog. Published: 2024-12-19.
+
+- Anthropic. (2025a). Effective context engineering for ai agents. Engineering blog. Published: 2025-09-29.
+
+- Anthropic. (2025b). Effective harnesses for long-running agents. Engineering blog. Published: 2025-11-26.
+
+- Anthropic. (2025c). How we built our multi-agent research system. Engineering blog. Published: 2025-06-13.
+
+- Anthropic. (2026a). Claude code subagents. Documentation page. Accessed: 2026-03-06.
+
+- Anthropic. (2026b). How claude remembers your project. Documentation page. Accessed: 2026-03-12.
+
+- Bui, N. D. Q. (2026). Building effective ai coding agents for the terminal: Scaffolding, harness, context engineering, and lessons learned. arXiv:2603.05344.
+
+- Cheng, E. Y., Weber, L., Jin, T., & Carbin, M. (2025). Sharing state between prompts and programs. arXiv:2512.14805.
+
+- Fourney, A., Bansal, G., Mozannar, H., Tan, C., Salinas, E., Zhu, E., Niedtner, F., Proebsting, G., Bassman, G., Gerrits, J., Alber, J., Chang, P., Loynd, R., West, R., Dibia, V., Awadallah, A., Kamar, E., Hosn, R., & Amershi, S. (2024). Magentic-one: A generalist multi-agent system for solving complex tasks. arXiv:2411.04468.
+
+- Hao, Z., Wang, H., Luo, J., Zhang, J., Zhou, Y., Lin, Q., Wang, C., Dong, H., & Chen, J. (2026). Recreate: Reasoning and creating domain agents driven by experience. arXiv:2601.11100.
+
+- HKUDS. (2026). CLI-Anything: Making ALL Software Agent-Native. GitHub repository. Repository created: 2026-03-08.
+
+- LangChain. (2025). Deep agents. Engineering blog. Published: 2025-07-30.
+
+- LangChain. (2026a). The anatomy of an agent harness. Engineering blog. Published: 2603-10.
+
+- LangChain. (2026b). Improving deep agents with harness engineering. Engineering blog. Published: 2026-02-17.
+
+- Li, X. (2026). When single-agent with skills replace multi-agent systems and when they fail. arXiv:2601.04748.
+
+- Li, X., Mu, C., Chen, J., Ren, S., Cui, Z., Zhang, Y., Bai, L., & Hu, S. (2026a). Organizing, orchestrating, and benchmarking agent skills at ecosystem scale. arXiv:2603.02176.
+
+- Li, X., Chen, W., Liu, Y., Zheng, S., Chen, X., He, Y., Li, Y., You, B., Shen, H., Sun, J., Wang, S., Zeng, Q., Wang, D., Zhao, X., Wang, Y., Ben Chaim, R., Di, Z., Gao, Y., He, J., et al. (2026b). Skillsbench: Benchmarking how well agent skills work across diverse tasks. arXiv:2602.12670.
+
+- Liang, J., Lin, M., Rao, N., & Myers, B. A. (2025). Prompts are programs too! understanding how developers build software containing prompts. Proc. ACM Softw. Eng., 2(FSE).
+
+- Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F., & Liang, P. (2024). Lost in the middle: How language models use long contexts. Transactions of the Association for Computational Linguistics, 12:157–173.
+
+- Lou, X., Lázaro-Gredilla, M., Dedieu, A., Wendelken, C., Lehrach, W., & Murphy, K. P. (2026). Autoharness: improving llm agents by automatically synthesizing a code harness. arXiv:2603.03329.
+
+- Shi, Y., Cai, S., Xu, Z., Qin, Y., Li, G., Shao, H., Chen, J., Yang, D., Li, K., & Sun, X. (2025). Flowagent: Achieving compliance and flexibility for workflow agents. arXiv:2502.14345.
+
+- Shinn, N., Cassano, F., Berman, E., Gopinath, A., Narasimhan, K., & Yao, S. (2023). Reflexion: Language agents with verbal reinforcement learning. arXiv:2303.11366.
+
+- Su, J., Fang, R., Li, Y., Wang, X., Cai, S., Xie, P., Zhang, N., & Yuan, F. (2026). U-fold: Dynamic intent-aware context folding for user-centric agents. arXiv:2601.18285.
+
+- Sun, W., Lu, M., Ling, Z., Liu, K., Yao, X., Yang, J., & Chen, J. (2025). Scaling long-horizon llm agent via context-folding. arXiv:2510.11967.
+
+- Tang, J., Liu, S., Zhang, C., Lv, Q., Zhao, R., Lu, T., Liu, L., Chen, H., Yuan, Y., Zheng, H.-T., Su, W., & Zheng, B. (2026a). Read as human: Compressing context via parallelizable close reading and skimming. arXiv:2602.01840.
+
+- Tang, J., Xu, J., Lu, T., Zhang, C., Zhao, Y., Hai, L., & Zheng, H.-T. (2025). Perception compressor: A training-free prompt compression framework in long context scenarios. arXiv:2409.19272.
+
+- Tang, J., Zhang, C., Wu, S., Ye, J., Bai, L., Wang, Z., Lu, T., Hai, L., Zhao, Y., Zheng, H.-T., & Kim, H.-G. (2026b). Gmsa: Enhancing context compression via group merging and layer semantic alignment. arXiv:2505.12215.
+
+- Team, T., Gao, P., Tian, Z., Meng, X., Wang, X., Hu, R., Xiao, Y., Liu, Y., Zhang, Z., Chen, J., Gao, C., Lin, Y., Xiong, Y., Peng, C., & Liu, X. (2025). Trae agent: An llm-based agent for software engineering with test-time scaling. arXiv:2507.23370.
+
+- Wang, G., Sun, Z., Gong, Z., Ye, S., Chen, Y., Zhao, Y., Liang, Q., & Hao, D. (2024a). Do advanced language models eliminate the need for prompt engineering in software engineering? arXiv:2411.02093.
+
+- Wang, H., Poskitt, C. M., & Sun, J. (2025a). Agentspec: Customizable runtime enforcement for safe and reliable llm agents. arXiv:2503.18666.
+
+- Wang, S., Tan, Z., Chen, Z., Zhou, S., Chen, T., & Li, J. (2025b). AnyMAC: Cascading flexible multi-agent collaboration via next-agent prediction. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, pages 11555–11567, Suzhou, China. Association for Computational Linguistics.
+
+- Wang, X., Chen, Y., Yuan, L., Zhang, Y., Li, Y., Peng, H., & Ji, H. (2024b). Executable code actions elicit better llm agents. arXiv:2402.01030.
+
+- Wang, Z., Wang, Y., Liu, X., Ding, L., Zhang, M., Liu, J., & Zhang, M. (2025c). Agent-Dropout: Dynamic agent elimination for token-efficient and high-performance LLM-based multi-agent collaboration. In Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 24013–24035, Vienna, Austria. Association for Computational Linguistics.
+
+- Xia, C., Wang, Z., Yang, Y., Wei, Y., & Zhang, L. (2025). Live-swe-agent: Can software engineering agents self-evolve on the fly? arXiv:2511.13646.
+
+- Xia, P., Chen, J., Wang, H., Liu, J., Zeng, K., Wang, Y., Han, S., Zhou, Y., Zhao, X., Chen, H., Zheng, Z., Xie, C., & Yao, H. (2026). Skillrl: Evolving agents via recursive skill-augmented reinforcement learning. arXiv:2602.08234.
+
+- Xie, T., Zhang, D., Chen, J., Li, X., Zhao, S., Cao, R., Hua, T. J., Cheng, Z.-j., Shin, D., Lei, F., Liu, Y., et al. (2024). Osworld: Benchmarking multiturn computer use agents. arXiv preprint arXiv:2404.09123.
+
+- Zhang, A. L., Kraska, T., & Khattab, O. (2025). Recursive language models. arXiv:2512.24601.
+
+- Zhang, K., Wang, J., Zhang, S., Wu, Y., & Wang, W. (2026). Recreate: Reasoning and creating domain agents driven by experience. arXiv:2601.11100.
+
+---
 
 ## Backlinks
 
-[[src-arxiv-meta-harness-outer-loop-search|Synthesis — Meta-Harness — Outer-Loop Search]]
-[[Lesson — Harness Engineering Is the Dominant Performance Lever]]
-[[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop]]
-[[specs-as-code-source-inverts-hierarchy|Specs-as-Code-Source Inverts the Hierarchy]]
-[[structured-context-is-proto-programming-for-ai-agents|Structured Context Is Proto-Programming for AI Agents]]
-[[Infrastructure Over Instructions for Process Enforcement]]
-[[model-claude-code|Model — Claude Code]]
-[[Synthesis — Rethinking AI Agents (YouTube)]]
+[[ai-agents|AI Agents]]
+[[ai-models|AI Models]]
+[[agent-memory|Agent Memory]]
+[[agent-skills|Agent Skills]]
+[[context-folding|Context Folding]]
+[[long-context-engineering|Long-Context Engineering]]
+[[meta-harness|Meta-Harness]]
+[[recursive-language-models|Recursive Language Models]]
+[[self-evolving-agent-systems|Self-Evolving Agent Systems]]

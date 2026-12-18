@@ -53,4 +53,3 @@ The OpenClaw Command Center is a GitHub repository (github.com/jontsai/openclaw-
 ## Backlinks
 
 [[openclaw|OpenClaw]]
-[[src-gemma-4-searxng-100-free-amp-private-openclaw-full-setup|Gemma 4 + SearXNG = 100% FREE & PRIVATE OpenClaw (Full Setup)]]
