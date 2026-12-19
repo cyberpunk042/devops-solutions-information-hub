@@ -434,7 +434,7 @@ This formalization is the paper's most academically distinctive contribution —
 [[right-process-for-right-context-the-goldilocks-imperative|Principle 3 — Goldilocks]]
 [[Synthesis — Anthropic Effective Harnesses for Long-Running Agents]]
 [[Synthesis — Claude Agent SDK and Managed Agents]]
-[[Synthesis — HRM and TRM]]
+[[src-hrm-trm-tiny-recursion-models|Synthesis — HRM and TRM]]
 [[2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[AI Model Provider Harness Decision Matrix 2026]]

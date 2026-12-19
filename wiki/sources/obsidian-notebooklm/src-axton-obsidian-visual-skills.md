@@ -93,3 +93,4 @@ Cross-referencing `Design.md Pattern` and `Synthesis: Playwright MCP for Visual 
 [[claude-code-skills|Claude Code Skills]]
 [[obsidian-knowledge-vault|Obsidian Knowledge Vault]]
 [[src-kepano-obsidian-skills|Synthesis — kepano-obsidian-skills]]
+[[src-obsidian-cli-official-docs|Synthesis — Obsidian CLI Official Documentation]]

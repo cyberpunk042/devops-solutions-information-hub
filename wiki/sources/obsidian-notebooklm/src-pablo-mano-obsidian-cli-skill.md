@@ -124,3 +124,4 @@ Cross-referencing `Obsidian CLI` and `WSL2 Development Patterns`: the Obsidian C
 [[claude-code-skills|Claude Code Skills]]
 [[obsidian-knowledge-vault|Obsidian Knowledge Vault]]
 [[src-kepano-obsidian-skills|Synthesis — kepano-obsidian-skills]]
+[[src-obsidian-cli-official-docs|Synthesis — Obsidian CLI Official Documentation]]

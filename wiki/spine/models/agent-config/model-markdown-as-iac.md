@@ -292,4 +292,5 @@ The Goldilocks identity profile is the most concrete instance of CLAUDE.md-as-Ia
 [[root-documentation-map|Root Documentation Map — Repository-Level Files]]
 [[specs-as-code-source-inverts-hierarchy|Specs-as-Code-Source Inverts the Traditional Hierarchy]]
 [[structured-context-is-proto-programming-for-ai-agents|Structured Context Is Proto-Programming for AI Agents]]
+[[src-skillmd-claudemd-agentsmd-three-layer-context|Synthesis — SKILL.md vs CLAUDE.md vs AGENTS.md — Three-Layer Agent Context Architecture]]
 [[three-layer-agent-context-architecture|Three-Layer Agent Context Architecture]]

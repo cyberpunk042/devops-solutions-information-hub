@@ -198,4 +198,5 @@ The 500-line ceiling per skill file is a per-file limit, not an aggregate limit.
 [[model-markdown-as-iac|Model — Markdown as IaC — Design.md and Agent Configuration]]
 [[Synthesis — GitHub Spec Kit: Specification-Driven Development]]
 [[harness-engineering-is-the-dominant-performance-lever|Harness Engineering Is the Dominant Performance Lever]]
+[[src-openfleet-claude|OpenFleet CLAUDE.md — The Claude Code Delta: Sacrosanct Operator Directives, Goldilocks Identity Profile, and Brain-as-Master Governance]]
 [[root-documentation-map|Root Documentation Map — Repository-Level Files]]

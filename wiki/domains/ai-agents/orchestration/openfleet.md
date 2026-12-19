@@ -177,5 +177,6 @@ Cross-referencing `Immune System Rules` and `Four-Project Ecosystem`: the orches
 [[spec-driven-development|Spec-Driven Development]]
 [[src-harness-engineering|Synthesis — Claude Code Harness Engineering]]
 [[src-gemma4-searxng-openclaw|Synthesis — Gemma 4 + SearXNG for Free Private OpenClaw]]
+[[src-openfleet-core-project-docs|Synthesis — OpenFleet Core Project Docs: README, AGENTS.md, and docs/architecture.md — Vibe Managing Paradigm, Gateway-First Design, and Fleet Evolution]]
 [[task-lifecycle-stage-gating|Task Lifecycle Stage-Gating]]
 [[wiki-backlog-pattern|Wiki Backlog Pattern]]

@@ -176,4 +176,4 @@ The lesson is most immediately actionable in greenfield projects, feature develo
 [[spec-driven-development|Spec-Driven Development]]
 [[if-you-can-verify-you-converge|Lesson — If You Can Verify, You Converge]]
 [[model-markdown-as-iac|Model — Markdown as IaC — Design.md and Agent Configuration]]
-[[Synthesis — AutoBE: Compiler-Verified Backend Generation]]
+[[src-autobe-compiler-verified-backend-generation|Synthesis — AutoBE: Compiler-Verified Backend Generation]]

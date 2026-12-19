@@ -72,3 +72,7 @@ LLM model catalog's taxonomy while remaining part of the operator's model landsc
 
 - RELATES TO [[reference-local-model-routing-catalog|Local Model Routing Catalog]] — the LLM half of the same operator handwritten catalog; these are its science half.
 - BUILDS ON [[concept-1bit-ternary-weights]] — contrast: the LLM fleet is ternary-weighted for local hosting; these science models run at native precision.
+
+## Backlinks
+
+[[src-gpt-rosalind-openai-life-sciences-2026-04-17|Synthesis — GPT-Rosalind (OpenAI Life Sciences, 2026-04-17): first release in OpenAI's Life Sciences model series; a 'frontier reasoning model built to support research across biology, drug discovery, and translational medicine' for evidence synthesis, hypothesis generation, and experimental planning; research preview in ChatGPT + API for life-science partners; free Codex plugin connecting 50+ scientific tools/data sources; launches amid the 2026-Q2 vertical-specialization race (Amazon Bio Discovery days earlier, Novo Nordisk alliance, Amgen/Moderna/Allen Institute/Thermo Fisher partners)]]

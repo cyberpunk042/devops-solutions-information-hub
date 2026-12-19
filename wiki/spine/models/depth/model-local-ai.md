@@ -37,11 +37,11 @@ sources:
     title: "Synthesis — AutoBE: Compiler-Verified Backend Generation"
   - id: src-hrm-trm-tiny-recursion-models
     type: wiki
-    file: wiki/sources/models-architectures/src-hrm-trm-tiny-recursion-models.md
+    file: wiki/sources/ai-models/src-hrm-trm-tiny-recursion-models.md
     title: "Synthesis — HRM and TRM: Tiny Recursive Models Beat LLMs on ARC-AGI"
-  - id: src-llm-architecture-gallery-raschka
+  - id: src-sebastianraschka-llm-architecture-gallery
     type: wiki
-    file: wiki/sources/models-architectures/src-llm-architecture-gallery-raschka.md
+    file: wiki/sources/ai-models/src-sebastianraschka-llm-architecture-gallery.md
     title: Synthesis — LLM Architecture Gallery (Raschka)
 tags: [model, concept, spine, local-ai, aicp, zero-cost, backend-routing, complexity-scoring, vram]
 ---
@@ -386,7 +386,7 @@ AutoBE's compiler-verified backend generator ran Qwen 3.5-27B at 25x lower cost 
 
 Hierarchical Recurrent Models (27M parameters) and Token Recurrent Models (7M parameters) beat GPT-5 and Claude 4 Opus on ARC-AGI tasks by applying multi-step recursive computation at inference time rather than relying on parameter mass. This directly challenges the premise that Stage 3 requires the 26B Gemma4 MoE — for structured reasoning tasks with defined problem spaces, sub-gigabyte models with recursive inference may match much larger models at a fraction of VRAM cost. The implication for the routing model: the VRAM constraint on Stage 3 may be a false ceiling for certain task categories.
 
-**[[src-llm-architecture-gallery-raschka|LLM Architecture Gallery]]: MLA+MoE Convergence Normalizes Local-Cloud Parity**
+**[[src-sebastianraschka-llm-architecture-gallery|LLM Architecture Gallery]]: MLA+MoE Convergence Normalizes Local-Cloud Parity**
 
 Raschka's 2026 gallery documents that top model architectures have converged around Multi-head Latent Attention (MLA) + Mixture-of-Experts (MoE) — DeepSeek V3 and Mistral Large 3 use near-identical templates. Active parameter fractions of 3-10% are the norm: a 30B MoE model activates only 3B parameters per token. This means the quality gap between a local 30B MoE (e.g., Qwen3-30B MoE, already loaded) and a cloud 200B+ dense model is smaller than raw parameter counts suggest. For routing decisions, the relevant comparison is not total parameters — it is activated parameters per inference pass.
 
@@ -476,11 +476,13 @@ AICP's complexity scoring tiers (simple → moderate → complex → cloud-only)
 [[2026-04-17-session-summary|Session 2026-04-17 Summary]]
 [[single-active-backend-with-lru-eviction|Single-Active Backend with LRU Eviction]]
 [[src-airllm-layer-wise-inference-nvme-ssd-offload|Synthesis — AirLLM: Layer-Wise Inference with NVMe SSD Offload]]
+[[src-hrm-trm-tiny-recursion-models|Synthesis — HRM/TRM: Tiny Recursive Models (27M/7M parameters) Beat Frontier LLMs on ARC-AGI — Latent-Space Recursion, Two-Timescale Networks, and the Anti-Scaling Data Point (transcript-derived)]]
 [[src-kimi-k2-6-claude-code-ollama-cloud|Synthesis — Kimi K2.6: Agentic Coding on Ollama Cloud]]
 [[src-kimi-k2-6-moonshot-agent-swarm|Synthesis — Kimi K2.6: Moonshot's 1T/32B-Active Open-Weight Agentic Frontier Model]]
 [[src-omnivoice-tts-600-languages|Synthesis — OmniVoice: Open-Source TTS Supporting 600+ Languages]]
 [[src-prime-intellect-prime-rl-async-rl-training-at-scale|Synthesis — Prime Intellect PRIME-RL: Async RL Training at Scale (1000+ GPUs, FSDP2 + vLLM, Used to Train RLM-Qwen3-8B)]]
 [[src-qwen3-6-27b-dense-beats-397b-moe-agentic-coding|Synthesis — Qwen3.6-27B: Dense 27B Beats 397B MoE on Agentic Coding]]
+[[src-qwopus-claude-opus-reasoning-distilled-qwen-27b|Synthesis — Qwopus — Claude Opus 4.6 Reasoning Distilled into Local Qwen 27B]]
 [[src-rlm-recursive-language-models-mit-oasys|Synthesis — RLM (Recursive Language Models): Task-Agnostic Inference for Near-Infinite Contexts via REPL + Recursion (MIT OASYS, Dec 2025)]]
 [[src-rlm-empirical-findings-oolong-browsecomp-rlm-qwen3-8b|Synthesis — RLM Empirical Findings: OOLONG, BrowseComp-Plus, and RLM-Qwen3-8B Approaching GPT-5 (Oct 2025 blogpost + Dec 2025/Jan 2026 arXiv 2512.24601)]]
 [[src-rlm-paper-deep-dive-table-1-training-recipe-six-observations|Synthesis — RLM Paper Deep Dive: Table 1 Across 4 Tasks, RLM-Qwen3-8B Training Recipe (48 H100 hrs / prime-rl / 1000 trajectories), and Six Observations (arXiv 2512.24601 v2 Jan 2026)]]

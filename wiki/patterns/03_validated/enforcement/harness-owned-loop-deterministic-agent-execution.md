@@ -179,6 +179,7 @@ The harness-owned-loop pattern is now **field-validated**, not just project-vali
 [[readiness-vs-progress|Readiness vs Progress — Two-Dimensional Work Tracking]]
 [[src-openarms-v10-enforcement|Synthesis — OpenArms v10 — Infrastructure Enforcement and Agent Behavior]]
 [[src-openfleet-fleet-architecture|Synthesis — OpenFleet Fleet Architecture — Immune System, Dispatch, and Tiers]]
+[[src-openarms-lesson-hook-protects-operator-during-runs|The Pre-Write Hook Prevents Operator-Claude from Racing the Running Agent on Backlog Files]]
 [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]]
 [[tier-based-context-depth-trust-earned-through-approval-rates|Tier-Based Context Depth — Trust Earned Through Approval Rates]]
 [[validation-matrix-test-suite-for-context-injection|Validation Matrix — Test Suite for Context Injection]]

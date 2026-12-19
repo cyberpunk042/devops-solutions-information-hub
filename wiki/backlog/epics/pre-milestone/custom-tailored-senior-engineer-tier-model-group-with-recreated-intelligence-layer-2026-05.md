@@ -276,7 +276,7 @@ The wiki's [[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-ha
 [[RLM Synthesis]]
 [[prime-rl Synthesis]]
 [[Unsloth Synthesis]]
-[[Qwopus Synthesis]]
+[[src-qwopus-claude-opus-reasoning-distilled-qwen-27b|Qwopus Synthesis]]
 [[2026 Consumer Hardware AI Stack]]
 [[Epic — Post-Anthropic 3-Layer Stack Assembly]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]

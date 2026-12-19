@@ -191,3 +191,5 @@ Five projects, five different drivers, one convergent structure. That convergenc
 [[observe-fix-verify-loop|Observe-Fix-Verify Loop]]
 [[four-project-ecosystem|Four-Project Ecosystem]]
 [[consumer-runtime-signaling-via-mcp-config|Decision — Consumer Runtime Signaling via MCP Config]]
+[[src-devops-control-plane-readme|Synthesis — devops-control-plane README: Solution Control Plane — Three Interfaces, One Platform]]
+[[src-devops-control-plane-architecture|Synthesis — devops-control-plane docs/ARCHITECTURE.md: Layer Model, Three-Layer Touch Rule, Receipt Adapters, and Invariant Infrastructure]]

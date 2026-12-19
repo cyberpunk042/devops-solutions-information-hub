@@ -149,3 +149,5 @@ The three-layer ecosystem pattern (official spec → visual generation → deep 
 [[obsidian-as-knowledge-infrastructure|Obsidian as Knowledge Infrastructure Not Just Note-Taking]]
 [[openclaw|OpenClaw]]
 [[skill-specification-is-key-to-interoperability|Skill Specification Is the Key to Ecosystem Interoperability]]
+[[src-stepankropachevobsidian-pm|Synthesis — StepanKropachev/obsidian-pm: Full-Featured Project Management Natively in an Obsidian Vault (Table · Gantt · Kanban over plain Markdown + YAML)]]
+[[src-vercel-labsopensrc|Synthesis — vercel-labs/opensrc: Give Coding Agents Access to Any Package's Source Code (npm · PyPI · crates.io · GitHub)]]

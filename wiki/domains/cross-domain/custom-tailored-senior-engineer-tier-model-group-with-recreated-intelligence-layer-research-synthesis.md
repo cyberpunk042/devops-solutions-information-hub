@@ -389,7 +389,7 @@ Operator's *"like we teach"* names this directly: apply the wiki's methodology t
 [[Model — Markdown as IaC]]
 [[RLM Synthesis]]
 [[prime-rl Synthesis]]
-[[Qwopus Synthesis]]
+[[src-qwopus-claude-opus-reasoning-distilled-qwen-27b|Qwopus Synthesis]]
 [[Unsloth Synthesis]]
 [[Cavekit v4 Synthesis]]
 [[2026 Consumer Hardware AI Stack]]

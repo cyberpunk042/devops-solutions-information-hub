@@ -329,7 +329,7 @@ AIDLC's "minimum viable input" before kicking off:
 [[awslabs/aidlc-workflows GitHub Repository]]
 [[model-methodology|Model — Methodology]]
 [[model-sfif-architecture|Model — SFIF and Architecture]]
-[[Synthesis: BMAD-METHOD]]
+[[src-bmad-method-agile-ai-development-framework|Synthesis: BMAD-METHOD]]
 [[Synthesis: OpenSpec — Spec-Driven Development]]
 [[src-github-spec-kit|Synthesis — GitHub Spec Kit]]
 [[src-qwen3-6-27b-2-bit-26-tool-calls-unsloth-discussion|Synthesis — Unsloth Qwen3.6-27B 2-bit]]

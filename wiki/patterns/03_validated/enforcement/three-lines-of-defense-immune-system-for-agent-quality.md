@@ -193,6 +193,7 @@ Key design principle: "seeing the pattern does not break the pattern — it's fo
 [[infrastructure-over-instructions-for-process-enforcement|Principle — Infrastructure Over Instructions for Process Enforcement]]
 [[structured-context-is-proto-programming-for-ai-agents|Structured Context Is Proto-Programming for AI Agents]]
 [[src-openfleet-fleet-architecture|Synthesis — OpenFleet Fleet Architecture — Immune System, Dispatch, and Tiers]]
+[[src-openarms-lesson-hook-protects-operator-during-runs|The Pre-Write Hook Prevents Operator-Claude from Racing the Running Agent on Backlog Files]]
 [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]]
 [[tier-based-context-depth-trust-earned-through-approval-rates|Tier-Based Context Depth — Trust Earned Through Approval Rates]]
 [[validation-matrix-test-suite-for-context-injection|Validation Matrix — Test Suite for Context Injection]]

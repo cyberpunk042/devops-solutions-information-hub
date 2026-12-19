@@ -238,6 +238,8 @@ The heuristic: "use the lightest level that still makes the change verifiable." 
 [[model-methodology|Model — Methodology]]
 [[specs-as-code-source-inverts-hierarchy|Specs-as-Code-Source Inverts the Traditional Hierarchy]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
+[[src-bmad-method-agile-ai-development-framework|Synthesis — BMAD-METHOD: Build More Architect Dreams — The Scale-Adaptive Agile AI-Driven Development Framework (v6 skills architecture, 4-phase workflow, 12+ agent personas, Party Mode, module ecosystem)]]
 [[src-shanraisshan-claude-code-best-practice|Synthesis — Claude Code Best Practice (shanraisshan)]]
+[[src-fission-ai-openspec|Synthesis — Fission-AI OpenSpec: Fluid Action-Based SDD with Delta Specs and the OPSX Rebuild (spec/changes split, schema DAG, semantic spec syncing)]]
 [[src-github-spec-kit|Synthesis — GitHub Spec Kit: The Reference Implementation of Spec-Driven Development (specify CLI, constitution, 9-command workflow, 60+ extensions)]]
 [[task-type-artifact-matrix|Task Type Artifact Matrix]]

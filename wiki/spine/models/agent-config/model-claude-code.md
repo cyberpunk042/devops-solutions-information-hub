@@ -599,6 +599,7 @@ Validated experience from operating Claude Code in this ecosystem.
 [[src-anthropic-claude-opus-4-7-release-2026-04-16|Synthesis — Claude Opus 4.7 release (Anthropic, 2026-04-16 GA): direct upgrade to Opus 4.6 with +13% on 93-task coding benchmark, 3× image resolution (2,576 px long edge), new `xhigh` effort level, file-system memory improvements, and self-verification of outputs — same price as Opus 4.6 ($5/$25 per MTok), updated tokenizer (1.0–1.35× more tokens per same input)]]
 [[src-prime-intellect-verifiers-llm-rl-environments|Synthesis — Prime Intellect Verifiers: Environments for LLM RL (with RLMEnv for Recursive Language Models)]]
 [[src-rlm-recursive-language-models-mit-oasys|Synthesis — RLM (Recursive Language Models): Task-Agnostic Inference for Near-Infinite Contexts via REPL + Recursion (MIT OASYS, Dec 2025)]]
+[[src-skillmd-claudemd-agentsmd-three-layer-context|Synthesis — SKILL.md vs CLAUDE.md vs AGENTS.md — Three-Layer Agent Context Architecture]]
 [[src-aidlc-cc-plugin-claude-code-port|Synthesis — ijin/aidlc-cc-plugin: Community Claude Code Port of AWS AI-DLC (Grain of Salt)]]
 [[three-permission-modes-think-edit-act|Three Permission Modes (Think / Edit / Act) — Operator-Selected AI Authority Tiers]]
 [[three-layer-agent-context-architecture|Three-Layer Agent Context Architecture]]

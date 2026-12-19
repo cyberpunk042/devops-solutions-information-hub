@@ -310,7 +310,7 @@ The operator's [Custom-Tailored Senior-Engineer-Tier Model Group Concept](custom
 [[Epic — Post-Anthropic 3-Layer Stack Assembly]]
 [[RLM-Qwen3.6-27B Fine-Tune Operations Plan]]
 [[Unsloth Synthesis]]
-[[Qwopus Synthesis]]
+[[src-qwopus-claude-opus-reasoning-distilled-qwen-27b|Qwopus Synthesis]]
 [[src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04|DFlash TPU Synthesis]]
 [[Quantization Synthesis]]
 [[src-claude-code-skill-chaining-fork-files-commands-85-percent-less-context|Claude Code Skill Chaining Synthesis]]

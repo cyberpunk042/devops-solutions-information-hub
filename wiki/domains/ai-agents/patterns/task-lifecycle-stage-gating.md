@@ -262,4 +262,5 @@ The SFIF (Scaffold → Foundation → Infrastructure → Features) pattern from 
 [[methodology-framework|Methodology Framework]]
 [[per-role-command-architecture|Per-Role Command Architecture]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
+[[src-openfleet-core-project-docs|Synthesis — OpenFleet Core Project Docs: README, AGENTS.md, and docs/architecture.md — Vibe Managing Paradigm, Gateway-First Design, and Fleet Evolution]]
 [[task-type-artifact-matrix|Task Type Artifact Matrix]]

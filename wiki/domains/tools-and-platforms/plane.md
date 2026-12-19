@@ -119,3 +119,4 @@ Cross-referencing `OpenFleet` and the DSPD fleet integration documented in this 
 [[openclaw|OpenClaw]]
 [[devops-control-plane|devops-control-plane]]
 [[claude-code-scheduling|Claude Code Scheduling]]
+[[src-stepankropachevobsidian-pm|Synthesis — StepanKropachev/obsidian-pm: Full-Featured Project Management Natively in an Obsidian Vault (Table · Gantt · Kanban over plain Markdown + YAML)]]

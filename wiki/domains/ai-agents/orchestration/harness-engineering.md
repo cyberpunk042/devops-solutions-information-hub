@@ -251,3 +251,4 @@ The cost asymmetry is why autonomous systems need proactive enforcement. In an i
 [[src-harness-engineering|Synthesis — Claude Code Harness Engineering]]
 [[src-playwright-mcp-visual-testing|Synthesis — Playwright MCP for Visual Development Testing]]
 [[src-superpowers-end-of-vibe-coding|Synthesis — Superpowers Plugin — End of Vibe Coding (Full Tutorial)]]
+[[src-vercel-labsopensrc|Synthesis — vercel-labs/opensrc: Give Coding Agents Access to Any Package's Source Code (npm · PyPI · crates.io · GitHub)]]

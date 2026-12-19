@@ -143,3 +143,4 @@ Avoid or over-engineering Deterministic Shell, LLM Core when:
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
 [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]
+[[src-openfleet-core-project-docs|Synthesis — OpenFleet Core Project Docs: README, AGENTS.md, and docs/architecture.md — Vibe Managing Paradigm, Gateway-First Design, and Fleet Evolution]]

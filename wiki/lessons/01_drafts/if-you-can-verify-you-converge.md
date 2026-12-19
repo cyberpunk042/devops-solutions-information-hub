@@ -168,7 +168,7 @@ The lesson applies wherever the rightmost column is Yes. For AICP's routing arch
 
 ## Backlinks
 
-[[Synthesis — AutoBE: Compiler-Verified Backend Generation]]
+[[src-autobe-compiler-verified-backend-generation|Synthesis — AutoBE: Compiler-Verified Backend Generation]]
 [[Synthesis — HRM and TRM: Tiny Recursive Models Beat LLMs on ARC-AGI]]
 [[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]
 [[model-local-ai|Model — Local AI ($0 Target)]]

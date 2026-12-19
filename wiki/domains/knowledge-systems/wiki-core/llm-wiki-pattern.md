@@ -234,6 +234,7 @@ A practical advantage is radical simplicity. No databases, no embedding models, 
 [[src-notebooklm-claude-code-workflow|Synthesis — NotebookLM + Claude Code Workflow via notebooklm-py]]
 [[src-obsidian-claude-code-second-brain|Synthesis — Obsidian + Claude Code Second Brain Setup]]
 [[src-kepano-obsidian-skills|Synthesis — kepano-obsidian-skills]]
+[[src-remarkjs-remark|Synthesis — remarkjs/remark: Markdown-as-Structured-Data and the unified Plugin Ecosystem]]
 [[wiki-maintenance-problem-solved-by-llm-automation|The Wiki Maintenance Problem Is Solved by LLM Automation]]
 [[wiki-backlog-pattern|Wiki Backlog Pattern]]
 [[zettelkasten-methodology|Zettelkasten Methodology]]

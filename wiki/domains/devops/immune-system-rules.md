@@ -160,6 +160,7 @@ This is a model for how operational knowledge should flow in any multi-project e
 [[identity-profile|OpenFleet — Identity Profile]]
 [[shallow-ingestion-is-systemic-not-isolated|Shallow Ingestion Is Systemic, Not Isolated]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
+[[src-devops-control-plane-architecture|Synthesis — devops-control-plane docs/ARCHITECTURE.md: Layer Model, Three-Layer Touch Rule, Receipt Adapters, and Invariant Infrastructure]]
 [[task-lifecycle-stage-gating|Task Lifecycle Stage-Gating]]
 [[task-type-artifact-matrix|Task Type Artifact Matrix]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]

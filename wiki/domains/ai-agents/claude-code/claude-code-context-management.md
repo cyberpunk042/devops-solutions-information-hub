@@ -202,3 +202,4 @@ The compaction lifecycle reveals something non-obvious: **context management is 
 [[src-context-mode|Synthesis — Context Mode — MCP Sandbox for Context Saving]]
 [[src-playwright-cli-vs-mcp|Synthesis — Playwright CLI vs MCP — Automate QA with Less Tokens]]
 [[src-playwright-mcp-visual-testing|Synthesis — Playwright MCP for Visual Development Testing]]
+[[src-vercel-labsopensrc|Synthesis — vercel-labs/opensrc: Give Coding Agents Access to Any Package's Source Code (npm · PyPI · crates.io · GitHub)]]

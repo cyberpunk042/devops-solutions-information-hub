@@ -380,7 +380,7 @@ The author's prediction: "RLMs trained explicitly to recursively reason are like
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]
 [[right-process-for-right-context-the-goldilocks-imperative|Principle 3 — Goldilocks]]
 [[Synthesis — Anthropic Effective Harnesses for Long-Running Agents]]
-[[Synthesis — HRM and TRM]]
+[[src-hrm-trm-tiny-recursion-models|Synthesis — HRM and TRM]]
 [[Synthesis — Claude Agent SDK and Managed Agents]]
 [[2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]

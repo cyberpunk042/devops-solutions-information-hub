@@ -127,5 +127,7 @@ Cross-referencing `Four-Project Ecosystem` and `Immune System Rules`: the `Four-
 [[immune-system-rules|Immune System Rules]]
 [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
 [[openarms|OpenArms]]
+[[src-devops-control-plane-readme|Synthesis — devops-control-plane README: Solution Control Plane — Three Interfaces, One Platform]]
+[[src-devops-control-plane-architecture|Synthesis — devops-control-plane docs/ARCHITECTURE.md: Layer Model, Three-Layer Touch Rule, Receipt Adapters, and Invariant Infrastructure]]
 [[wsl2-development-patterns|WSL2 Development Patterns]]
 [[identity-profile|devops-control-plane — Identity Profile]]

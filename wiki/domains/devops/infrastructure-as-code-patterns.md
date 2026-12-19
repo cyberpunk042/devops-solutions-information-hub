@@ -170,6 +170,7 @@ The same two-tier pattern appears in devops-control-plane: stacks/*.yml (always 
 [[model-wiki-design|Model — Wiki Design]]
 [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
 [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]
+[[src-openfleet-core-project-docs|Synthesis — OpenFleet Core Project Docs: README, AGENTS.md, and docs/architecture.md — Vibe Managing Paradigm, Gateway-First Design, and Fleet Evolution]]
 [[src-awesome-design-md|Synthesis — awesome-design-md — 58 Design Systems for AI Agents]]
 [[concept-vfio-gpu-isolation-amd-iommu|VFIO GPU Isolation with AMD IOMMU]]
 [[wsl2-development-patterns|WSL2 Development Patterns]]

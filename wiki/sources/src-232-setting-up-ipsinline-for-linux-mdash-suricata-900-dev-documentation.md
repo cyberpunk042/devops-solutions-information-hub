@@ -216,3 +216,4 @@ Same cautions as AF_PACKET IPS apply: NIC offloads producing oversized datagrams
 
 [[Suricata Configuration]]
 [[src-3-installation-mdash-suricata-900-dev-documentation|Suricata Installation]]
+[[src-polarproxy-tls-proxy|Synthesis — PolarProxy: Netresec's Transparent TLS Inspection Proxy (Nine Modes of Operation, PCAP-Output Design, and the TLS-Firewall Rule Engine)]]

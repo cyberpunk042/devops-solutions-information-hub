@@ -173,5 +173,6 @@ The three can stack: deploy a Q4-quantized target with fp8 KV cache and a block-
 [[SAIN-01 Sovereign Node Spec]]
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[local-llm-quantization|Local LLM Quantization]]
-[[HRM/TRM Tiny Recursion Models]]
+[[src-hrm-trm-tiny-recursion-models|HRM/TRM Tiny Recursion Models]]
 [[concept-srp-trinity-pulse-weaver-auditor|SRP Trinity — Pulse, Weaver, Auditor]]
+[[src-hrm-trm-tiny-recursion-models|Synthesis — HRM/TRM: Tiny Recursive Models (27M/7M parameters) Beat Frontier LLMs on ARC-AGI — Latent-Space Recursion, Two-Timescale Networks, and the Anti-Scaling Data Point (transcript-derived)]]

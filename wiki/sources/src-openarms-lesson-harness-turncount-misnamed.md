@@ -71,3 +71,4 @@ The OpenArms agent-run harness (`src/commands/agent-run-harness.ts`) tracks a `t
 ## Backlinks
 
 [[Right-size the Methodology Model]]
+[[src-openarms-lesson-multi-task-cost-growth|Synthesis — OpenArms Lesson — Per-Task Cost Grows Monotonically in Multi-Task Runs (Context Accumulation)]]

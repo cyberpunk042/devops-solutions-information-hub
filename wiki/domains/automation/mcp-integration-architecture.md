@@ -198,5 +198,6 @@ Tools:
 [[plan-execute-review-cycle|Plan Execute Review Cycle]]
 [[skills-architecture-is-dominant-extension-pattern|Skills Architecture Is the Dominant LLM Extension Pattern]]
 [[src-context-mode|Synthesis — Context Mode — MCP Sandbox for Context Saving]]
+[[src-openfleet-core-project-docs|Synthesis — OpenFleet Core Project Docs: README, AGENTS.md, and docs/architecture.md — Vibe Managing Paradigm, Gateway-First Design, and Fleet Evolution]]
 [[src-playwright-mcp-visual-testing|Synthesis — Playwright MCP for Visual Development Testing]]
 [[wsl2-development-patterns|WSL2 Development Patterns]]

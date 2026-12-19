@@ -155,3 +155,4 @@ This is the namespace rule custom and built-in rule authors must respect — the
 [[src-2-quickstart-guide-mdash-suricata-900-dev-documentation|Quickstart Guide to Suricata IDS/IPS]]
 [[Suricata Configuration]]
 [[Setting Up IPS/Inline for Linux]]
+[[src-polarproxy-tls-proxy|Synthesis — PolarProxy: Netresec's Transparent TLS Inspection Proxy (Nine Modes of Operation, PCAP-Output Design, and the TLS-Firewall Rule Engine)]]
