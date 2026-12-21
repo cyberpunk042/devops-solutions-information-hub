@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21T20:35:36.165117+00:00",
+  "generated": "2026-12-21T21:21:12.404667+00:00",
   "stats": {
-    "pages": 1272,
+    "pages": 1273,
     "domains": 26,
-    "sources": 311,
+    "sources": 312,
     "comparisons": 14,
     "relationships": 4664,
-    "tags_unique": 4535,
+    "tags_unique": 4536,
     "layers": {
       "3": 8,
       "5": 40,
@@ -18,7 +18,7 @@
       "spine": 84
     },
     "maturity": {
-      "seed": 431,
+      "seed": 432,
       "growing": 348,
       "mature": 23
     }
@@ -42317,8 +42317,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T15:25:46-0500",
-      "updated": "2026-12-21T15:25:46-0500",
+      "created": "2026-12-21T16:10:46-0500",
+      "updated": "2026-12-21T16:10:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43892,8 +43892,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T15:25:46-0500",
-      "updated": "2026-12-21T15:25:46-0500",
+      "created": "2026-12-21T16:10:46-0500",
+      "updated": "2026-12-21T16:10:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -55735,6 +55735,49 @@
       "maturity": "seed",
       "derived_from": [],
       "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer.md",
+      "slug": "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
+      "title": "Synthesis \u2014 Custom-Tailored Model Group (MoE + Intelligence Layer): Operator Directive 2026-05-04 and the root-ghostproxy Triggering Pain Point",
+      "type": "source-synthesis",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "model-customization",
+        "moe",
+        "intelligence-layer",
+        "preference-fine-tuning",
+        "behavioral-alignment",
+        "root-ghostproxy",
+        "anti-vendor-lock-in",
+        "spec-driven-development",
+        "markdown-as-iac"
+      ],
+      "sources": [
+        {
+          "id": "custom-tailored-model-group-directive-2026-05-04",
+          "type": "note",
+          "file": "raw/notes/2026-05-04-custom-tailored-model-group-moe-intelligence-layer-and-root-ghostproxy-pain-point.md",
+          "title": "2026-05-04 \u2014 Custom-Tailored Model Group (MoE + Intelligence Layer) + root-ghostproxy Triggering Pain Point (verbatim operator directive log)",
+          "ingested": "2026-05-04",
+          "description": "Verbatim operator directive log (159 lines) from a 2026-05-04 post-compaction session. The operator articulates the need to find and customize his own model group \u2014 MoE models of various sizes plus an intelligence layer \u2014 because frontier models 'lack a core' and try to serve both novice and senior-engineer tiers, achieving 'both mediocre.' Triggered by a painful fresh-host bootstrap: setting up root-ghostproxy (a new IaC/IPS-flavored AI-safety project) on a non-GUI Debian 13 machine, where even full layered config made AI alignment slow, hard, and repetitive. The note includes concept-decomposition tables (operator words \u2192 technical surface), pain-point decomposition, the root-ghostproxy project framing, composition with existing mission layers (Trust / Orchestrator / Harness / Provider), grounding sources, research directions, and registered operator framings."
+        }
+      ],
+      "layer": "",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Custom-Tailored Model Group Directive",
+        "MoE Intelligence Layer Directive",
+        "root-ghostproxy Pain Point"
+      ],
       "relationships": []
     },
     {
@@ -81020,7 +81063,7 @@
       "relationship_count": 541
     },
     "ai-models": {
-      "page_count": 43,
+      "page_count": 44,
       "relationship_count": 146
     },
     "devops": {
@@ -81653,6 +81696,7 @@
       "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni",
       "domains/ai-models/local-llm-quantization",
       "log/2026-05-04/system/2026-05-04-custom-tailored-model-group-and-root-ghostproxy-pain-point",
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/src-aicp-postmortem-2026-04-24-k26-local-wrong-path",
@@ -83172,6 +83216,7 @@
       "domains/cross-domain/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis",
       "log/2026-05-04/system/2026-05-04-custom-tailored-model-group-and-root-ghostproxy-pain-point",
       "log/2026-05-04-session-log-custom-tailored-model-mission-and-root-ghostproxy-pain-point",
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
       "spine/learning-paths/custom-tailored-senior-engineer-tier-model-group-2026-05-04"
     ],
@@ -83179,6 +83224,7 @@
       "backlog/epics/pre-milestone/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-2026-05",
       "domains/cross-domain/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis",
       "log/2026-05-04-session-log-custom-tailored-model-mission-and-root-ghostproxy-pain-point",
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "spine/learning-paths/custom-tailored-senior-engineer-tier-model-group-2026-05-04"
     ],
     "preference-data": [
@@ -83220,6 +83266,7 @@
       "domains/cross-domain/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis",
       "domains/cross-domain/secure-tamper-proof-model-on-shared-gpu-research-synthesis",
       "lessons/03_validated/methodology-process/self-reference-drift-wiki-must-practice-its-own-teachings",
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher"
     ],
     "trust-layer-composition": [
@@ -83245,6 +83292,7 @@
       "log/2026-04-27-session-end-handoff-13-artifacts-rlm-thread-saturation",
       "log/2026-04-27-session-handoff-rlm-thread-complete-evidence-chain-t-0-mission",
       "log/2026-04-30-session-log-trust-layer-arc-tamper-proof-inference-cypher-decypher-compression",
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-4-do-not-conflate-corrupt-redefine-profile",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
@@ -83423,6 +83471,7 @@
       "log/2026-05-04-new-machine-context-load-and-adaptation-findings",
       "log/2026-05-04-session-log-custom-tailored-model-mission-and-root-ghostproxy-pain-point",
       "log/2026-05-08-sister-project-investigation-kickoff-spec-root-ghostproxy-foundational-triplet-adaptation",
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
       "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline",
@@ -86046,6 +86095,7 @@
       "log/2026-05-04/system/2026-05-04-custom-tailored-model-group-and-root-ghostproxy-pain-point",
       "log/2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
       "log/2026-05-05-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipl",
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
@@ -87174,6 +87224,7 @@
     "spec-driven-development": [
       "domains/ai-agents/patterns/spec-driven-development",
       "lessons/01_drafts/specs-as-code-source-inverts-hierarchy",
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "sources/claude-code/src-superpowers-end-of-vibe-coding",
       "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
       "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
@@ -91562,7 +91613,8 @@
       "log/2026-04-30-session-log-trust-layer-arc-tamper-proof-inference-cypher-decypher-compression"
     ],
     "model-customization": [
-      "log/2026-05-04/system/2026-05-04-custom-tailored-model-group-and-root-ghostproxy-pain-point"
+      "log/2026-05-04/system/2026-05-04-custom-tailored-model-group-and-root-ghostproxy-pain-point",
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer"
     ],
     "pain-point-analysis": [
       "log/2026-05-04/system/2026-05-04-custom-tailored-model-group-and-root-ghostproxy-pain-point"
@@ -95991,6 +96043,9 @@
     ],
     "operator-surface": [
       "sources/ai-infrastructure/src-devops-expert-local-ai-readme"
+    ],
+    "preference-fine-tuning": [
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer"
     ],
     "1.58-bit": [
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim"
