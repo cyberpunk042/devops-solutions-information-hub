@@ -59,10 +59,14 @@ models are qwen flash next, qwen4, and bonsai 2.5.**
 | Verdict | Models |
 |---------|--------|
 | **BAD** | gpt-oss-120b (currently serving as oracle :8083), Nemotron-3-Nano-Omni-30B (currently serving as logic :8082) |
-| **GOOD** | **Qwen Flash-Next** (`Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S`, oracle candidate), **Qwen4** (`Qwen4-35B-A3B` NVFP4/GGUF, active candidate profile), **Bonsai 2.5** (operator's name; repo/vault hold the Ternary-Bonsai-27B-dspark
-family — F16/Q2_0/Q4_1 GGUFs + `bonsai-27b-test` experimental profile; no
-artifact literally named "2.5" found in the repo as of 2026-12-21, so the
-operator's naming is carried verbatim pending reconciliation) |
+| **GOOD** | **Qwen Flash-Next** (`Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S`, oracle candidate), **Qwen4** (`Qwen4-35B-A3B` NVFP4/GGUF, active candidate profile), **Bonsai 2.5** — verified online 2026-12-21: `prism-ml/Ternary-Bonsai-2.5-27B-GGUF`
+(released 2026-11-24, Apache 2.0; base Qwen3.8-27B hybrid-attention; ternary g128,
+1.76 bpw / 5.93 GB PTQ1_0; 262K context; agentic + tool-calling focus — averages
+77.2 across τ²/τ³-Bench, BFCL v3/v4, AppWorld ≈ FP16's 77.7; SWE-bench Verified
+75.6; MTP draft head for 1.5–1.8× decode; Q2_0 runs on stock llama.cpp).
+The local vault still holds only the older Ternary-Bonsai-27B-dspark family;
+Bonsai 2.5 is a NEWER release not yet pulled locally. Source: HF model card
++fetched 2026-12-21) |
 
 **Standing rule: "what is serving" ≠ "what is good."** The tiers currently
 serving on the box carry models the operator has judged bad; the good models
