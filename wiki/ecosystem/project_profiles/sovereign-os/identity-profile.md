@@ -83,6 +83,11 @@ Three-GPU layout (SDD-993 supersession of the original dual-GPU plan):
   Qwen Flash-Next (readiness: ready), Qwen4 (candidate), Bonsai (experimental).
   See [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
   models & active profile (2026-12)]].
+- **Bonsai 2.5 provisioning (2026-12-21):** operator authorized replacing the old
+  Bonsai line ("you can replace the old bonsai, cleanup and all"). Catalog entry
+  `Ternary-Bonsai-2.5-27B` added (verified-real); old 27B/-dspark/-vision entries
+  removed; `bonsai-27b-test` profile repointed to Bonsai 2.5 Q2_0; vault download
+  via allowlisted `models download` job.
 
 ## What sovereign-os contributes to the ecosystem
 

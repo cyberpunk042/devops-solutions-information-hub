@@ -131,7 +131,19 @@ models:
     base_model: "prism-ml/Ternary-Bonsai-8B-unpacked"
     confidence: medium
     status: aspirational
-    notes: "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit) — but the LARGEST is 8B, not 70B. The 70B size is aspirational; base_model points at the real 8B."
+    notes: "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit). UPDATE 2026-12-21: the line grew a real 27B (Bonsai 2, 2026-09) and the AGENTIC Bonsai 2.5 27B (2026-11-24, see prism-ml-ternary-bonsai-2.5-27b below — operator-verified GOOD). The 70B size remains aspirational; base_model points at the real 8B."
+  - id: prism-ml-ternary-bonsai-2.5-27b
+    name: "Prism-ML-Ternary-Bonsai-2.5-27B"
+    family: qwen
+    params: "27B"
+    quantization: ternary
+    roles: [general, coding, agents]
+    tiers: [rtx-4090, rtx-pro, cpu]
+    source: "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    base_model: "Qwen/Qwen3.8-27B"
+    confidence: high
+    status: real
+    notes: "HF-verified 2026-12-21 via web search (operator: bonsai 2.5 is GOOD, alongside qwen flash next + qwen4). Released 2026-11-24, Apache 2.0. The AGENTIC release of the Ternary Bonsai 27B line: Qwen3.8-27B hybrid-attention base, ternary g128 1.76 bpw (5.93 GB PTQ1_0), 262K context. Tool-calling 77.2 avg across tau2/tau3-Bench + BFCL v3/v4 + AppWorld vs 77.7 FP16; SWE-bench Verified 75.6; MTP draft head 1.5-1.8x decode; Q2_0 runs on stock llama.cpp. Sovereign-os catalog id Ternary-Bonsai-2.5-27B (verified-real, revision 28a7093c); REPLACES the old Ternary-Bonsai-27B line per operator directive 2026-12-21 ('you can replace the old bonsai, cleanup and all')."
   - id: deepseek-v3-ternary
     name: "Deepseek-V3-Ternary (PT²-LLM)"
     family: deepseek

@@ -64,9 +64,14 @@ models are qwen flash next, qwen4, and bonsai 2.5.**
 1.76 bpw / 5.93 GB PTQ1_0; 262K context; agentic + tool-calling focus — averages
 77.2 across τ²/τ³-Bench, BFCL v3/v4, AppWorld ≈ FP16's 77.7; SWE-bench Verified
 75.6; MTP draft head for 1.5–1.8× decode; Q2_0 runs on stock llama.cpp).
-The local vault still holds only the older Ternary-Bonsai-27B-dspark family;
-Bonsai 2.5 is a NEWER release not yet pulled locally. Source: HF model card
-+fetched 2026-12-21) |
+**Provisioning 2026-12-21:** sovereign-os catalog entry `Ternary-Bonsai-2.5-27B`
+(verified-real, revision 28a7093c) added; the OLD Ternary-Bonsai-27B / -dspark /
+-vision catalog entries REMOVED per operator "you can replace the old bonsai,
+cleanup and all"; `bonsai-27b-test` orchestration profile repointed to Bonsai
+2.5 Q2_0 on the 5090 logic tier; vault download via the allowlisted
+`sovereign-osctl models download` job in progress; old 59 GB
+Ternary-Bonsai-27B-dspark vault directory queued for retirement. Source: HF
+model card (fetched 2026-12-21) |
 
 **Standing rule: "what is serving" ≠ "what is good."** The tiers currently
 serving on the box carry models the operator has judged bad; the good models
