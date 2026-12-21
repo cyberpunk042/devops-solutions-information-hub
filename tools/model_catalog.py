@@ -36,7 +36,9 @@ CATALOG_DIR = Path(__file__).resolve().parent.parent / "wiki" / "config" / "mode
 DEFAULT_EXPORT = CATALOG_DIR / "model-catalog.generated.json"
 
 # Advisory enums — unknown values warn but do not fail (the catalog is extensible).
-KNOWN_QUANT = {"ternary", "bitnet-1.58", "fp16", "int8", "native", "unknown"}
+# 2026-12-21: added int4 + nvfp4 for the Qwen4 / Qwen3.8-Flash-Next frontier
+# entries (sovereign-os catalog maps them to int4/NVFP4; the old enum warned).
+KNOWN_QUANT = {"ternary", "bitnet-1.58", "fp16", "int8", "int4", "nvfp4", "native", "unknown"}
 KNOWN_TIERS = {"cpu", "rtx-4090", "rtx-pro"}
 KNOWN_KINDS = {"moe", "merged", "ensemble", "replicated"}
 KNOWN_TASKS = {

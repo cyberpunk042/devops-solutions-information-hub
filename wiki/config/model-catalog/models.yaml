@@ -64,7 +64,7 @@ models:
     source: "BAAI/bge-m3"
     confidence: high
     context_window: 8192
-    notes: "embedding model (8192 ctx, published)"
+    notes: "embedding model (8192 ctx, published) [live check 2026-12-21] BAAI/bge-m3 re-confirmed live on HF; serving note: on sovereign-os it embeds on the 4090 eGPU tier (vLLM pooling, gpu-embed :8084) alongside bge-reranker-v2-m3 (gpu-rerank :8085) — the cpu tier here predates that layout"
   - id: phi-3-mini-ternary
     name: "Phi-3-Mini-Ternary"
     family: phi
@@ -661,3 +661,44 @@ models:
     base_model: "mistralai/Mistral-Large-Instruct-2411"
     confidence: low
     notes: "base verified real on HF 2026-07-02 but is 123B (122610M), not 80B — the '80B' is a misremembered size; ternary quant is a target [live check 2026-12-21] base mistralai/Mistral-Large-Instruct-2411 re-confirmed live on HF 2026-12-21 but is 123B (not 80B); ternary variant itself unconfirmed"
+
+  # ---- frontier tier (2026-12-21 refresh — operator: "its the qwen flash next and qwen4 and bonsai 2.5 that are good") ----
+  - id: qwen4-35b-a3b-nvfp4
+    name: "Qwen4-35B-A3B-NVFP4"
+    family: qwen
+    params: "35B-A3B"
+    quantization: nvfp4
+    roles: [chat, coding, agent, reasoning, vision]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4"
+    base_model: "Qwen/Qwen4-35B-A3B"
+    status: real
+    confidence: high
+    context_window: 1048576
+    notes: "HF-API verified 2026-12-21 (repo nvidia/Qwen4-35B-A3B-NVFP4, sha 00b1f612, apache-2.0, Qwen4MoeForConditionalGeneration; base Qwen/Qwen4-35B-A3B also live). NVIDIA ModelOpt mixed precision (NVFP4 experts / FP8 Engram / BF16 rest; 46.88 GB checkpoint). Sovereign-os catalog: verified-real, ACTIVE oracle candidate on the qwen4-nvfp4-dual-candidate profile (512K on RTX PRO 6000 via isolated vLLM nightly); OpenClaw tool + 120K retrieval checks passed 2026-12-18, broader coding/vision qualification pending. Operator verdict 2026-12-21: qwen4 is GOOD."
+  - id: qwen4-35b-a3b-gguf
+    name: "Qwen4-35B-A3B GGUF (Q8_0 / UD-Q4_K_XL)"
+    family: qwen
+    params: "35B-A3B"
+    quantization: int8
+    roles: [chat, coding, agent, reasoning]
+    tiers: [rtx-pro, rtx-4090]
+    source: "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    base_model: "Qwen/Qwen4-35B-A3B"
+    status: real
+    confidence: high
+    context_window: 1048576
+    notes: "HF-API verified 2026-12-21 (repo unsloth/Qwen4-35B-A3B-GGUF, apache-2.0, image-text-to-text; base Qwen/Qwen4-35B-A3B also live). Sovereign-os catalog ships Q8_0 (oracle tier) + UD-Q4_K_XL (logic tier — the active qwen4-nvfp4-dual-candidate Logic allocation at 128K on llama.cpp). Both shards include required Engram; CPU offload with mmap/lazy loading; 1M is native capacity, not a hardware guarantee."
+  - id: qwen38-flash-next-gsq-rco-iq3-s
+    name: "Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S"
+    family: qwen
+    params: "177B-MoE"
+    quantization: int4
+    roles: [chat, coding, agent, reasoning]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF"
+    base_model: "Qwen/Qwen3.8-Flash-Next"
+    status: real
+    confidence: high
+    context_window: 262144
+    notes: "HF-API verified 2026-12-21 (repo ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF, sha ed59f920, apache-2.0 tag; multimodal/image-text-to-text, base Qwen/Qwen3.8-Flash-Next). Mixed IQ3_S GSQ-RCO (~3.5 bpw) — int4 is the registry's coarse precision category. Both shards required (~54.8GB transformer + ~28.8GB n-gram lookup). Sovereign-os catalog: operator-must-confirm; qwen38-flash-next-256k profile carries readiness: ready (128K/230K retrieval + OpenClaw tool checks passed 2026-10-06, documented limits). Operator verdict 2026-12-21: qwen flash next is GOOD (oracle candidate). Text-only qualification; no vision projector selected."

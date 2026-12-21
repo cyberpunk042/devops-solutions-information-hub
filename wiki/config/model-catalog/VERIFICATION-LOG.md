@@ -175,3 +175,32 @@ The 16 `unverified` are NOT "unchecked" — they are:
 
 Every `real` / `aspirational` / `base_model` value traces to a dated 2026-07-02
 HF check recorded in this log. P4 satisfied: nothing asserted, everything gated.
+
+## 2026-12-21 — seventh pass (frontier tier: qwen4 + qwen flash next)
+
+Registry refresh against the operator's quality verdict of 2026-12-21
+(verbatim: "its the qwen flash next and qwen4 and bonsai 2.5 that are good").
+Bonsai 2.5 was added the same day (`prism-ml-ternary-bonsai-2.5-27b`); this
+pass adds the other two GOOD models, each verified live via the HF API
+(`https://huggingface.co/api/models/<repo>`, fetched 2026-12-21) and
+cross-checked against the live sovereign-os `models/catalog.yaml`:
+
+| catalog id | HF repo (live-verified) | sha / notes |
+|---|---|---|
+| `qwen4-35b-a3b-nvfp4` | `nvidia/Qwen4-35B-A3B-NVFP4` | sha 00b1f612, apache-2.0, Qwen4MoeForConditionalGeneration; base `Qwen/Qwen4-35B-A3B` live. Sovereign-os: verified-real, ACTIVE oracle candidate (qwen4-nvfp4-dual-candidate, 512K on RTX PRO 6000, isolated vLLM nightly; tool + 120K retrieval checks passed 2026-12-18) |
+| `qwen4-35b-a3b-gguf` | `unsloth/Qwen4-35B-A3B-GGUF` | apache-2.0; sovereign-os ships Q8_0 (oracle) + UD-Q4_K_XL (logic, 128K llama.cpp). Engram shards required; 1M context = native capacity |
+| `qwen38-flash-next-gsq-rco-iq3-s` | `ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF` | sha ed59f920, apache-2.0 tag, multimodal; mixed IQ3_S GSQ-RCO (~3.5 bpw, int4 coarse category). Sovereign-os: operator-must-confirm; qwen38-flash-next-256k profile readiness: ready (2026-10-06 qualification, documented limits) |
+
+Also this pass:
+- `KNOWN_QUANT` in `tools/model_catalog.py` extended with `int4` + `nvfp4`
+  (advisory enum) so these frontier quants do not warn — the catalog schema
+  itself says "the catalog is extensible".
+- `bge-m3` notes annotated with the 2026-12-21 serving reality (4090 eGPU
+  gpu-embed :8084, paired with bge-reranker-v2-m3 on gpu-rerank :8085); the
+  entry's `tiers: [cpu]` is kept — tier edits are routing decisions, not
+  facts to assert here.
+
+Serving-tier models the operator judged BAD (gpt-oss-120b,
+Nemotron-3-Nano-Omni-30B) were deliberately NOT added as recommendations;
+they are recorded on
+`wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md`.
