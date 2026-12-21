@@ -9,8 +9,13 @@ domain: ai-models
 status: synthesized
 confidence: medium
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-21
 sources:
+  - id: src-model-catalog-registry-2026-12
+    type: config
+    file: wiki/config/model-catalog/models.yaml
+    title: Model catalog registry — verified quantization reality (2026-12-21)
+    ingested: 2026-12-21
   - id: src-turboquant-122b-macbook
     type: article
     url: https://medium.com/data-science-collective/how-i-run-122b-parameter-llms-on-a-macbook-outperforming-mxfp4-and-standard-quantization-on-apple-0552ee3da1f7
@@ -27,6 +32,14 @@ tags: [quantization, local-llm, mlx, ollama, apple-silicon, moe, turboquant, gem
 ---
 
 # Local LLM Quantization
+
+> [!warning] Live-reality update — 2026-12-21 (stale-knowledge refresh)
+> The foundational analysis below stands (TurboQuant-MLX, Ollama distribution, small-model tool-calling), but the **quantization frontier has moved** since April. Ground truth from the sovereign-os model catalog (`wiki/config/model-catalog/models.yaml`, 59 entries, validated 2026-12-21):
+> - **Ternary / BitNet-1.58-bit is now the production default** for large local models: 39 of 59 catalog entries (30 ternary + 9 BitNet-1.58).
+> - **NVFP4 emerging** on Blackwell-generation GPUs; **int4/int8/native** round out the distribution (11 native, 1 int4, 1 int8, 1 nvfp4, 6 unknown).
+> - Hardware tiers anchoring the fleet: **RTX 4090 (28 entries), RTX Pro (22), CPU (15)**.
+> - **18 models are base-backed**: real upstream confirmed, ternary quant is the only open step. Verified real finds include `prism-ml/Ternary-Bonsai` (1.7B/4B/8B), Microsoft BitNet 2B, Spectra TriLM.
+> See [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]] and [[reference-local-model-routing-catalog|Local Model Routing Catalog]] for live routing reality. The Apple-Silicon/MacBook examples in this page remain valid for Apple hardware.
 
 ## Summary
 
@@ -93,6 +106,8 @@ Cross-referencing `AICP` and `OpenFleet`: the AICP page documents that 9 models 
 - RELATES TO: [[openclaw|OpenClaw]]
 - ENABLES: [[lightrag|LightRAG]]
 - RELATES TO: [[claude-code|Claude Code]]
+- RELATES TO: [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
+- RELATES TO: [[reference-local-model-routing-catalog|Local Model Routing Catalog (task × hardware tier)]]
 
 ## Backlinks
 
@@ -101,6 +116,8 @@ Cross-referencing `AICP` and `OpenFleet`: the AICP page documents that 9 models 
 [[openclaw|OpenClaw]]
 [[lightrag|LightRAG]]
 [[claude-code|Claude Code]]
+[[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
+[[reference-local-model-routing-catalog|Local Model Routing Catalog (task × hardware tier)]]
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[cmp-bitnet-vs-fp16-execution-cost|BitNet b1.58 Ternary vs FP16 Baseline — Execution Cost Comparison]]
 [[local-model-vs-cloud-api-for-routine-operations|Decision — Local Model vs Cloud API for Routine Operations]]
