@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-21T21:21:12.404667+00:00",
+  "generated": "2026-12-21T22:04:12.918316+00:00",
   "stats": {
-    "pages": 1273,
+    "pages": 1274,
     "domains": 26,
-    "sources": 312,
+    "sources": 313,
     "comparisons": 14,
     "relationships": 4664,
-    "tags_unique": 4536,
+    "tags_unique": 4539,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 215,
+      "1": 216,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 432,
+      "seed": 433,
       "growing": 348,
       "mature": 23
     }
@@ -42317,8 +42317,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T16:10:46-0500",
-      "updated": "2026-12-21T16:10:46-0500",
+      "created": "2026-12-21T16:55:46-0500",
+      "updated": "2026-12-21T16:55:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43892,8 +43892,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T16:10:46-0500",
-      "updated": "2026-12-21T16:10:46-0500",
+      "created": "2026-12-21T16:55:46-0500",
+      "updated": "2026-12-21T16:55:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59447,6 +59447,49 @@
       "aliases": [
         "Synthesis \u2014 Operator Directives 2026-04-24 session verbatim",
         "Synthesis \u2014 2026-04-24 retroactive directive log"
+      ],
+      "relationships": []
+    },
+    {
+      "path": "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b.md",
+      "slug": "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
+      "title": "Synthesis \u2014 Operator Directive (2026-04-25): Continue the Derailed Ingestions + Add Qwen3.6-27B as the Tier-0 Candidate \u2014 the Additive Batch That Closed the 2026-04-24 Failure Loop",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "ingestion-batch",
+        "additive-not-destructive",
+        "qwen3-6-27b",
+        "tier-0",
+        "dense-beats-moe",
+        "mission-2026-04-27",
+        "post-anthropic-stack",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "operator-directive-continue-ingestions-2026-04-25",
+          "type": "directive",
+          "file": "raw/notes/2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b.md",
+          "title": "Operator directive \u2014 2026-04-25: continue ingestions + add Qwen3.6-27B sources (verbatim)",
+          "description": "68-line verbatim operator directive logged BEFORE acting per Hard Rule #3: 'lets continue where we left off' \u2014 resumes the 2026-04-24 batch whose 4 ingestions derailed in the brain-failure session, and adds 2 new sources (Unsloth Qwen3.6-27B-GGUF HF discussion #15; marktechpost 'dense 27B beats 397B MoE on agentic coding'). The operator frames Qwen3.6-27B as 'our best bet for this tier 0 machine / system', mission-anchored to the 2026-04-27 post-Anthropic self-autonomous stack deadline. The note records the additive-batch rule (Hard Rule 4a: the 2 new sources ADD to the 4 originals \u2014 6 source-syntheses total), an 8-step action plan, and the six-source table with domain targets.",
+          "ingested": "2026-04-25"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Continue-Ingestions Directive (2026-04-25)",
+        "Operator Directive 2026-04-25 \u2014 continue ingestions + Qwen3.6-27B"
       ],
       "relationships": []
     },
@@ -81055,7 +81098,7 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 388,
+      "page_count": 389,
       "relationship_count": 2060
     },
     "ai-agents": {
@@ -83407,6 +83450,7 @@
       "comparisons/rlm-qwen3-8b-vs-qwen3-6-27b-tier-0-long-context-candidate",
       "domains/cross-domain/rlm-qwen3-6-27b-fine-tune-operations-plan",
       "log/2026-04-25-session-handoff-qwen3-6-27b-ingestion-batch",
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/tools-integration/src-qwen3-6-27b-2-bit-26-tool-calls-unsloth-discussion",
       "sources/tools-integration/src-qwen3-6-27b-dense-beats-397b-moe-agentic-coding"
     ],
@@ -85847,6 +85891,7 @@
       "log/2026-04-27-post-final-handoff-bug-audit-arc-saturation-lesson-first-verification-cycle",
       "log/2026-04-27-session-end-handoff-13-artifacts-rlm-thread-saturation",
       "log/2026-04-27-session-handoff-rlm-thread-complete-evidence-chain-t-0-mission",
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/tools-integration/src-browsecomp-plus-and-longbench-v2-rlm-table-1-benchmarks",
       "sources/tools-integration/src-browsecomp-plus-paper-deep-dive-fixed-corpus-table-1-oracle-citation-quality",
       "sources/tools-integration/src-longbench-pro-paper-deep-dive-1500-samples-46-models-three-findings",
@@ -86125,6 +86170,7 @@
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
       "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
@@ -87384,6 +87430,7 @@
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
       "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
@@ -91413,6 +91460,7 @@
     ],
     "tier-0": [
       "log/2026-04-25-session-handoff-qwen3-6-27b-ingestion-batch",
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/tools-integration/src-omnivoice-tts-600-languages",
       "sources/tools-integration/src-qwen3-6-27b-2-bit-26-tool-calls-unsloth-discussion",
       "sources/tools-integration/src-qwen3-6-27b-dense-beats-397b-moe-agentic-coding"
@@ -91421,6 +91469,7 @@
       "log/2026-04-25-session-handoff-qwen3-6-27b-ingestion-batch",
       "log/2026-04-27-session-end-handoff-13-artifacts-rlm-thread-saturation",
       "log/2026-04-27-session-handoff-rlm-thread-complete-evidence-chain-t-0-mission",
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/tools-integration/src-multica-managed-agents-platform",
       "spine/learning-paths/rlm-thread-evidence-chain-2026-04-27"
     ],
@@ -91667,6 +91716,7 @@
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
       "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
@@ -91730,6 +91780,7 @@
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
       "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
@@ -97098,6 +97149,15 @@
     ],
     "skills-commands-hooks-doctrine": [
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim"
+    ],
+    "ingestion-batch": [
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b"
+    ],
+    "additive-not-destructive": [
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b"
+    ],
+    "dense-beats-moe": [
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b"
     ],
     "shared-gpu": [
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher"
