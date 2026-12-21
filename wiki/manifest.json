@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T22:50:15.913338+00:00",
+  "generated": "2026-12-21T23:35:19.990625+00:00",
   "stats": {
     "pages": 1275,
     "domains": 26,
     "sources": 313,
     "comparisons": 14,
-    "relationships": 4664,
+    "relationships": 4667,
     "tags_unique": 4539,
     "layers": {
       "3": 8,
@@ -13646,7 +13646,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "quantization",
@@ -13661,6 +13661,13 @@
         "local-first"
       ],
       "sources": [
+        {
+          "id": "src-model-catalog-registry-2026-12",
+          "type": "config",
+          "file": "wiki/config/model-catalog/models.yaml",
+          "title": "Model catalog registry \u2014 verified quantization reality (2026-12-21)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-turboquant-122b-macbook",
           "type": "article",
@@ -13704,6 +13711,18 @@
         {
           "verb": "RELATES TO",
           "target": "Claude Code"
+        },
+        {
+          "verb": "REFRESHED BY",
+          "target": "config:wiki/config/model-catalog/models.yaml (catalog registry ground truth, 2026-12-21)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Sovereign-OS current models & active profile (2026-12)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Local Model Routing Catalog (task \u00d7 hardware tier)"
         }
       ]
     },
@@ -42369,8 +42388,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T17:40:46-0500",
-      "updated": "2026-12-21T17:40:46-0500",
+      "created": "2026-12-21T18:25:46-0500",
+      "updated": "2026-12-21T18:25:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43944,8 +43963,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T17:40:46-0500",
-      "updated": "2026-12-21T17:40:46-0500",
+      "created": "2026-12-21T18:25:46-0500",
+      "updated": "2026-12-21T18:25:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -81159,7 +81178,7 @@
     },
     "ai-models": {
       "page_count": 44,
-      "relationship_count": 146
+      "relationship_count": 149
     },
     "devops": {
       "page_count": 24,
@@ -104877,6 +104896,12 @@
       ]
     },
     {
+      "target": "Sovereign-OS current models & active profile",
+      "referenced_by": [
+        "Local LLM Quantization"
+      ]
+    },
+    {
       "target": "Spec-Driven Agentic Build Convergence Lesson",
       "referenced_by": [
         "Methodology Adoption Guide"
@@ -106225,6 +106250,12 @@
       "target": "claude-os synthesis",
       "referenced_by": [
         "Synthesis \u2014 Nous Research Hermes Agent: The Self-Improving Open-Source Personal Agent (MIT, Learning Loop + Curator + Honcho, 17 Messaging Platforms, Seven Terminal Backends, OS-Level-Only Trust Boundary)"
+      ]
+    },
+    {
+      "target": "config:wiki/config/model-catalog/models.yaml",
+      "referenced_by": [
+        "Local LLM Quantization"
       ]
     },
     {
