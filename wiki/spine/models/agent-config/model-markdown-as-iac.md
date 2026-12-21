@@ -292,5 +292,6 @@ The Goldilocks identity profile is the most concrete instance of CLAUDE.md-as-Ia
 [[root-documentation-map|Root Documentation Map — Repository-Level Files]]
 [[specs-as-code-source-inverts-hierarchy|Specs-as-Code-Source Inverts the Traditional Hierarchy]]
 [[structured-context-is-proto-programming-for-ai-agents|Structured Context Is Proto-Programming for AI Agents]]
+[[src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher|Synthesis — Operator Directive (2026-04-30): Secure Tamper-Proof Model on Shared GPU — the Cypher + Decypher + Compression concept that commissioned the Trust-Layer epic (80–90% space saved on large context)]]
 [[src-skillmd-claudemd-agentsmd-three-layer-context|Synthesis — SKILL.md vs CLAUDE.md vs AGENTS.md — Three-Layer Agent Context Architecture]]
 [[three-layer-agent-context-architecture|Three-Layer Agent Context Architecture]]

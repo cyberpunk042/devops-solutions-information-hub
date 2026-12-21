@@ -263,6 +263,7 @@ The phase progression (POC → MVP → Staging → Production) also maps to SFIF
 [[model-ecosystem-vs-four-project-ecosystem|Model — Ecosystem Architecture vs Four-Project Ecosystem]]
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[src-aidlc-aws-driven-development-lifecycle|Synthesis — AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)]]
+[[src-2026-05-16-operator-directive-rgp-worker-quality-bar-sdd-tdd-sfif-augment-not-rewrite|Synthesis — Operator Directive (2026-05-16): RGP Worker Quality Bar — Respect the Second-Brain, SDD+TDD, SFIF, Augment-Not-Rewrite, Super-Strong Before Launch]]
 [[root-ghostproxy-m003-foundation-hardening|root-ghostproxy M003 — Foundation Hardening]]
 [[root-ghostproxy-m004-infrastructure-tooling|root-ghostproxy M004 — Infrastructure Tooling]]
 [[identity-profile|root-modules — Identity Profile]]

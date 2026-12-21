@@ -210,3 +210,4 @@ The corrective insight: **for any principle the wiki documents about AI agent co
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]
 [[structural-compliance-is-not-operational-compliance|Structural Compliance Is Not Operational Compliance]]
 [[mandatory-without-verification-is-not-enforced|Mandatory Without Verification Is Not Enforced]]
+[[src-2026-04-08-user-directive-mcp-cost-skills-design-md|Synthesis — Operator Directive (2026-04-08): MCP Cost Analysis (12x Costlier, Less Accurate Than Skills+CLI) + Design.md Exploration + Sub-Agent/Skill Operability]]

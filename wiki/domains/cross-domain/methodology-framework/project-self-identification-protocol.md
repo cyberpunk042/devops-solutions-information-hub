@@ -252,5 +252,6 @@ The Goldilocks Framework should adhere to recognized standards where applicable:
 [[right-process-for-right-context-the-goldilocks-imperative|Principle — Right Process for Right Context — The Goldilocks Imperative]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle — Structured Context Governs Agent Behavior More Than Content]]
 [[second-brain-integration-requirements|Second Brain Integration System — Full Chain Requirements]]
+[[src-2026-04-12-restart-full-chain-methodology-framework-directives|Synthesis — Operator Directive Cluster (2026-04-12): Restart From Scratch, Full Chain Proof, Readiness vs Progress, Three PM Levels, Goldilocks, Iterate-Everything, Dual Perspective, and Milestone Planning]]
 [[the-wiki-is-a-hub-not-a-silo|The Wiki Is a Hub, Not a Silo]]
 [[identity-profile|root-modules — Identity Profile]]

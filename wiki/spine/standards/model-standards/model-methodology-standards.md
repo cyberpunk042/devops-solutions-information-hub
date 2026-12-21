@@ -539,6 +539,7 @@ The per-type standards above cover wiki page types. But methodology execution pr
 [[reference-page-standards|Reference Page Standards]]
 [[source-synthesis-page-standards|Source-Synthesis Page Standards]]
 [[E006-standards-by-example|Standards-by-Example]]
+[[src-2026-05-16-operator-directive-rgp-worker-quality-bar-sdd-tdd-sfif-augment-not-rewrite|Synthesis — Operator Directive (2026-05-16): RGP Worker Quality Bar — Respect the Second-Brain, SDD+TDD, SFIF, Augment-Not-Rewrite, Super-Strong Before Launch]]
 [[task-page-standards|Task Page Standards]]
 [[three-classes-of-methodology-output|Three Classes of Methodology Output]]
 [[universal-stages-domain-specific-artifacts|Universal Stages, Domain-Specific Artifacts]]

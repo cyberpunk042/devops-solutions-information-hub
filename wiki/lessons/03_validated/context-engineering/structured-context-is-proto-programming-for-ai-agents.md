@@ -197,5 +197,7 @@ This is why OpenArms's 8 CLAUDE.md structural patterns improved compliance from 
 [[structured-context-governs-agent-behavior-more-than-content|Principle — Structured Context Governs Agent Behavior More Than Content]]
 [[project-self-identification-protocol|Project Self-Identification Protocol — The Goldilocks Framework]]
 [[src-openfleet-fleet-architecture|Synthesis — OpenFleet Fleet Architecture — Immune System, Dispatch, and Tiers]]
+[[src-2026-04-12-mega-vision-directive|Synthesis — Operator Directive (2026-04-12): Mega Vision — Wiki LLM Gateway, Scale-Aware SDLC Chains, and Structured Context as Proto-Programming]]
+[[src-2026-04-12-restart-full-chain-methodology-framework-directives|Synthesis — Operator Directive Cluster (2026-04-12): Restart From Scratch, Full Chain Proof, Readiness vs Progress, Three PM Levels, Goldilocks, Iterate-Everything, Dual Perspective, and Milestone Planning]]
 [[tier-based-context-depth-trust-earned-through-approval-rates|Tier-Based Context Depth — Trust Earned Through Approval Rates]]
 [[validation-matrix-test-suite-for-context-injection|Validation Matrix — Test Suite for Context Injection]]

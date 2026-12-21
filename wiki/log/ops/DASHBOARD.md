@@ -4,38 +4,38 @@ type: note
 domain: operations
 status: active
 confidence: high
-created: 2026-12-19T12:25:14-0500
-updated: 2026-12-19T12:25:14-0500
+created: 2026-12-21T10:40:43-0500
+updated: 2026-12-21T10:40:43-0500
 sources: []
 tags: [ops, dashboard, sovereign, backlog]
 ---
 
 # 🧠 Sovereign AI Powerhouse — Live Dashboard
 
-> [!info] Read-only, auto-generated 2026-12-19T12:25:14-0500. Mirrors the CI-locked backlog generators; never edits source. Refreshed by the `ops-dashboard` automation.
+> [!info] Read-only, auto-generated 2026-12-21T10:40:43-0500. Mirrors the CI-locked backlog generators; never edits source. Refreshed by the `ops-dashboard` automation.
 
 ## Summary
-Auto-generated ops dashboard. Host health: **OK**. Knowledge pipeline: 60 of 345 raw sources synthesized. Backlog: 7 of 84 milestones delivered (14,419 distinct R-rows).
+Auto-generated ops dashboard. Host health: **OK**. Knowledge pipeline: 67 of 345 raw sources synthesized. Backlog: 7 of 84 milestones delivered (14,419 distinct R-rows).
 
 ## 🩺 Host health
-🟢 **OK** · updated 2026-12-19T12:20:18-0500
+🟢 **OK** · updated 2026-12-21T10:40:42-0500
 
 | signal | value |
 |---|---|
 | Inference tiers (router/gatewayd/embed) | 200 / 200 / 200 |
 | gpu-oracle (liveness / vram) | ok / 96.0 GB |
 | GPU0 utilization | 0% |
-| Max GPU temp | 33°C |
+| Max GPU temp | 46°C |
 | python3 threads (256-wedge watch) | 186 |
-| Load (1m) | 0.32 |
+| Load (1m) | 1.46 |
 | SAIN-01 Tetragon fence | disarmed (expected) |
 | Agent prompt files | ok |
 | Active alerts | 0 |
 
 ## 📚 Knowledge pipeline (info-hub)
-Raw sources captured: **345** · synthesized `src-` pages: **60**
+Raw sources captured: **345** · synthesized `src-` pages: **67**
 
-`[████····················]` 60/345 synthesized / captured
+`[█████···················]` 67/345 synthesized / captured
 
 | raw type | count |
 |---|---:|

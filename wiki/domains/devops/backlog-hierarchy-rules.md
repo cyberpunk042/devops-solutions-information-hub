@@ -501,5 +501,6 @@ MILESTONE (delivery target)
 [[model-methodology|Model — Methodology]]
 [[readiness-vs-progress|Readiness vs Progress — Two-Dimensional Work Tracking]]
 [[sdlc-rules-and-structure-customizable-project-lifecycle|SDLC Rules and Structure — Customizable Project Lifecycle]]
+[[src-2026-04-09-user-directive-openarms-methodology-yaml|Synthesis — Operator Directive (2026-04-09): OpenArms Methodology YAML as the Reference Model — Work Execution vs Project Observability, the 5-Stage Hard-Boundary Workflow, and the EPIC→MODULE→TASK Hierarchy]]
 [[task-page-standards|Task Page Standards]]
 [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]]

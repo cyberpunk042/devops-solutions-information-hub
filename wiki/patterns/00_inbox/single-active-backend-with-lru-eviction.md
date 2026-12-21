@@ -156,3 +156,4 @@ Per-backend parallelism (LLAMACPP_PARALLEL) × per-slot context (CONTEXT_SIZE di
 [[asymmetric-kv-cache-quantization-q4-keys-q2-values|Decision — Asymmetric KV Cache Quantization (q4_0 Keys + q2_K Values) for Qwen3 Models]]
 [[qwen3-8b-as-main-reasoning-model|Decision — Qwen3-8B as AICP's Main Reasoning Model (over Hermes-7B, CodeLlama-7B, Gemma-3 4B)]]
 [[per-backend-circuit-breaker-with-failover-chain|Per-Backend Three-State Circuit Breaker with Failover-Chain Integration]]
+[[src-aicp-contribution-drafts-enforcement-runtime-2026-04-18|Synthesis — AICP Contribution Drafts: LocalAI Runtime Decision, Layered PreToolUse Hooks, Active-State Mechanism, Single-Active Backend, and Three Permission Modes (2026-04-18)]]

@@ -163,5 +163,6 @@ The two principles form a family: Infrastructure > Instructions is the SEED; thi
 [[mcp-discipline-register-only-what-is-referenced-and-actually-used-not-pre-emptive|MCP Discipline Lesson]]
 [[Quality-per-Position Lesson]]
 [[src-airllm-layer-wise-inference-nvme-ssd-offload|Synthesis — AirLLM: Layer-Wise Inference with NVMe SSD Offload]]
+[[src-2026-04-15-directive-no-caps-no-compact-read-full|Synthesis — Operator Directive (2026-04-15): No Caps, No Compact, No Conflate, Read Full — the Content-Integrity Charter Behind the sister_project.py Rewrite and the Enforcement-Gate Lineage]]
 [[2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis|Top-Layer Routing Refactor — Gap Analysis (CLAUDE.md + Loading + Hook Enforcement)]]
 [[2026-04-22-last-reviewed-frontmatter-field-evolve-mark-reviewed-cli|last_reviewed frontmatter field + evolve mark-reviewed CLI]]

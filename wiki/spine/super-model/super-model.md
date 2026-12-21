@@ -283,6 +283,8 @@ Each sub-model is a NAVIGATION HUB for its domain — it lists member pages, ent
 [[integration-ecosystem|Sub-Model — Integration and Ecosystem — Dual-Perspective and Feedback]]
 [[knowledge-architecture|Sub-Model — Knowledge Architecture — Layers, Maturity, and Evolution]]
 [[work-management|Sub-Model — Work Management — Hierarchy, Tracking, and PM Levels]]
+[[src-2026-04-10-directive-first-supermodel|Synthesis — Operator Directive (2026-04-10): First Super-Model for Ecosystem Consumption — the Origin of the Super-Model as the Wiki-as-Intelligence-Hub Packaging]]
+[[src-2026-04-12-mega-vision-directive|Synthesis — Operator Directive (2026-04-12): Mega Vision — Wiki LLM Gateway, Scale-Aware SDLC Chains, and Structured Context as Proto-Programming]]
 [[2026-consumer-hardware-ai-stack|The 2026 Consumer-Hardware AI Stack — Strategic Synthesis]]
 [[the-wiki-is-a-hub-not-a-silo|The Wiki Is a Hub, Not a Silo]]
 [[2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis|Top-Layer Routing Refactor — Gap Analysis (CLAUDE.md + Loading + Hook Enforcement)]]

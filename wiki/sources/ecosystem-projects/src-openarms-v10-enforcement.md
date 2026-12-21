@@ -158,3 +158,5 @@ OpenArms has distilled 18 lesson files + 4 findings docs in `wiki/domains/learni
 [[harness-ownership-converges-independently-across-projects|Harness Ownership Converges Independently Across Projects]]
 [[openarms-vs-openfleet-enforcement|OpenArms vs OpenFleet Enforcement Architecture]]
 [[identity-profile|OpenArms — Identity Profile]]
+[[src-openarms-openfleet-scan-2026-04-12|Synthesis — OpenArms + OpenFleet Scan Results (2026-04-12): Side-by-Side Sister-Project Snapshot]]
+[[src-2026-04-15-directive-openarms-was-dumb-verify-independently|Synthesis — Operator Directive (2026-04-15): OpenArms Was Dumb Development — Sister Lessons Must Be Verified Independently, Consumption Is Not Validation]]

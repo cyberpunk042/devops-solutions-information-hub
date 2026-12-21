@@ -137,3 +137,7 @@ Candidate bases for `mergekit`-style ternary/1.58-bit merges:
 - RELATES TO [[local-llm-quantization]] — the quantization techniques (MLX, GGUF, prequantized 1.58-bit) behind these model entries.
 - FEEDS INTO [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Senior-Engineer-Tier Model Group + Recreated Intelligence Layer]] — this catalog is the concrete "Group of MoE models of various sizes and needs" + the input-boundary routing profiles of that mission.
 - RELATES TO [[custom-tailored-senior-engineer-tier-model-group-2026-05-04|Custom-Tailored Model Group — Learning Path]] — the model group + intelligence-layer arc this catalog serves.
+
+## Backlinks
+
+[[src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim|Synthesis — Operator Handwritten Model-Routing Catalog (2026-07-02): Verbatim Source Behind the Local Model Fleet Registry]]

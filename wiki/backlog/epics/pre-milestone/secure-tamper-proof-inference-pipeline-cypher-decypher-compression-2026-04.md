@@ -205,3 +205,4 @@ All have published documentation; all are individually substitutable. **No singl
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[RLM-Qwen3.6-27B Fine-Tune Operations Plan]]
 [[Decision — Adopt Multica]]
+[[src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher|Synthesis — Operator Directive (2026-04-30): Secure Tamper-Proof Model on Shared GPU — the Cypher + Decypher + Compression concept that commissioned the Trust-Layer epic (80–90% space saved on large context)]]

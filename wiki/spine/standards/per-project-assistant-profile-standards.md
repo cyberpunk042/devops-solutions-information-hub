@@ -209,3 +209,4 @@ These four together comprise this project's unique contribution to the Profile e
 [[model-per-project-assistant-profile|Model — Per-Project Assistant Profile]]
 [[profile-continuous-research-keep-models-and-tech-vision-current|Profile — this project Continuous Research: focused assistant Profile for keeping models + technology-vision current; runnable as a 24/7 OpenClaw (or other tool) agent]]
 [[profile-pipeline-synthesis-from-raw-to-wiki-page-still-not-at-end-of-pipeline|Profile — this project Pipeline Synthesis: focused assistant Profile for synthesizing ingested information still not at end of pipeline (raw → wiki page); runnable as a 24/7 OpenClaw (or other tool) agent]]
+[[second-brain-vs-per-project-brain-terminology|Second-Brain vs Per-Project Brain Terminology]]

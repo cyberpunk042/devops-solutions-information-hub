@@ -228,3 +228,7 @@ Q-OPERATOR-4: "validate/adjust all this we are reaching 5%"
 ## Tags
 
 [pre-compact-handoff-manual, imminent-compaction, 2026-05-08, post-compact-recovery-mandatory]
+
+## Backlinks
+
+[[src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive|Synthesis — Second Auto-Compact Incident at >4% Remaining: Bug-Investigation Directive (2026-05-08) — Unauthorized Pre-Compact Handoff Doc + the 964k-vs-1M Effective-Window Evidence]]

@@ -158,3 +158,4 @@ The gateway tool embodies this: `--wiki-root` switches between perspectives. Sam
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 [[super-model|Super-Model — Research Wiki as Ecosystem Intelligence Hub]]
 [[2026-04-09-directive-quality-models-hub-mindset|Quality Models — Hub Mindset — OpenArms Methodology Learnings]]
+[[src-2026-04-12-restart-full-chain-methodology-framework-directives|Synthesis — Operator Directive Cluster (2026-04-12): Restart From Scratch, Full Chain Proof, Readiness vs Progress, Three PM Levels, Goldilocks, Iterate-Everything, Dual Perspective, and Milestone Planning]]

@@ -420,4 +420,5 @@ What makes it the standard:
 [[source-synthesis-page-standards|Source-Synthesis Page Standards]]
 [[E006-standards-by-example|Standards-by-Example]]
 [[methodology-artifact-taxonomy-research|Synthesis — Methodology Artifact Taxonomy — Full Spectrum Research]]
+[[src-2026-05-16-operator-directive-rgp-worker-quality-bar-sdd-tdd-sfif-augment-not-rewrite|Synthesis — Operator Directive (2026-05-16): RGP Worker Quality Bar — Respect the Second-Brain, SDD+TDD, SFIF, Augment-Not-Rewrite, Super-Strong Before Launch]]
 [[model-wiki-design-standards|Wiki Design Standards — What Good Styling Looks Like]]

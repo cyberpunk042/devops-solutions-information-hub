@@ -150,6 +150,7 @@ The accuracy implication compounds: schema tokens from unused tools occupy space
 [[model-claude-code|Model — Claude Code]]
 [[model-mcp-cli-integration|Model — MCP and CLI Integration]]
 [[skills-architecture-is-dominant-extension-pattern|Skills Architecture Is the Dominant LLM Extension Pattern]]
+[[src-aicp-skills-as-primary-extension-pattern-2026-04-18|Synthesis — AICP Decision: Skills as the Primary Extension Pattern over MCP-everywhere or Hooks-only (2026-04-18)]]
 [[src-caveman-prompt-output-compressor-julius-brussee|Synthesis — Caveman: Prompt + Output Token Compressor (Julius Brussee, MIT-Licensed, ~65–75% Output Reduction · ~46% Memory-File Compression · 80–90% Character Reduction in Wenyan Mode)]]
 [[src-cavemem-cross-agent-persistent-memory-julius-brussee|Synthesis — Cavemem: Cross-Agent Persistent Memory for AI Coding Assistants (Julius Brussee, MIT-Licensed, Compressed-at-Rest SQLite + FTS5 + Vector Index + MCP Progressive Disclosure)]]
 [[src-context-mode|Synthesis — Context Mode — MCP Sandbox for Context Saving]]

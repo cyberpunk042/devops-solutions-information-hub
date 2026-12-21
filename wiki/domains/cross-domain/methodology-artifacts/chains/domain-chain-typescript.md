@@ -162,4 +162,5 @@ These patterns apply across TypeScript projects regardless of specific toolchain
 [[domain-chain-infrastructure|Artifact Chain — Infrastructure-IaC Domain]]
 [[domain-chain-knowledge|Artifact Chain — Knowledge-Evolution Domain]]
 [[domain-chain-python-wiki|Artifact Chain — Python-Wiki Domain]]
+[[src-2026-04-13-domain-chains-bias-directive|Synthesis — Operator Directive (2026-04-13): Domain Chains Are Biased and Conflated — The Language-vs-Work-Domain Correction That Refactored the Artifact Chains]]
 [[universal-stages-domain-specific-artifacts|Universal Stages, Domain-Specific Artifacts]]

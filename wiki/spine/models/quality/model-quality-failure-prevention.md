@@ -514,6 +514,7 @@ The community prompt patch project catalogued 11 specific Claude Code behaviors 
 [[standards-must-preach-by-example|Standards Must Preach by Example]]
 [[E006-standards-by-example|Standards-by-Example]]
 [[src-openarms-v10-enforcement|Synthesis — OpenArms v10 — Infrastructure Enforcement and Agent Behavior]]
+[[src-2026-05-05-operator-directive-thorough-review-context-engineering-versatility-and-network-spec|Synthesis — Operator Directive (2026-05-05): Thorough-Review Protocol + Context-Engineering Doctrine + Frontmatter-as-Empowerment + Network-Spec Note + Path-Versatility]]
 [[systemic-incompleteness-is-invisible-to-validation|Systemic Incompleteness Is Invisible to Validation]]
 [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
 [[three-permission-modes-think-edit-act|Three Permission Modes (Think / Edit / Act) — Operator-Selected AI Authority Tiers]]

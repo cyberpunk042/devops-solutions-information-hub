@@ -323,3 +323,4 @@ Evolved pages organize into maturity-based subfolders: `00_inbox → 01_drafts �
 [[model-sfif-architecture|Model — SFIF and Architecture]]
 [[pattern-page-standards|Pattern Page Standards]]
 [[src-firecrawl-web-scraper-for-ai-agents|Synthesis — Firecrawl: Web Scraper API for AI Agents (Search · Scrape · Agent · Change-Tracking)]]
+[[src-2026-04-16-directive-continue-iterating-with-openarms|Synthesis — Operator Directive (2026-04-16): Continue Iterating with OpenArms (Post-Compaction Resume) — the Knowledge Loop Cannot Stall, Continuous Learning + Noting + Evolving Over Episodic Testing]]

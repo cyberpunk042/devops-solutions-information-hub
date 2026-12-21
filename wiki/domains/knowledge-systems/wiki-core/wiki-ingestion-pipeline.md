@@ -168,6 +168,7 @@ Cross-referencing `Knowledge Evolution Pipeline` and `WSL2 Development Patterns`
 [[src-firecrawl-web-scraper-for-ai-agents|Synthesis — Firecrawl: Web Scraper API for AI Agents (Search · Scrape · Agent · Change-Tracking)]]
 [[src-notebooklm-claude-code-workflow|Synthesis — NotebookLM + Claude Code Workflow via notebooklm-py]]
 [[src-obsidian-claude-code-second-brain|Synthesis — Obsidian + Claude Code Second Brain Setup]]
+[[src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives|Synthesis — Operator Directive Cluster (2026-04-12/13): Discoverability Anger, In-Order No-Rush, Structural Cleanup, the L1/L2 Sweep Arc, and Atomic Reorganization]]
 [[src-remarkjs-remark|Synthesis — remarkjs/remark: Markdown-as-Structured-Data and the unified Plugin Ecosystem]]
 [[wsl2-development-patterns|WSL2 Development Patterns]]
 [[zettelkasten-methodology|Zettelkasten Methodology]]

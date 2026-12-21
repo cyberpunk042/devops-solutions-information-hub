@@ -79,8 +79,4 @@ The Methodology Framework page (`wiki/domains/cross-domain/methodology-framework
 
 ## Backlinks
 
-[[Stage-Gate Methodology]]
-[[Task Type Artifact Matrix]]
-[[Backlog Hierarchy Rules]]
-[[Execution Modes and End Conditions]]
-[[Methodology Framework]]
+[[src-2026-04-09-user-directive-openarms-methodology-yaml|Synthesis — Operator Directive (2026-04-09): OpenArms Methodology YAML as the Reference Model — Work Execution vs Project Observability, the 5-Stage Hard-Boundary Workflow, and the EPIC→MODULE→TASK Hierarchy]]

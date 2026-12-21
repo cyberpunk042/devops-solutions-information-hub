@@ -212,3 +212,5 @@ Complete requirements spec for the second brain integration system — covering 
 [[e021-new-source-ingestion-10-15-sources-through-full-pipeline|E021 — New Source Ingestion — 10-15 Sources Through Full Pipeline]]
 [[second-brain-complete-system-v2-0|Milestone — Second Brain Complete System — v2.0]]
 [[second-brain-integration-chain|Operations Plan — Second Brain Integration Chain — Complete Walkthrough]]
+[[src-2026-04-12-mega-vision-directive|Synthesis — Operator Directive (2026-04-12): Mega Vision — Wiki LLM Gateway, Scale-Aware SDLC Chains, and Structured Context as Proto-Programming]]
+[[src-2026-04-12-restart-full-chain-methodology-framework-directives|Synthesis — Operator Directive Cluster (2026-04-12): Restart From Scratch, Full Chain Proof, Readiness vs Progress, Three PM Levels, Goldilocks, Iterate-Everything, Dual Perspective, and Milestone Planning]]

@@ -195,4 +195,5 @@ Unlike code domains where artifacts flow through stages linearly (document → d
 [[domain-chain-python-wiki|Artifact Chain — Python-Wiki Domain]]
 [[domain-chain-infrastructure|Artifact Chain — Infrastructure-IaC Domain]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
+[[src-2026-04-13-domain-chains-bias-directive|Synthesis — Operator Directive (2026-04-13): Domain Chains Are Biased and Conflated — The Language-vs-Work-Domain Correction That Refactored the Artifact Chains]]
 [[universal-stages-domain-specific-artifacts|Universal Stages, Domain-Specific Artifacts]]

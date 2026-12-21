@@ -213,3 +213,7 @@ required_gates:
 ## Tags
 
 [implementation-spec, post-compact, lifecycle-event-gate, hook-implementation, day-arc-2026-05-08, multi-day-pain-point-resolution]
+
+## Backlinks
+
+[[src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive|Synthesis — Second Auto-Compact Incident at >4% Remaining: Bug-Investigation Directive (2026-05-08) — Unauthorized Pre-Compact Handoff Doc + the 964k-vs-1M Effective-Window Evidence]]

@@ -563,3 +563,4 @@ The roadmap is honest about what's prototype vs product. Anyone adopting RLM as 
 [[mcp-vs-cli-for-tool-integration|Decision — MCP vs CLI for Tool Integration]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[AI Model Provider Harness Decision Matrix]]
+[[src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher|Synthesis — Operator Directive (2026-04-30): Secure Tamper-Proof Model on Shared GPU — the Cypher + Decypher + Compression concept that commissioned the Trust-Layer epic (80–90% space saved on large context)]]

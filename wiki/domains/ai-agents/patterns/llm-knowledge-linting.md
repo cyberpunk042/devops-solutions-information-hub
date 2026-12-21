@@ -134,4 +134,5 @@ Cross-referencing `Wiki Knowledge Graph` and `Knowledge Evolution Pipeline`: thi
 [[llm-maintained-wikis-outperform-static-documentation|LLM-Maintained Wikis Outperform Static Documentation]]
 [[multi-stage-ingestion-beats-single-pass|Multi-Stage Ingestion Beats Single-Pass Processing]]
 [[openclaw|OpenClaw]]
+[[src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives|Synthesis — Operator Directive Cluster (2026-04-12/13): Discoverability Anger, In-Order No-Rush, Structural Cleanup, the L1/L2 Sweep Arc, and Atomic Reorganization]]
 [[wiki-maintenance-problem-solved-by-llm-automation|The Wiki Maintenance Problem Is Solved by LLM Automation]]

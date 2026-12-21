@@ -111,5 +111,7 @@ Cross-referencing `AICP` and `OpenFleet`: the AICP page documents that 9 models 
 [[open-model-evaluation-framework|Open-Model Evaluation Framework — How to Look at a New Model Announcement]]
 [[concept-speculative-decoding-block-diffusion|Speculative Decoding via Block Diffusion]]
 [[src-airllm-layer-wise-inference-nvme-ssd-offload|Synthesis — AirLLM: Layer-Wise Inference with NVMe SSD Offload]]
+[[src-2026-04-17-directive-open-model-ingestion-triad|Synthesis — Operator Directive (2026-04-17): The Open-Model Ingestion Triad — AirLLM + NVMe disk-offload question, the gpt-oss 'Open Models Now Compete' push, and the 'I don't know where to look' meta-question that forged the Open-Model Evaluation Framework]]
 [[src-unsloth-fast-lora-consumer-hardware|Synthesis — Unsloth: Fast LoRA Fine-Tuning on Consumer Hardware]]
+[[src-gpt-oss-hugging-face-model-cards|Synthesis — gpt-oss-20b & gpt-oss-120b Hugging Face model cards: adoption data, per-provider serving economics, and reasoning-effort benchmarks]]
 [[src-gpt-oss-openai-open-weight-moe|Synthesis — gpt-oss: OpenAI's Apache-2.0 Open-Weight MoE Models (20b + 120b)]]

@@ -158,6 +158,7 @@ If the enforcement system had a justified bypass — "I need to modify this infr
 [[methodology-adoption-guide|Methodology Adoption Guide]]
 [[block-with-reason-and-justified-escalation|Block With Reason and Justified Escalation — The Bypass Mechanism for Mindful Enforcement]]
 [[overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive|Lesson — Overcorrection as binary fix: when correcting over-permissive into over-restrictive without preserving nuance (the CROSS-SCOPE hard-block vs WITHIN-SCOPE soft-priority distinction)]]
+[[src-openfleet-agent-hooks|OpenFleet Agent Hooks — Per-Role Structural Enforcement via Claude Code Hooks: Commit Format, Review Quality, and Contribution Gates as Code]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle — Infrastructure Over Instructions for Process Enforcement]]
 [[right-process-for-right-context-the-goldilocks-imperative|Principle — Right Process for Right Context — The Goldilocks Imperative]]
 [[src-openarms-v10-enforcement|Synthesis — OpenArms v10 — Infrastructure Enforcement and Agent Behavior]]

@@ -188,4 +188,5 @@ The 5-layer scope hierarchy (user → project → local → plugins → policies
 [[per-role-command-design-decisions|Decision — Per-Role Command Design Decisions]]
 [[model-claude-code|Model — Claude Code]]
 [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
+[[src-openfleet-agent-hooks|OpenFleet Agent Hooks — Per-Role Structural Enforcement via Claude Code Hooks: Commit Format, Review Quality, and Contribution Gates as Code]]
 [[src-shanraisshan-claude-code-best-practice|Synthesis — Claude Code Best Practice (shanraisshan)]]

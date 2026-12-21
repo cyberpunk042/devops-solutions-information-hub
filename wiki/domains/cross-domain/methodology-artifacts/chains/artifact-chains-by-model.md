@@ -248,3 +248,4 @@ The most complex model. 5 stages, multiple artifacts per stage, rich dependency 
 [[requirements-and-design-artifacts|Requirements and Design Artifacts — Standards and Guide]]
 [[identity-profile|Research Wiki — Identity Profile]]
 [[methodology-artifact-taxonomy-research|Synthesis — Methodology Artifact Taxonomy — Full Spectrum Research]]
+[[src-2026-04-13-domain-chains-bias-directive|Synthesis — Operator Directive (2026-04-13): Domain Chains Are Biased and Conflated — The Language-vs-Work-Domain Correction That Refactored the Artifact Chains]]

@@ -176,5 +176,6 @@ This is not a marginal efficiency gain — it is a category change. It means the
 [[methodology-framework|Methodology Framework]]
 [[model-second-brain|Model — Second Brain]]
 [[progressive-distillation|Progressive Distillation]]
+[[second-brain-vs-per-project-brain-terminology|Second-Brain vs Per-Project Brain Terminology]]
 [[wiki-maintenance-problem-solved-by-llm-automation|The Wiki Maintenance Problem Is Solved by LLM Automation]]
 [[wiki-backlog-pattern|Wiki Backlog Pattern]]

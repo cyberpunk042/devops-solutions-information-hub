@@ -127,3 +127,8 @@ This synthesis documents the complete operator directive history from the 2026-0
 - **SOURCES** [[agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]] — Why agent compliance requires deep research, not just documentation
 - **ENABLES** [[methodology-evolution-protocol|Methodology Evolution Protocol]] — How the methodology system evolves over time
 - **RELATED** [[model-composition-rules|Model Composition Rules]] — How models combine (sequential, nested, conditional, parallel)
+
+## Backlinks
+
+[[src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives|Synthesis — Operator Directive Cluster (2026-04-12/13): Discoverability Anger, In-Order No-Rush, Structural Cleanup, the L1/L2 Sweep Arc, and Atomic Reorganization]]
+[[src-2026-04-11-methodology-standards-initiative-feedback|Synthesis — Operator Feedback (2026-04-11): Hardcoded the Solution + Massive Standards Gap — the Two Correction Notes the Methodology Standards Initiative Was Measured Against]]

@@ -208,7 +208,4 @@ and `/mnt/dev-envs`.
 
 ## Backlinks
 
-- [[src-aicp-hardware-build-scenarios-2026-04-24|Synthesis — AICP Hardware Build Scenarios]]
-- [[src-aicp-cloud-spend-scenarios-2026-04-24|Synthesis — AICP Cloud Spend Scenarios]]
-- [[kimi-k2-6-access-paths-openrouter-ollama-cloud-local|Kimi K2.6 Access Paths — OpenRouter vs Ollama Cloud vs Local]]
-- [[sunk-cost-in-technical-paths-prefer-root-switching|Lesson — Sunk-Cost in Technical Paths]]
+[[src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19|Synthesis — AICP Reliability Stack Patterns: Circuit Breaker, Failover Chain, and Dead-Letter Queue (2026-04-19)]]

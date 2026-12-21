@@ -492,3 +492,4 @@ The key architectural difference: OpenFleet's work_mode is a fleet-level control
 [[methodology-standards-initiative-infrastructure|Methodology Standards Initiative — Infrastructure Analysis]]
 [[model-composition-rules|Model Composition Rules]]
 [[model-methodology|Model — Methodology]]
+[[src-2026-04-09-user-directive-openarms-methodology-yaml|Synthesis — Operator Directive (2026-04-09): OpenArms Methodology YAML as the Reference Model — Work Execution vs Project Observability, the 5-Stage Hard-Boundary Workflow, and the EPIC→MODULE→TASK Hierarchy]]

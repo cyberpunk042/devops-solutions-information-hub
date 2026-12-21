@@ -147,3 +147,4 @@ This is different from a methodology stage gate. Stage gates define WHAT is allo
 [[execution-modes-and-end-conditions|Execution Modes and End Conditions]]
 [[model-methodology-standards|Methodology Standards — What Good Execution Looks Like]]
 [[right-process-for-right-context-the-goldilocks-imperative|Principle — Right Process for Right Context — The Goldilocks Imperative]]
+[[src-2026-04-12-restart-full-chain-methodology-framework-directives|Synthesis — Operator Directive Cluster (2026-04-12): Restart From Scratch, Full Chain Proof, Readiness vs Progress, Three PM Levels, Goldilocks, Iterate-Everything, Dual Perspective, and Milestone Planning]]

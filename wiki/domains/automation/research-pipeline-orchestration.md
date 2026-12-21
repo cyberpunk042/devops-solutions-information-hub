@@ -187,6 +187,7 @@ The gap between current state and the vision:
 [[rework-prevention|Rework Prevention]]
 [[second-brain-architecture|Second Brain Architecture]]
 [[src-context-mode|Synthesis — Context Mode — MCP Sandbox for Context Saving]]
+[[src-2026-04-08-ecosystem-connections-integration-vision-directives|Synthesis — Ecosystem Connections & Automation Vision, plus Integration Vision & Service Architecture (2026-04-08 founding directives)]]
 [[src-notebooklm-claude-code-workflow|Synthesis — NotebookLM + Claude Code Workflow via notebooklm-py]]
 [[src-playwright-cli-vs-mcp|Synthesis — Playwright CLI vs MCP — Automate QA with Less Tokens]]
 [[src-superpowers-end-of-vibe-coding|Synthesis — Superpowers Plugin — End of Vibe Coding (Full Tutorial)]]

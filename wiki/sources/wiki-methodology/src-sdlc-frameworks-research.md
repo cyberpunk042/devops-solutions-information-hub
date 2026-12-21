@@ -149,3 +149,4 @@ The Agentic SDLC literature validates two of our patterns:
 [[model-methodology|Model — Methodology]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
 [[infrastructure-enforcement-proves-instructions-fail|Infrastructure Enforcement Proves Instructions Fail]]
+[[src-2026-04-13-sdlc-methodology-layer-correction-directives|Synthesis — Operator Directives (2026-04-13): SDLC Is NOT Methodology, the SDLC Configs Were Slop, and the Configs Remain Drafts — The Layer Correction That Made SDLC Profiles Policy-Only]]

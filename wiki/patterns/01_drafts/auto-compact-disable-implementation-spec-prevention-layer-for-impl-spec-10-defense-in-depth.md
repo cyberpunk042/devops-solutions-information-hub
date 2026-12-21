@@ -346,3 +346,5 @@ Combined wiring:
 
 [[Fire 105 PreCompact handoff hook spec (Layer 2 of triplet)]]
 [[Fire 106 PreToolUse-blocker spec (Layer 3 of triplet)]]
+[[src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority|Synthesis — Auto-Compact Detection Failure + Auto-Compact Must Be Disabled (2026-05-08): The First Incident of the Priority Arc]]
+[[src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive|Synthesis — Second Auto-Compact Incident at >4% Remaining: Bug-Investigation Directive (2026-05-08) — Unauthorized Pre-Compact Handoff Doc + the 964k-vs-1M Effective-Window Evidence]]

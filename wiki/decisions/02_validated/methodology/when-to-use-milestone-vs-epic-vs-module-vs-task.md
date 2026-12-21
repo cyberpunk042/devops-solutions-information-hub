@@ -134,3 +134,5 @@ Easy to reverse. Promoting a task to a module or demoting an epic to a task is a
 [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
 [[model-methodology|Model — Methodology]]
+[[src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives|Synthesis — Operator Directive Cluster (2026-04-11 → 2026-04-13): The Four-Epic Methodology Standards Mandate, the Handoff-Perspective Documentation Standard, and the Decision-Queue Working Rule]]
+[[src-2026-04-12-restart-full-chain-methodology-framework-directives|Synthesis — Operator Directive Cluster (2026-04-12): Restart From Scratch, Full Chain Proof, Readiness vs Progress, Three PM Levels, Goldilocks, Iterate-Everything, Dual Perspective, and Milestone Planning]]

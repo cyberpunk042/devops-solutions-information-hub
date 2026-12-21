@@ -155,3 +155,4 @@ The cron contract says "surface up to 5 proposals to operator-decision-queue.md.
 [[Lesson — Metered Programmatic Agentic Economics 2026]]
 [[agt-cascade-trio-adopt-as-substrate-unless-load-bearing-differentiator-cross-project-consolidation|AGT Cascade Trio]]
 [[P1 — Infrastructure Over Instructions]]
+[[src-2026-05-16-ck-weekly-distillation-ticks-15-16|Synthesis — Circular-Knowledge Weekly Deep-Distillation Ticks (2026-05-15 + 2026-05-16): First Weekly Convergence Sweep, Q82 Lesson Draft, and the Goldilocks-Under-Budget No-Draft Outcome]]

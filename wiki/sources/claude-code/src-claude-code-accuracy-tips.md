@@ -81,4 +81,6 @@ A practitioner's guide to 7 techniques for improving Claude Code accuracy, prese
 [[context-management-is-primary-productivity-lever|Context Management Is the Primary LLM Productivity Lever]]
 [[context-aware-tool-loading|Context-Aware Tool Loading]]
 [[src-notebooklm-claude-code-workflow|Synthesis — NotebookLM + Claude Code Workflow via notebooklm-py]]
+[[src-2026-04-08-user-directive-mcp-cost-skills-design-md|Synthesis — Operator Directive (2026-04-08): MCP Cost Analysis (12x Costlier, Less Accurate Than Skills+CLI) + Design.md Exploration + Sub-Agent/Skill Operability]]
+[[src-skill-chaining-claude-os-skill-systems|Synthesis — Skill Chaining in Claude OS: orchestrator skills + modular child skills as the architecture that compounds (YouTube transcript-derived)]]
 [[src-superpowers-end-of-vibe-coding|Synthesis — Superpowers Plugin — End of Vibe Coding (Full Tutorial)]]

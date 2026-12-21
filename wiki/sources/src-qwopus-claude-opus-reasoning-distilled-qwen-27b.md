@@ -241,3 +241,4 @@ The Decrypt article is qualitative and the HF model card is marketing-adjacent. 
 [[four-project-ecosystem|Four-Project Ecosystem]]
 [[model-ecosystem|Model — Ecosystem Architecture]]
 [[src-airllm-layer-wise-inference-nvme-ssd-offload|Synthesis — AirLLM: Layer-Wise Inference with NVMe SSD Offload]]
+[[src-2026-04-17-directive-open-model-ingestion-triad|Synthesis — Operator Directive (2026-04-17): The Open-Model Ingestion Triad — AirLLM + NVMe disk-offload question, the gpt-oss 'Open Models Now Compete' push, and the 'I don't know where to look' meta-question that forged the Open-Model Evaluation Framework]]

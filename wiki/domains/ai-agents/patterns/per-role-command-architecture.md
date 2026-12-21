@@ -221,3 +221,4 @@ A per-role extension to frontmatter that doesn't exist yet: `roles: [researcher,
 [[wiki-ingestion-pipeline|Wiki Ingestion Pipeline]]
 [[per-role-command-design-decisions|Decision — Per-Role Command Design Decisions]]
 [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
+[[src-openfleet-agent-hooks|OpenFleet Agent Hooks — Per-Role Structural Enforcement via Claude Code Hooks: Commit Format, Review Quality, and Contribution Gates as Code]]

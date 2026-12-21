@@ -76,3 +76,4 @@ LLM model catalog's taxonomy while remaining part of the operator's model landsc
 ## Backlinks
 
 [[src-gpt-rosalind-openai-life-sciences-2026-04-17|Synthesis — GPT-Rosalind (OpenAI Life Sciences, 2026-04-17): first release in OpenAI's Life Sciences model series; a 'frontier reasoning model built to support research across biology, drug discovery, and translational medicine' for evidence synthesis, hypothesis generation, and experimental planning; research preview in ChatGPT + API for life-science partners; free Codex plugin connecting 50+ scientific tools/data sources; launches amid the 2026-Q2 vertical-specialization race (Amazon Bio Discovery days earlier, Novo Nordisk alliance, Amgen/Moderna/Allen Institute/Thermo Fisher partners)]]
+[[src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim|Synthesis — Operator Handwritten Model-Routing Catalog (2026-07-02): Verbatim Source Behind the Local Model Fleet Registry]]

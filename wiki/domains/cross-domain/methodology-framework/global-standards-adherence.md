@@ -145,3 +145,4 @@ The wiki is BOTH the framework AND an instance. It must adhere to the standards 
 [[wiki-gateway-tools-unified-knowledge-interface|Wiki Gateway Tools — Unified Knowledge Interface]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
 [[second-brain-integration-requirements|Second Brain Integration System — Full Chain Requirements]]
+[[src-2026-04-12-restart-full-chain-methodology-framework-directives|Synthesis — Operator Directive Cluster (2026-04-12): Restart From Scratch, Full Chain Proof, Readiness vs Progress, Three PM Levels, Goldilocks, Iterate-Everything, Dual Perspective, and Milestone Planning]]

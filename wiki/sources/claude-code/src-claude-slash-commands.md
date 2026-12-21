@@ -76,3 +76,4 @@ A small open-source collection of reusable Claude Code slash commands installabl
 [[claude-code|Claude Code]]
 [[claude-code-scheduling|Claude Code Scheduling]]
 [[per-role-command-architecture|Per-Role Command Architecture]]
+[[src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations|Synthesis — Rename /continue (2026-05-04): Kill the Prose-vs-Slash-Command Conflation at the Root]]

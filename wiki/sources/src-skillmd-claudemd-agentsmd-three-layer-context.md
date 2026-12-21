@@ -281,3 +281,4 @@ The description is the critical field — it must be precise enough to trigger o
 [[model-context-engineering|Model — Context Engineering]]
 [[model-markdown-as-iac|Model — Markdown as IaC — Design.md and Agent Configuration]]
 [[claude-md-structural-patterns|CLAUDE.md Structural Patterns for Agent Compliance]]
+[[src-2026-04-08-user-directive-mcp-cost-skills-design-md|Synthesis — Operator Directive (2026-04-08): MCP Cost Analysis (12x Costlier, Less Accurate Than Skills+CLI) + Design.md Exploration + Sub-Agent/Skill Operability]]

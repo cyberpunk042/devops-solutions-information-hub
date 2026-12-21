@@ -326,3 +326,4 @@ Systematic identification of gaps between what the methodology standards initiat
 [[e003-artifact-type-system-requirements|E003 Artifact Type System — Requirements Spec]]
 [[methodology-standards-initiative-honest-assessment|Methodology Standards Initiative — Honest Assessment]]
 [[E004-portable-methodology-engine|Portable Methodology Engine]]
+[[src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives|Synthesis — Operator Directive Cluster (2026-04-11 → 2026-04-13): The Four-Epic Methodology Standards Mandate, the Handoff-Perspective Documentation Standard, and the Decision-Queue Working Rule]]

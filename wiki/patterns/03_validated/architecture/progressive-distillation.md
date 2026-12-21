@@ -201,4 +201,5 @@ Three-layer distillation in a content generation context: raw sources (uploaded 
 [[model-second-brain|Model — Second Brain]]
 [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
 [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]
+[[src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution|Synthesis — Founding Directives (2026-04-08): Learning Framework, Continuous Evolution Loop, Ingestion Queue, and Every-Interface Parity]]
 [[wiki-backlog-pattern|Wiki Backlog Pattern]]

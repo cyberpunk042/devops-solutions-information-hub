@@ -106,4 +106,5 @@ Cross-referencing `Decision: MCP vs CLI for Tool Integration` and `Context-Aware
 [[src-claude-code-accuracy-tips|Synthesis — Claude Code Accuracy Tips]]
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 [[context-aware-tool-loading|Context-Aware Tool Loading]]
+[[src-2026-04-08-user-directive-mcp-cost-skills-design-md|Synthesis — Operator Directive (2026-04-08): MCP Cost Analysis (12x Costlier, Less Accurate Than Skills+CLI) + Design.md Exploration + Sub-Agent/Skill Operability]]
 [[src-playwright-mcp-visual-testing|Synthesis — Playwright MCP for Visual Development Testing]]

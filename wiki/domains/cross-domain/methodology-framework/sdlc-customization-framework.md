@@ -212,6 +212,8 @@ The models and profiles are ORTHOGONAL dimensions. Every model × profile combin
 [[project-self-identification-protocol|Project Self-Identification Protocol — The Goldilocks Framework]]
 [[readiness-vs-progress|Readiness vs Progress — Two-Dimensional Work Tracking]]
 [[sdlc-rules-and-structure-customizable-project-lifecycle|SDLC Rules and Structure — Customizable Project Lifecycle]]
+[[src-2026-04-12-mega-vision-directive|Synthesis — Operator Directive (2026-04-12): Mega Vision — Wiki LLM Gateway, Scale-Aware SDLC Chains, and Structured Context as Proto-Programming]]
+[[src-2026-04-13-sdlc-methodology-layer-correction-directives|Synthesis — Operator Directives (2026-04-13): SDLC Is NOT Methodology, the SDLC Configs Were Slop, and the Configs Remain Drafts — The Layer Correction That Made SDLC Profiles Policy-Only]]
 [[src-sdlc-frameworks-research|Synthesis — SDLC Frameworks Research — CMMI, Lean Startup, and Agentic SDLC]]
 [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]]
 [[wiki-gateway-tools-unified-knowledge-interface|Wiki Gateway Tools — Unified Knowledge Interface]]

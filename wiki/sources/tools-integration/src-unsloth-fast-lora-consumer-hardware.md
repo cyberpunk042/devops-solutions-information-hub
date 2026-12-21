@@ -219,3 +219,4 @@ Most of Unsloth's claims are structurally verified (code exists, runs publicly).
 [[Synthesis — gpt-oss]]
 [[local-llm-quantization|Local LLM Quantization]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle — Declarations Aspirational Until Verified]]
+[[src-2026-04-17-directive-unsloth-lora-feasibility|Synthesis — Operator Directive (2026-04-17): Unsloth + LoRA Feasibility — 'Is This Really Possible on My Small GPUs?' — the Directive That Forged the Unsloth Synthesis and Reframed Fine-Tuning as a Zero-Cost Weekend Project]]

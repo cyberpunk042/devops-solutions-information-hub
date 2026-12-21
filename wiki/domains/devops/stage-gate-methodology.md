@@ -298,6 +298,7 @@ Stage-Gate Methodology is the 5-stage sequential system — Document → Design 
 [[shallow-ingestion-is-systemic-not-isolated|Shallow Ingestion Is Systemic, Not Isolated]]
 [[stage-aware-skill-injection|Stage-Aware Skill Injection]]
 [[methodology-artifact-taxonomy-research|Synthesis — Methodology Artifact Taxonomy — Full Spectrum Research]]
+[[src-2026-04-09-user-directive-openarms-methodology-yaml|Synthesis — Operator Directive (2026-04-09): OpenArms Methodology YAML as the Reference Model — Work Execution vs Project Observability, the 5-Stage Hard-Boundary Workflow, and the EPIC→MODULE→TASK Hierarchy]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 [[three-classes-of-methodology-output|Three Classes of Methodology Output]]
 [[universal-stages-domain-specific-artifacts|Universal Stages, Domain-Specific Artifacts]]

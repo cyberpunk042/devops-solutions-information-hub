@@ -169,6 +169,7 @@ The pattern has three properties that distinguish it from simple documentation:
 [[identity-profile|Research Wiki — Identity Profile]]
 [[sdlc-customization-framework|SDLC Customization Framework — Phases, Scale, and Profile Selection]]
 [[src-openfleet-fleet-architecture|Synthesis — OpenFleet Fleet Architecture — Immune System, Dispatch, and Tiers]]
+[[src-2026-04-12-restart-full-chain-methodology-framework-directives|Synthesis — Operator Directive Cluster (2026-04-12): Restart From Scratch, Full Chain Proof, Readiness vs Progress, Three PM Levels, Goldilocks, Iterate-Everything, Dual Perspective, and Milestone Planning]]
 [[the-wiki-is-a-hub-not-a-silo|The Wiki Is a Hub, Not a Silo]]
 [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
 [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]]

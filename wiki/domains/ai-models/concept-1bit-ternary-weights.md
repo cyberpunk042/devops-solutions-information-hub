@@ -177,4 +177,5 @@ The technique is not universal:
 [[concept-dual-ccd-cache-partitioning-9900x|Dual-CCD Cache Partitioning (Zen 5 9900X)]]
 [[concept-srp-trinity-pulse-weaver-auditor|SRP Trinity — Pulse, Weaver, Auditor]]
 [[src-hrm-trm-tiny-recursion-models|Synthesis — HRM/TRM: Tiny Recursive Models (27M/7M parameters) Beat Frontier LLMs on ARC-AGI — Latent-Space Recursion, Two-Timescale Networks, and the Anti-Scaling Data Point (transcript-derived)]]
+[[src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim|Synthesis — Operator Handwritten Model-Routing Catalog (2026-07-02): Verbatim Source Behind the Local Model Fleet Registry]]
 [[concept-zfs-tiered-storage-llm-inference|ZFS Tiered Storage for LLM Inference]]

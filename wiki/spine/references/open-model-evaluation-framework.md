@@ -348,3 +348,4 @@ This produces a defensible decision in ~1 hour for any new model. It does NOT pr
 [[Synthesis — AirLLM]]
 [[Synthesis — Qwopus]]
 [[local-llm-quantization|Local LLM Quantization]]
+[[src-2026-04-17-directive-open-model-ingestion-triad|Synthesis — Operator Directive (2026-04-17): The Open-Model Ingestion Triad — AirLLM + NVMe disk-offload question, the gpt-oss 'Open Models Now Compete' push, and the 'I don't know where to look' meta-question that forged the Open-Model Evaluation Framework]]

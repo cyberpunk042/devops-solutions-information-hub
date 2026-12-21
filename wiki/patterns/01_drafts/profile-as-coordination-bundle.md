@@ -177,3 +177,6 @@ The [[model-context-engineering|Model — Context Engineering]] tier system coor
 [[per-backend-circuit-breaker-with-failover-chain|Per-Backend Three-State Circuit Breaker with Failover-Chain Integration]]
 [[per-day-jsonl-dlq-with-retry-budget|Per-Day JSONL Dead-Letter Queue with Retry Budget and Status Tracking]]
 [[single-active-backend-with-lru-eviction|Single-Active Backend with LRU Eviction]]
+[[src-aicp-4-tier-router-with-profiles-2026-04-18|Synthesis — AICP Decision: 4-Tier Router with Configurable Profiles over Hardcoded Routing (2026-04-18)]]
+[[src-aicp-profile-as-coordination-bundle-2026-04-18|Synthesis — AICP Pattern: Profile as Coordination Bundle (2026-04-18)]]
+[[src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19|Synthesis — AICP Reliability Stack Patterns: Circuit Breaker, Failover Chain, and Dead-Letter Queue (2026-04-19)]]
