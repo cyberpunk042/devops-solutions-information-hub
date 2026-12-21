@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: authoritative
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-21
 sources:
   - id: src-openfleet-local
     type: documentation
@@ -21,6 +21,15 @@ tags: [openfleet, ai-agents, fleet-management, orchestration, deterministic-brai
 ---
 
 # OpenFleet
+
+> [!warning] Membership note — 2026-12-21
+> The relationship links and integration analyses on this page reference
+> `OpenArms`, which is **deprecated** per operator directive 2026-12-21
+> (verbatim, raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. OpenArms references below are historical record only (adding ≠
+> discarding). Live ecosystem anchors: sovereign-os + selfdef — see
+> [[ecosystem/_index|Ecosystem index]].
 
 ## Summary
 

@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-21
 sources:
   - id: src-openclaw-docs
     type: documentation
@@ -26,6 +26,16 @@ tags: [openclaw, agent-framework, gateway, brain, memory, skills, heartbeat, mis
 ---
 
 # OpenClaw
+
+> [!warning] Historical-integration note — 2026-12-21
+> The integration analysis in the "Answered Open Questions" section below
+> cross-references `OpenArms` (the `mcporter` MCP bridge). OpenArms is
+> **deprecated** per operator directive 2026-12-21 (verbatim, raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. The mcporter-bridge and wiki-integration mechanics described remain
+> valid OpenClaw-side facts; the OpenArms references are historical record only
+> (adding ≠ discarding). Live ecosystem anchors: sovereign-os + selfdef — see
+> [[ecosystem/_index|Ecosystem index]].
 
 ## Summary
 

@@ -10,7 +10,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-22
-updated: 2026-04-22
+updated: 2026-12-21
 sources:
   - id: model-ecosystem
     type: wiki
@@ -24,6 +24,16 @@ tags: [comparison, ecosystem, model, openfleet, aicp, openarms, devops-control-p
 ---
 
 # Model — Ecosystem Architecture vs Four-Project Ecosystem
+
+> [!warning] Membership note — 2026-12-21
+> This comparison discusses the ecosystem including `OpenArms` ("the fifth
+> project"). OpenArms is **deprecated** per operator directive 2026-12-21
+> (verbatim, raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. The analysis below is retained as the historical/architectural
+> record (adding ≠ discarding); for current ecosystem state see
+> [[ecosystem/_index|Ecosystem index]] and the live anchors (sovereign-os +
+> selfdef).
 
 ## Summary
 

@@ -10,7 +10,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-12-21
 sources:
   - id: decision-consumer-runtime-signaling
     type: wiki
@@ -32,6 +32,16 @@ tags: [reference, mcp, runtime-signaling, consumer-declaration, integration-guid
 ---
 
 # MCP Runtime Signaling — Integration Guide for Consumers
+
+> [!warning] Membership note — 2026-12-21
+> The consumer-runtime table below lists `harness-openarms-v10`/`v11` values.
+> OpenArms is **deprecated** per operator directive 2026-12-21 (verbatim,
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. The `harness-openarms-*` values remain registered for historical
+> consumers (adding ≠ discarding — the config registry is not deleted), but new
+> consumers must not adopt them. Live ecosystem anchors: sovereign-os + selfdef
+> — see [[ecosystem/_index|Ecosystem index]].
 
 ## Summary
 
