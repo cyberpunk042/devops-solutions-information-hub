@@ -36,7 +36,9 @@ BGE-M3 + reranker (embed/rerank on the 4090 eGPU). The profile catalog has
 grown to 30 orchestration profiles across the qwen4/qwen38/qwythos/deepseek/GLM
 families — all post-dating the hub's 2026-07-02 handwritten routing catalog,
 whose doctrine (task × hardware tier) stands but whose concrete entries are
-superseded for live routing.
+superseded for live routing. **Operator quality verdict (2026-12-21): the
+currently-serving gpt-oss-120b and Nemotron-3-Nano-Omni-30B are bad; the good
+models are qwen flash next, qwen4, and bonsai 2.5.**
 
 > [!info] Why this page exists
 > Operator directive 2026-12-21 (verbatim): *"the second-brain /
@@ -48,6 +50,30 @@ superseded for live routing.
 > the 2026-12-21 ground-truth snapshot. It ages fast — re-verify against
 > `profiles/orchestration/` + `/etc/sovereign-os/active-runtime-profile` before
 > relying on it.
+
+## Operator quality verdict (2026-12-21, verbatim)
+
+> "gpt-oss-120b (oracle :8083), Nemotron-3-Nano-Omni-30B are bad. its the
+> qwen flash next and qwen4 and bonsai 2.5 that are good"
+
+| Verdict | Models |
+|---------|--------|
+| **BAD** | gpt-oss-120b (currently serving as oracle :8083), Nemotron-3-Nano-Omni-30B (currently serving as logic :8082) |
+| **GOOD** | **Qwen Flash-Next** (`Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S`, oracle candidate), **Qwen4** (`Qwen4-35B-A3B` NVFP4/GGUF, active candidate profile), **Bonsai 2.5** (operator's name; repo/vault hold the Ternary-Bonsai-27B-dspark
+family — F16/Q2_0/Q4_1 GGUFs + `bonsai-27b-test` experimental profile; no
+artifact literally named "2.5" found in the repo as of 2026-12-21, so the
+operator's naming is carried verbatim pending reconciliation) |
+
+**Standing rule: "what is serving" ≠ "what is good."** The tiers currently
+serving on the box carry models the operator has judged bad; the good models
+live in the profile catalog waiting to be qualified/activated. Do not present
+the serving table below as an endorsement.
+
+Repo-side corroboration (verified 2026-12-21): `qwen38-flash-next-256k` carries
+`readiness: ready` (passed 128K/230K retrieval + OpenClaw tool checks
+2026-10-06, with documented limits); `qwen4-nvfp4-dual-candidate` is
+readiness=candidate; `bonsai-27b-test` is an explicit benchmark-only profile
+("without substituting it for the requested Qwen coding profile").
 
 ## Active runtime profile (best current profile for sovereign-os)
 

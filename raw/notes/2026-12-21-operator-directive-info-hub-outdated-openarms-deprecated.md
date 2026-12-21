@@ -13,3 +13,15 @@ Captured 2026-12-21 (webchat, main session). Interpretation:
 2. Hub knowledge is stale on sovereign-os: latest models + best profile. Refresh
    from live ground truth (sovereign-os repo profiles/, active-runtime-profile,
    gateway tiers) into the hub.
+
+---
+
+## Follow-up (same session, 2026-12-21, verbatim)
+
+> "gpt-oss-120b (oracle :8083), Nemotron-3-Nano-Omni-30B are bad. its the
+> qwen flash next and qwen4 and bonsai 2.5 that are good"
+
+Operator quality verdict on the served models: gpt-oss-120b and
+Nemotron-3-Nano-Omni-30B are NOT good. The good models are **qwen flash next**,
+**qwen4**, and **bonsai 2.5**. The hub's current-state knowledge must carry
+this verdict — "what is serving" ≠ "what is good".

@@ -77,6 +77,12 @@ Three-GPU layout (SDD-993 supersession of the original dual-GPU plan):
   `profiles/orchestration/` (qwen38/qwen4/qwythos/deepseek/GLM families + focus variants).
 - Per-tier model swap on `trinity profile switch` + restart is real; N-models-per-card /
   new tiers from a profile is the SDD-903 reconciler arc (phases 0-1b done, 2-3 gated on live env).
+- **Operator quality verdict (2026-12-21, verbatim):** *"gpt-oss-120b (oracle :8083),
+  Nemotron-3-Nano-Omni-30B are bad. its the qwen flash next and qwen4 and bonsai
+  2.5 that are good."* Serving status ≠ quality endorsement; the good models are
+  Qwen Flash-Next (readiness: ready), Qwen4 (candidate), Bonsai (experimental).
+  See [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+  models & active profile (2026-12)]].
 
 ## What sovereign-os contributes to the ecosystem
 
