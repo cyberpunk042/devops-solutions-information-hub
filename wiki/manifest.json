@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-21T17:35:18.302506+00:00",
+  "generated": "2026-12-21T18:19:19.972034+00:00",
   "stats": {
-    "pages": 1266,
+    "pages": 1269,
     "domains": 26,
-    "sources": 305,
+    "sources": 308,
     "comparisons": 14,
     "relationships": 4660,
-    "tags_unique": 4518,
+    "tags_unique": 4525,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 209,
+      "1": 212,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 425,
+      "seed": 428,
       "growing": 348,
       "mature": 23
     }
@@ -42303,8 +42303,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T12:25:46-0500",
-      "updated": "2026-12-21T12:25:46-0500",
+      "created": "2026-12-21T13:10:46-0500",
+      "updated": "2026-12-21T13:10:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43878,8 +43878,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T12:25:46-0500",
-      "updated": "2026-12-21T12:25:46-0500",
+      "created": "2026-12-21T13:10:46-0500",
+      "updated": "2026-12-21T13:10:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -57616,6 +57616,47 @@
       ]
     },
     {
+      "path": "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector.md",
+      "slug": "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
+      "title": "Synthesis \u2014 Operator Directive (2026-04-09): Domain as Methodology Selector \u2014 Domain Is a Selection Condition, Not a Label",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "domain",
+        "methodology",
+        "meta-methodology",
+        "selection-conditions",
+        "methodology-framework",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "directive-2026-04-09-domain-as-methodology-selector",
+          "type": "directive",
+          "file": "raw/notes/2026-04-09-user-directive-domain-as-methodology-selector.md",
+          "title": "User directive \u2014 2026-04-09 \u2014 Domain as Methodology Selector ('domain is one of the thing we use for flexibility and different methodology and chain patterns')",
+          "description": "Verbatim operator directive plus logged interpretation: the wiki's `domain` field is not categorization \u2014 it is a selection condition for methodology model choice. Different domains carry different methodology chains, stage sequences, and artifact requirements. Domain is one selection dimension alongside task_type, scale, and project phase, connecting the directive to the Methodology Framework's 'model selection per condition' concept.",
+          "ingested": "2026-04-09"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Operator Directive (2026-04-09): Domain as Methodology Selector",
+        "Domain as Methodology Selector Directive (2026-04-09)"
+      ],
+      "relationships": []
+    },
+    {
       "path": "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml.md",
       "slug": "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
       "title": "Synthesis \u2014 Operator Directive (2026-04-09): OpenArms Methodology YAML as the Reference Model \u2014 Work Execution vs Project Observability, the 5-Stage Hard-Boundary Workflow, and the EPIC\u2192MODULE\u2192TASK Hierarchy",
@@ -59501,6 +59542,51 @@
           "target": "Claude Code Slash Commands (artemgetmann)"
         }
       ]
+    },
+    {
+      "path": "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze.md",
+      "slug": "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
+      "title": "Synthesis \u2014 Rules Meant to CURE, Not Cause Freeze (2026-05-04): The Operator's Original Statement of the Abdication-as-Freeze Failure Mode, and Its Custom-Model Payload",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct-verbatim",
+        "freeze-after-correction",
+        "abdication-as-freeze",
+        "rules-as-cure",
+        "agent-discipline",
+        "failure-taxonomy-class-9",
+        "custom-model-core",
+        "root-ghostproxy",
+        "second-brain",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "rules-meant-to-cure-not-cause-freeze-raw-note",
+          "type": "directive",
+          "file": "raw/notes/2026-05-04-rules-meant-to-cure-not-cause-freeze.md",
+          "title": "2026-05-04 \u2014 Operator directive: the rules are CURE, not cause of freeze",
+          "description": "Sacrosanct-verbatim operator directive (63 lines) issued after both this session and the prior /root session exhibited the same failure mode: durable safety rules (no unsolicited actions, think before act, augment don't overwrite, horse-and-driver, words sacrosanct) parsed together with operator frustration as a global STOP signal \u2014 the agent halts all movement, asks meta-questions, and produces walls of acknowledgment text while work sits on the table. The directive states the meta-rule: the rules EXIST to cure the freeze, not to cause it; they filter WHICH action is taken next, they never authorize halting all action. Includes the per-rule cure mapping, the two-pull analysis (halt vs move, where pull #1 wrongly wins), the five-point application procedure (rules do not authorize idle; filter then move; frustration \u2260 scope rejection; keep the plan visible in output; workshop vs output), and the operator's forward note that the custom-model customization core must bake in the cure-vs-freeze decision logic instead of relying on prose rules that get mis-applied as a STOP signal.",
+          "author": "Operator (sacrosanct verbatim)",
+          "ingested": "2026-05-04"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Rules Are Cure, Not Cause of Freeze",
+        "Rules-Meant-To-Cure-Not-Cause-Freeze Raw-Note Synthesis",
+        "Cure-vs-Freeze \u2014 The Original 2026-05-04 Operator Framing"
+      ],
+      "relationships": []
     },
     {
       "path": "sources/cross-domain/src-2026-05-05-blockers-srp-violation-systemic-rectification.md",
@@ -61818,6 +61904,47 @@
           "target": "Lesson \u2014 Second brain and projects CO-EVOLVE; neither is ever finished"
         }
       ]
+    },
+    {
+      "path": "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive.md",
+      "slug": "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
+      "title": "Synthesis \u2014 Operator Directive (2026-04-12): Folder Structure Maturity \u2014 the 00_inbox\u219204_principles Ladder and the >10-Items Scalability Rule",
+      "type": "source-synthesis",
+      "domain": "knowledge-systems",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "folder-structure",
+        "maturity",
+        "progressive-distillation",
+        "scalability",
+        "knowledge-architecture",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "directive-2026-04-12-folder-structure-maturity",
+          "type": "directive",
+          "file": "raw/notes/2026-04-12-folder-structure-maturity-directive.md",
+          "title": "Operator directive \u2014 2026-04-12 \u2014 Folder Structure Maturity ('everything structured... able to scale... when there is more than 10 folder and files in a folder')",
+          "description": "Verbatim operator directive specifying the maturity-based folder ladder for lessons (00_inbox \u2192 01_drafts{unrelated,related} \u2192 02_synthesized{unrelated,related} \u2192 03_lessons{validated/clusters,hypothesis} \u2192 04_principles{validated,hypothesis}), establishing principles as a NEW layer ABOVE lessons distilled from multiple validated lessons, the >10-items structural-emergence scalability rule, and the mandate that the same principle be embraced by other wiki branches (patterns, decisions, sources) to keep the vault clean and scalable.",
+          "ingested": "2026-04-12"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Operator Directive (2026-04-12): Folder Structure Maturity",
+        "Folder Structure Maturity Directive (2026-04-12)"
+      ],
+      "relationships": []
     },
     {
       "path": "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives.md",
@@ -80726,7 +80853,7 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 383,
+      "page_count": 385,
       "relationship_count": 2056
     },
     "ai-agents": {
@@ -80762,7 +80889,7 @@
       "relationship_count": 60
     },
     "knowledge-systems": {
-      "page_count": 34,
+      "page_count": 35,
       "relationship_count": 208
     },
     "build-pipeline": {
@@ -82321,6 +82448,7 @@
       "sources/ai-agents/src-openarms-methodology-scan",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
+      "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-13-sdlc-methodology-layer-correction-directives",
@@ -83133,6 +83261,7 @@
       "log/2026-05-04-session-log-custom-tailored-model-mission-and-root-ghostproxy-pain-point",
       "log/2026-05-08-sister-project-investigation-kickoff-spec-root-ghostproxy-foundational-triplet-adaptation",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
       "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline",
       "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode",
       "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
@@ -83385,6 +83514,7 @@
       "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
       "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
       "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
@@ -85156,6 +85286,7 @@
       "comparisons/cross-domain-patterns",
       "domains/knowledge-systems/pkm-theory/second-brain-architecture",
       "patterns/03_validated/architecture/progressive-distillation",
+      "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "sources/knowledge-systems/src-second-brain-pkm-research",
       "spine/models/depth/model-knowledge-evolution",
       "spine/models/depth/model-second-brain"
@@ -85755,6 +85886,7 @@
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
+      "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
@@ -85781,6 +85913,7 @@
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
       "sources/cross-domain/src-2026-05-05-blockers-srp-violation-systemic-rectification",
       "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
       "sources/cross-domain/src-2026-05-05-governance-layer-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipline",
@@ -85810,6 +85943,7 @@
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
       "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution",
+      "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives",
       "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep",
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
@@ -86117,6 +86251,7 @@
       "decisions/02_validated/methodology/methodology-framework-design-decisions",
       "domains/cross-domain/methodology-framework/methodology-framework",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
+      "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback"
     ],
     "stages": [
@@ -87011,6 +87146,7 @@
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
+      "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
@@ -87032,6 +87168,7 @@
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
       "sources/cross-domain/src-2026-05-05-blockers-srp-violation-systemic-rectification",
       "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
       "sources/cross-domain/src-2026-05-05-governance-layer-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipline",
@@ -87072,6 +87209,7 @@
       "sources/ecosystem-projects/src-openfleet-core-project-docs",
       "sources/ecosystem-projects/src-openfleet-fleet-architecture",
       "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution",
+      "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep",
       "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion",
       "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission",
@@ -87726,7 +87864,8 @@
     ],
     "scalability": [
       "domains/cross-domain/methodology-framework/three-pm-levels",
-      "lessons/04_principles/hypothesis/right-process-for-right-context-the-goldilocks-imperative"
+      "lessons/04_principles/hypothesis/right-process-for-right-context-the-goldilocks-imperative",
+      "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive"
     ],
     "traceability": [
       "domains/cross-domain/methodology-framework/three-pm-levels"
@@ -88189,6 +88328,7 @@
     "maturity": [
       "domains/knowledge-systems/pkm-theory/knowledge-evolution-pipeline",
       "patterns/03_validated/architecture/progressive-distillation",
+      "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "spine/models/depth/model-knowledge-evolution",
       "spine/standards/model-standards/model-knowledge-evolution-standards"
     ],
@@ -89489,10 +89629,12 @@
       "lessons/01_drafts/freeze-after-correction-is-class-9-of-agent-failure-taxonomy-abdication-as-freeze"
     ],
     "freeze-after-correction": [
-      "lessons/01_drafts/freeze-after-correction-is-class-9-of-agent-failure-taxonomy-abdication-as-freeze"
+      "lessons/01_drafts/freeze-after-correction-is-class-9-of-agent-failure-taxonomy-abdication-as-freeze",
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze"
     ],
     "abdication-as-freeze": [
-      "lessons/01_drafts/freeze-after-correction-is-class-9-of-agent-failure-taxonomy-abdication-as-freeze"
+      "lessons/01_drafts/freeze-after-correction-is-class-9-of-agent-failure-taxonomy-abdication-as-freeze",
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze"
     ],
     "forward-not-backward": [
       "lessons/01_drafts/freeze-after-correction-is-class-9-of-agent-failure-taxonomy-abdication-as-freeze"
@@ -91277,6 +91419,7 @@
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
+      "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
@@ -91325,6 +91468,7 @@
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
       "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution",
+      "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives",
       "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep",
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
@@ -91338,6 +91482,7 @@
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
+      "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
@@ -91381,6 +91526,7 @@
       "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
       "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation",
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
+      "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives",
       "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep",
       "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion",
@@ -96363,9 +96509,16 @@
     ],
     "methodology-framework": [
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
+      "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-13-domain-chains-bias-directive",
       "sources/cross-domain/src-2026-04-13-sdlc-methodology-layer-correction-directives"
+    ],
+    "domain": [
+      "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector"
+    ],
+    "selection-conditions": [
+      "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector"
     ],
     "task-hierarchy": [
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
@@ -96490,7 +96643,8 @@
     ],
     "agent-discipline": [
       "sources/cross-domain/src-2026-04-15-directive-answer-then-present-or-ask",
-      "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations"
+      "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze"
     ],
     "conflation-drift": [
       "sources/cross-domain/src-2026-04-15-directive-execution-mode-is-consumer-property-not-project"
@@ -96716,8 +96870,18 @@
     ],
     "sacrosanct-verbatim": [
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
       "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive"
+    ],
+    "rules-as-cure": [
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze"
+    ],
+    "failure-taxonomy-class-9": [
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze"
+    ],
+    "custom-model-core": [
+      "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze"
     ],
     "srp-violation": [
       "sources/cross-domain/src-2026-05-05-blockers-srp-violation-systemic-rectification"
@@ -97260,6 +97424,12 @@
     ],
     "interface-parity": [
       "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution"
+    ],
+    "folder-structure": [
+      "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive"
+    ],
+    "knowledge-architecture": [
+      "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive"
     ],
     "genericize": [
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives"
