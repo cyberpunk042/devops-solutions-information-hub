@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T17:34:14.438551+00:00",
+  "generated": "2026-12-21T17:35:18.302506+00:00",
   "stats": {
     "pages": 1266,
     "domains": 26,
@@ -20109,7 +20109,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "multi-channel",
@@ -20675,7 +20675,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "openarms",
@@ -20694,6 +20694,13 @@
           "file": "raw/articles/openarms-readme.md",
           "title": "OpenArms \u2014 Project Documentation",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": 2,

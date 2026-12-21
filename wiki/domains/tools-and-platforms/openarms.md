@@ -9,17 +9,35 @@ domain: tools-and-platforms
 status: synthesized
 confidence: authoritative
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-21
 sources:
   - id: src-openarms-local
     type: documentation
     file: raw/articles/openarms-readme.md
     title: OpenArms — Project Documentation
     ingested: 2026-04-08
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
 tags: [openarms, ai-assistant, messaging, plugin-sdk, multi-channel, gateway, sandbox, media-pipeline]
 ---
 
 # OpenArms
+
+> [!warning] DEPRECATED — 2026-12-21 (historical record only)
+> Per operator directive 2026-12-21 (verbatim, raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"the second-brain / devops-information-hub is outdated, it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*.
+> OpenArms is **retired** — no longer an ecosystem member or a live routing
+> target. The live anchors are sovereign-os + selfdef; see
+> [[ecosystem/_index|Ecosystem index]] and
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> models & active profile (2026-12)]]. All content below is retained verbatim
+> as the historical/architectural record (adding ≠ discarding); its enforcement
+> lessons remain valid only as a validated subset. Do not treat any
+> architecture, integration plan, or channel list on this page as current state.
 
 ## Summary
 

@@ -9,7 +9,7 @@ domain: tools-and-platforms
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-21
 sources:
   - id: src-openarms-local
     type: documentation
@@ -20,6 +20,14 @@ tags: [multi-channel, ai-assistant, messaging, openarms, gateway, telegram, disc
 ---
 
 # Multi-Channel AI Agent Access
+
+> [!warning] Status update — 2026-12-21
+> The OpenArms implementation described below is **deprecated** per operator
+> directive 2026-12-21 ("an old idea no longer needed" — verbatim in
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+> The *pattern* (gateway-routed multi-channel agent access) remains a valid
+> design reference, but it is no longer live on this fleet; see
+> [[ecosystem/_index|Ecosystem index]] and [[openarms|OpenArms (deprecated)]].
 
 ## Summary
 
