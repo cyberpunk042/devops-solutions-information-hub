@@ -10,8 +10,9 @@ confidence: medium
 maturity: seed
 authorship: agent-authored
 created: 2026-05-15
-updated: 2026-05-15
-last_reviewed: 2026-05-15
+updated: 2026-12-21
+last_reviewed: 2026-12-21
+authorship_note: "agent-authored draft; 2026-12-21 OpenArms-deprecation banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
   - id: agt-synthesis
     type: wiki
@@ -41,6 +42,16 @@ tags: [cross-project, cross-domain, agt, microsoft-agent-governance-toolkit, ope
 ---
 
 # Cross-Project Consolidation Candidate — AGT Cascade Trio
+
+> [!warning] Status update — 2026-12-21
+> OpenArms is **deprecated** per operator directive 2026-12-21 ("an old idea no
+> longer needed" — verbatim in
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+> Q75 (Agent Mesh ↔ OpenArms) is therefore moot as a live decision — it survives
+> as historical record. The shared decision-shape named below (adopt-as-substrate
+> unless load-bearing differentiator) remains the transferable insight for the
+> live ecosystem members (OpenClaw, OpenFleet, AICP). See [[openarms|OpenArms
+> (deprecated)]].
 
 ## Summary
 

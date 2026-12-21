@@ -8,8 +8,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-21
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
   - id: methodology-model
     type: wiki
     file: wiki/spine/models/foundation/model-methodology.md
@@ -26,6 +31,15 @@ tags: [ai-agents, methodology, consumption, integration, second-brain, guide]
 ---
 
 # How AI Agents Consume the Methodology Wiki
+
+> [!warning] Status update — 2026-12-21
+> OpenArms is **deprecated** per operator directive 2026-12-21 ("an old idea no
+> longer needed" — verbatim in
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+> The consumption path described below is channel-agnostic and remains valid for
+> the live ecosystem members; OpenArms references in the original text are
+> historical, kept verbatim per adding≠discarding. See [[openarms|OpenArms
+> (deprecated)]].
 
 ## Summary
 

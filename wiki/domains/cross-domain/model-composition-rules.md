@@ -8,7 +8,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-11
-updated: 2026-04-13
+updated: 2026-12-21
 sources:
   - id: methodology-framework
     type: wiki
@@ -24,6 +24,15 @@ tags: [methodology, composition, models, recursive, multi-track]
 ---
 
 # Model Composition Rules
+
+> [!warning] Status update — 2026-12-21
+> OpenArms is **deprecated** per operator directive 2026-12-21 ("an old idea no
+> longer needed" — verbatim in
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+> The `openarms-methodology` source in the frontmatter is a historical citation
+> retained verbatim per adding≠discarding; the composition rules themselves are
+> project-agnostic and remain valid for live ecosystem members. See
+> [[openarms|OpenArms (deprecated)]].
 
 ## Summary
 

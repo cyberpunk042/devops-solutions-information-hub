@@ -8,8 +8,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-21
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
   - id: mega-vision
     type: directive
     file: raw/notes/2026-04-12-mega-vision-directive.md
@@ -29,6 +34,17 @@ tags: [requirements, second-brain, integration, full-chain, goldilocks, methodol
 ---
 
 # Second Brain Integration System — Full Chain Requirements
+
+> [!warning] Status update — 2026-12-21
+> OpenArms is **deprecated** per operator directive 2026-12-21 ("an old idea no
+> longer needed" — verbatim in
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+> The integration-chain requirements below (FR-B8, FR-F3/F4, AC-1, etc.) named
+> OpenArms as the chain-proof project; with OpenArms retired, the full-chain
+> demonstration must run against a live project instead. All original text and
+> April-2026 status assessments are kept verbatim per adding≠discarding — they
+> are historical evidence, not current state. See [[openarms|OpenArms
+> (deprecated)]].
 
 ## Summary
 
