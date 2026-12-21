@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-21T18:19:19.972034+00:00",
+  "generated": "2026-12-21T19:50:03.809166+00:00",
   "stats": {
-    "pages": 1269,
+    "pages": 1272,
     "domains": 26,
-    "sources": 308,
+    "sources": 311,
     "comparisons": 14,
-    "relationships": 4660,
-    "tags_unique": 4525,
+    "relationships": 4664,
+    "tags_unique": 4535,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 212,
+      "1": 215,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 428,
+      "seed": 431,
       "growing": 348,
       "mature": 23
     }
@@ -14243,8 +14243,8 @@
       "status": "draft",
       "confidence": "medium",
       "created": "2026-05-15",
-      "updated": "2026-05-15",
-      "last_reviewed": "2026-05-15",
+      "updated": "2026-12-21",
+      "last_reviewed": "2026-12-21",
       "tags": [
         "cross-project",
         "cross-domain",
@@ -14848,7 +14848,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "ai-agents",
@@ -14859,6 +14859,13 @@
         "guide"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "methodology-model",
           "type": "wiki",
@@ -14930,7 +14937,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "requirements",
@@ -14941,6 +14948,13 @@
         "methodology"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "mega-vision",
           "type": "directive",
@@ -17100,7 +17114,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-11",
-      "updated": "2026-04-13",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "methodology",
@@ -42303,8 +42317,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T13:10:46-0500",
-      "updated": "2026-12-21T13:10:46-0500",
+      "created": "2026-12-21T14:40:46-0500",
+      "updated": "2026-12-21T14:40:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43878,8 +43892,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T13:10:46-0500",
-      "updated": "2026-12-21T13:10:46-0500",
+      "created": "2026-12-21T14:40:46-0500",
+      "updated": "2026-12-21T14:40:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59305,6 +59319,51 @@
       ]
     },
     {
+      "path": "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest.md",
+      "slug": "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
+      "title": "Synthesis \u2014 Operator Directive (2026-04-22): Ingest Kimi K2.6 Properly + Hardware Update (64 GB RAM in ~1 day, \u226564 GB swap on RAID 0 NVMe)",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "verbatim",
+        "sacrosanct",
+        "kimi-k2-6",
+        "moonshot",
+        "open-weight",
+        "hardware-update",
+        "raid-0-nvme",
+        "swap",
+        "disk-offload",
+        "openrouter",
+        "post-anthropic",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "2026-04-22-directive-kimi-k2-6-ingest",
+          "type": "directive",
+          "file": "raw/notes/2026-04-22-directive-kimi-k2-6-ingest.md",
+          "title": "Operator directive \u2014 2026-04-22 \u2014 Ingest Kimi K2.6 + Hardware Update (verbatim)",
+          "description": "Verbatim operator directive log (2026-04-22): 'I also hear about this KIMI thing that would even highly beat Opus 4.7 and 5.4 now... Lets do our research properly', plus the hardware update (64 GB RAM landing in ~1 day; at least the same amount as swap on RAID 0 NVMe SSDs). The note records the session's actions (4 WebSearch + 4 WebFetch, synthesis verdict: K2.6 is a real Opus-class agentic competitor at ~1/20th cost, MIT-licensed, open weights via Unsloth/ubergarm GGUF quants from 340 GB Q2 to 2.05 TB BF16; deployment path: OpenRouter $0.80/$3.50 per M tokens today, local KTransformers disk-offload once 64 GB RAM lands), the principles applied (Infrastructure > Instructions; Declarations Aspirational Until Verified \u2014 vendor benchmark claims captured with evidence trail, independent verification PENDING), and six cross-ref anchors.",
+          "ingested": "2026-04-22"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Kimi K2.6 Ingest Directive",
+        "Operator Directive \u2014 Kimi K2.6 + Hardware Update (2026-04-22)"
+      ],
+      "relationships": []
+    },
+    {
       "path": "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim.md",
       "slug": "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "title": "Synthesis \u2014 Operator Directives (2026-04-24): The Retroactive Verbatim Log of the Brain-Distillation Failure \u2014 'We Broke the Brain by Splitting Too Much' \u2014 the Earliest Forensic Record of the Self-Reference Drift Arc",
@@ -59427,6 +59486,47 @@
           "target": "Synthesis \u2014 Operator Directive (2026-05-04): Custom-Tailored Model Group (MoE + Intelligence Layer) + root-ghostproxy"
         }
       ]
+    },
+    {
+      "path": "sources/cross-domain/src-2026-05-04-new-machine-context-load.md",
+      "slug": "sources/cross-domain/src-2026-05-04-new-machine-context-load",
+      "title": "Synthesis \u2014 Operator Directive (2026-05-04): New-Machine Context Load \u2014 'Gather a Strong Context', 30+ Operations, Possible Project Adaptation for the New /root System Structure",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "verbatim",
+        "sacrosanct",
+        "context-load",
+        "new-machine",
+        "adaptation",
+        "gateway-orient",
+        "operating-procedure",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "2026-05-04-new-machine-context-load",
+          "type": "directive",
+          "file": "raw/notes/2026-05-04-new-machine-context-load.md",
+          "title": "Operator directive 2026-05-04 \u2014 new machine context load + possible project adaptation (verbatim)",
+          "description": "Verbatim operator directive (sacrosanct) from 2026-05-04: 'Lets gather a strong context. this is a new machine with a new root project /root but first we need to load into context this project knowledge. 30+ Operations go. we might need to adapt this project itself too since its a new system structure and type'. The note decomposes the directive without paraphrasing it (sequencing: load THIS project's knowledge before anything else; '30+ Operations go' = execute, not propose; adaptation is a possibility flag, not a decision) and records how to apply it (gateway orient first; behave FROM the project \u2014 gateway/pipeline/view/stats/MCP catalog as the operating system; do not collapse 'we might need to adapt' into 'we are adapting'; surface findings, the operator decides).",
+          "ingested": "2026-05-04"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 New-Machine Context Load Directive",
+        "Operator Directive \u2014 New Machine Context Load (2026-05-04)"
+      ],
+      "relationships": []
     },
     {
       "path": "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives.md",
@@ -61233,6 +61333,65 @@
         "root-modules Rename Sister-Key + Profile Path"
       ],
       "relationships": []
+    },
+    {
+      "path": "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+      "slug": "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
+      "title": "Synthesis \u2014 Operator Directive (2026-12-21): The Hub Is Outdated \u2014 OpenArms Deprecated, Sovereign-OS Model Knowledge Stale, 'What Is Serving' \u2260 'What Is Good'",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "hub-currency",
+        "openarms-deprecated",
+        "sovereign-os",
+        "model-routing",
+        "serving-vs-quality",
+        "layered-deprecation",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "operator-directive-2026-12-21-info-hub-outdated-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated; latest models / best profile for sovereign-os (verbatim)",
+          "description": "Verbatim operator directive captured 2026-12-21 (webchat, main session): the second-brain / devops-information-hub is outdated \u2014 it still talks about OpenArms, which is deprecated ('an old idea no longer needed'), and the hub's model knowledge (latest models / best profile for sovereign-os) is stale. A same-session follow-up adds an operator quality verdict on the served models: gpt-oss-120b and Nemotron-3-Nano-Omni-30B are bad; qwen flash next, qwen4, and bonsai 2.5 are good.",
+          "ingested": "2026-12-21"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Hub-Outdated Directive (2026-12-21)",
+        "Operator Directive 2026-12-21 \u2014 hub outdated, OpenArms deprecated"
+      ],
+      "relationships": [
+        {
+          "verb": "DERIVED FROM",
+          "target": "Raw Note \u2014 Operator Directive 2026-12-21 (hub outdated, OpenArms deprecated)"
+        },
+        {
+          "verb": "SUPERSEDES",
+          "target": "Concept \u2014 OpenArms (deprecated)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Reference \u2014 Sovereign-OS Current Models & Active Profile (2026-12)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Operator Directive (2026-04-15): OpenArms Was Dumb Development"
+        }
+      ]
     },
     {
       "path": "sources/cross-domain/src-openarms-first-consumer-integration-feedback-2026-04-16.md",
@@ -76629,7 +76788,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-13",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "ecosystem",
@@ -80853,8 +81012,8 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 385,
-      "relationship_count": 2056
+      "page_count": 388,
+      "relationship_count": 2060
     },
     "ai-agents": {
       "page_count": 149,
@@ -82703,6 +82862,7 @@
       "comparisons/kimi-k2-6-access-paths-openrouter-ollama-cloud-local",
       "log/2026-04-22-openrouter-k2-6-day-1-setup-procedure",
       "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff",
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/src-2026-04-22-directive-post-anthropic-self-autonomous-plan",
       "sources/src-aicp-cloud-spend-scenarios-2026-04-24",
       "sources/src-aicp-model-ecosystem-full-map-2026-04-24",
@@ -82723,6 +82883,7 @@
       "log/2026-04-22-openrouter-k2-6-day-1-setup-procedure",
       "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff",
       "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/src-2026-04-22-directive-post-anthropic-self-autonomous-plan",
       "sources/src-aicp-cloud-spend-scenarios-2026-04-24",
       "sources/src-aicp-model-ecosystem-full-map-2026-04-24",
@@ -82790,6 +82951,7 @@
       "log/2026-05-04-session-log-custom-tailored-model-mission-and-root-ghostproxy-pain-point",
       "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff",
       "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/src-2026-04-22-directive-post-anthropic-self-autonomous-plan",
       "spine/learning-paths/custom-tailored-senior-engineer-tier-model-group-2026-05-04",
       "spine/learning-paths/post-anthropic-3-layer-stack-2026-04-28",
@@ -82822,7 +82984,8 @@
     "disk-offload": [
       "backlog/epics/pre-milestone/E008-local-k2-6-offline-frontier-tier",
       "backlog/modules/e008-m001-ktransformers-install-and-config",
-      "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad"
+      "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest"
     ],
     "opencode": [
       "backlog/epics/pre-milestone/E009-harness-neutrality-and-opencode-parity",
@@ -83587,6 +83750,7 @@
       "log/ops/upkeep-2026-12-21",
       "runbooks/m060-mirror-export-publish-anomalies",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
       "sources/src-2026-05-18-ultimate-exploitation-avx-deterministic-cortex-runtime",
       "sources/src-sain-01-sovereign-node-spec",
       "spine/doctrine/peace-machine-and-core-law"
@@ -85909,8 +86073,10 @@
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
+      "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
       "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
@@ -85942,6 +86108,7 @@
       "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation",
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
       "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution",
       "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives",
@@ -87164,8 +87331,10 @@
       "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
+      "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
       "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
@@ -87199,6 +87368,7 @@
       "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation",
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
       "sources/cross-domain/src-openarms-first-consumer-integration-feedback-2026-04-16",
       "sources/devops/src-2026-05-05-bash-multiline-for-loop-variable-expansion-finding-not-reproduced",
       "sources/devops/src-openarms-methodology-yaml-full-reference",
@@ -87353,7 +87523,8 @@
     "model-routing": [
       "domains/ai-models/reference-local-model-routing-catalog",
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
-      "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim"
+      "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
     ],
     "complexity-routing": [
       "domains/ai-models/reference-local-model-routing-catalog"
@@ -90831,7 +91002,8 @@
     ],
     "adaptation": [
       "lessons/04_principles/hypothesis/right-process-for-right-context-the-goldilocks-imperative",
-      "log/2026-05-04-new-machine-context-load-and-adaptation-findings"
+      "log/2026-05-04-new-machine-context-load-and-adaptation-findings",
+      "sources/cross-domain/src-2026-05-04-new-machine-context-load"
     ],
     "right-process": [
       "lessons/04_principles/hypothesis/right-process-for-right-context-the-goldilocks-imperative"
@@ -91003,6 +91175,7 @@
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards",
       "sources/ai-models/src-sebastianraschka-llm-architecture-gallery",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/tools-integration/src-deepseek-v4-token-wise-compression-dsa-sparse-attention-1m-context-default-2026-04",
       "sources/tools-integration/src-gpt-oss-openai-open-weight-moe",
       "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm",
@@ -91395,7 +91568,8 @@
       "log/2026-05-04/system/2026-05-04-custom-tailored-model-group-and-root-ghostproxy-pain-point"
     ],
     "new-machine": [
-      "log/2026-05-04-new-machine-context-load-and-adaptation-findings"
+      "log/2026-05-04-new-machine-context-load-and-adaptation-findings",
+      "sources/cross-domain/src-2026-05-04-new-machine-context-load"
     ],
     "ghostproxy": [
       "log/2026-05-04-new-machine-context-load-and-adaptation-findings"
@@ -91439,8 +91613,10 @@
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
+      "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-05-blockers-srp-violation-systemic-rectification",
       "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
@@ -91467,6 +91643,7 @@
       "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation",
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
       "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution",
       "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives",
@@ -91499,8 +91676,10 @@
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
+      "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-05-blockers-srp-violation-systemic-rectification",
       "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
@@ -91526,6 +91705,7 @@
       "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
       "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation",
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
       "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives",
       "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep",
@@ -96825,6 +97005,20 @@
     "declarations-are-aspirational": [
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility"
     ],
+    "moonshot": [
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
+      "sources/tools-integration/src-kimi-k2-6-claude-code-ollama-cloud",
+      "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm"
+    ],
+    "hardware-update": [
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest"
+    ],
+    "raid-0-nvme": [
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest"
+    ],
+    "swap": [
+      "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest"
+    ],
     "retroactive-log": [
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim"
     ],
@@ -96855,6 +97049,15 @@
     ],
     "cypher-decypher": [
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher"
+    ],
+    "context-load": [
+      "sources/cross-domain/src-2026-05-04-new-machine-context-load"
+    ],
+    "gateway-orient": [
+      "sources/cross-domain/src-2026-05-04-new-machine-context-load"
+    ],
+    "operating-procedure": [
+      "sources/cross-domain/src-2026-05-04-new-machine-context-load"
     ],
     "taxonomy-extension": [
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives"
@@ -97353,6 +97556,18 @@
     ],
     "cross-repo": [
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path"
+    ],
+    "hub-currency": [
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
+    ],
+    "openarms-deprecated": [
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
+    ],
+    "serving-vs-quality": [
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
+    ],
+    "layered-deprecation": [
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
     ],
     "adoption-tiers": [
       "sources/cross-domain/src-openarms-first-consumer-integration-feedback-2026-04-16",
@@ -99453,10 +99668,6 @@
     ],
     "free-tier": [
       "sources/tools-integration/src-inference-provider-landscape-2026"
-    ],
-    "moonshot": [
-      "sources/tools-integration/src-kimi-k2-6-claude-code-ollama-cloud",
-      "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm"
     ],
     "agent-swarm": [
       "sources/tools-integration/src-kimi-k2-6-claude-code-ollama-cloud",
@@ -101952,6 +102163,12 @@
       ]
     },
     {
+      "target": "Concept \u2014 OpenArms",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-12-21): The Hub Is Outdated \u2014 OpenArms Deprecated, Sovereign-OS Model Knowledge Stale, 'What Is Serving' \u2260 'What Is Good'"
+      ]
+    },
+    {
       "target": "Concept \u2014 Profile Integration into the Knowledge",
       "referenced_by": [
         "Synthesis \u2014 Operator Correction (2026-05-09, turn 5): Every Project Authors Its OWN Profile \u2014 /opt's Unique Scope Is the Meta-Layer (Standards \u00b7 Model \u00b7 Integration \u00b7 Super-Models) \u2014 Do Not Lose Yourself",
@@ -104263,11 +104480,23 @@
       ]
     },
     {
+      "target": "Raw Note \u2014 Operator Directive 2026-12-21",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-12-21): The Hub Is Outdated \u2014 OpenArms Deprecated, Sovereign-OS Model Knowledge Stale, 'What Is Serving' \u2260 'What Is Good'"
+      ]
+    },
+    {
       "target": "Readiness vs Progress",
       "referenced_by": [
         "Structural Compliance Is Not Operational Compliance \u2014 Compliance Checkers Measure Presence, Not Depth",
         "Artifact Path Verification at Gate Close",
         "Hierarchical Metrics Fail on Sparse Coverage"
+      ]
+    },
+    {
+      "target": "Reference \u2014 Sovereign-OS Current Models & Active Profile",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-12-21): The Hub Is Outdated \u2014 OpenArms Deprecated, Sovereign-OS Model Knowledge Stale, 'What Is Serving' \u2260 'What Is Good'"
       ]
     },
     {
@@ -105110,7 +105339,8 @@
     {
       "target": "Synthesis \u2014 Operator Directive (2026-04-15): OpenArms Was Dumb Development",
       "referenced_by": [
-        "Synthesis \u2014 Operator Directive (2026-04-15): No Lowering to Sister Level + Consumption-Diff Tracking by Default \u2014 the Higher-Ground Charter and the new-by-default/all-opt-in Tool Rule"
+        "Synthesis \u2014 Operator Directive (2026-04-15): No Lowering to Sister Level + Consumption-Diff Tracking by Default \u2014 the Higher-Ground Charter and the new-by-default/all-opt-in Tool Rule",
+        "Synthesis \u2014 Operator Directive (2026-12-21): The Hub Is Outdated \u2014 OpenArms Deprecated, Sovereign-OS Model Knowledge Stale, 'What Is Serving' \u2260 'What Is Good'"
       ]
     },
     {

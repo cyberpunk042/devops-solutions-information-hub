@@ -10,7 +10,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-13
+updated: 2026-12-21
 sources:
   - id: src-openfleet-local
     type: documentation
@@ -21,6 +21,17 @@ tags: [ecosystem, model, openfleet, aicp, openarms, devops-control-plane, multi-
 ---
 
 # Model — Ecosystem Architecture
+
+> [!warning] Ecosystem membership change — 2026-12-21
+> OpenArms is **deprecated** per operator directive 2026-12-21 (*"an old idea
+> no longer needed"* — verbatim in
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> This page's 5-project topology (incl. the OpenArms layer) is retained verbatim
+> as the historical/architectural record (adding ≠ discarding); the *generic* ecosystem
+> patterns remain valid. Live anchors are the operator's two ultimate solutions —
+> **sovereign-os + selfdef** — see [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms (deprecated)]].
+
 ## Summary
 
 The Ecosystem Architecture model describes how multiple projects form a self-sustaining system where each project has a single primary role and defined integration points. Projects integrate via files and shared protocols, not tightly coupled APIs — enabling independent evolution while maintaining system coherence. The model defines HOW projects form ecosystems — the patterns, integration points, and knowledge flows that apply regardless of which projects are involved. This ecosystem's 5-project topology is one instance of these patterns. ==This model is the map of the entire ecosystem: understand it to understand why every other spine model exists.==
