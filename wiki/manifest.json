@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-21T15:58:16.349729+00:00",
+  "generated": "2026-12-21T17:34:14.438551+00:00",
   "stats": {
-    "pages": 1262,
+    "pages": 1266,
     "domains": 26,
-    "sources": 303,
+    "sources": 305,
     "comparisons": 14,
-    "relationships": 4648,
-    "tags_unique": 4508,
+    "relationships": 4660,
+    "tags_unique": 4518,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 206,
+      "1": 209,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 422,
+      "seed": 425,
       "growing": 348,
       "mature": 23
     }
@@ -13364,6 +13364,83 @@
         {
           "verb": "CONTRADICTS",
           "target": "Task Lifecycle Stage-Gating"
+        }
+      ]
+    },
+    {
+      "path": "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state.md",
+      "slug": "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
+      "title": "AI Authority-Partition Patterns \u2014 Operator-Selected Permission Tiers and Hook-Readable Active State",
+      "type": "concept",
+      "domain": "ai-infrastructure",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "permission-modes",
+        "authority-tiers",
+        "think-edit-act",
+        "mechanical-enforcement",
+        "hooks",
+        "state-yaml",
+        "stage-gate",
+        "routing",
+        "aicp",
+        "ai-infrastructure",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "aicp-three-permission-modes-draft",
+          "type": "article",
+          "file": "raw/articles/from-aicp/patterns/01_drafts/three-permission-modes-think-edit-act.md",
+          "title": "Pattern: Three Permission Modes (Think / Edit / Act) \u2014 AICP contribution draft (2026-04-18)",
+          "description": "AICP's pattern spec for partitioning AI authority into three operator-selected, monotonically ordered tiers (Think \u2282 Edit \u2282 Act), mechanically enforced server-side, and used as the primary routing dimension correlated with cost-of-mistake (profiles set force_cloud_modes: [edit, act]). Includes the pattern reference card (per-mode MAY/MAY-NOT + default backend), four correctness properties, four instances (AICP CLAUDE.md/AGENTS.md, profiles' force_cloud_modes, aicp/guardrails/, Claude Code Plan Mode as cross-platform validation), when-to-apply/when-NOT, tradeoffs, and four documented failure modes."
+        },
+        {
+          "id": "aicp-active-state-decision-draft",
+          "type": "article",
+          "file": "raw/articles/from-aicp/decisions/01_drafts/aicp-active-state-mechanism-for-hooks.md",
+          "title": "Decision: AICP active-state mechanism \u2014 `.aicp/state.yaml` per-repo with git-branch fallback (AICP contribution draft, 2026-04-18)",
+          "description": "AICP's 184-line decision resolving the Layer-B blocker 'what task + stage am I in right now?': `.aicp/state.yaml` per repo (gitignored; active_task / active_stage / mode / updated) as primary source of truth, git-branch-name inference (^(feat|fix|refactor|docs|chore|test)/T<id>- \u2192 task file \u2192 current_stage frontmatter) as advisory fallback, and a no-active-task sentinel (Layer A rules only) as final fallback. Five rejected alternatives argued: global ~/.aicp/active-task.json, pure branch inference, state-file-only, .env embedding, SQLite/daemon."
+        },
+        {
+          "id": "src-aicp-contribution-drafts-enforcement-runtime",
+          "type": "article",
+          "file": "wiki/sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18.md",
+          "title": "Existing vault synthesis of the five-draft enforcement+runtime cluster (2026-04-18)",
+          "description": "Prior synthesis covering the same cluster at cluster level; this page extracts the two authority/state patterns as transferable domain concepts."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Permission Modes + Active State Patterns",
+        "Monotonic Authority Tiers (Think / Edit / Act)"
+      ],
+      "relationships": [
+        {
+          "verb": "DERIVED FROM",
+          "target": "Synthesis \u2014 AICP Contribution Drafts: Enforcement + Runtime Cluster (2026-04-18)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 AICP 4-Tier Router (2026-04-18)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 AICP Profile Coordination Bundle (2026-04-18)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 AICP Reliability Stack (2026-04-19)"
+        },
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Stage-Gate Methodology"
         }
       ]
     },
@@ -42219,8 +42296,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T10:55:43-0500",
-      "updated": "2026-12-21T10:55:43-0500",
+      "created": "2026-12-21T12:25:46-0500",
+      "updated": "2026-12-21T12:25:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43332,6 +43409,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-21T115047.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-21T115047",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-21T11:45:46-0500",
+      "updated": "2026-12-21T11:45:46-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -43771,8 +43871,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T10:55:43-0500",
-      "updated": "2026-12-21T10:55:43-0500",
+      "created": "2026-12-21T12:25:46-0500",
+      "updated": "2026-12-21T12:25:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -60293,6 +60393,61 @@
       "relationships": []
     },
     {
+      "path": "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call.md",
+      "slug": "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
+      "title": "Synthesis \u2014 Operator Directive (2026-05-09, turn 3): SDD \u2194 Skills \u2194 Context/Context-Injection \u2194 Hooks \u2194 Harness Overlap Heavily \u2014 Need a Clear View + Vision + Integration Everywhere (Wiki LLM \u00b7 PM Tools \u00b7 Claude OS \u00b7 Multica \u00b7 OpenClaw \u00b7 Claude Code \u00b7 OpenCode)",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "2026-12-21",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "e024",
+        "sdd",
+        "skills",
+        "context-engineering",
+        "context-injection",
+        "hooks",
+        "harness-engineering",
+        "unification-synthesis",
+        "integration-everywhere",
+        "multi-tool-portability",
+        "claude-os",
+        "multica",
+        "openclaw",
+        "claude-code",
+        "opencode",
+        "no-conflate-guard",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "operator-directive-2026-05-09-turn-3",
+          "type": "directive",
+          "file": "raw/notes/2026-05-09-operator-directive-sdd-skills-context-hooks-harness-overlap-need-clear-view-and-vision-integrate-everywhere-wiki-llm-pm-claude-os-multica-openclaw-claude-code-opencode.md",
+          "title": "Operator directive 2026-05-09 (turn 3 of the E024 per-project-assistant arc) \u2014 verbatim + note-side decomposition",
+          "description": "Sacrosanct verbatim operator directive: 'In the end SDD and Skills workflow overlap a lot, then context and context-injection / hooks and harnesss engineering too but, what I mean is we need a clear view and vision on and about all this. continue / Both need to be possible to use / integrate properly everywhere, Wiki LLM, PM management tools, etc.... Through whatever tool Claude OS, Multica, OpenClaw, Claude Code, OpenCode... continue'. The raw note carries the decomposition (A: the 5 abstractions; B: the overlap observation; C: the clear-view directive + strong-loop 'continue'; D: destinations = Wiki LLM, PM tools, etc.; E: tool spectrum = Claude OS, Multica, OpenClaw, Claude Code, OpenCode + extensible), the unification-gap statement (the wiki had separate models per layer but no single page relating them), a 5-step action plan, and a five-clause no-conflate guard (overlap \u2260 same; context/injection/hooks/harness are three-plus distinct things; synthesis-not-build; tool-agnostic integration; execute-don't-pause).",
+          "author": "operator",
+          "published": "2026-05-09",
+          "ingested": "2026-05-09"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 SDD/Skills/Context/Hooks/Harness Unification Directive",
+        "Operator Directive \u2014 Turn 3 Unification Call (2026-05-09)",
+        "The Five-Overlapping-Abstractions Directive"
+      ],
+      "relationships": []
+    },
+    {
       "path": "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface.md",
       "slug": "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface",
       "title": "Synthesis \u2014 Operator Directive (2026-05-09, turn 8): Common Cross-Project User Surface \u2014 gitignored auto-regenerated state folder for /view \u00b7 /questions \u00b7 vision \u00b7 status \u00b7 tracking \u00b7 trace \u00b7 progress \u00b7 focus \u00b7 mission; per-system not cross-system; aligned via root-ghostproxy-propagated global commands",
@@ -61881,6 +62036,80 @@
         "Operator Directive \u2014 New Source Batch Ingestion (2026-04-14)"
       ],
       "relationships": []
+    },
+    {
+      "path": "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission.md",
+      "slug": "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission",
+      "title": "Synthesis \u2014 Operator Directive (2026-05-05): Second-Brain Co-Evolution + Never-Finished Doctrine + Strictness Graduation + Remediation-and-Explanation Discipline + Self-Arming Loop Permission",
+      "type": "source-synthesis",
+      "domain": "knowledge-systems",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "second-brain",
+        "co-evolution",
+        "never-finished",
+        "strictness-graduation",
+        "flexibility",
+        "failure-planning",
+        "remediation",
+        "explanation",
+        "self-arming-loop",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "operator-directive-2026-05-05-second-brain-co-evolution-and-self-arming-loop",
+          "type": "directive",
+          "file": "raw/notes/2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission.md",
+          "title": "Operator directive \u2014 2026-05-05 \u2014 second-brain co-evolution, never-finished doctrine, strictness graduation, remediation+explanation, self-arming loop permission",
+          "description": "Verbatim operator directive (73-line raw note with decomposition): the second brain retains knowledge and learnings, possibly evolves itself and the projects that consume from it, and is never finished; plan for failures with adapted safety; stay always flexible while knowing when to be strict / enforced / deterministic; offer appropriate remediations and explanations when blocking; and an explicit permission for the agent to create its own iteration loop toward completeness of the operator's already-defined asks. Includes the note's own action plan and no-conflate guard.",
+          "ingested": "2026-05-05"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Second-Brain Co-Evolution Directive (2026-05-05)",
+        "Operator Directive \u2014 Co-Evolution + Strictness Graduation + Self-Arming (2026-05-05)"
+      ],
+      "relationships": [
+        {
+          "verb": "DERIVED FROM",
+          "target": "Raw Note \u2014 2026-05-05 Second-Brain Co-Evolution Directive (verbatim)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Lesson \u2014 Second Brain and Projects CO-EVOLVE; Neither Is Ever Finished"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Loop/Cron Auto-Management Policy + Blocker Tools + Bulletproof MVP"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Second Brain Architecture"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Knowledge Evolution Pipeline"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "Lesson \u2014 Freeze-After-Correction Is Class 9 of the Agent Failure Taxonomy"
+        },
+        {
+          "verb": "PARALLELS",
+          "target": "Synthesis \u2014 Prepare root-ghostproxy as Sister Project + Opt-In Transcension (2026-05-04/05)"
+        }
+      ]
     },
     {
       "path": "sources/knowledge-systems/src-second-brain-pkm-research.md",
@@ -78053,7 +78282,7 @@
       "status": "verified",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "reference",
@@ -78071,6 +78300,13 @@
         "operator-workstation"
       ],
       "sources": [
+        {
+          "id": "live-ground-truth-ai-workstation-2026-12-21",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "profiles/orchestration/qwen4-nvfp4-dual-candidate.yaml",
+          "description": "Live read of ai-workstation 2026-12-21: /etc/os-release, systemd-detect-virt, lsblk, nvidia-smi, /etc/sovereign-os/active-runtime-profile, /mnt/vault/models listing."
+        },
         {
           "id": "operator-directive",
           "type": "file",
@@ -78420,7 +78656,7 @@
       "status": "verified",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "reference",
@@ -78435,6 +78671,13 @@
         "aicp"
       ],
       "sources": [
+        {
+          "id": "live-ground-truth-ai-workstation-2026-12-21",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "profiles/orchestration/qwen4-nvfp4-dual-candidate.yaml",
+          "description": "Live read of ai-workstation 2026-12-21: /etc/os-release, systemd-detect-virt, lsblk, nvidia-smi."
+        },
         {
           "id": "wsl-migration-log",
           "type": "wiki",
@@ -80476,7 +80719,7 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 382,
+      "page_count": 383,
       "relationship_count": 2056
     },
     "ai-agents": {
@@ -80503,13 +80746,17 @@
       "page_count": 45,
       "relationship_count": 211
     },
+    "ai-infrastructure": {
+      "page_count": 23,
+      "relationship_count": 62
+    },
     "automation": {
       "page_count": 8,
       "relationship_count": 60
     },
     "knowledge-systems": {
-      "page_count": 33,
-      "relationship_count": 201
+      "page_count": 34,
+      "relationship_count": 208
     },
     "build-pipeline": {
       "page_count": 1,
@@ -80524,7 +80771,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 71,
+      "page_count": 72,
       "relationship_count": 0
     },
     "agent-config": {
@@ -80538,10 +80785,6 @@
     "learnings": {
       "page_count": 8,
       "relationship_count": 19
-    },
-    "ai-infrastructure": {
-      "page_count": 22,
-      "relationship_count": 57
     },
     "claude-code": {
       "page_count": 3,
@@ -81410,6 +81653,7 @@
       "comparisons/kimi-k2-6-access-paths-openrouter-ollama-cloud-local",
       "decisions/02_validated/tools/local-model-vs-cloud-api-for-routine-operations",
       "domains/ai-agents/patterns/anthropic-building-effective-agents",
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "spine/goldilocks-flow",
@@ -81733,6 +81977,7 @@
       "sources/ai-agents/src-openarms-vision",
       "sources/ai-agents/src-venturebeat-cli-anything-agent-integration-layer-supply-chain-attack-2026-05-05",
       "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
       "sources/obsidian-notebooklm/src-pablo-mano-obsidian-cli-skill",
       "sources/src-abhi1693openclaw-mission-control",
@@ -81868,6 +82113,7 @@
       "decisions/01_drafts/qwen3-8b-as-main-reasoning-model",
       "decisions/01_drafts/skills-as-primary-extension-pattern",
       "decisions/02_validated/tools/local-model-vs-cloud-api-for-routine-operations",
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
       "domains/cross-domain/mcp-runtime-signaling",
       "domains/devops/four-project-ecosystem",
       "domains/tools-and-platforms/aicp",
@@ -82179,6 +82425,7 @@
       "domains/ai-agents/declarative-agent-programming-spectrum-five-layers-spec-skill-context-hook-harness-unified-and-integration-matrix-across-tools",
       "domains/ai-agents/patterns/hooks-lifecycle-architecture",
       "domains/ai-agents/patterns/per-role-command-architecture",
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
       "domains/automation/wiki-event-driven-automation",
       "domains/cross-domain/methodology-artifacts/categories/ai-agent-artifacts",
       "lessons/01_drafts/claude-code-env-runner-restages-stop-hook-script-from-baked-template-at-every-session-start",
@@ -82196,6 +82443,7 @@
       "sources/claude-code/src-claude-code-hook-stamp-bug-settings-cache-vs-local-hot-reload",
       "sources/claude-code/src-claude-code-hooks-reference",
       "sources/claude-code/src-shanraisshan-claude-code-best-practice",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/ecosystem-projects/src-openarms-v10-enforcement",
       "sources/ecosystem-projects/src-openfleet-agent-hooks",
       "sources/src-openarms-lesson-hook-protects-operator-during-runs",
@@ -82240,6 +82488,7 @@
       "sources/ai-infrastructure/src-aicp-skills-as-primary-extension-pattern-2026-04-18",
       "sources/claude-code/src-shanraisshan-claude-code-best-practice",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/obsidian-notebooklm/src-axton-obsidian-visual-skills",
       "sources/obsidian-notebooklm/src-claude-notebooklm-content-team",
       "sources/obsidian-notebooklm/src-kepano-obsidian-skills",
@@ -82449,6 +82698,7 @@
       "backlog/tasks/T045-install-opencode-binary",
       "backlog/tasks/T051-audit-opencode-skill-and-agent-format",
       "domains/ai-agents/declarative-agent-programming-spectrum-five-layers-spec-skill-context-hook-harness-unified-and-integration-matrix-across-tools",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/tools-integration/src-agentic-coding-harness-landscape-2026",
       "sources/tools-integration/src-cavemem-cross-agent-persistent-memory-julius-brussee",
       "sources/tools-integration/src-cline-sdk-open-source-agent-runtime-2026-05-13",
@@ -82769,6 +83019,7 @@
       "log/2026-04-28-session-handoff",
       "log/2026-04-28-session-log-post-anthropic-3-layer-stack-assembly-multica-adoption",
       "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/tools-integration/src-multica-managed-agents-platform",
       "spine/learning-paths/post-anthropic-3-layer-stack-2026-04-28"
     ],
@@ -83137,6 +83388,7 @@
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives",
       "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep",
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission",
       "sources/knowledge-systems/src-second-brain-pkm-research",
       "sources/obsidian-notebooklm/src-obsidian-claude-code-second-brain",
       "sources/src-andrej-karpathy-just-10xd-everyones-claude-code",
@@ -83990,6 +84242,7 @@
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
       "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/ecosystem-projects/src-openfleet-agent-hooks",
       "sources/ecosystem-projects/src-openfleet-claude",
       "sources/obsidian-notebooklm/src-axton-obsidian-visual-skills",
@@ -84607,6 +84860,7 @@
       "domains/ai-agents/declarative-agent-programming-spectrum-five-layers-spec-skill-context-hook-harness-unified-and-integration-matrix-across-tools",
       "patterns/01_drafts/skill-systems-orchestrator-plus-modular-child-skills-the-architecture-pattern-anthropic-wont-solve-for-you",
       "sources/ai-agents/src-skill-chaining-claude-os-skill-systems",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/tools-integration/src-claude-os-persistent-memory-brobertsaz",
       "sources/tools-integration/src-claude-os-repository-capture-brobertsaz"
     ],
@@ -85432,6 +85686,7 @@
       "decisions/01_drafts/aicp-active-state-mechanism-for-hooks",
       "decisions/02_validated/methodology/stage-gate-operational-decisions",
       "decisions/02_validated/tools/hooks-design-decisions",
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
       "domains/cross-domain/methodology-artifacts/chains/artifact-chains-by-model",
       "domains/cross-domain/methodology-framework/methodology-framework",
       "domains/devops/stage-gate-methodology",
@@ -85535,6 +85790,7 @@
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-5-do-not-lose-yourself-per-project-profile-authoring-boundary",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-6-profiles-plural-per-project-focused-assistant-jobs",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface",
       "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode",
       "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
@@ -85552,6 +85808,7 @@
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug",
       "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion",
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission",
       "sources/src-2026-04-22-directive-post-anthropic-self-autonomous-plan"
     ],
     "runtime": [
@@ -86110,6 +86367,7 @@
       "patterns/01_drafts/three-layer-agent-context-architecture",
       "sources/claude-code/src-shanraisshan-claude-code-best-practice",
       "sources/cross-domain/src-2026-05-05-operator-directive-thorough-review-context-engineering-versatility-and-network-spec",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/src-skillmd-claudemd-agentsmd-three-layer-context",
       "sources/src-skillmd-vs-claudemd-vs-agentsmd-compared-termdock",
       "sources/src-vercel-labsopensrc",
@@ -86275,6 +86533,7 @@
       "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
       "runbooks/ux-coherence-failures",
       "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-16-operator-directive-rgp-worker-quality-bar-sdd-tdd-sfif-augment-not-rewrite",
       "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
       "sources/tools-integration/src-cavekit-spec-driven-development-claude-code-julius-brussee",
@@ -86285,6 +86544,7 @@
       "domains/ai-agents/declarative-agent-programming-spectrum-five-layers-spec-skill-context-hook-harness-unified-and-integration-matrix-across-tools",
       "domains/ai-agents/patterns/hooks-lifecycle-architecture",
       "patterns/03_validated/knowledge/validation-matrix-test-suite-for-context-injection",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "spine/standards/gateway-output-contract"
     ],
     "harness-engineering": [
@@ -86303,6 +86563,7 @@
       "sources/claude-code/src-claude-code-prompt-patcher-roman01la",
       "sources/claude-code/src-harness-engineering",
       "sources/claude-code/src-research-claude-code-upgrade-2-1-94-to-2-1-111-and-opus-4-7",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/src-arxiv-natural-language-agent-harnesses",
       "sources/src-building-claude-code-harness-engineering",
       "sources/src-meta-harness-end-to-end-optimization-of-model-harnesses",
@@ -86678,6 +86939,155 @@
     "work-modes": [
       "domains/ai-agents/patterns/task-lifecycle-stage-gating",
       "domains/devops/stage-gate-methodology"
+    ],
+    "permission-modes": [
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
+      "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
+      "sources/ai-infrastructure/src-devops-expert-local-ai-readme"
+    ],
+    "authority-tiers": [
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state"
+    ],
+    "think-edit-act": [
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
+      "domains/tools-and-platforms/aicp"
+    ],
+    "mechanical-enforcement": [
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state"
+    ],
+    "state-yaml": [
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state"
+    ],
+    "ai-infrastructure": [
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
+      "log/2026-04-23-session-handoff-ai-infrastructure-vision-and-tooling",
+      "sources/src-aicp-cloud-spend-scenarios-2026-04-24",
+      "sources/src-aicp-model-ecosystem-full-map-2026-04-24",
+      "sources/src-aicp-perspective-ai-infrastructure-decision-2026-04-24",
+      "sources/src-aicp-scaling-projection-5yr-2026-04-24",
+      "spine/references/ai-infrastructure-decision-framework-2026"
+    ],
+    "source-synthesis": [
+      "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
+      "domains/cross-domain/src-2026-04-11-methodology-full-directive-log",
+      "sources/ai-agents/src-microsoft-agent-governance-toolkit-runtime-security-2026-04-02",
+      "sources/ai-agents/src-openarms-first-run-and-integration-sprint-2026-04-09",
+      "sources/ai-agents/src-openarms-methodology-evolution-2026-04-09",
+      "sources/ai-agents/src-openarms-vision",
+      "sources/ai-agents/src-skill-chaining-claude-os-skill-systems",
+      "sources/ai-infrastructure/src-aicp-4-tier-router-with-profiles-2026-04-18",
+      "sources/ai-infrastructure/src-aicp-asymmetric-kv-cache-quantization-2026-04-19",
+      "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
+      "sources/ai-infrastructure/src-aicp-profile-as-coordination-bundle-2026-04-18",
+      "sources/ai-infrastructure/src-aicp-qwen3-8b-as-main-reasoning-model-2026-04-18",
+      "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
+      "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff",
+      "sources/ai-infrastructure/src-aicp-skills-as-primary-extension-pattern-2026-04-18",
+      "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
+      "sources/ai-infrastructure/src-devops-expert-local-ai-readme",
+      "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
+      "sources/ai-models/src-251224601-recursive-language-models",
+      "sources/ai-models/src-anthropic-claude-opus-4-7-release-2026-04-16",
+      "sources/ai-models/src-anthropic-mythos-preview-frontier-restricted-2026-04-16",
+      "sources/ai-models/src-anthropic-natural-language-autoencoders-interpretability-2026-05-07",
+      "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15",
+      "sources/ai-models/src-anthropic-spacex-colossus-claude-code-limits-doubled-2026-05-06",
+      "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
+      "sources/ai-models/src-gemini-spark-intelligence-google-agent-tier-2026-05-12-14",
+      "sources/ai-models/src-gpt-5-5-instant-chatgpt-default-2026-05-05",
+      "sources/ai-models/src-gpt-5-5-openai-frontier-2026-04-23",
+      "sources/ai-models/src-gpt-rosalind-openai-life-sciences-2026-04-17",
+      "sources/ai-models/src-hrm-trm-tiny-recursion-models",
+      "sources/ai-models/src-sebastianraschka-llm-architecture-gallery",
+      "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives",
+      "sources/claude-code/src-research-claude-code-upgrade-2-1-94-to-2-1-111-and-opus-4-7",
+      "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
+      "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
+      "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
+      "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
+      "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
+      "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
+      "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
+      "sources/cross-domain/src-2026-04-12-mega-vision-directive",
+      "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
+      "sources/cross-domain/src-2026-04-15-directive-execution-mode-is-consumer-property-not-project",
+      "sources/cross-domain/src-2026-04-15-directive-knowledge-project-methodology-rework",
+      "sources/cross-domain/src-2026-04-15-directive-no-caps-no-compact-read-full",
+      "sources/cross-domain/src-2026-04-15-directive-no-lowering-consumption-diff-tracking",
+      "sources/cross-domain/src-2026-04-15-directive-openarms-was-dumb-verify-independently",
+      "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
+      "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
+      "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
+      "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
+      "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
+      "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
+      "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
+      "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
+      "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
+      "sources/cross-domain/src-2026-05-05-blockers-srp-violation-systemic-rectification",
+      "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
+      "sources/cross-domain/src-2026-05-05-governance-layer-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipline",
+      "sources/cross-domain/src-2026-05-05-loop-cron-lifecycle-and-blocker-tools",
+      "sources/cross-domain/src-2026-05-05-modes-architecture-and-claudeignore-directive",
+      "sources/cross-domain/src-2026-05-05-modes-are-for-doing-work-not-just-cycle-surveys",
+      "sources/cross-domain/src-2026-05-05-modes-implementation-and-second-brain-knowledge-registration-directive",
+      "sources/cross-domain/src-2026-05-05-operator-directive-thorough-review-context-engineering-versatility-and-network-spec",
+      "sources/cross-domain/src-2026-05-05-rules-files-and-ccstatusline-module",
+      "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
+      "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline",
+      "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate",
+      "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
+      "sources/cross-domain/src-2026-05-09-operator-correction-turn-4-do-not-conflate-corrupt-redefine-profile",
+      "sources/cross-domain/src-2026-05-09-operator-correction-turn-5-do-not-lose-yourself-per-project-profile-authoring-boundary",
+      "sources/cross-domain/src-2026-05-09-operator-correction-turn-6-profiles-plural-per-project-focused-assistant-jobs",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface",
+      "sources/cross-domain/src-2026-05-16-ck-weekly-distillation-ticks-15-16",
+      "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode",
+      "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
+      "sources/cross-domain/src-2026-05-16-operator-directive-rgp-profile-is-symptom-fix-the-actual-project-100-plus-issues",
+      "sources/cross-domain/src-2026-05-16-operator-directive-rgp-worker-quality-bar-sdd-tdd-sfif-augment-not-rewrite",
+      "sources/cross-domain/src-2026-05-16-operator-directive-why-rgp-not-working-on-200-plus-epics-tasks",
+      "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
+      "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
+      "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation",
+      "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
+      "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
+      "sources/cross-domain/src-openarms-first-consumer-integration-feedback-2026-04-16",
+      "sources/devops/src-2026-05-05-bash-multiline-for-loop-variable-expansion-finding-not-reproduced",
+      "sources/devops/src-openarms-methodology-yaml-full-reference",
+      "sources/ecosystem-projects/src-openarms-openfleet-scan-2026-04-12",
+      "sources/ecosystem-projects/src-openarms-v10-enforcement",
+      "sources/ecosystem-projects/src-openfleet-agent-hooks",
+      "sources/ecosystem-projects/src-openfleet-claude",
+      "sources/ecosystem-projects/src-openfleet-core-project-docs",
+      "sources/ecosystem-projects/src-openfleet-fleet-architecture",
+      "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution",
+      "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep",
+      "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion",
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission",
+      "sources/knowledge-systems/src-second-brain-pkm-research",
+      "sources/src-2026-04-22-directive-post-anthropic-self-autonomous-plan",
+      "sources/src-polarproxy-tls-proxy",
+      "sources/src-skillmd-claudemd-agentsmd-three-layer-context",
+      "sources/tools-and-platforms/src-design-md-pattern-research",
+      "sources/tools-and-platforms/src-markdownguide-basic-syntax",
+      "sources/tools-and-platforms/src-markdownguide-extended-syntax",
+      "sources/tools-and-platforms/src-notebooklm-py-official-docs",
+      "sources/tools-integration/src-alphaevolve-deepmind-evolutionary-coding-agent-2026-05-07",
+      "sources/tools-integration/src-cavekit-spec-driven-development-claude-code-julius-brussee",
+      "sources/tools-integration/src-caveman-prompt-output-compressor-julius-brussee",
+      "sources/tools-integration/src-cavemem-cross-agent-persistent-memory-julius-brussee",
+      "sources/tools-integration/src-claude-notebooklm-your-247-content-team",
+      "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
+      "sources/tools-integration/src-hermes-agent-nousresearch-self-improving-personal-agent",
+      "sources/tools-integration/src-plannotator-interactive-plan-code-review-backnotprop",
+      "sources/wiki-methodology/src-fowler-structured-prompt-driven-development-spdd",
+      "sources/wiki-methodology/src-jsmastery-six-file-context-system-agentic-build",
+      "sources/wiki-methodology/src-sdlc-frameworks-research",
+      "spine/standards/source-synthesis-page-standards"
     ],
     "bitlinear": [
       "domains/ai-models/concept-1bit-ternary-weights"
@@ -87553,125 +87963,6 @@
       "domains/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback"
     ],
-    "source-synthesis": [
-      "domains/cross-domain/src-2026-04-11-methodology-full-directive-log",
-      "sources/ai-agents/src-microsoft-agent-governance-toolkit-runtime-security-2026-04-02",
-      "sources/ai-agents/src-openarms-first-run-and-integration-sprint-2026-04-09",
-      "sources/ai-agents/src-openarms-methodology-evolution-2026-04-09",
-      "sources/ai-agents/src-openarms-vision",
-      "sources/ai-agents/src-skill-chaining-claude-os-skill-systems",
-      "sources/ai-infrastructure/src-aicp-4-tier-router-with-profiles-2026-04-18",
-      "sources/ai-infrastructure/src-aicp-asymmetric-kv-cache-quantization-2026-04-19",
-      "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
-      "sources/ai-infrastructure/src-aicp-profile-as-coordination-bundle-2026-04-18",
-      "sources/ai-infrastructure/src-aicp-qwen3-8b-as-main-reasoning-model-2026-04-18",
-      "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
-      "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff",
-      "sources/ai-infrastructure/src-aicp-skills-as-primary-extension-pattern-2026-04-18",
-      "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
-      "sources/ai-infrastructure/src-devops-expert-local-ai-readme",
-      "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
-      "sources/ai-models/src-251224601-recursive-language-models",
-      "sources/ai-models/src-anthropic-claude-opus-4-7-release-2026-04-16",
-      "sources/ai-models/src-anthropic-mythos-preview-frontier-restricted-2026-04-16",
-      "sources/ai-models/src-anthropic-natural-language-autoencoders-interpretability-2026-05-07",
-      "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15",
-      "sources/ai-models/src-anthropic-spacex-colossus-claude-code-limits-doubled-2026-05-06",
-      "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
-      "sources/ai-models/src-gemini-spark-intelligence-google-agent-tier-2026-05-12-14",
-      "sources/ai-models/src-gpt-5-5-instant-chatgpt-default-2026-05-05",
-      "sources/ai-models/src-gpt-5-5-openai-frontier-2026-04-23",
-      "sources/ai-models/src-gpt-rosalind-openai-life-sciences-2026-04-17",
-      "sources/ai-models/src-hrm-trm-tiny-recursion-models",
-      "sources/ai-models/src-sebastianraschka-llm-architecture-gallery",
-      "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives",
-      "sources/claude-code/src-research-claude-code-upgrade-2-1-94-to-2-1-111-and-opus-4-7",
-      "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
-      "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
-      "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
-      "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
-      "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
-      "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
-      "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
-      "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
-      "sources/cross-domain/src-2026-04-12-mega-vision-directive",
-      "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
-      "sources/cross-domain/src-2026-04-15-directive-execution-mode-is-consumer-property-not-project",
-      "sources/cross-domain/src-2026-04-15-directive-knowledge-project-methodology-rework",
-      "sources/cross-domain/src-2026-04-15-directive-no-caps-no-compact-read-full",
-      "sources/cross-domain/src-2026-04-15-directive-no-lowering-consumption-diff-tracking",
-      "sources/cross-domain/src-2026-04-15-directive-openarms-was-dumb-verify-independently",
-      "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
-      "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
-      "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
-      "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
-      "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
-      "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
-      "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
-      "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
-      "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
-      "sources/cross-domain/src-2026-05-05-blockers-srp-violation-systemic-rectification",
-      "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
-      "sources/cross-domain/src-2026-05-05-governance-layer-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipline",
-      "sources/cross-domain/src-2026-05-05-loop-cron-lifecycle-and-blocker-tools",
-      "sources/cross-domain/src-2026-05-05-modes-architecture-and-claudeignore-directive",
-      "sources/cross-domain/src-2026-05-05-modes-are-for-doing-work-not-just-cycle-surveys",
-      "sources/cross-domain/src-2026-05-05-modes-implementation-and-second-brain-knowledge-registration-directive",
-      "sources/cross-domain/src-2026-05-05-operator-directive-thorough-review-context-engineering-versatility-and-network-spec",
-      "sources/cross-domain/src-2026-05-05-rules-files-and-ccstatusline-module",
-      "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
-      "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline",
-      "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate",
-      "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
-      "sources/cross-domain/src-2026-05-09-operator-correction-turn-4-do-not-conflate-corrupt-redefine-profile",
-      "sources/cross-domain/src-2026-05-09-operator-correction-turn-5-do-not-lose-yourself-per-project-profile-authoring-boundary",
-      "sources/cross-domain/src-2026-05-09-operator-correction-turn-6-profiles-plural-per-project-focused-assistant-jobs",
-      "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
-      "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface",
-      "sources/cross-domain/src-2026-05-16-ck-weekly-distillation-ticks-15-16",
-      "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode",
-      "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
-      "sources/cross-domain/src-2026-05-16-operator-directive-rgp-profile-is-symptom-fix-the-actual-project-100-plus-issues",
-      "sources/cross-domain/src-2026-05-16-operator-directive-rgp-worker-quality-bar-sdd-tdd-sfif-augment-not-rewrite",
-      "sources/cross-domain/src-2026-05-16-operator-directive-why-rgp-not-working-on-200-plus-epics-tasks",
-      "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
-      "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
-      "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation",
-      "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
-      "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
-      "sources/cross-domain/src-openarms-first-consumer-integration-feedback-2026-04-16",
-      "sources/devops/src-2026-05-05-bash-multiline-for-loop-variable-expansion-finding-not-reproduced",
-      "sources/devops/src-openarms-methodology-yaml-full-reference",
-      "sources/ecosystem-projects/src-openarms-openfleet-scan-2026-04-12",
-      "sources/ecosystem-projects/src-openarms-v10-enforcement",
-      "sources/ecosystem-projects/src-openfleet-agent-hooks",
-      "sources/ecosystem-projects/src-openfleet-claude",
-      "sources/ecosystem-projects/src-openfleet-core-project-docs",
-      "sources/ecosystem-projects/src-openfleet-fleet-architecture",
-      "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution",
-      "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep",
-      "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion",
-      "sources/knowledge-systems/src-second-brain-pkm-research",
-      "sources/src-2026-04-22-directive-post-anthropic-self-autonomous-plan",
-      "sources/src-polarproxy-tls-proxy",
-      "sources/src-skillmd-claudemd-agentsmd-three-layer-context",
-      "sources/tools-and-platforms/src-design-md-pattern-research",
-      "sources/tools-and-platforms/src-markdownguide-basic-syntax",
-      "sources/tools-and-platforms/src-markdownguide-extended-syntax",
-      "sources/tools-and-platforms/src-notebooklm-py-official-docs",
-      "sources/tools-integration/src-alphaevolve-deepmind-evolutionary-coding-agent-2026-05-07",
-      "sources/tools-integration/src-cavekit-spec-driven-development-claude-code-julius-brussee",
-      "sources/tools-integration/src-caveman-prompt-output-compressor-julius-brussee",
-      "sources/tools-integration/src-cavemem-cross-agent-persistent-memory-julius-brussee",
-      "sources/tools-integration/src-claude-notebooklm-your-247-content-team",
-      "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
-      "sources/tools-integration/src-hermes-agent-nousresearch-self-improving-personal-agent",
-      "sources/tools-integration/src-plannotator-interactive-plan-code-review-backnotprop",
-      "sources/wiki-methodology/src-fowler-structured-prompt-driven-development-spdd",
-      "sources/wiki-methodology/src-jsmastery-six-file-context-system-agentic-build",
-      "sources/wiki-methodology/src-sdlc-frameworks-research",
-      "spine/standards/source-synthesis-page-standards"
-    ],
     "post-ingestion": [
       "domains/cross-domain/wiki-post-ingestion-operations-plan"
     ],
@@ -88118,9 +88409,6 @@
     "backend-routing": [
       "domains/tools-and-platforms/aicp",
       "spine/models/depth/model-local-ai"
-    ],
-    "think-edit-act": [
-      "domains/tools-and-platforms/aicp"
     ],
     "fleet-integration": [
       "domains/tools-and-platforms/aicp",
@@ -89996,22 +90284,27 @@
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product"
     ],
     "co-evolution": [
-      "lessons/03_validated/knowledge-systems/second-brain-and-projects-co-evolve-never-finished-doctrine"
+      "lessons/03_validated/knowledge-systems/second-brain-and-projects-co-evolve-never-finished-doctrine",
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission"
     ],
     "never-finished": [
-      "lessons/03_validated/knowledge-systems/second-brain-and-projects-co-evolve-never-finished-doctrine"
+      "lessons/03_validated/knowledge-systems/second-brain-and-projects-co-evolve-never-finished-doctrine",
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission"
     ],
     "failure-planning": [
-      "lessons/03_validated/knowledge-systems/second-brain-and-projects-co-evolve-never-finished-doctrine"
+      "lessons/03_validated/knowledge-systems/second-brain-and-projects-co-evolve-never-finished-doctrine",
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission"
     ],
     "flexibility": [
       "lessons/03_validated/knowledge-systems/second-brain-and-projects-co-evolve-never-finished-doctrine",
       "lessons/03_validated/methodology-process/methodology-is-a-framework-not-a-fixed-pipeline",
       "log/2026-04-09/methodology/2026-04-09-directive-methodology-is-flexible-not-fixed",
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission",
       "spine/references/context-file-taxonomy"
     ],
     "strictness-graduation": [
-      "lessons/03_validated/knowledge-systems/second-brain-and-projects-co-evolve-never-finished-doctrine"
+      "lessons/03_validated/knowledge-systems/second-brain-and-projects-co-evolve-never-finished-doctrine",
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission"
     ],
     "hub": [
       "lessons/03_validated/knowledge-systems/the-wiki-is-a-hub-not-a-silo",
@@ -90656,14 +90949,6 @@
     "64gb": [
       "log/2026-04-23-ram-upgrade-48gb-wsl"
     ],
-    "ai-infrastructure": [
-      "log/2026-04-23-session-handoff-ai-infrastructure-vision-and-tooling",
-      "sources/src-aicp-cloud-spend-scenarios-2026-04-24",
-      "sources/src-aicp-model-ecosystem-full-map-2026-04-24",
-      "sources/src-aicp-perspective-ai-infrastructure-decision-2026-04-24",
-      "sources/src-aicp-scaling-projection-5yr-2026-04-24",
-      "spine/references/ai-infrastructure-decision-framework-2026"
-    ],
     "vision": [
       "log/2026-04-23-session-handoff-ai-infrastructure-vision-and-tooling"
     ],
@@ -91021,6 +91306,7 @@
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-5-do-not-lose-yourself-per-project-profile-authoring-boundary",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-6-profiles-plural-per-project-focused-assistant-jobs",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface",
       "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode",
       "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
@@ -91035,7 +91321,8 @@
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives",
       "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep",
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
-      "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion"
+      "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion",
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission"
     ],
     "sacrosanct": [
       "log/2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
@@ -91077,6 +91364,7 @@
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-5-do-not-lose-yourself-per-project-profile-authoring-boundary",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-6-profiles-plural-per-project-focused-assistant-jobs",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface",
       "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode",
       "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
@@ -91088,7 +91376,8 @@
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives",
       "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep",
-      "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion"
+      "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion",
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission"
     ],
     "rename": [
       "log/2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
@@ -93302,6 +93591,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
       "log/ops/reports/ALERT-cleared-2026-12-17T153432",
       "log/ops/reports/ALERT-cleared-2026-12-18T131508",
+      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -93397,6 +93687,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
       "log/ops/reports/ALERT-cleared-2026-12-17T153432",
       "log/ops/reports/ALERT-cleared-2026-12-18T131508",
+      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -93509,6 +93800,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
       "log/ops/reports/ALERT-cleared-2026-12-17T153432",
       "log/ops/reports/ALERT-cleared-2026-12-18T131508",
+      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
@@ -95296,10 +95588,6 @@
       "sources/src-aicp-session-2026-04-24-conversation-log",
       "sources/src-aicp-session-2026-04-24-handoff"
     ],
-    "permission-modes": [
-      "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
-      "sources/ai-infrastructure/src-devops-expert-local-ai-readme"
-    ],
     "single-active-backend": [
       "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18"
     ],
@@ -96684,6 +96972,7 @@
     ],
     "e024": [
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface"
     ],
     "frontier-pulling": [
@@ -96700,6 +96989,18 @@
     ],
     "typo-intent-resolution": [
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches"
+    ],
+    "unification-synthesis": [
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call"
+    ],
+    "integration-everywhere": [
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call"
+    ],
+    "multi-tool-portability": [
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call"
+    ],
+    "no-conflate-guard": [
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call"
     ],
     "common-cross-project-surface": [
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface"
@@ -97000,6 +97301,15 @@
     ],
     "e021": [
       "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion"
+    ],
+    "remediation": [
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission"
+    ],
+    "explanation": [
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission"
+    ],
+    "self-arming-loop": [
+      "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission"
     ],
     "excalidraw": [
       "sources/obsidian-notebooklm/src-axton-obsidian-visual-skills"
@@ -102635,6 +102945,12 @@
       ]
     },
     {
+      "target": "Lesson \u2014 Freeze-After-Correction Is Class 9 of the Agent Failure Taxonomy",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-05-05): Second-Brain Co-Evolution + Never-Finished Doctrine + Strictness Graduation + Remediation-and-Explanation Discipline + Self-Arming Loop Permission"
+      ]
+    },
+    {
       "target": "Lesson \u2014 Hardcoded Instances Fail: Build Frameworks Not Solutions",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive Cluster (2026-04-11 \u2192 2026-04-13): The Four-Epic Methodology Standards Mandate, the Handoff-Perspective Documentation Standard, and the Decision-Queue Working Rule"
@@ -102694,6 +103010,12 @@
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-13): Domain Chains Are Biased and Conflated \u2014 The Language-vs-Work-Domain Correction That Refactored the Artifact Chains",
         "Synthesis \u2014 Operator Directive (2026-04-15): No Lowering to Sister Level + Consumption-Diff Tracking by Default \u2014 the Higher-Ground Charter and the new-by-default/all-opt-in Tool Rule"
+      ]
+    },
+    {
+      "target": "Lesson \u2014 Second Brain and Projects CO-EVOLVE; Neither Is Ever Finished",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-05-05): Second-Brain Co-Evolution + Never-Finished Doctrine + Strictness Graduation + Remediation-and-Explanation Discipline + Self-Arming Loop Permission"
       ]
     },
     {
@@ -103758,6 +104080,12 @@
       ]
     },
     {
+      "target": "Raw Note \u2014 2026-05-05 Second-Brain Co-Evolution Directive",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-05-05): Second-Brain Co-Evolution + Never-Finished Doctrine + Strictness Graduation + Remediation-and-Explanation Discipline + Self-Arming Loop Permission"
+      ]
+    },
+    {
       "target": "Readiness vs Progress",
       "referenced_by": [
         "Structural Compliance Is Not Operational Compliance \u2014 Compliance Checkers Measure Presence, Not Depth",
@@ -104098,6 +104426,7 @@
     {
       "target": "Synthesis \u2014 AICP 4-Tier Router",
       "referenced_by": [
+        "AI Authority-Partition Patterns \u2014 Operator-Selected Permission Tiers and Hook-Readable Active State",
         "Synthesis \u2014 AICP Contribution Drafts: LocalAI Runtime Decision, Layered PreToolUse Hooks, Active-State Mechanism, Single-Active Backend, and Three Permission Modes (2026-04-18)"
       ]
     },
@@ -104142,6 +104471,12 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 AICP Contribution Drafts: Enforcement + Runtime Cluster",
+      "referenced_by": [
+        "AI Authority-Partition Patterns \u2014 Operator-Selected Permission Tiers and Hook-Readable Active State"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 AICP Decision: 4-Tier Router with Configurable Profiles",
       "referenced_by": [
         "Synthesis \u2014 AICP Pattern: Profile as Coordination Bundle (2026-04-18)"
@@ -104167,6 +104502,7 @@
     {
       "target": "Synthesis \u2014 AICP Profile Coordination Bundle",
       "referenced_by": [
+        "AI Authority-Partition Patterns \u2014 Operator-Selected Permission Tiers and Hook-Readable Active State",
         "Synthesis \u2014 AICP Contribution Drafts: LocalAI Runtime Decision, Layered PreToolUse Hooks, Active-State Mechanism, Single-Active Backend, and Three Permission Modes (2026-04-18)"
       ]
     },
@@ -104180,6 +104516,7 @@
     {
       "target": "Synthesis \u2014 AICP Reliability Stack",
       "referenced_by": [
+        "AI Authority-Partition Patterns \u2014 Operator-Selected Permission Tiers and Hook-Readable Active State",
         "Synthesis \u2014 AICP Contribution Drafts: LocalAI Runtime Decision, Layered PreToolUse Hooks, Active-State Mechanism, Single-Active Backend, and Three Permission Modes (2026-04-18)"
       ]
     },
@@ -104441,6 +104778,12 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 Loop/Cron Auto-Management Policy + Blocker Tools + Bulletproof MVP",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-05-05): Second-Brain Co-Evolution + Never-Finished Doctrine + Strictness Graduation + Remediation-and-Explanation Discipline + Self-Arming Loop Permission"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 Master Pain-Points Inventory",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-15): No Caps, No Compact, No Conflate, Read Full \u2014 the Content-Integrity Charter Behind the sister_project.py Rewrite and the Enforcement-Gate Lineage",
@@ -104660,6 +105003,12 @@
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-05-16): \"Proceed With Everything, GO\" \u2014 All Four RGP First-Real-Install Gates Authorized in Dependency Order",
         "Synthesis \u2014 Operator Directive (2026-05-16): RGP Profile Is Symptom, Not Deliverable \u2014 Fix the Actual root-ghostproxy Project Based on the 100+ Reported Issues"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Prepare root-ghostproxy as Sister Project + Opt-In Transcension",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-05-05): Second-Brain Co-Evolution + Never-Finished Doctrine + Strictness Graduation + Remediation-and-Explanation Discipline + Self-Arming Loop Permission"
       ]
     },
     {

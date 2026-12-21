@@ -266,6 +266,7 @@ Stage-Gate Methodology is the 5-stage sequential system — Document → Design 
 [[wiki-backlog-pattern|Wiki Backlog Pattern]]
 [[four-project-ecosystem|Four-Project Ecosystem]]
 [[immune-system-rules|Immune System Rules]]
+[[concept-authority-partition-permission-modes-and-active-state|AI Authority-Partition Patterns — Operator-Selected Permission Tiers and Hook-Readable Active State]]
 [[adoption-guide|Adoption Guide — How to Use This Wiki's Standards]]
 [[artifact-chains-by-model|Artifact Chains by Methodology Model]]
 [[construction-and-testing-artifacts|Construction and Testing Artifacts — Standards and Guide]]

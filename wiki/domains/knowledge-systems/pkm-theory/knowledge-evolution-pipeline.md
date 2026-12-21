@@ -176,6 +176,7 @@ The pipeline does not replace human judgment — it handles the bookkeeping that
 [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
 [[shallow-ingestion-is-systemic-not-isolated|Shallow Ingestion Is Systemic, Not Isolated]]
 [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]
+[[src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission|Synthesis — Operator Directive (2026-05-05): Second-Brain Co-Evolution + Never-Finished Doctrine + Strictness Graduation + Remediation-and-Explanation Discipline + Self-Arming Loop Permission]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 [[the-wiki-is-a-hub-not-a-silo|The Wiki Is a Hub, Not a Silo]]
 [[wiki-maintenance-problem-solved-by-llm-automation|The Wiki Maintenance Problem Is Solved by LLM Automation]]
