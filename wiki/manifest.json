@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-21T14:38:05.931977+00:00",
+  "generated": "2026-12-21T15:47:18.236565+00:00",
   "stats": {
-    "pages": 1260,
+    "pages": 1262,
     "domains": 26,
     "sources": 303,
     "comparisons": 14,
     "relationships": 4648,
-    "tags_unique": 4504,
+    "tags_unique": 4508,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
-      "2": 129,
+      "2": 130,
       "1": 206,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 420,
+      "seed": 422,
       "growing": 348,
       "mature": 23
     }
@@ -13639,7 +13639,7 @@
       "status": "processing",
       "confidence": "medium",
       "created": "2026-07-02",
-      "updated": "2026-07-02",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -13716,6 +13716,53 @@
       "aliases": [
         "Scientific Models Catalog",
         "DNA Protein Particle Models"
+      ],
+      "relationships": []
+    },
+    {
+      "path": "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md",
+      "slug": "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
+      "title": "Sovereign-OS current models & active profile (2026-12)",
+      "type": "reference",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "ai-models",
+        "sovereign-os",
+        "sain-01",
+        "model-routing",
+        "qwen4",
+        "gpt-oss",
+        "nemotron",
+        "bitnet",
+        "bge",
+        "runtime-profile",
+        "live-ground-truth"
+      ],
+      "sources": [
+        {
+          "id": "sovereign-os-repo-live-2026-12-21",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "profiles/orchestration/",
+          "description": "Live read of ~/sovereign-os (main @ 9a0e64e8) + /etc/sovereign-os on ai-workstation, 2026-12-21: active-runtime-profile, inference env files, gateway /v1/models on :8081-:8085."
+        },
+        {
+          "id": "operator-directive-info-hub-outdated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 refresh latest models / best profile for sovereign-os"
+        }
+      ],
+      "layer": 2,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Sovereign-OS current models & active profile (2026-12)"
       ],
       "relationships": []
     },
@@ -18432,7 +18479,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -20829,7 +20876,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-13",
-      "updated": "2026-04-13",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "ecosystem",
@@ -21136,6 +21183,62 @@
           "target": "Project Self-Identification Protocol \u2014 The Goldilocks Framework"
         }
       ]
+    },
+    {
+      "path": "ecosystem/project_profiles/sovereign-os/identity-profile.md",
+      "slug": "ecosystem/project_profiles/sovereign-os/identity-profile",
+      "title": "sovereign-os \u2014 Identity Profile",
+      "type": "reference",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "ecosystem",
+        "project-profile",
+        "sovereign-os",
+        "identity",
+        "goldilocks",
+        "sain-01",
+        "inference",
+        "two-ultimate-solutions"
+      ],
+      "sources": [
+        {
+          "id": "two-ultimate-solutions",
+          "type": "wiki",
+          "file": "wiki/ecosystem/two-ultimate-solutions-canonical-index.md",
+          "title": "Two ultimate solutions \u2014 canonical architecture index (selfdef + sovereign-os)"
+        },
+        {
+          "id": "sain01-spec-synthesis",
+          "type": "wiki",
+          "file": "wiki/sources/src-sain-01-sovereign-node-spec.md",
+          "title": "SAIN-01 Sovereign AI Node Master Specification (synthesis)"
+        },
+        {
+          "id": "operator-directive-info-hub-outdated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 hub outdated; OpenArms deprecated; refresh latest models / best profile"
+        },
+        {
+          "id": "sovereign-os-repo-live",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "profiles/orchestration/",
+          "description": "Live ground-truth read 2026-12-21: 30 orchestration profiles; /etc/sovereign-os/active-runtime-profile = qwen4-nvfp4-dual-candidate; inference env files; gateway tiers live on :8081-:8085."
+        }
+      ],
+      "layer": "",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "sovereign-os \u2014 Identity Profile"
+      ],
+      "relationships": []
     },
     {
       "path": "ecosystem/two-ultimate-solutions-canonical-index.md",
@@ -42116,8 +42219,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T09:25:43-0500",
-      "updated": "2026-12-21T09:25:43-0500",
+      "created": "2026-12-21T10:40:43-0500",
+      "updated": "2026-12-21T10:40:43-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43668,8 +43771,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T09:25:43-0500",
-      "updated": "2026-12-21T09:25:43-0500",
+      "created": "2026-12-21T10:40:43-0500",
+      "updated": "2026-12-21T10:40:43-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -80373,7 +80476,7 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 381,
+      "page_count": 382,
       "relationship_count": 2056
     },
     "ai-agents": {
@@ -80381,7 +80484,7 @@
       "relationship_count": 541
     },
     "ai-models": {
-      "page_count": 42,
+      "page_count": 43,
       "relationship_count": 146
     },
     "devops": {
@@ -80536,9 +80639,11 @@
       "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni",
       "comparisons/cmp-wall-vs-write-vs-tetragon-for-perimeter",
       "domains/ai-agents/concept-srp-trinity-pulse-weaver-auditor",
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
       "domains/devops/concept-dual-ccd-cache-partitioning-9900x",
       "domains/devops/concept-vfio-gpu-isolation-amd-iommu",
       "domains/devops/concept-zfs-tiered-storage-llm-inference",
+      "ecosystem/project_profiles/sovereign-os/identity-profile",
       "runbooks/friction-audit-immutability",
       "runbooks/friction-audit-memory",
       "runbooks/friction-audit-pcie",
@@ -80802,6 +80907,7 @@
       "comparisons/cmp-bitnet-vs-fp16-execution-cost",
       "domains/ai-models/concept-1bit-ternary-weights",
       "domains/ai-models/reference-local-model-routing-catalog",
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
       "sources/src-sain-01-sovereign-node-spec"
     ],
@@ -81261,6 +81367,7 @@
       "ecosystem/project_profiles/openfleet/identity-profile",
       "ecosystem/project_profiles/research-wiki/identity-profile",
       "ecosystem/project_profiles/root-modules/identity-profile",
+      "ecosystem/project_profiles/sovereign-os/identity-profile",
       "lessons/01_drafts/execution-mode-is-consumer-property-not-project-property",
       "lessons/04_principles/hypothesis/right-process-for-right-context-the-goldilocks-imperative",
       "log/2026-05-20-avx-plus-plus-dump-tail-backward-sweep-review",
@@ -81293,6 +81400,7 @@
       "ecosystem/project_profiles/openfleet/identity-profile",
       "ecosystem/project_profiles/research-wiki/identity-profile",
       "ecosystem/project_profiles/root-modules/identity-profile",
+      "ecosystem/project_profiles/sovereign-os/identity-profile",
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
       "spine/goldilocks-flow"
     ],
@@ -81839,6 +81947,7 @@
       "ecosystem/project_profiles/openfleet/identity-profile",
       "ecosystem/project_profiles/research-wiki/identity-profile",
       "ecosystem/project_profiles/root-modules/identity-profile",
+      "ecosystem/project_profiles/sovereign-os/identity-profile",
       "ecosystem/two-ultimate-solutions-canonical-index",
       "lessons/03_validated/knowledge-systems/the-wiki-is-a-hub-not-a-silo",
       "lessons/03_validated/methodology-quality/bug-vs-systemic-bug-nuance-systemic-bugs-live-at-the-meta-level-harness-ecosystem-brain-files",
@@ -83065,6 +83174,8 @@
     ],
     "sovereign-os": [
       "backlog/milestones/sain-01-sovereign-node",
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
+      "ecosystem/project_profiles/sovereign-os/identity-profile",
       "ecosystem/two-ultimate-solutions-canonical-index",
       "log/2026-05-20-avx-plus-plus-dump-tail-backward-sweep-review",
       "log/2026-05-29-selfdef-enforcement-layer-pivot-sdd-065-sdd-066",
@@ -84579,6 +84690,7 @@
       "domains/ai-models/concept-speculative-decoding-block-diffusion",
       "domains/ai-models/reference-local-model-routing-catalog",
       "domains/ai-models/reference-scientific-models-dna-protein-particle",
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
       "sources/ai-models/src-hrm-trm-tiny-recursion-models",
       "sources/tools-integration/src-qwen3-6-27b-dense-beats-397b-moe-agentic-coding",
       "spine/domain-overviews/ai-models-domain-overview",
@@ -84632,7 +84744,8 @@
       "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni"
     ],
     "nemotron": [
-      "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni"
+      "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni",
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12"
     ],
     "bailing-hybrid": [
       "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni"
@@ -86684,6 +86797,7 @@
     ],
     "model-routing": [
       "domains/ai-models/reference-local-model-routing-catalog",
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim"
     ],
     "complexity-routing": [
@@ -86724,6 +86838,26 @@
     ],
     "non-llm": [
       "domains/ai-models/reference-scientific-models-dna-protein-particle"
+    ],
+    "qwen4": [
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12"
+    ],
+    "gpt-oss": [
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
+      "sources/ai-models/src-gpt-oss-hugging-face-model-cards",
+      "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
+      "sources/tools-integration/src-browsecomp-plus-paper-deep-dive-fixed-corpus-table-1-oracle-citation-quality",
+      "sources/tools-integration/src-gpt-oss-openai-open-weight-moe",
+      "sources/tools-integration/src-prime-intellect-prime-rl-async-rl-training-at-scale"
+    ],
+    "bge": [
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12"
+    ],
+    "runtime-profile": [
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12"
+    ],
+    "live-ground-truth": [
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12"
     ],
     "content-pipeline": [
       "domains/automation/ai-driven-content-pipeline",
@@ -88144,7 +88278,8 @@
       "ecosystem/project_profiles/openarms/identity-profile",
       "ecosystem/project_profiles/openfleet/identity-profile",
       "ecosystem/project_profiles/research-wiki/identity-profile",
-      "ecosystem/project_profiles/root-modules/identity-profile"
+      "ecosystem/project_profiles/root-modules/identity-profile",
+      "ecosystem/project_profiles/sovereign-os/identity-profile"
     ],
     "self-referential": [
       "ecosystem/project_profiles/research-wiki/identity-profile",
@@ -88158,12 +88293,17 @@
     "sfif-pre-infrastructure": [
       "ecosystem/project_profiles/root-modules/identity-profile"
     ],
+    "inference": [
+      "ecosystem/project_profiles/sovereign-os/identity-profile",
+      "sources/src-aicp-hardware-build-scenarios-2026-04-24"
+    ],
+    "two-ultimate-solutions": [
+      "ecosystem/project_profiles/sovereign-os/identity-profile",
+      "ecosystem/two-ultimate-solutions-canonical-index"
+    ],
     "index": [
       "ecosystem/two-ultimate-solutions-canonical-index",
       "spine/references/model-registry"
-    ],
-    "two-ultimate-solutions": [
-      "ecosystem/two-ultimate-solutions-canonical-index"
     ],
     "cross-session": [
       "ecosystem/two-ultimate-solutions-canonical-index",
@@ -95621,13 +95761,6 @@
     "novo-nordisk-partnership-context": [
       "sources/ai-models/src-gpt-5-5-openai-frontier-2026-04-23"
     ],
-    "gpt-oss": [
-      "sources/ai-models/src-gpt-oss-hugging-face-model-cards",
-      "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
-      "sources/tools-integration/src-browsecomp-plus-paper-deep-dive-fixed-corpus-table-1-oracle-citation-quality",
-      "sources/tools-integration/src-gpt-oss-openai-open-weight-moe",
-      "sources/tools-integration/src-prime-intellect-prime-rl-async-rl-training-at-scale"
-    ],
     "mxfp4": [
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards",
       "sources/tools-integration/src-gpt-oss-openai-open-weight-moe"
@@ -97218,9 +97351,6 @@
       "sources/src-aicp-cloud-spend-scenarios-2026-04-24",
       "sources/src-aicp-model-ecosystem-full-map-2026-04-24",
       "sources/src-aicp-scaling-projection-5yr-2026-04-24"
-    ],
-    "inference": [
-      "sources/src-aicp-hardware-build-scenarios-2026-04-24"
     ],
     "tiered-platforms": [
       "sources/src-aicp-hardware-build-scenarios-2026-04-24"

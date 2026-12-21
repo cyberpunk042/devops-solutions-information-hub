@@ -10,7 +10,7 @@ domain: ai-models
 status: processing
 confidence: medium
 created: 2026-07-02
-updated: 2026-07-02
+updated: 2026-12-21
 sources:
   - id: note-operator-model-routing-catalog-2026-07-02
     type: note
@@ -21,6 +21,14 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 ---
 
 # Local Model Routing Catalog (task × hardware tier)
+
+> [!warning] Live-routing supersession — 2026-12-21
+> The *doctrine* here (task × hardware-tier selection, ternary-heavy) stands, but
+> the concrete live routing on SAIN-01 has moved on: see
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> models & active profile (2026-12)]] for the qwen4/qwen38/qwythos profile
+> families and the active `qwen4-nvfp4-dual-candidate` profile. This page remains
+> the operator's handwritten selection-matrix baseline (2026-07-02).
 
 > [!warning] Evolving catalog — not canonical
 > This is an **operator-authored, tentative** routing catalog captured

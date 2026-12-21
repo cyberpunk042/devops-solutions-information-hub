@@ -8,7 +8,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-12-21
 sources:
   - id: openarms-claude
     type: file
@@ -20,6 +20,18 @@ tags: [ecosystem, project-profile, openarms, identity, goldilocks]
 ---
 
 # OpenArms — Identity Profile
+
+> [!warning] DEPRECATED — 2026-12-21 (operator directive, verbatim)
+> "it still talk about openarms but that is deprecated, an old idea no longer
+> needed" — Operator directive 2026-12-21
+> (`raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> OpenArms is **no longer an active ecosystem member**. This profile is retained
+> as historical record only (adding ≠ discarding — verbatim history is never
+> deleted). Its enforcement lessons that were independently validated remain in
+> the wiki's lessons/patterns pages, which stand on their own evidence. Do NOT
+> treat OpenArms as a live integration target, consumer, or roadmap input.
+> The ecosystem's live members now anchor on **sovereign-os + selfdef** (the
+> operator's "two ultimate solutions").
 
 ## Summary
 

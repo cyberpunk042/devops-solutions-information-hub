@@ -12,7 +12,9 @@ LLMs, embeddings, training, fine-tuning, model evaluation
 given **task type** (coding, chat, a...
 - [Scientific Models — DNA / Protein / Particle (non-LLM)](reference-scientific-models-dna-protein-particle.md) — The operator's handwritten catalog names scientific models across three domains —
 **DNA/genomics, protein structure p...
+- [Sovereign-OS current models & active profile (2026-12)](reference-sovereign-os-current-model-profile-2026-12.md) — Ground-truth snapshot (2026-12-21) of the sovereign-os local inference plane:
+the active runtime profile is **`qwen4-...
 
 ## Tags
 
-`ai-models`, `quantization`, `ternary`, `bitnet`, `1bit`, `cpu-inference`, `hardware-tier`, `evolving`, `bitlinear`, `low-bit-inference`, `mpgemm`, `lookup-table`, `avx512-vnni`, `vpdpbusd`, `integer-arithmetic`, `energy-efficiency`, `phase-space`, `attention`, `softmax`, `temperature`
+`ai-models`, `bitnet`, `quantization`, `ternary`, `1bit`, `cpu-inference`, `model-routing`, `hardware-tier`, `evolving`, `bitlinear`, `low-bit-inference`, `mpgemm`, `lookup-table`, `avx512-vnni`, `vpdpbusd`, `integer-arithmetic`, `energy-efficiency`, `phase-space`, `attention`, `softmax`

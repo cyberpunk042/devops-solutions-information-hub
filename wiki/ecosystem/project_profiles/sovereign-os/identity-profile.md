@@ -1,0 +1,101 @@
+---
+title: "sovereign-os — Identity Profile"
+aliases:
+  - "sovereign-os — Identity Profile"
+type: reference
+domain: cross-domain
+status: synthesized
+confidence: high
+maturity: seed
+created: 2026-12-21
+updated: 2026-12-21
+sources:
+  - id: two-ultimate-solutions
+    type: wiki
+    file: wiki/ecosystem/two-ultimate-solutions-canonical-index.md
+    title: "Two ultimate solutions — canonical architecture index (selfdef + sovereign-os)"
+  - id: sain01-spec-synthesis
+    type: wiki
+    file: wiki/sources/src-sain-01-sovereign-node-spec.md
+    title: "SAIN-01 Sovereign AI Node Master Specification (synthesis)"
+  - id: operator-directive-info-hub-outdated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — hub outdated; OpenArms deprecated; refresh latest models / best profile"
+  - id: sovereign-os-repo-live
+    type: observation
+    project: sovereign-os
+    path: profiles/orchestration/
+    description: "Live ground-truth read 2026-12-21: 30 orchestration profiles; /etc/sovereign-os/active-runtime-profile = qwen4-nvfp4-dual-candidate; inference env files; gateway tiers live on :8081-:8085."
+tags: [ecosystem, project-profile, sovereign-os, identity, goldilocks, sain-01, inference, two-ultimate-solutions]
+---
+
+# sovereign-os — Identity Profile
+
+## Summary
+
+The second brain's understanding of sovereign-os as an ecosystem member and one
+of the operator's **two ultimate solutions** (with selfdef). Sovereign-os is a
+Debian-13-derived operator runtime for the SAIN-01 bare-metal AI workstation:
+bootable custom images, the operator cockpit dashboards, `sovereign-osctl`
+operations, and the local inference plane (Pulse / Logic / Oracle + embed/rerank
+tiers). Repo: `cyberpunk042/sovereign-os` (~729 crates, v0.3.0). It is NOT a
+kernel fork (tuned upstream Linux 6.12+), NOT a distribution, NOT a fleet
+orchestrator, NOT a model registry — see the repo's IS-NOT boundaries.
+
+## Identity (Goldilocks)
+
+> [!info] sovereign-os Identity Profile
+>
+> | Dimension | Layer | Value | Evidence |
+> |-----------|-------|-------|----------|
+> | **Type** | Stable | product (operator runtime / cockpit / image-build) | sovereign-osctl verbs + Makefile + scripts/ + profiles/ |
+> | **Domain** | Stable | Operator runtime + local AI inference plane (Rust monorepo, 729 crates) | repo layout, IaC modules 72/76/84 |
+> | **Phase** | State | production (daily use on SAIN-01 / ai-workstation) | live gateway tiers :8081-:8085 serving 2026-12-21 |
+> | **Scale** | State | large (~729 crates, 13k+ R-rows, 41 dashboards) | two-ultimate-solutions index (2026-05-29) |
+> | Execution Mode | Consumer/Task (default) | solo | human + agent with Plan Mode + QCFA standing mandates |
+> | SDLC Profile | Consumer/Task (default) | stage-gated (SDD chain) | docs/sdd/* with lint + mandate wiring; "Layer-1 lint is the law" (~6900 tests) |
+> | PM Level | Consumer/Task (default) | L1 | repo CLAUDE.md/AGENTS.md directives |
+> | Trust Tier | Consumer/Task (default) | operator-supervised | QCFA + user-approval standing mandates |
+
+## Live inference placement (SAIN-01 ground truth, 2026-12-21)
+
+Three-GPU layout (SDD-993 supersession of the original dual-GPU plan):
+
+| Card | Tier / port | Serving model | Engine |
+|------|-------------|---------------|--------|
+| RTX PRO 6000 Blackwell 96GB | `gpu-oracle` :8083 | gpt-oss-120b (deployed) — Qwen4 NVFP4 candidate on the active profile | vLLM |
+| RTX 5090 32GB | `gpu-logic` :8082 | Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 | vLLM |
+| RTX 4090 24GB (OcuLink eGPU x4) | `gpu-embed` :8084 + `gpu-rerank` :8085 | BGE-M3 + bge-reranker-v2-m3 | vLLM pooling |
+| Ryzen 9900X CCD0 | `pulse` :8081 | BitNet b1.58 (ternary) | bitnet.cpp / llama.cpp |
+
+- Gateway (`sovereign-gatewayd`) exposes tiers by ROLE (oracle/logic/pulse/embed/rerank), never by card.
+- **Active runtime profile: `qwen4-nvfp4-dual-candidate`** (`/etc/sovereign-os/active-runtime-profile`) —
+  Qwen4-35B-A3B NVFP4 Oracle at 512K + Qwen4 GGUF Logic at 128K; readiness=candidate,
+  broader coding/vision qualification pending (docs/evaluations/qwen4-nvfp4-qualification-2026-12-18.md).
+- The `as-deployed` profile is the reality baseline; 30 orchestration profiles exist under
+  `profiles/orchestration/` (qwen38/qwen4/qwythos/deepseek/GLM families + focus variants).
+- Per-tier model swap on `trinity profile switch` + restart is real; N-models-per-card /
+  new tiers from a profile is the SDD-903 reconciler arc (phases 0-1b done, 2-3 gated on live env).
+
+## What sovereign-os contributes to the ecosystem
+
+- The operator runtime target itself: images, cockpit, control verbs, inference plane.
+- Ground-truth pressure on the hub: live profiles/tiers are the "latest models /
+  best profile" knowledge the hub must keep current (2026-12-21 directive).
+- Standing mandates honored by every AI session in-repo: Plan Mode, user approval,
+  QCFA, generated-artifact generators (never hand-edit), full verb chain for new
+  sovereign-osctl verbs, Layer-1 lint.
+
+## Relationships
+
+- PART OF [[two-ultimate-solutions-canonical-index|Two ultimate solutions — canonical index]] (with selfdef).
+- DESCRIBED BY [[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign AI Node Master Specification]].
+- ROUTES MODELS VIA [[reference-local-model-routing-catalog|Local Model Routing Catalog]] + `wiki/config/model-catalog/`.
+- SUPERSEDES (for live inference) the older dual-GPU layout in the SAIN-01 synthesis.
+
+## Deprecated context
+
+OpenArms (previously listed as an ecosystem member) is deprecated as of
+2026-12-21 — see [[openarms — Identity Profile|OpenArms Identity Profile]] banner.
+Sovereign-os + selfdef are the live anchors.

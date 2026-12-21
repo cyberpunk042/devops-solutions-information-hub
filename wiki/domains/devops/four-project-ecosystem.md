@@ -9,7 +9,7 @@ domain: devops
 status: synthesized
 confidence: authoritative
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-21
 sources:
   - id: src-openfleet-local
     type: documentation
@@ -53,6 +53,13 @@ tags: [devops, ecosystem, openfleet, aicp, devops-control-plane, openarms, resea
 ---
 
 # Four-Project Ecosystem
+
+> [!warning] Membership update — 2026-12-21
+> OpenArms (the "fifth project" in this page's framing) is **deprecated** per
+> operator directive 2026-12-21 — "an old idea no longer needed". The ecosystem's
+> live anchors are now sovereign-os + selfdef (the two ultimate solutions); see
+> [[ecosystem/_index|Ecosystem index]] and [[sovereign-os — Identity Profile]].
+> Historical text below is retained (adding ≠ discarding).
 
 ## Summary
 
