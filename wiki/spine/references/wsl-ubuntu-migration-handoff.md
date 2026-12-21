@@ -7,8 +7,13 @@ confidence: high
 maturity: mature
 priority: P0
 created: 2026-04-22
-updated: 2026-04-22
+updated: 2026-12-21
 sources:
+  - id: live-ground-truth-ai-workstation-2026-12-21
+    type: observation
+    project: sovereign-os
+    path: profiles/orchestration/qwen4-nvfp4-dual-candidate.yaml
+    description: "Live read of ai-workstation 2026-12-21: /etc/os-release, systemd-detect-virt, lsblk, nvidia-smi."
   - id: wsl-migration-log
     type: wiki
     file: wiki/log/2026-04-22-wsl-migration-to-ubuntu-24-04.md
@@ -22,6 +27,18 @@ tags: [reference, p0, wsl, ubuntu-24-04, migration, handoff, pickup-cold, ml-wor
 ---
 
 # WSL Ubuntu-24.04 Migration Handoff
+
+> [!warning] Ground-truth supersession — 2026-12-21 (verified on-host)
+> **This entire pickup-cold procedure is historical.** The Windows/WSL machine it
+> targets was replaced by **`ai-workstation`**, a bare-metal Ubuntu 26.04.1 LTS host
+> (`systemd-detect-virt` = none) running sovereign-os (SAIN-01) with three GPUs
+> (RTX PRO 6000 Blackwell 96 GB + RTX 5090 32 GB + RTX 4090 24 GB), ~257 GB RAM, and
+> a ZFS-backed model vault at `/mnt/vault/models/` (verified live 2026-12-21; `/mnt/models`,
+> the K2.6 Q2 VHDX, and the WSL-Mount-Models-VHDX task are gone). Do not run any
+> command below on the current machine. Current live routing ground truth:
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]].
+> Retained verbatim per the adding-≠-discarding doctrine — it remains the record of the
+> 2026-04-22 migration and its procedures.
 
 ## Summary
 

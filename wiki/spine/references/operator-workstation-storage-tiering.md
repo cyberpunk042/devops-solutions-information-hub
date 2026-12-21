@@ -7,8 +7,13 @@ confidence: high
 maturity: mature
 priority: P0
 created: 2026-04-22
-updated: 2026-04-22
+updated: 2026-12-21
 sources:
+  - id: live-ground-truth-ai-workstation-2026-12-21
+    type: observation
+    project: sovereign-os
+    path: profiles/orchestration/qwen4-nvfp4-dual-candidate.yaml
+    description: "Live read of ai-workstation 2026-12-21: /etc/os-release, systemd-detect-virt, lsblk, nvidia-smi, /etc/sovereign-os/active-runtime-profile, /mnt/vault/models listing."
   - id: operator-directive
     type: file
     file: raw/notes/2026-04-22-directive-post-anthropic-self-autonomous-plan.md
@@ -25,6 +30,24 @@ tags: [reference, p0, hardware, storage, disks, tiering, nvme, sata, raid, wsl, 
 ---
 
 # Operator Workstation — Storage Tiering
+
+> [!warning] Hardware ground-truth supersession — 2026-12-21 (verified on-host)
+> The machine this page describes **no longer exists**. The 2026-04-22 WSL
+> workstation (Windows host, dual RTX 2080 Ti/2080, 48 GB WSL cap, `/mnt/models`
+> VHDX) was replaced by **`ai-workstation`**, a bare-metal Linux box running
+> Ubuntu 26.04.1 LTS (kernel 7.0.0-28-generic, `systemd-detect-virt` = none),
+> now the sovereign-os host (SAIN-01). Verified live 2026-12-21:
+> - **GPUs (3):** RTX PRO 6000 Blackwell Max-Q 96 GB + RTX 5090 32 GB + RTX 4090 24 GB
+>   (the SDD-993 three-card layout; see [[src-sain-01-sovereign-node-spec|SAIN-01 synthesis]])
+> - **RAM:** ~257 GB (`MemTotal: 257057188 kB`) — not 48/64 GB
+> - **Root:** `/dev/nvme0n1p2` 1.8 TB ext4 (237 G used, 14%)
+> - **Model vault:** `/mnt/vault/models/` (ZFS-backed per SAIN-01 spec) — `/mnt/models` does **not** exist; the K2.6 Q2 318 GB weights and the VHDX map below are history
+> - **Active runtime profile:** `qwen4-nvfp4-dual-candidate` — see
+>   [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
+>
+> Everything below the banner is retained verbatim as the historical record of the
+> WSL-era machine (adding ≠ discarding). Do **not** apply its disk map or GPU
+> numbers to ai-workstation.
 
 ## Summary
 
