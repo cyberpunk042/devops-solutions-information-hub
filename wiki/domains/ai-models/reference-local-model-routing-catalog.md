@@ -148,4 +148,5 @@ Candidate bases for `mergekit`-style ternary/1.58-bit merges:
 
 ## Backlinks
 
+[[local-llm-quantization|Local LLM Quantization]]
 [[src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim|Synthesis — Operator Handwritten Model-Routing Catalog (2026-07-02): Verbatim Source Behind the Local Model Fleet Registry]]

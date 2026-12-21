@@ -146,3 +146,7 @@ profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
 - SUPERSEDES (live routing) [[reference-local-model-routing-catalog|Local Model Routing Catalog]].
 - PART OF [[two-ultimate-solutions-canonical-index|Two ultimate solutions index]].
 - RELATED [[concept-speculative-decoding-block-diffusion|DFlash / block-diffusion spec-decode]] — still OFF on this box (no dflash binary); 4090 draft-accel role dormant.
+
+## Backlinks
+
+[[local-llm-quantization|Local LLM Quantization]]
