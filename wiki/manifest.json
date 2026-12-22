@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T05:35:23.954617+00:00",
+  "generated": "2026-12-22T06:20:20.480236+00:00",
   "stats": {
-    "pages": 1286,
+    "pages": 1288,
     "domains": 26,
-    "sources": 322,
+    "sources": 324,
     "comparisons": 14,
     "relationships": 4689,
-    "tags_unique": 4579,
+    "tags_unique": 4592,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 225,
+      "1": 227,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 443,
+      "seed": 445,
       "growing": 348,
       "mature": 23
     }
@@ -42391,8 +42391,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T00:25:50-0500",
-      "updated": "2026-12-22T00:25:50-0500",
+      "created": "2026-12-22T01:10:50-0500",
+      "updated": "2026-12-22T01:10:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44013,8 +44013,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T00:25:50-0500",
-      "updated": "2026-12-22T00:25:50-0500",
+      "created": "2026-12-22T01:10:50-0500",
+      "updated": "2026-12-22T01:10:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -60801,6 +60801,49 @@
       "relationships": []
     },
     {
+      "path": "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive.md",
+      "slug": "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive",
+      "title": "Synthesis \u2014 Operator Directive (2026-05-08): Ingest 5 URLs (Subagent Patterns 2026 + Google TPU Diffusion-Style Speculative Decoding + 3 YouTube Videos) and Continue \u2014 The Strong-Loop Arc Trigger and Its URL-Routing Table",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "verbatim",
+        "ingestion",
+        "url-routing",
+        "subagent-patterns",
+        "speculative-decoding",
+        "strong-loop-arc",
+        "forward-motion-cadence",
+        "youtube-transcript",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "ingest-5-urls-directive-2026-05-08",
+          "type": "note",
+          "note_type": "directive",
+          "file": "raw/notes/2026-05-08-ingest-5-urls-subagent-patterns-tpu-speculative-decoding-3-videos-and-continue.md",
+          "title": "Operator directive \u2014 2026-05-08: ingest 5 URLs (subagent patterns 2026 + Google TPU diffusion-style speculative decoding + 3 YouTube videos) and continue",
+          "description": "Verbatim operator ingestion directive (logged BEFORE acting, per Hard Rule #4 / AGENTS.md Hard Rule #3) with the agent's own URL-routing table (article vs transcript pipeline destinations), the 'and continue' forward-motion-cadence reading, and the 6-step execution plan that became the 2026-05-08 strong-loop arc.",
+          "ingested": "2026-05-08"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Ingest 5 URLs Directive 2026-05-08",
+        "2026-05-08 5-URL Ingestion Directive"
+      ],
+      "relationships": []
+    },
+    {
       "path": "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate.md",
       "slug": "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate",
       "title": "Synthesis \u2014 Master Pain-Points Inventory (2026-05-08) \u2014 180 Unique Operator Pain-Point Messages Across 15 Clusters from the /root Failed-Conversation Arc",
@@ -63963,6 +64006,54 @@
       "derived_from": [],
       "aliases": [
         "Synthesis \u2014 12.1. Suricata.yaml \u2014 Suricata 9.0.0-dev documentation"
+      ],
+      "relationships": []
+    },
+    {
+      "path": "sources/src-121-suricatayaml-part2-engine-logging-to-hardening.md",
+      "slug": "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "title": "Suricata.yaml \u2014 Engine Logging, Packet Acquisition, Rules, Profiling, Decoder & Hardening (\u00a712.1.15\u201312.1.22)",
+      "type": "source-synthesis",
+      "domain": "infrastructure",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "suricata",
+        "ids",
+        "ips",
+        "network-security",
+        "configuration",
+        "engine-logging",
+        "packet-acquisition",
+        "dpdk",
+        "pf-ring",
+        "nfq",
+        "rule-management",
+        "profiling",
+        "decoder",
+        "hardening",
+        "lua-sandbox",
+        "intrusion-detection"
+      ],
+      "sources": [
+        {
+          "id": "121-suricatayaml-part2-engine-logging-to-hardening",
+          "type": "article",
+          "url": "https://docs.suricata.io/en/latest/configuration/suricata-yaml.html",
+          "title": "12.1. Suricata.yaml \u2014 Suricata 9.0.0-dev documentation (\u00a712.1.15\u201312.1.22 remainder)",
+          "file": "raw/articles/121-suricatayaml-mdash-suricata-900-dev-documentation.md",
+          "ingested": "2026-05-04"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 12.1. Suricata.yaml (second half) \u2014 Suricata 9.0.0-dev documentation",
+        "Suricata Engine Logging and Hardening"
       ],
       "relationships": []
     },
@@ -81750,7 +81841,7 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 398,
+      "page_count": 399,
       "relationship_count": 2080
     },
     "ai-agents": {
@@ -81822,7 +81913,7 @@
       "relationship_count": 0
     },
     "infrastructure": {
-      "page_count": 4,
+      "page_count": 5,
       "relationship_count": 8
     },
     "tools": {
@@ -82336,7 +82427,8 @@
       "domains/ai-models/concept-speculative-decoding-block-diffusion",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
-      "log/ops/backlog-2026-12-21"
+      "log/ops/backlog-2026-12-21",
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
     ],
     "block-diffusion": [
       "backlog/epics/milestone-sain01/e109-dflash-integration",
@@ -83410,6 +83502,7 @@
       "patterns/01_drafts/profile-as-coordination-bundle",
       "sources/ai-infrastructure/src-aicp-profile-as-coordination-bundle-2026-04-18",
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
       "spine/references/context-file-taxonomy",
       "spine/standards/model-standards/model-claude-code-standards"
     ],
@@ -85396,6 +85489,7 @@
     "suricata": [
       "backlog/modules/root-ghostproxy-m005-first-specialized-feature-module",
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
       "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
       "sources/src-3-installation-mdash-suricata-900-dev-documentation",
@@ -86860,6 +86954,7 @@
       "sources/cross-domain/src-2026-05-05-rules-files-and-ccstatusline-module",
       "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
       "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline",
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive",
       "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-4-do-not-conflate-corrupt-redefine-profile",
@@ -88134,6 +88229,7 @@
       "sources/cross-domain/src-2026-05-05-rules-files-and-ccstatusline-module",
       "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
       "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline",
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive",
       "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate",
       "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
@@ -88446,6 +88542,7 @@
       "log/2026-04-25-session-handoff-qwen3-6-27b-ingestion-batch",
       "runbooks/guardian-socket-unreachable",
       "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive",
       "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion",
       "spine/models/foundation/model-llm-wiki"
     ],
@@ -89729,6 +89826,7 @@
       "runbooks/tetragon-map-errors",
       "runbooks/ux-coherence-failures",
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
       "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
       "sources/src-3-installation-mdash-suricata-900-dev-documentation",
@@ -92481,6 +92579,7 @@
       "sources/cross-domain/src-2026-05-05-operator-directive-thorough-review-context-engineering-versatility-and-network-spec",
       "sources/cross-domain/src-2026-05-05-rules-files-and-ccstatusline-module",
       "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline",
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-4-do-not-conflate-corrupt-redefine-profile",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-5-do-not-lose-yourself-per-project-profile-authoring-boundary",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-6-profiles-plural-per-project-focused-assistant-jobs",
@@ -94148,7 +94247,8 @@
       "log/2026-05-08-strategic-coverage-validation-180-pain-points-to-17-solution-pieces"
     ],
     "strong-loop-arc": [
-      "log/2026-05-08-strong-loop-arc-ingest-synthesize-propagate-distill-and-operator-decisions-pending"
+      "log/2026-05-08-strong-loop-arc-ingest-synthesize-propagate-distill-and-operator-decisions-pending",
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
     ],
     "ingest-synthesize-propagate-distill": [
       "log/2026-05-08-strong-loop-arc-ingest-synthesize-propagate-distill-and-operator-decisions-pending"
@@ -98182,6 +98282,18 @@
     "second-brain-knowledge-reuse": [
       "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline"
     ],
+    "url-routing": [
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
+    ],
+    "subagent-patterns": [
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
+    ],
+    "forward-motion-cadence": [
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
+    ],
+    "youtube-transcript": [
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
+    ],
     "operator-feedback": [
       "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate"
     ],
@@ -98822,6 +98934,7 @@
     ],
     "ids": [
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
       "sources/src-3-installation-mdash-suricata-900-dev-documentation",
       "sources/src-oisfsuricata",
@@ -98829,6 +98942,7 @@
     ],
     "network-security": [
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
       "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
       "sources/src-3-installation-mdash-suricata-900-dev-documentation",
@@ -98837,9 +98951,41 @@
     ],
     "intrusion-detection": [
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
       "sources/src-3-installation-mdash-suricata-900-dev-documentation",
       "sources/src-oisfsuricata"
+    ],
+    "engine-logging": [
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening"
+    ],
+    "packet-acquisition": [
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening"
+    ],
+    "dpdk": [
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation"
+    ],
+    "pf-ring": [
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening"
+    ],
+    "nfq": [
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening"
+    ],
+    "rule-management": [
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening"
+    ],
+    "profiling": [
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening"
+    ],
+    "decoder": [
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening"
+    ],
+    "hardening": [
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening"
+    ],
+    "lua-sandbox": [
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening"
     ],
     "context-hygiene": [
       "sources/src-18-claude-code-token-hacks-in-18-minutes"
@@ -98899,9 +99045,6 @@
       "sources/src-polarproxy-tls-proxy"
     ],
     "af-packet": [
-      "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation"
-    ],
-    "dpdk": [
       "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation"
     ],
     "netmap": [

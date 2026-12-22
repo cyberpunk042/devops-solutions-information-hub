@@ -242,3 +242,24 @@ pass — statuses are unchanged; this pass only recorded the bucket-3 homes,
 corrected the esmfold org move, and re-proved the rest. `validate_model_catalog`:
 PASS (referential integrity clean), fleet unchanged at 19 real · 28
 aspirational · 12 unverified (18 base-backed).
+
+## 2026-12-22 — ninth pass (Gemma-4 reality check; HF API live)
+
+One correction this run, HF API direct (all fetched 2026-12-22 ~05:30 UTC):
+
+| catalog id | was | now | evidence |
+|---|---|---|---|
+| `gemma-4-litert-2b` | base `google/gemma-3-4b-it` (notes: "Gemma 4 does not exist") | base `litert-community/gemma-4-E2B-it-litert-lm` | The 2026-12-21 "Gemma-4 does not exist" verdict is now **superseded**: `google/gemma-4-E2B-it` is live on HF (apache-2.0, ~2.39M downloads) and `litert-community/gemma-4-E2B-it-litert-lm` is the real LiteRT-LM artifact (apache-2.0, ~2.11M downloads). The catalog entry's base now points at the actual on-device Gemma-4 artifact instead of a nearest-real stand-in. Status kept `unverified` (the catalog entry describes an orchestration target, not the upstream repo itself) — promotion stays with human review per lane rules. |
+
+Also re-checked live on HF this run (all HTTP 200, no status changes needed):
+`Qwen/Qwen2.5-Coder-1.5B-Instruct`, `Qwen/Qwen3-0.6B`, `Qwen/Qwen3-1.7B`,
+`microsoft/Phi-4-mini-instruct`, `microsoft/Phi-3-mini-4k-instruct`,
+`google/gemma-3n-E2B-it`, `litert-community/Gemma3-1B-IT`,
+`deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B`,
+`deepseek-ai/DeepSeek-R1-Distill-Llama-8B`, `Qwen/Qwen2.5-32B`,
+`meta-llama/Llama-3.1-8B`, `mistralai/Mistral-Large-Instruct-2411`,
+`codellama/CodeLlama-34b-Instruct-hf`. Note: `mistralai/Ministral-3B-Instruct-2410`
+returned HTTP 401 (gated/private) — consistent with the existing note that
+Ministral-3B is not openly downloadable; the 8B base remains the anchor.
+Fleet unchanged: 19 real · 28 aspirational · 12 unverified (18 base-backed).
+`validate_model_catalog`: PASS. `pipeline post`: PASS, 0 validation errors.

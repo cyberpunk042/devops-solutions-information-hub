@@ -171,9 +171,9 @@ models:
     tiers: [cpu]
     status: unverified
     source: null
-    base_model: "google/gemma-3-4b-it"
-    confidence: low
-    notes: "'Gemma 4' does not exist (latest is Gemma 3, verified on HF 2026-07-02: gemma-3-4b-it); no Gemma-3 2B (Gemma-2-2B was the 2B). LiteRT is Google's on-device runtime. Name is misremembered; base points at the closest real Gemma. [live check 2026-12-21] Gemma-4 does not exist (latest is Gemma 3); base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21"
+    base_model: "litert-community/gemma-4-E2B-it-litert-lm"
+    confidence: medium
+    notes: "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) — base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming."
   - id: spectra-trilm-3.9b
     name: "Spectra-TriLM-3.9B"
     family: other
