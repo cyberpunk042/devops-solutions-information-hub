@@ -8,8 +8,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: operator-goldilocks
     type: directive
     file: raw/notes/2026-04-12-goldilocks-higher-ground-directive.md
@@ -26,6 +31,18 @@ tags: [goldilocks, self-identification, protocol, context-detection, adaptive, f
 ---
 
 # Project Self-Identification Protocol — The Goldilocks Framework
+
+> [!warning] Provenance note — 2026-12-22
+> This page's origin project, **OpenArms**, is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. OpenArms references below are historical/architectural record only
+> (adding ≠ discarding); the methodology doctrine itself is retained as valid
+> and maps onto live projects. Live ecosystem anchors: sovereign-os +
+> selfdef — see [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms (deprecated)]].
+
 
 ## Summary
 

@@ -9,8 +9,13 @@ status: synthesized
 confidence: authoritative
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-10
+updated: 2026-12-22
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: src-openarms-methodology
     type: documentation
     file: raw/articles/openarms-methodology-yaml-full.md
@@ -25,6 +30,18 @@ tags: [methodology, meta-methodology, stage-gate, composable, recursive, framewo
 ---
 
 # Methodology Framework
+
+> [!warning] Provenance note — 2026-12-22
+> This page's origin project, **OpenArms**, is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. OpenArms references below are historical/architectural record only
+> (adding ≠ discarding); the methodology doctrine itself is retained as valid
+> and maps onto live projects. Live ecosystem anchors: sovereign-os +
+> selfdef — see [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms (deprecated)]].
+
 
 > [!tip] AI Quick Start — This Is the META (the system that contains all models)
 >
