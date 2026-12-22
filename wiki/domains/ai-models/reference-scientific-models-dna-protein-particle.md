@@ -10,7 +10,7 @@ domain: ai-models
 status: processing
 confidence: high
 created: 2026-07-02
-updated: 2026-07-02
+updated: 2026-12-21
 sources:
   - id: note-operator-model-routing-catalog-2026-07-02
     type: note
@@ -21,6 +21,21 @@ tags: [ai-models, scientific-models, dna, genomics, protein-folding, structure-p
 ---
 
 # Scientific Models — DNA / Protein / Particle (non-LLM)
+
+> [!info] Refresh — 2026-12-21 (evolution run, layered)
+> Table below is retained verbatim (the 2026-07-02 verification state). Two
+> corrections layered on top, both re-verified live 2026-12-21:
+> 1. **ESMFold moved orgs on HF**: `facebook/esmfold_v1` now 307-redirects to
+>    `biohub/esmfold_v1` (canonical id; confirmed HTTP 200 on
+>    `https://huggingface.co/api/models/biohub/esmfold_v1`). This matches the
+>    model-catalog eighth-pass correction of the same date
+>    (`wiki/config/model-catalog/VERIFICATION-LOG.md`).
+> 2. **OpenFold has a successor**: `aqlaboratory/openfold-3` is live on GitHub
+>    (verified 2026-12-21, 952 stars) alongside the original
+>    `aqlaboratory/openfold` (3,468 stars).
+> RoseTTAFold-All-Atom's home was re-confirmed as `baker-laboratory/
+> RoseTTAFold-All-Atom` (825 stars) — the same wrong-org trap an earlier
+> 2026-12-21 morning check hit when searching `RosettaCommons`.
 
 > [!note] Why this lives in the wiki, not the sovereign-os model catalog
 > These are the **science models** from the operator's 2026-07-02 handwritten
@@ -49,8 +64,8 @@ LLM model catalog's taxonomy while remaining part of the operator's model landsc
 | **DNA / genomics** | HyenaDNA | RTX 4090 | `LongSafari/hyenadna-medium-450k-seqlen-hf` | ✅ verified 2026-07-02 |
 | **DNA / genomics** | RoseTTAFold All-Atom (RFAA) | RTX Pro | Baker Lab — GitHub `baker-laboratory/RoseTTAFold-All-Atom` | ❌ code/weights, not an HF model repo |
 | **Protein folding** | AlphaFold3 | RTX Pro / 4090 | DeepMind — GitHub `google-deepmind/alphafold3` (weights on request) | ❌ DeepMind-distributed |
-| **Protein folding** | ESMFold | RTX 4090 | `facebook/esmfold_v1` | ✅ verified 2026-07-02 |
-| **Protein folding** | OpenFold | RTX 4090 | AQ Laboratory — GitHub `aqlaboratory/openfold` | ❌ code/weights, not an HF model repo |
+| **Protein folding** | ESMFold | RTX 4090 | `facebook/esmfold_v1` → **`biohub/esmfold_v1`** (moved; verified 2026-12-21) | ✅ verified 2026-07-02; re-verified 2026-12-21 |
+| **Protein folding** | OpenFold | RTX 4090 | AQ Laboratory — GitHub `aqlaboratory/openfold`; successor `aqlaboratory/openfold-3` (live 2026-12-21) | ❌ code/weights, not an HF model repo |
 | **Particle / physics sim** | Warp-Lang (NVIDIA) | RTX 4090 / RTX Pro | NVIDIA — GitHub `NVIDIA/warp` (Python/CUDA differentiable-sim library) | ❌ a library, not a model |
 
 ## Key Insights
