@@ -9,8 +9,13 @@ domain: devops
 status: synthesized
 confidence: medium
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-21
 sources:
+  - id: live-ground-truth-ai-workstation-2026-12-21
+    type: observation
+    project: sovereign-os
+    path: /etc/sovereign-os/active-runtime-profile
+    description: "Live read of ai-workstation 2026-12-21: systemd-detect-virt = none, /etc/os-release = Ubuntu 26.04.1 LTS, kernel 7.0.0-28-generic — no WSL on the live host."
   - id: src-user-directive-ecosystem
     type: notes
     file: raw/notes/2026-04-08-user-directive-ecosystem-connections.md
@@ -26,6 +31,30 @@ tags: [devops, wsl2, windows-subsystem-linux, obsidian-sync, systemd, daemon, cr
 ---
 
 # WSL2 Development Patterns
+
+> [!warning] Ground-truth supersession — 2026-12-21 (verified on-host)
+> **The live sovereign-os host has no WSL.** `ai-workstation` is bare-metal
+> Ubuntu 26.04.1 LTS (`systemd-detect-virt` = none, kernel 7.0.0-28-generic,
+> verified 2026-12-21) running systemd as PID 1 natively. The Windows/WSL2
+> workstation this page describes — the 48 GB WSL2 VM with dual RTX 2080 Ti
+> passthrough and the /mnt/c Obsidian-sync bridge — was retired in the
+> 2026-04/05 WSL→Ubuntu migration arc and replaced by the bare-metal box
+> (three GPUs: RTX PRO 6000 Blackwell 96 GB + RTX 5090 + RTX 4090, ~257 GB RAM,
+> ZFS-backed `/mnt/vault/models/`). On the live host:
+> - systemd is **system-level and native** — no `/etc/wsl.conf` `[boot] systemd=true`
+>   step, no `wsl --shutdown` restart ritual, no user-service-only daemon lifecycle
+> - `/mnt/c` interop, CRLF handling, mirrored-NAT networking, and the
+>   wiki-sync/watcher Windows bridge are **history** — the vault lives directly on
+>   the Linux filesystem
+> - active runtime profile: `qwen4-nvfp4-dual-candidate` — see
+>   [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
+>
+> Everything below is retained verbatim as the historical record of the WSL-era
+> machine (adding ≠ discarding). The patterns remain valid knowledge for anyone
+> still developing under WSL2 — they just do not describe this host.
+> See [[wsl-ubuntu-migration-handoff|WSL Ubuntu migration handoff]] and
+> [[operator-workstation-storage-tiering|Operator workstation storage tiering]]
+> for the supersession details.
 
 ## Summary
 
