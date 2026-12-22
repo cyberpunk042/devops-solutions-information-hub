@@ -179,6 +179,7 @@ This is not a marginal efficiency gain — it is a category change. It means the
 [[model-second-brain|Model — Second Brain]]
 [[progressive-distillation|Progressive Distillation]]
 [[second-brain-vs-per-project-brain-terminology|Second-Brain vs Per-Project Brain Terminology]]
+[[src-2026-04-16-directive-brain-vs-second-brain-no-slop|Synthesis — Operator Directive (2026-04-16): Brain ≠ Second Brain — The Terminology Rule and the No-Slop Output Mandate]]
 [[src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission|Synthesis — Operator Directive (2026-05-05): Second-Brain Co-Evolution + Never-Finished Doctrine + Strictness Graduation + Remediation-and-Explanation Discipline + Self-Arming Loop Permission]]
 [[wiki-maintenance-problem-solved-by-llm-automation|The Wiki Maintenance Problem Is Solved by LLM Automation]]
 [[wiki-backlog-pattern|Wiki Backlog Pattern]]

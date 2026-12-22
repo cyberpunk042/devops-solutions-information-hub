@@ -9,7 +9,7 @@ domain: automation
 status: synthesized
 confidence: medium
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
   - id: src-user-directive-integration
     type: notes
@@ -21,10 +21,27 @@ sources:
     file: raw/notes/2026-04-08-user-directive-ecosystem-connections.md
     title: User Directive — Ecosystem Connections & Automation Vision
     ingested: 2026-04-08
-tags: [mcp, model-context-protocol, integration, services, daemon, watcher, rsync, bidirectional-sync, claude-replaceable]
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
+tags: [mcp, model-context-protocol, integration, services, daemon, watcher, rsync, bidirectional-sync, claude-replaceable, openarms-deprecated, hub-currency]
 ---
 
 # MCP Integration Architecture
+
+> [!warning] Ecosystem-membership correction — 2026-12-22
+> Per operator directive 2026-12-21 (verbatim, `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"the hub still talk about openarms but that is deprecated, an old idea no
+> longer needed"*. Wherever this page names OpenArms as a live consumer of the
+> wiki MCP surface (e.g. "OpenArms/OpenFleet consuming the wiki"), that
+> membership is historical: OpenArms is retired; see
+> [[openarms|Concept — OpenArms (deprecated)]] and
+> [[src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated|Synthesis — Hub-Outdated Directive (2026-12-21)]].
+> The MCP architecture itself (one server, namespace conventions, tool sets)
+> stands unchanged — the directive withdraws only the currency of the OpenArms
+> consumer claim. Historical text retained per "adding ≠ discarding".
 
 ## Summary
 

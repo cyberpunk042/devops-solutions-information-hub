@@ -29,4 +29,4 @@ The bridge between knowledge and action. Covers MCP integration, research pipeli
 
 ## Tags
 
-`automation`, `claude-code`, `orchestration`, `content-pipeline`, `notebooklm`, `content-generation`, `scheduling`, `cron`, `remote-tasks`, `anthropic-cloud`, `mcp`, `model-context-protocol`, `integration`, `services`, `daemon`, `watcher`, `rsync`, `bidirectional-sync`, `claude-replaceable`, `pipeline`
+`automation`, `claude-code`, `orchestration`, `content-pipeline`, `notebooklm`, `content-generation`, `scheduling`, `cron`, `remote-tasks`, `anthropic-cloud`, `mcp`, `model-context-protocol`, `integration`, `services`, `daemon`, `watcher`, `rsync`, `bidirectional-sync`, `claude-replaceable`, `openarms-deprecated`

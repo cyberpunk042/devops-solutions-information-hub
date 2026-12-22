@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T13:50:18.885133+00:00",
+  "generated": "2026-12-22T14:34:58.347283+00:00",
   "stats": {
-    "pages": 1293,
+    "pages": 1295,
     "domains": 26,
-    "sources": 328,
+    "sources": 329,
     "comparisons": 14,
-    "relationships": 4698,
-    "tags_unique": 4598,
+    "relationships": 4702,
+    "tags_unique": 4599,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 228,
+      "1": 229,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 447,
+      "seed": 448,
       "growing": 348,
       "mature": 23
     }
@@ -14020,7 +14020,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "mcp",
@@ -14031,7 +14031,9 @@
         "watcher",
         "rsync",
         "bidirectional-sync",
-        "claude-replaceable"
+        "claude-replaceable",
+        "openarms-deprecated",
+        "hub-currency"
       ],
       "sources": [
         {
@@ -14047,6 +14049,13 @@
           "file": "raw/notes/2026-04-08-user-directive-ecosystem-connections.md",
           "title": "User Directive \u2014 Ecosystem Connections & Automation Vision",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": 2,
@@ -42487,8 +42496,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T08:40:50-0500",
-      "updated": "2026-12-22T08:40:50-0500",
+      "created": "2026-12-22T09:25:50-0500",
+      "updated": "2026-12-22T09:25:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44109,8 +44118,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T08:40:50-0500",
-      "updated": "2026-12-22T08:40:50-0500",
+      "created": "2026-12-22T09:25:50-0500",
+      "updated": "2026-12-22T09:25:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44733,6 +44742,29 @@
       "confidence": "high",
       "created": "2026-12-21T09:00:00-0500",
       "updated": "2026-12-21T09:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "upkeep",
+        "sovereign-os"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/upkeep-2026-12-22.md",
+      "slug": "log/ops/upkeep-2026-12-22",
+      "title": "sovereign-os upkeep 2026-12-22",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-22T09:00:03-0500",
+      "updated": "2026-12-22T09:00:03-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59560,6 +59592,67 @@
         {
           "verb": "FEEDS INTO",
           "target": "Synthesis \u2014 OpenArms First Consumer Integration Feedback"
+        }
+      ]
+    },
+    {
+      "path": "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop.md",
+      "slug": "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop",
+      "title": "Synthesis \u2014 Operator Directive (2026-04-16): Brain \u2260 Second Brain \u2014 The Terminology Rule and the No-Slop Output Mandate",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "brain",
+        "second-brain",
+        "terminology",
+        "per-project-config",
+        "no-slop",
+        "output-quality",
+        "augment-not-minimize",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "operator-directive-2026-04-16-brain-vs-second-brain-no-slop",
+          "type": "note",
+          "file": "raw/notes/2026-04-16-directive-brain-vs-second-brain-no-slop.md",
+          "title": "Operator directive \u2014 brain \u2260 second brain, no slop in tool output (verbatim, sacrosanct)",
+          "description": "Verbatim operator correction (sacrosanct): the brain is the per-project agent configuration (CLAUDE.md, AGENTS.md, DESIGN.md, SOUL.md, skills, hooks, commands, settings \u2014 one per project); the second brain is the shared research wiki (exactly one). Never conflate them; never call the second brain 'the brain.' Pairs with the output-quality rule: tool output must be smart content \u2014 every line changes behavior, prevents an error, or points to an action; no marketing slop, no vague infrastructure claims. Augment, do not minimize.",
+          "author": "operator",
+          "ingested": "2026-04-16"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Operator Directive (2026-04-16): Brain vs Second Brain",
+        "Brain vs Second Brain \u2014 No-Slop Directive (Primary Source Synthesis)"
+      ],
+      "relationships": [
+        {
+          "verb": "DERIVES",
+          "target": "Concept \u2014 Second-Brain vs Per-Project Brain Terminology"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Second Brain Architecture"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Brain-Improvement Mandate Meta-Arc"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 First Consumer Integration Systemic Failure (2026-04-16)"
         }
       ]
     },
@@ -82192,8 +82285,8 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 401,
-      "relationship_count": 2086
+      "page_count": 402,
+      "relationship_count": 2090
     },
     "ai-agents": {
       "page_count": 151,
@@ -82244,7 +82337,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 75,
+      "page_count": 76,
       "relationship_count": 0
     },
     "agent-config": {
@@ -84872,6 +84965,7 @@
       "sources/cross-domain/src-2026-04-15-directive-openarms-was-dumb-verify-independently",
       "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
       "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop",
       "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
@@ -84947,6 +85041,7 @@
       "log/ops/upkeep-2026-12-19",
       "log/ops/upkeep-2026-12-20",
       "log/ops/upkeep-2026-12-21",
+      "log/ops/upkeep-2026-12-22",
       "runbooks/m060-mirror-export-publish-anomalies",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
@@ -87288,6 +87383,7 @@
       "sources/cross-domain/src-2026-04-15-directive-openarms-was-dumb-verify-independently",
       "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
       "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop",
       "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
       "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
@@ -88208,7 +88304,8 @@
       "domains/ai-agents/orchestration/openclaw",
       "domains/knowledge-systems/pkm-theory/second-brain-vs-per-project-brain-terminology",
       "lessons/03_validated/methodology-process/self-reference-drift-wiki-must-practice-its-own-teachings",
-      "log/2026-04-24-session-handoff-brain-refactor-rules-and-hooks"
+      "log/2026-04-24-session-handoff-brain-refactor-rules-and-hooks",
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop"
     ],
     "heartbeat": [
       "domains/ai-agents/orchestration/openclaw"
@@ -88569,6 +88666,7 @@
       "sources/cross-domain/src-2026-04-15-directive-openarms-was-dumb-verify-independently",
       "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
       "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop",
       "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
       "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
@@ -88878,6 +88976,14 @@
     ],
     "claude-replaceable": [
       "domains/automation/mcp-integration-architecture"
+    ],
+    "openarms-deprecated": [
+      "domains/automation/mcp-integration-architecture",
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
+    ],
+    "hub-currency": [
+      "domains/automation/mcp-integration-architecture",
+      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
     ],
     "pipeline": [
       "domains/automation/research-pipeline-orchestration",
@@ -89863,16 +89969,20 @@
       "domains/knowledge-systems/pkm-theory/zettelkasten-methodology"
     ],
     "terminology": [
-      "domains/knowledge-systems/pkm-theory/second-brain-vs-per-project-brain-terminology"
+      "domains/knowledge-systems/pkm-theory/second-brain-vs-per-project-brain-terminology",
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop"
     ],
     "per-project-config": [
-      "domains/knowledge-systems/pkm-theory/second-brain-vs-per-project-brain-terminology"
+      "domains/knowledge-systems/pkm-theory/second-brain-vs-per-project-brain-terminology",
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop"
     ],
     "no-slop": [
-      "domains/knowledge-systems/pkm-theory/second-brain-vs-per-project-brain-terminology"
+      "domains/knowledge-systems/pkm-theory/second-brain-vs-per-project-brain-terminology",
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop"
     ],
     "output-quality": [
-      "domains/knowledge-systems/pkm-theory/second-brain-vs-per-project-brain-terminology"
+      "domains/knowledge-systems/pkm-theory/second-brain-vs-per-project-brain-terminology",
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop"
     ],
     "luhmann": [
       "domains/knowledge-systems/pkm-theory/zettelkasten-methodology"
@@ -92927,6 +93037,7 @@
       "sources/cross-domain/src-2026-04-15-directive-no-caps-no-compact-read-full",
       "sources/cross-domain/src-2026-04-15-directive-no-lowering-consumption-diff-tracking",
       "sources/cross-domain/src-2026-04-15-directive-openarms-was-dumb-verify-independently",
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop",
       "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
       "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
@@ -93000,6 +93111,7 @@
       "sources/cross-domain/src-2026-04-15-directive-no-caps-no-compact-read-full",
       "sources/cross-domain/src-2026-04-15-directive-no-lowering-consumption-diff-tracking",
       "sources/cross-domain/src-2026-04-15-directive-openarms-was-dumb-verify-independently",
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop",
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
@@ -95265,7 +95377,8 @@
       "log/ops/upkeep-2026-12-18",
       "log/ops/upkeep-2026-12-19",
       "log/ops/upkeep-2026-12-20",
-      "log/ops/upkeep-2026-12-21"
+      "log/ops/upkeep-2026-12-21",
+      "log/ops/upkeep-2026-12-22"
     ],
     "dashboard": [
       "log/ops/DASHBOARD",
@@ -95451,7 +95564,8 @@
       "log/ops/upkeep-2026-12-18",
       "log/ops/upkeep-2026-12-19",
       "log/ops/upkeep-2026-12-20",
-      "log/ops/upkeep-2026-12-21"
+      "log/ops/upkeep-2026-12-21",
+      "log/ops/upkeep-2026-12-22"
     ],
     "modes": [
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
@@ -98312,6 +98426,9 @@
     "computed-view": [
       "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway"
     ],
+    "augment-not-minimize": [
+      "sources/cross-domain/src-2026-04-16-directive-brain-vs-second-brain-no-slop"
+    ],
     "continuous-evolution": [
       "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
       "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution"
@@ -99055,12 +99172,6 @@
     ],
     "cross-repo": [
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path"
-    ],
-    "hub-currency": [
-      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
-    ],
-    "openarms-deprecated": [
-      "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
     ],
     "serving-vs-quality": [
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
@@ -103709,6 +103820,12 @@
       ]
     },
     {
+      "target": "Concept \u2014 Second-Brain vs Per-Project Brain Terminology",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-04-16): Brain \u2260 Second Brain \u2014 The Terminology Rule and the No-Slop Output Mandate"
+      ]
+    },
+    {
       "target": "Concept \u2014 Secure Tamper-Proof Model on Shared GPU",
       "referenced_by": [
         "Secure Tamper-Proof Inference Pipeline \u2014 Cypher + Decypher + Compression for 80\u201390% Space Saved on Large Context (Operator-Authored 2026-04-30)",
@@ -106698,6 +106815,12 @@
       "target": "Synthesis \u2014 Epic Readiness Math Is Wrong With Sparse Children",
       "referenced_by": [
         "Synthesis \u2014 OpenArms Lesson \u2014 Per-Task Cost Grows Monotonically in Multi-Task Runs (Context Accumulation)"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 First Consumer Integration Systemic Failure",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-04-16): Brain \u2260 Second Brain \u2014 The Terminology Rule and the No-Slop Output Mandate"
       ]
     },
     {
