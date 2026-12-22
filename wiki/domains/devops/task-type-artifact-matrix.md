@@ -8,12 +8,17 @@ domain: devops
 status: synthesized
 confidence: authoritative
 created: 2026-04-09
-updated: 2026-04-10
+updated: 2026-12-22
 maturity: growing
 derived_from:
   - "Stage-Gate Methodology"
   - "Task Lifecycle Stage-Gating"
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: src-openarms-methodology-yaml-full
     type: documentation
     file: raw/articles/openarms-methodology-yaml-full.md
@@ -28,6 +33,16 @@ tags: [task-types, artifact-matrix, epic, module, task, bug, spike, docs, refact
 ---
 
 # Task Type Artifact Matrix
+
+> [!warning] Provenance note — 2026-12-22
+> This page's origin project, **OpenArms**, is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. OpenArms references below are historical record only (adding ≠
+> discarding); the task-type matrix is retained as valid methodology. Live
+> ecosystem anchors: sovereign-os + selfdef — see
+> [[ecosystem/_index|Ecosystem index]] and [[openarms|OpenArms (deprecated)]].
 
 ## Summary
 

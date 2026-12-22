@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-22T09:20:20.666869+00:00",
+  "generated": "2026-12-22T10:49:57.858625+00:00",
   "stats": {
-    "pages": 1289,
+    "pages": 1291,
     "domains": 26,
-    "sources": 325,
+    "sources": 327,
     "comparisons": 14,
     "relationships": 4689,
-    "tags_unique": 4595,
+    "tags_unique": 4596,
     "layers": {
       "3": 8,
       "5": 40,
@@ -18098,7 +18098,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "backlog",
@@ -18116,6 +18116,13 @@
         "upward-aggregation"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-openarms-methodology-yaml-full",
           "type": "documentation",
@@ -18415,7 +18422,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -18430,6 +18437,13 @@
         "infrastructure"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-devops-control-plane-local",
           "type": "documentation",
@@ -18498,7 +18512,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-10",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "execution-modes",
@@ -18516,6 +18530,13 @@
         "time-limit"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-openarms-methodology-yaml-full",
           "type": "documentation",
@@ -18882,7 +18903,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "stage-gate",
@@ -18904,6 +18925,13 @@
         "autonomous-agents"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-openarms-methodology-yaml-full",
           "type": "documentation",
@@ -18980,7 +19008,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-10",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "task-types",
@@ -19000,6 +19028,13 @@
         "complexity-scaling"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-openarms-methodology-yaml-full",
           "type": "documentation",
@@ -42398,8 +42433,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T04:10:50-0500",
-      "updated": "2026-12-22T04:10:50-0500",
+      "created": "2026-12-22T05:40:50-0500",
+      "updated": "2026-12-22T05:40:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44020,8 +44055,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T04:10:50-0500",
-      "updated": "2026-12-22T04:10:50-0500",
+      "created": "2026-12-22T05:40:50-0500",
+      "updated": "2026-12-22T05:40:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -54005,7 +54040,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-20",
-      "updated": "2026-05-20",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "runbook",
@@ -54038,6 +54073,13 @@
           "project": "selfdef",
           "path": "backlog/milestones/MS048-goldilocks-scheduler-hardware-aware-resource-routing.md",
           "note": "Catalog milestone MS048 (247 R-rows)"
+        },
+        {
+          "id": "live-host-verification-2026-12-22",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "scripts/operator/scheduler-api.py",
+          "note": "Read-only 2026-12-22 ground truth: no selfdef-*.service units installed; selfdefctl absent; D-29 scheduler-api active on 127.0.0.1:8146 with honest-deferred empty ring (ring_present=false, audit_log_present=false); scheduler crate present in selfdef repo but undeployed."
         }
       ],
       "layer": 2,
@@ -65316,6 +65358,44 @@
       "relationships": []
     },
     {
+      "path": "sources/src-claude-code-works-better-when-you-do-this.md",
+      "slug": "sources/src-claude-code-works-better-when-you-do-this",
+      "title": "Claude Code Works Better When You Do This \u2014 7 Accuracy Tips (Video Transcript Synthesis)",
+      "type": "source-synthesis",
+      "domain": "ai-agents",
+      "status": "draft",
+      "confidence": "medium",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "claude-code",
+        "accuracy",
+        "context-management",
+        "subagents",
+        "superpowers",
+        "agent-teams",
+        "context7",
+        "notebooklm",
+        "cli-over-mcp"
+      ],
+      "sources": [
+        {
+          "id": "claude-code-works-better-when-you-do-this",
+          "type": "transcript",
+          "url": "https://www.youtube.com/watch?v=D5bRTv6GhXk",
+          "file": "raw/transcripts/claude-code-works-better-when-you-do-this.txt",
+          "title": "Claude Code Works Better When You Do This",
+          "ingested": "2026-04-08"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "sources/src-claude-notebooklm-content-team.md",
       "slug": "sources/src-claude-notebooklm-content-team",
       "title": "Synthesis \u2014 Claude Notebook LM Content Team Workflow",
@@ -66765,6 +66845,42 @@
           "target": "Comparison \u2014 Assistant Platforms & Frameworks Frontier (2026-05-09)"
         }
       ]
+    },
+    {
+      "path": "sources/src-the-7-levels-of-claude-code-amp-rag.md",
+      "slug": "sources/src-the-7-levels-of-claude-code-amp-rag",
+      "title": "The 7 Levels of Claude Code & RAG \u2014 Video Transcript Synthesis",
+      "type": "source-synthesis",
+      "domain": "knowledge-systems",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "rag",
+        "claude-code",
+        "memory",
+        "context-rot",
+        "graph-rag",
+        "obsidian",
+        "embeddings"
+      ],
+      "sources": [
+        {
+          "id": "the-7-levels-of-claude-code-amp-rag",
+          "type": "transcript",
+          "url": "https://www.youtube.com/watch?v=kQu5pWKS8GA",
+          "file": "raw/transcripts/the-7-levels-of-claude-code-amp-rag.txt",
+          "title": "The 7 Levels of Claude Code & RAG",
+          "ingested": "2026-04-14"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
     },
     {
       "path": "sources/src-the-hidden-physics-of-llms-retrieval-as-thermodynamics.md",
@@ -81933,7 +82049,7 @@
       "relationship_count": 2080
     },
     "ai-agents": {
-      "page_count": 150,
+      "page_count": 151,
       "relationship_count": 544
     },
     "ai-models": {
@@ -81965,7 +82081,7 @@
       "relationship_count": 60
     },
     "knowledge-systems": {
-      "page_count": 35,
+      "page_count": 36,
       "relationship_count": 208
     },
     "build-pipeline": {
@@ -84970,7 +85086,8 @@
       "domains/ai-agents/orchestration/openclaw",
       "domains/ai-agents/patterns/anthropic-building-effective-agents",
       "runbooks/friction-audit-memory",
-      "sources/src-7-levels-claude-code-rag"
+      "sources/src-7-levels-claude-code-rag",
+      "sources/src-the-7-levels-of-claude-code-amp-rag"
     ],
     "mount": [
       "backlog/modules/e010-m002-dev-sdd-mount-procedure",
@@ -85497,8 +85614,10 @@
       "sources/src-7-levels-claude-code-rag",
       "sources/src-andrej-karpathy-just-10xd-everyones-claude-code",
       "sources/src-building-claude-code-harness-engineering",
+      "sources/src-claude-code-works-better-when-you-do-this",
       "sources/src-claude-notebooklm-content-team",
       "sources/src-karpathy-claude-code-10x",
+      "sources/src-the-7-levels-of-claude-code-amp-rag",
       "sources/tools-and-platforms/src-openclaw-billing-proxy-zacdcook",
       "sources/tools-integration/src-agentic-coding-harness-landscape-2026",
       "sources/tools-integration/src-cavekit-spec-driven-development-claude-code-julius-brussee",
@@ -86057,6 +86176,7 @@
       "domains/knowledge-systems/wiki-core/lightrag",
       "lessons/03_validated/knowledge-systems/graph-enhanced-retrieval-bridges-wiki-and-vector-search",
       "sources/src-7-levels-claude-code-rag",
+      "sources/src-the-7-levels-of-claude-code-amp-rag",
       "sources/tools-integration/src-claude-os-persistent-memory-brobertsaz",
       "sources/wiki-methodology/src-hidden-physics-of-llms-retrieval-as-thermodynamics-pedagogical-framing"
     ],
@@ -86845,6 +86965,7 @@
       "sources/src-andrej-karpathy-just-10xd-everyones-claude-code",
       "sources/src-karpathy-claude-code-10x",
       "sources/src-stepankropachevobsidian-pm",
+      "sources/src-the-7-levels-of-claude-code-amp-rag",
       "sources/src-wiki-design-syntax-research",
       "sources/wiki-methodology/src-karpathy-claude-code-10x",
       "spine/models/depth/model-second-brain",
@@ -86864,6 +86985,7 @@
       "sources/obsidian-notebooklm/src-claude-world-notebooklm-skill",
       "sources/obsidian-notebooklm/src-notebooklm-claude-code-workflow",
       "sources/obsidian-notebooklm/src-pleaseprompto-notebooklm-skill",
+      "sources/src-claude-code-works-better-when-you-do-this",
       "sources/src-claude-notebooklm-content-team",
       "sources/tools-and-platforms/src-notebooklm-py-official-docs",
       "sources/tools-integration/src-claude-notebooklm-your-247-content-team",
@@ -87481,6 +87603,7 @@
       "log/2026-04-09/methodology/2026-04-09-directive-stop-guessing-false-claims",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
       "sources/claude-code/src-claude-code-accuracy-tips",
+      "sources/src-claude-code-works-better-when-you-do-this",
       "sources/tools-integration/src-playwright-cli-vs-mcp",
       "sources/wiki-methodology/src-context-mode",
       "spine/models/agent-config/model-claude-code",
@@ -87567,6 +87690,7 @@
       "sources/claude-code/src-claude-code-prompt-patcher-roman01la",
       "sources/claude-code/src-shanraisshan-claude-code-best-practice",
       "sources/claude-code/src-superpowers-end-of-vibe-coding",
+      "sources/src-claude-code-works-better-when-you-do-this",
       "sources/tools-integration/src-claude-code-harness-features",
       "sources/tools-integration/src-cline-sdk-open-source-agent-runtime-2026-05-13",
       "sources/tools-integration/src-hermes-agent-nousresearch-self-improving-personal-agent",
@@ -88158,7 +88282,8 @@
     "superpowers": [
       "domains/ai-agents/patterns/spec-driven-development",
       "sources/claude-code/src-claude-code-accuracy-tips",
-      "sources/claude-code/src-superpowers-end-of-vibe-coding"
+      "sources/claude-code/src-superpowers-end-of-vibe-coding",
+      "sources/src-claude-code-works-better-when-you-do-this"
     ],
     "immutable-checkpoints": [
       "domains/ai-agents/patterns/spec-driven-development"
@@ -91395,7 +91520,8 @@
       "lessons/03_validated/context-engineering/context-management-is-primary-productivity-lever",
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
-      "sources/claude-code/src-claude-code-accuracy-tips"
+      "sources/claude-code/src-claude-code-accuracy-tips",
+      "sources/src-claude-code-works-better-when-you-do-this"
     ],
     "structured-context": [
       "lessons/03_validated/context-engineering/structured-context-is-proto-programming-for-ai-agents",
@@ -96233,7 +96359,8 @@
     ],
     "context7": [
       "patterns/03_validated/knowledge/context-aware-tool-loading",
-      "sources/claude-code/src-claude-code-accuracy-tips"
+      "sources/claude-code/src-claude-code-accuracy-tips",
+      "sources/src-claude-code-works-better-when-you-do-this"
     ],
     "source-of-truth": [
       "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth",
@@ -97598,12 +97725,14 @@
     ],
     "agent-teams": [
       "sources/claude-code/src-claude-code-accuracy-tips",
-      "sources/claude-code/src-harness-engineering"
+      "sources/claude-code/src-harness-engineering",
+      "sources/src-claude-code-works-better-when-you-do-this"
     ],
     "cli-over-mcp": [
       "sources/claude-code/src-claude-code-accuracy-tips",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
-      "sources/src-building-claude-code-harness-engineering"
+      "sources/src-building-claude-code-harness-engineering",
+      "sources/src-claude-code-works-better-when-you-do-this"
     ],
     "settings-cache": [
       "sources/claude-code/src-claude-code-hook-stamp-bug-settings-cache-vs-local-hot-reload"
@@ -99179,6 +99308,7 @@
     "context-rot": [
       "sources/src-7-levels-claude-code-rag",
       "sources/src-agents-that-remember-introducing-agent-memory",
+      "sources/src-the-7-levels-of-claude-code-amp-rag",
       "sources/tools-integration/src-cloudflare-agent-memory-rrf-retrieval-context-rot-solution-2026-04-17",
       "sources/tools-integration/src-rlm-empirical-findings-oolong-browsecomp-rlm-qwen3-8b"
     ],
@@ -99187,6 +99317,7 @@
     ],
     "embeddings": [
       "sources/src-7-levels-claude-code-rag",
+      "sources/src-the-7-levels-of-claude-code-amp-rag",
       "spine/references/local-training-playbook-2026"
     ],
     "vector-database": [
@@ -99832,6 +99963,9 @@
     ],
     "time-tracking": [
       "sources/src-stepankropachevobsidian-pm"
+    ],
+    "graph-rag": [
+      "sources/src-the-7-levels-of-claude-code-amp-rag"
     ],
     "llm-fundamentals": [
       "sources/src-the-hidden-physics-of-llms-retrieval-as-thermodynamics"

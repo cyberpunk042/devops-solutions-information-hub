@@ -9,8 +9,13 @@ domain: devops
 status: synthesized
 confidence: authoritative
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: src-devops-control-plane-local
     type: documentation
     project: devops-control-plane
