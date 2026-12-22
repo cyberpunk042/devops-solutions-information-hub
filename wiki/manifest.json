@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T07:04:52.126671+00:00",
+  "generated": "2026-12-22T08:34:50.928545+00:00",
   "stats": {
     "pages": 1288,
     "domains": 26,
@@ -42398,8 +42398,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T01:55:50-0500",
-      "updated": "2026-12-22T01:55:50-0500",
+      "created": "2026-12-22T03:25:50-0500",
+      "updated": "2026-12-22T03:25:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44020,8 +44020,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T01:55:50-0500",
-      "updated": "2026-12-22T01:55:50-0500",
+      "created": "2026-12-22T03:25:50-0500",
+      "updated": "2026-12-22T03:25:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -75612,13 +75612,21 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "domain-overview",
         "ai-models"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "sovereign-os-live-ground-truth-2026-12-22",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os/active-runtime-profile + gateway /v1/models :8081-:8085",
+          "description": "Live read on ai-workstation 2026-12-22: active-runtime-profile = qwen4-nvfp4-dual-candidate; :8083 vLLM serving Qwen4-35B-A3B-NVFP4 (gpu-oracle, 512K ctx), :8082 llama-server serving Qwen4-35B-A3B-UD-Q4_K_XL GGUF (gpu-logic, 128K), :8081 llama-server serving BitNet b1.58 2B i2_s (pulse), :8084 BAAI-bge-m3 (gpu-embed) + :8085 bge-reranker-v2-m3 (gpu-rerank) via vLLM pooling."
+        }
+      ],
       "layer": "spine",
       "maturity": "growing",
       "derived_from": [],
@@ -75849,13 +75857,21 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "domain-overview",
         "tools-and-platforms"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "sovereign-os-live-ground-truth-2026-12-22",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os/active-runtime-profile + gateway /v1/models :8081-:8085 + ss -ltnp",
+          "description": "Live read on ai-workstation 2026-12-22: active-runtime-profile = qwen4-nvfp4-dual-candidate; all five inference ports (:8081-:8085) LISTENing; OpenClaw is the live agent runtime on this host (this very hub evolves under an OpenClaw automation lane)."
+        }
+      ],
       "layer": "spine",
       "maturity": "growing",
       "derived_from": [],

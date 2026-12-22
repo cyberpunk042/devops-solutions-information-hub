@@ -9,12 +9,40 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
-sources: []
+updated: 2026-12-22
+sources:
+  - id: sovereign-os-live-ground-truth-2026-12-22
+    type: observation
+    project: sovereign-os
+    path: /etc/sovereign-os/active-runtime-profile + gateway /v1/models :8081-:8085 + ss -ltnp
+    description: "Live read on ai-workstation 2026-12-22: active-runtime-profile = qwen4-nvfp4-dual-candidate; all five inference ports (:8081-:8085) LISTENing; OpenClaw is the live agent runtime on this host (this very hub evolves under an OpenClaw automation lane)."
 tags: [domain-overview, tools-and-platforms]
 ---
 
 # Tools And Platforms — Domain Overview
+
+> [!warning] Dated refresh — 2026-12-22 (stale-knowledge pass)
+> The body below was written 2026-04-13 and described the pre-sovereign-os
+> tool landscape. Per "adding ≠ discarding" the body is annotated, not
+> rewritten:
+> 1. **OpenArms is deprecated.** Operator directive 2026-12-21 (verbatim):
+>    *"an old idea no longer needed"*. Every mention below that presents
+>    OpenArms as a live ecosystem member is historical; see the dated banner
+>    on [[openarms|OpenArms]] itself. The domain count is still 10 concept
+>    pages — the page stays as the historical record of the project.
+> 2. **The tool ground truth has moved.** The agent runtime that matters on
+>    SAIN-01 today is **OpenClaw** (gateway, sessions, automation lanes —
+>    this hub's own evolution runs through it), and the model-serving plane
+>    is **sovereign-os**: active profile `qwen4-nvfp4-dual-candidate`, with
+>    :8081-:8085 all LISTENing (verified via `ss -ltnp` + `/v1/models`,
+>    2026-12-22). AICP's "9 LocalAI models + Ollama" inventory predates
+>    that stack; see [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
+>    for the live inventory. The AICP page remains valid as documentation of
+>    the AICP project as of its last source capture.
+> 3. **Obsidian/NotebookLM/Plane status** is unchanged in kind but this hub
+>    now operates directly through the Obsidian-format vault + `tools/`
+>    Python pipeline (pipeline post/validate_model_catalog), which the
+>    April-era body does not describe.
 
 ## Summary
 
