@@ -8,7 +8,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
   - id: openfleet-fleet-architecture
     type: wiki
@@ -22,10 +22,31 @@ sources:
   - id: openfleet-methodology-scan
     type: file
     file: raw/articles/openfleet-methodology-scan.md
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [ecosystem, project-profile, openfleet, identity, goldilocks]
 ---
 
 # OpenFleet — Identity Profile
+
+> [!warning] Stale-membership + ground-truth refresh — 2026-12-22
+> This profile was frozen at 2026-04-13; it still describes OpenFleet as a
+> running live fleet. Ground truth re-verified 2026-12-22: **OpenFleet is not
+> present on this box** — the registry path `~/openfleet` (and case variants)
+> is absent; no copy found by filesystem search. As of 2026-12-21/22 the live
+> ecosystem anchors on **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions"), and OpenArms is deprecated per operator directive 2026-12-21
+> (verbatim, `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. All content below is retained verbatim as the historical record
+> (adding ≠ discarding) — but read the 2026-12-22 banner for live membership,
+> and see [[ecosystem/_index|Ecosystem index]] +
+> [[research-wiki — Identity Profile|research-wiki Identity Profile]] (same
+> refresh, same day). Do not treat the fleet's "production" phase, agent
+> workspaces, or integration claims as current machine state.
 
 ## Summary
 

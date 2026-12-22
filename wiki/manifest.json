@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T21:20:36.817445+00:00",
+  "generated": "2026-12-22T22:05:12.784123+00:00",
   "stats": {
-    "pages": 1301,
+    "pages": 1302,
     "domains": 26,
-    "sources": 335,
+    "sources": 336,
     "comparisons": 14,
     "relationships": 4715,
-    "tags_unique": 4616,
+    "tags_unique": 4623,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 231,
+      "1": 232,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 452,
+      "seed": 453,
       "growing": 348,
       "mature": 23
     }
@@ -21046,7 +21046,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-13",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "ecosystem",
@@ -21060,6 +21060,13 @@
           "id": "aicp-concept",
           "type": "wiki",
           "file": "wiki/domains/tools-and-platforms/aicp.md"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": "",
@@ -21108,7 +21115,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-13",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "ecosystem",
@@ -21137,6 +21144,13 @@
           "id": "dcp-readme",
           "type": "file",
           "file": "raw/articles/devops-control-plane-readme.md"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": "",
@@ -21248,7 +21262,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-13",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "ecosystem",
@@ -21277,6 +21291,13 @@
           "id": "openfleet-methodology-scan",
           "type": "file",
           "file": "raw/articles/openfleet-methodology-scan.md"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": "",
@@ -42580,8 +42601,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T16:10:51-0500",
-      "updated": "2026-12-22T16:10:51-0500",
+      "created": "2026-12-22T16:55:51-0500",
+      "updated": "2026-12-22T16:55:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44202,8 +44223,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T16:10:51-0500",
-      "updated": "2026-12-22T16:10:51-0500",
+      "created": "2026-12-22T16:55:51-0500",
+      "updated": "2026-12-22T16:55:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -64608,6 +64629,52 @@
       "relationships": []
     },
     {
+      "path": "sources/src-121-suricatayaml-part3-flow-stream-internals.md",
+      "slug": "sources/src-121-suricatayaml-part3-flow-stream-internals",
+      "title": "Suricata.yaml \u2014 Memory, Flow & Stream Engine Internals (\u00a712.1.11.1\u201312.1.14: CPU-affinity roles, NUMA autopin, IP defrag, flow table, timeouts, stream reassembly, host tracking)",
+      "type": "source-synthesis",
+      "domain": "infrastructure",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "suricata",
+        "ids",
+        "ips",
+        "network-security",
+        "configuration",
+        "flow-engine",
+        "stream-engine",
+        "reassembly",
+        "memcap",
+        "numa",
+        "cpu-affinity",
+        "defrag",
+        "host-tracking",
+        "intrusion-detection"
+      ],
+      "sources": [
+        {
+          "id": "121-suricatayaml-deep-dive-flow-stream-internals",
+          "type": "article",
+          "url": "https://docs.suricata.io/en/latest/configuration/suricata-yaml.html",
+          "title": "12.1. Suricata.yaml \u2014 Suricata 9.0.0-dev documentation (deep dive: \u00a712.1.11.1\u201312.1.14)",
+          "file": "raw/articles/121-suricatayaml-mdash-suricata-900-dev-documentation.md",
+          "ingested": "2026-05-04"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 12.1. Suricata.yaml (deep dive: flow & stream internals)",
+        "Suricata Flow and Stream Engine Internals"
+      ],
+      "relationships": []
+    },
+    {
       "path": "sources/src-18-claude-code-token-hacks-in-18-minutes.md",
       "slug": "sources/src-18-claude-code-token-hacks-in-18-minutes",
       "title": "Synthesis \u2014 18 Claude Code Token Hacks in 18 Minutes \u2014 Mastering Token Efficiency for Claude Code Power Users",
@@ -82798,7 +82865,7 @@
       "relationship_count": 0
     },
     "infrastructure": {
-      "page_count": 5,
+      "page_count": 6,
       "relationship_count": 8
     },
     "tools": {
@@ -84399,6 +84466,7 @@
       "sources/ai-infrastructure/src-aicp-profile-as-coordination-bundle-2026-04-18",
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
       "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "sources/src-121-suricatayaml-part3-flow-stream-internals",
       "spine/references/context-file-taxonomy",
       "spine/standards/model-standards/model-claude-code-standards"
     ],
@@ -86393,6 +86461,7 @@
       "backlog/modules/root-ghostproxy-m005-first-specialized-feature-module",
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
       "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "sources/src-121-suricatayaml-part3-flow-stream-internals",
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
       "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
       "sources/src-3-installation-mdash-suricata-900-dev-documentation",
@@ -90165,7 +90234,8 @@
       "domains/devops/concept-dual-ccd-cache-partitioning-9900x"
     ],
     "numa": [
-      "domains/devops/concept-dual-ccd-cache-partitioning-9900x"
+      "domains/devops/concept-dual-ccd-cache-partitioning-9900x",
+      "sources/src-121-suricatayaml-part3-flow-stream-internals"
     ],
     "cache-locality": [
       "domains/devops/concept-dual-ccd-cache-partitioning-9900x"
@@ -90780,6 +90850,7 @@
       "runbooks/ux-coherence-failures",
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
       "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "sources/src-121-suricatayaml-part3-flow-stream-internals",
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
       "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
       "sources/src-3-installation-mdash-suricata-900-dev-documentation",
@@ -99963,6 +100034,7 @@
     "ids": [
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
       "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "sources/src-121-suricatayaml-part3-flow-stream-internals",
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
       "sources/src-3-installation-mdash-suricata-900-dev-documentation",
       "sources/src-oisfsuricata",
@@ -99971,6 +100043,7 @@
     "network-security": [
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
       "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "sources/src-121-suricatayaml-part3-flow-stream-internals",
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
       "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
       "sources/src-3-installation-mdash-suricata-900-dev-documentation",
@@ -99980,6 +100053,7 @@
     "intrusion-detection": [
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
       "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "sources/src-121-suricatayaml-part3-flow-stream-internals",
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
       "sources/src-3-installation-mdash-suricata-900-dev-documentation",
       "sources/src-oisfsuricata"
@@ -100014,6 +100088,27 @@
     ],
     "lua-sandbox": [
       "sources/src-121-suricatayaml-part2-engine-logging-to-hardening"
+    ],
+    "flow-engine": [
+      "sources/src-121-suricatayaml-part3-flow-stream-internals"
+    ],
+    "stream-engine": [
+      "sources/src-121-suricatayaml-part3-flow-stream-internals"
+    ],
+    "reassembly": [
+      "sources/src-121-suricatayaml-part3-flow-stream-internals"
+    ],
+    "memcap": [
+      "sources/src-121-suricatayaml-part3-flow-stream-internals"
+    ],
+    "cpu-affinity": [
+      "sources/src-121-suricatayaml-part3-flow-stream-internals"
+    ],
+    "defrag": [
+      "sources/src-121-suricatayaml-part3-flow-stream-internals"
+    ],
+    "host-tracking": [
+      "sources/src-121-suricatayaml-part3-flow-stream-internals"
     ],
     "context-hygiene": [
       "sources/src-18-claude-code-token-hacks-in-18-minutes"

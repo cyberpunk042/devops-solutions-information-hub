@@ -8,15 +8,37 @@ status: synthesized
 confidence: medium
 maturity: growing
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
   - id: aicp-concept
     type: wiki
     file: wiki/domains/tools-and-platforms/aicp.md
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [ecosystem, project-profile, aicp, identity, goldilocks]
 ---
 
 # AICP — Identity Profile
+
+> [!warning] Stale-membership + ground-truth refresh — 2026-12-22
+> This profile was frozen at 2026-04-13; the table below still describes AICP
+> as a connected sister project. Ground truth re-verified 2026-12-22:
+> **AICP is not present on this box** — the registry path `~/aicp` (and
+> case variants) is absent; no copy found by filesystem search. As of
+> 2026-12-21/22 the live ecosystem anchors on **sovereign-os + selfdef** (the
+> operator's "two ultimate solutions"), and OpenArms is deprecated per operator
+> directive 2026-12-21 (verbatim, same directive note as below): *"it still
+> talk about openarms but that is deprecated, an old idea no longer needed"*
+> (`raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> All content below is retained verbatim as the historical record (adding ≠
+> discarding) — but read the 2026-12-22 banner for live membership, and see
+> [[ecosystem/_index|Ecosystem index]] + [[research-wiki — Identity Profile|research-wiki
+> Identity Profile]] (same refresh, same day) for the ecosystem-wide picture.
+> Do not treat AICP integration claims (gateway forwarder, `gateway
+> contribute`, Tier 4/4 compliance) as current machine state.
 
 ## Summary
 

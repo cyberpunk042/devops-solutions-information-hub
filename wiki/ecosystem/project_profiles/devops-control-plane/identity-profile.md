@@ -8,7 +8,7 @@ status: synthesized
 confidence: medium
 maturity: growing
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
   - id: dcp-concept
     type: wiki
@@ -22,10 +22,31 @@ sources:
   - id: dcp-readme
     type: file
     file: raw/articles/devops-control-plane-readme.md
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [ecosystem, project-profile, devops-control-plane, identity, goldilocks]
 ---
 
 # devops-control-plane — Identity Profile
+
+> [!warning] Stale-membership + ground-truth refresh — 2026-12-22
+> This profile was frozen at 2026-04-13; it still describes
+> devops-control-plane as a connected sister project. Ground truth re-verified
+> 2026-12-22: **devops-control-plane is not present on this box** — the
+> registry path `~/devops-control-plane` (and case variants) is absent; no copy
+> found by filesystem search. As of 2026-12-21/22 the live ecosystem anchors on
+> **sovereign-os + selfdef** (the operator's "two ultimate solutions"), and
+> OpenArms is deprecated per operator directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. All content below is retained verbatim as the historical record
+> (adding ≠ discarding) — but read the 2026-12-22 banner for live membership,
+> and see [[ecosystem/_index|Ecosystem index]] +
+> [[research-wiki — Identity Profile|research-wiki Identity Profile]] (same
+> refresh, same day). Do not treat integration claims as current machine state.
 
 ## Summary
 
