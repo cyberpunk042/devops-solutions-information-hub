@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T00:20:12.873427+00:00",
+  "generated": "2026-12-22T01:05:19.145115+00:00",
   "stats": {
-    "pages": 1275,
+    "pages": 1276,
     "domains": 26,
-    "sources": 313,
+    "sources": 314,
     "comparisons": 14,
-    "relationships": 4666,
-    "tags_unique": 4539,
+    "relationships": 4669,
+    "tags_unique": 4540,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 216,
+      "1": 217,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 434,
+      "seed": 435,
       "growing": 348,
       "mature": 23
     }
@@ -42384,8 +42384,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T19:10:46-0500",
-      "updated": "2026-12-21T19:10:46-0500",
+      "created": "2026-12-21T19:55:46-0500",
+      "updated": "2026-12-21T19:55:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43959,8 +43959,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T19:10:46-0500",
-      "updated": "2026-12-21T19:10:46-0500",
+      "created": "2026-12-21T19:55:46-0500",
+      "updated": "2026-12-21T19:55:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -57847,6 +57847,61 @@
         {
           "verb": "FEEDS INTO",
           "target": "Methodology Framework"
+        }
+      ]
+    },
+    {
+      "path": "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion.md",
+      "slug": "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
+      "title": "Synthesis \u2014 User Directive (2026-04-09): Systemic Shallow Ingestion \u2014 the Context-Mode Page Built from 60 of 1,057 Lines, and the Four-Part Systemic Fix",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "shallow-ingestion",
+        "read-tool-truncation",
+        "subagent",
+        "quality",
+        "systemic-issue",
+        "ingestion",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "directive-2026-04-09-systemic-shallow-ingestion",
+          "type": "directive",
+          "file": "raw/notes/2026-04-09-user-directive-systemic-shallow-ingestion.md",
+          "title": "User Directive \u2014 2026-04-09 \u2014 Systemic Shallow Ingestion Issue",
+          "description": "Verbatim operator trigger (\"WTF happened in the first place... we have a systemic issue in our system\") after discovery that the context-mode source page had been synthesized from only the first ~60 lines of a 1,057-line raw file. The note's logged interpretation names the root cause (subagent Read-tool default line limit silently truncating large raws), the impact estimate (all ~20 subagent-made source-synthesis pages suspect; 12 YouTube transcripts and detailed READMEs among them), and a four-part required fix (depth audit, full-file offset-read methodology, verify-raw-length rule in the skills, and a pipeline raw-vs-wiki length quality check).",
+          "ingested": "2026-04-09"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Systemic Shallow Ingestion Directive (2026-04-09)",
+        "Systemic Shallow Ingestion \u2014 Raw Directive Note"
+      ],
+      "relationships": [
+        {
+          "verb": "FEEDS INTO",
+          "target": "Lesson \u2014 Shallow Ingestion Is Systemic, Not Isolated"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Context Mode \u2014 Context Window Protection via MCP Sandbox"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Wiki Ingestion Pipeline"
         }
       ]
     },
@@ -81168,8 +81223,8 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 390,
-      "relationship_count": 2060
+      "page_count": 391,
+      "relationship_count": 2063
     },
     "ai-agents": {
       "page_count": 149,
@@ -81972,6 +82027,7 @@
       "log/2026-04-10/2026-04-10-directive-quality-evolution-epic",
       "patterns/03_validated/enforcement/contribution-gating-cross-agent-inputs-before-work",
       "patterns/03_validated/enforcement/three-lines-of-defense-immune-system-for-agent-quality",
+      "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "spine/models/quality/model-quality-failure-prevention",
       "spine/standards/comparison-page-standards",
@@ -86223,6 +86279,7 @@
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
       "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
+      "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
@@ -87251,7 +87308,8 @@
     ],
     "subagent": [
       "domains/ai-agents/patterns/hooks-lifecycle-architecture",
-      "lessons/03_validated/ingestion-research/shallow-ingestion-is-systemic-not-isolated"
+      "lessons/03_validated/ingestion-research/shallow-ingestion-is-systemic-not-isolated",
+      "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion"
     ],
     "compaction": [
       "domains/ai-agents/patterns/hooks-lifecycle-architecture",
@@ -87488,6 +87546,7 @@
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
       "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
+      "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
@@ -87830,6 +87889,7 @@
       "log/2026-04-09/system/2026-04-09-ingest-awesome-design-md",
       "log/2026-04-25-session-handoff-qwen3-6-27b-ingestion-batch",
       "runbooks/guardian-socket-unreachable",
+      "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion",
       "spine/models/foundation/model-llm-wiki"
     ],
@@ -90756,10 +90816,12 @@
       "lessons/03_validated/ingestion-research/notebooklm-as-grounded-research-engine"
     ],
     "systemic-issue": [
-      "lessons/03_validated/ingestion-research/shallow-ingestion-is-systemic-not-isolated"
+      "lessons/03_validated/ingestion-research/shallow-ingestion-is-systemic-not-isolated",
+      "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion"
     ],
     "shallow-ingestion": [
-      "lessons/03_validated/ingestion-research/shallow-ingestion-is-systemic-not-isolated"
+      "lessons/03_validated/ingestion-research/shallow-ingestion-is-systemic-not-isolated",
+      "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion"
     ],
     "read-tool": [
       "lessons/03_validated/ingestion-research/shallow-ingestion-is-systemic-not-isolated"
@@ -91811,6 +91873,7 @@
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
       "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
+      "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
@@ -91878,6 +91941,7 @@
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
       "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
+      "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
@@ -96888,6 +96952,9 @@
     "task-hierarchy": [
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
       "sources/devops/src-openarms-methodology-yaml-full-reference"
+    ],
+    "read-tool-truncation": [
+      "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion"
     ],
     "artifact-type-system": [
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives"
@@ -103616,6 +103683,12 @@
       "target": "Lesson \u2014 Second-Brain Agent Must Respect Sister-Project Boundaries",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-15): No Lowering to Sister Level + Consumption-Diff Tracking by Default \u2014 the Higher-Ground Charter and the new-by-default/all-opt-in Tool Rule"
+      ]
+    },
+    {
+      "target": "Lesson \u2014 Shallow Ingestion Is Systemic, Not Isolated",
+      "referenced_by": [
+        "Synthesis \u2014 User Directive (2026-04-09): Systemic Shallow Ingestion \u2014 the Context-Mode Page Built from 60 of 1,057 Lines, and the Four-Part Systemic Fix"
       ]
     },
     {

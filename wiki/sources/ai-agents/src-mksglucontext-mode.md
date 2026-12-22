@@ -204,8 +204,4 @@ Elastic License 2.0 (source-available). You can use, fork, modify, and distribut
 
 ## Backlinks
 
-[[openclaw-platform|OpenClaw Platform]]
-[[mcp|Model Context Protocol]]
-[[session-continuity|Session Continuity]]
-[[sandbox-isolation|Sandbox Isolation]]
-[[bm25-ranking|BM25 Ranking]]
+[[src-2026-04-09-user-directive-systemic-shallow-ingestion|Synthesis — User Directive (2026-04-09): Systemic Shallow Ingestion — the Context-Mode Page Built from 60 of 1,057 Lines, and the Four-Part Systemic Fix]]

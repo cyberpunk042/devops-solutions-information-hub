@@ -64,8 +64,8 @@ Three-GPU layout (SDD-993 supersession of the original dual-GPU plan):
 
 | Card | Tier / port | Serving model | Engine |
 |------|-------------|---------------|--------|
-| RTX PRO 6000 Blackwell 96GB | `gpu-oracle` :8083 | gpt-oss-120b (deployed) — Qwen4 NVFP4 candidate on the active profile | vLLM |
-| RTX 5090 32GB | `gpu-logic` :8082 | Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 | vLLM |
+| RTX PRO 6000 Blackwell 96GB | `gpu-oracle` :8083 | **Qwen4-35B-A3B-NVFP4 (vLLM, 512K ctx, qwen4 parsers)** — live since the candidate-profile switch; gpt-oss-120b was the prior stale-IaC name | vLLM |
+| RTX 5090 32GB | `gpu-logic` :8082 | **Qwen4-35B-A3B-UD-Q4_K_XL (GGUF, 128K ctx)** — live; Nemotron-3-Nano-Omni-30B was the prior stale-IaC name | llama.cpp (qwen4-src build) |
 | RTX 4090 24GB (OcuLink eGPU x4) | `gpu-embed` :8084 + `gpu-rerank` :8085 | BGE-M3 + bge-reranker-v2-m3 | vLLM pooling |
 | Ryzen 9900X CCD0 | `pulse` :8081 | BitNet b1.58 (ternary) | bitnet.cpp / llama.cpp |
 
@@ -73,6 +73,12 @@ Three-GPU layout (SDD-993 supersession of the original dual-GPU plan):
 - **Active runtime profile: `qwen4-nvfp4-dual-candidate`** (`/etc/sovereign-os/active-runtime-profile`) —
   Qwen4-35B-A3B NVFP4 Oracle at 512K + Qwen4 GGUF Logic at 128K; readiness=candidate,
   broader coding/vision qualification pending (docs/evaluations/qwen4-nvfp4-qualification-2026-12-18.md).
+  **Correction 2026-12-21 (late re-verification):** this candidate profile is what the box is
+  ACTUALLY running (live `ps` + `/v1/models` probes: Qwen4 NVFP4 vLLM on :8083, Qwen4 GGUF
+  llama-server on :8082); the gpt-oss/Nemotron serving table earlier in this profile section
+  was read from stale static `/etc/sovereign-os/inference-*.env` IaC files. See
+  [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active
+  profile (2026-12)]] for the full correction banner.
 - The `as-deployed` profile is the reality baseline; 30 orchestration profiles exist under
   `profiles/orchestration/` (qwen38/qwen4/qwythos/deepseek/GLM families + focus variants).
 - Per-tier model swap on `trinity profile switch` + restart is real; N-models-per-card /

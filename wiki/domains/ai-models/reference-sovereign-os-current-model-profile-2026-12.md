@@ -30,15 +30,19 @@ tags: [ai-models, sovereign-os, sain-01, model-routing, qwen4, gpt-oss, nemotron
 Ground-truth snapshot (2026-12-21) of the sovereign-os local inference plane:
 the active runtime profile is **`qwen4-nvfp4-dual-candidate`** (Qwen4 NVFP4
 Oracle at 512K on the RTX PRO 6000 + Qwen4-35B-A3B GGUF Logic at 128K,
-readiness=candidate), while the actually-serving tiers run gpt-oss-120b
-(oracle), Nemotron-3-Nano-Omni-30B (logic), BitNet b1.58 (pulse/CPU), and
-BGE-M3 + reranker (embed/rerank on the 4090 eGPU). The profile catalog has
+readiness=candidate). ~~while the actually-serving tiers run gpt-oss-120b
+(oracle), Nemotron-3-Nano-Omni-30B (logic)~~ **Corrected 2026-12-21 (late
+re-verification): the actually-running GPU tiers are Qwen4 on both — NVFP4
+vLLM oracle :8083 + GGUF llama.cpp logic :8082 — i.e. the box is live on the
+candidate profile; the gpt-oss/Nemotron names came from stale static IaC env
+files, not from running processes.** Also serving: BitNet b1.58 (pulse/CPU),
+and BGE-M3 + reranker (embed/rerank on the 4090 eGPU). The profile catalog has
 grown to 30 orchestration profiles across the qwen4/qwen38/qwythos/deepseek/GLM
 families — all post-dating the hub's 2026-07-02 handwritten routing catalog,
 whose doctrine (task × hardware tier) stands but whose concrete entries are
-superseded for live routing. **Operator quality verdict (2026-12-21): the
-currently-serving gpt-oss-120b and Nemotron-3-Nano-Omni-30B are bad; the good
-models are qwen flash next, qwen4, and bonsai 2.5.**
+superseded for live routing. **Operator quality verdict (2026-12-21): gpt-oss-120b
+and Nemotron-3-Nano-Omni-30B are bad; the good models are qwen flash next,
+qwen4, and bonsai 2.5 — and since the profile switch, qwen4 IS what's serving.**
 
 > [!info] Why this page exists
 > Operator directive 2026-12-21 (verbatim): *"the second-brain /
@@ -58,7 +62,7 @@ models are qwen flash next, qwen4, and bonsai 2.5.**
 
 | Verdict | Models |
 |---------|--------|
-| **BAD** | gpt-oss-120b (currently serving as oracle :8083), Nemotron-3-Nano-Omni-30B (currently serving as logic :8082) |
+| **BAD** | gpt-oss-120b (named in stale IaC oracle config; NOT actually serving since the Qwen4 profile switch), Nemotron-3-Nano-Omni-30B (same — stale logic config) |
 | **GOOD** | **Qwen Flash-Next** (`Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S`, oracle candidate), **Qwen4** (`Qwen4-35B-A3B` NVFP4/GGUF, active candidate profile), **Bonsai 2.5** — verified online 2026-12-21: `prism-ml/Ternary-Bonsai-2.5-27B-GGUF`
 (released 2026-11-24, Apache 2.0; base Qwen3.8-27B hybrid-attention; ternary g128,
 1.76 bpw / 5.93 GB PTQ1_0; 262K context; agentic + tool-calling focus — averages
@@ -73,10 +77,11 @@ cleanup and all"; `bonsai-27b-test` orchestration profile repointed to Bonsai
 Ternary-Bonsai-27B-dspark vault directory queued for retirement. Source: HF
 model card (fetched 2026-12-21) |
 
-**Standing rule: "what is serving" ≠ "what is good."** The tiers currently
-serving on the box carry models the operator has judged bad; the good models
-live in the profile catalog waiting to be qualified/activated. Do not present
-the serving table below as an endorsement.
+**Standing rule: "what is serving" ≠ "what is good."** As of the late
+2026-12-21 re-verification the serving plane has already converged toward the
+good models (Qwen4 both GPU tiers), but the rule stands: verify serving state
+by probing processes/`/v1/models`, and never read the static env files as
+reality. Do not present any serving table as a quality endorsement.
 
 Repo-side corroboration (verified 2026-12-21): `qwen38-flash-next-256k` carries
 `readiness: ready` (passed 128K/230K retrieval + OpenClaw tool checks
@@ -103,13 +108,46 @@ points to on ai-workstation as of 2026-12-21:
 
 ## Actually-serving tiers right now (gateway :8081-:8085, 2026-12-21)
 
-| Port | Tier id | Serving | Note |
-|------|---------|---------|------|
-| 8081 | pulse | BitNet b1.58 2B (ggml-model-i2_s) | CPU conductor, llama.cpp/bitnet.cpp |
-| 8082 | gpu-logic | Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 (served as `gpu-logic`) | env file LOGIC_MODEL; reasoning model |
-| 8083 | gpu-oracle | gpt-oss-120b (served as `gpu-oracle`) | needs harmony tool-call parser (module 76) to be agentic |
+> [!warning] Serving-plane correction — 2026-12-21 (late re-verification)
+> The first same-day snapshot of this page recorded the serving tiers as
+> gpt-oss-120b (oracle :8083) + Nemotron-3-Nano-Omni-30B (logic :8082), taken
+> from the static `/etc/sovereign-os/inference-*.env` IaC files. A later
+> re-verification on 2026-12-21 (live `ps` + `/v1/models` probes) shows that is
+> **stale config, not running state**: after the `qwen4-nvfp4-dual-candidate`
+> profile switch + restart, the *actually-running* processes are Qwen4 on both
+> GPU tiers (oracle vLLM pid 22140 since Dec18; logic llama-server since
+> Dec18). The static env files (mtimes 2026-08-21 / 2026-09-10) still name the
+> old models; the launchers read each tier's model from the active-profile YAML
+> at restart, so the env-file names are drift, not reality. Original snapshot
+> retained below verbatim per adding-≠-discarding.
+
+**Correction (verified 2026-12-21 via `ps aux` + gateway `/v1/models`):**
+
+| Port | Tier id | Actually serving (live processes) | Evidence |
+|------|---------|-----------------------------------|----------|
+| 8081 | pulse | BitNet b1.58 2B (ggml-model-i2_s) | llama-server pid 21838, since Dec18 |
+| 8082 | gpu-logic | **Qwen4-35B-A3B-UD-Q4_K_XL (GGUF)** at 131072 ctx, alias `gpu-logic` | llama-server (qwen4-src build) pid 21985, RTX 5090 |
+| 8083 | gpu-oracle | **Qwen4-35B-A3B-NVFP4** at 524288 ctx, `--tool-call-parser qwen4 --reasoning-parser qwen4` | vLLM pid 22140, RTX PRO 6000 |
 | 8084 | gpu-embed | BAAI bge-m3 | vLLM pooling, 4090 eGPU |
 | 8085 | gpu-rerank | bge-reranker-v2-m3 | vLLM pooling, 4090 eGPU |
+
+This is exactly the `qwen4-nvfp4-dual-candidate` active-profile allocation
+(Qwen4 NVFP4 Oracle @ 512K cuda:0 + Qwen4 GGUF Logic @ 128K cuda:1), i.e. the
+"candidate" profile is what the box is actually running. The operator's
+2026-12-21 quality verdict (gpt-oss/Nemotron bad; qwen4 good) therefore already
+matches the live serving plane — the mismatch was in the static env files, not
+in what answers requests. **Lesson: for serving state, probe processes and
+`/v1/models`; treat `/etc/sovereign-os/inference-*.env` as IaC intent only.**
+
+**Superseded first-pass table (static IaC env files, 2026-12-21 morning):**
+
+| Port | Tier id | Serving | Note |
+|------|---------|---------|------|
+| ~~8081~~ | ~~pulse~~ | ~~BitNet b1.58 2B (ggml-model-i2_s)~~ | CPU conductor — still correct (llama-server pid 21838) |
+| ~~8082~~ | ~~gpu-logic~~ | ~~Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 (served as `gpu-logic`)~~ | from env file LOGIC_MODEL — SUPERSEDED: actual process is Qwen4 GGUF (see correction above) |
+| ~~8083~~ | ~~gpu-oracle~~ | ~~gpt-oss-120b (served as `gpu-oracle`)~~ | from inference-oracle-core.env — SUPERSEDED: actual process is Qwen4 NVFP4 vLLM (see correction above) |
+| ~~8084~~ | ~~gpu-embed~~ | ~~BAAI bge-m3~~ | vLLM pooling, 4090 eGPU — still correct |
+| ~~8085~~ | ~~gpu-rerank~~ | ~~bge-reranker-v2-m3~~ | vLLM pooling, 4090 eGPU — still correct |
 
 Gateway exposes tiers by ROLE, never by card. The `as-deployed` orchestration
 profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
