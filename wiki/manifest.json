@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T10:49:57.858625+00:00",
+  "generated": "2026-12-22T11:34:14.748949+00:00",
   "stats": {
-    "pages": 1291,
+    "pages": 1292,
     "domains": 26,
-    "sources": 327,
+    "sources": 328,
     "comparisons": 14,
-    "relationships": 4689,
-    "tags_unique": 4596,
+    "relationships": 4694,
+    "tags_unique": 4598,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 227,
+      "1": 228,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 446,
+      "seed": 447,
       "growing": 348,
       "mature": 23
     }
@@ -42433,8 +42433,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T05:40:50-0500",
-      "updated": "2026-12-22T05:40:50-0500",
+      "created": "2026-12-22T06:25:50-0500",
+      "updated": "2026-12-22T06:25:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44055,8 +44055,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T05:40:50-0500",
-      "updated": "2026-12-22T05:40:50-0500",
+      "created": "2026-12-22T06:25:50-0500",
+      "updated": "2026-12-22T06:25:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -61447,6 +61447,69 @@
         {
           "verb": "RELATES TO",
           "target": "Standards \u2014 Per-Project Assistant Profile"
+        }
+      ]
+    },
+    {
+      "path": "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946.md",
+      "slug": "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946",
+      "title": "Synthesis \u2014 Cron Frontier-Delta Tick (2026-05-15 19:46 ET): the Do-the-Work Treatment Doctrine, a Five-Candidate Triage with Explicit Verdicts, and the AGT / GPT-5.5-Instant Selections (Both Later Resolved End-to-End)",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "cron",
+        "frontier-delta",
+        "continuous-research",
+        "triage",
+        "operator-directive",
+        "verbatim",
+        "agent-governance-toolkit",
+        "gpt-5-5-instant",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "cron-frontier-delta-tick-2026-05-15-1946",
+          "type": "note",
+          "note_type": "cron",
+          "file": "raw/notes/2026-05-15-cron-frontier-delta-tick-1946.md",
+          "title": "Cron tick \u2014 frontier delta check, 2026-05-15 19:46 ET",
+          "description": "Verbatim operator job statement for the Continuous Research frontier-delta cron ('Do research to make sure the models are up to date and our vision of the technogies are still acquire, AND WE DO THE PROPER UPDATE AND ETC...'), the do-the-work treatment ruling that names the deferral-only log as an anti-pattern, and the tick's monitoring-surface scan output: five candidate items with explicit keep/skip verdicts against the corpus baseline (Opus 4.7 in-corpus, GPT-5.5 baseline, GPT-5.5 Instant downstream-novel, Anthropic finance agents + partnership items skipped as low vision-relevance, Microsoft Agent Governance Toolkit selected as HIGHEST IMPACT NOVEL), plus a logged follow-up for GPT-5.5 Instant.",
+          "ingested": "2026-05-15"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Frontier Delta Cron Tick 2026-05-15 1946",
+        "Frontier-Delta Tick \u2014 Cron Execution Record"
+      ],
+      "relationships": [
+        {
+          "verb": "SYNTHESIZES",
+          "target": "Profile \u2014 this project Continuous Research"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Microsoft Agent Governance Toolkit: Runtime Security for AI Agents"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 OpenAI GPT-5.5 Instant (2026-05-05): New ChatGPT Default Model"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Circular-Knowledge Weekly Deep-Distillation Ticks (2026-05-15 + 2026-05-16)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Research Pipeline Orchestration"
         }
       ]
     },
@@ -82045,8 +82108,8 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 400,
-      "relationship_count": 2080
+      "page_count": 401,
+      "relationship_count": 2085
     },
     "ai-agents": {
       "page_count": 151,
@@ -87175,6 +87238,7 @@
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface",
+      "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946",
       "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode",
       "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
       "sources/cross-domain/src-2026-05-16-operator-directive-rgp-profile-is-symptom-fix-the-actual-project-100-plus-issues",
@@ -88455,6 +88519,7 @@
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface",
+      "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946",
       "sources/cross-domain/src-2026-05-16-ck-weekly-distillation-ticks-15-16",
       "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode",
       "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes",
@@ -88705,6 +88770,7 @@
     ],
     "cron": [
       "domains/automation/claude-code-scheduling",
+      "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946",
       "sources/cross-domain/src-2026-05-16-ck-weekly-distillation-ticks-15-16"
     ],
     "remote-tasks": [
@@ -89218,6 +89284,7 @@
     "continuous-research": [
       "domains/cross-domain/profile-continuous-research-keep-models-and-tech-vision-current",
       "log/2026-05-16-purge-summary",
+      "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946",
       "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
     ],
     "focused-assistant-job": [
@@ -92804,6 +92871,7 @@
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface",
+      "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946",
       "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode",
       "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
       "sources/cross-domain/src-2026-05-16-operator-directive-rgp-profile-is-symptom-fix-the-actual-project-100-plus-issues",
@@ -96717,7 +96785,8 @@
       "sources/ai-agents/src-microsoft-agent-governance-toolkit-runtime-security-2026-04-02"
     ],
     "agent-governance-toolkit": [
-      "sources/ai-agents/src-microsoft-agent-governance-toolkit-runtime-security-2026-04-02"
+      "sources/ai-agents/src-microsoft-agent-governance-toolkit-runtime-security-2026-04-02",
+      "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946"
     ],
     "owasp-agentic-top-10": [
       "sources/ai-agents/src-microsoft-agent-governance-toolkit-runtime-security-2026-04-02"
@@ -97476,7 +97545,8 @@
       "sources/ai-models/src-gemini-spark-intelligence-google-agent-tier-2026-05-12-14"
     ],
     "gpt-5-5-instant": [
-      "sources/ai-models/src-gpt-5-5-instant-chatgpt-default-2026-05-05"
+      "sources/ai-models/src-gpt-5-5-instant-chatgpt-default-2026-05-05",
+      "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946"
     ],
     "chatgpt": [
       "sources/ai-models/src-gpt-5-5-instant-chatgpt-default-2026-05-05",
@@ -98702,6 +98772,12 @@
     ],
     "multi-consumer-tool-agnostic": [
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface"
+    ],
+    "frontier-delta": [
+      "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946"
+    ],
+    "triage": [
+      "sources/cross-domain/src-2026-05-15-cron-frontier-delta-tick-1946"
     ],
     "ck-profile": [
       "sources/cross-domain/src-2026-05-16-ck-weekly-distillation-ticks-15-16"
@@ -105755,7 +105831,8 @@
     {
       "target": "Profile \u2014 this project Continuous Research",
       "referenced_by": [
-        "Synthesis \u2014 Operator Correction (2026-05-09, turn 6): PROFILES PLURAL per project \u2014 each is ONE focused assistant job \u2014 multiple run concurrently 24/7 \u2014 named examples: Continuous Research + Pipeline Synthesis \u2014 stop conflating and reshaping: I AM THE ONE DEFINING IT"
+        "Synthesis \u2014 Operator Correction (2026-05-09, turn 6): PROFILES PLURAL per project \u2014 each is ONE focused assistant job \u2014 multiple run concurrently 24/7 \u2014 named examples: Continuous Research + Pipeline Synthesis \u2014 stop conflating and reshaping: I AM THE ONE DEFINING IT",
+        "Synthesis \u2014 Cron Frontier-Delta Tick (2026-05-15 19:46 ET): the Do-the-Work Treatment Doctrine, a Five-Candidate Triage with Explicit Verdicts, and the AGT / GPT-5.5-Instant Selections (Both Later Resolved End-to-End)"
       ]
     },
     {
@@ -106430,6 +106507,12 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 Circular-Knowledge Weekly Deep-Distillation Ticks",
+      "referenced_by": [
+        "Synthesis \u2014 Cron Frontier-Delta Tick (2026-05-15 19:46 ET): the Do-the-Work Treatment Doctrine, a Five-Candidate Triage with Explicit Verdicts, and the AGT / GPT-5.5-Instant Selections (Both Later Resolved End-to-End)"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 Claude Agent SDK and Managed Agents",
       "referenced_by": [
         "Synthesis \u2014 RLM Empirical Findings: OOLONG, BrowseComp-Plus, and RLM-Qwen3-8B Approaching GPT-5 (Oct 2025 blogpost + Dec 2025/Jan 2026 arXiv 2512.24601)",
@@ -106636,6 +106719,12 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 Microsoft Agent Governance Toolkit: Runtime Security for AI Agents",
+      "referenced_by": [
+        "Synthesis \u2014 Cron Frontier-Delta Tick (2026-05-15 19:46 ET): the Do-the-Work Treatment Doctrine, a Five-Candidate Triage with Explicit Verdicts, and the AGT / GPT-5.5-Instant Selections (Both Later Resolved End-to-End)"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 Modes Are for DOING Work Directive",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-05-05): Modes Invention + Mode-Aware /loop Sequences + the .claudeignore Purpose Correction"
@@ -106657,6 +106746,12 @@
       "target": "Synthesis \u2014 Obsidian Skills",
       "referenced_by": [
         "Synthesis \u2014 Skill Chaining in Claude OS: orchestrator skills + modular child skills as the architecture that compounds (YouTube transcript-derived)"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 OpenAI GPT-5.5 Instant (2026-05-05): New ChatGPT Default Model",
+      "referenced_by": [
+        "Synthesis \u2014 Cron Frontier-Delta Tick (2026-05-15 19:46 ET): the Do-the-Work Treatment Doctrine, a Five-Candidate Triage with Explicit Verdicts, and the AGT / GPT-5.5-Instant Selections (Both Later Resolved End-to-End)"
       ]
     },
     {

@@ -196,6 +196,7 @@ The gap between current state and the vision:
 [[rework-prevention|Rework Prevention]]
 [[second-brain-architecture|Second Brain Architecture]]
 [[src-context-mode|Synthesis — Context Mode — MCP Sandbox for Context Saving]]
+[[src-2026-05-15-cron-frontier-delta-tick-1946|Synthesis — Cron Frontier-Delta Tick (2026-05-15 19:46 ET): the Do-the-Work Treatment Doctrine, a Five-Candidate Triage with Explicit Verdicts, and the AGT / GPT-5.5-Instant Selections (Both Later Resolved End-to-End)]]
 [[src-2026-04-08-ecosystem-connections-integration-vision-directives|Synthesis — Ecosystem Connections & Automation Vision, plus Integration Vision & Service Architecture (2026-04-08 founding directives)]]
 [[src-notebooklm-claude-code-workflow|Synthesis — NotebookLM + Claude Code Workflow via notebooklm-py]]
 [[src-playwright-cli-vs-mcp|Synthesis — Playwright CLI vs MCP — Automate QA with Less Tokens]]
