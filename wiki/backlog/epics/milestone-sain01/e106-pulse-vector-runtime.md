@@ -126,3 +126,4 @@ See Done When — verifiable CPU-inference throughput + pinning correctness chec
 [[19]]
 [[20]]
 [[e109-dflash-integration|E109 — DFlash Integration]]
+[[src-zen5-avx512-single-cycle|Synthesis — AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 §§ 15–16, 19–20; directive hallucination map)]]

@@ -214,3 +214,4 @@ The `friction-audit` script in the SAIN-01 spec is the equivalent boot-time chec
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[SMT policy (thread masks change if SMT is disabled)]]
 [[ZFS Tiered Storage]]
+[[src-zen5-avx512-single-cycle|Synthesis — AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 §§ 15–16, 19–20; directive hallucination map)]]

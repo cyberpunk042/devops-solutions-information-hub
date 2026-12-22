@@ -108,3 +108,4 @@ See Done When criteria — each is a verifiable hardware-assembly checkpoint.
 [[SAIN-01 Sovereign Node Spec]]
 [[Concept — Dual-CCD Cache Partitioning]]
 [[Synthesis — Zen 5 AVX-512 single-cycle]]
+[[src-zen5-avx512-single-cycle|Synthesis — AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 §§ 15–16, 19–20; directive hallucination map)]]

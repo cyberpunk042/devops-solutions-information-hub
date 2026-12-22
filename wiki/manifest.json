@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T19:05:13.806850+00:00",
+  "generated": "2026-12-22T19:49:21.091750+00:00",
   "stats": {
-    "pages": 1298,
+    "pages": 1299,
     "domains": 26,
-    "sources": 332,
+    "sources": 333,
     "comparisons": 14,
-    "relationships": 4702,
-    "tags_unique": 4606,
+    "relationships": 4710,
+    "tags_unique": 4611,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 229,
+      "1": 230,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 449,
+      "seed": 450,
       "growing": 348,
       "mature": 23
     }
@@ -42580,8 +42580,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T13:55:51-0500",
-      "updated": "2026-12-22T13:55:51-0500",
+      "created": "2026-12-22T14:40:51-0500",
+      "updated": "2026-12-22T14:40:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44202,8 +44202,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T13:55:51-0500",
-      "updated": "2026-12-22T13:55:51-0500",
+      "created": "2026-12-22T14:40:51-0500",
+      "updated": "2026-12-22T14:40:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -62719,6 +62719,94 @@
         "OpenArms methodology.yaml and Agent Directive \u2014 Full Reference"
       ],
       "relationships": []
+    },
+    {
+      "path": "sources/devops/src-zen5-avx512-single-cycle.md",
+      "slug": "sources/devops/src-zen5-avx512-single-cycle",
+      "title": "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 \u00a7\u00a7 15\u201316, 19\u201320; directive hallucination map)",
+      "type": "source-synthesis",
+      "domain": "devops",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "zen5",
+        "avx512",
+        "vnni",
+        "vpdpbusd",
+        "zmm-registers",
+        "dual-ccd",
+        "infinity-fabric",
+        "ryzen-9-9900x",
+        "cpu-inference",
+        "simd",
+        "cranelift",
+        "wasmtime",
+        "aot-compilation",
+        "sain-01",
+        "hallucination-map",
+        "2026-12-22"
+      ],
+      "sources": [
+        {
+          "id": "sain01-l0-dump-zen5",
+          "type": "file",
+          "file": "raw/dumps/2026-05-15-sain-01-master-spec-other-conversation-transposition.md",
+          "title": "SAIN-01 Sovereign AI Node Master Specification \u2014 L0 verbatim transposition (2026-05-15)",
+          "description": "Sections 15\u201316 (low-bit paradigm + Hardware Fusion: ternary logic bridged to the 512-bit ZMM datapath), 19 (dual-CCD cache topology, Infinity-Fabric crossing penalty, core-isolation strategy), and 20 (Wasm-to-AVX-512 AOT pipeline via Cranelift/LLVM, VNNI VPDPBUSD fused multiply-accumulate into 32-bit integer registers). The 9900X rationale: single-cycle native 512-bit AVX-512 vs Zen 4's double-pumped 256-bit execution units."
+        },
+        {
+          "id": "sain01-directive-zen5",
+          "type": "file",
+          "file": "raw/notes/2026-05-15-user-directive-sain01-info-hub-ingestion.md",
+          "title": "User Directive 2026-05-15 \u2014 SAIN-01 ingestion + hallucination/verified-facts map",
+          "description": "Operator directive log with the pre-ingest verification pass. Zen 5 single-cycle 512-bit AVX-512 marked Verified (Wikipedia/Phoronix/HWCooling confirm the Zen 4\u2192Zen 5 shift). Flags two hallucinated toolchain invocations in dump \u00a7 20.2: WASMTIME_COMPARE_OPTIONS is not a real wasmtime env var, and `wasmtime compile --target znver5` is wrong (--target takes a triple; CPU tuning is via inner Cranelift settings). The directive planned this page as 'AMD Zen 5 microarchitecture, VPDPBUSD, VNNI from AMD docs' \u2014 those primary AMD docs were never captured to raw/, so this synthesis is L0-derived with verification provenance, not an independent primary-source synthesis."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 and Dual-CCD Topology",
+        "Zen 5 AVX-512 Single-Cycle",
+        "src-zen5-avx512-single-cycle"
+      ],
+      "relationships": [
+        {
+          "verb": "GROUNDS",
+          "target": "Dual-CCD Cache Partitioning (Zen 5 9900X)"
+        },
+        {
+          "verb": "GROUNDS",
+          "target": "1-bit Ternary Weights"
+        },
+        {
+          "verb": "FEEDS",
+          "target": "E100 \u2014 Hardware Foundation"
+        },
+        {
+          "verb": "FEEDS",
+          "target": "E106 \u2014 Pulse Vector Runtime"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "SAIN-01 Sovereign AI Node Master Specification"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Deterministic Cortex Runtime Synthesis"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "BitNet b1.58 vs FP16 Execution Cost"
+        },
+        {
+          "verb": "DERIVES FROM",
+          "target": "SAIN-01 ingestion directive hallucination map"
+        }
+      ]
     },
     {
       "path": "sources/ecosystem-projects/src-openarms-openfleet-scan-2026-04-12.md",
@@ -82507,8 +82595,8 @@
       "relationship_count": 148
     },
     "devops": {
-      "page_count": 24,
-      "relationship_count": 134
+      "page_count": 25,
+      "relationship_count": 142
     },
     "tools-integration": {
       "page_count": 49,
@@ -82675,6 +82763,7 @@
       "runbooks/scheduler-not-running",
       "runbooks/selfdef-watchdog-alert-finding",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
+      "sources/devops/src-zen5-avx512-single-cycle",
       "sources/src-sain-01-sovereign-node-spec"
     ],
     "hardware": [
@@ -82947,11 +83036,13 @@
     "avx512": [
       "backlog/epics/milestone-sain01/e106-pulse-vector-runtime",
       "backlog/milestones/sain-01-sovereign-node",
+      "sources/devops/src-zen5-avx512-single-cycle",
       "sources/src-2026-05-18-ultimate-exploitation-avx-deterministic-cortex-runtime",
       "sources/src-sain-01-sovereign-node-spec"
     ],
     "vnni": [
-      "backlog/epics/milestone-sain01/e106-pulse-vector-runtime"
+      "backlog/epics/milestone-sain01/e106-pulse-vector-runtime",
+      "sources/devops/src-zen5-avx512-single-cycle"
     ],
     "ccd-pinning": [
       "backlog/epics/milestone-sain01/e106-pulse-vector-runtime",
@@ -82964,10 +83055,12 @@
       "backlog/epics/milestone-sain01/e106-pulse-vector-runtime"
     ],
     "cranelift": [
-      "backlog/epics/milestone-sain01/e106-pulse-vector-runtime"
+      "backlog/epics/milestone-sain01/e106-pulse-vector-runtime",
+      "sources/devops/src-zen5-avx512-single-cycle"
     ],
     "wasmtime": [
-      "backlog/epics/milestone-sain01/e106-pulse-vector-runtime"
+      "backlog/epics/milestone-sain01/e106-pulse-vector-runtime",
+      "sources/devops/src-zen5-avx512-single-cycle"
     ],
     "weaver": [
       "backlog/epics/milestone-sain01/e107-weaver-state-fabric",
@@ -85265,6 +85358,7 @@
     "zen5": [
       "backlog/milestones/sain-01-sovereign-node",
       "domains/devops/concept-dual-ccd-cache-partitioning-9900x",
+      "sources/devops/src-zen5-avx512-single-cycle",
       "sources/src-2026-05-18-ultimate-exploitation-avx-deterministic-cortex-runtime",
       "sources/src-sain-01-sovereign-node-spec"
     ],
@@ -86774,7 +86868,8 @@
       "comparisons/cmp-bitnet-vs-fp16-execution-cost",
       "domains/ai-models/concept-1bit-ternary-weights",
       "domains/ai-models/reference-local-model-routing-catalog",
-      "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim"
+      "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
+      "sources/devops/src-zen5-avx512-single-cycle"
     ],
     "gpu-inference": [
       "comparisons/cmp-bitnet-vs-fp16-execution-cost"
@@ -88983,7 +89078,8 @@
       "domains/ai-models/concept-1bit-ternary-weights"
     ],
     "vpdpbusd": [
-      "domains/ai-models/concept-1bit-ternary-weights"
+      "domains/ai-models/concept-1bit-ternary-weights",
+      "sources/devops/src-zen5-avx512-single-cycle"
     ],
     "integer-arithmetic": [
       "domains/ai-models/concept-1bit-ternary-weights"
@@ -89887,16 +89983,19 @@
       "domains/devops/concept-dual-ccd-cache-partitioning-9900x"
     ],
     "ryzen-9-9900x": [
-      "domains/devops/concept-dual-ccd-cache-partitioning-9900x"
+      "domains/devops/concept-dual-ccd-cache-partitioning-9900x",
+      "sources/devops/src-zen5-avx512-single-cycle"
     ],
     "ccd": [
       "domains/devops/concept-dual-ccd-cache-partitioning-9900x"
     ],
     "dual-ccd": [
-      "domains/devops/concept-dual-ccd-cache-partitioning-9900x"
+      "domains/devops/concept-dual-ccd-cache-partitioning-9900x",
+      "sources/devops/src-zen5-avx512-single-cycle"
     ],
     "infinity-fabric": [
-      "domains/devops/concept-dual-ccd-cache-partitioning-9900x"
+      "domains/devops/concept-dual-ccd-cache-partitioning-9900x",
+      "sources/devops/src-zen5-avx512-single-cycle"
     ],
     "l3-cache": [
       "domains/devops/concept-dual-ccd-cache-partitioning-9900x"
@@ -99432,6 +99531,21 @@
     "finding": [
       "sources/devops/src-2026-05-05-bash-multiline-for-loop-variable-expansion-finding-not-reproduced"
     ],
+    "zmm-registers": [
+      "sources/devops/src-zen5-avx512-single-cycle"
+    ],
+    "simd": [
+      "sources/devops/src-zen5-avx512-single-cycle"
+    ],
+    "aot-compilation": [
+      "sources/devops/src-zen5-avx512-single-cycle"
+    ],
+    "hallucination-map": [
+      "sources/devops/src-zen5-avx512-single-cycle"
+    ],
+    "2026-12-22": [
+      "sources/devops/src-zen5-avx512-single-cycle"
+    ],
     "scan": [
       "sources/ecosystem-projects/src-openarms-openfleet-scan-2026-04-12"
     ],
@@ -103743,6 +103857,12 @@
       ]
     },
     {
+      "target": "BitNet b1.58 vs FP16 Execution Cost",
+      "referenced_by": [
+        "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 \u00a7\u00a7 15\u201316, 19\u201320; directive hallucination map)"
+      ]
+    },
+    {
       "target": "BitNet vs FP16",
       "referenced_by": [
         "Ling-2.6-flash vs Nemotron-3-Nano-Omni \u2014 Blackwell 96GB Resident Model Comparison",
@@ -104339,10 +104459,17 @@
       ]
     },
     {
+      "target": "Deterministic Cortex Runtime Synthesis",
+      "referenced_by": [
+        "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 \u00a7\u00a7 15\u201316, 19\u201320; directive hallucination map)"
+      ]
+    },
+    {
       "target": "Dual-CCD Cache Partitioning",
       "referenced_by": [
         "BitNet b1.58 Ternary vs FP16 Baseline \u2014 Execution Cost Comparison",
-        "SRP Trinity \u2014 Pulse, Weaver, Auditor"
+        "SRP Trinity \u2014 Pulse, Weaver, Auditor",
+        "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 \u00a7\u00a7 15\u201316, 19\u201320; directive hallucination map)"
       ]
     },
     {
@@ -106448,6 +106575,12 @@
       ]
     },
     {
+      "target": "SAIN-01 Sovereign AI Node Master Specification",
+      "referenced_by": [
+        "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 \u00a7\u00a7 15\u201316, 19\u201320; directive hallucination map)"
+      ]
+    },
+    {
       "target": "SAIN-01 Sovereign Node Spec",
       "referenced_by": [
         "E100 \u2014 Hardware Foundation",
@@ -106469,6 +106602,12 @@
         "Dual-CCD Cache Partitioning (Zen 5 9900X)",
         "VFIO GPU Isolation with AMD IOMMU",
         "ZFS Tiered Storage for LLM Inference"
+      ]
+    },
+    {
+      "target": "SAIN-01 ingestion directive hallucination map",
+      "referenced_by": [
+        "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 \u00a7\u00a7 15\u201316, 19\u201320; directive hallucination map)"
       ]
     },
     {
