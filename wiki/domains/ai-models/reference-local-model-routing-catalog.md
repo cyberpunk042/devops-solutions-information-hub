@@ -10,7 +10,7 @@ domain: ai-models
 status: processing
 confidence: medium
 created: 2026-07-02
-updated: 2026-12-21
+updated: 2026-12-22
 sources:
   - id: note-operator-model-routing-catalog-2026-07-02
     type: note
@@ -45,14 +45,17 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > and **routing profiles** — lives as config in
 > [`wiki/config/model-catalog/`](../../config/model-catalog/README.md). Adding a
 > model is a one-line data edit there; `tools/validate_model_catalog.py` checks
-> every group member and profile selection resolves. Current fleet: **55 models
-> (38 ternary/BitNet), 3 group models, 10 profiles.** Reality-check status
-> (HF-verified 2026-07-02, 6 passes — every entry reasoned about):
-> **11 real · 28 aspirational · 16 unverified**, of which **14 are base-backed**
-> (real upstream confirmed, ternary quant is the only open step). The 16
-> "unverified" are 12 base-backed + 4 real research tools not on HF
-> (RoseTTAFold/AlphaFold3/OpenFold/Warp). Real finds: `prism-ml/Ternary-Bonsai`
-> (1.7B/4B/8B — no 70B), microsoft BitNet 2B, Spectra TriLM, OpenThinker,
+> every group member and profile selection resolves. Current fleet: **60 models
+> (39 ternary/BitNet-1.58), 3 group models, 11 profiles.** Reality-check status
+> (HF-verified 2026-07-02, 6 passes — every entry reasoned about; counts
+> re-synced to the registry 2026-12-22 after the 2026-12-21/22 refresh passes):
+> **20 real · 28 aspirational · 12 unverified**, of which **18 are base-backed**
+> (real upstream confirmed, ternary quant is the only open step). The 12
+> "unverified" are the remaining base-backed targets; the four former research
+> tools not on HF (RoseTTAFold/AlphaFold3/OpenFold/Warp) are now `real` per the
+> VERIFICATION-LOG 2026-12-21 passes. Real finds: `prism-ml/Ternary-Bonsai`
+> (1.7B/4B/8B, plus the 2026-11-24 agentic **Bonsai 2.5 27B** — operator-
+> verified GOOD), microsoft BitNet 2B, Spectra TriLM, OpenThinker,
 > HyenaDNA/Evo/ESMFold. See `wiki/config/model-catalog/VERIFICATION-LOG.md`.
 
 ## Summary
