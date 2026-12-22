@@ -7,7 +7,7 @@ status: draft
 confidence: high
 maturity: seed
 created: 2026-05-20
-updated: 2026-05-20
+updated: 2026-12-22
 sources:
   - id: avx-plus-plus-dump-2026-05-18
     type: directive
@@ -24,6 +24,11 @@ sources:
     project: selfdef
     path: backlog/milestones/MS048-goldilocks-scheduler-hardware-aware-resource-routing.md
     note: "Catalog milestone MS048 (247 R-rows)"
+  - id: live-host-verification-2026-12-22
+    type: observation
+    project: sovereign-os
+    path: scripts/operator/scheduler-api.py
+    note: "Read-only 2026-12-22 ground truth: no selfdef-*.service units installed; selfdefctl absent; D-29 scheduler-api active on 127.0.0.1:8146 with honest-deferred empty ring (ring_present=false, audit_log_present=false); scheduler crate present in selfdef repo but undeployed."
 tags: [runbook, scheduler, goldilocks, four-watchdog, sain-01, selfdef, ips, routing-layer]
 ---
 
@@ -137,6 +142,24 @@ Exit 0 + "chain intact" confirms the SHA-256 chain has not been broken. Exit 1 �
 - **Scheduler crash-looping after upgrade**: schema_version drift between the scheduler binary and the mirror crate is the most common cause. Check the OCSF/audit-log entries' `schema_version` field matches what the binary expects.
 - **Host shouldn't run the scheduler** (no GPUs, no Blackwell, single-tier inference): disable it with `systemctl disable selfdef-scheduler.service`. The four-watchdog set degrades to a three-watchdog set — friction-audit + perimeter + guardian still enforce; only routing decisions are made by default first-available-route.
 - **Repeated restarts in short windows**: don't disable `Restart=always`; that defeats the routing-layer recovery. Diagnose the root cause.
+
+---
+
+> [!warning] Dated verification banner — 2026-12-22 (stale-knowledge refresh)
+>
+> **The procedure below is frozen at the 2026-05-20 (corrected 2026-07-02) design state and is partially stale against live host ground truth.** Verified read-only against ai-workstation on 2026-12-22; body kept verbatim per hub doctrine (adding ≠ discarding):
+>
+> | Runbook assumes | Live ground truth (2026-12-22) |
+> |---|---|
+> | `selfdef-scheduler.service` unit exists on the host | **No `selfdef-*.service` units are installed** (`systemctl list-unit-files` returns 0 for selfdefd/selfdef-scheduler/selfdef-guardian/selfdef-perimeter). The scheduler crate exists in the selfdef repo (`crates/selfdef-scheduler`) but the daemon unit is not deployed here. |
+> | `selfdefctl` CLI available on PATH | **Not installed** (`command not found`). |
+> | `selfdefd` journal as the observation surface | The live observation surface is the sovereign-os **D-29 scheduler read-only API**: `sovereign-scheduler-api.service` (active since 2026-12-18), `scripts/operator/scheduler-api.py`, bound `127.0.0.1:8146`, endpoints `/api/d-29/snapshot`, `/version`, `/healthz`, `/webapp/`. |
+> | Ring + audit log populated once running | **Honest-deferred**: `/api/d-29/snapshot` reports `ring_present: false`, `audit_log_present: false`, `recent_decisions: []`, note: *"selfdef scheduler ring absent/empty — the 6 backpressure surfaces still render (honest-deferred); no route is fabricated."* `/var/cache/selfdef/scheduler/` does not exist; expected ring dir `/var/cache/selfdef/scheduler/ring`, expected audit log `/mnt/vault/context/scheduler_audit.log`. |
+> | 4090 as scout tier alongside Blackwell + 9900X cortex | Current 3-card fleet per [[reference-sovereign-os-current-model-profile-2026-12\|Sovereign-OS current models & active profile (2026-12)]]: RTX PRO 6000 oracle :8083 + RTX 5090 logic :8082 + RTX 4090 embed/rerank :8084/:8085; active runtime profile `qwen4-nvfp4-dual-candidate` (verified via `/etc/sovereign-os/active-runtime-profile`). |
+>
+> **Operator implication:** on this host the scheduler-family symptoms in this runbook will resolve to "unit absent / ring honestly deferred", not "daemon crashed". Check the D-29 API snapshot first (`curl -s http://127.0.0.1:8146/api/d-29/snapshot`); treat an honest-deferred empty ring as expected state, not an incident. Deploying `selfdef-scheduler.service` (SDD-031 Deliverable 5) on ai-workstation is the change that would make this runbook's procedure applicable — until then the selfdef-daemon deployment question stays with the operator.
+>
+> Ground-truth sources: `systemctl list-unit-files 'selfdef*'` (0 units), `systemctl status sovereign-scheduler-api.service` (active, ExecStart `scripts/operator/scheduler-api.py`, port 8146), `curl :8146/api/d-29/snapshot` (honest-deferred empty), `ls ~/selfdef/crates/selfdef-scheduler` (crate present, undeployed), `/etc/sovereign-os/active-runtime-profile` (qwen4-nvfp4-dual-candidate). All read-only, 2026-12-22.
 
 ## Relationships
 
