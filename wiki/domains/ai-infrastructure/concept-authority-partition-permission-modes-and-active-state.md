@@ -178,3 +178,4 @@ The state file's `mode` field is where the permission tier lives at runtime, clo
 [[Synthesis — AICP Profile Coordination Bundle (2026-04-18)]]
 [[Synthesis — AICP Reliability Stack (2026-04-19)]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
+[[three-permission-modes-think-edit-act|Three Permission Modes (Think / Edit / Act) — Operator-Selected AI Authority Tiers]]

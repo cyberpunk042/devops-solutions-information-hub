@@ -22,7 +22,7 @@ instances:
   - page: "Claude Code's Plan Mode"
     context: "Anthropic's Claude Code has a 'Plan Mode' structurally identical to AICP's Think — analysis without execution. Independent designs landing on the same Think/Edit/Act partition is evidence the pattern reflects a real design constraint."
 created: 2026-04-18
-updated: 2026-04-22
+updated: 2026-12-22
 sources:
   - id: aicp-modes
     type: file
@@ -135,6 +135,7 @@ Anthropic's Claude Code has a "Plan Mode" structurally identical to AICP's Think
 - RELATES TO: [[skills-as-primary-extension-pattern|Decision — Skills as Primary Extension Pattern]] (skills load conditionally; modes gate authority — different axes, both compose)
 - RELATES TO: [[pretooluse-hooks-layered-approach|Decision — Layered PreToolUse Hooks]] (hooks enforce universal R01-R04; modes enforce per-session authority — both Layer 2 enforcement, complementary)
 - RELATES TO: [[4-tier-router-with-profiles-over-hardcoded-routing|Decision — 4-tier Router with Profiles]] (profiles' `force_cloud_modes` is the mechanism making mode a routing dimension)
+- RELATES TO: [[concept-authority-partition-permission-modes-and-active-state|AI Authority-Partition Patterns — Operator-Selected Permission Tiers and Hook-Readable Active State]] (the vault's ai-infrastructure concept page extracts this pattern + the hook-readable active-state decision as transferable domain concepts; relationship added 2026-12-22, cross-link run)
 
 ## Backlinks
 
@@ -143,3 +144,4 @@ Anthropic's Claude Code has a "Plan Mode" structurally identical to AICP's Think
 [[Decision — Skills as Primary Extension Pattern]]
 [[Decision — Layered PreToolUse Hooks]]
 [[Decision — 4-tier Router with Profiles]]
+[[concept-authority-partition-permission-modes-and-active-state|AI Authority-Partition Patterns — Operator-Selected Permission Tiers and Hook-Readable Active State]]

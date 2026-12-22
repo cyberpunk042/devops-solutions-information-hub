@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
   - id: src-shanraisshan-claude-code-best-practice
     type: documentation
@@ -176,6 +176,7 @@ The compaction lifecycle reveals something non-obvious: **context management is 
 - CONSTRAINS: [[llm-knowledge-linting|LLM Knowledge Linting]]
 - RELATES TO: [[skills-architecture-patterns|Skills Architecture Patterns]]
 - EXTENDS: [[claude-code|Claude Code]]
+- RELATES TO: [[src-7-levels-claude-code-rag|Synthesis — The 7 Levels of Claude Code & RAG]] — context rot is the failure mode motivating the whole 7-levels roadmap; levels 1–3 are in-ecosystem context/memory practices (relationship added 2026-12-22, cross-link run)
 
 ## Backlinks
 
@@ -190,6 +191,7 @@ The compaction lifecycle reveals something non-obvious: **context management is 
 [[llm-knowledge-linting|LLM Knowledge Linting]]
 [[skills-architecture-patterns|Skills Architecture Patterns]]
 [[claude-code|Claude Code]]
+[[src-7-levels-claude-code-rag|Synthesis — The 7 Levels of Claude Code & RAG]]
 [[agent-orchestration-patterns|Agent Orchestration Patterns]]
 [[cli-tools-beat-mcp-for-token-efficiency|CLI Tools Beat MCP for Token Efficiency]]
 [[context-aware-tool-loading|Context-Aware Tool Loading]]

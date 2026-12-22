@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
   - id: src-claude-notebooklm-content-team
     type: youtube-transcript
@@ -176,6 +176,7 @@ The composition pattern (higher-level skills orchestrating lower-level skills) s
 - USED BY: [[aicp|AICP]]
 - BUILDS ON: [[openclaw|OpenClaw]]
 - BUILDS ON: [[claude-code|Claude Code]]
+- RELATES TO: [[src-7-levels-claude-code-rag|Synthesis — The 7 Levels of Claude Code & RAG]] — level-3/4 index-file navigation is conceptually adjacent to skills-as-lazy-loadable-instructions (relationship added 2026-12-22, cross-link run)
 
 ## Backlinks
 
@@ -195,6 +196,7 @@ The composition pattern (higher-level skills orchestrating lower-level skills) s
 [[aicp|AICP]]
 [[openclaw|OpenClaw]]
 [[claude-code|Claude Code]]
+[[src-7-levels-claude-code-rag|Synthesis — The 7 Levels of Claude Code & RAG]]
 [[always-plan-before-executing|Always Plan Before Executing]]
 [[cli-tools-beat-mcp-for-token-efficiency|CLI Tools Beat MCP for Token Efficiency]]
 [[src-claude-slash-commands|Claude Code Slash Commands (artemgetmann)]]

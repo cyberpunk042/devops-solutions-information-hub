@@ -9,7 +9,7 @@ domain: knowledge-systems
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
   - id: src-second-brain-research
     type: article
@@ -156,6 +156,7 @@ This is not a marginal efficiency gain — it is a category change. It means the
 - FEEDS INTO: [[wiki-knowledge-graph|Wiki Knowledge Graph]]
 - COMPARES TO: [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
 - USED BY: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
+- RELATES TO: [[src-7-levels-claude-code-rag|Synthesis — The 7 Levels of Claude Code & RAG]] — the level-4 Obsidian vault pattern (raw/wiki/index hierarchy driven by Claude Code) is a concrete instance of a second-brain structure evaluated for scale (relationship added 2026-12-22, cross-link run)
 
 ## Backlinks
 
@@ -169,6 +170,7 @@ This is not a marginal efficiency gain — it is a category change. It means the
 [[wiki-knowledge-graph|Wiki Knowledge Graph]]
 [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
+[[src-7-levels-claude-code-rag|Synthesis — The 7 Levels of Claude Code & RAG]]
 [[cross-domain-patterns|Cross-Domain Patterns]]
 [[obsidian-vs-notebooklm-as-knowledge-interface|Decision — Obsidian vs NotebookLM as Knowledge Interface]]
 [[knowledge-systems-is-foundational-domain|Lesson — Knowledge Systems Is the Foundational Domain for the Entire Wiki]]

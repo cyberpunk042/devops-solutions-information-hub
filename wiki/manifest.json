@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-22T11:35:43.037552+00:00",
+  "generated": "2026-12-22T12:21:52.204132+00:00",
   "stats": {
     "pages": 1292,
     "domains": 26,
     "sources": 328,
     "comparisons": 14,
-    "relationships": 4694,
+    "relationships": 4698,
     "tags_unique": 4598,
     "layers": {
       "3": 8,
@@ -11773,7 +11773,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "claude-code",
@@ -11855,6 +11855,10 @@
         {
           "verb": "EXTENDS",
           "target": "Claude Code"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 The 7 Levels of Claude Code & RAG"
         }
       ]
     },
@@ -11867,7 +11871,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "claude-code",
@@ -11985,6 +11989,10 @@
         {
           "verb": "BUILDS ON",
           "target": "Claude Code"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 The 7 Levels of Claude Code & RAG"
         }
       ]
     },
@@ -19460,7 +19468,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "second-brain",
@@ -19534,6 +19542,10 @@
         {
           "verb": "USED BY",
           "target": "Research Pipeline Orchestration"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 The 7 Levels of Claude Code & RAG"
         }
       ]
     },
@@ -42475,8 +42487,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T06:25:50-0500",
-      "updated": "2026-12-22T06:25:50-0500",
+      "created": "2026-12-22T07:10:50-0500",
+      "updated": "2026-12-22T07:10:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44097,8 +44109,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T06:25:50-0500",
-      "updated": "2026-12-22T06:25:50-0500",
+      "created": "2026-12-22T07:10:50-0500",
+      "updated": "2026-12-22T07:10:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51001,7 +51013,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-18",
-      "updated": "2026-04-22",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "pattern",
@@ -51062,6 +51074,10 @@
         {
           "verb": "RELATES TO",
           "target": "Decision \u2014 4-tier Router with Profiles"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "AI Authority-Partition Patterns \u2014 Operator-Selected Permission Tiers and Hook-Readable Active State"
         }
       ]
     },
@@ -66957,7 +66973,7 @@
       "title": "The 7 Levels of Claude Code & RAG \u2014 Video Transcript Synthesis",
       "type": "source-synthesis",
       "domain": "knowledge-systems",
-      "status": "draft",
+      "status": "archived",
       "confidence": "high",
       "created": "2026-12-22",
       "updated": "2026-12-22",
@@ -82151,11 +82167,11 @@
     },
     "cross-domain": {
       "page_count": 401,
-      "relationship_count": 2085
+      "relationship_count": 2086
     },
     "ai-agents": {
       "page_count": 151,
-      "relationship_count": 544
+      "relationship_count": 546
     },
     "ai-models": {
       "page_count": 44,
@@ -82187,7 +82203,7 @@
     },
     "knowledge-systems": {
       "page_count": 36,
-      "relationship_count": 208
+      "relationship_count": 209
     },
     "build-pipeline": {
       "page_count": 1,
