@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: authoritative
 created: 2026-04-08
-updated: 2026-12-21
+updated: 2026-12-22
 sources:
   - id: src-shanraisshan-claude-code-best-practice
     type: documentation
@@ -29,6 +29,11 @@ sources:
     file: raw/transcripts/18-claude-code-token-hacks-in-18-minutes.txt
     title: 18 Claude Code Token Hacks in 18 Minutes
     ingested: 2026-04-08
+  - id: cc-changelog-2026-12-22
+    type: documentation
+    url: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+    title: "Claude Code CHANGELOG (live fetch 2026-12-22 — 2.1.354/2.1.355/2.1.356)"
+    ingested: 2026-12-22
 tags: [claude-code, ai-agent, coding-agent, anthropic, skills, hooks, mcp, subagents, context-management, automation]
 ---
 
@@ -42,6 +47,27 @@ tags: [claude-code, ai-agent, coding-agent, anthropic, skills, hooks, mcp, subag
 > needed"*. OpenArms references in this page are historical record only (adding
 > ≠ discarding). Live ecosystem anchors: sovereign-os + selfdef — see
 > [[ecosystem/_index|Ecosystem index]].
+
+> [!warning] Model-line drift — 2026-12-22 (live CHANGELOG fetch)
+> The canonical CHANGELOG (github.com/anthropics/claude-code, fetched
+> 2026-12-22) shows the model line has moved well past the Opus 4.x era this
+> hub's pages were written in: **2.1.354 added Claude Opus 5.6
+> (`claude-opus-5-6`) and Sonnet 5.6 (`claude-sonnet-5-6`) — both 1M context,
+> $4/$20 and $2/$10 per Mtok, now the default Opus/Sonnet on most plans and
+> providers**; saved 5.5 picks migrate to 5.6 (Enterprise gated by admin), and
+> effort now starts at **medium** on the 5.6 models (saved 5.5 effort settings
+> do not carry over). Not yet on Bedrock's `bedrock-mantle` endpoint; fast
+> mode for Opus 5.6 is on Google Cloud Vertex / Anthropic-managed Google. Also
+> in 2.1.354: connector file transfers, `sandbox.filesystem.ask`, a
+> `/status` warning when auto memory's MEMORY.md exceeds the 200-line/25KB
+> load limit, and a resume-collision notice when a conversation is open in two
+> windows. Current CLI: 2.1.356. This banner is the dated annotation; the
+> model-era prose elsewhere on this page (Opus 4.7 / Claude Mythos era) is
+> historical record — re-verify against the live CHANGELOG before relying on
+> any model-version claim. Sources: CHANGELOG.md (fetched 2026-12-22);
+> Opus 4.7 release notes at
+> [[src-claude-opus-4-7-anthropic-frontier-2026-04-16|Synthesis — Claude Opus
+> 4.7]].
 
 ## Summary
 

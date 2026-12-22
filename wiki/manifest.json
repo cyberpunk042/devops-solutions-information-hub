@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T18:20:26.395664+00:00",
+  "generated": "2026-12-22T19:05:13.806850+00:00",
   "stats": {
     "pages": 1298,
     "domains": 26,
@@ -12005,7 +12005,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-08",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "claude-code",
@@ -12043,6 +12043,13 @@
           "file": "raw/transcripts/18-claude-code-token-hacks-in-18-minutes.txt",
           "title": "18 Claude Code Token Hacks in 18 Minutes",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "cc-changelog-2026-12-22",
+          "type": "documentation",
+          "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+          "title": "Claude Code CHANGELOG (live fetch 2026-12-22 \u2014 2.1.354/2.1.355/2.1.356)",
+          "ingested": "2026-12-22"
         }
       ],
       "layer": 2,
@@ -42573,8 +42580,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T13:10:51-0500",
-      "updated": "2026-12-22T13:10:51-0500",
+      "created": "2026-12-22T13:55:51-0500",
+      "updated": "2026-12-22T13:55:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44195,8 +44202,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T13:10:51-0500",
-      "updated": "2026-12-22T13:10:51-0500",
+      "created": "2026-12-22T13:55:51-0500",
+      "updated": "2026-12-22T13:55:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
