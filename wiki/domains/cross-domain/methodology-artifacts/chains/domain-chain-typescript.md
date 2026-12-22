@@ -11,8 +11,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: taxonomy
     type: wiki
     file: wiki/domains/cross-domain/methodology-artifact-taxonomy.md
@@ -24,6 +29,16 @@ tags: [methodology, artifact-chain, typescript, node, domain-specific, flexible]
 ---
 
 # Artifact Chain — TypeScript-Node Domain
+
+> [!warning] Provenance note — 2026-12-22
+> This page's origin/reference project, **OpenArms**, is **deprecated** per
+> operator directive 2026-12-21 (verbatim,
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. OpenArms references below are historical/architectural record only
+> (adding ≠ discarding); the methodology content itself is retained and maps
+> onto live ecosystem projects. See [[openarms|OpenArms (deprecated)]].
+
 
 > [!tip] AI Quick Start — Working in a TypeScript/Node Project
 >
