@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-22T14:34:58.347283+00:00",
+  "generated": "2026-12-22T15:20:09.854695+00:00",
   "stats": {
-    "pages": 1295,
+    "pages": 1296,
     "domains": 26,
-    "sources": 329,
+    "sources": 330,
     "comparisons": 14,
     "relationships": 4702,
-    "tags_unique": 4599,
+    "tags_unique": 4601,
     "layers": {
       "3": 8,
       "5": 40,
@@ -42496,8 +42496,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T09:25:50-0500",
-      "updated": "2026-12-22T09:25:50-0500",
+      "created": "2026-12-22T10:10:50-0500",
+      "updated": "2026-12-22T10:10:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44118,8 +44118,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T09:25:50-0500",
-      "updated": "2026-12-22T09:25:50-0500",
+      "created": "2026-12-22T10:10:50-0500",
+      "updated": "2026-12-22T10:10:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -65983,6 +65983,41 @@
       "relationships": []
     },
     {
+      "path": "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen.md",
+      "slug": "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen",
+      "title": "LLM Wiki v2 \u2014 Extending Karpathy's LLM Wiki Pattern with Lessons from Building Agentmemory",
+      "type": "source-synthesis",
+      "domain": "knowledge-systems",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "knowledge-management",
+        "llm-memory",
+        "knowledge-graph",
+        "agent-memory",
+        "wiki-architecture",
+        "lifecycle-management"
+      ],
+      "sources": [
+        {
+          "id": "llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen",
+          "type": "article",
+          "url": "https://gist.github.com/rohitg00/2067ab416f7bbe447c1977edaaa681e2",
+          "title": "LLM Wiki v2 \u2014 extending Karpathy's LLM Wiki pattern with lessons from building agentmemory",
+          "author": "rohitg00",
+          "ingested": "2026-04-08"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "sources/src-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-context-evaluati.md",
       "slug": "sources/src-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-context-evaluati",
       "title": "Synthesis \u2014 LongBench Pro: A Realistic Bilingual Long-Context Benchmark with 1,500 Samples and Multi-Dimensional Taxonomy",
@@ -82321,7 +82356,7 @@
       "relationship_count": 60
     },
     "knowledge-systems": {
-      "page_count": 36,
+      "page_count": 37,
       "relationship_count": 209
     },
     "build-pipeline": {
@@ -86841,6 +86876,7 @@
       "lessons/03_validated/ingestion-research/notebooklm-as-grounded-research-engine",
       "lessons/03_validated/knowledge-systems/llm-maintained-wikis-outperform-static-documentation",
       "sources/knowledge-systems/src-second-brain-pkm-research",
+      "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen",
       "sources/tools-integration/src-claude-os-persistent-memory-brobertsaz",
       "sources/wiki-methodology/methodology-artifact-taxonomy-research",
       "spine/models/depth/model-second-brain"
@@ -90007,6 +90043,7 @@
       "domains/knowledge-systems/wiki-core/wiki-knowledge-graph",
       "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept",
       "lessons/03_validated/knowledge-systems/graph-enhanced-retrieval-bridges-wiki-and-vector-search",
+      "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen",
       "sources/wiki-methodology/src-llm-wiki-v2-agentmemory"
     ],
     "entity-extraction": [
@@ -99117,7 +99154,8 @@
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan"
     ],
     "lifecycle-management": [
-      "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan"
+      "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
+      "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen"
     ],
     "first-login-assistant": [
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan"
@@ -99647,6 +99685,7 @@
     ],
     "agent-memory": [
       "sources/src-agents-that-remember-introducing-agent-memory",
+      "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen",
       "sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05",
       "sources/tools-integration/src-claude-os-persistent-memory-brobertsaz",
       "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
@@ -99944,6 +99983,12 @@
     ],
     "raw-wiki-architecture": [
       "sources/src-karpathy-claude-code-10x"
+    ],
+    "llm-memory": [
+      "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen"
+    ],
+    "wiki-architecture": [
+      "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen"
     ],
     "bilingual": [
       "sources/src-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-context-evaluati",
