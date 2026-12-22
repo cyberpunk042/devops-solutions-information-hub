@@ -24,7 +24,7 @@ profiles:
     name: "CPU general"
     task: general
     selections:
-      cpu: [ternlm-3-8b-instruct, bge-m3, phi-3-mini-ternary]
+      cpu: [ternlm-3-8b-instruct, bge-m3, bge-reranker-v2-m3, phi-3-mini-ternary]
     routing:
       - {band: trivial,  prefer: phi-3-mini-ternary}
       - {band: simple,   prefer: ternlm-3-8b-instruct}
@@ -119,3 +119,26 @@ profiles:
     # No complexity routing: this profile selects by SPECIALTY (role), not by
     # task complexity — pick the model whose role matches the domain.
     notes: "specialty routing by role: kernel, math, ui, coordination, logic-validation, security, long-context, code, large-general"
+
+
+  # ---- live sovereign-os serving plane (added 2026-12-22 — registry hygiene) ----
+  # Mirrors the ACTIVE qwen4-nvfp4-dual-candidate orchestration profile on
+  # sovereign-os (verified 2026-12-22 via /etc/sovereign-os/active-runtime-profile
+  # + gateway /v1/models probes on :8081-:8085). This is the operator-quality-
+  # endorsed frontier set (operator 2026-12-21: "its the qwen flash next and
+  # qwen4 and bonsai 2.5 that are good"). Tier names: rtx-pro = RTX PRO 6000
+  # (oracle, 512K Qwen4 NVFP4 via isolated vLLM), rtx-4090 = the 4090 eGPU
+  # embed/rerank card, cpu = pulse conductor. What is serving != what is good:
+  # this profile records serving state, not quality endorsement.
+  - id: live-serving-2026-12
+    name: "Live serving plane (2026-12, qwen4-nvfp4-dual-candidate)"
+    task: general
+    selections:
+      cpu: [microsoft-bitnet-b158-2b, bge-m3, bge-reranker-v2-m3]
+      rtx-4090: [bge-m3, bge-reranker-v2-m3]
+      rtx-pro: [qwen4-35b-a3b-nvfp4, qwen4-35b-a3b-gguf, qwen38-flash-next-gsq-rco-iq3-s, prism-ml-ternary-bonsai-2.5-27b]
+    routing:
+      - {band: trivial,  prefer: microsoft-bitnet-b158-2b}
+      - {band: moderate, prefer: qwen4-35b-a3b-gguf}
+      - {band: hard,     prefer: qwen4-35b-a3b-nvfp4}
+    notes: "Live on the box 2026-12-22: pulse :8081 BitNet b1.58 2B (CPU), logic :8082 Qwen4-35B-A3B-UD-Q4_K_XL GGUF 128K (llama.cpp, 5090), oracle :8083 Qwen4-35B-A3B-NVFP4 524288 ctx (vLLM, RTX PRO 6000), embed/rerank :8084/:8085 BGE on 4090 eGPU. Flash-Next + Bonsai 2.5 are operator-endorsed candidates resident on disk, not currently serving. Source: ground-truth snapshot wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md"

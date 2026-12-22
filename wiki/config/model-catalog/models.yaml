@@ -65,6 +65,18 @@ models:
     confidence: high
     context_window: 8192
     notes: "embedding model (8192 ctx, published) [live check 2026-12-21] BAAI/bge-m3 re-confirmed live on HF; serving note: on sovereign-os it embeds on the 4090 eGPU tier (vLLM pooling, gpu-embed :8084) alongside bge-reranker-v2-m3 (gpu-rerank :8085) — the cpu tier here predates that layout"
+  - id: bge-reranker-v2-m3
+    name: "BGE-Reranker-v2-M3"
+    family: other
+    params: null
+    quantization: native
+    roles: [reranking]
+    tiers: [rtx-4090]
+    source: "BAAI/bge-reranker-v2-m3"
+    confidence: high
+    status: real
+    context_window: 8192
+    notes: "cross-encoder reranker companion to bge-m3 (HF-API verified 2026-12-22: repo BAAI/bge-reranker-v2-m3, sha 953dc6f6, apache-2.0, text-classification pipeline, xlm-roberta, arxiv 2312.15503/2402.03216, ~12.9M downloads). Sovereign-os live serving: gpu-rerank on :8085 (vLLM pooling, 4090 eGPU, cuda:2) on the active qwen4-nvfp4-dual-candidate profile — the second half of the live embed+rerank pair that was previously uncataloged."
   - id: phi-3-mini-ternary
     name: "Phi-3-Mini-Ternary"
     family: phi

@@ -22,11 +22,11 @@
       "tiers": [
         "rtx-4090"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "Qwen/Qwen2.5-Coder-14B-Instruct",
       "confidence": "medium",
-      "notes": "bases verified real on HF 2026-07-02: Qwen2.5-Coder-1.5B-Instruct (inline) + Qwen2.5-Coder-14B-Instruct (chat/refactor); ternary quant is a target",
-      "status": "unverified"
+      "notes": "bases verified real on HF 2026-07-02: Qwen2.5-Coder-1.5B-Instruct (inline) + Qwen2.5-Coder-14B-Instruct (chat/refactor); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (Qwen/Qwen2.5-Coder-14B-Instruct); ternary variant itself unconfirmed"
     },
     {
       "id": "rlm-code-reasoner-8b",
@@ -93,11 +93,29 @@
       "tiers": [
         "cpu"
       ],
+      "status": "real",
       "source": "BAAI/bge-m3",
       "confidence": "high",
       "context_window": 8192,
-      "notes": "embedding model (8192 ctx, published)",
-      "status": "real"
+      "notes": "embedding model (8192 ctx, published) [live check 2026-12-21] BAAI/bge-m3 re-confirmed live on HF; serving note: on sovereign-os it embeds on the 4090 eGPU tier (vLLM pooling, gpu-embed :8084) alongside bge-reranker-v2-m3 (gpu-rerank :8085) \u2014 the cpu tier here predates that layout"
+    },
+    {
+      "id": "bge-reranker-v2-m3",
+      "name": "BGE-Reranker-v2-M3",
+      "family": "other",
+      "params": null,
+      "quantization": "native",
+      "roles": [
+        "reranking"
+      ],
+      "tiers": [
+        "rtx-4090"
+      ],
+      "source": "BAAI/bge-reranker-v2-m3",
+      "confidence": "high",
+      "status": "real",
+      "context_window": 8192,
+      "notes": "cross-encoder reranker companion to bge-m3 (HF-API verified 2026-12-22: repo BAAI/bge-reranker-v2-m3, sha 953dc6f6, apache-2.0, text-classification pipeline, xlm-roberta, arxiv 2312.15503/2402.03216, ~12.9M downloads). Sovereign-os live serving: gpu-rerank on :8085 (vLLM pooling, 4090 eGPU, cuda:2) on the active qwen4-nvfp4-dual-candidate profile \u2014 the second half of the live embed+rerank pair that was previously uncataloged."
     },
     {
       "id": "phi-3-mini-ternary",
@@ -111,11 +129,11 @@
       "tiers": [
         "cpu"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "microsoft/Phi-3-mini-4k-instruct",
       "confidence": "medium",
-      "notes": "base verified real on HF 2026-07-02 (3821M); ternary quant is a target",
-      "status": "unverified"
+      "notes": "base verified real on HF 2026-07-02 (3821M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (microsoft/Phi-3-mini-4k-instruct); ternary variant itself unconfirmed"
     },
     {
       "id": "bitnet-70b",
@@ -168,11 +186,11 @@
       "tiers": [
         "rtx-pro"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "meta-llama/Llama-3.1-8B",
       "confidence": "medium",
-      "notes": "base verified real on HF 2026-07-02 (8030M, gated); ternary quant is a target",
-      "status": "unverified"
+      "notes": "base verified real on HF 2026-07-02 (8030M, gated); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (meta-llama/Llama-3.1-8B, gated=manual); ternary variant itself unconfirmed"
     },
     {
       "id": "mistral-2b-ternary",
@@ -208,7 +226,29 @@
       "base_model": "prism-ml/Ternary-Bonsai-8B-unpacked",
       "confidence": "medium",
       "status": "aspirational",
-      "notes": "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit) \u2014 but the LARGEST is 8B, not 70B. The 70B size is aspirational; base_model points at the real 8B."
+      "notes": "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit). UPDATE 2026-12-21: the line grew a real 27B (Bonsai 2, 2026-09) and the AGENTIC Bonsai 2.5 27B (2026-11-24, see prism-ml-ternary-bonsai-2.5-27b below \u2014 operator-verified GOOD). The 70B size remains aspirational; base_model points at the real 8B."
+    },
+    {
+      "id": "prism-ml-ternary-bonsai-2.5-27b",
+      "name": "Prism-ML-Ternary-Bonsai-2.5-27B",
+      "family": "qwen",
+      "params": "27B",
+      "quantization": "ternary",
+      "roles": [
+        "general",
+        "coding",
+        "agents"
+      ],
+      "tiers": [
+        "rtx-4090",
+        "rtx-pro",
+        "cpu"
+      ],
+      "source": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "base_model": "Qwen/Qwen3.8-27B",
+      "confidence": "high",
+      "status": "real",
+      "notes": "HF-verified 2026-12-21 via web search (operator: bonsai 2.5 is GOOD, alongside qwen flash next + qwen4). Released 2026-11-24, Apache 2.0. The AGENTIC release of the Ternary Bonsai 27B line: Qwen3.8-27B hybrid-attention base, ternary g128 1.76 bpw (5.93 GB PTQ1_0), 262K context. Tool-calling 77.2 avg across tau2/tau3-Bench + BFCL v3/v4 + AppWorld vs 77.7 FP16; SWE-bench Verified 75.6; MTP draft head 1.5-1.8x decode; Q2_0 runs on stock llama.cpp. Sovereign-os catalog id Ternary-Bonsai-2.5-27B (verified-real, revision 28a7093c); REPLACES the old Ternary-Bonsai-27B line per operator directive 2026-12-21 ('you can replace the old bonsai, cleanup and all')."
     },
     {
       "id": "deepseek-v3-ternary",
@@ -223,11 +263,11 @@
       "tiers": [
         "rtx-pro"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "deepseek-ai/DeepSeek-V3",
       "confidence": "medium",
-      "notes": "PT\u00b2-LLM; base verified real on HF 2026-07-02 (685B MoE); ternary quant is a target",
-      "status": "unverified"
+      "notes": "PT\u00b2-LLM; base verified real on HF 2026-07-02 (685B MoE); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (deepseek-ai/DeepSeek-V3); ternary variant itself unconfirmed"
     },
     {
       "id": "gemma-4-litert-2b",
@@ -241,11 +281,11 @@
       "tiers": [
         "cpu"
       ],
+      "status": "unverified",
       "source": null,
-      "base_model": "google/gemma-3-4b-it",
-      "confidence": "low",
-      "notes": "'Gemma 4' does not exist (latest is Gemma 3, verified on HF 2026-07-02: gemma-3-4b-it); no Gemma-3 2B (Gemma-2-2B was the 2B). LiteRT is Google's on-device runtime. Name is misremembered; base points at the closest real Gemma.",
-      "status": "unverified"
+      "base_model": "litert-community/gemma-4-E2B-it-litert-lm",
+      "confidence": "medium",
+      "notes": "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) \u2014 base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming."
     },
     {
       "id": "spectra-trilm-3.9b",
@@ -332,11 +372,11 @@
       "tiers": [
         "rtx-4090"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
       "confidence": "medium",
-      "notes": "a size was scribbled out before 8B in source; base verified real on HF 2026-07-02 (8030M); ternary quant is a target",
-      "status": "unverified"
+      "notes": "a size was scribbled out before 8B in source; base verified real on HF 2026-07-02 (8030M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (deepseek-ai/DeepSeek-R1-Distill-Llama-8B); ternary variant itself unconfirmed"
     },
     {
       "id": "llama-3-tiny-3b",
@@ -350,11 +390,11 @@
       "tiers": [
         "rtx-4090"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "meta-llama/Llama-3.2-3B-Instruct",
       "confidence": "medium",
-      "notes": "base verified real on HF 2026-07-02 (3213M, gated); ternary quant is a target",
-      "status": "unverified"
+      "notes": "base verified real on HF 2026-07-02 (3213M, gated); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (meta-llama/Llama-3.2-3B-Instruct, gated=manual); ternary variant itself unconfirmed"
     },
     {
       "id": "mistral-tiny-3b",
@@ -368,11 +408,11 @@
       "tiers": [
         "rtx-4090"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "mistralai/Ministral-8B-Instruct-2410",
       "confidence": "low",
-      "notes": "Ministral-3B is Mistral's ~3B but API-only (not openly downloadable); Ministral-8B-Instruct-2410 is the open small Mistral (verified real on HF 2026-07-02, 8020M). ternary quant is a target",
-      "status": "unverified"
+      "notes": "Ministral-3B is Mistral's ~3B but API-only (not openly downloadable); Ministral-8B-Instruct-2410 is the open small Mistral (verified real on HF 2026-07-02, 8020M). ternary quant is a target [live check 2026-12-21] Ministral-3B is API-only; base mistralai/Ministral-8B-Instruct-2410 re-confirmed live on HF 2026-12-21"
     },
     {
       "id": "ternarylm-132m",
@@ -422,10 +462,10 @@
       "tiers": [
         "rtx-pro"
       ],
+      "status": "real",
       "source": null,
       "confidence": "high",
-      "notes": "real research tool (Baker Lab), GitHub-distributed \u2014 confirmed NOT on HF as a model repo (2026-07-02); record exact GitHub home when web access allows",
-      "status": "unverified"
+      "notes": "real research tool (Baker Lab), GitHub-distributed \u2014 confirmed NOT on HF as a model repo (2026-07-02). Exact home now recorded [eighth pass, 2026-12-21]: github.com/baker-laboratory/RoseTTAFold-All-Atom live-verified via GitHub API 2026-12-21 (825 stars; the 2026-12-21 morning check searched github.com/RosettaCommons and 404'd \u2014 wrong org, the repo lives under baker-laboratory)"
     },
     {
       "id": "evo-arc-institute",
@@ -477,10 +517,10 @@
         "rtx-pro",
         "rtx-4090"
       ],
+      "status": "real",
       "source": null,
       "confidence": "high",
-      "notes": "ou ESMFold ou OpenFold. Real (DeepMind), but code+weights are DeepMind-distributed \u2014 confirmed NOT an HF model repo (2026-07-02). ESMFold is the HF-loadable protein option.",
-      "status": "unverified"
+      "notes": "ou ESMFold ou OpenFold. Real (DeepMind), but code+weights are DeepMind-distributed \u2014 confirmed NOT an HF model repo (2026-07-02). ESMFold is the HF-loadable protein option. [eighth pass, 2026-12-21] AF3 code home recorded: github.com/google-deepmind/alphafold3 live-verified via GitHub API 2026-12-21 (8903 stars; distinct from the older google-deepmind/alphafold, also live, 200)"
     },
     {
       "id": "esmfold",
@@ -495,10 +535,10 @@
       "tiers": [
         "rtx-4090"
       ],
-      "source": "facebook/esmfold_v1",
+      "source": "biohub/esmfold_v1",
       "confidence": "high",
       "status": "real",
-      "notes": "alternative to AlphaFold3; verified on HF 2026-07-02 (facebook/esmfold_v1)"
+      "notes": "alternative to AlphaFold3; verified on HF 2026-07-02 as facebook/esmfold_v1. [eighth pass, 2026-12-21] facebook/esmfold_v1 now 307-redirects to biohub/esmfold_v1 (HF org move; live-verified, sha 75a3841e) \u2014 source updated to the canonical id"
     },
     {
       "id": "openfold",
@@ -513,10 +553,10 @@
       "tiers": [
         "rtx-4090"
       ],
+      "status": "real",
       "source": null,
       "confidence": "high",
-      "notes": "alternative to AlphaFold3. Real (AQ Laboratory), GitHub-distributed \u2014 confirmed NOT on HF as a model repo (2026-07-02).",
-      "status": "unverified"
+      "notes": "alternative to AlphaFold3. Real (AQ Laboratory), GitHub-distributed \u2014 confirmed NOT on HF as a model repo (2026-07-02). [eighth pass, 2026-12-21] github.com/aqlaboratory/openfold live-verified via GitHub API 2026-12-21 (3468 stars; successor aqlaboratory/openfold-3, 952 stars, also live)"
     },
     {
       "id": "warp-lang",
@@ -532,10 +572,10 @@
         "rtx-4090",
         "rtx-pro"
       ],
+      "status": "real",
       "source": null,
       "confidence": "high",
-      "notes": "NVIDIA Warp differentiable sim, not an LLM \u2014 a Python/CUDA library (github.com/NVIDIA/warp), not an HF model. Not HF-verifiable.",
-      "status": "unverified"
+      "notes": "NVIDIA Warp differentiable sim, not an LLM \u2014 a Python/CUDA library (github.com/NVIDIA/warp), not an HF model. Not HF-verifiable. [live check 2026-12-21] github.com/NVIDIA/warp live-verified 2026-12-21 (7.5k stars)"
     },
     {
       "id": "document-ternary-3b",
@@ -619,11 +659,11 @@
       "tiers": [
         "rtx-pro"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "Qwen/Qwen2.5-32B",
       "confidence": "low",
-      "notes": "leading token uncertain (Ent/it?); base Qwen2.5-32B verified real on HF 2026-07-02 (32764M); trit-uniform quant is a target",
-      "status": "unverified"
+      "notes": "leading token uncertain (Ent/it?); base Qwen2.5-32B verified real on HF 2026-07-02 (32764M); trit-uniform quant is a target [live check 2026-12-21] base Qwen/Qwen2.5-32B re-confirmed live on HF 2026-12-21; leading token of handwriting reading still uncertain"
     },
     {
       "id": "1bitllm-bitnet-b158-large",
@@ -779,11 +819,11 @@
       "tiers": [
         "cpu"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "microsoft/Phi-3-mini-4k-instruct",
       "confidence": "medium",
-      "notes": "security-tuned Phi-3-mini; base verified real on HF 2026-07-02; the ternary + security-tune is a target",
-      "status": "unverified"
+      "notes": "security-tuned Phi-3-mini; base verified real on HF 2026-07-02; the ternary + security-tune is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (microsoft/Phi-3-mini-4k-instruct); security-tuned variant itself unconfirmed"
     },
     {
       "id": "starcoder2-3b",
@@ -797,10 +837,10 @@
       "tiers": [
         "rtx-4090"
       ],
+      "status": "real",
       "source": "bigcode/starcoder2-3b",
       "confidence": "high",
-      "notes": "",
-      "status": "real"
+      "notes": ""
     },
     {
       "id": "linux-kernel-tiny-1.5b",
@@ -977,11 +1017,11 @@
       "tiers": [
         "rtx-pro"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "codellama/CodeLlama-34b-Instruct-hf",
       "confidence": "medium",
-      "notes": "base verified real on HF 2026-07-02 (33744M); ternary quant is a target",
-      "status": "unverified"
+      "notes": "base verified real on HF 2026-07-02 (33744M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (codellama/CodeLlama-34b-Instruct-hf); ternary variant itself unconfirmed"
     },
     {
       "id": "mistral-large-ternary-80b",
@@ -996,11 +1036,79 @@
       "tiers": [
         "rtx-pro"
       ],
+      "status": "unverified",
       "source": null,
       "base_model": "mistralai/Mistral-Large-Instruct-2411",
       "confidence": "low",
-      "notes": "base verified real on HF 2026-07-02 but is 123B (122610M), not 80B \u2014 the '80B' is a misremembered size; ternary quant is a target",
-      "status": "unverified"
+      "notes": "base verified real on HF 2026-07-02 but is 123B (122610M), not 80B \u2014 the '80B' is a misremembered size; ternary quant is a target [live check 2026-12-21] base mistralai/Mistral-Large-Instruct-2411 re-confirmed live on HF 2026-12-21 but is 123B (not 80B); ternary variant itself unconfirmed"
+    },
+    {
+      "id": "qwen4-35b-a3b-nvfp4",
+      "name": "Qwen4-35B-A3B-NVFP4",
+      "family": "qwen",
+      "params": "35B-A3B",
+      "quantization": "nvfp4",
+      "roles": [
+        "chat",
+        "coding",
+        "agent",
+        "reasoning",
+        "vision"
+      ],
+      "tiers": [
+        "rtx-pro"
+      ],
+      "source": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+      "base_model": "Qwen/Qwen4-35B-A3B",
+      "status": "real",
+      "confidence": "high",
+      "context_window": 1048576,
+      "notes": "HF-API verified 2026-12-21 (repo nvidia/Qwen4-35B-A3B-NVFP4, sha 00b1f612, apache-2.0, Qwen4MoeForConditionalGeneration; base Qwen/Qwen4-35B-A3B also live). NVIDIA ModelOpt mixed precision (NVFP4 experts / FP8 Engram / BF16 rest; 46.88 GB checkpoint). Sovereign-os catalog: verified-real, ACTIVE oracle candidate on the qwen4-nvfp4-dual-candidate profile (512K on RTX PRO 6000 via isolated vLLM nightly); OpenClaw tool + 120K retrieval checks passed 2026-12-18, broader coding/vision qualification pending. Operator verdict 2026-12-21: qwen4 is GOOD."
+    },
+    {
+      "id": "qwen4-35b-a3b-gguf",
+      "name": "Qwen4-35B-A3B GGUF (Q8_0 / UD-Q4_K_XL)",
+      "family": "qwen",
+      "params": "35B-A3B",
+      "quantization": "int8",
+      "roles": [
+        "chat",
+        "coding",
+        "agent",
+        "reasoning"
+      ],
+      "tiers": [
+        "rtx-pro",
+        "rtx-4090"
+      ],
+      "source": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "base_model": "Qwen/Qwen4-35B-A3B",
+      "status": "real",
+      "confidence": "high",
+      "context_window": 1048576,
+      "notes": "HF-API verified 2026-12-21 (repo unsloth/Qwen4-35B-A3B-GGUF, apache-2.0, image-text-to-text; base Qwen/Qwen4-35B-A3B also live). Sovereign-os catalog ships Q8_0 (oracle tier) + UD-Q4_K_XL (logic tier \u2014 the active qwen4-nvfp4-dual-candidate Logic allocation at 128K on llama.cpp). Both shards include required Engram; CPU offload with mmap/lazy loading; 1M is native capacity, not a hardware guarantee."
+    },
+    {
+      "id": "qwen38-flash-next-gsq-rco-iq3-s",
+      "name": "Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S",
+      "family": "qwen",
+      "params": "177B-MoE",
+      "quantization": "int4",
+      "roles": [
+        "chat",
+        "coding",
+        "agent",
+        "reasoning"
+      ],
+      "tiers": [
+        "rtx-pro"
+      ],
+      "source": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+      "base_model": "Qwen/Qwen3.8-Flash-Next",
+      "status": "real",
+      "confidence": "high",
+      "context_window": 262144,
+      "notes": "HF-API verified 2026-12-21 (repo ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF, sha ed59f920, apache-2.0 tag; multimodal/image-text-to-text, base Qwen/Qwen3.8-Flash-Next). Mixed IQ3_S GSQ-RCO (~3.5 bpw) \u2014 int4 is the registry's coarse precision category. Both shards required (~54.8GB transformer + ~28.8GB n-gram lookup). Sovereign-os catalog: operator-must-confirm; qwen38-flash-next-256k profile carries readiness: ready (128K/230K retrieval + OpenClaw tool checks passed 2026-10-06, documented limits). Operator verdict 2026-12-21: qwen flash next is GOOD (oracle candidate). Text-only qualification; no vision projector selected."
     }
   ],
   "groups": [
@@ -1074,11 +1182,11 @@
           "tiers": [
             "rtx-pro"
           ],
+          "status": "unverified",
           "source": null,
           "base_model": "Qwen/Qwen2.5-32B",
           "confidence": "low",
-          "notes": "leading token uncertain (Ent/it?); base Qwen2.5-32B verified real on HF 2026-07-02 (32764M); trit-uniform quant is a target",
-          "status": "unverified"
+          "notes": "leading token uncertain (Ent/it?); base Qwen2.5-32B verified real on HF 2026-07-02 (32764M); trit-uniform quant is a target [live check 2026-12-21] base Qwen/Qwen2.5-32B re-confirmed live on HF 2026-12-21; leading token of handwriting reading still uncertain"
         },
         {
           "id": "prism-ml-ternary-bonsai-70b",
@@ -1097,7 +1205,7 @@
           "base_model": "prism-ml/Ternary-Bonsai-8B-unpacked",
           "confidence": "medium",
           "status": "aspirational",
-          "notes": "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit) \u2014 but the LARGEST is 8B, not 70B. The 70B size is aspirational; base_model points at the real 8B."
+          "notes": "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit). UPDATE 2026-12-21: the line grew a real 27B (Bonsai 2, 2026-09) and the AGENTIC Bonsai 2.5 27B (2026-11-24, see prism-ml-ternary-bonsai-2.5-27b below \u2014 operator-verified GOOD). The 70B size remains aspirational; base_model points at the real 8B."
         },
         {
           "id": "1bitllm-bitnet-b158-large",
@@ -1253,11 +1361,11 @@
           "tiers": [
             "cpu"
           ],
+          "status": "unverified",
           "source": null,
           "base_model": "microsoft/Phi-3-mini-4k-instruct",
           "confidence": "medium",
-          "notes": "security-tuned Phi-3-mini; base verified real on HF 2026-07-02; the ternary + security-tune is a target",
-          "status": "unverified"
+          "notes": "security-tuned Phi-3-mini; base verified real on HF 2026-07-02; the ternary + security-tune is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (microsoft/Phi-3-mini-4k-instruct); security-tuned variant itself unconfirmed"
         },
         {
           "id": "starcoder2-3b",
@@ -1271,10 +1379,10 @@
           "tiers": [
             "rtx-4090"
           ],
+          "status": "real",
           "source": "bigcode/starcoder2-3b",
           "confidence": "high",
-          "notes": "",
-          "status": "real"
+          "notes": ""
         }
       ]
     }
@@ -1337,11 +1445,11 @@
             "tiers": [
               "rtx-4090"
             ],
+            "status": "unverified",
             "source": null,
             "base_model": "Qwen/Qwen2.5-Coder-14B-Instruct",
             "confidence": "medium",
-            "notes": "bases verified real on HF 2026-07-02: Qwen2.5-Coder-1.5B-Instruct (inline) + Qwen2.5-Coder-14B-Instruct (chat/refactor); ternary quant is a target",
-            "status": "unverified"
+            "notes": "bases verified real on HF 2026-07-02: Qwen2.5-Coder-1.5B-Instruct (inline) + Qwen2.5-Coder-14B-Instruct (chat/refactor); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (Qwen/Qwen2.5-Coder-14B-Instruct); ternary variant itself unconfirmed"
           }
         },
         {
@@ -1412,7 +1520,7 @@
             "base_model": "prism-ml/Ternary-Bonsai-8B-unpacked",
             "confidence": "medium",
             "status": "aspirational",
-            "notes": "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit) \u2014 but the LARGEST is 8B, not 70B. The 70B size is aspirational; base_model points at the real 8B."
+            "notes": "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit). UPDATE 2026-12-21: the line grew a real 27B (Bonsai 2, 2026-09) and the AGENTIC Bonsai 2.5 27B (2026-11-24, see prism-ml-ternary-bonsai-2.5-27b below \u2014 operator-verified GOOD). The 70B size remains aspirational; base_model points at the real 8B."
           }
         }
       ]
@@ -1425,6 +1533,7 @@
         "cpu": [
           "ternlm-3-8b-instruct",
           "bge-m3",
+          "bge-reranker-v2-m3",
           "phi-3-mini-ternary"
         ]
       },
@@ -1456,11 +1565,11 @@
             "tiers": [
               "cpu"
             ],
+            "status": "unverified",
             "source": null,
             "base_model": "microsoft/Phi-3-mini-4k-instruct",
             "confidence": "medium",
-            "notes": "base verified real on HF 2026-07-02 (3821M); ternary quant is a target",
-            "status": "unverified"
+            "notes": "base verified real on HF 2026-07-02 (3821M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (microsoft/Phi-3-mini-4k-instruct); ternary variant itself unconfirmed"
           }
         },
         {
@@ -1531,11 +1640,11 @@
             "tiers": [
               "cpu"
             ],
+            "status": "unverified",
             "source": null,
-            "base_model": "google/gemma-3-4b-it",
-            "confidence": "low",
-            "notes": "'Gemma 4' does not exist (latest is Gemma 3, verified on HF 2026-07-02: gemma-3-4b-it); no Gemma-3 2B (Gemma-2-2B was the 2B). LiteRT is Google's on-device runtime. Name is misremembered; base points at the closest real Gemma.",
-            "status": "unverified"
+            "base_model": "litert-community/gemma-4-E2B-it-litert-lm",
+            "confidence": "medium",
+            "notes": "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) \u2014 base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming."
           }
         },
         {
@@ -1705,11 +1814,11 @@
             "tiers": [
               "rtx-4090"
             ],
+            "status": "unverified",
             "source": null,
             "base_model": "meta-llama/Llama-3.2-3B-Instruct",
             "confidence": "medium",
-            "notes": "base verified real on HF 2026-07-02 (3213M, gated); ternary quant is a target",
-            "status": "unverified"
+            "notes": "base verified real on HF 2026-07-02 (3213M, gated); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (meta-llama/Llama-3.2-3B-Instruct, gated=manual); ternary variant itself unconfirmed"
           }
         },
         {
@@ -1729,11 +1838,11 @@
             "tiers": [
               "rtx-4090"
             ],
+            "status": "unverified",
             "source": null,
             "base_model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
             "confidence": "medium",
-            "notes": "a size was scribbled out before 8B in source; base verified real on HF 2026-07-02 (8030M); ternary quant is a target",
-            "status": "unverified"
+            "notes": "a size was scribbled out before 8B in source; base verified real on HF 2026-07-02 (8030M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (deepseek-ai/DeepSeek-R1-Distill-Llama-8B); ternary variant itself unconfirmed"
           }
         },
         {
@@ -1941,10 +2050,10 @@
             "tiers": [
               "rtx-pro"
             ],
+            "status": "real",
             "source": null,
             "confidence": "high",
-            "notes": "real research tool (Baker Lab), GitHub-distributed \u2014 confirmed NOT on HF as a model repo (2026-07-02); record exact GitHub home when web access allows",
-            "status": "unverified"
+            "notes": "real research tool (Baker Lab), GitHub-distributed \u2014 confirmed NOT on HF as a model repo (2026-07-02). Exact home now recorded [eighth pass, 2026-12-21]: github.com/baker-laboratory/RoseTTAFold-All-Atom live-verified via GitHub API 2026-12-21 (825 stars; the 2026-12-21 morning check searched github.com/RosettaCommons and 404'd \u2014 wrong org, the repo lives under baker-laboratory)"
           }
         }
       ]
@@ -1996,10 +2105,10 @@
             "tiers": [
               "rtx-4090"
             ],
-            "source": "facebook/esmfold_v1",
+            "source": "biohub/esmfold_v1",
             "confidence": "high",
             "status": "real",
-            "notes": "alternative to AlphaFold3; verified on HF 2026-07-02 (facebook/esmfold_v1)"
+            "notes": "alternative to AlphaFold3; verified on HF 2026-07-02 as facebook/esmfold_v1. [eighth pass, 2026-12-21] facebook/esmfold_v1 now 307-redirects to biohub/esmfold_v1 (HF org move; live-verified, sha 75a3841e) \u2014 source updated to the canonical id"
           }
         },
         {
@@ -2019,10 +2128,10 @@
             "tiers": [
               "rtx-4090"
             ],
+            "status": "real",
             "source": null,
             "confidence": "high",
-            "notes": "alternative to AlphaFold3. Real (AQ Laboratory), GitHub-distributed \u2014 confirmed NOT on HF as a model repo (2026-07-02).",
-            "status": "unverified"
+            "notes": "alternative to AlphaFold3. Real (AQ Laboratory), GitHub-distributed \u2014 confirmed NOT on HF as a model repo (2026-07-02). [eighth pass, 2026-12-21] github.com/aqlaboratory/openfold live-verified via GitHub API 2026-12-21 (3468 stars; successor aqlaboratory/openfold-3, 952 stars, also live)"
           }
         },
         {
@@ -2043,10 +2152,10 @@
               "rtx-pro",
               "rtx-4090"
             ],
+            "status": "real",
             "source": null,
             "confidence": "high",
-            "notes": "ou ESMFold ou OpenFold. Real (DeepMind), but code+weights are DeepMind-distributed \u2014 confirmed NOT an HF model repo (2026-07-02). ESMFold is the HF-loadable protein option.",
-            "status": "unverified"
+            "notes": "ou ESMFold ou OpenFold. Real (DeepMind), but code+weights are DeepMind-distributed \u2014 confirmed NOT an HF model repo (2026-07-02). ESMFold is the HF-loadable protein option. [eighth pass, 2026-12-21] AF3 code home recorded: github.com/google-deepmind/alphafold3 live-verified via GitHub API 2026-12-21 (8903 stars; distinct from the older google-deepmind/alphafold, also live, 200)"
           }
         }
       ]
@@ -2089,10 +2198,10 @@
               "rtx-4090",
               "rtx-pro"
             ],
+            "status": "real",
             "source": null,
             "confidence": "high",
-            "notes": "NVIDIA Warp differentiable sim, not an LLM \u2014 a Python/CUDA library (github.com/NVIDIA/warp), not an HF model. Not HF-verifiable.",
-            "status": "unverified"
+            "notes": "NVIDIA Warp differentiable sim, not an LLM \u2014 a Python/CUDA library (github.com/NVIDIA/warp), not an HF model. Not HF-verifiable. [live check 2026-12-21] github.com/NVIDIA/warp live-verified 2026-12-21 (7.5k stars)"
           }
         }
       ]
@@ -2122,6 +2231,125 @@
       },
       "notes": "specialty routing by role: kernel, math, ui, coordination, logic-validation, security, long-context, code, large-general",
       "routing_resolved": []
+    },
+    {
+      "id": "live-serving-2026-12",
+      "name": "Live serving plane (2026-12, qwen4-nvfp4-dual-candidate)",
+      "task": "general",
+      "selections": {
+        "cpu": [
+          "microsoft-bitnet-b158-2b",
+          "bge-m3",
+          "bge-reranker-v2-m3"
+        ],
+        "rtx-4090": [
+          "bge-m3",
+          "bge-reranker-v2-m3"
+        ],
+        "rtx-pro": [
+          "qwen4-35b-a3b-nvfp4",
+          "qwen4-35b-a3b-gguf",
+          "qwen38-flash-next-gsq-rco-iq3-s",
+          "prism-ml-ternary-bonsai-2.5-27b"
+        ]
+      },
+      "routing": [
+        {
+          "band": "trivial",
+          "prefer": "microsoft-bitnet-b158-2b"
+        },
+        {
+          "band": "moderate",
+          "prefer": "qwen4-35b-a3b-gguf"
+        },
+        {
+          "band": "hard",
+          "prefer": "qwen4-35b-a3b-nvfp4"
+        }
+      ],
+      "notes": "Live on the box 2026-12-22: pulse :8081 BitNet b1.58 2B (CPU), logic :8082 Qwen4-35B-A3B-UD-Q4_K_XL GGUF 128K (llama.cpp, 5090), oracle :8083 Qwen4-35B-A3B-NVFP4 524288 ctx (vLLM, RTX PRO 6000), embed/rerank :8084/:8085 BGE on 4090 eGPU. Flash-Next + Bonsai 2.5 are operator-endorsed candidates resident on disk, not currently serving. Source: ground-truth snapshot wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md",
+      "routing_resolved": [
+        {
+          "band": "trivial",
+          "prefer": "microsoft-bitnet-b158-2b",
+          "model": {
+            "record_type": "model",
+            "id": "microsoft-bitnet-b158-2b",
+            "name": "microsoft/bitnet-b1.58-2B-4T",
+            "family": "bitnet",
+            "params": "2B",
+            "quantization": "bitnet-1.58",
+            "roles": [
+              "chat",
+              "general"
+            ],
+            "tiers": [
+              "cpu",
+              "rtx-4090"
+            ],
+            "source": "microsoft/bitnet-b1.58-2B-4T",
+            "confidence": "high",
+            "status": "real",
+            "notes": "the canonical released BitNet (verified on HF 2026-07-02, 850M params, arxiv 2504.12285). The real, shippable substitute for the aspirational bitnet-70b."
+          }
+        },
+        {
+          "band": "moderate",
+          "prefer": "qwen4-35b-a3b-gguf",
+          "model": {
+            "record_type": "model",
+            "id": "qwen4-35b-a3b-gguf",
+            "name": "Qwen4-35B-A3B GGUF (Q8_0 / UD-Q4_K_XL)",
+            "family": "qwen",
+            "params": "35B-A3B",
+            "quantization": "int8",
+            "roles": [
+              "chat",
+              "coding",
+              "agent",
+              "reasoning"
+            ],
+            "tiers": [
+              "rtx-pro",
+              "rtx-4090"
+            ],
+            "source": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+            "base_model": "Qwen/Qwen4-35B-A3B",
+            "status": "real",
+            "confidence": "high",
+            "context_window": 1048576,
+            "notes": "HF-API verified 2026-12-21 (repo unsloth/Qwen4-35B-A3B-GGUF, apache-2.0, image-text-to-text; base Qwen/Qwen4-35B-A3B also live). Sovereign-os catalog ships Q8_0 (oracle tier) + UD-Q4_K_XL (logic tier \u2014 the active qwen4-nvfp4-dual-candidate Logic allocation at 128K on llama.cpp). Both shards include required Engram; CPU offload with mmap/lazy loading; 1M is native capacity, not a hardware guarantee."
+          }
+        },
+        {
+          "band": "hard",
+          "prefer": "qwen4-35b-a3b-nvfp4",
+          "model": {
+            "record_type": "model",
+            "id": "qwen4-35b-a3b-nvfp4",
+            "name": "Qwen4-35B-A3B-NVFP4",
+            "family": "qwen",
+            "params": "35B-A3B",
+            "quantization": "nvfp4",
+            "roles": [
+              "chat",
+              "coding",
+              "agent",
+              "reasoning",
+              "vision"
+            ],
+            "tiers": [
+              "rtx-pro"
+            ],
+            "source": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_model": "Qwen/Qwen4-35B-A3B",
+            "status": "real",
+            "confidence": "high",
+            "context_window": 1048576,
+            "notes": "HF-API verified 2026-12-21 (repo nvidia/Qwen4-35B-A3B-NVFP4, sha 00b1f612, apache-2.0, Qwen4MoeForConditionalGeneration; base Qwen/Qwen4-35B-A3B also live). NVIDIA ModelOpt mixed precision (NVFP4 experts / FP8 Engram / BF16 rest; 46.88 GB checkpoint). Sovereign-os catalog: verified-real, ACTIVE oracle candidate on the qwen4-nvfp4-dual-candidate profile (512K on RTX PRO 6000 via isolated vLLM nightly); OpenClaw tool + 120K retrieval checks passed 2026-12-18, broader coding/vision qualification pending. Operator verdict 2026-12-21: qwen4 is GOOD."
+          }
+        }
+      ]
     }
   ]
 }
