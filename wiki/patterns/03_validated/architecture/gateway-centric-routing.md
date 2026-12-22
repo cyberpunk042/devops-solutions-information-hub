@@ -18,8 +18,13 @@ instances:
   - {'page': 'Research Pipeline Orchestration', 'context': 'Wiki MCP server (tools/mcp_server.py, 15 tools) acts as a gateway: any Claude Code conversation or OpenArms agent connects once to the MCP server and gains access to all wiki operations. Tools are discoverable through the gateway without per-tool configuration.'}
   - {'page': 'OpenFleet', 'context': "OpenFleet's deterministic orchestrator acts as the task routing gateway: all PO directives enter via the orchestrator, which evaluates readiness, security, budget, and agent availability before dispatching to the appropriate agent. No agent receives work except through the gateway."}
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
   - id: src-openarms-local
     type: documentation
     file: raw/articles/openarms-readme.md
@@ -37,6 +42,17 @@ tags: [gateway, routing, single-control-plane, multi-channel, orchestration, ope
 ---
 
 # Gateway-Centric Routing
+
+> [!warning] Historical instance — 2026-12-21 (layered annotation)
+> One of this page's canonical instances, OpenArms, is **deprecated** per
+> operator directive 2026-12-21 (*"an old idea no longer needed"* — verbatim in
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> The OpenArms gateway rows below are retained as the frozen historical record
+> (adding ≠ discarding). The **pattern itself is live knowledge** — and the live
+> box runs exactly this shape: OpenClaw is the gateway-centric control plane on
+> sovereign-os (channels, sessions, cron, and tool dispatch all route through one
+> gateway). Live ecosystem anchors: sovereign-os + selfdef — see
+> [[ecosystem/_index|Ecosystem index]] and [[openarms|OpenArms (deprecated)]].
 
 ## Summary
 

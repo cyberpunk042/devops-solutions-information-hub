@@ -17,8 +17,13 @@ instances:
   - {'page': 'OpenArms post-write hook', 'context': 'Tracks files created per stage for artifact verification'}
   - {'page': 'OpenArms post-compact hook', 'context': 'Rebuilds agent instructions after context compaction'}
 created: 2026-04-11
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
   - id: openarms-hooks
     type: file
     file: wiki/ecosystem/project_profiles/openarms/identity-profile.md
@@ -31,6 +36,18 @@ tags: [hooks, enforcement, agent-compliance, infrastructure, claude-code]
 ---
 
 # Enforcement Hook Patterns
+
+> [!warning] Historical evidence base — 2026-12-21 (layered annotation)
+> The compliance measurements and instance rows on this page were gathered on
+> **OpenArms**, which is **deprecated** per operator directive 2026-12-21
+> (*"an old idea no longer needed"* — verbatim in
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> The evidence is retained as the frozen empirical record (adding ≠ discarding):
+> the enforcement hierarchy, the arms-race findings, and the four hook patterns
+> are **harness-agnostic** and remain valid design knowledge for any consumer —
+> the live box's own enforcement surface is OpenClaw on sovereign-os. Live
+> anchors: sovereign-os + selfdef — see [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms (deprecated)]].
 
 ## Summary
 

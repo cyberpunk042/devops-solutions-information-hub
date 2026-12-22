@@ -12,8 +12,13 @@ derived_from:
   - "Model: Quality and Failure Prevention"
   - "Infrastructure Enforcement Proves Instructions Fail"
 created: 2026-04-12
-updated: 2026-04-15
+updated: 2026-12-22
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
   - id: openarms-e016
     type: observation
     file: raw/articles/openarms-agent-behavior-failures.md
@@ -66,6 +71,18 @@ tags: [agent-failure, taxonomy, behavioral, compliance, quality, quantified-evid
 ---
 
 # Agent Failure Taxonomy — Seven Classes of Behavioral Failure
+
+> [!warning] Historical evidence base — 2026-12-21 (layered annotation)
+> Every measurement in this taxonomy was gathered on **OpenArms**, which is
+> **deprecated** per operator directive 2026-12-21 (*"an old idea no longer
+> needed"* — verbatim in
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> The observations are retained as the frozen empirical record (adding ≠
+> discarding). The seven failure classes are **agent-architecture-general**
+> behavioral findings — they describe how any LLM agent harness degrades under
+> context pressure, not OpenArms specifics — and remain the hub's live
+> taxonomy. Live anchors: sovereign-os + selfdef — see
+> [[ecosystem/_index|Ecosystem index]] and [[openarms|OpenArms (deprecated)]].
 
 ## Summary
 
