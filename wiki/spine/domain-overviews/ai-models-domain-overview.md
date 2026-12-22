@@ -9,12 +9,33 @@ status: synthesized
 confidence: medium
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
-sources: []
+updated: 2026-12-22
+sources:
+  - id: sovereign-os-live-ground-truth-2026-12-22
+    type: observation
+    project: sovereign-os
+    path: /etc/sovereign-os/active-runtime-profile + gateway /v1/models :8081-:8085
+    description: "Live read on ai-workstation 2026-12-22: active-runtime-profile = qwen4-nvfp4-dual-candidate; :8083 vLLM serving Qwen4-35B-A3B-NVFP4 (gpu-oracle, 512K ctx), :8082 llama-server serving Qwen4-35B-A3B-UD-Q4_K_XL GGUF (gpu-logic, 128K), :8081 llama-server serving BitNet b1.58 2B i2_s (pulse), :8084 BAAI-bge-m3 (gpu-embed) + :8085 bge-reranker-v2-m3 (gpu-rerank) via vLLM pooling."
 tags: [domain-overview, ai-models]
 ---
 
 # AI Models — Domain Overview
+
+> [!warning] Dated refresh — 2026-12-22 (stale-knowledge pass)
+> The body below was written 2026-04-13 and described a pre-sovereign-os
+> ecosystem (AICP/OpenFleet/OpenArms as the live model consumers). Two things
+> have moved since, kept per "adding ≠ discarding":
+> 1. **The domain is no longer 1 page.** It now holds 8 pages, including the
+>    [[reference-local-model-routing-catalog|Local Model Routing Catalog]]
+>    (operator-authored task × hardware-tier matrix, banner-superseded for
+>    live routing) and the [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]] ground-truth snapshot.
+> 2. **The model ground truth has moved.** The live inference plane on SAIN-01
+>    is sovereign-os: active profile `qwen4-nvfp4-dual-candidate` — Qwen4
+>    NVFP4 oracle (:8083, 512K ctx) + Qwen4-35B-A3B GGUF logic (:8082), with
+>    BitNet b1.58 on CPU/pulse (:8081) and BGE-M3 + reranker on vLLM
+>    (:8084/:8085). OpenArms is deprecated (operator directive 2026-12-21:
+>    *"an old idea no longer needed"*). The FAQ below still reflects the
+>    April-2026 ecosystem view and is annotated, not rewritten.
 
 ## Summary
 
