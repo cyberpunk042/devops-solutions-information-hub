@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-22T08:34:50.928545+00:00",
+  "generated": "2026-12-22T09:20:20.666869+00:00",
   "stats": {
-    "pages": 1288,
+    "pages": 1289,
     "domains": 26,
-    "sources": 324,
+    "sources": 325,
     "comparisons": 14,
     "relationships": 4689,
-    "tags_unique": 4592,
+    "tags_unique": 4595,
     "layers": {
       "3": 8,
       "5": 40,
@@ -18,7 +18,7 @@
       "spine": 84
     },
     "maturity": {
-      "seed": 445,
+      "seed": 446,
       "growing": 348,
       "mature": 23
     }
@@ -13827,7 +13827,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -42398,8 +42398,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T03:25:50-0500",
-      "updated": "2026-12-22T03:25:50-0500",
+      "created": "2026-12-22T04:10:50-0500",
+      "updated": "2026-12-22T04:10:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44020,8 +44020,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T03:25:50-0500",
-      "updated": "2026-12-22T03:25:50-0500",
+      "created": "2026-12-22T04:10:50-0500",
+      "updated": "2026-12-22T04:10:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59877,6 +59877,48 @@
       "aliases": [
         "Synthesis \u2014 Kimi K2.6 Ingest Directive",
         "Operator Directive \u2014 Kimi K2.6 + Hardware Update (2026-04-22)"
+      ],
+      "relationships": []
+    },
+    {
+      "path": "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube.md",
+      "slug": "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
+      "title": "Synthesis \u2014 Operator Directive (2026-04-24): New Ingestions Authorized \u2014 AIDLC Workflows + Firecrawl + YouTube (TTS path) + ijin/aidlc-cc-plugin ('grain of salt') \u2014 the Routing-Only Capture That Seeded the 2026-04-24/25 Ingestion Batch",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "ingestion",
+        "aidlc",
+        "firecrawl",
+        "youtube",
+        "tts",
+        "routing-only",
+        "authority-tier",
+        "cross-domain",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "directive-2026-04-24-new-ingestions",
+          "type": "note",
+          "file": "raw/notes/2026-04-24-new-ingestions-aidlc-firecrawl-youtube.md",
+          "title": "Operator directive \u2014 new ingestions 2026-04-24 (AIDLC + Firecrawl + YouTube)",
+          "description": "32-line routing-only raw note capturing the verbatim 4-URL ingestion directive (YouTube video Edpsu61cwG8 with a TTS-capture aside, firecrawl/firecrawl, awslabs/aidlc-workflows, ijin/aidlc-cc-plugin 'to take with a grain of salt') plus the agent's non-content parsing notes: capture-path routing per URL, the AIDLC de-scope history ('stay focus on the present for now' on 2026-04-23, now re-in-scope), the authority-tier warning on the community plugin, and the operator's stated priority ordering.",
+          "ingested": "2026-04-24"
+        }
+      ],
+      "layer": "",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 New Ingestions 2026-04-24 (AIDLC + Firecrawl + YouTube)",
+        "Operator Directive \u2014 4-URL Ingestion Batch 2026-04-24"
       ],
       "relationships": []
     },
@@ -77296,7 +77338,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-28",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "model",
@@ -81887,7 +81929,7 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 399,
+      "page_count": 400,
       "relationship_count": 2080
     },
     "ai-agents": {
@@ -86327,6 +86369,7 @@
       "patterns/02_synthesized/adapters-never-raise-failure-as-data-at-integration-boundaries",
       "patterns/03_validated/architecture/plan-execute-review-cycle",
       "patterns/03_validated/architecture/scaffold-foundation-infrastructure-features",
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
       "spine/domain-overviews/cross-domain-domain-overview",
       "spine/models/quality/model-sfif-architecture",
       "spine/standards/per-project-assistant-profile-standards"
@@ -86982,6 +87025,7 @@
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
@@ -88257,6 +88301,7 @@
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
@@ -88588,6 +88633,7 @@
       "log/2026-04-25-session-handoff-qwen3-6-27b-ingestion-batch",
       "runbooks/guardian-socket-unreachable",
       "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
       "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive",
       "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion",
       "spine/models/foundation/model-llm-wiki"
@@ -98082,6 +98128,28 @@
     "swap": [
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest"
     ],
+    "aidlc": [
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
+      "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle",
+      "sources/wiki-methodology/src-aidlc-cc-plugin-claude-code-port"
+    ],
+    "firecrawl": [
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
+      "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
+    ],
+    "youtube": [
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube"
+    ],
+    "tts": [
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
+      "sources/tools-integration/src-omnivoice-tts-600-languages"
+    ],
+    "routing-only": [
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube"
+    ],
+    "authority-tier": [
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube"
+    ],
     "retroactive-log": [
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim"
     ],
@@ -100645,9 +100713,6 @@
     "muon-optimizer": [
       "sources/tools-integration/src-deepseek-v4-token-wise-compression-dsa-sparse-attention-1m-context-default-2026-04"
     ],
-    "firecrawl": [
-      "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
-    ],
     "web-scraping": [
       "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
     ],
@@ -101068,9 +101133,6 @@
     ],
     "operator-stated": [
       "sources/tools-integration/src-ollama-cloud-top-tier-slow-empirical-observation-and-subscription-vs-per-token-tradeoff-2026-05-06"
-    ],
-    "tts": [
-      "sources/tools-integration/src-omnivoice-tts-600-languages"
     ],
     "omnivoice": [
       "sources/tools-integration/src-omnivoice-tts-600-languages"
@@ -101736,10 +101798,6 @@
     ],
     "root-ghostproxy-relevant": [
       "sources/tools-integration/src-venturebeat-agent-integration-layer-supply-chain-poisoning-cli-anything-skill-md-2026"
-    ],
-    "aidlc": [
-      "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle",
-      "sources/wiki-methodology/src-aidlc-cc-plugin-claude-code-port"
     ],
     "aws-labs": [
       "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle"

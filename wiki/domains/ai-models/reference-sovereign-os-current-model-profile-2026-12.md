@@ -9,7 +9,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 sources:
   - id: sovereign-os-repo-live-2026-12-21
     type: observation
@@ -76,6 +76,22 @@ cleanup and all"; `bonsai-27b-test` orchestration profile repointed to Bonsai
 `sovereign-osctl models download` job in progress; old 59 GB
 Ternary-Bonsai-27B-dspark vault directory queued for retirement. Source: HF
 model card (fetched 2026-12-21) |
+
+**Provisioning update 2026-12-22 (verified on the box):** the Bonsai 2.5 vault
+download **completed** — `/mnt/vault/models/Ternary-Bonsai-2.5-27B/` now holds
+`Ternary-Bonsai-2.5-27B-Q2_0.gguf` (7.7 GB), `Ternary-Bonsai-2.5-27B-Q2_0-mtp.gguf`
+(the MTP draft head, 7.9 GB), and `Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf`
+(0.6 GB multimodal projector), 16 GB total, dir mtimes 2026-12-21 10:56–11:04.
+Not yet serving: no bonsai process in `ps` and `:8081-:8085` all still answer
+Qwen4/BitNet/BGE — `bonsai-27b-test` remains a benchmark-only profile, as
+designed. The old `Ternary-Bonsai-27B-dspark` 59 GB directory is still on disk
+(retirement still queued, not executed). Serving plane otherwise unchanged:
+re-probed 2026-12-22 09:2x UTC — oracle `:8083` gpu-oracle Qwen4 NVFP4
+(vLLM, 524288 ctx), logic `:8082` gpu-logic Qwen4 GGUF (llama-server), pulse
+`:8081` BitNet b1.58, embed/rerank `:8084/:8085` BAAI bge-m3 + bge-reranker-v2-m3;
+`/etc/sovereign-os/active-runtime-profile` still `qwen4-nvfp4-dual-candidate`;
+three-card fleet confirmed via nvidia-smi (RTX PRO 6000 Blackwell 96 GB +
+RTX 5090 32 GB + RTX 4090 24 GB). |
 
 **Standing rule: "what is serving" ≠ "what is good."** As of the late
 2026-12-21 re-verification the serving plane has already converged toward the

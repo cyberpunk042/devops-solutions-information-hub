@@ -10,7 +10,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-28
+updated: 2026-12-22
 sources:
   - id: src-aicp-identity-profile
     type: wiki
@@ -47,6 +47,34 @@ tags: [model, concept, spine, local-ai, aicp, zero-cost, backend-routing, comple
 ---
 
 # Model — Local AI ($0 Target)
+
+> [!warning] Ground-truth refresh 2026-12-22 — hardware and serving-plane sections are stale
+> The concrete hardware/routing state in this page describes the **AICP-era
+> 8GB→19GB VRAM baseline (2026-04)**. The live box has since moved on — verified
+> on ai-workstation 2026-12-22:
+>
+> - **Hardware delivered:** three-card fleet — RTX PRO 6000 Blackwell 96 GB +
+>   RTX 5090 32 GB + RTX 4090 24 GB (nvidia-smi), ~257 GB RAM. The "planned
+>   19 GB VRAM upgrade" and "Stage 3 hardware-blocked" framing is superseded.
+> - **Serving plane:** active profile `qwen4-nvfp4-dual-candidate` — Qwen4 NVFP4
+>   oracle @ 512K (vLLM, RTX PRO 6000) + Qwen4-35B-A3B GGUF logic @ 128K
+>   (llama.cpp, RTX 5090) + BitNet b1.58 pulse/CPU + BGE-M3/reranker on the
+>   4090 (`:8081-:8085` all answering, `/v1/models` probed 2026-12-22).
+> - **Model quality verdict (operator, 2026-12-21, verbatim):** *"gpt-oss-120b
+>   (oracle :8083), Nemotron-3-Nano-Omni-30B are bad. its the qwen flash next
+>   and qwen4 and bonsai 2.5 that are good"* — Bonsai 2.5 (prism-ml ternary
+>   27B) is now provisioned on the vault; see
+>   [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+>   models & active profile (2026-12)]].
+> - **Gemma-4 note:** the Gemma-4 family entries below (E2B/E4B/26B) reflect
+>   AICP's inventory at the time; Gemma-4 artifacts are now real upstream
+>   (google/gemma-4-E2B-it live on HF, verified 2026-12-22 in the hub's
+>   model-catalog verification pass) — but the serving box runs Qwen4, not
+>   Gemma-4.
+>
+> The **universal routing invariants, patterns, and decision framework in this
+> page still stand** — only the concrete instance data is superseded.
+
 ## Summary
 
 The Local AI model describes how to reduce AI costs through local inference, model routing, and intelligent fallback — the principles apply regardless of which local inference stack you use. The core pattern is universal: score task complexity, route simple tasks to free local models, reserve expensive cloud APIs for complex reasoning. AICP is one implementation of these patterns; the framework transfers to any multi-model setup.
