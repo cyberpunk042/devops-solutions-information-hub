@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-22T19:49:21.091750+00:00",
+  "generated": "2026-12-22T20:34:57.138940+00:00",
   "stats": {
-    "pages": 1299,
+    "pages": 1300,
     "domains": 26,
-    "sources": 333,
+    "sources": 334,
     "comparisons": 14,
-    "relationships": 4710,
-    "tags_unique": 4611,
+    "relationships": 4715,
+    "tags_unique": 4613,
     "layers": {
       "3": 8,
       "5": 40,
@@ -18,7 +18,7 @@
       "spine": 84
     },
     "maturity": {
-      "seed": 450,
+      "seed": 451,
       "growing": 348,
       "mature": 23
     }
@@ -42580,8 +42580,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T14:40:51-0500",
-      "updated": "2026-12-22T14:40:51-0500",
+      "created": "2026-12-22T15:25:51-0500",
+      "updated": "2026-12-22T15:25:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44202,8 +44202,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T14:40:51-0500",
-      "updated": "2026-12-22T14:40:51-0500",
+      "created": "2026-12-22T15:25:51-0500",
+      "updated": "2026-12-22T15:25:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -65695,6 +65695,99 @@
       "relationships": []
     },
     {
+      "path": "sources/src-bitnet-b158-ternary-llm.md",
+      "slug": "sources/src-bitnet-b158-ternary-llm",
+      "title": "Synthesis \u2014 BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference",
+      "type": "source-synthesis",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-05-15",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "ai-models",
+        "quantization",
+        "1bit",
+        "ternary",
+        "bitnet",
+        "bitlinear",
+        "low-bit-inference",
+        "cpu-inference",
+        "microsoft-research",
+        "lookup-table",
+        "edge-inference",
+        "energy-efficiency",
+        "mpgemm",
+        "avx512-vnni"
+      ],
+      "sources": [
+        {
+          "id": "bitnet-b158-arxiv-2402-17764",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2402.17764"
+        },
+        {
+          "id": "bitnet-cpp-1bit-ai-infra-arxiv-2410-16144",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2410.16144"
+        },
+        {
+          "id": "bitnet-cpp-paper-arxiv-2502-11880",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2502.11880"
+        },
+        {
+          "id": "bitnet-b158-2b4t-arxiv-2504-12285",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2504.12285"
+        },
+        {
+          "id": "bitnet-bottom-up-arxiv-2411-05882",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2411.05882"
+        },
+        {
+          "id": "microsoft-bitnet-github",
+          "type": "documentation",
+          "url": "https://github.com/microsoft/BitNet"
+        }
+      ],
+      "layer": "",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference",
+        "BitNet b1.58",
+        "1-bit LLM",
+        "1.58-bit LLM",
+        "bitnet.cpp",
+        "ternary LLM"
+      ],
+      "relationships": [
+        {
+          "verb": "BUILDS ON",
+          "target": "Zen 5 AVX-512 single-cycle 512-bit datapath"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "SAIN-01 Sovereign Node Master Spec"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "DFlash speculative decoding"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "LLM Architecture Gallery"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "HRM/TRM Tiny Recursion Models"
+        }
+      ]
+    },
+    {
       "path": "sources/src-browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-deep-researc.md",
       "slug": "sources/src-browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-deep-researc",
       "title": "Synthesis \u2014 BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent",
@@ -82591,8 +82684,8 @@
       "relationship_count": 546
     },
     "ai-models": {
-      "page_count": 44,
-      "relationship_count": 148
+      "page_count": 45,
+      "relationship_count": 153
     },
     "devops": {
       "page_count": 25,
@@ -83018,6 +83111,7 @@
       "domains/ai-models/reference-local-model-routing-catalog",
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
+      "sources/src-bitnet-b158-ternary-llm",
       "sources/src-sain-01-sovereign-node-spec"
     ],
     "ternary": [
@@ -83025,12 +83119,14 @@
       "comparisons/cmp-bitnet-vs-fp16-execution-cost",
       "domains/ai-models/concept-1bit-ternary-weights",
       "domains/ai-models/reference-local-model-routing-catalog",
-      "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim"
+      "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
+      "sources/src-bitnet-b158-ternary-llm"
     ],
     "1bit": [
       "backlog/epics/milestone-sain01/e106-pulse-vector-runtime",
       "domains/ai-models/concept-1bit-ternary-weights",
       "domains/ai-models/reference-local-model-routing-catalog",
+      "sources/src-bitnet-b158-ternary-llm",
       "sources/src-sain-01-sovereign-node-spec"
     ],
     "avx512": [
@@ -83253,6 +83349,7 @@
       "domains/ai-models/concept-1bit-ternary-weights",
       "domains/ai-models/local-llm-quantization",
       "sources/ai-infrastructure/src-aicp-asymmetric-kv-cache-quantization-2026-04-19",
+      "sources/src-bitnet-b158-ternary-llm",
       "sources/src-turboquant-122b-macbook",
       "sources/tools-integration/src-airllm-layer-wise-inference-nvme-ssd-offload",
       "sources/tools-integration/src-quantization-280gb-model-on-laptop-outliers-as-central-villain-and-five-algorithms",
@@ -86857,6 +86954,7 @@
       "domains/ai-models/reference-scientific-models-dna-protein-particle",
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
       "sources/ai-models/src-hrm-trm-tiny-recursion-models",
+      "sources/src-bitnet-b158-ternary-llm",
       "sources/tools-integration/src-qwen3-6-27b-dense-beats-397b-moe-agentic-coding",
       "spine/domain-overviews/ai-models-domain-overview",
       "spine/references/ai-model-provider-harness-decision-matrix-2026"
@@ -86869,7 +86967,8 @@
       "domains/ai-models/concept-1bit-ternary-weights",
       "domains/ai-models/reference-local-model-routing-catalog",
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
-      "sources/devops/src-zen5-avx512-single-cycle"
+      "sources/devops/src-zen5-avx512-single-cycle",
+      "sources/src-bitnet-b158-ternary-llm"
     ],
     "gpu-inference": [
       "comparisons/cmp-bitnet-vs-fp16-execution-cost"
@@ -86882,7 +86981,8 @@
     ],
     "energy-efficiency": [
       "comparisons/cmp-bitnet-vs-fp16-execution-cost",
-      "domains/ai-models/concept-1bit-ternary-weights"
+      "domains/ai-models/concept-1bit-ternary-weights",
+      "sources/src-bitnet-b158-ternary-llm"
     ],
     "inference-acceleration": [
       "comparisons/cmp-dflash-vs-eagle3-vs-medusa",
@@ -89063,19 +89163,24 @@
       "spine/standards/source-synthesis-page-standards"
     ],
     "bitlinear": [
-      "domains/ai-models/concept-1bit-ternary-weights"
+      "domains/ai-models/concept-1bit-ternary-weights",
+      "sources/src-bitnet-b158-ternary-llm"
     ],
     "low-bit-inference": [
-      "domains/ai-models/concept-1bit-ternary-weights"
+      "domains/ai-models/concept-1bit-ternary-weights",
+      "sources/src-bitnet-b158-ternary-llm"
     ],
     "mpgemm": [
-      "domains/ai-models/concept-1bit-ternary-weights"
+      "domains/ai-models/concept-1bit-ternary-weights",
+      "sources/src-bitnet-b158-ternary-llm"
     ],
     "lookup-table": [
-      "domains/ai-models/concept-1bit-ternary-weights"
+      "domains/ai-models/concept-1bit-ternary-weights",
+      "sources/src-bitnet-b158-ternary-llm"
     ],
     "avx512-vnni": [
-      "domains/ai-models/concept-1bit-ternary-weights"
+      "domains/ai-models/concept-1bit-ternary-weights",
+      "sources/src-bitnet-b158-ternary-llm"
     ],
     "vpdpbusd": [
       "domains/ai-models/concept-1bit-ternary-weights",
@@ -100178,6 +100283,12 @@
       "sources/tools-integration/src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04",
       "sources/tools-integration/src-opencode-harness-features"
     ],
+    "microsoft-research": [
+      "sources/src-bitnet-b158-ternary-llm"
+    ],
+    "edge-inference": [
+      "sources/src-bitnet-b158-ternary-llm"
+    ],
     "browsecomp": [
       "sources/src-browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-deep-researc"
     ],
@@ -104315,6 +104426,12 @@
       ]
     },
     {
+      "target": "DFlash speculative decoding",
+      "referenced_by": [
+        "Synthesis \u2014 BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference"
+      ]
+    },
+    {
       "target": "DFlash synthesis",
       "referenced_by": [
         "DFlash vs EAGLE-3 vs MEDUSA \u2014 Speculative Decoding Family"
@@ -105221,6 +105338,7 @@
     {
       "target": "LLM Architecture Gallery",
       "referenced_by": [
+        "Synthesis \u2014 BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference",
         "Synthesis \u2014 SAIN-01 Sovereign AI Node Master Specification"
       ]
     },
@@ -106581,6 +106699,12 @@
       ]
     },
     {
+      "target": "SAIN-01 Sovereign Node Master Spec",
+      "referenced_by": [
+        "Synthesis \u2014 BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference"
+      ]
+    },
+    {
       "target": "SAIN-01 Sovereign Node Spec",
       "referenced_by": [
         "E100 \u2014 Hardware Foundation",
@@ -107059,12 +107183,6 @@
       "target": "Synthesis \u2014 AutoBE \u2014 Compiler-Verified Backend Generation",
       "referenced_by": [
         "Synthesis \u2014 Qwopus \u2014 Claude Opus 4.6 Reasoning Distilled into Local Qwen 27B"
-      ]
-    },
-    {
-      "target": "Synthesis \u2014 BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference",
-      "referenced_by": [
-        "1-bit Ternary Weights"
       ]
     },
     {
@@ -108116,6 +108234,12 @@
       "target": "ZFS dataset stratification by workload access pattern",
       "referenced_by": [
         "ZFS Tiered Storage for LLM Inference"
+      ]
+    },
+    {
+      "target": "Zen 5 AVX-512 single-cycle 512-bit datapath",
+      "referenced_by": [
+        "Synthesis \u2014 BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference"
       ]
     },
     {
