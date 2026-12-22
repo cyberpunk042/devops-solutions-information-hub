@@ -10,12 +10,25 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
-sources: []
+updated: 2026-12-22
+sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [sub-model, navigation-hub, spine]
 ---
 
 # Sub-Model — Integration and Ecosystem — Dual-Perspective and Feedback
+
+> [!warning] Historical reference — 2026-12-21
+> OpenArms is **deprecated** per operator directive 2026-12-21 (*"an old idea no
+> longer needed"*). Member rows below that name OpenArms point to the retired
+> project's source synthesis — retained as historical record. The live ecosystem
+> anchors are sovereign-os + selfdef; see [[ecosystem/_index|Ecosystem index]]
+> and [[openarms|OpenArms (deprecated)]].
+
 ## Summary
 
 Navigation hub for ecosystem integration — how the second brain connects to projects, how feedback flows, and how tools work in both directions. Covers: the ecosystem feedback loop, dual-scope tools, gateway operations, sister project evidence, and the hub principle. Enter here when you need to answer: 'How do I connect to the second brain? How do I contribute back?'

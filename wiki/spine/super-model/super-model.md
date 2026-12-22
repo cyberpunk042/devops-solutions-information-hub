@@ -10,7 +10,7 @@ status: synthesized
 confidence: authoritative
 maturity: growing
 created: 2026-04-10
-updated: 2026-04-28
+updated: 2026-12-22
 sources:
   - id: operator-vision
     type: directive
@@ -18,10 +18,27 @@ sources:
   - id: session-handoff
     type: wiki
     file: docs/SESSION-2026-04-12-handoff-v2.md
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [super-model, second-brain, hub, ecosystem, adoption, models, standards, integration, quality]
 ---
 
 # Super-Model — Research Wiki as Ecosystem Intelligence Hub
+
+> [!warning] Membership update — 2026-12-21
+> OpenArms is **deprecated** per operator directive 2026-12-21 (*"an old idea no
+> longer needed"* — verbatim in
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> The ecosystem tables below still list OpenArms as a live project — that is
+> historical framing retained (adding ≠ discarding); the live anchors are now
+> sovereign-os + selfdef. See [[ecosystem/_index|Ecosystem index]],
+> [[openarms|OpenArms (deprecated)]], and
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> models & active profile (2026-12)]].
+
 ## Summary
 
 This is the super-model — the packaging of all 16 models, 26 standards pages, and the full knowledge architecture into a consumable system that any project can adopt. The research wiki is not just a documentation project. It is a central intelligence hub that defines HOW work is done (methodology), WHAT knowledge looks like (LLM Wiki), HOW quality is maintained (failure prevention), and HOW projects integrate (ecosystem architecture). This page is the entry point — whether you are an operator, a solo agent, a harness-managed agent, or a client project adopting the system for the first time.

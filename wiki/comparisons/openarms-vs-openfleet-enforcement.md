@@ -8,8 +8,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
   - id: openarms-synthesis
     type: wiki
     file: wiki/sources/src-openarms-v10-enforcement.md
@@ -22,6 +27,17 @@ tags: [comparison, enforcement, openarms, openfleet, hooks, immune-system, archi
 ---
 
 # OpenArms vs OpenFleet Enforcement Architecture
+
+> [!warning] DEPRECATED side — 2026-12-21 (historical comparison record only)
+> Per operator directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. OpenArms is retired — the OpenArms column below is a frozen
+> architectural snapshot, NOT current state. The OpenFleet-side lessons and the
+> convergent principles (agent must not control its own execution; infrastructure
+> over instructions) stand on their own evidence and remain valid. Live ecosystem
+> anchors: sovereign-os + selfdef — see [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms (deprecated)]].
 
 ## Summary
 

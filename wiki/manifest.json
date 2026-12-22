@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T06:20:20.480236+00:00",
+  "generated": "2026-12-22T07:04:52.126671+00:00",
   "stats": {
     "pages": 1288,
     "domains": 26,
@@ -9152,7 +9152,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "comparison",
@@ -9164,6 +9164,13 @@
         "architecture"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "openarms-synthesis",
           "type": "wiki",
@@ -42391,8 +42398,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T01:10:50-0500",
-      "updated": "2026-12-22T01:10:50-0500",
+      "created": "2026-12-22T01:55:50-0500",
+      "updated": "2026-12-22T01:55:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44013,8 +44020,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T01:10:50-0500",
-      "updated": "2026-12-22T01:10:50-0500",
+      "created": "2026-12-22T01:55:50-0500",
+      "updated": "2026-12-22T01:55:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -81544,14 +81551,22 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "sub-model",
         "navigation-hub",
         "spine"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        }
+      ],
       "layer": "spine",
       "maturity": "growing",
       "derived_from": [],
@@ -81614,14 +81629,22 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "sub-model",
         "navigation-hub",
         "spine"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        }
+      ],
       "layer": "spine",
       "maturity": "growing",
       "derived_from": [],
@@ -81684,7 +81707,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-10",
-      "updated": "2026-04-28",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "super-model",
@@ -81707,6 +81730,13 @@
           "id": "session-handoff",
           "type": "wiki",
           "file": "docs/SESSION-2026-04-12-handoff-v2.md"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": "spine",

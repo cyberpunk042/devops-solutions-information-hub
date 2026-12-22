@@ -10,12 +10,25 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
-sources: []
+updated: 2026-12-22
+sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [sub-model, navigation-hub, spine]
 ---
 
 # Sub-Model — Enforcement Hierarchy — From Instructions to Immune System
+
+> [!warning] Historical reference — 2026-12-21
+> OpenArms is **deprecated** per operator directive 2026-12-21 (*"an old idea no
+> longer needed"* — see [[openarms|OpenArms (deprecated)]]). Member rows below
+> that name OpenArms describe the retired project's implementations as historical
+> evidence; the enforcement hierarchy itself (instructions → hooks → harness →
+> immune system) and the OpenFleet instances remain live knowledge.
+
 ## Summary
 
 Navigation hub for enforcement — how to make agents actually follow methodology. Covers the full spectrum: CLAUDE.md instructions (25% compliance) through hooks (100%) through harness to immune system. Enter here when you need to answer: 'How do I enforce this? What level is enough?'
