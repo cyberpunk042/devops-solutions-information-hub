@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T23:35:19.990625+00:00",
+  "generated": "2026-12-22T00:20:12.873427+00:00",
   "stats": {
     "pages": 1275,
     "domains": 26,
     "sources": 313,
     "comparisons": 14,
-    "relationships": 4667,
+    "relationships": 4666,
     "tags_unique": 4539,
     "layers": {
       "3": 8,
@@ -13711,10 +13711,6 @@
         {
           "verb": "RELATES TO",
           "target": "Claude Code"
-        },
-        {
-          "verb": "REFRESHED BY",
-          "target": "config:wiki/config/model-catalog/models.yaml (catalog registry ground truth, 2026-12-21)"
         },
         {
           "verb": "RELATES TO",
@@ -42388,8 +42384,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T18:25:46-0500",
-      "updated": "2026-12-21T18:25:46-0500",
+      "created": "2026-12-21T19:10:46-0500",
+      "updated": "2026-12-21T19:10:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43963,8 +43959,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T18:25:46-0500",
-      "updated": "2026-12-21T18:25:46-0500",
+      "created": "2026-12-21T19:10:46-0500",
+      "updated": "2026-12-21T19:10:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -65168,6 +65164,7 @@
           "id": "nirusuhow-to-setup-a-honeypot",
           "type": "article",
           "url": "https://github.com/Nirusu/how-to-setup-a-honeypot",
+          "file": "raw/articles/nirusuhow-to-setup-a-honeypot.md",
           "title": "Nirusu/how-to-setup-a-honeypot \u2014 README (deep fetch: README + netplan.yaml)",
           "ingested": "2026-05-04",
           "description": "Master's-thesis-derived guide for building a TLS-compatible honeypot: a Gateway Server (Ubuntu 20.04, Netplan VLANs, iptables default-drop) fronts a Proxmox VE server running one decoy VM per external IP on a /30-per-VLAN scheme; PolarProxy on the gateway intercepts/decrypts TLS (termination or reverse mode) and pipes decrypted PCAPs via PCAP-over-IP + tcpreplay into a dummy interface watched by Suricata; ELK (Elasticsearch/Kibana in Docker, Filebeat/Packetbeat/Auditbeat/Metricbeat, Falco, Logstash Slack alerts) provides SIEM with least-privilege Beats API keys."
@@ -65210,6 +65207,7 @@
           "id": "oisfsuricata",
           "type": "article",
           "url": "https://github.com/OISF/suricata",
+          "file": "raw/articles/oisfsuricata.md",
           "title": "OISF/suricata \u2014 README, SECURITY.md, examples/lib, rules/README (deep fetch of 6 key files beyond README)",
           "ingested": "2026-05-04"
         }
@@ -66241,6 +66239,7 @@
           "id": "wiki-design-syntax-research",
           "type": "article",
           "url": "https://obsidian.md/help",
+          "file": "raw/articles/wiki-design-syntax-research.md",
           "title": "Wiki Design \u2014 Markdown + Obsidian + Remark Syntax Research",
           "compiled": "2026-04-09",
           "ingested": "2026-12-18"
@@ -81178,7 +81177,7 @@
     },
     "ai-models": {
       "page_count": 44,
-      "relationship_count": 149
+      "relationship_count": 148
     },
     "devops": {
       "page_count": 24,
@@ -106250,12 +106249,6 @@
       "target": "claude-os synthesis",
       "referenced_by": [
         "Synthesis \u2014 Nous Research Hermes Agent: The Self-Improving Open-Source Personal Agent (MIT, Learning Loop + Curator + Honcho, 17 Messaging Platforms, Seven Terminal Backends, OS-Level-Only Trust Boundary)"
-      ]
-    },
-    {
-      "target": "config:wiki/config/model-catalog/models.yaml",
-      "referenced_by": [
-        "Local LLM Quantization"
       ]
     },
     {

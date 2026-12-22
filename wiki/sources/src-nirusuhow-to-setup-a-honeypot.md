@@ -14,6 +14,7 @@ sources:
   - id: nirusuhow-to-setup-a-honeypot
     type: article
     url: https://github.com/Nirusu/how-to-setup-a-honeypot
+    file: raw/articles/nirusuhow-to-setup-a-honeypot.md
     title: "Nirusu/how-to-setup-a-honeypot — README (deep fetch: README + netplan.yaml)"
     ingested: 2026-05-04
     description: "Master's-thesis-derived guide for building a TLS-compatible honeypot: a Gateway Server (Ubuntu 20.04, Netplan VLANs, iptables default-drop) fronts a Proxmox VE server running one decoy VM per external IP on a /30-per-VLAN scheme; PolarProxy on the gateway intercepts/decrypts TLS (termination or reverse mode) and pipes decrypted PCAPs via PCAP-over-IP + tcpreplay into a dummy interface watched by Suricata; ELK (Elasticsearch/Kibana in Docker, Filebeat/Packetbeat/Auditbeat/Metricbeat, Falco, Logstash Slack alerts) provides SIEM with least-privilege Beats API keys."

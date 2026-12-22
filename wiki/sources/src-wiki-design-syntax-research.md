@@ -10,6 +10,7 @@ sources:
   - id: wiki-design-syntax-research
     type: article
     url: https://obsidian.md/help
+    file: raw/articles/wiki-design-syntax-research.md
     title: "Wiki Design — Markdown + Obsidian + Remark Syntax Research"
     compiled: 2026-04-09
     ingested: 2026-12-18

@@ -14,6 +14,7 @@ sources:
   - id: oisfsuricata
     type: article
     url: https://github.com/OISF/suricata
+    file: raw/articles/oisfsuricata.md
     title: "OISF/suricata — README, SECURITY.md, examples/lib, rules/README (deep fetch of 6 key files beyond README)"
     ingested: 2026-05-04
 tags:
