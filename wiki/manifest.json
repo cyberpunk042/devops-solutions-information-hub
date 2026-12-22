@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-22T17:34:40.421799+00:00",
+  "generated": "2026-12-22T18:20:26.395664+00:00",
   "stats": {
-    "pages": 1297,
+    "pages": 1298,
     "domains": 26,
-    "sources": 331,
+    "sources": 332,
     "comparisons": 14,
     "relationships": 4702,
     "tags_unique": 4606,
@@ -21338,7 +21338,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-13",
-      "updated": "2026-04-13",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "ecosystem",
@@ -21355,10 +21355,10 @@
           "file": "CLAUDE.md"
         },
         {
-          "id": "wiki-stats",
+          "id": "wiki-stats-2026-12-22",
           "type": "file",
           "file": "wiki/manifest.json",
-          "description": "Wiki statistics: 300 pages, 2003 relationships (from tools.view)"
+          "description": "Wiki statistics re-verified 2026-12-22: 1298 pages, 4702 relationships, 26 domains (from wiki/manifest.json stats). Prior reads recorded 300 pages/2003 relationships (2026-04-13) and 317 pages/2080 relationships \u2014 historical figures retained below."
         },
         {
           "id": "domain-chain-python-wiki",
@@ -42573,8 +42573,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T12:25:51-0500",
-      "updated": "2026-12-22T12:25:51-0500",
+      "created": "2026-12-22T13:10:51-0500",
+      "updated": "2026-12-22T13:10:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44195,8 +44195,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T12:25:51-0500",
-      "updated": "2026-12-22T12:25:51-0500",
+      "created": "2026-12-22T13:10:51-0500",
+      "updated": "2026-12-22T13:10:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -67011,6 +67011,37 @@
       ]
     },
     {
+      "path": "sources/src-six-file-claude-template.md",
+      "slug": "sources/src-six-file-claude-template",
+      "title": "CLAUDE.md Template (Six-File Entry Point)",
+      "type": "source-synthesis",
+      "domain": "development",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "",
+      "tags": [
+        "claude-md",
+        "agents-md",
+        "entry-point",
+        "six-file-methodology",
+        "agent-context"
+      ],
+      "sources": [
+        {
+          "id": "six-file-claude-template",
+          "type": "file",
+          "file": "raw/dumps/Six-File+Context+Methodology/templates/CLAUDE.md"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "sources/src-six-file-context-methodology.md",
       "slug": "sources/src-six-file-context-methodology",
       "title": "Six-File Context Methodology",
@@ -82545,7 +82576,7 @@
       "relationship_count": 0
     },
     "development": {
-      "page_count": 7,
+      "page_count": 8,
       "relationship_count": 0
     },
     "security": {
@@ -82960,6 +82991,7 @@
       "sources/ai-agents/src-openarms-claude-md",
       "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
       "sources/src-devops-control-plane-claude",
+      "sources/src-six-file-claude-template",
       "sources/src-skillmd-claudemd-agentsmd-three-layer-context",
       "sources/src-skillmd-vs-claudemd-vs-agentsmd-compared-termdock",
       "sources/tools-and-platforms/src-design-md-pattern-research",
@@ -82982,6 +83014,7 @@
       "sources/ai-agents/src-openarms-claude-md",
       "sources/src-devops-control-plane-claude",
       "sources/src-devops-expert-local-ai-agents",
+      "sources/src-six-file-claude-template",
       "sources/src-skillmd-claudemd-agentsmd-three-layer-context",
       "sources/src-skillmd-vs-claudemd-vs-agentsmd-compared-termdock",
       "sources/tools-and-platforms/src-design-md-pattern-research",
@@ -88557,7 +88590,8 @@
       "sources/wiki-methodology/src-awesome-design-md"
     ],
     "agent-context": [
-      "domains/ai-agents/patterns/design-md-pattern"
+      "domains/ai-agents/patterns/design-md-pattern",
+      "sources/src-six-file-claude-template"
     ],
     "pre-tool-use": [
       "domains/ai-agents/patterns/hooks-lifecycle-architecture",
@@ -99863,6 +99897,7 @@
       "sources/src-code-standards",
       "sources/src-progress-tracker",
       "sources/src-project-overview",
+      "sources/src-six-file-claude-template",
       "sources/src-ui-context"
     ],
     "token-economics": [
@@ -100388,6 +100423,10 @@
     ],
     "deepmind": [
       "sources/src-rethinking-ai-agents-the-rise-of-harness-engineering"
+    ],
+    "entry-point": [
+      "sources/src-six-file-claude-template",
+      "spine/references/model-registry"
     ],
     "six-file": [
       "sources/src-six-file-context-methodology"
@@ -102927,9 +102966,6 @@
       "spine/references/methodology-system-map"
     ],
     "registry": [
-      "spine/references/model-registry"
-    ],
-    "entry-point": [
       "spine/references/model-registry"
     ],
     "disks": [

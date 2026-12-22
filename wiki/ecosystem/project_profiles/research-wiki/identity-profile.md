@@ -8,15 +8,15 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-12-22
 sources:
   - id: wiki-claude-md
     type: file
     file: CLAUDE.md
-  - id: wiki-stats
+  - id: wiki-stats-2026-12-22
     type: file
     file: wiki/manifest.json
-    description: "Wiki statistics: 300 pages, 2003 relationships (from tools.view)"
+    description: "Wiki statistics re-verified 2026-12-22: 1298 pages, 4702 relationships, 26 domains (from wiki/manifest.json stats). Prior reads recorded 300 pages/2003 relationships (2026-04-13) and 317 pages/2080 relationships — historical figures retained below."
   - id: domain-chain-python-wiki
     type: wiki
     file: wiki/domains/cross-domain/methodology-artifacts/chains/domain-chain-python-wiki.md
@@ -24,6 +24,24 @@ tags: [ecosystem, project-profile, research-wiki, identity, goldilocks, self-ref
 ---
 
 # Research Wiki — Identity Profile
+
+> [!warning] Stale-figures + membership refresh — 2026-12-22
+> **Scale (re-verified against `wiki/manifest.json` 2026-12-22):** 1298 pages,
+> 4702 relationships, 26 domains. Earlier figures in this profile (300 pages /
+> 2003 relationships at 2026-04-13; 317 pages / 2080 relationships later in the
+> text) are kept as historical record per adding-≠-discarding, but read the
+> manifest for live counts.
+> **Ecosystem membership:** the "devops ecosystem" framing below (OpenFleet,
+> AICP, devops-control-plane as connected sisters) reflects the 2026-04 state.
+> As of 2026-12-21/22 the live ecosystem anchors on **sovereign-os + selfdef**
+> (the two ultimate solutions), and OpenArms is deprecated per operator
+> directive 2026-12-21 ("an old idea no longer needed"). OpenFleet, AICP, and
+> devops-control-plane are **not present on this box** (registry paths
+> `~/openfleet`, `~/aicp`, `~/devops-control-plane` all absent; no copies found
+> by filesystem search 2026-12-22) — they remain historical/wiki-covered
+> projects, not live integration targets from this machine. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[sovereign-os — Identity Profile|sovereign-os Identity Profile]].
 
 ## Summary
 
@@ -41,7 +59,7 @@ The second brain's understanding of ITSELF as an ecosystem member. This profile 
 > | **Domain** | Stable | Knowledge (Python/wiki tools) | Python tooling: pipeline, gateway, validate, lint, stats, view, export, sync |
 > | **Second-brain relationship** | Stable | IS the second brain (self-referential) | This wiki defines the methodology it uses on itself |
 > | **Phase** | State | production | Used daily, 369+ pages, methodology consumed by ecosystem |
-> | **Scale** | State | medium (369 pages, 2470+ relationships, growing) | 7 domains, 16 named models, 78 artifact types, 4 principles |
+> | **Scale** | State | large (1298 pages, 4702 relationships, 26 domains — manifest 2026-12-22; was "medium (369 pages, 2470+ relationships)" at 2026-04-13) | 26 domains, 16 named models, 78 artifact types, 4 principles |
 > | Execution Mode | Consumer/Task (default) | solo (human + Claude in conversation) | Default — no harness, no loop. Consumer declares at MCP connect if non-default. |
 > | SDLC Profile | Consumer/Task (default) | default (stage-gated with selected artifacts) | 5 stages, artifact chains, pipeline post validation. Per-task override allowed. |
 > | PM Level | Consumer/Task (default) | L1 (wiki backlog, CLAUDE.md directives, pipeline tools) | Backlog of epics, CLAUDE.md as routing table, pipeline post as gate |
@@ -151,7 +169,7 @@ The research wiki's primary export to the ecosystem is the methodology framework
 > | 5 thematic root docs (CONTEXT/ARCHITECTURE/DESIGN/TOOLS/SKILLS) | Adopted 2026-04-14 — separation of concerns, discoverable via `gateway query --docs` |
 > | methodology.yaml | Adopted (defines AND uses it) |
 > | Stage enforcement | Adopted (pipeline post as universal gate) |
-> | Wiki knowledge base | IS the knowledge base (317 pages, 2080 relationships) |
+> | Wiki knowledge base | IS the knowledge base (1298 pages, 4702 relationships — manifest 2026-12-22) |
 > | Export to other projects | Active (E002 defines interfaces; three-layer pattern now documented for ecosystem adoption) |
 > | Feed-back FROM projects | Active (OpenArms: 22 lessons, OpenFleet: 5 patterns, devops-control-plane: 24 rules) |
 
