@@ -14,6 +14,7 @@ sources:
   - id: 232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation
     type: article
     url: https://docs.suricata.io/en/latest/ips/setting-up-ipsinline-for-linux.html
+    file: raw/articles/232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation.md
     title: "23.2. Setting up IPS/inline for Linux — Suricata 9.0.0-dev documentation"
     ingested: 2026-05-04
 tags:

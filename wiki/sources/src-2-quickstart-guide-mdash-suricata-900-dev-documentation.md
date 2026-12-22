@@ -13,6 +13,7 @@ sources:
   - id: 2-quickstart-guide-mdash-suricata-900-dev-documentation
     type: article
     url: https://docs.suricata.io/en/latest/quickstart.html
+    file: raw/articles/2-quickstart-guide-mdash-suricata-900-dev-documentation.md
     title: "2. Quickstart guide — Suricata 9.0.0-dev documentation"
     ingested: 2026-05-04
 tags:

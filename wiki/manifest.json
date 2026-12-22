@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T12:21:52.204132+00:00",
+  "generated": "2026-12-22T13:04:41.493129+00:00",
   "stats": {
-    "pages": 1292,
+    "pages": 1293,
     "domains": 26,
     "sources": 328,
     "comparisons": 14,
@@ -42487,8 +42487,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T07:10:50-0500",
-      "updated": "2026-12-22T07:10:50-0500",
+      "created": "2026-12-22T07:55:50-0500",
+      "updated": "2026-12-22T07:55:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -42506,13 +42506,13 @@
     {
       "path": "log/ops/DIGEST.md",
       "slug": "log/ops/DIGEST",
-      "title": "Ops daily digest 2026-12-21",
+      "title": "Ops daily digest 2026-12-22",
       "type": "note",
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T08:00:00-0500",
-      "updated": "2026-12-21T08:00:00-0500",
+      "created": "2026-12-22T08:00:00-0500",
+      "updated": "2026-12-22T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44109,8 +44109,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T07:10:50-0500",
-      "updated": "2026-12-22T07:10:50-0500",
+      "created": "2026-12-22T07:55:50-0500",
+      "updated": "2026-12-22T07:55:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44411,6 +44411,29 @@
       "confidence": "high",
       "created": "2026-12-21T08:00:00-0500",
       "updated": "2026-12-21T08:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "digest",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/digest-2026-12-22.md",
+      "slug": "log/ops/reports/digest-2026-12-22",
+      "title": "Ops daily digest 2026-12-22",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-22T08:00:00-0500",
+      "updated": "2026-12-22T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -64329,6 +64352,7 @@
           "id": "2-quickstart-guide-mdash-suricata-900-dev-documentation",
           "type": "article",
           "url": "https://docs.suricata.io/en/latest/quickstart.html",
+          "file": "raw/articles/2-quickstart-guide-mdash-suricata-900-dev-documentation.md",
           "title": "2. Quickstart guide \u2014 Suricata 9.0.0-dev documentation",
           "ingested": "2026-05-04"
         }
@@ -64455,6 +64479,7 @@
           "id": "232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
           "type": "article",
           "url": "https://docs.suricata.io/en/latest/ips/setting-up-ipsinline-for-linux.html",
+          "file": "raw/articles/232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation.md",
           "title": "23.2. Setting up IPS/inline for Linux \u2014 Suricata 9.0.0-dev documentation",
           "ingested": "2026-05-04"
         }
@@ -64535,6 +64560,7 @@
           "id": "3-installation-mdash-suricata-900-dev-documentation",
           "type": "article",
           "url": "https://docs.suricata.io/en/latest/install.html",
+          "file": "raw/articles/3-installation-mdash-suricata-900-dev-documentation.md",
           "title": "3. Installation \u2014 Suricata 9.0.0-dev documentation",
           "ingested": "2026-05-04"
         }
@@ -82218,7 +82244,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 74,
+      "page_count": 75,
       "relationship_count": 0
     },
     "agent-config": {
@@ -95226,6 +95252,7 @@
       "log/ops/reports/digest-2026-12-19",
       "log/ops/reports/digest-2026-12-20",
       "log/ops/reports/digest-2026-12-21",
+      "log/ops/reports/digest-2026-12-22",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -95324,7 +95351,8 @@
       "log/ops/reports/digest-2026-12-18",
       "log/ops/reports/digest-2026-12-19",
       "log/ops/reports/digest-2026-12-20",
-      "log/ops/reports/digest-2026-12-21"
+      "log/ops/reports/digest-2026-12-21",
+      "log/ops/reports/digest-2026-12-22"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -95340,7 +95368,8 @@
       "log/ops/reports/digest-2026-12-18",
       "log/ops/reports/digest-2026-12-19",
       "log/ops/reports/digest-2026-12-20",
-      "log/ops/reports/digest-2026-12-21"
+      "log/ops/reports/digest-2026-12-21",
+      "log/ops/reports/digest-2026-12-22"
     ],
     "shipped-tracker": [
       "log/ops/backlog-2026-12-09",

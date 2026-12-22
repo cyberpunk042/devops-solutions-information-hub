@@ -14,6 +14,7 @@ sources:
   - id: 3-installation-mdash-suricata-900-dev-documentation
     type: article
     url: https://docs.suricata.io/en/latest/install.html
+    file: raw/articles/3-installation-mdash-suricata-900-dev-documentation.md
     title: "3. Installation — Suricata 9.0.0-dev documentation"
     ingested: 2026-05-04
 tags:
