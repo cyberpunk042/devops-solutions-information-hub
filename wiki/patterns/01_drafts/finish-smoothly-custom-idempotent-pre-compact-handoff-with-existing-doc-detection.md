@@ -226,3 +226,7 @@ Test case: re-author this conversation's Fire 225 handoff via the pattern; verif
 - **Context window is healthy (>10k tokens):** This pattern is designed for the 5–10% context-remaining threshold. Invoking it early wastes tokens and produces premature handoff docs.
 - **A recent, complete handoff doc already exists:** The idempotency check is the core of this pattern. If a fresh handoff doc exists and context state has not significantly changed since it was authored, the pattern should SKIP (not refresh) — double-authoring is the failure mode this pattern prevents.
 - **Non-compaction context switches:** Normal task completion or operator-requested handoffs use the standard `/finish-smoothly` flow, not this custom variant.
+
+## Backlinks
+
+[[src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive|Synthesis — Pre-Compact Imminent (2026-05-08): Operator Validate-Adjust Directive on Auto-Compact / Auto-Dream / the Custom /finish-smoothly Variant and the Post-Compact Regather Procedure]]

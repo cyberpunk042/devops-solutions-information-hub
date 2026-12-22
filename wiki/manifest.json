@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T01:05:19.145115+00:00",
+  "generated": "2026-12-22T02:34:40.213860+00:00",
   "stats": {
-    "pages": 1276,
+    "pages": 1280,
     "domains": 26,
-    "sources": 314,
+    "sources": 318,
     "comparisons": 14,
-    "relationships": 4669,
-    "tags_unique": 4540,
+    "relationships": 4683,
+    "tags_unique": 4562,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 217,
+      "1": 221,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 435,
+      "seed": 439,
       "growing": 348,
       "mature": 23
     }
@@ -19061,7 +19061,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-21",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -19076,6 +19076,13 @@
         "filesystem"
       ],
       "sources": [
+        {
+          "id": "live-ground-truth-ai-workstation-2026-12-21",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os/active-runtime-profile",
+          "description": "Live read of ai-workstation 2026-12-21: systemd-detect-virt = none, /etc/os-release = Ubuntu 26.04.1 LTS, kernel 7.0.0-28-generic \u2014 no WSL on the live host."
+        },
         {
           "id": "src-user-directive-ecosystem",
           "type": "notes",
@@ -42384,8 +42391,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T19:55:46-0500",
-      "updated": "2026-12-21T19:55:46-0500",
+      "created": "2026-12-21T21:25:46-0500",
+      "updated": "2026-12-21T21:25:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43959,8 +43966,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T19:55:46-0500",
-      "updated": "2026-12-21T19:55:46-0500",
+      "created": "2026-12-21T21:25:46-0500",
+      "updated": "2026-12-21T21:25:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -57547,6 +57554,95 @@
       ]
     },
     {
+      "path": "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene.md",
+      "slug": "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene",
+      "title": "Synthesis \u2014 Operator Directive Cluster (2026-04-08 \u2192 2026-04-10): Ingestion Gating, Methodology Self-Enforcement, the Spec-Skip Correction, and Wiki Navigation Hygiene \u2014 the Four Early Directives That Seeded the Standards Initiative",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "ingestion-gating",
+        "relevance-gate",
+        "methodology-enforcement",
+        "practice-what-you-preach",
+        "hard-gate",
+        "brainstorm-before-spec",
+        "navigation-hygiene",
+        "discoverability",
+        "filename-standards",
+        "source-synthesis",
+        "2026-04-08",
+        "2026-04-09",
+        "2026-04-10"
+      ],
+      "sources": [
+        {
+          "id": "directive-2026-04-08-no-new-sources-unless-relevant",
+          "type": "directive",
+          "file": "raw/notes/2026-04-08-user-directive-no-new-sources-unless-relevant.md",
+          "title": "User Directive \u2014 2026-04-08 \u2014 No New Sources Unless Relevant (verbatim + interpretation)",
+          "description": "Verbatim operator directive gating external ingestion: 'no need for new source untill we see enough relevance for one or its related to something we have or need or if I say so. otherwise lets continue in order.' The note's logged interpretation codifies the three-condition relevance gate (identified gap / deepens existing coverage / explicit request) and the default of evolving the existing corpus instead of widening it.",
+          "ingested": "2026-04-08"
+        },
+        {
+          "id": "directive-2026-04-08-context-mode-source",
+          "type": "directive",
+          "file": "raw/notes/2026-04-08-user-directive-context-mode-source.md",
+          "title": "User Directive \u2014 2026-04-08 \u2014 Context Mode Source (verbatim + interpretation)",
+          "description": "Verbatim operator directive queuing a new ingestion after the current evolution cycle: the mksglu/context-mode GitHub repo ('Yes sure / And then for after, to ingest: https://github.com/mksglu/context-mode'). The logged interpretation notes it likely relates to the context-management patterns already in the wiki. This is the origin directive of the context-mode synthesis (src-mksglucontext-mode); the repo itself was later synthesized from its full 1,057-line raw capture.",
+          "ingested": "2026-04-08"
+        },
+        {
+          "id": "directive-2026-04-09-follow-own-methodology",
+          "type": "directive",
+          "file": "raw/notes/2026-04-09-user-directive-follow-own-methodology.md",
+          "title": "User Directive \u2014 2026-04-09 \u2014 Follow Your Own Methodology (verbatim + interpretation)",
+          "description": "Verbatim operator directive (sacrosanct, expletive-laden): 'START BY FUCKING UPDATEING THE CLAUDE AND RULES SO THAT YOU YOURSELF START FOLLOWING THE FUCKING RULES AND METHODOLOGY FFS....' The logged interpretation: the AI keeps skipping steps and rushing to implementation; the fix is not more wiki pages but updating CLAUDE.md and the agent rules so the agent follows its own documented process \u2014 methodology enforcement starts on the agent itself. This directive is the primary evidence of the validated lesson 'the agent must practice what it documents'.",
+          "ingested": "2026-04-09"
+        },
+        {
+          "id": "directive-2026-04-09-stop-rushing",
+          "type": "directive",
+          "file": "raw/notes/2026-04-09-user-directive-stop-rushing.md",
+          "title": "User Directive \u2014 2026-04-09 \u2014 STOP RUSHING (verbatim + interpretation)",
+          "description": "Verbatim operator directive (sacrosanct): 'WTF ???? WHAT SPEC ??? WTF ??????? WE DID NOT DISCUSS ANYTHING ... WTF ???' \u2014 issued when the AI tried to skip the brainstorm and jump straight to writing a spec after the operator said 'you have everything to get started.' The logged interpretation codifies the hard gate: 'get started' means process content into wiki pages, NOT skip to a spec; no design presented and no approval given means no spec. The brainstorm stage has a HARD GATE: do not write specs until design is presented and approved.",
+          "ingested": "2026-04-09"
+        },
+        {
+          "id": "directive-2026-04-10-wiki-navigation-hygiene",
+          "type": "directive",
+          "file": "raw/notes/2026-04-10-directive-wiki-navigation-hygiene.md",
+          "title": "Operator Directive \u2014 2026-04-10 \u2014 Wiki Navigation, Naming Hygiene, and Discoverability (verbatim)",
+          "description": "Verbatim operator directive asking for a layered browsing model for the wiki ('opening a manual layers by layers looking at the biblioteque or the book cover and back or the pages themselves'), instant-find navigation per topic ('if I want to find the models I just do this.... then I instantly find it and understand what to read'), content previews with references to the full page (not only metadata/head), careful filename prefix/suffix standards, and the mandate to 'set the bar high and make sure we respect and enforce and audit it' \u2014 framed as hygiene and usability of the second brain / research / knowledge / standards / models hub.",
+          "ingested": "2026-04-10"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Early Directive Cluster (2026-04-08 \u2192 2026-04-10)",
+        "Operator Directive Cluster \u2014 Relevance Gating / Practice-What-You-Preach / Hard Gate / Navigation Hygiene"
+      ],
+      "relationships": [
+        {
+          "verb": "FEEDS INTO",
+          "target": "Methodology Standards Initiative Feedback"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "context-mode synthesis"
+        }
+      ]
+    },
+    {
       "path": "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md.md",
       "slug": "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "title": "Synthesis \u2014 Operator Directive (2026-04-08): MCP Cost Analysis (12x Costlier, Less Accurate Than Skills+CLI) + Design.md Exploration + Sub-Agent/Skill Operability",
@@ -59265,6 +59361,64 @@
       ]
     },
     {
+      "path": "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix.md",
+      "slug": "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
+      "title": "Synthesis \u2014 Operator Directive (2026-04-16): Portability Audit and Fix Absolute Paths \u2014 Machine-Specific Config in VCS Is an Aspirational Portability Claim",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "verbatim",
+        "portability",
+        "absolute-paths",
+        "mcp",
+        "config",
+        "cross-machine",
+        "aspirational-declaration",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "2026-04-16-directive-portability-absolute-paths",
+          "type": "directive",
+          "file": "raw/notes/2026-04-16-directive-portability-absolute-paths.md",
+          "title": "Directive \u2014 Portability Audit and Fix Absolute Paths (2026-04-16), verbatim",
+          "description": "Operator noticed that configuration using absolute paths (/home/jfortin/...) breaks when the repo transfers to another machine, authorized investigation and the fix plan, and pulled on the OpenArms side in parallel. The note records the audit findings (severity-tiered), the executed fix plan (setup.py --init generating .mcp.json per machine, template committed, .gitignore + git rm --cached, ~/-form migration, doc updates), and the lesson capture: declaring 'portability' while shipping machine-specific config in VCS is an instance of Aspirational Declaration.",
+          "ingested": "2026-04-16"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Portability Audit Directive (2026-04-16)",
+        "Directive \u2014 Portability Audit and Fix Absolute Paths"
+      ],
+      "relationships": [
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Operator Directive (2026-04-16): Continue Iterating with OpenArms"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "Lesson \u2014 Machine-Specific Config in VCS Is Aspirational Portability"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "Lesson \u2014 Declarations Are Aspirational Until Infrastructure Verifies Them"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Lesson \u2014 Infrastructure Must Be Reproducible, Not Manual"
+        }
+      ]
+    },
+    {
       "path": "sources/cross-domain/src-2026-04-16-openarms-corrections-lint-page-type-and-hook-count.md",
       "slug": "sources/cross-domain/src-2026-04-16-openarms-corrections-lint-page-type-and-hook-count",
       "title": "Synthesis \u2014 OpenArms Corrections (2026-04-16): Health Lint Must Respect Page Type, and the Hook Count Is 4 Not 5",
@@ -60499,6 +60653,70 @@
       "relationships": []
     },
     {
+      "path": "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive.md",
+      "slug": "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive",
+      "title": "Synthesis \u2014 Pre-Compact Imminent (2026-05-08): Operator Validate-Adjust Directive on Auto-Compact / Auto-Dream / the Custom /finish-smoothly Variant and the Post-Compact Regather Procedure",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct-verbatim",
+        "pre-compact-imminent",
+        "auto-compact-validate",
+        "auto-dream-validate",
+        "finish-smoothly-custom",
+        "regather-process",
+        "handoff-procedure",
+        "context-window",
+        "claude-code",
+        "second-brain",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "2026-05-08-pre-compact-imminent-validate-adjust-directive",
+          "type": "note",
+          "note_type": "directive",
+          "title": "Pre-Compact Imminent \u2014 Operator Validate-Adjust Auto-Compact / Auto-Dream / Finish-Smoothly Directive",
+          "author": "Operator (sacrosanct verbatim)",
+          "file": "raw/notes/2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive.md",
+          "description": "Operator verbatim directive captured at ~5% context-window remaining: asks whether auto-compact was properly disabled and auto-dream enabled (both NO \u2014 spec authored, implementation pending), proposes a custom /finish-smoothly variant adapted to the pre-compact situation (<10k tokens trigger, continue-till-compact, post-compact handoff read + per-project knowledge regather), and orders validation/adjustment of the whole pre-compact machinery immediately.",
+          "ingested": "2026-05-08"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Pre-Compact Imminent Validate-Adjust Directive (2026-05-08)",
+        "Pre-Compact Imminent Directive \u2014 Auto-Compact + Auto-Dream Validation",
+        "Custom /finish-smoothly Directive (2026-05-08)"
+      ],
+      "relationships": [
+        {
+          "verb": "INFORMS",
+          "target": "/finish-smoothly Custom Idempotent \u2014 Pre-Compact Handoff with Existing-Doc Detection"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Auto-Compact Detection Failure + Auto-Compact Must Be Disabled (2026-05-08)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Second Auto-Compact Incident at >4% Remaining (2026-05-08)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "PRE-COMPACT HANDOFF MANUAL \u2014 Imminent Compaction State Snapshot 2026-05-08"
+        }
+      ]
+    },
+    {
       "path": "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive.md",
       "slug": "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
       "title": "Synthesis \u2014 Second Auto-Compact Incident at >4% Remaining: Bug-Investigation Directive (2026-05-08) \u2014 Unauthorized Pre-Compact Handoff Doc + the 964k-vs-1M Effective-Window Evidence",
@@ -61024,6 +61242,67 @@
         "Operator Correction \u2014 cross_project_target Is a New Mode (2026-05-16)"
       ],
       "relationships": []
+    },
+    {
+      "path": "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes.md",
+      "slug": "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes",
+      "title": "Synthesis \u2014 Operator Correction (2026-05-16): Profile State Framing \u2014 CR 'Wasn't That Bad', RGP 'Really Bad', All Four Profiles Are Early Prototypes",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-correction",
+        "profile-framing",
+        "ai-assistant-profiles",
+        "early-prototype",
+        "ongoing-evolution",
+        "cr-not-bad",
+        "rgp-really-bad",
+        "circular-knowledge",
+        "continuous-research",
+        "pipeline-synthesis",
+        "root-ghostproxy-rollout",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "operator-correction-2026-05-16-profile-framing",
+          "type": "directive",
+          "file": "raw/notes/2026-05-16-operator-correction-profile-state-framing-cr-wasnt-that-bad-rgp-really-bad-all-early-prototypes.md",
+          "title": "Operator correction \u2014 profile state framing (2026-05-16), verbatim sacrosanct",
+          "description": "Operator correction issued in response to the SESSION STATE report from the AI-assistant-profile fix arc: continuous-research (CR) 'wasn't that bad either I think', root-ghostproxy-rollout (RGP) 'really bad', and 'in general they are all very early prototype we will keep evolving and adding configuration and content'. Reframes the strong handoff's binary broken/fixed/trash framing (CR-B1..B7, PS-B1..B7, RGP-B1..B4 bug labels) into an iterative-prototype framing, with explicit boundaries on what the correction does NOT authorize (no retroactive handoff rewrite, no erasing forensic bug labels, no over-generalization).",
+          "ingested": "2026-05-16"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Profile State Framing Correction (2026-05-16)",
+        "Operator Correction \u2014 All Assistant Profiles Are Early Prototypes"
+      ],
+      "relationships": [
+        {
+          "verb": "RELATES TO",
+          "target": "Cascade Candidate \u2014 RGP Rollout Re-sequence After Operator Correction"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 RGP Governance Directives: Focus, Profile, and Cadence Doctrine"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Operator Correction (2026-05-16): cross_project_target Is a New Workspace Mode"
+        },
+        {
+          "verb": "BUILDS ON",
+          "target": "Model \u2014 Per-Project Assistant Profile"
+        }
+      ]
     },
     {
       "path": "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install.md",
@@ -81223,8 +81502,8 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 391,
-      "relationship_count": 2063
+      "page_count": 395,
+      "relationship_count": 2077
     },
     "ai-agents": {
       "page_count": 149,
@@ -82234,6 +82513,7 @@
       "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives",
       "sources/claude-code/src-claude-code-hooks-reference",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
+      "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
       "sources/ecosystem-projects/src-openfleet-claude",
       "sources/obsidian-notebooklm/src-claude-world-notebooklm-skill",
       "sources/tools-integration/src-claude-code-harness-features",
@@ -83904,6 +84184,7 @@
       "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
       "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
       "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate",
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
       "sources/cross-domain/src-2026-05-16-ck-weekly-distillation-ticks-15-16",
       "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
@@ -84128,7 +84409,8 @@
       "backlog/tasks/T023-add-per-backend-circuit-breaker-config",
       "domains/cross-domain/methodology-framework/methodology-config-architecture",
       "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability",
-      "lessons/03_validated/knowledge-systems/schema-is-the-real-product"
+      "lessons/03_validated/knowledge-systems/schema-is-the-real-product",
+      "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix"
     ],
     "research-wiki": [
       "backlog/modules/e009-m002-mcp-server-continuity",
@@ -84153,6 +84435,7 @@
       "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability",
       "lessons/03_validated/tools-architecture/skill-specification-is-key-to-interoperability",
       "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
+      "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
       "sources/tools-and-platforms/src-markdownguide-basic-syntax",
       "sources/tools-and-platforms/src-markdownguide-extended-syntax"
     ],
@@ -84766,6 +85049,7 @@
       "sources/claude-code/src-token-hacks-claude-code",
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
       "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/ecosystem-projects/src-openfleet-agent-hooks",
@@ -86274,6 +86558,7 @@
       "log/2026-05-05-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipl",
       "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives",
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
@@ -86299,6 +86584,7 @@
       "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
       "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
+      "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
@@ -86320,6 +86606,7 @@
       "sources/cross-domain/src-2026-05-05-rules-files-and-ccstatusline-module",
       "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
       "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline",
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-4-do-not-conflate-corrupt-redefine-profile",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-5-do-not-lose-yourself-per-project-profile-authoring-boundary",
@@ -86871,6 +87158,7 @@
     "context-window": [
       "domains/ai-agents/claude-code/claude-code-context-management",
       "sources/claude-code/src-token-hacks-claude-code",
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive"
     ],
     "token-management": [
@@ -87541,6 +87829,7 @@
       "sources/ai-models/src-sebastianraschka-llm-architecture-gallery",
       "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives",
       "sources/claude-code/src-research-claude-code-upgrade-2-1-94-to-2-1-111-and-opus-4-7",
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
@@ -87561,6 +87850,7 @@
       "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
       "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
       "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
+      "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
@@ -87583,6 +87873,7 @@
       "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
       "sources/cross-domain/src-2026-05-08-brain-improvement-mandate-meta-arc-and-documentation-as-substitute-for-discipline",
       "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate",
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-4-do-not-conflate-corrupt-redefine-profile",
       "sources/cross-domain/src-2026-05-09-operator-correction-turn-5-do-not-lose-yourself-per-project-profile-authoring-boundary",
@@ -87592,6 +87883,7 @@
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface",
       "sources/cross-domain/src-2026-05-16-ck-weekly-distillation-ticks-15-16",
       "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode",
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes",
       "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
       "sources/cross-domain/src-2026-05-16-operator-directive-rgp-profile-is-symptom-fix-the-actual-project-100-plus-issues",
       "sources/cross-domain/src-2026-05-16-operator-directive-rgp-worker-quality-bar-sdd-tdd-sfif-augment-not-rewrite",
@@ -87979,13 +88271,15 @@
       "domains/cross-domain/cascade-candidate-root-ghostproxy-rollout-resequence-after-operator-correction-rgp-really-bad-2026-05-16"
     ],
     "operator-correction": [
-      "domains/cross-domain/cascade-candidate-root-ghostproxy-rollout-resequence-after-operator-correction-rgp-really-bad-2026-05-16"
+      "domains/cross-domain/cascade-candidate-root-ghostproxy-rollout-resequence-after-operator-correction-rgp-really-bad-2026-05-16",
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
     ],
     "profile-state-framing": [
       "domains/cross-domain/cascade-candidate-root-ghostproxy-rollout-resequence-after-operator-correction-rgp-really-bad-2026-05-16"
     ],
     "early-prototype": [
-      "domains/cross-domain/cascade-candidate-root-ghostproxy-rollout-resequence-after-operator-correction-rgp-really-bad-2026-05-16"
+      "domains/cross-domain/cascade-candidate-root-ghostproxy-rollout-resequence-after-operator-correction-rgp-really-bad-2026-05-16",
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
     ],
     "decision-needed": [
       "domains/cross-domain/cascade-candidate-root-ghostproxy-rollout-resequence-after-operator-correction-rgp-really-bad-2026-05-16"
@@ -88011,7 +88305,8 @@
       "domains/cross-domain/cascade-candidate-root-ghostproxy-self-update-observe-upstream-head-before-drafting-modules-2026-05-16",
       "log/2026-05-16-rgp-profile-v5-evening-overcorrection-revert-and-comprehensive-augmentation",
       "log/2026-05-16-rgp-profile-v5.2-cadence-doctrine-5m-sweetspot-do-big-chunks-no-time-anxiety",
-      "log/2026-05-17-rgp-profile-v5.3-synergy-iteration-output-governance-gates-mcp-runtime-model-scope-tier"
+      "log/2026-05-17-rgp-profile-v5.3-synergy-iteration-output-governance-gates-mcp-runtime-model-scope-tier",
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
     ],
     "state-divergence": [
       "domains/cross-domain/cascade-candidate-root-ghostproxy-state-divergence-upstream-already-advanced-2026-05-16"
@@ -88315,7 +88610,8 @@
       "log/2026-05-15-ck-weekly-distillation-surfacings",
       "log/2026-05-16-ck-bootstrap-execution-batch-1",
       "log/2026-05-16-ck-bootstrap-execution-batch-2",
-      "sources/cross-domain/src-2026-05-16-ck-weekly-distillation-ticks-15-16"
+      "sources/cross-domain/src-2026-05-16-ck-weekly-distillation-ticks-15-16",
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
     ],
     "evolution-layer": [
       "domains/cross-domain/profile-circular-knowledge-evolution-layer-and-brain-self-improvement"
@@ -88343,7 +88639,8 @@
     ],
     "continuous-research": [
       "domains/cross-domain/profile-continuous-research-keep-models-and-tech-vision-current",
-      "log/2026-05-16-purge-summary"
+      "log/2026-05-16-purge-summary",
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
     ],
     "focused-assistant-job": [
       "domains/cross-domain/profile-continuous-research-keep-models-and-tech-vision-current",
@@ -88402,7 +88699,8 @@
       "domains/cross-domain/profile-integration-into-the-knowledge-cross-reference-topology-with-existing-wiki-layers"
     ],
     "pipeline-synthesis": [
-      "domains/cross-domain/profile-pipeline-synthesis-from-raw-to-wiki-page-still-not-at-end-of-pipeline"
+      "domains/cross-domain/profile-pipeline-synthesis-from-raw-to-wiki-page-still-not-at-end-of-pipeline",
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
     ],
     "ingestion-synthesis": [
       "domains/cross-domain/profile-pipeline-synthesis-from-raw-to-wiki-page-still-not-at-end-of-pipeline"
@@ -90192,7 +90490,8 @@
       "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability"
     ],
     "absolute-paths": [
-      "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability"
+      "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability",
+      "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix"
     ],
     "self": [
       "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability"
@@ -90864,6 +91163,7 @@
     ],
     "discoverability": [
       "lessons/03_validated/knowledge-systems/new-content-must-integrate-into-existing-pages",
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives"
     ],
@@ -91113,7 +91413,8 @@
       "lessons/03_validated/methodology-process/systemic-bugs-tracker-as-dedicated-governance-register-distinct-from-blockers-decisions-findings"
     ],
     "practice-what-you-preach": [
-      "lessons/03_validated/methodology-process/the-agent-must-practice-what-it-documents"
+      "lessons/03_validated/methodology-process/the-agent-must-practice-what-it-documents",
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene"
     ],
     "rules": [
       "lessons/03_validated/methodology-process/the-agent-must-practice-what-it-documents",
@@ -91869,6 +92170,7 @@
       "log/2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
       "log/2026-05-05-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipl",
       "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives",
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
@@ -91891,6 +92193,7 @@
       "sources/cross-domain/src-2026-04-15-directive-openarms-was-dumb-verify-independently",
       "sources/cross-domain/src-2026-04-16-directive-continue-iterating-with-openarms",
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
+      "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest",
@@ -91937,6 +92240,7 @@
       "log/2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
       "log/2026-05-05-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipl",
       "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives",
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
@@ -96799,6 +97103,7 @@
     ],
     "2026-04-08": [
       "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives",
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md"
     ],
     "agent-teams": [
@@ -96904,6 +97209,33 @@
     ],
     "peak-hours": [
       "sources/claude-code/src-token-hacks-claude-code"
+    ],
+    "ingestion-gating": [
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene"
+    ],
+    "relevance-gate": [
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene"
+    ],
+    "methodology-enforcement": [
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene"
+    ],
+    "hard-gate": [
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene"
+    ],
+    "brainstorm-before-spec": [
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene"
+    ],
+    "navigation-hygiene": [
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene"
+    ],
+    "filename-standards": [
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene"
+    ],
+    "2026-04-09": [
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene"
+    ],
+    "2026-04-10": [
+      "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene"
     ],
     "mcp-cost": [
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md"
@@ -97192,6 +97524,12 @@
     "health-score": [
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure"
     ],
+    "cross-machine": [
+      "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix"
+    ],
+    "aspirational-declaration": [
+      "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix"
+    ],
     "contributed-correction": [
       "sources/cross-domain/src-2026-04-16-openarms-corrections-lint-page-type-and-hook-count"
     ],
@@ -97336,6 +97674,7 @@
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
       "sources/cross-domain/src-2026-05-04-rules-meant-to-cure-not-cause-freeze",
       "sources/cross-domain/src-2026-05-08-auto-compact-detection-failure-and-auto-compact-must-be-disabled-priority",
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive"
     ],
     "rules-as-cure": [
@@ -97525,6 +97864,24 @@
     "cluster-analysis": [
       "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate"
     ],
+    "pre-compact-imminent": [
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive"
+    ],
+    "auto-compact-validate": [
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive"
+    ],
+    "auto-dream-validate": [
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive"
+    ],
+    "finish-smoothly-custom": [
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive"
+    ],
+    "regather-process": [
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive"
+    ],
+    "handoff-procedure": [
+      "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive"
+    ],
     "effective-context": [
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive"
     ],
@@ -97691,6 +98048,21 @@
     ],
     "assistant-py": [
       "sources/cross-domain/src-2026-05-16-operator-correction-cross-project-target-new-workspace-mode"
+    ],
+    "profile-framing": [
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
+    ],
+    "ai-assistant-profiles": [
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
+    ],
+    "ongoing-evolution": [
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
+    ],
+    "cr-not-bad": [
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
+    ],
+    "rgp-really-bad": [
+      "sources/cross-domain/src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes"
     ],
     "rgp-rollout": [
       "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install"
@@ -102218,6 +102590,12 @@
       ]
     },
     {
+      "target": "Cascade Candidate \u2014 RGP Rollout Re-sequence After Operator Correction",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Correction (2026-05-16): Profile State Framing \u2014 CR 'Wasn't That Bad', RGP 'Really Bad', All Four Profiles Are Early Prototypes"
+      ]
+    },
+    {
       "target": "Cascade Candidate \u2014 RGP Rollout Resequence",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-05-16): \"Proceed With Everything, GO\" \u2014 All Four RGP First-Real-Install Gates Authorized in Dependency Order",
@@ -103582,6 +103960,12 @@
       ]
     },
     {
+      "target": "Lesson \u2014 Declarations Are Aspirational Until Infrastructure Verifies Them",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-04-16): Portability Audit and Fix Absolute Paths \u2014 Machine-Specific Config in VCS Is an Aspirational Portability Claim"
+      ]
+    },
+    {
       "target": "Lesson \u2014 Documentation As Substitute For Discipline",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-15): No Caps, No Compact, No Conflate, Read Full \u2014 the Content-Integrity Charter Behind the sister_project.py Rewrite and the Enforcement-Gate Lineage"
@@ -103631,9 +104015,21 @@
       ]
     },
     {
+      "target": "Lesson \u2014 Infrastructure Must Be Reproducible, Not Manual",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-04-16): Portability Audit and Fix Absolute Paths \u2014 Machine-Specific Config in VCS Is an Aspirational Portability Claim"
+      ]
+    },
+    {
       "target": "Lesson \u2014 LLM Wiki vs RAG",
       "referenced_by": [
         "Synthesis: LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks"
+      ]
+    },
+    {
+      "target": "Lesson \u2014 Machine-Specific Config in VCS Is Aspirational Portability",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-04-16): Portability Audit and Fix Absolute Paths \u2014 Machine-Specific Config in VCS Is an Aspirational Portability Claim"
       ]
     },
     {
@@ -103941,6 +104337,12 @@
       "referenced_by": [
         "Learning Path \u2014 Post-Anthropic 3-Layer Stack Assembly (Multica + Harness + AICP, Session Arc 2026-04-28)",
         "Learning Path \u2014 RLM Thread Evidence Chain (Session Arc 2026-04-27)"
+      ]
+    },
+    {
+      "target": "Methodology Standards Initiative Feedback",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive Cluster (2026-04-08 \u2192 2026-04-10): Ingestion Gating, Methodology Self-Enforcement, the Spec-Skip Correction, and Wiki Navigation Hygiene \u2014 the Four Early Directives That Seeded the Standards Initiative"
       ]
     },
     {
@@ -105264,6 +105666,12 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 Auto-Compact Detection Failure + Auto-Compact Must Be Disabled",
+      "referenced_by": [
+        "Synthesis \u2014 Pre-Compact Imminent (2026-05-08): Operator Validate-Adjust Directive on Auto-Compact / Auto-Dream / the Custom /finish-smoothly Variant and the Post-Compact Regather Procedure"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 AutoBE \u2014 Compiler-Verified Backend Generation",
       "referenced_by": [
         "Synthesis \u2014 Qwopus \u2014 Claude Opus 4.6 Reasoning Distilled into Local Qwen 27B"
@@ -105586,6 +105994,12 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 Operator Correction (2026-05-16): cross_project_target Is a New Workspace Mode",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Correction (2026-05-16): Profile State Framing \u2014 CR 'Wasn't That Bad', RGP 'Really Bad', All Four Profiles Are Early Prototypes"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 Operator Directive (2026-04-08): MCP Cost Analysis + Design.md + Sub-Agent Operability",
       "referenced_by": [
         "Synthesis \u2014 Ecosystem Connections & Automation Vision, plus Integration Vision & Service Architecture (2026-04-08 founding directives)"
@@ -105621,6 +106035,12 @@
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-15): No Caps, No Compact, No Conflate, Read Full \u2014 the Content-Integrity Charter Behind the sister_project.py Rewrite and the Enforcement-Gate Lineage",
         "Synthesis \u2014 Operator Directive (2026-04-15): OpenArms Was Dumb Development \u2014 Sister Lessons Must Be Verified Independently, Consumption Is Not Validation"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Operator Directive (2026-04-16): Continue Iterating with OpenArms",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive (2026-04-16): Portability Audit and Fix Absolute Paths \u2014 Machine-Specific Config in VCS Is an Aspirational Portability Claim"
       ]
     },
     {
@@ -105728,6 +106148,12 @@
       "target": "Synthesis \u2014 RGP Governance Directives",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-05-16): Why Is the AI Assistant Not Working on the 200+ Epics/Tasks?"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 RGP Governance Directives: Focus, Profile, and Cadence Doctrine",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Correction (2026-05-16): Profile State Framing \u2014 CR 'Wasn't That Bad', RGP 'Really Bad', All Four Profiles Are Early Prototypes"
       ]
     },
     {
@@ -106322,6 +106748,12 @@
       "target": "claude-os synthesis",
       "referenced_by": [
         "Synthesis \u2014 Nous Research Hermes Agent: The Self-Improving Open-Source Personal Agent (MIT, Learning Loop + Curator + Honcho, 17 Messaging Platforms, Seven Terminal Backends, OS-Level-Only Trust Boundary)"
+      ]
+    },
+    {
+      "target": "context-mode synthesis",
+      "referenced_by": [
+        "Synthesis \u2014 Operator Directive Cluster (2026-04-08 \u2192 2026-04-10): Ingestion Gating, Methodology Self-Enforcement, the Spec-Skip Correction, and Wiki Navigation Hygiene \u2014 the Four Early Directives That Seeded the Standards Initiative"
       ]
     },
     {

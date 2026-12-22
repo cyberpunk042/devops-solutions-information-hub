@@ -200,3 +200,4 @@ Operator-doctrinal 2026-05-09 turn 5 (sacrosanct): *"the difference in the secon
 [[Continuous Research]]
 [[profile-integration-into-the-knowledge-cross-reference-topology-with-existing-wiki-layers|Concept — Profile Integration into the Knowledge: cross-reference topology between Per-Project Assistant Profiles and existing this project wiki layers (lessons · patterns · decisions · models · standards · super-model)]]
 [[second-brain-vs-per-project-brain-terminology|Second-Brain vs Per-Project Brain Terminology]]
+[[src-2026-05-16-operator-correction-profile-state-framing-iterative-prototypes|Synthesis — Operator Correction (2026-05-16): Profile State Framing — CR 'Wasn't That Bad', RGP 'Really Bad', All Four Profiles Are Early Prototypes]]

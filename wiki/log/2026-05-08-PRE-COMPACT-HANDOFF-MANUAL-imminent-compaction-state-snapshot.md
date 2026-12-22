@@ -231,4 +231,5 @@ Q-OPERATOR-4: "validate/adjust all this we are reaching 5%"
 
 ## Backlinks
 
+[[src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive|Synthesis — Pre-Compact Imminent (2026-05-08): Operator Validate-Adjust Directive on Auto-Compact / Auto-Dream / the Custom /finish-smoothly Variant and the Post-Compact Regather Procedure]]
 [[src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive|Synthesis — Second Auto-Compact Incident at >4% Remaining: Bug-Investigation Directive (2026-05-08) — Unauthorized Pre-Compact Handoff Doc + the 964k-vs-1M Effective-Window Evidence]]
