@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T20:34:57.138940+00:00",
+  "generated": "2026-12-22T21:19:23.737345+00:00",
   "stats": {
-    "pages": 1300,
+    "pages": 1301,
     "domains": 26,
-    "sources": 334,
+    "sources": 335,
     "comparisons": 14,
     "relationships": 4715,
-    "tags_unique": 4613,
+    "tags_unique": 4616,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 230,
+      "1": 231,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 451,
+      "seed": 452,
       "growing": 348,
       "mature": 23
     }
@@ -42580,8 +42580,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T15:25:51-0500",
-      "updated": "2026-12-22T15:25:51-0500",
+      "created": "2026-12-22T16:10:51-0500",
+      "updated": "2026-12-22T16:10:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44202,8 +44202,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T15:25:51-0500",
-      "updated": "2026-12-22T15:25:51-0500",
+      "created": "2026-12-22T16:10:51-0500",
+      "updated": "2026-12-22T16:10:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -60388,6 +60388,56 @@
           "target": "Synthesis \u2014 Operator Directive (2026-05-04): Custom-Tailored Model Group (MoE + Intelligence Layer) + root-ghostproxy"
         }
       ]
+    },
+    {
+      "path": "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension.md",
+      "slug": "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
+      "title": "Synthesis \u2014 2026-05-04 Multi-Source Ingestion Directive: AnythingLLM/Subquadratic Leads, the 9-URL Batch, 3-Tier Programming Hyperstructure (proto / proto-proto / literal), and the Internal-Cypher-Langue Extension",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "last_reviewed": "2026-12-22",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "ingestion-batch",
+        "anythingllm",
+        "subquadratic",
+        "sparse-autoencoders",
+        "tokenization-drift",
+        "context-engineering",
+        "strands-agents",
+        "3-tier-programming",
+        "hyperstructure",
+        "literal-programming",
+        "internal-cypher-langue",
+        "trust-layer",
+        "interpretability",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "anythingllm-subquadratic-ingestion-note-2026-05-04",
+          "type": "note",
+          "file": "raw/notes/2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension.md",
+          "title": "2026-05-04 \u2014 Multi-Source Ingestion + Operator's Internal-Cypher-Langue Extension + Proto/Hyperstructure/Literal Programming 3-Tier (verbatim operator directive, sacrosanct)",
+          "description": "Verbatim operator directive note from the 2026-05-04 post-compaction arc: AnythingLLM and subquadratic named as breakthrough leads, a 9-URL ingestion batch (Strands tool design, tokenization drift, context engineering, Qwen Scope SAE, OpenClaw supply-chain scanner, how-to-train-your-gpt, HF paper 2604.25917, two YouTube videos), the operator's 3-tier programming framing (proto-programming / proto-proto-programming-hyperstructure / literal programming), and the internal-cypher-langue extension of the trust-layer concept from I/O boundaries to the model's interior representation. Includes concept-decomposition tables mapping operator words to technical surface.",
+          "ingested": "2026-05-04"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 AnythingLLM Subquadratic Multi-Source Ingestion Note",
+        "3-Tier Programming Hyperstructure Directive",
+        "Internal-Cypher-Langue Extension Directive"
+      ],
+      "relationships": []
     },
     {
       "path": "sources/cross-domain/src-2026-05-04-new-machine-context-load.md",
@@ -82676,7 +82726,7 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 402,
+      "page_count": 403,
       "relationship_count": 2090
     },
     "ai-agents": {
@@ -87804,6 +87854,7 @@
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
@@ -88414,6 +88465,7 @@
       "patterns/01_drafts/three-layer-agent-context-architecture",
       "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
       "sources/claude-code/src-shanraisshan-claude-code-best-practice",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/cross-domain/src-2026-05-05-operator-directive-thorough-review-context-engineering-versatility-and-network-spec",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/src-skillmd-claudemd-agentsmd-three-layer-context",
@@ -89087,6 +89139,7 @@
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
@@ -92113,7 +92166,8 @@
     ],
     "sparse-autoencoders": [
       "lessons/02_synthesized/end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers",
-      "sources/ai-models/src-anthropic-natural-language-autoencoders-interpretability-2026-05-07"
+      "sources/ai-models/src-anthropic-natural-language-autoencoders-interpretability-2026-05-07",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension"
     ],
     "stack-wide-composition": [
       "lessons/02_synthesized/end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers"
@@ -93392,6 +93446,7 @@
       "log/2026-04-30-session-log-trust-layer-arc-tamper-proof-inference-cypher-decypher-compression",
       "log/2026-05-04-session-handoff-pre-compaction",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/tools-integration/src-caveman-prompt-output-compressor-julius-brussee",
       "spine/learning-paths/trust-layer-tamper-proof-inference-2026-04-30"
     ],
@@ -93469,6 +93524,7 @@
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-05-blockers-srp-violation-systemic-rectification",
@@ -93541,6 +93597,7 @@
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim",
       "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/cross-domain/src-2026-05-04-new-machine-context-load",
       "sources/cross-domain/src-2026-05-04-prepare-root-ghostproxy-sister-type-root-group-and-2026-05-05-opt-in-transcension-directives",
       "sources/cross-domain/src-2026-05-05-blockers-srp-violation-systemic-rectification",
@@ -93644,14 +93701,17 @@
     ],
     "tokenization-drift": [
       "log/2026-05-04-session-log-multi-source-ingestion-arc-7-l1-syntheses-internal-cypher-langue-3-tier-programming",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/tools-integration/src-tokenization-drift-and-automated-prompt-optimization-marktechpost"
     ],
     "subquadratic": [
       "log/2026-05-04-session-log-multi-source-ingestion-arc-7-l1-syntheses-internal-cypher-langue-3-tier-programming",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/tools-integration/src-subquadratic-subq-12m-context-sparse-attention-and-anythingllm-breakthrough-leads"
     ],
     "anythingllm": [
       "log/2026-05-04-session-log-multi-source-ingestion-arc-7-l1-syntheses-internal-cypher-langue-3-tier-programming",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/tools-integration/src-subquadratic-subq-12m-context-sparse-attention-and-anythingllm-breakthrough-leads"
     ],
     "how-to-train-gpt": [
@@ -93659,10 +93719,12 @@
     ],
     "internal-cypher-langue": [
       "log/2026-05-04-session-log-multi-source-ingestion-arc-7-l1-syntheses-internal-cypher-langue-3-tier-programming",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/tools-integration/src-qwen-scope-sparse-autoencoders-llm-interpretability-suite"
     ],
     "3-tier-programming": [
-      "log/2026-05-04-session-log-multi-source-ingestion-arc-7-l1-syntheses-internal-cypher-langue-3-tier-programming"
+      "log/2026-05-04-session-log-multi-source-ingestion-arc-7-l1-syntheses-internal-cypher-langue-3-tier-programming",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension"
     ],
     "fowler": [
       "log/2026-05-04-session-log-spec-driven-convergence-arc-fowler-spdd-jsmastery-six-file-context-7-instance-lesson",
@@ -95424,7 +95486,8 @@
     ],
     "interpretability": [
       "log/2026-05-16-flagged-pages-anthropic-nla-interpretability",
-      "sources/ai-models/src-anthropic-natural-language-autoencoders-interpretability-2026-05-07"
+      "sources/ai-models/src-anthropic-natural-language-autoencoders-interpretability-2026-05-07",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension"
     ],
     "nla": [
       "log/2026-05-16-flagged-pages-anthropic-nla-interpretability",
@@ -99001,7 +99064,8 @@
       "sources/cross-domain/src-2026-04-24-operator-directives-session-verbatim"
     ],
     "ingestion-batch": [
-      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b"
+      "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b",
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension"
     ],
     "additive-not-destructive": [
       "sources/cross-domain/src-2026-04-25-operator-directive-continue-ingestions-plus-qwen3-6-27b"
@@ -99014,6 +99078,15 @@
     ],
     "cypher-decypher": [
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher"
+    ],
+    "strands-agents": [
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension"
+    ],
+    "hyperstructure": [
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension"
+    ],
+    "literal-programming": [
+      "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension"
     ],
     "context-load": [
       "sources/cross-domain/src-2026-05-04-new-machine-context-load"
