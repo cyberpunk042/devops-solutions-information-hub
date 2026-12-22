@@ -11,7 +11,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-17
-updated: 2026-04-30
+updated: 2026-12-22
 sources:
   - id: src-unsloth-fast-lora-consumer-hardware
     type: wiki
@@ -487,6 +487,77 @@ Read in order:
 2. [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-2026-05|Custom-Tailored Model Group Epic]] — the work scope (Goals, Done When, Candidate Module Breakdown M001–M006, 9 open questions)
 3. [[second-brain-custom-model-strategy|Second-Brain Custom Model Strategy]] § 2026-05-04 Addendum — the 5-candidate matrix extended with senior-engineer-tier dimensions
 4. [[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]] § Evidence 12 — the candidate mission-claim extension (5th layer or substitutable axis)
+
+## 2026-12-22 Addendum — Hardware Delivered; Qwen4 Fleet Live; Qwen3.6-27B Status Checkpointed
+
+> [!info] Ground-truth update — eight months of stack movement
+>
+> This spine reference froze at 2026-04-30. Since then the operator's hardware
+> and the sovereign-os fleet have moved substantially. This addendum records the
+> verified state as of 2026-12-22; all prior addenda are retained verbatim per
+> adding ≠ discarding.
+
+### Hardware — the "incoming RTX 4090" is long since delivered; the fleet is larger
+
+Verified via `nvidia-smi` on ai-workstation (SAIN-01), 2026-12-22:
+
+| GPU | VRAM | Role today |
+|---|---|---|
+| **NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation** | 96 GB (97887 MiB) | Oracle tier — Qwen4 NVFP4 vLLM at 512K ctx (:8083) |
+| **NVIDIA GeForce RTX 5090** | 32 GB (32607 MiB) | Logic tier — Qwen4-35B-A3B GGUF (UD-Q4_K_XL) llama.cpp at 128K (:8082); Bonsai 2.5 Q2_0 test tier (`bonsai-27b-test` profile) |
+| **NVIDIA GeForce RTX 4090** | 24 GB (24564 MiB) | Embed/rerank eGPU (BGE-M3 :8084, bge-reranker-v2-m3 :8085); general logic workloads |
+
+The 2026-04-25 addendum's "operator's incoming RTX 4090 (mid-May 2026)" framing
+is superseded: the box now runs a **three-GPU fleet anchored by a 96 GB RTX PRO
+6000 Blackwell**, and the active orchestration profile is
+`qwen4-nvfp4-dual-candidate` (Qwen4 on both GPU tiers). Full ground-truth
+snapshot: [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS
+current models & active profile (2026-12)]] and
+[[reference-local-model-routing-catalog|Local Model Routing Catalog]].
+
+### Qwen3.6-27B — real, live, and still a strong dense-tier model (2026-12-22 checkpoint)
+
+The 2026-04-25 addendum's Layer-2 dense-tier finding stands, re-verified against
+Hugging Face on 2026-12-22:
+
+- `Qwen/Qwen3.6-27B` is live and healthy: **1.25M downloads, 2,349 likes**, last
+  updated 2026-11-20 (source: https://huggingface.co/Qwen/Qwen3.6-27B, fetched
+  2026-12-22). Quant ecosystem active: `unsloth/Qwen3.6-27B-GGUF` at 385K
+  downloads, 979 likes.
+- Model card confirms the April findings: 27B dense, hybrid 16 × (3 × Gated
+  DeltaNet → 1 × Gated Attention), natively multimodal (vision encoder), Apache
+  2.0, **262,144 context native, extensible to ~1,010,000 tokens** (the April
+  synthesis lacked the exact native figure — now documented).
+- Published benchmarks on the card (2026-12-22 fetch): SWE-bench Verified **77.2**,
+  SWE-bench Pro **53.5** (vs Qwen3.5-397B-A17B MoE at 50.9 — the dense-beats-MoE
+  finding holds), Terminal-Bench 2.0 59.3, SkillsBench Avg5 48.2.
+
+**Status relative to the live fleet:** Qwen3.6-27B is NOT currently serving on
+SAIN-01 — the operator's 2026-12-21 quality verdict (verbatim: *"its the qwen
+flash next and qwen4 and bonsai 2.5 that are good"*) put Qwen4-35B-A3B on both
+GPU tiers and Bonsai 2.5 (prism-ml/Ternary-Bonsai-2.5-27B, built on
+Qwen3.8-27B — a direct 27B-line successor) on the logic-test tier. Qwen3.6-27B
+remains a valid dense-tier candidate and the base for the RLM fine-tune
+composition path ([[rlm-qwen3-6-27b-fine-tune-operations-plan|RLM-Qwen3.6-27B
+Fine-Tune Operations Plan]], still hypothetical/not executed), but the fleet's
+frontier tier has moved to Qwen4 + Qwen Flash-Next + Bonsai 2.5.
+
+### RLM thread — checkpoint still live; 27B fine-tune still hypothetical
+
+- `mit-oasys/rlm-qwen3-8b-v0.1` verified live on HF 2026-12-22 (118 downloads).
+  A community GGUF (`cameronbergh/rlm-qwen3-8b-v0.1-gguf`, 246 downloads) exists.
+  Newer community RLM experiments appeared (Qwen3.5-9B SFT runs, a 35B-A3B RLM)
+  but no official 27B RLM checkpoint — the composition path remains a plan, not
+  a pull-and-run option.
+
+### What this means for the stack framing
+
+1. The four-layer (now five-layer candidate) stack framing of this page stands.
+2. The Layer-2 dense-tier row should now be read as: **Qwen4-35B-A3B (MoE,
+   active fleet)** + **Qwen3.6-27B / Bonsai 2.5 (dense 27B-line, candidates)**.
+3. The hardware-floor analysis (RTX 2080 Ti constraints) is obsolete for SAIN-01;
+   the floor question has moved up to whether a 96 GB Blackwell can host the
+   oracle tier at 512K context — it can, and is.
 
 ## Connection to the Four Principles
 

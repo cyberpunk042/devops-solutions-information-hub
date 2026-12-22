@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T04:49:12.429084+00:00",
+  "generated": "2026-12-22T05:35:23.954617+00:00",
   "stats": {
-    "pages": 1284,
+    "pages": 1286,
     "domains": 26,
     "sources": 322,
     "comparisons": 14,
@@ -42391,8 +42391,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T23:40:50-0500",
-      "updated": "2026-12-21T23:40:50-0500",
+      "created": "2026-12-22T00:25:50-0500",
+      "updated": "2026-12-22T00:25:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43389,6 +43389,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/health-2026-12-22.md",
+      "slug": "log/ops/health-2026-12-22",
+      "title": "Health log 2026-12-22",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-22T00:01:03-0500",
+      "updated": "2026-12-22T00:01:03-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "healthwatch",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/ALERT-cleared-2026-12-03T150242.md",
       "slug": "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "title": "ACTIVE ALERT",
@@ -43966,8 +43989,32 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T23:40:50-0500",
-      "updated": "2026-12-21T23:40:50-0500",
+      "created": "2026-12-21T23:55:50-0500",
+      "updated": "2026-12-21T23:55:50-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "dashboard",
+        "sovereign",
+        "backlog"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/dashboard-2026-12-22.md",
+      "slug": "log/ops/reports/dashboard-2026-12-22",
+      "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-22T00:25:50-0500",
+      "updated": "2026-12-22T00:25:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -78190,7 +78237,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-17",
-      "updated": "2026-04-30",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "strategic-synthesis",
@@ -81755,7 +81802,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 72,
+      "page_count": 74,
       "relationship_count": 0
     },
     "agent-config": {
@@ -85448,6 +85495,7 @@
       "log/ops/reports/dashboard-2026-12-19",
       "log/ops/reports/dashboard-2026-12-20",
       "log/ops/reports/dashboard-2026-12-21",
+      "log/ops/reports/dashboard-2026-12-22",
       "sources/src-openarms-lesson-hook-protects-operator-during-runs",
       "spine/models/foundation/model-methodology",
       "spine/standards/epic-page-standards",
@@ -94694,6 +94742,7 @@
       "log/ops/health-2026-12-19",
       "log/ops/health-2026-12-20",
       "log/ops/health-2026-12-21",
+      "log/ops/health-2026-12-22",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -94719,6 +94768,7 @@
       "log/ops/reports/dashboard-2026-12-19",
       "log/ops/reports/dashboard-2026-12-20",
       "log/ops/reports/dashboard-2026-12-21",
+      "log/ops/reports/dashboard-2026-12-22",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -94766,7 +94816,8 @@
       "log/ops/reports/dashboard-2026-12-18",
       "log/ops/reports/dashboard-2026-12-19",
       "log/ops/reports/dashboard-2026-12-20",
-      "log/ops/reports/dashboard-2026-12-21"
+      "log/ops/reports/dashboard-2026-12-21",
+      "log/ops/reports/dashboard-2026-12-22"
     ],
     "sovereign": [
       "log/ops/DASHBOARD",
@@ -94790,6 +94841,7 @@
       "log/ops/health-2026-12-19",
       "log/ops/health-2026-12-20",
       "log/ops/health-2026-12-21",
+      "log/ops/health-2026-12-22",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -94815,6 +94867,7 @@
       "log/ops/reports/dashboard-2026-12-19",
       "log/ops/reports/dashboard-2026-12-20",
       "log/ops/reports/dashboard-2026-12-21",
+      "log/ops/reports/dashboard-2026-12-22",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -94900,7 +94953,8 @@
       "log/ops/health-2026-12-18",
       "log/ops/health-2026-12-19",
       "log/ops/health-2026-12-20",
-      "log/ops/health-2026-12-21"
+      "log/ops/health-2026-12-21",
+      "log/ops/health-2026-12-22"
     ],
     "alert": [
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
