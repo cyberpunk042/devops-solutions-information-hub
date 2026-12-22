@@ -13,8 +13,8 @@ status: synthesized
 confidence: medium
 maturity: seed
 created: 2026-05-04
-updated: 2026-05-04
-last_reviewed: 2026-05-04
+updated: 2026-12-22
+last_reviewed: 2026-12-22
 sources:
   - id: operator-directive
     type: file
@@ -100,6 +100,26 @@ tags: [concept, custom-model, senior-engineer-tier, moe-group, intelligence-laye
 ---
 
 # Custom-Tailored Senior-Engineer-Tier Model Group + Recreated Intelligence Layer — Research Synthesis
+
+> [!warning] Ground-truth update — 2026-12-22 (evolution agent, read-only verification of `~/sovereign-os`)
+> Two changes against this page since its 2026-05-04 authoring; original text kept verbatim (adding ≠ discarding):
+> 1. **The mission has a software substrate in sovereign-os.** The M046 foundry loop named in the phase sketch
+>    (traces → dataset → train → register → gate → transport → serve `--lora`) now has shipped producers:
+>    SDD-719 `/goal` loop (`goal-driver.py`, completion sentinel `[[GOAL_DONE]]`), SDD-723 goal-loop trace sink
+>    (`/var/lib/sovereign-os/traces/agentic.jsonl`), SDD-722 dataset curator (`adapter-dataset.py`, unsloth/TRL
+>    chat format), SDD-721 training planner (`adapter-train.py` — QLoRA defaults, ternary caveat enforced),
+>    SDD-724 eval runner (`adapter-eval.py`, MS041 gate-producer), plus `adapter-decide.py` promote/demote
+>    registry (MS041 triple-gate, refuse-by-default) and `adapter-transport.py` (ZFS lineage). Statuses verified
+>    from the SDD headers on 2026-12-22: 719/722/723/724 shipped-active, 721 planner shipped (GPU training run
+>    is SAIN-01-side, deferred). **Remaining gap is exactly the operator-side phases this page owns**: curated
+>    preference/instruction data + the behavioral constitution (Phases 1/5) have no producer yet — the loop is
+>    wired to learn from the agent's own completed goal trajectories.
+> 2. **OpenArms is deprecated** (operator directive 2026-12-21, verbatim: *"an old idea no longer needed"* —
+>    `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`). Phase 7's consumer
+>    list and the information-virus passage below still name OpenArms as written; live consumers are
+>    sovereign-os · selfdef · AICP · devops-control-plane · OpenFleet (historical) · root-ghostproxy.
+> See [[openarms|OpenArms (deprecated)]] and
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]].
 
 ## Summary
 

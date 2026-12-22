@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T22:50:16.337688+00:00",
+  "generated": "2026-12-22T23:35:48.802416+00:00",
   "stats": {
     "pages": 1302,
     "domains": 26,
@@ -14638,8 +14638,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-05-04",
-      "updated": "2026-05-04",
-      "last_reviewed": "2026-05-04",
+      "updated": "2026-12-22",
+      "last_reviewed": "2026-12-22",
       "tags": [
         "concept",
         "custom-model",
@@ -42608,8 +42608,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T17:40:51-0500",
-      "updated": "2026-12-22T17:40:51-0500",
+      "created": "2026-12-22T18:25:51-0500",
+      "updated": "2026-12-22T18:25:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44230,8 +44230,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T17:40:51-0500",
-      "updated": "2026-12-22T17:40:51-0500",
+      "created": "2026-12-22T18:25:51-0500",
+      "updated": "2026-12-22T18:25:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
