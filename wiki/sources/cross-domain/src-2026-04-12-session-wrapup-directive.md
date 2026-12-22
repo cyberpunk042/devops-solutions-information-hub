@@ -107,7 +107,7 @@ Synthesized from a 34-line raw note, read in full; verbatim quotes preserved as 
 
 - [[src-2026-04-13-obsidian-zero-coverage-directive|Synthesis — Obsidian Near-Zero Link Coverage]] [[RELATES TO]]: the next-day root-cause diagnosis of exactly the dead-wikilink and filename problems this directive demanded be fixed; this note is the demand, that note the mechanism.
 - [[src-2026-04-13-directive-master-review-knowledge-sweep|Synthesis — Master Review and Knowledge Sweep]] [[RELATES TO]]: the remediation program the wrapup's knowledge-sweep requirement fed into.
-- `raw/notes/2026-04-12-still-not-progressed.md` (sibling note, not yet synthesized) [[RELATES TO]]: same-day follow-up showing the cleanup pass had not yet restored operator-visible navigation — the motivating context for the fill obligation's "we need to do this right."
+- [[src-2026-04-12-still-not-progressed|Synthesis — Operator Feedback (2026-04-12): Still Not Progressed]] [[RELATES TO]]: same-day follow-up showing the cleanup pass had not yet restored operator-visible navigation — the motivating context for the fill obligation's "we need to do this right." (synthesized 2026-12-21 from `raw/notes/2026-04-12-still-not-progressed.md`)
 - [[backlog-hierarchy-rules|Backlog Hierarchy Rules]] [[PARALLELS]]: the "for Review, never done" status ceiling stated here for sessions/epics is the same rule the backlog hierarchy encodes for epic completion (children done → parent review → human confirms).
 
 ---

@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T04:05:33.707288+00:00",
+  "generated": "2026-12-22T04:49:12.429084+00:00",
   "stats": {
-    "pages": 1282,
+    "pages": 1284,
     "domains": 26,
-    "sources": 320,
+    "sources": 322,
     "comparisons": 14,
-    "relationships": 4686,
-    "tags_unique": 4573,
+    "relationships": 4689,
+    "tags_unique": 4579,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 223,
+      "1": 225,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 441,
+      "seed": 443,
       "growing": 348,
       "mature": 23
     }
@@ -42391,8 +42391,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T22:55:50-0500",
-      "updated": "2026-12-21T22:55:50-0500",
+      "created": "2026-12-21T23:40:50-0500",
+      "updated": "2026-12-21T23:40:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43966,8 +43966,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T22:55:50-0500",
-      "updated": "2026-12-21T22:55:50-0500",
+      "created": "2026-12-21T23:40:50-0500",
+      "updated": "2026-12-21T23:40:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -54444,6 +54444,62 @@
       "relationships": []
     },
     {
+      "path": "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide.md",
+      "slug": "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
+      "title": "Synthesis \u2014 Effective Context Engineering for AI Agents: A Developer's Guide (MLMastery, Bala Priya C)",
+      "type": "source-synthesis",
+      "domain": "ai-agents",
+      "status": "synthesized",
+      "confidence": "medium",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "context-engineering",
+        "context-window",
+        "token-management",
+        "agent-design",
+        "retrieval",
+        "summarization",
+        "evaluation",
+        "prompt-caching",
+        "production-agents",
+        "machinelearningmastery"
+      ],
+      "sources": [
+        {
+          "id": "mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
+          "type": "article",
+          "title": "Effective Context Engineering for AI Agents: A Developer's Guide",
+          "author": "Bala Priya C",
+          "url": "https://machinelearningmastery.com/effective-context-engineering-for-ai-agents-a-developers-guide/",
+          "file": "raw/articles/mlmastery-effective-context-engineering-for-ai-agents-developers-guide.md",
+          "published": "2026-04-28",
+          "ingested": "2026-05-06"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Effective Context Engineering for AI Agents: A Developer's Guide (MLMastery, Bala Priya C)"
+      ],
+      "relationships": [
+        {
+          "verb": "RELATES TO",
+          "target": "Claude Code Context Management"
+        },
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Synthesis \u2014 Building Effective AI Agents (Anthropic)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Context Mode (MCP sandbox)"
+        }
+      ]
+    },
+    {
       "path": "sources/ai-agents/src-openarms-agent-behavior-failures.md",
       "slug": "sources/ai-agents/src-openarms-agent-behavior-failures",
       "title": "Critical Review \u2014 Agent Behavior Across 5 Runs",
@@ -58685,6 +58741,49 @@
       "aliases": [
         "Synthesis \u2014 Operator Directive (2026-04-12): Session Wrapup",
         "Session Wrapup Directive (2026-04-12)"
+      ],
+      "relationships": []
+    },
+    {
+      "path": "sources/cross-domain/src-2026-04-12-still-not-progressed.md",
+      "slug": "sources/cross-domain/src-2026-04-12-still-not-progressed",
+      "title": "Synthesis \u2014 Operator Feedback (2026-04-12): Still Not Progressed \u2014 the Post-Cleanup Verification Failure That Proves Agent-Side Completion Claims Are Not Operator-Visible Progress",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "verbatim",
+        "sacrosanct",
+        "progress-verification",
+        "obsidian",
+        "wikilinks",
+        "aliases",
+        "completion-claims",
+        "operator-perspective",
+        "navigation",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "2026-04-12-still-not-progressed",
+          "type": "directive",
+          "file": "raw/notes/2026-04-12-still-not-progressed.md",
+          "title": "Operator feedback \u2014 'We still haven't really progressed lol....' (2026-04-12, verbatim + context)",
+          "description": "Verbatim operator feedback issued 2026-04-12 AFTER a large agent-side cleanup pass (stale artifacts cleaned, 24 lint issues fixed, 92 titles renamed, 60+ dead wikilinks fixed, aliases added to 299 pages, 33 corrupted frontmatters repaired, 27 unquoted YAML values fixed, 60 empty sources fields filled). The operator's Obsidian links still did not work. The note's context names the open question: the aliases approach added `aliases:` to frontmatter, but the operator never confirmed Obsidian was resolving wikilinks via aliases \u2014 the agent needed to understand the ACTUAL Obsidian setup and test from the operator's perspective.",
+          "ingested": "2026-04-12"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Operator Directive (2026-04-12): Still Not Progressed",
+        "Still-Not-Progressed Feedback (2026-04-12)"
       ],
       "relationships": []
     },
@@ -81604,12 +81703,12 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 397,
+      "page_count": 398,
       "relationship_count": 2080
     },
     "ai-agents": {
-      "page_count": 149,
-      "relationship_count": 541
+      "page_count": 150,
+      "relationship_count": 544
     },
     "ai-models": {
       "page_count": 44,
@@ -82515,6 +82614,7 @@
     "navigation": [
       "backlog/epics/milestone-v2/e014-goldilocks-navigable-system-identity-to-action-in-continuous-flow",
       "log/2026-04-10-directive-wiki-navigation-hygiene",
+      "sources/cross-domain/src-2026-04-12-still-not-progressed",
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
       "spine/goldilocks-flow",
       "spine/learning-paths/custom-tailored-senior-engineer-tier-model-group-2026-05-04",
@@ -86499,6 +86599,7 @@
       "log/2026-04-09/system/2026-04-09-directive-styling-obsidian",
       "log/obsidian-links-failing",
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
+      "sources/cross-domain/src-2026-04-12-still-not-progressed",
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug",
       "sources/obsidian-notebooklm/src-axton-obsidian-visual-skills",
@@ -86676,6 +86777,7 @@
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
+      "sources/cross-domain/src-2026-04-12-still-not-progressed",
       "sources/cross-domain/src-2026-04-13-domain-chains-bias-directive",
       "sources/cross-domain/src-2026-04-13-sdlc-methodology-layer-correction-directives",
       "sources/cross-domain/src-2026-04-15-directive-answer-then-present-or-ask",
@@ -87262,12 +87364,14 @@
     ],
     "context-window": [
       "domains/ai-agents/claude-code/claude-code-context-management",
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
       "sources/claude-code/src-token-hacks-claude-code",
       "sources/cross-domain/src-2026-05-08-pre-compact-imminent-validate-adjust-auto-compact-auto-dream-finish-smoothly-directive",
       "sources/cross-domain/src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive"
     ],
     "token-management": [
       "domains/ai-agents/claude-code/claude-code-context-management",
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
       "sources/claude-code/src-token-hacks-claude-code"
     ],
     "CLAUDE-md": [
@@ -87280,6 +87384,7 @@
     ],
     "prompt-caching": [
       "domains/ai-agents/claude-code/claude-code-context-management",
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
       "sources/claude-code/src-token-hacks-claude-code",
       "sources/tools-integration/src-hermes-agent-nousresearch-self-improving-personal-agent",
       "sources/tools-integration/src-oolong-paper-deep-dive-synth-real-leaderboard-cmu-frontier-fails-128k"
@@ -87296,6 +87401,7 @@
       "lessons/03_validated/context-engineering/structured-context-is-proto-programming-for-ai-agents",
       "log/2026-05-08-standardize-extension-proposal-context-engineering-gate-mode-tiers-extension",
       "patterns/01_drafts/three-layer-agent-context-architecture",
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
       "sources/claude-code/src-shanraisshan-claude-code-best-practice",
       "sources/cross-domain/src-2026-05-05-operator-directive-thorough-review-context-engineering-versatility-and-network-spec",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
@@ -87949,6 +88055,7 @@
       "sources/cross-domain/src-2026-04-12-context-regather-directive",
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
+      "sources/cross-domain/src-2026-04-12-still-not-progressed",
       "sources/cross-domain/src-2026-04-15-directive-execution-mode-is-consumer-property-not-project",
       "sources/cross-domain/src-2026-04-15-directive-knowledge-project-methodology-rework",
       "sources/cross-domain/src-2026-04-15-directive-no-caps-no-compact-read-full",
@@ -88085,6 +88192,7 @@
     ],
     "retrieval": [
       "domains/ai-models/concept-llms-as-learned-landscapes-phase-space",
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
       "sources/tools-integration/src-browsecomp-plus-and-longbench-v2-rlm-table-1-benchmarks",
       "sources/tools-integration/src-rlm-empirical-findings-oolong-browsecomp-rlm-qwen3-8b",
       "sources/wiki-methodology/src-hidden-physics-of-llms-retrieval-as-thermodynamics-pedagogical-framing",
@@ -91636,6 +91744,7 @@
     "agent-design": [
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
       "sources/ai-agents/src-building-effective-ai-agents-anthropic",
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
       "sources/ai-agents/src-openarms-agent-behavior-failures",
       "sources/src-building-claude-code-harness-engineering",
       "sources/src-effective-harnesses-for-long-running-agents-anthropic"
@@ -91756,6 +91865,7 @@
     "wikilinks": [
       "log/2026-04-09/models/2026-04-09-directive-models-are-not-documents",
       "log/obsidian-links-failing",
+      "sources/cross-domain/src-2026-04-12-still-not-progressed",
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
       "sources/obsidian-notebooklm/src-obsidian-basic-formatting-syntax"
     ],
@@ -92293,6 +92403,7 @@
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
+      "sources/cross-domain/src-2026-04-12-still-not-progressed",
       "sources/cross-domain/src-2026-04-13-domain-chains-bias-directive",
       "sources/cross-domain/src-2026-04-13-sdlc-methodology-layer-correction-directives",
       "sources/cross-domain/src-2026-04-15-directive-answer-then-present-or-ask",
@@ -92365,6 +92476,7 @@
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
+      "sources/cross-domain/src-2026-04-12-still-not-progressed",
       "sources/cross-domain/src-2026-04-13-domain-chains-bias-directive",
       "sources/cross-domain/src-2026-04-13-sdlc-methodology-layer-correction-directives",
       "sources/cross-domain/src-2026-04-15-directive-answer-then-present-or-ask",
@@ -96375,6 +96487,23 @@
       "sources/tools-integration/src-claude-os-persistent-memory-brobertsaz",
       "sources/tools-integration/src-claude-os-repository-capture-brobertsaz"
     ],
+    "summarization": [
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide"
+    ],
+    "evaluation": [
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
+      "sources/src-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-context-evaluati",
+      "sources/src-oolong-evaluating-long-context-reasoning-and-aggregation-capabilities",
+      "sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05",
+      "sources/tools-integration/src-oolong-and-longbench-pro-long-context-benchmarks-rlm-anchors",
+      "spine/references/open-model-evaluation-framework"
+    ],
+    "production-agents": [
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide"
+    ],
+    "machinelearningmastery": [
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide"
+    ],
     "architecture-boundaries": [
       "sources/ai-agents/src-openarms-agents-md"
     ],
@@ -97506,6 +97635,19 @@
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
       "sources/knowledge-systems/src-2026-04-13-directive-master-review-knowledge-sweep"
     ],
+    "progress-verification": [
+      "sources/cross-domain/src-2026-04-12-still-not-progressed"
+    ],
+    "aliases": [
+      "sources/cross-domain/src-2026-04-12-still-not-progressed",
+      "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive"
+    ],
+    "completion-claims": [
+      "sources/cross-domain/src-2026-04-12-still-not-progressed"
+    ],
+    "operator-perspective": [
+      "sources/cross-domain/src-2026-04-12-still-not-progressed"
+    ],
     "domain-chains": [
       "sources/cross-domain/src-2026-04-13-domain-chains-bias-directive"
     ],
@@ -98452,9 +98594,6 @@
     "link-resolution": [
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive"
     ],
-    "aliases": [
-      "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive"
-    ],
     "filename-mismatch": [
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive"
     ],
@@ -99089,13 +99228,6 @@
     ],
     "raw-wiki-architecture": [
       "sources/src-karpathy-claude-code-10x"
-    ],
-    "evaluation": [
-      "sources/src-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-context-evaluati",
-      "sources/src-oolong-evaluating-long-context-reasoning-and-aggregation-capabilities",
-      "sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05",
-      "sources/tools-integration/src-oolong-and-longbench-pro-long-context-benchmarks-rlm-anchors",
-      "spine/references/open-model-evaluation-framework"
     ],
     "bilingual": [
       "sources/src-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-context-evaluati",
@@ -105839,6 +105971,12 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 Building Effective AI Agents",
+      "referenced_by": [
+        "Synthesis \u2014 Effective Context Engineering for AI Agents: A Developer's Guide (MLMastery, Bala Priya C)"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 Building a TLS-Compatible Honeypot",
       "referenced_by": [
         "Synthesis \u2014 PolarProxy: Netresec's Transparent TLS Inspection Proxy (Nine Modes of Operation, PCAP-Output Design, and the TLS-Firewall Rule Engine)"
@@ -105901,6 +106039,7 @@
     {
       "target": "Synthesis \u2014 Context Mode",
       "referenced_by": [
+        "Synthesis \u2014 Effective Context Engineering for AI Agents: A Developer's Guide (MLMastery, Bala Priya C)",
         "Synthesis \u2014 Cavemem: Cross-Agent Persistent Memory for AI Coding Assistants (Julius Brussee, MIT-Licensed, Compressed-at-Rest SQLite + FTS5 + Vector Index + MCP Progressive Disclosure)",
         "Synthesis \u2014 GitHub Spec Kit: The Reference Implementation of Spec-Driven Development (specify CLI, constitution, 9-command workflow, 60+ extensions)"
       ]

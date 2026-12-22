@@ -200,6 +200,7 @@ The compaction lifecycle reveals something non-obvious: **context management is 
 [[never-present-speculation-as-fact|Never Present Speculation as Fact]]
 [[src-claude-code-accuracy-tips|Synthesis — Claude Code Accuracy Tips]]
 [[src-context-mode|Synthesis — Context Mode — MCP Sandbox for Context Saving]]
+[[src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide|Synthesis — Effective Context Engineering for AI Agents: A Developer's Guide (MLMastery, Bala Priya C)]]
 [[src-playwright-cli-vs-mcp|Synthesis — Playwright CLI vs MCP — Automate QA with Less Tokens]]
 [[src-playwright-mcp-visual-testing|Synthesis — Playwright MCP for Visual Development Testing]]
 [[src-2026-05-08-second-auto-compact-incident-at-4-percent-remaining-bug-investigation-directive|Synthesis — Second Auto-Compact Incident at >4% Remaining: Bug-Investigation Directive (2026-05-08) — Unauthorized Pre-Compact Handoff Doc + the 964k-vs-1M Effective-Window Evidence]]
