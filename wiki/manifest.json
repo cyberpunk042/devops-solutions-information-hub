@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T16:50:00.920879+00:00",
+  "generated": "2026-12-22T17:34:40.421799+00:00",
   "stats": {
     "pages": 1297,
     "domains": 26,
@@ -13189,7 +13189,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-14",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "spec-driven-development",
@@ -13210,6 +13210,13 @@
         "openspec"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-openfleet-methodology-scan",
           "type": "documentation",
@@ -42566,8 +42573,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T11:40:51-0500",
-      "updated": "2026-12-22T11:40:51-0500",
+      "created": "2026-12-22T12:25:51-0500",
+      "updated": "2026-12-22T12:25:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44188,8 +44195,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T11:40:51-0500",
-      "updated": "2026-12-22T11:40:51-0500",
+      "created": "2026-12-22T12:25:51-0500",
+      "updated": "2026-12-22T12:25:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",

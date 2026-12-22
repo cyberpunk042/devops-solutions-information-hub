@@ -9,8 +9,13 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-09
-updated: 2026-04-14
+updated: 2026-12-22
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: src-openfleet-methodology-scan
     type: documentation
     file: raw/articles/openfleet-methodology-scan.md
@@ -40,6 +45,17 @@ tags: [spec-driven-development, bmad, spec-kit, superpowers, openfleet, planning
 ---
 
 # Spec-Driven Development
+
+> [!warning] Provenance note — 2026-12-22
+> This page cites **OpenArms** as one of its surveyed frameworks. OpenArms is
+> **deprecated** per operator directive 2026-12-21 (verbatim,
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. All OpenArms references below are historical/architectural record
+> only (adding ≠ discarding); the SDD convergence findings rest on the other
+> surveyed frameworks (BMAD, Spec Kit, Superpowers, OpenFleet, OpenSpec) and
+> stand on their own evidence. Do NOT treat OpenArms as a live integration
+> target or roadmap input. See [[openarms|OpenArms (deprecated)]].
 
 ## Summary
 
