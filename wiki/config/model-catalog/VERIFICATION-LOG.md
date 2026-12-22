@@ -204,3 +204,41 @@ Serving-tier models the operator judged BAD (gpt-oss-120b,
 Nemotron-3-Nano-Omni-30B) were deliberately NOT added as recommendations;
 they are recorded on
 `wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md`.
+
+## 2026-12-21 — eighth pass (close-out: research tools' exact homes + full-fleet re-verify)
+
+Closes the one loose end left by the 2026-07-02 passes (bucket 3: "record exact
+homes when web access allows") and re-verifies the whole `real` fleet. Web
+access is available again this run (GitHub API via web_fetch/curl; HF API
+direct). All checks 2026-12-21 (UTC ~03:20):
+
+**Exact GitHub homes recorded in `models.yaml` notes (bucket-3 tools):**
+
+| catalog id | home (live-verified, stars) | note |
+|---|---|---|
+| `rosettafold-all-atom` | `baker-laboratory/RoseTTAFold-All-Atom` (825) | the earlier 2026-12-21 morning check searched `RosettaCommons` and 404'd — wrong org; the repo lives under `baker-laboratory` |
+| `alphafold3` | `google-deepmind/alphafold3` (8,903) | distinct from older `google-deepmind/alphafold` (also live, HTTP 200) |
+| `openfold` | `aqlaboratory/openfold` (3,468) | successor `aqlaboratory/openfold-3` (952) also live |
+| `warp-lang` | `NVIDIA/warp` (7,482) | unchanged; re-verified |
+
+**One referential correction:**
+
+| catalog id | was | now | evidence |
+|---|---|---|---|
+| `esmfold` | `facebook/esmfold_v1` | `biohub/esmfold_v1` | HF API 307-redirects `facebook/esmfold_v1` → `biohub/esmfold_v1` (sha 75a3841e); source updated to the canonical id |
+
+**Full-fleet re-verify (all `real` entries with an HF source):** every one
+returned HTTP 200 / valid JSON on `https://huggingface.co/api/models/<repo>`
+this run — bitnet-b1.58-2B-4T, bitnet_b1_58-large, Falcon3-10B-1.58bit,
+Falcon-E-3B, TriLM_3.9B_Unpacked, OpenThinker-7B, evo2_7b, hyenadna-medium,
+esmfold_v1 (→biohub), starcoder2-3b, bge-m3, Ternary-Bonsai-2.5-27B-GGUF,
+Qwen3.8-27B, Ternary-Bonsai-8B-unpacked (base-backed), DeepSeek-V3,
+Qwen2.5-32B, DeepSeek-R1-Distill-Llama-8B, CodeLlama-34b-Instruct-hf,
+gemma-3-4b-it (gated: manual), Llama-3.1-8B / Llama-3.2-3B-Instruct (gated:
+manual), Ministral-8B-Instruct-2410, Mistral-Large-Instruct-2411, Phi-3-mini-4k-instruct,
+Qwen2.5-Coder-14B-Instruct, Qwen4-35B-A3B-NVFP4, Qwen4-35B-A3B-GGUF,
+Qwen3.8-Flash-Next-GSQ-RCO-GGUF. Nothing moved to `real`/`aspirational` this
+pass — statuses are unchanged; this pass only recorded the bucket-3 homes,
+corrected the esmfold org move, and re-proved the rest. `validate_model_catalog`:
+PASS (referential integrity clean), fleet unchanged at 19 real · 28
+aspirational · 12 unverified (18 base-backed).

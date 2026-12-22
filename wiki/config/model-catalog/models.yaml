@@ -293,7 +293,7 @@ models:
     status: real
     source: null
     confidence: high
-    notes: "real research tool (Baker Lab), GitHub-distributed — confirmed NOT on HF as a model repo (2026-07-02); record exact GitHub home when web access allows [live check 2026-12-21] No standalone RFAA repo found on github.com/RosettaCommons 2026-12-21 (404; rosetta 493 stars, RFdiffusion 3.2k stars) - exact RFAA home still unrecorded"
+    notes: "real research tool (Baker Lab), GitHub-distributed — confirmed NOT on HF as a model repo (2026-07-02). Exact home now recorded [eighth pass, 2026-12-21]: github.com/baker-laboratory/RoseTTAFold-All-Atom live-verified via GitHub API 2026-12-21 (825 stars; the 2026-12-21 morning check searched github.com/RosettaCommons and 404'd — wrong org, the repo lives under baker-laboratory)"
   - id: evo-arc-institute
     name: "Evo (Arc Institute)"
     family: other
@@ -328,7 +328,7 @@ models:
     status: real
     source: null
     confidence: high
-    notes: "ou ESMFold ou OpenFold. Real (DeepMind), but code+weights are DeepMind-distributed — confirmed NOT an HF model repo (2026-07-02). ESMFold is the HF-loadable protein option. [live check 2026-12-21] github.com/google-deepmind/alphafold live-verified 2026-12-21 (14.9k stars)"
+    notes: "ou ESMFold ou OpenFold. Real (DeepMind), but code+weights are DeepMind-distributed — confirmed NOT an HF model repo (2026-07-02). ESMFold is the HF-loadable protein option. [eighth pass, 2026-12-21] AF3 code home recorded: github.com/google-deepmind/alphafold3 live-verified via GitHub API 2026-12-21 (8903 stars; distinct from the older google-deepmind/alphafold, also live, 200)"
   - id: esmfold
     name: "ESMFold"
     family: other
@@ -336,10 +336,10 @@ models:
     quantization: native
     roles: [protein, structure-prediction]
     tiers: [rtx-4090]
-    source: "facebook/esmfold_v1"
+    source: "biohub/esmfold_v1"
     confidence: high
     status: real
-    notes: "alternative to AlphaFold3; verified on HF 2026-07-02 (facebook/esmfold_v1)"
+    notes: "alternative to AlphaFold3; verified on HF 2026-07-02 as facebook/esmfold_v1. [eighth pass, 2026-12-21] facebook/esmfold_v1 now 307-redirects to biohub/esmfold_v1 (HF org move; live-verified, sha 75a3841e) — source updated to the canonical id"
   - id: openfold
     name: "OpenFold"
     family: other
@@ -350,7 +350,7 @@ models:
     status: real
     source: null
     confidence: high
-    notes: "alternative to AlphaFold3. Real (AQ Laboratory), GitHub-distributed — confirmed NOT on HF as a model repo (2026-07-02). [live check 2026-12-21] github.com/aqlaboratory/openfold live-verified 2026-12-21"
+    notes: "alternative to AlphaFold3. Real (AQ Laboratory), GitHub-distributed — confirmed NOT on HF as a model repo (2026-07-02). [eighth pass, 2026-12-21] github.com/aqlaboratory/openfold live-verified via GitHub API 2026-12-21 (3468 stars; successor aqlaboratory/openfold-3, 952 stars, also live)"
 
   # ---- Scientific: particles (Image 2) ----
   - id: warp-lang
