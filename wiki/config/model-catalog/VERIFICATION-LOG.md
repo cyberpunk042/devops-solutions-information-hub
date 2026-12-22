@@ -263,3 +263,30 @@ returned HTTP 401 (gated/private) — consistent with the existing note that
 Ministral-3B is not openly downloadable; the 8B base remains the anchor.
 Fleet unchanged: 19 real · 28 aspirational · 12 unverified (18 base-backed).
 `validate_model_catalog`: PASS. `pipeline post`: PASS, 0 validation errors.
+
+## 2026-12-22 — tenth pass (gpt-oss family cataloged; HF API live)
+
+Registry-hygiene addition this run (all four repos fetched via HF API direct,
+2026-12-22 ~21:30 UTC; shas + licenses captured in each entry's notes):
+
+| catalog id | HF repo | evidence |
+|---|---|---|
+| `gpt-oss-120b` | `openai/gpt-oss-120b` (sha b5c939de) | apache-2.0, arxiv 2508.10925, ~1.58M downloads; 117B-A5.1B MoE, native MXFP4, fits one 80GB GPU |
+| `gpt-oss-20b` | `openai/gpt-oss-20b` (sha 6cee5e81) | apache-2.0, arxiv 2508.10925, ~5.03M downloads; 21B-A3.6B MoE, native MXFP4, ~16GB VRAM |
+| `gpt-oss-safeguard-120b` | `openai/gpt-oss-safeguard-120b` (sha 3c739118) | apache-2.0, base_model:finetune:openai/gpt-oss-120b, ~22K downloads, released 2025-09-18; safety-reasoning finetune, bring-your-own-policy |
+| `gpt-oss-safeguard-20b` | `openai/gpt-oss-safeguard-20b` (sha 8a11e17b) | apache-2.0, base_model:finetune:openai/gpt-oss-20b, ~51K downloads, released 2025-09-18; fits 16GB VRAM |
+
+Gap closure: the gpt-oss line was already synthesized in the vault
+(`src-gpt-oss-openai-open-weight-moe`, 2026-04-17) and named in the prime-rl
+synthesis, but never entered in `models.yaml`. All four are `real` with
+confirmed sources (the lane rule for promotion-to-real is a confirmed source,
+not maturity-tier promotion — the maturity field is untouched). No ternary/
+BitNet gpt-oss quant found on HF this pass (searched "gpt-oss" top-100 results);
+the fleet stays ternary-heavy and gpt-oss entries are `native` MXFP4.
+Also searched: no new official OpenAI gpt-oss repos beyond these four as of
+2026-12-22.
+
+Fleet now: 64 models · **24 real · 28 aspirational · 12 unverified** (20
+base-backed). `validate_model_catalog`: PASS (referential integrity clean).
+Narrative page `reference-local-model-routing-catalog` counts re-synced to
+match. `pipeline post`: see run commit.

@@ -714,3 +714,56 @@ models:
     confidence: high
     context_window: 262144
     notes: "HF-API verified 2026-12-21 (repo ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF, sha ed59f920, apache-2.0 tag; multimodal/image-text-to-text, base Qwen/Qwen3.8-Flash-Next). Mixed IQ3_S GSQ-RCO (~3.5 bpw) — int4 is the registry's coarse precision category. Both shards required (~54.8GB transformer + ~28.8GB n-gram lookup). Sovereign-os catalog: operator-must-confirm; qwen38-flash-next-256k profile carries readiness: ready (128K/230K retrieval + OpenClaw tool checks passed 2026-10-06, documented limits). Operator verdict 2026-12-21: qwen flash next is GOOD (oracle candidate). Text-only qualification; no vision projector selected."
+
+  # ---- gpt-oss family (2026-12-22 registry hygiene — HF-API verified this run) ----
+  # Gap closure: gpt-oss was cited across the vault (src-gpt-oss-openai-open-weight-moe,
+  # prime-rl synthesis) but never entered in models.yaml. All four official OpenAI
+  # repos verified live via HF API 2026-12-22 ~21:30 UTC (sha + license captured).
+  - id: gpt-oss-120b
+    name: "gpt-oss-120b"
+    family: other
+    params: "117B-A5.1B"
+    quantization: native
+    roles: [chat, coding, agent, reasoning]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/openai/gpt-oss-120b"
+    base_model: null
+    status: real
+    confidence: high
+    notes: "HF-API verified 2026-12-22 (sha b5c939de, apache-2.0, arxiv 2508.10925, ~1.58M downloads). OpenAI open-weight MoE; native MXFP4 on MoE linear weights, 5.1B active params/token — fits a single 80GB GPU (H100/MI300X class). 'native' = ships in its post-trained MXFP4 form; not a ternary/BitNet-quant target. Harmony response format mandatory. Vault coverage: src-gpt-oss-openai-open-weight-moe."
+  - id: gpt-oss-20b
+    name: "gpt-oss-20b"
+    family: other
+    params: "21B-A3.6B"
+    quantization: native
+    roles: [chat, coding, agent, reasoning]
+    tiers: [rtx-4090]
+    source: "https://huggingface.co/openai/gpt-oss-20b"
+    base_model: null
+    status: real
+    confidence: high
+    notes: "HF-API verified 2026-12-22 (sha 6cee5e81, apache-2.0, arxiv 2508.10925, ~5.03M downloads). OpenAI open-weight MoE; native MXFP4, 3.6B active params/token — runs within ~16GB VRAM, so RTX 4090 tier (not the historical 19GB-VRAM era machine). Harmony response format mandatory. Vault coverage: src-gpt-oss-openai-open-weight-moe."
+  - id: gpt-oss-safeguard-120b
+    name: "gpt-oss-safeguard-120b"
+    family: other
+    params: "117B-A5.1B"
+    quantization: native
+    roles: [security, guardrails]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/openai/gpt-oss-safeguard-120b"
+    base_model: "openai/gpt-oss-120b"
+    status: real
+    confidence: high
+    notes: "HF-API verified 2026-12-22 (sha 3c739118, apache-2.0, base_model:finetune:openai/gpt-oss-120b, ~22K downloads, released 2025-09-18). Safety-reasoning finetune of gpt-oss-120b: classifies content against operator-supplied written policies with full CoT access; bring-your-own-policy. Not a general chat model — safety/T&S filtering lane only."
+  - id: gpt-oss-safeguard-20b
+    name: "gpt-oss-safeguard-20b"
+    family: other
+    params: "21B-A3.6B"
+    quantization: native
+    roles: [security, guardrails]
+    tiers: [rtx-4090]
+    source: "https://huggingface.co/openai/gpt-oss-safeguard-20b"
+    base_model: "openai/gpt-oss-20b"
+    status: real
+    confidence: high
+    notes: "HF-API verified 2026-12-22 (sha 8a11e17b, apache-2.0, base_model:finetune:openai/gpt-oss-20b, ~51K downloads, released 2025-09-18). Safety-reasoning finetune of gpt-oss-20b; fits 16GB VRAM. Same bring-your-own-policy safety lane as safeguard-120b."
