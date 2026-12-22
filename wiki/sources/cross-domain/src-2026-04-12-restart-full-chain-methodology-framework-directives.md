@@ -167,7 +167,7 @@ Read apart, these nine notes look like a day of strong opinions. Read together t
 
 ### A note on the two "restart" notes
 
-`2026-04-12-restart-from-scratch.md` and `2026-04-12-restart-directive.md` carry overlapping names but different content: the first is the quality-ruling/restart-with-methodology directive; the second is the session-handoff/artifact-extraction log whose verbatim text matches the context-regather theme. Both are synthesized here rather than merged, because the operator's own hard rule preserves raw captures as-is and the file names are the provenance anchor. (The separate `2026-04-12-context-regather-directive.md` note carries near-identical handoff verbatim and is synthesized in a later batch.)
+`2026-04-12-restart-from-scratch.md` and `2026-04-12-restart-directive.md` carry overlapping names but different content: the first is the quality-ruling/restart-with-methodology directive; the second is the session-handoff/artifact-extraction log whose verbatim text matches the context-regather theme. Both are synthesized here rather than merged, because the operator's own hard rule preserves raw captures as-is and the file names are the provenance anchor. (The separate `2026-04-12-context-regather-directive.md` note carries near-identical handoff verbatim and is now synthesized as [[src-2026-04-12-context-regather-directive|Synthesis — Operator Directive (2026-04-12): Context Regather and Artifact Extraction]].)
 
 ## Relationships
 

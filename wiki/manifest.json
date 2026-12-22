@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T02:34:40.213860+00:00",
+  "generated": "2026-12-22T03:20:30.921388+00:00",
   "stats": {
-    "pages": 1280,
+    "pages": 1282,
     "domains": 26,
-    "sources": 318,
+    "sources": 320,
     "comparisons": 14,
-    "relationships": 4683,
-    "tags_unique": 4562,
+    "relationships": 4686,
+    "tags_unique": 4573,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 221,
+      "1": 223,
       "4": 90,
       "0": 1,
       "spine": 84
     },
     "maturity": {
-      "seed": 439,
+      "seed": 441,
       "growing": 348,
       "mature": 23
     }
@@ -42391,8 +42391,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T21:25:46-0500",
-      "updated": "2026-12-21T21:25:46-0500",
+      "created": "2026-12-21T22:10:50-0500",
+      "updated": "2026-12-21T22:10:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43966,8 +43966,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-21T21:25:46-0500",
-      "updated": "2026-12-21T21:25:46-0500",
+      "created": "2026-12-21T22:10:50-0500",
+      "updated": "2026-12-21T22:10:50-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -58355,6 +58355,51 @@
       ]
     },
     {
+      "path": "sources/cross-domain/src-2026-04-12-context-regather-directive.md",
+      "slug": "sources/cross-domain/src-2026-04-12-context-regather-directive",
+      "title": "Synthesis \u2014 Operator Directive (2026-04-12): Context Regather and Artifact Extraction \u2014 Brain as Source of Truth, Greater-Model Always, Strong Templates, and the 10-15 Source Pipeline Cadence",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "verbatim",
+        "sacrosanct",
+        "context-regather",
+        "artifact-extraction",
+        "source-of-truth",
+        "constant-evolution",
+        "greater-model",
+        "strong-templates",
+        "source-batch",
+        "handoff",
+        "second-brain",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "2026-04-12-context-regather-directive",
+          "type": "directive",
+          "file": "raw/notes/2026-04-12-context-regather-directive.md",
+          "title": "Context Regather & Artifact Extraction Directive \u2014 2026-04-12 (verbatim operator directive log)",
+          "description": "Verbatim operator directive captured 2026-04-12 with four quotes and nine extracted requirements: regather FULL context (super-model + sub-model LLM WIKI, methodology, designs, python view); return to OpenArms/OpenFleet to learn what they know without being blinded by their limiting models ('always thinking of a greater model and a CONSTANT EVOLUTION'); the brain becomes the source of truth that projects feed back into and take adapted pieces FROM; proper artifact EXAMPLES and strong templates, not unfinished standards; 10-15 new sources incoming that must each go through the full pipeline with every layer addressed; and immediate artifact extraction \u2014 smart handoff artifacts that preserve everything learned and the current vision. Closes the provenance promise made by the restart-full-chain cluster synthesis ('synthesized in a later batch').",
+          "ingested": "2026-04-12"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Context Regather and Artifact Extraction Directive (2026-04-12)",
+        "Operator Directive \u2014 Context Regather (2026-04-12)"
+      ],
+      "relationships": []
+    },
+    {
       "path": "sources/cross-domain/src-2026-04-12-mega-vision-directive.md",
       "slug": "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "title": "Synthesis \u2014 Operator Directive (2026-04-12): Mega Vision \u2014 Wiki LLM Gateway, Scale-Aware SDLC Chains, and Structured Context as Proto-Programming",
@@ -61733,6 +61778,63 @@
         "Synthesis \u2014 Operator Recalibration 2026-05-17"
       ],
       "relationships": []
+    },
+    {
+      "path": "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure.md",
+      "slug": "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure",
+      "title": "Synthesis \u2014 Audit Gap #1 Closure (2026-06-10): Six-File Context Playbook Provenance \u2014 the JSMastery Methodology Was Already Synthesized in the Wiki; the Real Gap Was Backlog Presence Plus a Missing sources: Entry for the 999-Line Written Playbook",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "last_reviewed": "2026-12-21",
+      "tags": [
+        "source-synthesis",
+        "audit-gap",
+        "provenance",
+        "six-file-context-methodology",
+        "jsmastery",
+        "spec-driven-development",
+        "methodology-layer",
+        "backlog-triage",
+        "cross-repo-rule",
+        "operator-directive",
+        "verbatim",
+        "2026-06-10"
+      ],
+      "sources": [
+        {
+          "id": "audit-gap1-six-file-playbook-provenance-closure-2026-06-10",
+          "type": "file",
+          "file": "raw/notes/2026-06-10-audit-gap1-six-file-playbook-provenance-closure.md",
+          "title": "2026-06-10 \u2014 Audit gap #1 follow-through: Six-File playbook provenance closure",
+          "description": "38-line session record carrying two verbatim operator directives (the audit-gap triage quote naming 'Six-File Context Methodology | 999 [lines] | zero presence in either backlog', and the cross-repo branch/PR rule), the pre-action investigation of the wiki's actual state, the four-step closure action list, and the sovereign-os-side sibling closures (M083 DFlash, M084 OPNsense/SD-WAN + Tetragon dropout, commit 47632d0).",
+          "ingested": "2026-06-10"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Audit Gap #1 Six-File Playbook Provenance Closure",
+        "2026-06-10 Audit Gap #1 Follow-Through"
+      ],
+      "relationships": [
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 JS Mastery Six-File Context System"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Operator Directive Cluster 2026-04-08"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "Synthesis \u2014 JS Mastery Six-File Context System"
+        }
+      ]
     },
     {
       "path": "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim.md",
@@ -81502,8 +81604,8 @@
       "relationship_count": 632
     },
     "cross-domain": {
-      "page_count": 395,
-      "relationship_count": 2077
+      "page_count": 397,
+      "relationship_count": 2080
     },
     "ai-agents": {
       "page_count": 149,
@@ -84167,6 +84269,7 @@
       "sources/ai-agents/src-openarms-lesson-schema-aspirationalism",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
+      "sources/cross-domain/src-2026-04-12-context-regather-directive",
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
@@ -86569,6 +86672,7 @@
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
+      "sources/cross-domain/src-2026-04-12-context-regather-directive",
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
@@ -86622,6 +86726,7 @@
       "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
       "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation",
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure",
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
@@ -87695,6 +87800,7 @@
       "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "sources/claude-code/src-superpowers-end-of-vibe-coding",
       "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure",
       "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
       "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework",
       "sources/wiki-methodology/src-fission-ai-openspec",
@@ -87840,6 +87946,7 @@
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
+      "sources/cross-domain/src-2026-04-12-context-regather-directive",
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-15-directive-execution-mode-is-consumer-property-not-project",
@@ -87891,6 +87998,7 @@
       "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
       "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation",
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure",
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
@@ -91820,6 +91928,7 @@
       "log/2026-05-09-PRE-COMPACT-STRONG-HANDOFF-decisions-executed-boundary-correction-freeze-memory-rrf-and-23-lessons-reformatted",
       "log/2026-05-16-strong-handoff-ck-v3-live-cr-ps-still-broken",
       "patterns/01_drafts/finish-smoothly-custom-idempotent-pre-compact-handoff-with-existing-doc-detection",
+      "sources/cross-domain/src-2026-04-12-context-regather-directive",
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
       "spine/references/wsl-ubuntu-migration-handoff"
     ],
@@ -92180,6 +92289,7 @@
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
+      "sources/cross-domain/src-2026-04-12-context-regather-directive",
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
@@ -92225,6 +92335,7 @@
       "sources/cross-domain/src-2026-05-16-operator-directive-why-rgp-not-working-on-200-plus-epics-tasks",
       "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
       "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation",
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure",
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
@@ -92250,6 +92361,7 @@
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
+      "sources/cross-domain/src-2026-04-12-context-regather-directive",
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
@@ -92399,6 +92511,7 @@
     ],
     "jsmastery": [
       "log/2026-05-04-session-log-spec-driven-convergence-arc-fowler-spdd-jsmastery-six-file-context-7-instance-lesson",
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure",
       "sources/wiki-methodology/src-jsmastery-six-file-context-system-agentic-build"
     ],
     "layer-4-lesson": [
@@ -95765,10 +95878,12 @@
       "sources/claude-code/src-claude-code-accuracy-tips"
     ],
     "source-of-truth": [
-      "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth"
+      "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth",
+      "sources/cross-domain/src-2026-04-12-context-regather-directive"
     ],
     "constant-evolution": [
-      "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth"
+      "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth",
+      "sources/cross-domain/src-2026-04-12-context-regather-directive"
     ],
     "architecture-pattern": [
       "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth"
@@ -97335,6 +97450,22 @@
     "2026-04-13": [
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives"
     ],
+    "context-regather": [
+      "sources/cross-domain/src-2026-04-12-context-regather-directive"
+    ],
+    "artifact-extraction": [
+      "sources/cross-domain/src-2026-04-12-context-regather-directive"
+    ],
+    "greater-model": [
+      "sources/cross-domain/src-2026-04-12-context-regather-directive"
+    ],
+    "strong-templates": [
+      "sources/cross-domain/src-2026-04-12-context-regather-directive"
+    ],
+    "source-batch": [
+      "sources/cross-domain/src-2026-04-12-context-regather-directive",
+      "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion"
+    ],
     "mega-vision": [
       "sources/cross-domain/src-2026-04-12-mega-vision-directive"
     ],
@@ -98172,6 +98303,27 @@
     "enforcement-calibration": [
       "sources/cross-domain/src-2026-05-17-operator-recalibration-output-governance-boundary-is-execution-not-recommendation"
     ],
+    "audit-gap": [
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure"
+    ],
+    "provenance": [
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure"
+    ],
+    "six-file-context-methodology": [
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure"
+    ],
+    "methodology-layer": [
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure"
+    ],
+    "backlog-triage": [
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure"
+    ],
+    "cross-repo-rule": [
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure"
+    ],
+    "2026-06-10": [
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure"
+    ],
     "bulletproof": [
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim"
     ],
@@ -98319,9 +98471,6 @@
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug"
     ],
     "deep-integration": [
-      "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion"
-    ],
-    "source-batch": [
       "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion"
     ],
     "e021": [
@@ -105846,6 +105995,13 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 JS Mastery Six-File Context System",
+      "referenced_by": [
+        "Synthesis \u2014 Audit Gap #1 Closure (2026-06-10): Six-File Context Playbook Provenance \u2014 the JSMastery Methodology Was Already Synthesized in the Wiki; the Real Gap Was Backlog Presence Plus a Missing sources: Entry for the 999-Line Written Playbook",
+        "Synthesis \u2014 Audit Gap #1 Closure (2026-06-10): Six-File Context Playbook Provenance \u2014 the JSMastery Methodology Was Already Synthesized in the Wiki; the Real Gap Was Backlog Presence Plus a Missing sources: Entry for the 999-Line Written Playbook"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 Kimi K2.6",
       "referenced_by": [
         "E007 \u2014 OpenRouter Deadline De-Risk (Claude Code CLI \u2192 K2.6)",
@@ -106084,6 +106240,12 @@
       "target": "Synthesis \u2014 Operator Directive Cluster (2026-04-12/13): Wiki Quality Sweep and Reorganization",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive Cluster (2026-04-11 \u2192 2026-04-13): The Four-Epic Methodology Standards Mandate, the Handoff-Perspective Documentation Standard, and the Decision-Queue Working Rule"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Operator Directive Cluster 2026-04-08",
+      "referenced_by": [
+        "Synthesis \u2014 Audit Gap #1 Closure (2026-06-10): Six-File Context Playbook Provenance \u2014 the JSMastery Methodology Was Already Synthesized in the Wiki; the Real Gap Was Backlog Presence Plus a Missing sources: Entry for the 999-Line Written Playbook"
       ]
     },
     {
