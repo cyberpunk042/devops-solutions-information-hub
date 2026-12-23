@@ -9,14 +9,14 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 sources:
   - id: infoworld-27-questions-choosing-llm
     type: article
     title: "27 Questions to Ask Before Choosing an LLM"
     author: Peter Wayner
     url: https://www.infoworld.com/article/4152738/27-questions-to-ask-before-choosing-an-llm.html
-    file: raw/articles/27-questions-to-ask-before-choosing-an-llm.md
+    file: raw/articles/27-questions-to-ask-before-choosing-an-llm-infoworld.md
     ingested: 2026-04-14
 tags:
   - llm-selection

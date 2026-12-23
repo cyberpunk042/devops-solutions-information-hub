@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-23T21:20:11.859576+00:00",
+  "generated": "2026-12-23T22:05:01.779835+00:00",
   "stats": {
-    "pages": 1320,
+    "pages": 1322,
     "domains": 26,
-    "sources": 341,
+    "sources": 342,
     "comparisons": 14,
-    "relationships": 4768,
+    "relationships": 4770,
     "tags_unique": 4662,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 131,
-      "1": 235,
+      "1": 236,
       "4": 90,
       "0": 3,
       "spine": 86
     },
     "maturity": {
-      "seed": 465,
+      "seed": 466,
       "growing": 348,
       "mature": 23
     }
@@ -12480,7 +12480,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "harness-engineering",
@@ -12539,6 +12539,14 @@
         {
           "verb": "PARALLELS",
           "target": "OpenFleet"
+        },
+        {
+          "verb": "PARALLELS",
+          "target": "OpenCode Harness Features (2026)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Agentic Coding Harness Landscape 2026"
         },
         {
           "verb": "RELATES TO",
@@ -43023,8 +43031,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T16:10:52-0500",
-      "updated": "2026-12-23T16:10:52-0500",
+      "created": "2026-12-23T16:55:52-0500",
+      "updated": "2026-12-23T16:55:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44253,6 +44261,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-23T164228.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-23T164228",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-23T16:37:28-0500",
+      "updated": "2026-12-23T16:37:28-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -44740,8 +44771,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T16:10:52-0500",
-      "updated": "2026-12-23T16:10:52-0500",
+      "created": "2026-12-23T16:55:52-0500",
+      "updated": "2026-12-23T16:55:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -57356,6 +57387,67 @@
       "relationships": []
     },
     {
+      "path": "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong.md",
+      "slug": "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
+      "title": "Synthesis \u2014 LongBench v2 (arXiv 2412.15204 abstract capture) + BrowseComp-Plus (arXiv 2508.06600 abstract capture) + OOLONG (arXiv 2511.02817 abstract capture): The Three arXiv Abstract-Page Records Behind the RLM Table 1 Benchmarks",
+      "type": "source-synthesis",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "long-context",
+        "benchmarks",
+        "longbench-v2",
+        "browsecomp-plus",
+        "oolong",
+        "arxiv-abstract",
+        "rlm-table-1",
+        "inference-time-scaling",
+        "aggregation",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "arxiv-abs-2412.15204",
+          "type": "article",
+          "url": "https://arxiv.org/abs/2412.15204",
+          "file": "raw/articles/241215204-longbench-v2-towards-deeper-understanding-and-reasoning-on-realistic-l.md",
+          "title": "arXiv abstract-listing capture of 'LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks' (Bai et al., 12 authors; submitted 19 Dec 2024 v1, revised 3 Jan 2025 v2)",
+          "ingested": "2026-04-27",
+          "description": "Web capture of the arXiv abs page (single dense line): full abstract, author list, version history, subject classes (cs.CL; cs.AI), comments (26 pages, 13 figures). Distinct raw file from the full-paper text at raw/papers/longbench-v2-towards-deeper-understanding-and-reasoning-on-realistic-long-contex.md."
+        },
+        {
+          "id": "arxiv-abs-2508.06600",
+          "type": "article",
+          "url": "https://arxiv.org/abs/2508.06600",
+          "file": "raw/articles/250806600-browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-de.md",
+          "title": "arXiv abstract-listing capture of 'BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent' (Chen et al., 20 authors incl. Wenhu Chen, Jimmy Lin; submitted 8 Aug 2025 v1)",
+          "ingested": "2026-04-27",
+          "description": "Web capture of the arXiv abs page: full abstract, author list, submission history, subject classes (cs.CL; cs.IR). Distinct raw file from the full-paper text at raw/papers/browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-deep-researc.md."
+        },
+        {
+          "id": "arxiv-abs-2511.02817",
+          "type": "article",
+          "url": "https://arxiv.org/abs/2511.02817",
+          "file": "raw/articles/251102817-oolong-evaluating-long-context-reasoning-and-aggregation-capabilities.md",
+          "title": "arXiv abstract-listing capture of 'Oolong: Evaluating Long Context Reasoning and Aggregation Capabilities' (Bertsch, Pratapa, Mitamura, Neubig, Gormley; submitted 4 Nov 2025 v1)",
+          "ingested": "2026-04-27",
+          "description": "Web capture of the arXiv abs page: full abstract, author list, submission history, subject classes (cs.CL; cs.AI), comments (preprint). Distinct raw file from the full-paper text at raw/papers/oolong-evaluating-long-context-reasoning-and-aggregation-capabilities.md."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 LongBench v2 / BrowseComp-Plus / OOLONG arXiv abstract captures",
+        "arXiv abstract captures for the three RLM Table 1 benchmarks"
+      ],
+      "relationships": []
+    },
+    {
       "path": "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16.md",
       "slug": "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
       "title": "Synthesis \u2014 Claude Opus 4.7 (Anthropic, 2026-04-16 GA): rigor-tuned frontier model with self-verification, 3.75 MP vision, xhigh effort tier, task budgets, file-system memory; narrowly retakes generally-available SOTA over GPT-5.4 and Gemini 3.1 Pro at unchanged $5/$25-per-MTok pricing while Mythos Preview remains restricted under Project Glasswing",
@@ -65625,7 +65717,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "llm-selection",
@@ -65642,7 +65734,7 @@
           "title": "27 Questions to Ask Before Choosing an LLM",
           "author": "Peter Wayner",
           "url": "https://www.infoworld.com/article/4152738/27-questions-to-ask-before-choosing-an-llm.html",
-          "file": "raw/articles/27-questions-to-ask-before-choosing-an-llm.md",
+          "file": "raw/articles/27-questions-to-ask-before-choosing-an-llm-infoworld.md",
           "ingested": "2026-04-14"
         }
       ],
@@ -73143,7 +73235,7 @@
           "id": "longbench-pro-paper",
           "type": "paper",
           "url": "https://arxiv.org/abs/2601.02872",
-          "file": "raw/articles/260102872-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-contex.md",
+          "file": "raw/articles/longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-contex.md",
           "title": "LongBench Pro: A More Realistic and Comprehensive Bilingual Long-Context Evaluation Benchmark (Chen et al., Jan 2026)",
           "description": "Source of 750 English tasks \u2192 2250 candidate trajectories \u2192 1072 filtered \u2192 SFT samples used to train RLM-Qwen3-8B",
           "ingested": "2026-04-27"
@@ -84015,10 +84107,10 @@
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 555
+      "relationship_count": 557
     },
     "ai-models": {
-      "page_count": 49,
+      "page_count": 50,
       "relationship_count": 161
     },
     "devops": {
@@ -84062,7 +84154,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 80,
+      "page_count": 81,
       "relationship_count": 0
     },
     "agent-config": {
@@ -88882,6 +88974,7 @@
       "domains/ai-models/concept-long-context-evaluation-benchmarks",
       "longbench-v2-towards-deeper-understanding-and-reasoning-on-realistic-long-contex",
       "sources/ai-models/src-251224601-recursive-language-models",
+      "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
       "sources/src-a-new-ai-model-just-dropped-with-a-crazy-claim",
       "sources/src-alexzhang13rlm",
       "sources/src-arxiv-recursive-language-models",
@@ -90459,6 +90552,7 @@
       "sources/ai-models/src-anthropic-natural-language-autoencoders-interpretability-2026-05-07",
       "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15",
       "sources/ai-models/src-anthropic-spacex-colossus-claude-code-limits-doubled-2026-05-06",
+      "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
       "sources/ai-models/src-gemini-spark-intelligence-google-agent-tier-2026-05-12-14",
       "sources/ai-models/src-gpt-5-5-instant-chatgpt-default-2026-05-05",
@@ -90655,11 +90749,13 @@
     ],
     "benchmarks": [
       "domains/ai-models/concept-long-context-evaluation-benchmarks",
+      "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards"
     ],
     "aggregation": [
       "domains/ai-models/concept-long-context-evaluation-benchmarks",
       "lessons/03_validated/knowledge-systems/the-wiki-is-a-hub-not-a-silo",
+      "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
       "sources/tools-integration/src-oolong-and-longbench-pro-long-context-benchmarks-rlm-anchors"
     ],
     "effective-context-length": [
@@ -90668,6 +90764,7 @@
     "inference-time-scaling": [
       "domains/ai-models/concept-long-context-evaluation-benchmarks",
       "sources/ai-models/src-251224601-recursive-language-models",
+      "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
       "sources/src-arxiv-recursive-language-models"
     ],
     "benchmark-design": [
@@ -91451,6 +91548,7 @@
     ],
     "oolong": [
       "domains/cross-domain/rlm-qwen3-6-27b-fine-tune-operations-plan",
+      "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
       "sources/tools-integration/src-oolong-and-longbench-pro-long-context-benchmarks-rlm-anchors",
       "sources/tools-integration/src-oolong-paper-deep-dive-synth-real-leaderboard-cmu-frontier-fails-128k",
       "sources/tools-integration/src-rlm-empirical-findings-oolong-browsecomp-rlm-qwen3-8b",
@@ -91458,6 +91556,7 @@
     ],
     "browsecomp-plus": [
       "domains/cross-domain/rlm-qwen3-6-27b-fine-tune-operations-plan",
+      "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
       "sources/tools-integration/src-browsecomp-plus-and-longbench-v2-rlm-table-1-benchmarks",
       "sources/tools-integration/src-browsecomp-plus-paper-deep-dive-fixed-corpus-table-1-oracle-citation-quality",
       "sources/tools-integration/src-rlm-empirical-findings-oolong-browsecomp-rlm-qwen3-8b",
@@ -91465,6 +91564,7 @@
     ],
     "longbench-v2": [
       "domains/cross-domain/rlm-qwen3-6-27b-fine-tune-operations-plan",
+      "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
       "sources/tools-integration/src-browsecomp-plus-and-longbench-v2-rlm-table-1-benchmarks",
       "sources/tools-integration/src-longbench-v2-paper-deep-dive-503-samples-17-models-o1-preview-beats-humans"
     ],
@@ -97248,6 +97348,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-17T153432",
       "log/ops/reports/ALERT-cleared-2026-12-18T131508",
       "log/ops/reports/ALERT-cleared-2026-12-21T115047",
+      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -97354,6 +97455,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-17T153432",
       "log/ops/reports/ALERT-cleared-2026-12-18T131508",
       "log/ops/reports/ALERT-cleared-2026-12-21T115047",
+      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -97475,6 +97577,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-17T153432",
       "log/ops/reports/ALERT-cleared-2026-12-18T131508",
       "log/ops/reports/ALERT-cleared-2026-12-21T115047",
+      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
@@ -99385,7 +99488,8 @@
       "sources/tools-integration/src-rlm-paper-deep-dive-table-1-training-recipe-six-observations"
     ],
     "arxiv-abstract": [
-      "sources/ai-models/src-251224601-recursive-language-models"
+      "sources/ai-models/src-251224601-recursive-language-models",
+      "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong"
     ],
     "claude-opus-4-6": [
       "sources/ai-models/src-anthropic-claude-opus-4-7-release-2026-04-16",
@@ -99593,6 +99697,10 @@
     ],
     "operator-stack-direct": [
       "sources/ai-models/src-anthropic-spacex-colossus-claude-code-limits-doubled-2026-05-06"
+    ],
+    "rlm-table-1": [
+      "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
+      "sources/tools-integration/src-browsecomp-plus-and-longbench-v2-rlm-table-1-benchmarks"
     ],
     "frontier-llm": [
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
@@ -102634,9 +102742,6 @@
     "jimmy-lin": [
       "sources/tools-integration/src-browsecomp-plus-and-longbench-v2-rlm-table-1-benchmarks",
       "sources/tools-integration/src-browsecomp-plus-paper-deep-dive-fixed-corpus-table-1-oracle-citation-quality"
-    ],
-    "rlm-table-1": [
-      "sources/tools-integration/src-browsecomp-plus-and-longbench-v2-rlm-table-1-benchmarks"
     ],
     "fixed-corpus": [
       "sources/tools-integration/src-browsecomp-plus-and-longbench-v2-rlm-table-1-benchmarks"

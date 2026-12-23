@@ -23,7 +23,7 @@ sources:
   - id: longbench-pro-paper
     type: paper
     url: https://arxiv.org/abs/2601.02872
-    file: raw/articles/260102872-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-contex.md
+    file: raw/articles/longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-contex.md
     title: "LongBench Pro: A More Realistic and Comprehensive Bilingual Long-Context Evaluation Benchmark (Chen et al., Jan 2026)"
     description: "Source of 750 English tasks → 2250 candidate trajectories → 1072 filtered → SFT samples used to train RLM-Qwen3-8B"
     ingested: 2026-04-27

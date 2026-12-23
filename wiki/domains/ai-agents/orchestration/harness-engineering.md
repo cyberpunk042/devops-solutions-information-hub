@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-23
 sources:
   - id: src-harness-engineering-article
     type: article
@@ -32,6 +32,16 @@ tags: [harness-engineering, guardrails, plan-work-review, runtime-safety, agent-
 ---
 
 # Harness Engineering
+
+> [!info] Dated update — 2026-12-23: harness ecosystem expanded to 10+ implementations
+> This page froze on 2026-04-10 with convergence claims across claude-code, claude-code-harness, superpowers, and OpenFleet. Since then the 2026 agentic-coding landscape has diversified substantially:
+> - **OpenCode** (95K+ GitHub stars, 75+ LLM providers, Go binary) activated as operator's immediate-substitute for Claude Code per the resilience playbook; LSP-native, multi-session, Build/Plan Tab toggle
+> - **Harness Landscape 2026** synthesis (updated 2026-04-23) documents 11 major harnesses; OpenCode, Codex CLI, Aider, Cline, Cursor, Gemini CLI, Continue, Crush, Goose all converge on the 5-verb pattern
+> - **Ollama Cloud** verified 2026-04-23: kimi-k2.6, deepseek-v4-flash (1M context), glm-5/5.1, gemini-3-flash-preview available for BYOM workflows
+> - **AGENTS.md** emerging as cross-tool Agent Skills standard (readable by both Claude Code and OpenCode); no lock-in at harness or model layer
+> - **Level 3 gap persists**: no PreToolUse hooks for stage-gate enforcement; R01-R13 remain design reference, not deployed
+>
+> The convergence thesis holds — when 11+ independent frameworks (Claude Code, Claude Code Harness, OpenCode, OpenFleet, Superpowers, Spec Kit, gstack, Get Shit Done, BMAD-METHOD, OpenSpec, Compound Engineering) arrive at Plan → Work → Review with runtime enforcement, the pattern is structural. See [[src-opencode-harness-features|OpenCode Harness Features (2026)]] and [[src-agentic-coding-harness-landscape-2026|Agentic Coding Harness Landscape 2026]] for current ecosystem detail.
 
 ## Summary
 
@@ -211,6 +221,8 @@ The cost asymmetry is why autonomous systems need proactive enforcement. In an i
 - EXTENDS: [[claude-code-skills|Claude Code Skills]]
 - BUILDS ON: [[claude-code|Claude Code]]
 - PARALLELS: [[openfleet|OpenFleet]]
+- PARALLELS: [[src-opencode-harness-features|OpenCode Harness Features (2026)]] — second activated harness in operator stack
+- RELATES TO: [[src-agentic-coding-harness-landscape-2026|Agentic Coding Harness Landscape 2026]] — 11-harness ecosystem comparison
 - RELATES TO: [[immune-system-rules|Immune System Rules]]
 - RELATES TO: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 - RELATES TO: [[mcp-integration-architecture|MCP Integration Architecture]]
@@ -225,6 +237,8 @@ The cost asymmetry is why autonomous systems need proactive enforcement. In an i
 [[claude-code-skills|Claude Code Skills]]
 [[claude-code|Claude Code]]
 [[openfleet|OpenFleet]]
+[[OpenCode Harness Features (2026)]]
+[[src-agentic-coding-harness-landscape-2026|Agentic Coding Harness Landscape 2026]]
 [[immune-system-rules|Immune System Rules]]
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 [[mcp-integration-architecture|MCP Integration Architecture]]
