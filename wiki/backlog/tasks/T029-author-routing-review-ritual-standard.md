@@ -79,3 +79,4 @@ python3 -m tools.pipeline post
 [[e011-m005-routing-metric-and-review-ritual|e011-m005-routing-metric-and-review-ritual]]
 [[E011-routing-integration-aicp-tiers|E011-routing-integration-aicp-tiers]]
 [[T028-add-routing-report-cli-command|T028-add-routing-report-cli-command]]
+[[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]

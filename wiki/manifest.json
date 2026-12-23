@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T06:20:49.561439+00:00",
+  "generated": "2026-12-23T07:50:04.525525+00:00",
   "stats": {
-    "pages": 1304,
+    "pages": 1306,
     "domains": 26,
     "sources": 336,
     "comparisons": 14,
-    "relationships": 4716,
-    "tags_unique": 4626,
+    "relationships": 4729,
+    "tags_unique": 4630,
     "layers": {
       "3": 8,
       "5": 40,
@@ -15,10 +15,10 @@
       "1": 232,
       "4": 90,
       "0": 1,
-      "spine": 84
+      "spine": 85
     },
     "maturity": {
-      "seed": 454,
+      "seed": 455,
       "growing": 348,
       "mature": 23
     }
@@ -7288,7 +7288,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -7671,7 +7671,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -7695,6 +7695,10 @@
       "derived_from": [],
       "aliases": [],
       "relationships": [
+        {
+          "verb": "VERIFIED BY",
+          "target": "T043 verification run log"
+        },
         {
           "verb": "PART OF",
           "target": "e010-m004-model-weights-inventory"
@@ -42295,6 +42299,55 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-23-inventory-models-script-verification.md",
+      "slug": "log/2026-12-23-inventory-models-script-verification",
+      "title": "T043 Verification Run Log \u2014 tools/inventory_models.sh",
+      "type": "note",
+      "domain": "knowledge-systems",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "note",
+        "completion",
+        "t043",
+        "e010",
+        "inventory",
+        "shellcheck",
+        "verification",
+        "models",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "t043-author-inventory-models-script",
+          "type": "wiki",
+          "file": "wiki/backlog/tasks/T043-author-inventory-models-script.md"
+        },
+        {
+          "id": "e010-m004-model-weights-inventory",
+          "type": "wiki",
+          "file": "wiki/backlog/modules/e010-m004-model-weights-inventory.md"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "VERIFIES",
+          "target": "T043 \u2014 Author tools/inventory_models.sh"
+        },
+        {
+          "verb": "PART OF",
+          "target": "E010-M004 \u2014 Model Weights Inventory Tool and Manifest"
+        }
+      ]
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -42637,8 +42690,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T01:10:51-0500",
-      "updated": "2026-12-23T01:10:51-0500",
+      "created": "2026-12-23T02:40:51-0500",
+      "updated": "2026-12-23T02:40:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44306,8 +44359,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T01:10:51-0500",
-      "updated": "2026-12-23T01:10:51-0500",
+      "created": "2026-12-23T02:40:51-0500",
+      "updated": "2026-12-23T02:40:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -80891,6 +80944,116 @@
       ]
     },
     {
+      "path": "spine/standards/aicp-fallback-chain.md",
+      "slug": "spine/standards/aicp-fallback-chain",
+      "title": "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard",
+      "type": "concept",
+      "domain": "cross-domain",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "standard",
+        "spine",
+        "aicp",
+        "fallback-chain",
+        "circuit-breaker",
+        "failover",
+        "reliability",
+        "routing",
+        "k2-6",
+        "openrouter",
+        "local-inference",
+        "tier-cascade"
+      ],
+      "sources": [
+        {
+          "id": "e011-m004-circuit-breakers-and-fallback-chain",
+          "type": "wiki",
+          "file": "wiki/backlog/modules/e011-m004-circuit-breakers-and-fallback-chain.md",
+          "title": "E011 M004 \u2014 Circuit Breakers and Fallback Chain (module spec, 2026-04-22)"
+        },
+        {
+          "id": "e011-routing-integration-aicp-tiers",
+          "type": "wiki",
+          "file": "wiki/backlog/epics/pre-milestone/E011-routing-integration-aicp-tiers.md",
+          "title": "E011 \u2014 Routing Integration (AICP Tiers Updated for K2.6 + Local Stack)"
+        },
+        {
+          "id": "aicp-circuit-breaker",
+          "type": "project",
+          "project": "aicp",
+          "path": "aicp/core/circuit_breaker.py",
+          "title": "AICP CircuitBreaker class (CLOSED/OPEN/HALF_OPEN)"
+        },
+        {
+          "id": "aicp-controller",
+          "type": "project",
+          "project": "aicp",
+          "path": "aicp/core/controller.py",
+          "title": "AICP Controller (breaker wiring, backend selection)"
+        },
+        {
+          "id": "t026-document-aicp-fallback-chain-standard",
+          "type": "wiki",
+          "file": "wiki/backlog/tasks/T026-document-aicp-fallback-chain-standard.md",
+          "title": "T026 \u2014 Document AICP Fallback Chain as Standard Page (authoring task)"
+        }
+      ],
+      "layer": "spine",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "AICP Fallback Chain",
+        "5-Tier Backend Cascade",
+        "aicp-fallback-chain"
+      ],
+      "relationships": [
+        {
+          "verb": "PART OF",
+          "target": "E011 \u2014 Routing Integration (AICP Tiers Updated for K2.6 + Local Stack)"
+        },
+        {
+          "verb": "PART OF",
+          "target": "E011 M004 \u2014 Circuit Breakers and Fallback Chain"
+        },
+        {
+          "verb": "DERIVED FROM",
+          "target": "T026 \u2014 Document AICP Fallback Chain as Standard Page"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "T023 \u2014 Per-Backend circuit_breaker Config"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "T024 \u2014 Extend build_breakers() for per_backend Overrides"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "E011 M005 \u2014 Routing-Split Metric and Weekly Review Ritual"
+        },
+        {
+          "verb": "COMPLEMENTS",
+          "target": "T029 \u2014 Author Routing Review Ritual Standard"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "AI Authority-Partition Patterns \u2014 Permission Tiers + Hook-Readable Active State"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Sovereign-OS current models & active profile (2026-12)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "AICP"
+        }
+      ]
+    },
+    {
       "path": "spine/standards/comparison-page-standards.md",
       "slug": "spine/standards/comparison-page-standards",
       "title": "Comparison Page Standards",
@@ -82904,11 +83067,11 @@
   "domains": {
     "backlog": {
       "page_count": 125,
-      "relationship_count": 632
+      "relationship_count": 633
     },
     "cross-domain": {
-      "page_count": 403,
-      "relationship_count": 2090
+      "page_count": 404,
+      "relationship_count": 2100
     },
     "ai-agents": {
       "page_count": 151,
@@ -82943,8 +83106,8 @@
       "relationship_count": 60
     },
     "knowledge-systems": {
-      "page_count": 37,
-      "relationship_count": 209
+      "page_count": 38,
+      "relationship_count": 211
     },
     "build-pipeline": {
       "page_count": 1,
@@ -83599,6 +83762,7 @@
       "log/2026-04-09/models/2026-04-09-directive-model-quality-links-schema",
       "log/2026-04-09/models/2026-04-09-directive-models-are-not-documents",
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
+      "log/2026-12-23-inventory-models-script-verification",
       "spine/references/model-registry",
       "spine/super-model/super-model"
     ],
@@ -83864,7 +84028,8 @@
       "patterns/03_validated/architecture/gateway-centric-routing",
       "spine/goldilocks-flow",
       "spine/references/ai-model-provider-harness-decision-matrix-2026",
-      "spine/references/open-model-evaluation-framework"
+      "spine/references/open-model-evaluation-framework",
+      "spine/standards/aicp-fallback-chain"
     ],
     "flow": [
       "backlog/epics/milestone-v2/e014-goldilocks-navigable-system-identity-to-action-in-continuous-flow",
@@ -84280,7 +84445,8 @@
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards",
       "sources/src-aicp-postmortem-2026-04-24-k26-local-wrong-path",
       "sources/src-aicp-session-2026-04-24-conversation-log",
-      "sources/src-aicp-session-2026-04-24-handoff"
+      "sources/src-aicp-session-2026-04-24-handoff",
+      "spine/standards/aicp-fallback-chain"
     ],
     "aicp": [
       "backlog/epics/pre-milestone/E001-local-inference-engine",
@@ -84360,7 +84526,8 @@
       "spine/models/ecosystem/model-ecosystem",
       "spine/references/2026-consumer-hardware-ai-stack",
       "spine/references/second-brain-custom-model-strategy",
-      "spine/references/wsl-ubuntu-migration-handoff"
+      "spine/references/wsl-ubuntu-migration-handoff",
+      "spine/standards/aicp-fallback-chain"
     ],
     "localai": [
       "backlog/epics/pre-milestone/E001-local-inference-engine",
@@ -84788,7 +84955,8 @@
       "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm",
       "sources/tools-integration/src-ollama-cloud-top-tier-slow-empirical-observation-and-subscription-vs-per-token-tradeoff-2026-05-06",
       "spine/references/ai-infrastructure-decision-framework-2026",
-      "spine/references/provider-pricing-monitoring-operations-plan"
+      "spine/references/provider-pricing-monitoring-operations-plan",
+      "spine/standards/aicp-fallback-chain"
     ],
     "kimi-k2-6": [
       "backlog/epics/pre-milestone/E007-openrouter-deadline-de-risk",
@@ -85003,7 +85171,8 @@
       "log/2026-04-23-k2-6-q2-download-complete",
       "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm",
       "spine/references/ai-infrastructure-decision-framework-2026",
-      "spine/references/ai-model-provider-harness-decision-matrix-2026"
+      "spine/references/ai-model-provider-harness-decision-matrix-2026",
+      "spine/standards/aicp-fallback-chain"
     ],
     "circuit-breaker": [
       "backlog/epics/pre-milestone/E011-routing-integration-aicp-tiers",
@@ -85014,7 +85183,8 @@
       "patterns/01_drafts/per-backend-circuit-breaker-with-failover-chain",
       "runbooks/responder-circuit-breaker-tripped",
       "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
-      "sources/src-devops-control-plane-architecture"
+      "sources/src-devops-control-plane-architecture",
+      "spine/standards/aicp-fallback-chain"
     ],
     "custom-models": [
       "backlog/epics/pre-milestone/E012-custom-model-library-unsloth-loras"
@@ -85936,6 +86106,7 @@
       "backlog/tasks/T026-document-aicp-fallback-chain-standard",
       "backlog/tasks/T029-author-routing-review-ritual-standard",
       "backlog/tasks/T055-draft-harness-contract-outline",
+      "spine/standards/aicp-fallback-chain",
       "spine/standards/harness-contract"
     ],
     "doctrine": [
@@ -85956,7 +86127,8 @@
       "log/2026-04-22-wsl-migration-to-ubuntu-24-04",
       "log/2026-04-23-e010-m002-mount-complete",
       "log/2026-04-23-ram-upgrade-48gb-wsl",
-      "log/2026-04-23-vhdx-attach-procedure-and-hcs-fix"
+      "log/2026-04-23-vhdx-attach-procedure-and-hcs-fix",
+      "log/2026-12-23-inventory-models-script-verification"
     ],
     "memory": [
       "backlog/modules/e010-m001-64gb-ram-install-and-verify",
@@ -86009,7 +86181,8 @@
     ],
     "inventory": [
       "backlog/modules/e010-m004-model-weights-inventory",
-      "backlog/tasks/T043-author-inventory-models-script"
+      "backlog/tasks/T043-author-inventory-models-script",
+      "log/2026-12-23-inventory-models-script-verification"
     ],
     "weights": [
       "backlog/modules/e010-m004-model-weights-inventory"
@@ -86086,7 +86259,8 @@
       "backlog/tasks/T022-implement-fast-tcp-probe-is-available",
       "patterns/01_drafts/per-backend-circuit-breaker-with-failover-chain",
       "sources/ai-infrastructure/src-aicp-4-tier-router-with-profiles-2026-04-18",
-      "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19"
+      "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
+      "spine/standards/aicp-fallback-chain"
     ],
     "reliability": [
       "backlog/modules/e011-m004-circuit-breakers-and-fallback-chain",
@@ -86096,7 +86270,8 @@
       "patterns/01_drafts/per-backend-circuit-breaker-with-failover-chain",
       "patterns/01_drafts/per-day-jsonl-dlq-with-retry-budget",
       "patterns/03_validated/architecture/deterministic-shell-llm-core",
-      "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19"
+      "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
+      "spine/standards/aicp-fallback-chain"
     ],
     "metrics": [
       "backlog/modules/e011-m005-routing-metric-and-review-ritual",
@@ -86867,7 +87042,8 @@
     ],
     "fallback-chain": [
       "backlog/tasks/T025-fallback-chain-integration-test",
-      "backlog/tasks/T026-document-aicp-fallback-chain-standard"
+      "backlog/tasks/T026-document-aicp-fallback-chain-standard",
+      "spine/standards/aicp-fallback-chain"
     ],
     "integration-test": [
       "backlog/tasks/T025-fallback-chain-integration-test"
@@ -86882,6 +87058,7 @@
       "lessons/01_drafts/saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work",
       "lessons/03_validated/methodology-quality/never-present-speculation-as-fact",
       "lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them",
+      "log/2026-12-23-inventory-models-script-verification",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "sources/ai-agents/src-openarms-all-distilled-lessons",
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug"
@@ -87661,6 +87838,7 @@
       "spine/models/quality/model-sfif-architecture",
       "spine/references/2026-consumer-hardware-ai-stack",
       "spine/references/model-registry",
+      "spine/standards/aicp-fallback-chain",
       "spine/standards/harness-contract",
       "spine/super-model/enforcement-hierarchy",
       "spine/super-model/goldilocks-protocol",
@@ -93278,7 +93456,8 @@
       "log/2026-04-23-vhdx-attach-procedure-and-hcs-fix",
       "log/2026-05-15-research-watch-opus-4-7-source-synthesis-shipped-end-to-end",
       "log/2026-05-16-ck-bootstrap-execution-batch-1",
-      "log/2026-05-16-ck-bootstrap-execution-batch-2"
+      "log/2026-05-16-ck-bootstrap-execution-batch-2",
+      "log/2026-12-23-inventory-models-script-verification"
     ],
     "poc": [
       "log/2026-04-22-openrouter-k2-6-day-1-setup-procedure",
@@ -93295,6 +93474,7 @@
       "log/2026-04-23-ram-upgrade-48gb-wsl",
       "log/2026-04-23-vhdx-attach-procedure-and-hcs-fix",
       "log/2026-05-05-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipl",
+      "log/2026-12-23-inventory-models-script-verification",
       "spine/standards/note-page-standards"
     ],
     "ubuntu-20-04": [
@@ -95942,6 +96122,15 @@
     ],
     "bug-report": [
       "log/2026-12-12-claude-code-hook-stamp-bug-cached-settings-local-hot-reload"
+    ],
+    "t043": [
+      "log/2026-12-23-inventory-models-script-verification"
+    ],
+    "shellcheck": [
+      "log/2026-12-23-inventory-models-script-verification"
+    ],
+    "evolution-agent": [
+      "log/2026-12-23-inventory-models-script-verification"
     ],
     "correction": [
       "log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p",
@@ -103533,6 +103722,9 @@
     "ml-workstation": [
       "spine/references/wsl-ubuntu-migration-handoff"
     ],
+    "tier-cascade": [
+      "spine/standards/aicp-fallback-chain"
+    ],
     "cursor-state-folder": [
       "spine/standards/cursor-state-folder-standards-common-cross-project-runtime-state-surface"
     ],
@@ -104019,6 +104211,12 @@
       "target": "AGENTS.md",
       "referenced_by": [
         "VoltAgent/awesome-design-md"
+      ]
+    },
+    {
+      "target": "AI Authority-Partition Patterns \u2014 Permission Tiers + Hook-Readable Active State",
+      "referenced_by": [
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
       ]
     },
     {
@@ -104990,6 +105188,12 @@
       ]
     },
     {
+      "target": "E010-M004 \u2014 Model Weights Inventory Tool and Manifest",
+      "referenced_by": [
+        "T043 Verification Run Log \u2014 tools/inventory_models.sh"
+      ]
+    },
+    {
       "target": "E010-storage-and-hardware-enablement",
       "referenced_by": [
         "E008 \u2014 Local K2.6 Offline Frontier Tier (KTransformers on /dev/sdd)",
@@ -105003,6 +105207,18 @@
         "T008 \u2014 Verify /dev/sdd Filesystem (blkid + fsck -n, non-destructive)",
         "T041 \u2014 Author operator-workstation-storage-tiering.md Reference Page",
         "T043 \u2014 Author tools/inventory_models.sh (idempotent, markdown + JSON)"
+      ]
+    },
+    {
+      "target": "E011 M004 \u2014 Circuit Breakers and Fallback Chain",
+      "referenced_by": [
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
+      ]
+    },
+    {
+      "target": "E011 \u2014 Routing Integration",
+      "referenced_by": [
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
       ]
     },
     {
@@ -107177,7 +107393,8 @@
     {
       "target": "Sovereign-OS current models & active profile",
       "referenced_by": [
-        "Local LLM Quantization"
+        "Local LLM Quantization",
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
       ]
     },
     {
@@ -108262,9 +108479,21 @@
       ]
     },
     {
+      "target": "T023 \u2014 Per-Backend circuit_breaker Config",
+      "referenced_by": [
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
+      ]
+    },
+    {
       "target": "T023-add-per-backend-circuit-breaker-config",
       "referenced_by": [
         "T024 \u2014 Extend build_breakers() to Honor per_backend Overrides"
+      ]
+    },
+    {
+      "target": "T024 \u2014 Extend build_breakers() for per_backend Overrides",
+      "referenced_by": [
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
       ]
     },
     {
@@ -108289,6 +108518,18 @@
       "target": "T030-verify-cuda-toolchain",
       "referenced_by": [
         "T031 \u2014 Create Dedicated venv at /home/jfortin/ktransformers-env/"
+      ]
+    },
+    {
+      "target": "T043 verification run log",
+      "referenced_by": [
+        "T043 \u2014 Author tools/inventory_models.sh (idempotent, markdown + JSON)"
+      ]
+    },
+    {
+      "target": "T043 \u2014 Author tools/inventory_models.sh",
+      "referenced_by": [
+        "T043 Verification Run Log \u2014 tools/inventory_models.sh"
       ]
     },
     {

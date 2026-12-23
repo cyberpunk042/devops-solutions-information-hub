@@ -110,6 +110,8 @@ Every page type has its own standards doc with: section-by-section quality bar, 
 - [Second-Brain Custom Model — Training Strategy and Roadmap](references/second-brain-custom-model-strategy.md) — With the 2026 consumer-hardware AI stack in place (Unsloth training · gpt-oss / Qwen / Qwopus bases · llama
 - [Operations Plan — Second Brain Integration Chain — Complete Walkthrough](references/second-brain-integration-chain.md) — Complete step-by-step chain for integrating ANY project with the second brain
 - [WSL Ubuntu-24.04 Migration Handoff (pickup-cold procedure)](references/wsl-ubuntu-migration-handoff.md) — This page is the **pickup-cold procedure** for any AI session (or the operator after an absence) that lands in the Po...
+- [AICP Fallback Chain — The 5-Tier Backend Cascade Standard](standards/aicp-fallback-chain.md) — The AICP fallback chain is the **ordered backend cascade** the router walks when
+the complexity-scored backend is una...
 - [Comparison Page Standards](standards/comparison-page-standards.md) — Standards for comparison pages — structured evaluations of alternatives across multiple criteria
 - [Concept Page Standards](standards/concept-page-standards.md) — Standards for concept pages — the most common page type in the wiki (114 pages as of 2026-04-28)
 - [Cursor State Folder Standards (`.cursor/`) — Common Cross-Project Runtime State Surface for /view · /questions · vision · focus · trace](standards/cursor-state-folder-standards-common-cross-project-runtime-state-surface.md) — The **`
@@ -147,4 +149,4 @@ Every page type has its own standards doc with: section-by-section quality bar, 
 
 ## Tags
 
-`standards`, `spine`, `quality`, `exemplar`, `model`, `page-type`, `reference`, `methodology`, `domain-overview`, `gold-standard`, `navigation`, `learning-path`, `anti-patterns`, `aicp`, `skills`, `concept`, `second-brain`, `ecosystem`, `integration`, `sub-model`
+`standards`, `spine`, `quality`, `exemplar`, `model`, `page-type`, `reference`, `methodology`, `domain-overview`, `gold-standard`, `navigation`, `learning-path`, `aicp`, `anti-patterns`, `skills`, `concept`, `second-brain`, `ecosystem`, `integration`, `sub-model`

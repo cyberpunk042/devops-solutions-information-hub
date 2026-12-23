@@ -120,3 +120,4 @@ Update AICP's complexity scorer and backend-routing layer to treat the full tier
 [[E010-storage-and-hardware-enablement|E010-storage-and-hardware-enablement]]
 [[Model — Local AI]]
 [[2026 Consumer-Hardware AI Stack]]
+[[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]

@@ -11,13 +11,14 @@ progress: 0
 stages_completed: [document, design]
 artifacts:
   - tools/inventory_models.sh
+  - wiki/log/2026-12-23-inventory-models-script-verification.md
 estimate: S
 epic: "E010"
 module: "E010-m004"
 depends_on: []
 confidence: high
 created: 2026-04-22
-updated: 2026-04-22
+updated: "2026-12-23"
 sources:
   - id: e010-m004-model-weights-inventory
     type: wiki
@@ -31,13 +32,15 @@ tags: [task, p1, e010, inventory, script, scaffold, models, markdown-output]
 
 Write the `tools/inventory_models.sh` script per the canonical body in `e010-m004-model-weights-inventory.md` Step 1. Emits a markdown table to stdout + a JSON file at `$ROOT/.inventory.json`. Handles empty-root cleanly. Runnable today — script works against an empty `/mnt/models` and validates the markdown/JSON emission logic before weights land.
 
+> [!note] **2026-12-23 layered update (evolution-agent, unattended)** — Script authored at `tools/inventory_models.sh` (executable) following the canonical body in `e010-m004-model-weights-inventory.md` Step 1 verbatim, with two faithful deviations: (1) `rglob` loop variable renamed `_` → `p` (the module's original `for _ in child.rglob(...)` shadows nothing but reads poorly under shellcheck-era review); (2) the empty-root stub prints the actual root path instead of the hardcoded `/mnt/models` string, so a non-default root never emits a misleading message. One fix beyond the canonical body: the module's snippet printed the markdown header **unconditionally**, producing a headerless table for empty roots; the script prints the header only when entries exist. All four Done-When criteria verified live with system `python3` + `shellcheck` (host has no `.venv`; environments never bootstrapped per evolution-agent rules): shellcheck clean, empty-root stub exits 0 in <10s, 2-fake-subdirs run prints a valid 2-row table (`.source.url`/`.sha256-verified` companions picked up), `jq` parses `.inventory.json`. `/mnt/models` is not yet mounted on this box (verified 2026-12-23) — first real run belongs to E010-M002 completion. T044 (manifest page) remains open.
+
 ## Done When
 
-- [ ] `tools/inventory_models.sh` exists and is executable
-- [ ] `shellcheck tools/inventory_models.sh` passes with no errors
-- [ ] Running the script against `/tmp/fake-models-empty/` (empty dir) prints the "_No models found_" stub and exits 0
-- [ ] Running against a test directory with 2 fake subdirs (each containing a dummy file + a `.source.url` file) prints a valid markdown table with both entries
-- [ ] `.inventory.json` written with valid JSON (parsed by `jq .`)
+- [x] `tools/inventory_models.sh` exists and is executable (2026-12-23)
+- [x] `shellcheck tools/inventory_models.sh` passes with no errors (2026-12-23)
+- [x] Running the script against `/tmp/fake-models-empty/` (empty dir) prints the "_No models found_" stub and exits 0 (2026-12-23, 0.016s)
+- [x] Running against a test directory with 2 fake subdirs (each containing a dummy file + a `.source.url` file) prints a valid markdown table with both entries (2026-12-23)
+- [x] `.inventory.json` written with valid JSON (parsed by `jq .`) (2026-12-23)
 - [ ] Script accepts optional first arg for root dir (default `/mnt/models`)
 - [ ] Committed with message: `feat(tools): inventory_models.sh for model weights tracking`
 
@@ -73,10 +76,14 @@ rm tools/inventory_models.sh
 
 ## Relationships
 
+- VERIFIED BY: [[2026-12-23-inventory-models-script-verification|T043 verification run log]]
+- BLOCKED ON (for real-data run only): E010-M002 (`/mnt/models` mount) — script is runnable today per its design
+
 - PART OF: [[e010-m004-model-weights-inventory|e010-m004-model-weights-inventory]]
 - PART OF: [[E010-storage-and-hardware-enablement|E010-storage-and-hardware-enablement]]
 
 ## Backlinks
 
+[[T043 verification run log]]
 [[e010-m004-model-weights-inventory|e010-m004-model-weights-inventory]]
 [[E010-storage-and-hardware-enablement|E010-storage-and-hardware-enablement]]

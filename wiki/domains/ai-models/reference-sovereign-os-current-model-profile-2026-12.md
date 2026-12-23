@@ -203,4 +203,5 @@ profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
 
 ## Backlinks
 
+[[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]
 [[local-llm-quantization|Local LLM Quantization]]

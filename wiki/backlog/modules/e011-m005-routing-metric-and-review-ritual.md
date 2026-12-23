@@ -203,3 +203,4 @@ git checkout -- aicp/cli/main.py aicp/core/metrics.py
 [[E011-routing-integration-aicp-tiers|E011-routing-integration-aicp-tiers]]
 [[e011-m002-k2-6-openrouter-backend-adapter|e011-m002-k2-6-openrouter-backend-adapter]]
 [[e011-m004-circuit-breakers-and-fallback-chain|e011-m004-circuit-breakers-and-fallback-chain]]
+[[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]
