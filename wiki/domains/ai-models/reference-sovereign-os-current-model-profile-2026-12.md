@@ -9,7 +9,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-23
 sources:
   - id: sovereign-os-repo-live-2026-12-21
     type: observation
@@ -98,6 +98,21 @@ RTX 5090 32 GB + RTX 4090 24 GB). |
 good models (Qwen4 both GPU tiers), but the rule stands: verify serving state
 by probing processes/`/v1/models`, and never read the static env files as
 reality. Do not present any serving table as a quality endorsement.
+
+**Re-verification 2026-12-23 (evolution-agent, on the box):** serving plane
+unchanged — oracle `:8083` gpu-oracle Qwen4 NVFP4 (vLLM, pid 22140, max_model_len
+524288), logic `:8082` gpu-logic Qwen4-35B-A3B GGUF (llama-server pid 21985),
+pulse `:8081` BitNet b1.58 2B i2_s (llama-server pid 21838, up since Dec 18),
+embed/rerank `:8084/:8085` BAAI bge-m3 + bge-reranker-v2-m3 (vLLM); active profile
+still `qwen4-nvfp4-dual-candidate`; three-card fleet still RTX PRO 6000 Blackwell
+Max-Q 96 GB + RTX 5090 + RTX 4090 (nvidia-smi). Bonsai 2.5 vault files unchanged
+(Q2_0 7.7 GB + Q2_0-mtp 7.9 GB + mmproj-Q8_0 0.6 GB); still NOT serving — zero
+bonsai processes; `bonsai-27b-test` remains benchmark-only. Old
+`Ternary-Bonsai-27B-dspark` 59 GB dir still on disk (retirement still queued).
+**Draft-accel note:** the Bonsai 2.5 MTP draft head that sits on the 5090-capable
+logic path is a real, shipping speculative-decoding path (1.5–1.8× decode on
+NVIDIA GPUs, per PrismML) — see [[concept-speculative-decoding-block-diffusion]]
+for the layered 2026-12-23 update; DFlash itself is still OFF (no dflash binary).
 
 Repo-side corroboration (verified 2026-12-21): `qwen38-flash-next-256k` carries
 `readiness: ready` (passed 128K/230K retrieval + OpenClaw tool checks
@@ -199,7 +214,7 @@ profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
 - GROUNDS [[sovereign-os — Identity Profile|sovereign-os Identity Profile]] live-inference section.
 - SUPERSEDES (live routing) [[reference-local-model-routing-catalog|Local Model Routing Catalog]].
 - PART OF [[two-ultimate-solutions-canonical-index|Two ultimate solutions index]].
-- RELATED [[concept-speculative-decoding-block-diffusion|DFlash / block-diffusion spec-decode]] — still OFF on this box (no dflash binary); 4090 draft-accel role dormant.
+- RELATED [[concept-speculative-decoding-block-diffusion|DFlash / block-diffusion spec-decode]] — still OFF on this box (no dflash binary); 4090 draft-accel role dormant. Note: Bonsai 2.5's built-in MTP draft head IS a shipping speculative-decoding path on this box's future logic tier (downloaded, not yet serving) — see the concept page's 2026-12-23 update.
 
 ## Backlinks
 

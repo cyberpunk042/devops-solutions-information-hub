@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T18:20:12.452856+00:00",
+  "generated": "2026-12-23T19:05:40.178346+00:00",
   "stats": {
-    "pages": 1318,
+    "pages": 1320,
     "domains": 26,
-    "sources": 339,
+    "sources": 341,
     "comparisons": 14,
-    "relationships": 4764,
-    "tags_unique": 4656,
+    "relationships": 4767,
+    "tags_unique": 4662,
     "layers": {
       "3": 8,
       "5": 40,
@@ -18,7 +18,7 @@
       "spine": 86
     },
     "maturity": {
-      "seed": 463,
+      "seed": 465,
       "growing": 348,
       "mature": 23
     }
@@ -13704,7 +13704,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-05-15",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -13732,6 +13732,12 @@
           "type": "wiki",
           "file": "wiki/sources/src-sain-01-sovereign-node-spec.md",
           "title": "Synthesis \u2014 SAIN-01 Sovereign AI Node Master Specification"
+        },
+        {
+          "id": "prismml-bonsai-mtp-speculative-2026-12-23",
+          "type": "web",
+          "url": "https://github.com/PrismML-Eng/Bonsai-demo/blob/main/SPECULATIVE.md",
+          "title": "PrismML Bonsai-demo \u2014 MTP speculative decoding (fetched 2026-12-23)"
         }
       ],
       "layer": 2,
@@ -13949,7 +13955,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -43004,8 +43010,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T13:10:52-0500",
-      "updated": "2026-12-23T13:10:52-0500",
+      "created": "2026-12-23T13:55:52-0500",
+      "updated": "2026-12-23T13:55:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44721,8 +44727,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T13:10:52-0500",
-      "updated": "2026-12-23T13:10:52-0500",
+      "created": "2026-12-23T13:55:52-0500",
+      "updated": "2026-12-23T13:55:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -66390,6 +66396,99 @@
       "relationships": []
     },
     {
+      "path": "sources/src-anthropic-puts-claude-agents-on-a-meter-infoworld.md",
+      "slug": "sources/src-anthropic-puts-claude-agents-on-a-meter-infoworld",
+      "title": "Synthesis \u2014 Anthropic Puts Claude Agents on a Meter Across Its Subscriptions (InfoWorld)",
+      "type": "source-synthesis",
+      "domain": "ai-agents",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "metered-billing",
+        "agent-sdk",
+        "claude-subscriptions",
+        "openclaw",
+        "finops",
+        "agent-economics",
+        "enterprise-ai"
+      ],
+      "sources": [
+        {
+          "id": "infoworld-anthropic-claude-agents-meter",
+          "type": "article",
+          "title": "Anthropic puts Claude agents on a meter across its subscriptions",
+          "author": "Anirban Ghoshal",
+          "url": "https://www.infoworld.com/article/4171274/anthropic-puts-claude-agents-on-a-meter-across-its-subscriptions.html",
+          "file": "raw/articles/anthropic-puts-claude-agents-on-a-meter-across-its-subscriptions-infoworld.md",
+          "ingested": "2026-05-15"
+        }
+      ],
+      "layer": "",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Claude agents on a meter",
+        "Metered pricing for agentic AI"
+      ],
+      "relationships": [
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Synthesis \u2014 Anthropic Reinstates OpenClaw on Claude Subscriptions (VentureBeat)"
+        }
+      ]
+    },
+    {
+      "path": "sources/src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions.md",
+      "slug": "sources/src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions",
+      "title": "Synthesis \u2014 Anthropic Reinstates OpenClaw and Third-Party Agent Usage on Claude Subscriptions (VentureBeat)",
+      "type": "source-synthesis",
+      "domain": "ai-agents",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "openclaw",
+        "agent-sdk",
+        "claude-subscriptions",
+        "metered-billing",
+        "agent-harness",
+        "compute-economics"
+      ],
+      "sources": [
+        {
+          "id": "venturebeat-anthropic-reinstates-openclaw-agent-sdk-credits",
+          "type": "article",
+          "title": "Anthropic reinstates OpenClaw and third-party agent usage on Claude subscriptions \u2014 with a catch",
+          "author": "Carl Franzen",
+          "url": "https://venturebeat.com/technology/anthropic-reinstates-openclaw-and-third-party-agent-usage-on-claude-subscriptions-with-a-catch",
+          "file": "raw/articles/anthropic-reinstates-openclaw-and-third-party-agent-usage-on-claude-subscription.md",
+          "ingested": "2026-05-15"
+        }
+      ],
+      "layer": "",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Agent SDK credits for Claude subscriptions",
+        "Anthropic Agent SDK credit metering"
+      ],
+      "relationships": [
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Synthesis \u2014 Anthropic Puts Claude Agents on a Meter (InfoWorld)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "OpenClaw Mission Control \u2014 Centralized Operations Platform"
+        }
+      ]
+    },
+    {
       "path": "sources/src-architecture.md",
       "slug": "sources/src-architecture",
       "title": "Architecture Context",
@@ -83897,8 +83996,8 @@
       "relationship_count": 2114
     },
     "ai-agents": {
-      "page_count": 153,
-      "relationship_count": 552
+      "page_count": 155,
+      "relationship_count": 555
     },
     "ai-models": {
       "page_count": 49,
@@ -85182,6 +85281,8 @@
       "sources/cross-domain/src-2026-05-16-operator-directive-proceed-with-everything-go-rgp-install",
       "sources/obsidian-notebooklm/src-pablo-mano-obsidian-cli-skill",
       "sources/src-abhi1693openclaw-mission-control",
+      "sources/src-anthropic-puts-claude-agents-on-a-meter-infoworld",
+      "sources/src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions",
       "sources/tools-and-platforms/src-openclaw-billing-proxy-zacdcook",
       "sources/tools-integration/src-gemma4-searxng-openclaw",
       "sources/tools-integration/src-multica-managed-agents-platform",
@@ -97981,6 +98082,8 @@
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
       "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15",
       "sources/src-agent-sdk-reference-python-claude-code-docs",
+      "sources/src-anthropic-puts-claude-agents-on-a-meter-infoworld",
+      "sources/src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions",
       "sources/tools-integration/src-claude-code-harness-features"
     ],
     "lifecycle-event-gate": [
@@ -101648,6 +101751,30 @@
     "knowledge-compound": [
       "sources/src-andrej-karpathy-just-10xd-everyones-claude-code"
     ],
+    "metered-billing": [
+      "sources/src-anthropic-puts-claude-agents-on-a-meter-infoworld",
+      "sources/src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions"
+    ],
+    "claude-subscriptions": [
+      "sources/src-anthropic-puts-claude-agents-on-a-meter-infoworld",
+      "sources/src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions"
+    ],
+    "finops": [
+      "sources/src-anthropic-puts-claude-agents-on-a-meter-infoworld"
+    ],
+    "agent-economics": [
+      "sources/src-anthropic-puts-claude-agents-on-a-meter-infoworld"
+    ],
+    "enterprise-ai": [
+      "sources/src-anthropic-puts-claude-agents-on-a-meter-infoworld"
+    ],
+    "agent-harness": [
+      "sources/src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions",
+      "sources/tools-integration/src-cline-sdk-open-source-agent-runtime-2026-05-13"
+    ],
+    "compute-economics": [
+      "sources/src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions"
+    ],
     "system-boundaries": [
       "sources/src-architecture"
     ],
@@ -102733,9 +102860,6 @@
     ],
     "skills-library": [
       "sources/tools-integration/src-claude-os-repository-capture-brobertsaz"
-    ],
-    "agent-harness": [
-      "sources/tools-integration/src-cline-sdk-open-source-agent-runtime-2026-05-13"
     ],
     "droid": [
       "sources/tools-integration/src-cline-sdk-open-source-agent-runtime-2026-05-13"
@@ -108719,6 +108843,18 @@
         "Comparison \u2014 Assistant Platforms & Frameworks Frontier (2026-05-09): Claude OS \u00b7 Obsidian PM \u00b7 Multica \u00b7 OpenClaw Command Center / OCMC \u2014 by Type and Frontier",
         "Lesson \u2014 Metered programmatic agentic economics is the 2026 convergent direction: subscription compute arbitrage is closing; programmatic agent use is being separated from interactive use and billed at marginal-cost-tracking rates",
         "Synthesis \u2014 Claude Help Center Release Notes (support.claude.com article 12138966): the authoritative Aug-2025\u2192Apr-2026 Claude product timeline \u2014 model cadence (Opus 4.1\u21924.5\u21924.6\u21924.7, Sonnet 4.5\u21924.6, Haiku 4.5), the Cowork arc from research preview to GA, Claude in Chrome maturation, memory/compaction rollout, Excel/PowerPoint add-ins, Enterprise self-serve + HIPAA, and the Agent Skills open standard"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Anthropic Puts Claude Agents on a Meter",
+      "referenced_by": [
+        "Synthesis \u2014 Anthropic Reinstates OpenClaw and Third-Party Agent Usage on Claude Subscriptions (VentureBeat)"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Anthropic Reinstates OpenClaw on Claude Subscriptions",
+      "referenced_by": [
+        "Synthesis \u2014 Anthropic Puts Claude Agents on a Meter Across Its Subscriptions (InfoWorld)"
       ]
     },
     {

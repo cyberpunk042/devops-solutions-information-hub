@@ -12,7 +12,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-05-15
+updated: 2026-12-23
 sources:
   - id: src-dflash-block-diffusion-spec-dec
     type: wiki
@@ -22,6 +22,10 @@ sources:
     type: wiki
     file: "wiki/sources/src-sain-01-sovereign-node-spec.md"
     title: "Synthesis — SAIN-01 Sovereign AI Node Master Specification"
+  - id: prismml-bonsai-mtp-speculative-2026-12-23
+    type: web
+    url: "https://github.com/PrismML-Eng/Bonsai-demo/blob/main/SPECULATIVE.md"
+    title: "PrismML Bonsai-demo — MTP speculative decoding (fetched 2026-12-23)"
 tags:
   - ai-models
   - inference-acceleration
@@ -38,6 +42,13 @@ tags:
 ---
 
 # Speculative Decoding via Block Diffusion
+
+> [!info] Ground-truth update — 2026-12-23 (evolution-agent): speculative decoding is no longer only a roadmap item on sovereign-os
+> The May-2026 analysis below framed block-diffusion SpecDec as a *candidate* technique. Two things have moved since, verified 2026-12-23:
+> 1. **Bonsai 2.5 ships a built-in MTP draft head — real, shipping speculative decoding.** Every `Ternary-Bonsai-2.5-27B-*-mtp.gguf` carries a multi-token-prediction draft head; PrismML's llama.cpp fork enables it by default where it pays: **~1.5–1.8× decode on CUDA/ROCm** (`--spec-type draft-mtp --spec-draft-n-max 3 --spec-draft-p-min 0.1`), ~1.1× on Metal, off-by-default on Vulkan/CPU; output matches plain decoding (lossless). Drafting keeps prompt-cache reuse working (unlike the older DSpark path); prefill gets somewhat slower, so long-prompt/short-answer workloads should compare with drafting off. Source: https://github.com/PrismML-Eng/Bonsai-demo/blob/main/SPECULATIVE.md (fetched 2026-12-23). The MTP head file (`Q2_0-mtp`, 7.9 GB) **is downloaded on ai-workstation** (`/mnt/vault/models/Ternary-Bonsai-2.5-27B/`) but **not yet serving** — `bonsai-27b-test` is benchmark-only ([[reference-sovereign-os-current-model-profile-2026-12]]).
+> 2. **Stock llama.cpp server carries full draft-model plumbing** — `--spec-draft-model/-md`, `--spec-draft-n-max`, `--spec-draft-p-min`, per-draft KV-cache types (`--spec-draft-type-k/-v`, incl. f8_e4m3), draft thread/CPU-mask isolation. Upstream server README, fetched 2026-12-23 (https://github.com/ggml-org/llama.cpp). The box's logic-tier runtime is `1.2.0-dev (build 1, commit 7b6f97f)`, so the flags are available when Bonsai 2.5 (or any GGUF target+draft pair) is promoted to serving.
+> 3. **DFlash itself remains OFF on this box** (no dflash binary) — the 4090 draft-accel role stays dormant as recorded in the profile reference page.
+> The SAIN-01 tier table below stands, with one correction: the Logic Engine tier now anchors on the RTX 5090 (32 GB) in the three-card SDD-993 fleet, not the 4090 — the 4090 is the eGPU embed/rerank card ([[reference-sovereign-os-current-model-profile-2026-12|live profile page, ground truth]]).
 
 ## Summary
 
