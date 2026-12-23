@@ -15,11 +15,15 @@ depends_on:
   - "E009-m001"
 confidence: medium
 created: 2026-04-22
-updated: 2026-04-22
+updated: 2026-12-23
 sources:
   - id: e009-harness-neutrality-and-opencode-parity
     type: wiki
     file: wiki/backlog/epics/pre-milestone/E009-harness-neutrality-and-opencode-parity.md
+  - id: t051-audit-note
+    type: wiki
+    file: wiki/log/2026-12-23-opencode-skill-format.md
+    title: "T051 audit findings (2026-12-23) — OpenCode reads .claude/skills natively"
   - id: claude-skills-dir
     type: repository
     file: /home/jfortin/devops-solutions-research-wiki/.claude/skills
@@ -49,7 +53,7 @@ Port 3 of the operator's highest-use skills from `.claude/skills/` to OpenCode's
 
 ## Done When
 
-- [ ] OpenCode skill format documented in `wiki/log/2026-04-24-opencode-skill-format.md` — fields, invocation syntax, args passing, hooks
+- [x] OpenCode skill format documented in `wiki/log/2026-04-24-opencode-skill-format.md` — fields, invocation syntax, args passing, hooks (2026-12-23 — delivered at real-date path `wiki/log/2026-12-23-opencode-skill-format.md`; docs-level audit, binary not yet installed — see T051 banner)
 - [ ] `continue` skill: functionally equivalent behavior in OpenCode — command → diagnostics → state → next-action options
 - [ ] `ingest` skill: functionally equivalent ingestion flow in OpenCode
 - [ ] `log` skill: functionally equivalent log-add flow in OpenCode

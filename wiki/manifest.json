@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T12:20:27.203408+00:00",
+  "generated": "2026-12-23T13:06:23.300889+00:00",
   "stats": {
-    "pages": 1312,
+    "pages": 1314,
     "domains": 26,
     "sources": 337,
     "comparisons": 14,
-    "relationships": 4752,
-    "tags_unique": 4651,
+    "relationships": 4756,
+    "tags_unique": 4652,
     "layers": {
       "3": 8,
       "5": 40,
@@ -14,11 +14,11 @@
       "2": 131,
       "1": 234,
       "4": 90,
-      "0": 1,
+      "0": 2,
       "spine": 86
     },
     "maturity": {
-      "seed": 459,
+      "seed": 460,
       "growing": 348,
       "mature": 23
     }
@@ -4249,7 +4249,7 @@
       "status": "draft",
       "confidence": "medium",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "module",
@@ -4268,6 +4268,12 @@
           "id": "e009-harness-neutrality-and-opencode-parity",
           "type": "wiki",
           "file": "wiki/backlog/epics/pre-milestone/E009-harness-neutrality-and-opencode-parity.md"
+        },
+        {
+          "id": "t051-audit-note",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-23-opencode-skill-format.md",
+          "title": "T051 audit findings (2026-12-23) \u2014 OpenCode reads .claude/skills natively"
         },
         {
           "id": "claude-skills-dir",
@@ -7760,7 +7766,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -7777,6 +7783,12 @@
           "id": "e009-m003-skill-portability",
           "type": "wiki",
           "file": "wiki/backlog/modules/e009-m003-skill-portability.md"
+        },
+        {
+          "id": "audit-note",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-23-opencode-skill-format.md",
+          "title": "T051 audit findings \u2014 OpenCode V2 skill/agent format vs Claude Code"
         }
       ],
       "layer": "",
@@ -42418,6 +42430,94 @@
       ]
     },
     {
+      "path": "log/2026-12-23-opencode-skill-format.md",
+      "slug": "log/2026-12-23-opencode-skill-format",
+      "title": "T051 \u2014 OpenCode Skill / Agent Format Audit (vs Claude Code)",
+      "type": "note",
+      "domain": "ai-models",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "log",
+        "opencode",
+        "claude-code",
+        "skills",
+        "agents",
+        "hooks",
+        "harness-neutrality",
+        "e009",
+        "audit",
+        "t051"
+      ],
+      "sources": [
+        {
+          "id": "opencode-docs-agents",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/agents/",
+          "title": "OpenCode docs \u2014 Agents (V2)",
+          "ingested": "2026-12-23"
+        },
+        {
+          "id": "opencode-docs-skills",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/skills/",
+          "title": "OpenCode docs \u2014 Skills (V2)",
+          "ingested": "2026-12-23"
+        },
+        {
+          "id": "opencode-docs-build-plugins-server",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/build/plugins/server",
+          "title": "OpenCode docs \u2014 Building plugins / Server (hooks reference)",
+          "ingested": "2026-12-23"
+        },
+        {
+          "id": "opencode-docs-tools",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/tools/",
+          "title": "OpenCode docs \u2014 Tools (V2)",
+          "ingested": "2026-12-23"
+        },
+        {
+          "id": "e009-m003-skill-portability",
+          "type": "wiki",
+          "file": "wiki/backlog/modules/e009-m003-skill-portability.md",
+          "title": "Parent module \u2014 E009 M003 Skill Portability"
+        },
+        {
+          "id": "local-claude-settings",
+          "type": "repository",
+          "file": ".claude/settings.json",
+          "title": "This repo's live Claude Code hook config (comparison baseline)"
+        }
+      ],
+      "layer": 0,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "PART OF",
+          "target": "e009-m003-skill-portability"
+        },
+        {
+          "verb": "PART OF",
+          "target": "E009-harness-neutrality-and-opencode-parity"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "T055 \u2014 Harness Contract outline"
+        },
+        {
+          "verb": "DELIVERS",
+          "target": "T051 \u2014 Audit OpenCode's Skill / Agent Format"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-23-routing-integration-first-week-STUB.md",
       "slug": "log/2026-12-23-routing-integration-first-week-STUB",
       "title": "Routing Integration First-Week Review Log \u2014 STUB (fill on first weekly ritual run)",
@@ -42814,8 +42914,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T07:10:52-0500",
-      "updated": "2026-12-23T07:10:52-0500",
+      "created": "2026-12-23T07:55:52-0500",
+      "updated": "2026-12-23T07:55:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -42833,13 +42933,13 @@
     {
       "path": "log/ops/DIGEST.md",
       "slug": "log/ops/DIGEST",
-      "title": "Ops daily digest 2026-12-22",
+      "title": "Ops daily digest 2026-12-23",
       "type": "note",
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T08:00:00-0500",
-      "updated": "2026-12-22T08:00:00-0500",
+      "created": "2026-12-23T08:00:00-0500",
+      "updated": "2026-12-23T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44531,8 +44631,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T07:10:52-0500",
-      "updated": "2026-12-23T07:10:52-0500",
+      "created": "2026-12-23T07:55:52-0500",
+      "updated": "2026-12-23T07:55:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44856,6 +44956,29 @@
       "confidence": "high",
       "created": "2026-12-22T08:00:00-0500",
       "updated": "2026-12-22T08:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "digest",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/digest-2026-12-23.md",
+      "slug": "log/ops/reports/digest-2026-12-23",
+      "title": "Ops daily digest 2026-12-23",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-23T08:00:00-0500",
+      "updated": "2026-12-23T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -83522,8 +83645,8 @@
       "relationship_count": 552
     },
     "ai-models": {
-      "page_count": 47,
-      "relationship_count": 154
+      "page_count": 48,
+      "relationship_count": 158
     },
     "devops": {
       "page_count": 25,
@@ -83566,7 +83689,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 78,
+      "page_count": 79,
       "relationship_count": 0
     },
     "agent-config": {
@@ -84736,6 +84859,7 @@
       "lessons/03_validated/ingestion-research/shallow-ingestion-is-systemic-not-isolated",
       "log/2026-04-23-corpus-training-readiness-audit",
       "log/2026-05-08-strategic-coverage-validation-180-pain-points-to-17-solution-pieces",
+      "log/2026-12-23-opencode-skill-format",
       "runbooks/guardian-console-alert-investigation",
       "runbooks/guardian-false-positive-rollback",
       "runbooks/scheduler-force-override-investigation"
@@ -85268,6 +85392,7 @@
       "log/2026-04-24-session-handoff-brain-refactor-rules-and-hooks",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-12-12-claude-code-hook-stamp-bug-cached-settings-local-hot-reload",
+      "log/2026-12-23-opencode-skill-format",
       "patterns/03_validated/enforcement/enforcement-hook-patterns",
       "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
       "sources/claude-code/src-claude-code-hook-stamp-bug-settings-cache-vs-local-hot-reload",
@@ -85311,6 +85436,7 @@
       "lessons/03_validated/tools-architecture/skill-specification-is-key-to-interoperability",
       "lessons/03_validated/tools-architecture/skills-architecture-is-dominant-extension-pattern",
       "log/2026-04-09/system/2026-04-09-directive-record-process-skills-supermodel",
+      "log/2026-12-23-opencode-skill-format",
       "log/user-directive-mcp-cost-analysis",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
@@ -85533,6 +85659,7 @@
       "backlog/tasks/T045-install-opencode-binary",
       "backlog/tasks/T051-audit-opencode-skill-and-agent-format",
       "domains/ai-agents/declarative-agent-programming-spectrum-five-layers-spec-skill-context-hook-harness-unified-and-integration-matrix-across-tools",
+      "log/2026-12-23-opencode-skill-format",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/tools-integration/src-agentic-coding-harness-landscape-2026",
       "sources/tools-integration/src-cavemem-cross-agent-persistent-memory-julius-brussee",
@@ -86450,7 +86577,8 @@
       "backlog/modules/e009-m004-harness-contract-document",
       "backlog/tasks/T045-install-opencode-binary",
       "backlog/tasks/T051-audit-opencode-skill-and-agent-format",
-      "backlog/tasks/T055-draft-harness-contract-outline"
+      "backlog/tasks/T055-draft-harness-contract-outline",
+      "log/2026-12-23-opencode-skill-format"
     ],
     "config": [
       "backlog/modules/e009-m001-opencode-install-and-base-config",
@@ -86548,6 +86676,7 @@
       "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
       "log/2026-05-29-selfdef-enforcement-layer-pivot-sdd-065-sdd-066",
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
+      "log/2026-12-23-opencode-skill-format",
       "log/2026-12-23-routing-integration-first-week-STUB",
       "spine/standards/note-page-standards"
     ],
@@ -87094,6 +87223,7 @@
       "lessons/03_validated/tools-architecture/skills-architecture-is-dominant-extension-pattern",
       "log/2026-04-22-openrouter-k2-6-day-1-setup-procedure",
       "log/2026-12-12-claude-code-hook-stamp-bug-cached-settings-local-hot-reload",
+      "log/2026-12-23-opencode-skill-format",
       "patterns/01_drafts/skill-systems-orchestrator-plus-modular-child-skills-the-architecture-pattern-anthropic-wont-solve-for-you",
       "patterns/03_validated/architecture/agent-modes-three-mode-pattern-with-mode-aware-loop-cycles",
       "patterns/03_validated/enforcement/enforcement-hook-patterns",
@@ -87597,6 +87727,7 @@
     "agents": [
       "backlog/tasks/T051-audit-opencode-skill-and-agent-format",
       "domains/ai-agents/patterns/anthropic-building-effective-agents",
+      "log/2026-12-23-opencode-skill-format",
       "spine/references/context-file-taxonomy",
       "spine/references/root-documentation-map"
     ],
@@ -96638,6 +96769,13 @@
     "evolution-agent": [
       "log/2026-12-23-inventory-models-script-verification"
     ],
+    "harness-neutrality": [
+      "log/2026-12-23-opencode-skill-format",
+      "sources/src-2026-04-22-directive-post-anthropic-self-autonomous-plan"
+    ],
+    "t051": [
+      "log/2026-12-23-opencode-skill-format"
+    ],
     "correction": [
       "log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p",
       "log/amendment-to-prior-compliance-checker-correction-root-depth",
@@ -96736,6 +96874,7 @@
       "log/ops/reports/digest-2026-12-20",
       "log/ops/reports/digest-2026-12-21",
       "log/ops/reports/digest-2026-12-22",
+      "log/ops/reports/digest-2026-12-23",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -96839,7 +96978,8 @@
       "log/ops/reports/digest-2026-12-19",
       "log/ops/reports/digest-2026-12-20",
       "log/ops/reports/digest-2026-12-21",
-      "log/ops/reports/digest-2026-12-22"
+      "log/ops/reports/digest-2026-12-22",
+      "log/ops/reports/digest-2026-12-23"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -96856,7 +96996,8 @@
       "log/ops/reports/digest-2026-12-19",
       "log/ops/reports/digest-2026-12-20",
       "log/ops/reports/digest-2026-12-21",
-      "log/ops/reports/digest-2026-12-22"
+      "log/ops/reports/digest-2026-12-22",
+      "log/ops/reports/digest-2026-12-23"
     ],
     "shipped-tracker": [
       "log/ops/backlog-2026-12-09",
@@ -100938,9 +101079,6 @@
     ],
     "quickstart": [
       "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation"
-    ],
-    "harness-neutrality": [
-      "sources/src-2026-04-22-directive-post-anthropic-self-autonomous-plan"
     ],
     "vendor-neutrality": [
       "sources/src-2026-04-22-directive-post-anthropic-self-autonomous-plan"
@@ -105736,7 +105874,8 @@
         "E009 M004 \u2014 Harness Contract Document (harness-neutral invariants)",
         "T045 \u2014 Install OpenCode Binary + Verify `opencode --version`",
         "T051 \u2014 Audit OpenCode's Skill / Agent Format + Invocation Convention",
-        "T055 \u2014 Draft the Harness Contract Outline (skeleton + section headings)"
+        "T055 \u2014 Draft the Harness Contract Outline (skeleton + section headings)",
+        "T051 \u2014 OpenCode Skill / Agent Format Audit (vs Claude Code)"
       ]
     },
     {
@@ -109141,6 +109280,18 @@
       ]
     },
     {
+      "target": "T051 \u2014 Audit OpenCode's Skill / Agent Format",
+      "referenced_by": [
+        "T051 \u2014 OpenCode Skill / Agent Format Audit (vs Claude Code)"
+      ]
+    },
+    {
+      "target": "T055 \u2014 Harness Contract outline",
+      "referenced_by": [
+        "T051 \u2014 OpenCode Skill / Agent Format Audit (vs Claude Code)"
+      ]
+    },
+    {
       "target": "T055-draft-harness-contract-outline",
       "referenced_by": [
         "T051 \u2014 Audit OpenCode's Skill / Agent Format + Invocation Convention"
@@ -109523,7 +109674,8 @@
       "referenced_by": [
         "E009 M001 \u2014 OpenCode Install and Base Config (OpenRouter K2.6 wired)",
         "E009 M004 \u2014 Harness Contract Document (harness-neutral invariants)",
-        "T051 \u2014 Audit OpenCode's Skill / Agent Format + Invocation Convention"
+        "T051 \u2014 Audit OpenCode's Skill / Agent Format + Invocation Convention",
+        "T051 \u2014 OpenCode Skill / Agent Format Audit (vs Claude Code)"
       ]
     },
     {

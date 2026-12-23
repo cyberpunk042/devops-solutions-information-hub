@@ -17,15 +17,35 @@ depends_on:
   - "T045"
 confidence: high
 created: 2026-04-22
-updated: 2026-04-22
+updated: 2026-12-23
 sources:
   - id: e009-m003-skill-portability
     type: wiki
     file: wiki/backlog/modules/e009-m003-skill-portability.md
+  - id: audit-note
+    type: wiki
+    file: wiki/log/2026-12-23-opencode-skill-format.md
+    title: "T051 audit findings — OpenCode V2 skill/agent format vs Claude Code"
 tags: [task, p1, e009, opencode, skills, agents, audit, research]
 ---
 
 # T051 — Audit OpenCode Skill / Agent Format
+
+> [!success] Artifact delivered — 2026-12-23 (evolution-agent, lane 3 backlog advancement)
+> Audit findings captured at `wiki/log/2026-12-23-opencode-skill-format.md` (all 6
+> Done-When dimensions documented, side-by-side table included). **Method deviation,
+> dated not silent:** the OpenCode binary is not installed on this host (T045 still
+> draft; `opencode` absent from PATH, no `~/.config/opencode`), so per the
+> operator's search-before-hedging directive the audit ran against the canonical
+> online docs (opencode.ai V2 Agents/Skills/Plugins-server/Tools pages, fetched
+> 2026-12-23, URLs cited in the log's frontmatter) + this repo's live
+> `.claude/settings.json` as the Claude baseline. The task's live-binary Procedure
+> steps remain owed by T045. **Load-bearing finding for T052/T053:** OpenCode V2
+> natively reads `.claude/skills/` (and `.agents/skills/`) as compatibility sources —
+> skills port by copy, not translation; the real porting costs are (a) `@skill-id`
+> mention vs `/skill-name` invocation, and (b) hooks are programmatic TS/JS plugins,
+> not declarative settings.json stanzas. Task status stays **draft** — promotion is
+> operator-territory (evolution-agent rule 4).
 
 ## Summary
 
@@ -33,13 +53,13 @@ Spend 30-60 min auditing how OpenCode represents its user-defined "skills" or "a
 
 ## Done When
 
-- [ ] Documented: where OpenCode looks for skills/agents (home dir? project dir? both?)
-- [ ] Documented: the skill/agent file format (markdown? YAML? JSON?)
-- [ ] Documented: invocation syntax from inside OpenCode (`/<name>` or command palette or other)
-- [ ] Documented: args-passing convention (positional, named, raw-string)
-- [ ] Documented: hook event names OpenCode supports (if any) — comparison to Claude Code's PreToolUse/PostToolUse/SessionStart/UserPromptSubmit
-- [ ] Documented: whether OpenCode can use `.claude/skills/*.md` files directly or needs translation
-- [ ] Findings captured in a scratch note at `wiki/log/2026-04-23-opencode-skill-format.md`
+- [x] Documented: where OpenCode looks for skills/agents (home dir? project dir? both?) (2026-12-23 — both; incl. `.claude/skills` + `.agents/skills` compat sources and config `skills` array)
+- [x] Documented: the skill/agent file format (markdown? YAML? JSON?) (2026-12-23 — markdown + optional YAML frontmatter; agents also JSONC; `SKILL.md` exact-case)
+- [x] Documented: invocation syntax from inside OpenCode (`/<name>` or command palette or other) (2026-12-23 — model-side `skill` tool by exact ID; user-side `@skill-id`; agents via `subagent` tool)
+- [x] Documented: args-passing convention (positional, named, raw-string) (2026-12-23 — raw-string free text; no positional/named schema)
+- [x] Documented: hook event names OpenCode supports (if any) — comparison to Claude Code's PreToolUse/PostToolUse/SessionStart/UserPromptSubmit (2026-12-23 — full V2 hook table in the log; key gap: programmatic plugin hooks, not declarative config)
+- [x] Documented: whether OpenCode can use `.claude/skills/*.md` files directly or needs translation (2026-12-23 — yes, native compat source; precedence caveats documented)
+- [x] Findings captured in a scratch note at `wiki/log/2026-04-23-opencode-skill-format.md` (2026-12-23 — delivered at the real date `wiki/log/2026-12-23-opencode-skill-format.md`; date-shift documented on the log page, same pattern as T029's STUB)
 
 ## Procedure
 
