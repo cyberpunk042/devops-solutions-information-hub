@@ -9,7 +9,7 @@ domain: tools-and-platforms
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-23
 sources:
   - id: src-plane-docs
     type: documentation
@@ -21,10 +21,31 @@ sources:
     file: ../devops-solution-product-development/CLAUDE.md
     title: DSPD — Plane Fleet Integration
     ingested: 2026-04-08
+  - id: src-ground-truth-2026-12-23
+    type: observation
+    project: devops-solutions-information-hub
+    path: wiki/domains/tools-and-platforms/plane.md
+    description: "Evolution-agent ground-truth check 2026-12-23: Docker not installed on ai-workstation; no Plane containers/services; port 8080 is a bare http.server 404, not Plane nginx; upstream makeplane/plane latest release v1.5.3 (published 2026-12-21, GitHub API)"
 tags: [plane, project-management, sprints, kanban, rest-api, webhooks, self-hosted, docker, fleet-integration, pm-agent]
 ---
 
 # Plane
+
+> [!warning] Not live on this host — 2026-12-23 ground-truth check
+> This page describes Plane as the PM surface of the **OpenClaw Fleet via DSPD**.
+> That fleet is historical: the live anchors are **sovereign-os + selfdef** (the
+> "two ultimate solutions" — see
+> [[two-ultimate-solutions-canonical-index|Two ultimate solutions — canonical
+> architecture index]]), and the fleet-era project checkouts (`~/openfleet`,
+> `~/devops-solution-product-development`) are absent on ai-workstation.
+> Verified 2026-12-23: Docker is not installed on this host, no Plane
+> containers or services exist, and port 8080 (once Plane's nginx per this
+> page) answers a bare Python `http.server` 404. The product facts below remain
+> valid upstream knowledge; the ecosystem deployment described here is
+> **historical record only** — do not treat Plane as a live component of the
+> current box. Upstream is healthy: `makeplane/plane` latest release **v1.5.3**
+> (published 2026-12-21; ~64.6k stars, GitHub API fetched 2026-12-23 — this
+> page's earlier "47.4k+ stars" figure is superseded by this dated count).
 
 ## Summary
 

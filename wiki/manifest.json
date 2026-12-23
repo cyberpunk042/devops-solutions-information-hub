@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:04:42.274305+00:00",
+  "generated": "2026-12-23T16:51:16.512301+00:00",
   "stats": {
     "pages": 1318,
     "domains": 26,
@@ -21086,7 +21086,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "plane",
@@ -21114,6 +21114,13 @@
           "file": "../devops-solution-product-development/CLAUDE.md",
           "title": "DSPD \u2014 Plane Fleet Integration",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "src-ground-truth-2026-12-23",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "wiki/domains/tools-and-platforms/plane.md",
+          "description": "Evolution-agent ground-truth check 2026-12-23: Docker not installed on ai-workstation; no Plane containers/services; port 8080 is a bare http.server 404, not Plane nginx; upstream makeplane/plane latest release v1.5.3 (published 2026-12-21, GitHub API)"
         }
       ],
       "layer": 2,
@@ -42997,8 +43004,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T10:55:52-0500",
-      "updated": "2026-12-23T10:55:52-0500",
+      "created": "2026-12-23T11:40:52-0500",
+      "updated": "2026-12-23T11:40:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44714,8 +44721,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T10:55:52-0500",
-      "updated": "2026-12-23T10:55:52-0500",
+      "created": "2026-12-23T11:40:52-0500",
+      "updated": "2026-12-23T11:40:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
