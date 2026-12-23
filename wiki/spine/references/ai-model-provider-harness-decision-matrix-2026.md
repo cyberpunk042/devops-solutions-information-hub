@@ -13,7 +13,7 @@ confidence: high
 maturity: growing
 priority: P0
 created: 2026-04-23
-updated: 2026-04-30
+updated: 2026-12-23
 sources:
   - id: ai-infra-framework-2026
     type: wiki
@@ -52,10 +52,40 @@ sources:
     path: docs/MODEL-ECOSYSTEM-FULL-MAP-2026-04-24.md
     file: raw/articles/aicp-model-ecosystem-full-map-2026-04-24.md
     description: "AICP's verified provider-pricing map (companion source)"
+  - id: openrouter-live-pricing-2026-12-23
+    type: api-documentation
+    url: https://openrouter.ai/api/v1/models
+    title: "OpenRouter /api/v1/models — live pricing fetch 2026-12-23 (drift-check source)"
+    ingested: 2026-12-23
 tags: [reference, p0, decision-matrix, ai-models, providers, harnesses, k2-6, gpt-5, opus, glm-4-7, deepseek, gemini, resilience, routing, "2026"]
 ---
 
 # AI Model × Provider × Harness Decision Matrix 2026
+
+> [!warning] Pricing/model-line drift — 2026-12-23 (live OpenRouter fetch)
+> The Master Matrix below was verified against OpenRouter on **2026-04-23** and
+> the model line has since moved. Live re-fetch of OpenRouter `/api/v1/models`
+> **2026-12-23** (source: `openrouter-live-pricing-2026-12-23` above) shows
+> current-generation entries the table predates:
+>
+> | Model (2026-12-23 live) | $USD/M in | $USD/M out | Context |
+> |---|---:|---:|---:|
+> | Claude Opus 5.6 / Sonnet 5.6 (new Anthropic default line; per live Claude Code CHANGELOG 2026-12-22) | $4 / $2 | $20 / $10 | 1M / 1M |
+> | GPT-5.5 (+ gpt-5.5-pro $30/$180) | $5 | $30 | 1.05M |
+> | Kimi K3 (Moonshot; K2.6 still listed at $0.65/$3.41, 262K) | $0.192 | $15.90 | 1M |
+> | GLM 5.3 (Z.ai; GLM 5.4 $1.4/$4.4 at 1M ctx also listed) | $0.0774 | $1.554 | 1M |
+> | DeepSeek V4-Pro — repriced **down** | $0.888 | $1.508 | 1M |
+> | DeepSeek V4-Flash — repriced **down** | $0.09 | $0.18 | 1M |
+> | Gemini Pro line — still **3.1 Pro Preview $2/$12 at 1M ctx** (no 3.5-pro/3.8-pro on OpenRouter; 3.8-flash $0.825/$4.125 exists) | $2 | $12 | 1M |
+>
+> **Doctrine unchanged, numbers aged:** the tier-hierarchy method (classify
+> workload → pick tier's canonical model → within-tier fallback) and the
+> anti-vendor-lock-in argument stand; several concrete prices in the tables
+> below (K2.6 $0.745/$4.655, Opus 4.x $5/$25, DeepSeek V4-Pro $1.74/$3.48) are
+> superseded by this fetch. Do not quote the 2026-04 numbers as current. The
+> hub's own `pipeline provider-check` tool errored (`badly formed help string`,
+> python3.14 argparse) on 2026-12-23 — a repair backlog item, not done here.
+> Historical tables retained verbatim per adding-≠-discarding.
 
 ## Summary
 

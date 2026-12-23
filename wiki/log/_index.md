@@ -5,7 +5,7 @@ domain: log
 status: active
 confidence: high
 created: 2026-04-09
-updated: 2026-12-22
+updated: 2026-12-23
 sources: []
 tags: [log, directives, sessions]
 ---
@@ -50,7 +50,8 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-22T22:10:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-22.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-23T00:25:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-23.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-22T23:55:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-22.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-21T23:55:50-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-21.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-20T23:55:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-20.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-19T23:55:22-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-19.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -76,6 +77,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-09T12:52:43-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-09T125701.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-09T11:28:16-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-09T112816.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-03T15:02:25-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-03T150242.md) | note | `ops`, `alert`, `sovereign` |
+| 2026-12-23T00:02:01-0500 | [Health log 2026-12-23](ops/health-2026-12-23.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-22T00:01:03-0500 | [Health log 2026-12-22](ops/health-2026-12-22.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-21T00:00:37-0500 | [Health log 2026-12-21](ops/health-2026-12-21.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-20T00:00:25-0500 | [Health log 2026-12-20](ops/health-2026-12-20.md) | note | `ops`, `healthwatch`, `sovereign` |
@@ -109,7 +111,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-22T08:00:00-0500 | [Ops daily digest 2026-12-22](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-22T22:10:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-23T00:25:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-21T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-21](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os`, `speculative-decoding` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
