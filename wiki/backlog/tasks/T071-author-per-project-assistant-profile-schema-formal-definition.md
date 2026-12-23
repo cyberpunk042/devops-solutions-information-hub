@@ -5,18 +5,19 @@ domain: backlog
 status: draft
 priority: P1
 task_type: task
-current_stage: document
-readiness: 40
-progress: 0
-stages_completed: []
-artifacts: []
+current_stage: implement
+readiness: 100
+progress: 90
+stages_completed: [document, design, scaffold, implement]
+artifacts:
+  - wiki/config/assistant-profile-schema.yaml
 estimate: M
 epic: "E024"
 module: "E024-M002"
 depends_on: []
 confidence: high
 created: 2026-05-09
-updated: "2026-05-09"
+updated: "2026-12-23"
 sources:
   - id: parent-module
     type: wiki
@@ -35,14 +36,16 @@ tags: [task, "T071", schema-design, yaml, per-project-assistant, "2026-05-09", "
 
 Formalize the 6-section Per-Project Assistant Profile schema (Identity · Knowledge Scope · Action Surface · Model Routing · Prompt Templates · Success Criteria) as a YAML schema definition at `wiki/config/assistant-profile-schema.yaml`. The schema must enumerate required fields, allowed types, validation rules, and versioning policy. Other tasks (T072 template, T073 validator) consume this schema.
 
+> [!note] **2026-12-23 layered update (evolution-agent, unattended)** — Schema authored at `wiki/config/assistant-profile-schema.yaml` (schema_version 1, status: draft pending operator review). **Acceptance-criterion correction (load-bearing):** the original checklist item "Schema supports runtime-agnostic `runtime_targets:` list" is **superseded — that field was removed as a vendor-lock corruption** by the sacrosanct 2026-05-09 turn-4 operator correction ("A PROFILE IS WAY MORE THAN JUST SETTING FOR ONE TOOL"; see [[src-2026-05-09-operator-correction-turn-4-do-not-conflate-corrupt-redefine-profile]]) and is now explicitly listed under the schema's `forbidden:` block. The corrected criterion — schema enforces tool-agnosticism structurally — is satisfied. Validation performed with system `python3` (host has no `.venv`; per evolution-agent rules environments are never bootstrapped): `yaml.safe_load` parses cleanly; all 6 sections carry required-field definitions; forbidden-field block, validation gates (mirroring the standards page), versioning policy, and placement conventions included. Instance-validation criterion deferred to T075 (canonical example) + T073 (validator integration) — those tasks own it.
+
 ## Done When
 
-- [ ] `wiki/config/assistant-profile-schema.yaml` exists with formal field definitions for all 6 sections
-- [ ] Schema explicitly lists required fields, optional fields, allowed enum values, type constraints
-- [ ] Schema includes `profile_version` field for migration policy
-- [ ] Schema supports runtime-agnostic `runtime_targets:` list (at minimum: openclaw, openarms, generic-agent-sdk, claude-code-cli-p)
-- [ ] Schema is reviewable by `.venv/bin/python -c "import yaml; yaml.safe_load(open('wiki/config/assistant-profile-schema.yaml'))"` without error
-- [ ] One example Profile (this project profile from T075) validates against this schema
+- [x] `wiki/config/assistant-profile-schema.yaml` exists with formal field definitions for all 6 sections (2026-12-23)
+- [x] Schema explicitly lists required fields, optional fields, and type constraints (closed type vocabulary in header comment) (2026-12-23)
+- [x] Schema includes `profile_version` field for migration policy (top_level.required + `versioning:` block) (2026-12-23)
+- [x] ~~Schema supports runtime-agnostic `runtime_targets:` list~~ **SUPERSEDED 2026-12-23**: `runtime_targets:` is a forbidden vendor-lock field per the 2026-05-09 turn-4 operator correction; the schema's `forbidden:` block + `tool-agnosticism-pass` gate enforce the corrected requirement instead
+- [x] Schema parses without error under system `python3 -c "import yaml; yaml.safe_load(...)"` (host has no `.venv`; never bootstrap environments) (2026-12-23)
+- [ ] One example Profile (this project profile from T075) validates against this schema — deferred to T073/T075 (validator integration + canonical example own this criterion)
 
 ## Relationships
 

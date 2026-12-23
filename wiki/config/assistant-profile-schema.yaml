@@ -1,0 +1,210 @@
+# Assistant Profile Schema — formal field definitions (T071 / E024-M002)
+#
+# The abstract, tool-agnostic per-project assistant definition. A Profile is
+# ONE focused assistant job; projects author PLURAL Profiles (one per job).
+# Tools CONSUME Profiles through their native mechanisms; a Profile NEVER
+# changes shape to fit a tool.
+#
+# Authority (sacrosanct, operator-doctrinal 2026-05-09):
+#   "A PROFILE IS WAY MORE THAN JUST SETTING FOR ONE TOOL"
+#   "support but not vendor lock ourself"
+#   "PROFILES... PROFILES... NOT PROFILE" (plural per project, one job each)
+#
+# Governing artifacts (this schema is the formalization OF these, never a
+# replacement):
+#   - wiki/spine/standards/per-project-assistant-profile-standards.md  (quality contract)
+#   - wiki/spine/models/agent-config/model-per-project-assistant-profile.md  (named model)
+#   - wiki/patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes.md
+#
+# Canonical validating instances (this project):
+#   - wiki/domains/cross-domain/profile-continuous-research-keep-models-and-tech-vision-current.md
+#   - wiki/domains/cross-domain/profile-pipeline-synthesis-from-raw-to-wiki-page-still-not-at-end-of-pipeline.md
+#
+# NOTE ON A RETRACTED ACCEPTANCE CRITERION: an earlier draft of T071 listed
+# `runtime_targets:` (a list of tool names) among the required fields. That
+# field was REMOVED as a vendor-lock corruption in the 2026-05-09 turn-4
+# operator correction and is listed as a forbidden field below. This schema
+# deliberately does NOT carry it. (Historical context:
+# wiki/sources/cross-domain/src-2026-05-09-operator-correction-turn-4-do-not-conflate-corrupt-redefine-profile.md)
+
+schema_version: 1
+last_updated: "2026-12-23"
+status: draft            # draft = authored, pending operator review; promotion stays with human review
+authored_by: evolution-agent (autonomous run 2026-12-23, backlog task T071)
+
+# ---------------------------------------------------------------------------
+# TOP-LEVEL CONTRACT
+# ---------------------------------------------------------------------------
+# A valid Profile document MUST populate every required top-level field.
+# Field types use a small closed vocabulary: string, text (multi-line),
+# string-list, text-list, mapping, mapping-list, number, boolean, enum(...).
+# "required: true" fields must be present and non-empty.
+
+top_level:
+  required:
+    profile_version:   { type: number,  required: true,  description: "Schema version this Profile was authored against (see versioning below)." }
+    profile_name:      { type: string,  required: true,  description: "Stable kebab-case identifier of the focused job (e.g. continuous-research). Unique per project." }
+    project:           { type: string,  required: true,  description: "Repo/project this Profile belongs to. Each project authors its OWN Profiles." }
+    owner:             { type: string,  required: true,  description: "Owning party (typically: operator)." }
+  optional:
+    job:               { type: string,  description: "Short name of the ONE focused assistant job." }
+    focus:             { type: string,  description: "One-line statement of what the job keeps current / delivers." }
+    tagline:           { type: string,  description: "Public one-liner." }
+    runnable_24_7:     { type: boolean, description: "Whether the job is designed for continuous/concurrent operation." }
+
+# ---------------------------------------------------------------------------
+# THE 6 REQUIRED SECTIONS (structural contract — quality floor)
+# ---------------------------------------------------------------------------
+# Every Profile MUST have all six. Section-level required fields are listed
+# per section; everything else under a section is project-tailored free
+# structure within the section's doctrine (see standards page for gates).
+
+sections:
+
+  identity:
+    required: true
+    fields:
+      required:
+        profile_name:    { type: string }
+        project:         { type: string }
+        job:             { type: string }
+        purpose:         { type: text, description: "Multi-line. What the assistant IS and does — abstractly, independent of any tool." }
+      optional:
+        project_role:    { type: string }
+        focus:           { type: string }
+        tagline:         { type: string }
+        owner:           { type: string }
+        runnable_24_7:   { type: boolean }
+        what_this_profile_is_NOT: { type: text, description: "Explicit non-scope declarations (anti-lumping, anti-drift)." }
+    doctrine:
+      - "Identity describes WHAT the assistant IS (role, purpose), never which tool consumes it."
+      - "One Profile = ONE focused job. Lumping multiple roles is corruption."
+
+  knowledge_scope:
+    required: true
+    fields:
+      required:
+        brain_files:        { type: string-list, description: "L0 agent brain files the assistant loads (CLAUDE.md, AGENTS.md, rules, ...)." }
+        project_scope:      { type: string-list, description: "Paths in this project's repo that define the assistant's working territory." }
+        forbidden_scope:    { type: string-list, description: "What the assistant must NOT bring into its knowledge or must NOT edit." }
+      optional:
+        second_brain_references: { type: string-list, description: "Hub/second-brain content this Profile references (for consumer projects)." }
+        external_references:     { type: string-list, description: "Sister-project cross-links (read-only references)." }
+        monitoring_surfaces:     { type: string-list, description: "External surfaces the job monitors (research-type jobs)." }
+        input_corpus:            { type: string-list, description: "Input corpora the job consumes (synthesis-type jobs)." }
+        authoring_substrate:     { type: string-list, description: "Schema/template files the job must honor when authoring." }
+    doctrine:
+      - "Knowledge Scope bounds what the assistant can/should know — prevents knowledge bloat."
+      - "Sister-project content may be referenced read-only; authoring sister content is a boundary violation."
+
+  action_surface:
+    required: true
+    fields:
+      required:
+        allowed_actions:        { type: mapping, description: "Grouped concrete capabilities the assistant MAY perform (capability names, not tool API calls)." }
+        forbidden_actions:      { type: string-list, description: "Named prohibitions WITH reasons; must include cross-project edit boundaries." }
+        escalation_triggers:    { type: string-list, description: "Conditions under which the assistant STOPS and escalates to the operator." }
+      optional: {}
+    doctrine:
+      - "Abstract capability names (e.g. 'knowledge search'), never tool-specific API calls — capabilities map to per-tool implementations via spawn protocols."
+      - "Cross-project boundaries are encoded here: forbidden_actions names what the assistant does NOT do beyond its project."
+
+  model_routing:
+    required: true
+    fields:
+      required:
+        preferences:    { type: mapping, description: "Per-complexity-tier needs: high/medium/low complexity -> need description + abstract tier description." }
+        cost_ceilings:  { type: mapping, description: "Value-equivalent USD targets and hard stops (tool-agnostic units)." }
+      optional:
+        principles:     { type: string-list, description: "Routing doctrine (e.g. frontier-pulling, local-when-possible, low-tier-first)." }
+    doctrine:
+      - "Abstract tier descriptions only. No vendor/model names as requirements; the consuming runtime picks actual models."
+      - "Cost ceilings in value-equivalent USD, never tool-specific credit units."
+
+  prompt_templates:
+    required: true
+    fields:
+      required:
+        system:         { type: text, description: "The primary system prompt the assistant inherits when spawned." }
+      optional:
+        on_*:           { type: text, description: "Per-trigger templates (on_directive_received, on_error, on_significant_change_detected, on_uncertainty, ...)." }
+    doctrine:
+      - "Operator-doctrinal language is preserved VERBATIM inside templates (sacrosanct) — never paraphrased."
+      - "Templates are tool-agnostic prose; spawn protocols handle tool-specific formatting."
+
+  success_criteria:
+    required: true
+    fields:
+      required:
+        observable_outcomes:        { type: mapping, description: "Observable outcomes grouped by layer; must be checkable, not aspirational." }
+        measurable_value_per_month: { type: mapping, description: "Value-equivalent USD target + quality proxy + failure signal." }
+      optional:
+        telemetry:        { type: string-list, description: "What is logged, where, per cycle." }
+        anti_signals_to_watch: { type: string-list, description: "Patterns that signal Profile drift or quality failure." }
+    doctrine:
+      - "Every claim must be falsifiable (Principle 4 — declarations aspirational until verified)."
+      - "Failure signals named explicitly (e.g. 'backlog growing instead of shrinking — Profile is failing')."
+
+# ---------------------------------------------------------------------------
+# FORBIDDEN FIELDS (vendor-lock corruption — schema-level rejection)
+# ---------------------------------------------------------------------------
+forbidden:
+  runtime_targets:
+    reason: "Tool-coupling corruption (2026-05-09 turn-4 operator correction). Tools consume Profiles; Profiles are not coupled to tool lists."
+  tool_specific_section_names:
+    reason: "Schema fields presupposing a tool's data model (e.g. 'multica_wiring', 'claude_code_hooks') corrupt tool-agnosticism."
+  tool_specific_cost_units:
+    reason: "e.g. 'claude_credit_usd_per_month' couples to one vendor's billing model; use value-equivalent USD."
+  tool_enumeration_in_identity:
+    reason: "Identity must define WHAT the assistant IS, not WHICH tools use it."
+  profile_as_distributed_config_framing:
+    reason: "Profile is the abstract definition; tool configs are separate derivative artifacts. 'Profile-as-source-of-truth vs distributed-config' framing redefines the concept (corruption)."
+
+# ---------------------------------------------------------------------------
+# VALIDATION GATES (mirrors the standards page; pipeline validator extension
+# is T073 — this schema is what T073 will enforce)
+# ---------------------------------------------------------------------------
+validation_gates:
+  - id: schema-pass
+    check: "All 6 sections present; required fields populated; document parses as valid YAML."
+  - id: tool-agnosticism-pass
+    check: "No forbidden fields above; corruption test passes — substituting any tool name anywhere in the Profile still makes sense (tool named as context, not as target)."
+  - id: high-quality-definitions
+    check: "Identity precisely describes role/purpose; Knowledge Scope unambiguously bounded; Action Surface lists exhaustive."
+  - id: high-quality-features
+    check: "Action Surface lists concrete capabilities; Success Criteria observable; telemetry hooks named."
+  - id: cross-project-boundary-pass
+    check: "forbidden_actions names cross-project edit boundaries; forbidden_scope declares non-project content out of scope."
+  - id: operator-doctrine-preservation
+    check: "Prompt Templates carry sacrosanct operator language verbatim."
+  - id: one-focused-job
+    check: "Profile declares exactly ONE job; no lumped multi-role scope."
+
+# ---------------------------------------------------------------------------
+# VERSIONING POLICY (formalizes T074's subject at schema level; T074 owns the
+# full migration doc)
+# ---------------------------------------------------------------------------
+versioning:
+  scheme: "Integer major schema_version. A Profile records the schema_version it was authored against."
+  rules:
+    - "Backward-compatible additions (new optional fields) do NOT bump the version."
+    - "Required-field additions, removals, renames, or semantic changes bump the major version."
+    - "Migration across major versions is a human-reviewed operation (never automated auto-mutation of Profiles)."
+    - "This schema is draft until operator review; promotion of the schema itself is operator-territory."
+
+# ---------------------------------------------------------------------------
+# PATH CONVENTIONS (from the standards page)
+# ---------------------------------------------------------------------------
+placement:
+  sister_projects: ".assistant/<profile-name>.yaml (one file per focused job) in the project's OWN repo"
+  this_project: "wiki/domains/cross-domain/profile-<job-slug>.md (markdown page wrapping the YAML sections)"
+
+# ---------------------------------------------------------------------------
+# RELATIONSHIPS
+# ---------------------------------------------------------------------------
+relationships:
+  formalizes: "wiki/spine/standards/per-project-assistant-profile-standards.md"
+  validates_instances:
+    - wiki/domains/cross-domain/profile-continuous-research-keep-models-and-tech-vision-current.md
+    - wiki/domains/cross-domain/profile-pipeline-synthesis-from-raw-to-wiki-page-still-not-at-end-of-pipeline.md
+  consumed_by_future_tasks: [T072-template, T073-validator, T074-versioning-doc, T075-canonical-example]
