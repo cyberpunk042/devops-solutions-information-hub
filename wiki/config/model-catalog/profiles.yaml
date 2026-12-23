@@ -12,12 +12,12 @@ profiles:
     task: coding
     selections:
       rtx-4090: [qwen-coder-ternary, rlm-code-reasoner-8b, thinking-machines-interaction-1b]
-      rtx-pro:  [bitnet-70b, llama3-8b-ternary, mistral-2b-ternary, prism-ml-ternary-bonsai-70b, deepseek-v3-ternary]
+      rtx-pro:  [bitnet-70b, llama3-8b-ternary, mistral-2b-ternary, prism-ml-ternary-bonsai-27b, deepseek-v3-ternary]
     routing:
       - {band: trivial,  prefer: qwen-coder-ternary}       # 1.5B inline completion
       - {band: moderate, prefer: rlm-code-reasoner-8b}      # 14B chat/refactor class
       - {band: hard,     prefer: bitnet-70b}
-      - {band: expert,   prefer: prism-ml-ternary-bonsai-70b}
+      - {band: expert,   prefer: prism-ml-ternary-bonsai-27b}
     notes: "Qwen-Coder: 1.5B inline completion + 14B chat/refactoring"
 
   - id: cpu-general

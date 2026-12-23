@@ -290,3 +290,47 @@ Fleet now: 64 models · **24 real · 28 aspirational · 12 unverified** (20
 base-backed). `validate_model_catalog`: PASS (referential integrity clean).
 Narrative page `reference-local-model-routing-catalog` counts re-synced to
 match. `pipeline post`: see run commit.
+
+## 2026-12-23 — eleventh pass (HF API direct; Bonsai-27B drift repair)
+
+Registry-hygiene run. All checks via HF API direct (no MCP needed this time;
+`https://huggingface.co/api/models/<repo>` reachable from this host), 2026-12-23
+~02:00 UTC.
+
+**Drift repaired — `prism-ml-ternary-bonsai-70b` → `prism-ml-ternary-bonsai-27b`
+(aspirational → real):** the entry described a 70B Bonsai that has never existed,
+while the real 27B Bonsai 2 line shipped 2026-09-16. HF-API verified:
+`prism-ml/Ternary-Bonsai-2-27B-gguf` (sha 839bd570, apache-2.0,
+base_model:quantized:Qwen/Qwen3.8-27B, ~1.10M downloads, created 2026-09-16,
+last-modified 2026-11-04). All 44 prism-ml Bonsai repos searched — no 70B/larger
+exists; the aspirational 70B was superseded by reality, so the entry was
+renamed/repointed (ids are join keys; `groups.yaml` merge pool + `profiles.yaml`
+default-coding updated in the same change; `validate_model_catalog` PASS).
+Historical note preserved in the entry's notes field (adding ≠ discarding).
+Related real siblings confirmed: `prism-ml/Bonsai-27B-gguf` (Qwen3.6-27B base,
+2026-07-04, ~126K downloads) and `Ternary-Bonsai-2.5-27B-GGUF` (sha 28a7093c
+re-confirmed, ~2.03M downloads).
+
+**Referential repair — `gemma-4-litert-2b`:** `source: null` → the live repo
+`litert-community/gemma-4-E2B-it-litert-lm` (sha c6a1202a, apache-2.0,
+~2.12M downloads). Status left `unverified` (orchestration-target entry;
+promotion stays with human review per lane rules).
+
+**Re-verified live, no change needed (HTTP 200):** all 24 previously-`real`
+entries' source repos (bge-m3 5617a9f6, bge-reranker-v2-m3 953dc6f6,
+bitnet-b1.58-2B-4T 04c3b9ad, TriLM_3.9B_Unpacked 90dbbd12, evo2_7b bda0089f,
+hyenadna 42dedd4d, esmfold_v1 75a3841e, OpenThinker-7B 4ba9dee9,
+bitnet_b1_58-large 85d04719, Falcon3-10B 4b61e887, Falcon-E-3B deeb1e55,
+starcoder2-3b 733247c5, Qwen4-NVFP4 00b1f612, Qwen4-GGUF 3260a77d,
+Flash-Next-GSQ-RCO-GGUF c3e6af47, gpt-oss ×4 shas unchanged). All 11 remaining
+unverified entries' `base_model` repos confirmed live (200). GitHub-distributed
+research tools (RoseTTAFold-All-Atom, AlphaFold3, OpenFold, Warp) keep
+`source: null` by design — verified non-HF in prior passes.
+
+Fleet now: 64 models · **25 real · 27 aspirational · 12 unverified** (11 of the
+12 unverified are base-backed; gemma-4-litert-2b is now source-backed too).
+`validate_model_catalog`: PASS. Sovereign-os ground truth spot-check same run:
+`/etc/sovereign-os/active-runtime-profile` still `qwen4-nvfp4-dual-candidate`;
+gateway :8081-:8085 still BitNet/Qwen4-GGUF/Qwen4-NVFP4/BGE-m3/bge-reranker;
+Bonsai 2.5 vault copy resident, still not serving; old Ternary-Bonsai-27B-dspark
+59 GB dir still on disk (retirement queued, not executed).

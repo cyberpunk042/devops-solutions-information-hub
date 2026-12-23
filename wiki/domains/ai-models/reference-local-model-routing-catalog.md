@@ -10,7 +10,7 @@ domain: ai-models
 status: processing
 confidence: medium
 created: 2026-07-02
-updated: 2026-12-22
+updated: 2026-12-23
 sources:
   - id: note-operator-model-routing-catalog-2026-07-02
     type: note
@@ -48,15 +48,19 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > every group member and profile selection resolves. Current fleet: **64 models
 > (39 ternary/BitNet-1.58), 3 group models, 11 profiles.** Reality-check status
 > (HF-verified 2026-07-02, 6 passes — every entry reasoned about; counts
-> re-synced to the registry 2026-12-22 after the 2026-12-21/22 refresh passes):
-> **24 real · 28 aspirational · 12 unverified**, of which **20 are base-backed**
+> re-synced to the registry 2026-12-23 after the 2026-12-21/22/23 refresh
+> passes):
+> **25 real · 27 aspirational · 12 unverified**, of which **20 are base-backed**
 > (real upstream confirmed, ternary quant is the only open step). The 12
-> "unverified" are the remaining base-backed targets; the four former research
-> tools not on HF (RoseTTAFold/AlphaFold3/OpenFold/Warp) are now `real` per the
-> VERIFICATION-LOG 2026-12-21 passes. Real finds: `prism-ml/Ternary-Bonsai`
-> (1.7B/4B/8B, plus the 2026-11-24 agentic **Bonsai 2.5 27B** — operator-
-> verified GOOD), microsoft BitNet 2B, Spectra TriLM, OpenThinker,
-> HyenaDNA/Evo/ESMFold. See `wiki/config/model-catalog/VERIFICATION-LOG.md`.
+> "unverified" are the remaining base-backed targets (plus source-backed
+> gemma-4-litert-2b); the four former research tools not on HF
+> (RoseTTAFold/AlphaFold3/OpenFold/Warp) are `real` per the VERIFICATION-LOG
+> 2026-12-21 passes. Real finds: `prism-ml/Ternary-Bonsai`
+> (1.7B/4B/8B, the **Bonsai 2 27B** — HF-verified real 2026-12-23, replacing
+> the never-real "70B" aspirational entry — plus the 2026-11-24 agentic
+> **Bonsai 2.5 27B** — operator-verified GOOD), microsoft BitNet 2B,
+> Spectra TriLM, OpenThinker, HyenaDNA/Evo/ESMFold.
+> See `wiki/config/model-catalog/VERIFICATION-LOG.md`.
 
 ## Summary
 

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-22T23:35:48.802416+00:00",
+  "generated": "2026-12-23T01:50:51.615573+00:00",
   "stats": {
     "pages": 1302,
     "domains": 26,
     "sources": 336,
     "comparisons": 14,
     "relationships": 4715,
-    "tags_unique": 4623,
+    "tags_unique": 4624,
     "layers": {
       "3": 8,
       "5": 40,
@@ -13760,7 +13760,7 @@
       "status": "processing",
       "confidence": "medium",
       "created": "2026-07-02",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -20576,10 +20576,11 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "notebooklm",
+        "gemini-notebook",
         "google",
         "research",
         "content-generation",
@@ -20592,6 +20593,13 @@
           "file": "raw/transcripts/claude-notebooklm-content-team.txt",
           "title": "Claude + NotebookLM = Your 24/7 Content Team",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "src-google-workspace-gemini-notebook-product-page",
+          "type": "article",
+          "url": "https://workspace.google.com/products/gemini-notebook/",
+          "title": "Google Workspace \u2014 Gemini Notebook (formerly NotebookLM) product page (web-verified)",
+          "ingested": "2026-12-22"
         }
       ],
       "layer": 2,
@@ -42608,8 +42616,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T18:25:51-0500",
-      "updated": "2026-12-22T18:25:51-0500",
+      "created": "2026-12-22T20:40:51-0500",
+      "updated": "2026-12-22T20:40:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44230,8 +44238,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T18:25:51-0500",
-      "updated": "2026-12-22T18:25:51-0500",
+      "created": "2026-12-22T20:40:51-0500",
+      "updated": "2026-12-22T20:40:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -90736,6 +90744,9 @@
       "domains/tools-and-platforms/notebooklm-skills",
       "lessons/03_validated/ingestion-research/notebooklm-as-grounded-research-engine",
       "sources/obsidian-notebooklm/src-pleaseprompto-notebooklm-skill"
+    ],
+    "gemini-notebook": [
+      "domains/tools-and-platforms/notebooklm"
     ],
     "free-tools": [
       "domains/tools-and-platforms/notebooklm"

@@ -136,18 +136,18 @@ models:
     status: aspirational
     confidence: low
     notes: "size digit uncertain in source"
-  - id: prism-ml-ternary-bonsai-70b
-    name: "Prism-ML-Ternary-Bonsai-70B"
+  - id: prism-ml-ternary-bonsai-27b
+    name: "Prism-ML-Ternary-Bonsai-27B (Bonsai 2)"
     family: qwen
-    params: "70B"
+    params: "27B"
     quantization: ternary
-    roles: [general, coding]
-    tiers: [rtx-pro]
-    source: null
-    base_model: "prism-ml/Ternary-Bonsai-8B-unpacked"
-    confidence: medium
-    status: aspirational
-    notes: "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit). UPDATE 2026-12-21: the line grew a real 27B (Bonsai 2, 2026-09) and the AGENTIC Bonsai 2.5 27B (2026-11-24, see prism-ml-ternary-bonsai-2.5-27b below — operator-verified GOOD). The 70B size remains aspirational; base_model points at the real 8B."
+    roles: [general, coding, agents]
+    tiers: [rtx-4090, rtx-pro]
+    source: "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf"
+    base_model: "Qwen/Qwen3.8-27B"
+    confidence: high
+    status: real
+    notes: "[eleventh-pass drift repair 2026-12-23] This entry was previously 'prism-ml-ternary-bonsai-70b' (status: aspirational, base pointed at the real 8B): the 27B Bonsai 2 line is REAL and HF-API-verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-27B-gguf, sha 839bd570, apache-2.0, base_model:quantized:Qwen/Qwen3.8-27B, ~1.10M downloads, created 2026-09-16). The old 70B entry was superseded by reality — no 70B (or any >27B) Bonsai exists on HF (all 44 prism-ml Bonsai repos searched 2026-12-23). Id renamed to match the real size; members/references updated in the same change (groups.yaml merge pool, profiles.yaml default-coding). Related real siblings: Bonsai-27B-gguf (Qwen3.6-27B base, 2026-07-04) and the agentic Ternary-Bonsai-2.5-27B-GGUF (2026-11-24, sha 28a7093c — operator-verified GOOD; sovereign-os vault copy resident, benchmark-only)."
   - id: prism-ml-ternary-bonsai-2.5-27b
     name: "Prism-ML-Ternary-Bonsai-2.5-27B"
     family: qwen
@@ -182,10 +182,10 @@ models:
     roles: [orchestration]
     tiers: [cpu]
     status: unverified
-    source: null
+    source: "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm"
     base_model: "litert-community/gemma-4-E2B-it-litert-lm"
     confidence: medium
-    notes: "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) — base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming."
+    notes: "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) — base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming. [HF-API re-verified 2026-12-23] source filled with the live repo (sha c6a1202a, apache-2.0, ~2.12M downloads); status stays unverified — the entry describes an orchestration target, and promotion stays with human review per lane rules."
   - id: spectra-trilm-3.9b
     name: "Spectra-TriLM-3.9B"
     family: other

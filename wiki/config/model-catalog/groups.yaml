@@ -24,7 +24,7 @@ groups:
     kind: merged
     members:
       - qwen25-32b-trit-uniform
-      - prism-ml-ternary-bonsai-70b
+      - prism-ml-ternary-bonsai-27b
       - 1bitllm-bitnet-b158-large
       - xinyuan-t-moe-8x7b
       - falcon3-10b-158bit-prequantized
