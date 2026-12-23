@@ -270,7 +270,55 @@ models:
     source: null
     base_model: "mistralai/Ministral-8B-Instruct-2410"
     confidence: low
-    notes: "Ministral-3B is Mistral's ~3B but API-only (not openly downloadable); Ministral-8B-Instruct-2410 is the open small Mistral (verified real on HF 2026-07-02, 8020M). ternary quant is a target [live check 2026-12-21] Ministral-3B is API-only; base mistralai/Ministral-8B-Instruct-2410 re-confirmed live on HF 2026-12-21"
+    notes: "Ministral-3B is Mistral's ~3B but API-only (not openly downloadable); Ministral-8B-Instruct-2410 is the open small Mistral (verified real on HF 2026-07-02, 8020M). ternary quant is a target [live check 2026-12-21] Ministral-3B is API-only; base mistralai/Ministral-8B-Instruct-2410 re-confirmed live on HF 2026-12-21. [superseded 2026-12-23] the 'Ministral-3B is API-only' claim is STALE: mistralai/Ministral-3-3B-Instruct-2512 is openly downloadable on HF (apache-2.0, ungated, ~85.5K downloads, created 2025-10-31) plus -GGUF/-BF16/-ONNX siblings (~93.4K/~43.9K/~1.4K downloads); the 2512 line supersedes the old 2410-era Ministral-3B the note referred to. The 8B base is still live but is no longer needed as a stand-in — see catalog notes."
+  - id: prism-ml-ternary-bonsai-2-2b
+    name: "Prism-ML-Ternary-Bonsai-2-2B"
+    family: qwen
+    params: "2B"
+    quantization: ternary
+    roles: [agent, chat]
+    tiers: [cpu, rtx-4090]
+    status: real
+    source: https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf
+    base_model: "Qwen/Qwen3.5-2B"
+    confidence: high
+    notes: "HF-API verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-2B-gguf, sha a6032a50, apache-2.0, base_model:quantized:Qwen/Qwen3.5-2B, ~2.79M downloads, created 2026-09-23). GGUF flavors: PQ2_0 / PTQ1_0 / Q2_0. The smallest real released Ternary Bonsai 2 size — natural CPU-tier agent slot."
+  - id: prism-ml-ternary-bonsai-2-4b
+    name: "Prism-ML-Ternary-Bonsai-2-4B"
+    family: qwen
+    params: "4B"
+    quantization: ternary
+    roles: [agent, chat]
+    tiers: [rtx-4090]
+    status: real
+    source: https://huggingface.co/prism-ml/Ternary-Bonsai-2-4B-gguf
+    base_model: "Qwen/Qwen3.5-4B"
+    confidence: high
+    notes: "HF-API verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-4B-gguf, sha 50ebba61, apache-2.0, base_model:quantized:Qwen/Qwen3.5-4B, ~859K downloads, created 2026-09-23). GGUF flavors incl. PQ2_0 / PTQ1_0 / Q2_0 plus DFlash2-BF16 and MTP-Q8_0 variants and mmproj files (multimodal projector)."
+  - id: prism-ml-ternary-bonsai-2-9b
+    name: "Prism-ML-Ternary-Bonsai-2-9B"
+    family: qwen
+    params: "9B"
+    quantization: ternary
+    roles: [agent, chat, coding]
+    tiers: [rtx-4090]
+    status: real
+    source: https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-gguf
+    base_model: "Qwen/Qwen3.5-9B"
+    confidence: high
+    notes: "HF-API verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-9B-gguf, sha 82265ccc, apache-2.0, base_model:quantized:Qwen/Qwen3.5-9B, ~2.81M downloads, created 2026-09-23). GGUF flavors incl. PQ2_0 / PQ2_0-MTP-Q8_0 (MTP draft head) and a DFlash2-Q8_0 companion file."
+  - id: feather-3b-ternary
+    name: "Feather-3B-Ternary"
+    family: nanbeige
+    params: "3B"
+    quantization: ternary
+    roles: [chat]
+    tiers: [cpu, rtx-4090]
+    status: real
+    source: https://huggingface.co/TobiasLogic/Feather-3B-Ternary
+    base_model: "Nanbeige/Nanbeige4.3-3B"
+    confidence: high
+    notes: "HF-API verified 2026-12-23 (repo TobiasLogic/Feather-3B-Ternary, sha a05679e4, apache-2.0, base_model:quantized:Nanbeige/Nanbeige4.3-3B, ~413 downloads, created 2026-12-15). Ships a ternary GGUF plus hand-written CUDA kernels (cuda/feather.cu/.ptx). Community ternary quant, lower download count than the prism-ml line — confidence high on existence, but treat performance claims as untested."
   - id: ternarylm-132m
     name: "TernaryLM-132M"
     family: other

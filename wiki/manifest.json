@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-23T08:37:27.917920+00:00",
+  "generated": "2026-12-23T09:20:31.903022+00:00",
   "stats": {
-    "pages": 1307,
+    "pages": 1308,
     "domains": 26,
     "sources": 337,
     "comparisons": 14,
     "relationships": 4734,
-    "tags_unique": 4647,
+    "tags_unique": 4649,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 233,
+      "1": 234,
       "4": 90,
       "0": 1,
       "spine": 85
     },
     "maturity": {
-      "seed": 456,
+      "seed": 457,
       "growing": 348,
       "mature": 23
     }
@@ -13604,6 +13604,75 @@
         "LLMs as Learned Landscapes in Phase Space",
         "Retrieval as Thermodynamics",
         "Phase-Space Model of LLM Generation"
+      ],
+      "relationships": []
+    },
+    {
+      "path": "domains/ai-models/concept-long-context-evaluation-benchmarks.md",
+      "slug": "domains/ai-models/concept-long-context-evaluation-benchmarks",
+      "title": "Concept \u2014 Long-Context Evaluation Benchmarks: Aggregation Over Retrieval, Effective-vs-Claimed Context, Fixed-Corpus Fairness, and Inference-Time Compute",
+      "type": "concept",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "long-context",
+        "evaluation",
+        "benchmarks",
+        "aggregation",
+        "retrieval",
+        "effective-context-length",
+        "inference-time-scaling",
+        "retrieval-evaluation",
+        "benchmark-design",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "src-longbench-v2-synth",
+          "type": "wiki",
+          "file": "wiki/sources/src-longbench-v2-towards-deeper-understanding-and-reasoning-on-realistic-long-contex.md",
+          "title": "Synthesis \u2014 LongBench v2 (Bai et al. Dec 2024 / Jan 2025 v2): 503 questions, 8K\u20132M words, humans 53.7% under 15-min constraint, o1-preview 57.7% beats humans by 4%",
+          "ingested": "2026-12-17"
+        },
+        {
+          "id": "src-oolong-synth",
+          "type": "wiki",
+          "file": "wiki/sources/src-oolong-evaluating-long-context-reasoning-and-aggregation-capabilities.md",
+          "title": "Synthesis \u2014 OOLONG (Bertsch et al. Nov 2025): 2-split aggregation benchmark; GPT-5 / Claude-Sonnet-4 / Gemini-2.5-Pro all below 50% at 128K",
+          "ingested": "2026-12-17"
+        },
+        {
+          "id": "src-longbench-pro-synth",
+          "type": "wiki",
+          "file": "wiki/sources/src-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-context-evaluati.md",
+          "title": "Synthesis \u2014 LongBench Pro (Chen et al. Jan 2026): 1,500 bilingual samples, 11\u00d725 task taxonomy, 46-model evaluation, three findings",
+          "ingested": "2026-12-17"
+        },
+        {
+          "id": "src-browsecomp-plus-deep-dive",
+          "type": "wiki",
+          "file": "wiki/sources/tools-integration/src-browsecomp-plus-paper-deep-dive-fixed-corpus-table-1-oracle-citation-quality.md",
+          "title": "Synthesis \u2014 BrowseComp-Plus Paper Deep Dive (arXiv 2508.06600 v1, Aug 2025): fixed 100K corpus, oracle 93.49%, retriever-swap findings",
+          "ingested": "2026-04-27"
+        },
+        {
+          "id": "src-rlm-abstract-capture",
+          "type": "wiki",
+          "file": "wiki/sources/ai-models/src-251224601-recursive-language-models.md",
+          "title": "Synthesis \u2014 Recursive Language Models (arXiv 2512.24601 abstract capture): RLM-Qwen3-8B +28.3% on these benchmark families",
+          "ingested": "2026-12-20"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Long-Context Evaluation Benchmarks",
+        "LongBench / OOLONG / BrowseComp-Plus Benchmark Cluster"
       ],
       "relationships": []
     },
@@ -42691,8 +42760,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T03:25:51-0500",
-      "updated": "2026-12-23T03:25:51-0500",
+      "created": "2026-12-23T04:10:51-0500",
+      "updated": "2026-12-23T04:10:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44360,8 +44429,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T03:25:51-0500",
-      "updated": "2026-12-23T03:25:51-0500",
+      "created": "2026-12-23T04:10:51-0500",
+      "updated": "2026-12-23T04:10:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -83158,7 +83227,7 @@
       "relationship_count": 546
     },
     "ai-models": {
-      "page_count": 46,
+      "page_count": 47,
       "relationship_count": 154
     },
     "devops": {
@@ -87970,6 +88039,7 @@
     ],
     "long-context": [
       "comparisons/rlm-qwen3-8b-vs-qwen3-6-27b-tier-0-long-context-candidate",
+      "domains/ai-models/concept-long-context-evaluation-benchmarks",
       "longbench-v2-towards-deeper-understanding-and-reasoning-on-realistic-long-contex",
       "sources/ai-models/src-251224601-recursive-language-models",
       "sources/src-a-new-ai-model-just-dropped-with-a-crazy-claim",
@@ -89134,6 +89204,7 @@
     ],
     "retrieval-evaluation": [
       "domains/ai-agents/evaluation-benchmarks",
+      "domains/ai-models/concept-long-context-evaluation-benchmarks",
       "sources/src-browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-deep-researc"
     ],
     "llm-agent": [
@@ -89519,6 +89590,7 @@
     ],
     "source-synthesis": [
       "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
+      "domains/ai-models/concept-long-context-evaluation-benchmarks",
       "domains/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/ai-agents/src-microsoft-agent-governance-toolkit-runtime-security-2026-04-02",
       "sources/ai-agents/src-openarms-first-run-and-integration-sprint-2026-04-09",
@@ -89714,6 +89786,7 @@
     ],
     "retrieval": [
       "domains/ai-models/concept-llms-as-learned-landscapes-phase-space",
+      "domains/ai-models/concept-long-context-evaluation-benchmarks",
       "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
       "sources/tools-integration/src-browsecomp-plus-and-longbench-v2-rlm-table-1-benchmarks",
       "sources/tools-integration/src-rlm-empirical-findings-oolong-browsecomp-rlm-qwen3-8b",
@@ -89724,6 +89797,35 @@
       "domains/ai-models/concept-llms-as-learned-landscapes-phase-space",
       "sources/src-the-hidden-physics-of-llms-retrieval-as-thermodynamics",
       "sources/wiki-methodology/src-hidden-physics-of-llms-retrieval-as-thermodynamics-pedagogical-framing"
+    ],
+    "evaluation": [
+      "domains/ai-models/concept-long-context-evaluation-benchmarks",
+      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
+      "sources/src-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-context-evaluati",
+      "sources/src-oolong-evaluating-long-context-reasoning-and-aggregation-capabilities",
+      "sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05",
+      "sources/tools-integration/src-oolong-and-longbench-pro-long-context-benchmarks-rlm-anchors",
+      "spine/references/open-model-evaluation-framework"
+    ],
+    "benchmarks": [
+      "domains/ai-models/concept-long-context-evaluation-benchmarks",
+      "sources/ai-models/src-gpt-oss-hugging-face-model-cards"
+    ],
+    "aggregation": [
+      "domains/ai-models/concept-long-context-evaluation-benchmarks",
+      "lessons/03_validated/knowledge-systems/the-wiki-is-a-hub-not-a-silo",
+      "sources/tools-integration/src-oolong-and-longbench-pro-long-context-benchmarks-rlm-anchors"
+    ],
+    "effective-context-length": [
+      "domains/ai-models/concept-long-context-evaluation-benchmarks"
+    ],
+    "inference-time-scaling": [
+      "domains/ai-models/concept-long-context-evaluation-benchmarks",
+      "sources/ai-models/src-251224601-recursive-language-models",
+      "sources/src-arxiv-recursive-language-models"
+    ],
+    "benchmark-design": [
+      "domains/ai-models/concept-long-context-evaluation-benchmarks"
     ],
     "bidirectional-attention": [
       "domains/ai-models/concept-speculative-decoding-block-diffusion"
@@ -92975,10 +93077,6 @@
       "lessons/03_validated/knowledge-systems/the-wiki-is-a-hub-not-a-silo",
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
       "spine/super-model/super-model"
-    ],
-    "aggregation": [
-      "lessons/03_validated/knowledge-systems/the-wiki-is-a-hub-not-a-silo",
-      "sources/tools-integration/src-oolong-and-longbench-pro-long-context-benchmarks-rlm-anchors"
     ],
     "knowledge-flow": [
       "lessons/03_validated/knowledge-systems/the-wiki-is-a-hub-not-a-silo"
@@ -98087,14 +98185,6 @@
     "summarization": [
       "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide"
     ],
-    "evaluation": [
-      "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
-      "sources/src-longbench-pro-a-more-realistic-and-comprehensive-bilingual-long-context-evaluati",
-      "sources/src-oolong-evaluating-long-context-reasoning-and-aggregation-capabilities",
-      "sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05",
-      "sources/tools-integration/src-oolong-and-longbench-pro-long-context-benchmarks-rlm-anchors",
-      "spine/references/open-model-evaluation-framework"
-    ],
     "production-agents": [
       "sources/ai-agents/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide"
     ],
@@ -98394,10 +98484,6 @@
     ],
     "evolving-catalog": [
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim"
-    ],
-    "inference-time-scaling": [
-      "sources/ai-models/src-251224601-recursive-language-models",
-      "sources/src-arxiv-recursive-language-models"
     ],
     "arxiv-2512.24601": [
       "sources/ai-models/src-251224601-recursive-language-models",
@@ -98793,9 +98879,6 @@
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards"
     ],
     "reasoning-effort": [
-      "sources/ai-models/src-gpt-oss-hugging-face-model-cards"
-    ],
-    "benchmarks": [
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards"
     ],
     "gpqa": [

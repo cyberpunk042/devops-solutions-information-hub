@@ -334,3 +334,39 @@ Fleet now: 64 models · **25 real · 27 aspirational · 12 unverified** (11 of t
 gateway :8081-:8085 still BitNet/Qwen4-GGUF/Qwen4-NVFP4/BGE-m3/bge-reranker;
 Bonsai 2.5 vault copy resident, still not serving; old Ternary-Bonsai-27B-dspark
 59 GB dir still on disk (retirement queued, not executed).
+
+## 2026-12-23 — twelfth pass (Bonsai-2 small sizes + Feather-3B added; Ministral-3B staleness repaired)
+
+Registry-hygiene run. All checks via HF API direct (`https://huggingface.co/api/models/<repo>`),
+2026-12-23 ~09:20 UTC.
+
+**Additions — 4 new `real` entries** (all HF-API verified this pass, shas +
+licenses captured in each entry's notes):
+
+| catalog id | HF repo | evidence |
+|---|---|---|
+| `prism-ml-ternary-bonsai-2-2b` | `prism-ml/Ternary-Bonsai-2-2B-gguf` | sha a6032a50, apache-2.0, base Qwen/Qwen3.5-2B, ~2.79M downloads, created 2026-09-23; PQ2_0/PTQ1_0/Q2_0 flavors |
+| `prism-ml-ternary-bonsai-2-4b` | `prism-ml/Ternary-Bonsai-2-4B-gguf` | sha 50ebba61, apache-2.0, base Qwen/Qwen3.5-4B, ~859K downloads; incl. DFlash2 + MTP + mmproj files |
+| `prism-ml-ternary-bonsai-2-9b` | `prism-ml/Ternary-Bonsai-2-9B-gguf` | sha 82265ccc, apache-2.0, base Qwen/Qwen3.5-9B, ~2.81M downloads; PQ2_0-MTP-Q8_0 + DFlash2-Q8_0 |
+| `feather-3b-ternary` | `TobiasLogic/Feather-3B-Ternary` | sha a05679e4, apache-2.0, base Nanbeige/Nanbeige4.3-3B, ~413 downloads, created 2026-12-15; ternary GGUF + hand-written CUDA kernels |
+
+Context: the eleventh pass searched all 44 prism-ml Bonsai repos looking for a
+70B entry — the full ternary size ladder (2B/4B/8B/9B/27B) was visible there,
+and the small sizes had never entered the catalog. They are now in. No
+groups.yaml/profiles.yaml membership changes (additive entries only; wiring
+into tiers is a human/next-pass decision).
+
+**Staleness repaired — `mistral-tiny-3b` notes:** the standing claim "Ministral-3B
+is API-only (not openly downloadable)" (and the 2026-12-22 pass's HTTP 401 on
+`mistralai/Ministral-3B-Instruct-2410`) is **superseded by reality**:
+`mistralai/Ministral-3-3B-Instruct-2512` is live on HF — apache-2.0, ungated,
+~85.5K downloads, created 2025-10-31, last-modified 2026-11-24 — with
+`-GGUF` (~93.4K), `-BF16` (~43.9K), `-ONNX` (~1.4K), and
+`-3B-Reasoning-2512` siblings. The entry keeps `status: unverified` and its
+8B base anchor (adding ≠ discarding — the old note is retained inline with a
+dated supersession banner); the 2512 line is the openly downloadable ~3B
+Mistral the old note said did not exist. No ternary Ministral-3 quant found on
+HF this pass (searched "Ministral" + "ternary 3B").
+
+Fleet now: 68 models · **29 real · 27 aspirational · 12 unverified** (11 base-
+backed unverified unchanged). `validate_model_catalog`: see run commit.

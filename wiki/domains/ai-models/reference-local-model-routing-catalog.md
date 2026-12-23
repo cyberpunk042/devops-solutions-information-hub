@@ -45,12 +45,12 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > and **routing profiles** — lives as config in
 > [`wiki/config/model-catalog/`](../../config/model-catalog/README.md). Adding a
 > model is a one-line data edit there; `tools/validate_model_catalog.py` checks
-> every group member and profile selection resolves. Current fleet: **64 models
-> (39 ternary/BitNet-1.58), 3 group models, 11 profiles.** Reality-check status
-> (HF-verified 2026-07-02, 6 passes — every entry reasoned about; counts
+> every group member and profile selection resolves. Current fleet: **68 models
+> (43 ternary/BitNet-1.58), 3 group models, 11 profiles.** Reality-check status
+> (HF-verified 2026-07-02, 7 passes — every entry reasoned about; counts
 > re-synced to the registry 2026-12-23 after the 2026-12-21/22/23 refresh
 > passes):
-> **25 real · 27 aspirational · 12 unverified**, of which **20 are base-backed**
+> **29 real · 27 aspirational · 12 unverified**, of which **20 are base-backed**
 > (real upstream confirmed, ternary quant is the only open step). The 12
 > "unverified" are the remaining base-backed targets (plus source-backed
 > gemma-4-litert-2b); the four former research tools not on HF
@@ -58,7 +58,9 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > 2026-12-21 passes. Real finds: `prism-ml/Ternary-Bonsai`
 > (1.7B/4B/8B, the **Bonsai 2 27B** — HF-verified real 2026-12-23, replacing
 > the never-real "70B" aspirational entry — plus the 2026-11-24 agentic
-> **Bonsai 2.5 27B** — operator-verified GOOD), microsoft BitNet 2B,
+> **Bonsai 2.5 27B** — operator-verified GOOD; plus the Bonsai 2 small sizes
+> 2B/4B/9B, HF-verified real 2026-12-23, and community Feather-3B-Ternary
+> (Nanbeige4.3-3B base)), microsoft BitNet 2B,
 > Spectra TriLM, OpenThinker, HyenaDNA/Evo/ESMFold.
 > See `wiki/config/model-catalog/VERIFICATION-LOG.md`.
 
