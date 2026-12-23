@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-23T11:35:23.696145+00:00",
+  "generated": "2026-12-23T12:20:27.203408+00:00",
   "stats": {
-    "pages": 1310,
+    "pages": 1312,
     "domains": 26,
     "sources": 337,
     "comparisons": 14,
-    "relationships": 4746,
-    "tags_unique": 4650,
+    "relationships": 4752,
+    "tags_unique": 4651,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
-      "2": 130,
+      "2": 131,
       "1": 234,
       "4": 90,
       "0": 1,
       "spine": 86
     },
     "maturity": {
-      "seed": 458,
+      "seed": 459,
       "growing": 348,
       "mature": 23
     }
@@ -8101,7 +8101,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -42761,19 +42761,19 @@
     {
       "path": "log/ops/BACKLOG.md",
       "slug": "log/ops/BACKLOG",
-      "title": "sovereign-os backlog analyst \u2014 2026-12-21",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-23",
       "type": "note",
       "domain": "ops",
       "status": "draft",
       "confidence": "high",
-      "created": "2026-12-21T07:00:00-0500",
-      "updated": "2026-12-21T07:00:00-0500",
+      "created": "2026-12-23T07:00:00-0500",
+      "updated": "2026-12-23T07:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "backlog",
         "analyst",
         "sovereign-os",
-        "speculative-decoding"
+        "dflash"
       ],
       "sources": [
         {
@@ -42814,8 +42814,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T06:25:52-0500",
-      "updated": "2026-12-23T06:25:52-0500",
+      "created": "2026-12-23T07:10:52-0500",
+      "updated": "2026-12-23T07:10:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43191,19 +43191,19 @@
     {
       "path": "log/ops/backlog-2026-12-17.md",
       "slug": "log/ops/backlog-2026-12-17",
-      "title": "sovereign-os backlog analyst \u2014 2026-12-21",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-23",
       "type": "note",
       "domain": "ops",
       "status": "draft",
       "confidence": "high",
-      "created": "2026-12-21T07:00:00-0500",
-      "updated": "2026-12-21T07:00:00-0500",
+      "created": "2026-12-23T07:00:00-0500",
+      "updated": "2026-12-23T07:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "backlog",
         "analyst",
         "sovereign-os",
-        "speculative-decoding"
+        "dflash"
       ],
       "sources": [
         {
@@ -43342,6 +43342,54 @@
         "analyst",
         "sovereign-os",
         "speculative-decoding"
+      ],
+      "sources": [
+        {
+          "id": "scan-output",
+          "type": "file",
+          "file": "/home/jfortin/.openclaw/workspace/ops/backlog_scan.py"
+        },
+        {
+          "id": "milestone-files",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "backlog/milestones/*.md"
+        },
+        {
+          "id": "git-log",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "backlog/SHIPPED.md"
+        },
+        {
+          "id": "contract-tests",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "tests/lint/test_m0*.py"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/backlog-2026-12-23.md",
+      "slug": "log/ops/backlog-2026-12-23",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-23",
+      "type": "note",
+      "domain": "ops",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-23T07:00:00-0500",
+      "updated": "2026-12-23T07:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "backlog",
+        "analyst",
+        "sovereign-os",
+        "dflash"
       ],
       "sources": [
         {
@@ -44483,8 +44531,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T06:25:52-0500",
-      "updated": "2026-12-23T06:25:52-0500",
+      "created": "2026-12-23T07:10:52-0500",
+      "updated": "2026-12-23T07:10:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50923,6 +50971,101 @@
         {
           "verb": "DEMONSTRATES",
           "target": "Principle 2 \u2014 Structured Context Governs Agent Behavior"
+        }
+      ]
+    },
+    {
+      "path": "patterns/01_drafts/spawn-protocol-generic-agent-sdk.md",
+      "slug": "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
+      "title": "Pattern \u2014 Spawn protocol for the generic Claude Agent SDK runtime: bridge a Per-Project Assistant Profile to a running assistant on `claude-agent-sdk` / `claude -p` (tool-agnostic Profile \u2192 concrete SDK consumption points)",
+      "type": "pattern",
+      "domain": "ai-agents",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "pattern",
+        "spawn-protocol",
+        "generic-agent-sdk",
+        "claude-agent-sdk",
+        "claude-p-cli",
+        "runtime-bridge",
+        "per-project-assistant",
+        "profile-to-runtime",
+        "2026-12-23",
+        "ai-agents",
+        "draft",
+        "e024-m004"
+      ],
+      "sources": [
+        {
+          "id": "agent-sdk-python-reference",
+          "type": "article",
+          "url": "https://code.claude.com/docs/en/agent-sdk/python",
+          "file": "raw/articles/agent-sdk-reference-python-claude-code-docs.md",
+          "description": "Official Claude Agent SDK Python reference (ingested 2026-04-14) \u2014 query()/ClaudeSDKClient, ClaudeAgentOptions, hooks, permission modes, ResultMessage telemetry, AgentDefinition, MCP server configs. Primary source for the consumption-point mapping."
+        },
+        {
+          "id": "companion-profile-schema",
+          "type": "file",
+          "file": "wiki/config/assistant-profile-schema.yaml",
+          "description": "T071 reconciled Profile schema (v1 draft, 2026-12-23) \u2014 the 6 sections this protocol maps; forbidden-field block (runtime_targets etc.) shapes the tool-agnosticism contract this protocol honors"
+        },
+        {
+          "id": "anthropic-programmatic-credit-pool",
+          "type": "wiki",
+          "file": "wiki/sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15.md",
+          "description": "Source-synthesis \u2014 Agent SDK credits / `claude -p` programmatic credit pool (effective 2026-06-15, $20\u2013$200/mo by tier, no rollover, API rates). Drives the cost-telemetry obligation below."
+        },
+        {
+          "id": "spawn-protocol-multica",
+          "type": "wiki",
+          "file": "wiki/patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon.md",
+          "description": "First concrete spawn protocol (Multica, 2026-05-09) \u2014 structural template this generic-SDK protocol follows; also the runtime this one serves when bypassing Multica"
+        },
+        {
+          "id": "epic-e024",
+          "type": "wiki",
+          "file": "wiki/backlog/epics/milestone-v2/e024-per-project-assistant-configurations-to-capture-programmatic-credit-and-enable-ecosystem-spawn.md",
+          "description": "Parent E024 \u2014 M004 spawn protocols; this protocol is task T078, the first runtime spawn protocol authored (Multica's was authored earlier under the same module)"
+        },
+        {
+          "id": "task-t078",
+          "type": "wiki",
+          "file": "wiki/backlog/tasks/T078-author-spawn-protocol-generic-agent-sdk.md",
+          "description": "Authoring task \u2014 Done-When checklist this page is written against"
+        }
+      ],
+      "layer": 2,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "IMPLEMENTS",
+          "target": "Pattern \u2014 Per-Project Assistant Profile"
+        },
+        {
+          "verb": "PART OF",
+          "target": "E024-M004 \u2014 Spawn Protocols per Runtime"
+        },
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Pattern \u2014 spawn-protocol-multica"
+        },
+        {
+          "verb": "CONSUMES",
+          "target": "Assistant Profile Schema (T071)"
+        },
+        {
+          "verb": "GROUNDED IN",
+          "target": "Anthropic Programmatic Credit Pool synthesis"
+        },
+        {
+          "verb": "BUILDS ON",
+          "target": "Concept \u2014 Declarative Agent Programming Spectrum"
         }
       ]
     },
@@ -83375,8 +83518,8 @@
       "relationship_count": 2109
     },
     "ai-agents": {
-      "page_count": 151,
-      "relationship_count": 546
+      "page_count": 152,
+      "relationship_count": 552
     },
     "ai-models": {
       "page_count": 47,
@@ -83419,7 +83562,7 @@
       "relationship_count": 76
     },
     "ops": {
-      "page_count": 13,
+      "page_count": 14,
       "relationship_count": 0
     },
     "operations": {
@@ -83958,6 +84101,9 @@
       "backlog/epics/milestone-sain01/e109-dflash-integration",
       "backlog/milestones/sain-01-sovereign-node",
       "comparisons/cmp-dflash-vs-eagle3-vs-medusa",
+      "log/ops/BACKLOG",
+      "log/ops/backlog-2026-12-17",
+      "log/ops/backlog-2026-12-23",
       "sources/src-sain-01-sovereign-node-spec",
       "sources/tools-integration/src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04"
     ],
@@ -83965,8 +84111,6 @@
       "backlog/epics/milestone-sain01/e109-dflash-integration",
       "comparisons/cmp-dflash-vs-eagle3-vs-medusa",
       "domains/ai-models/concept-speculative-decoding-block-diffusion",
-      "log/ops/BACKLOG",
-      "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-21",
       "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
     ],
@@ -84628,6 +84772,7 @@
       "backlog/tasks/T071-author-per-project-assistant-profile-schema-formal-definition",
       "decisions/01_drafts/strategic-response-to-anthropic-programmatic-credit-pool-via-per-project-assistant-profiles",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
       "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon"
     ],
     "assistant-profile": [
@@ -84730,6 +84875,7 @@
       "lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
       "patterns/01_drafts/skill-systems-orchestrator-plus-modular-child-skills-the-architecture-pattern-anthropic-wont-solve-for-you",
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
       "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon"
     ],
     "local-inference": [
@@ -86140,6 +86286,7 @@
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-21",
+      "log/ops/backlog-2026-12-23",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -86761,6 +86908,7 @@
       "patterns/01_drafts/progressive-structural-enrichment-in-agent-config",
       "patterns/01_drafts/single-active-backend-with-lru-eviction",
       "patterns/01_drafts/skill-systems-orchestrator-plus-modular-child-skills-the-architecture-pattern-anthropic-wont-solve-for-you",
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
       "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon",
       "patterns/01_drafts/systemic-bug-tracker-priority-shift-cycle-step-design",
       "patterns/01_drafts/three-layer-agent-context-architecture",
@@ -86800,6 +86948,7 @@
     ],
     "runtime-bridge": [
       "backlog/modules/e024-m004-spawn-protocols-per-runtime",
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
       "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon"
     ],
     "hermes": [
@@ -86813,7 +86962,8 @@
     ],
     "generic-agent-sdk": [
       "backlog/modules/e024-m004-spawn-protocols-per-runtime",
-      "backlog/tasks/T078-author-spawn-protocol-generic-agent-sdk"
+      "backlog/tasks/T078-author-spawn-protocol-generic-agent-sdk",
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk"
     ],
     "E024-M006": [
       "backlog/modules/e024-m006-cross-project-profile-catalog-everywhere-integration"
@@ -87147,6 +87297,7 @@
       "log/ops/backlog-2026-12-18",
       "log/ops/backlog-2026-12-19",
       "log/ops/backlog-2026-12-21",
+      "log/ops/backlog-2026-12-23",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -87530,6 +87681,7 @@
     "spawn-protocol": [
       "backlog/tasks/T078-author-spawn-protocol-generic-agent-sdk",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
       "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon"
     ],
     "runtime-binding": [
@@ -87649,6 +87801,7 @@
       "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
       "patterns/01_drafts/skill-systems-orchestrator-plus-modular-child-skills-the-architecture-pattern-anthropic-wont-solve-for-you",
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
       "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon",
       "patterns/01_drafts/three-layer-agent-context-architecture",
       "sources/ai-agents/src-cloudflare-debuts-markdown-for-agents-and-content-signals",
@@ -96515,7 +96668,8 @@
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-18",
       "log/ops/backlog-2026-12-19",
-      "log/ops/backlog-2026-12-21"
+      "log/ops/backlog-2026-12-21",
+      "log/ops/backlog-2026-12-23"
     ],
     "ops": [
       "log/ops/DASHBOARD",
@@ -97562,16 +97716,29 @@
     "profile-action-surface": [
       "patterns/01_drafts/skill-systems-orchestrator-plus-modular-child-skills-the-architecture-pattern-anthropic-wont-solve-for-you"
     ],
+    "claude-agent-sdk": [
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
+      "sources/src-agent-sdk-reference-python-claude-code-docs"
+    ],
+    "claude-p-cli": [
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
+      "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15"
+    ],
+    "profile-to-runtime": [
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
+      "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon"
+    ],
+    "2026-12-23": [
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk"
+    ],
+    "e024-m004": [
+      "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
+      "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon"
+    ],
     "daemon-cli-auto-detection": [
       "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon"
     ],
-    "profile-to-runtime": [
-      "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon"
-    ],
     "operator-adopted-runtime": [
-      "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon"
-    ],
-    "e024-m004": [
       "patterns/01_drafts/spawn-protocol-multica-the-runtime-agnostic-bridge-from-per-project-profile-to-multicas-10-cli-daemon"
     ],
     "stage-class": [
@@ -98808,9 +98975,6 @@
     ],
     "hallucination-limitations": [
       "sources/ai-models/src-anthropic-natural-language-autoencoders-interpretability-2026-05-07"
-    ],
-    "claude-p-cli": [
-      "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15"
     ],
     "programmatic-credit-pool": [
       "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15"
@@ -100897,9 +101061,6 @@
     ],
     "docker-compose": [
       "sources/src-abhi1693openclaw-mission-control"
-    ],
-    "claude-agent-sdk": [
-      "sources/src-agent-sdk-reference-python-claude-code-docs"
     ],
     "python-sdk": [
       "sources/src-agent-sdk-reference-python-claude-code-docs"
@@ -104747,6 +104908,12 @@
       ]
     },
     {
+      "target": "Anthropic Programmatic Credit Pool synthesis",
+      "referenced_by": [
+        "Pattern \u2014 Spawn protocol for the generic Claude Agent SDK runtime: bridge a Per-Project Assistant Profile to a running assistant on `claude-agent-sdk` / `claude -p` (tool-agnostic Profile \u2192 concrete SDK consumption points)"
+      ]
+    },
+    {
       "target": "Anthropic policy effective date 2026-06-15",
       "referenced_by": [
         "Decision \u2014 Strategic response to Anthropic Programmatic Credit Pool (2026-06-15): adopt per-project Assistant Profiles as the value-capture mechanism for the $200/month Max 20x credit"
@@ -104825,6 +104992,12 @@
         "Learning Path \u2014 Post-Anthropic 3-Layer Stack Assembly (Multica + Harness + AICP, Session Arc 2026-04-28)",
         "Learning Path \u2014 RLM Thread Evidence Chain (Session Arc 2026-04-27)",
         "Learning Path \u2014 Trust Layer: Tamper-Proof Inference Pipeline (Cypher + Decypher + Compression for 80\u201390% Space Saved on Large Context, Session Arc 2026-04-30)"
+      ]
+    },
+    {
+      "target": "Assistant Profile Schema",
+      "referenced_by": [
+        "Pattern \u2014 Spawn protocol for the generic Claude Agent SDK runtime: bridge a Per-Project Assistant Profile to a running assistant on `claude-agent-sdk` / `claude -p` (tool-agnostic Profile \u2192 concrete SDK consumption points)"
       ]
     },
     {
@@ -105132,6 +105305,7 @@
         "E024 \u2014 Per-Project Assistant Configurations to Capture Programmatic Credit & Enable Ecosystem-Project Spawn (OpenClaw / OpenArms / Hermes)",
         "E024-M004 \u2014 Spawn Protocols per Runtime (the bridge layer: Profile \u2192 running Assistant on Multica / OpenClaw / Hermes / Claude Code CLI / generic Agent SDK)",
         "Concept \u2014 Profile Integration into the Knowledge: cross-reference topology between Per-Project Assistant Profiles and existing this project wiki layers (lessons \u00b7 patterns \u00b7 decisions \u00b7 models \u00b7 standards \u00b7 super-model)",
+        "Pattern \u2014 Spawn protocol for the generic Claude Agent SDK runtime: bridge a Per-Project Assistant Profile to a running assistant on `claude-agent-sdk` / `claude -p` (tool-agnostic Profile \u2192 concrete SDK consumption points)",
         "Model \u2014 Per-Project Assistant Profile",
         "Per-Project Assistant Profile Standards"
       ]
@@ -105721,6 +105895,7 @@
       "target": "E024-M004 \u2014 Spawn Protocols per Runtime",
       "referenced_by": [
         "T078 \u2014 Author spawn-protocol-generic-agent-sdk (the first runtime spawn protocol; foundation for OpenClaw/OpenArms/Hermes variants)",
+        "Pattern \u2014 Spawn protocol for the generic Claude Agent SDK runtime: bridge a Per-Project Assistant Profile to a running assistant on `claude-agent-sdk` / `claude -p` (tool-agnostic Profile \u2192 concrete SDK consumption points)",
         "Pattern \u2014 Spawn protocol for Multica: bridge a Per-Project Assistant Profile to a running Assistant instance on Multica's 10-CLI daemon (operator-adopted runtime)"
       ]
     },
@@ -107199,6 +107374,7 @@
         "Concept \u2014 Profile Integration into the Knowledge: cross-reference topology between Per-Project Assistant Profiles and existing this project wiki layers (lessons \u00b7 patterns \u00b7 decisions \u00b7 models \u00b7 standards \u00b7 super-model)",
         "Profile \u2014 this project Pipeline Synthesis: focused assistant Profile for synthesizing ingested information still not at end of pipeline (raw \u2192 wiki page); runnable as a 24/7 OpenClaw (or other tool) agent",
         "Pattern \u2014 Skill Systems: orchestrator skill + modular child skills wired by skill.md (the architecture that compounds \u2014 what Anthropic won't solve for you)",
+        "Pattern \u2014 Spawn protocol for the generic Claude Agent SDK runtime: bridge a Per-Project Assistant Profile to a running assistant on `claude-agent-sdk` / `claude -p` (tool-agnostic Profile \u2192 concrete SDK consumption points)",
         "Pattern \u2014 Spawn protocol for Multica: bridge a Per-Project Assistant Profile to a running Assistant instance on Multica's 10-CLI daemon (operator-adopted runtime)",
         "Model \u2014 Per-Project Assistant Profile",
         "Per-Project Assistant Profile Standards"
@@ -107227,7 +107403,8 @@
       "target": "Pattern \u2014 spawn-protocol-multica",
       "referenced_by": [
         "E024-M004 \u2014 Spawn Protocols per Runtime (the bridge layer: Profile \u2192 running Assistant on Multica / OpenClaw / Hermes / Claude Code CLI / generic Agent SDK)",
-        "Concept \u2014 The Declarative Agent Programming Spectrum: 5 layers (SDD \u00b7 Skills \u00b7 Context/Context-Injection \u00b7 Hooks \u00b7 Harness) unified, with integration matrix across tools (Claude OS \u00b7 Multica \u00b7 OpenClaw \u00b7 Claude Code \u00b7 OpenCode \u00b7 Hermes \u00b7 Codex \u00b7 Gemini) and destinations (Wiki LLM \u00b7 PM tools)"
+        "Concept \u2014 The Declarative Agent Programming Spectrum: 5 layers (SDD \u00b7 Skills \u00b7 Context/Context-Injection \u00b7 Hooks \u00b7 Harness) unified, with integration matrix across tools (Claude OS \u00b7 Multica \u00b7 OpenClaw \u00b7 Claude Code \u00b7 OpenCode \u00b7 Hermes \u00b7 Codex \u00b7 Gemini) and destinations (Wiki LLM \u00b7 PM tools)",
+        "Pattern \u2014 Spawn protocol for the generic Claude Agent SDK runtime: bridge a Per-Project Assistant Profile to a running assistant on `claude-agent-sdk` / `claude -p` (tool-agnostic Profile \u2192 concrete SDK consumption points)"
       ]
     },
     {
