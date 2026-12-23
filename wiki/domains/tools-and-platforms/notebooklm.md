@@ -9,17 +9,36 @@ domain: tools-and-platforms
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-22
 sources:
   - id: src-claude-notebooklm-content-team
     type: youtube-transcript
     file: raw/transcripts/claude-notebooklm-content-team.txt
     title: Claude + NotebookLM = Your 24/7 Content Team
     ingested: 2026-04-08
-tags: [notebooklm, google, research, content-generation, free-tools]
+  - id: src-google-workspace-gemini-notebook-product-page
+    type: article
+    url: https://workspace.google.com/products/gemini-notebook/
+    title: Google Workspace — Gemini Notebook (formerly NotebookLM) product page (web-verified)
+    ingested: 2026-12-22
+tags: [notebooklm, gemini-notebook, google, research, content-generation, free-tools]
 ---
 
 # NotebookLM
+
+> [!warning] Renamed — Gemini Notebook (verified 2026-12-22)
+> Google has renamed NotebookLM to **Gemini Notebook**. The official Google
+> Workspace product page is now titled "Gemini Notebook (formerly NotebookLM)"
+> (https://workspace.google.com/products/gemini-notebook/, fetched 2026-12-22),
+> and Google Workspace admin help states verbatim: *"We're renaming NotebookLM
+> to Gemini Notebook. While it remains a standalone product focused on being
+> your…"* (https://knowledge.workspace.google.com/admin/generative-ai/gemini-notebook/turn-gemini-notebook-on-or-off-for-users).
+> It is positioned as "built with the latest Gemini models". The product concept
+> on this page — source-grounded, notebook-paradigm research assistant — stands;
+> the **name** and its Workspace integration/enterprise toggle are the mutable
+> parts that moved. Pages and tooling still named `notebooklm*` (e.g.
+> `notebooklm-py`) keep their historical names; treat "NotebookLM" and "Gemini
+> Notebook" as the same product, with Gemini Notebook the current name.
 
 ## Summary
 
