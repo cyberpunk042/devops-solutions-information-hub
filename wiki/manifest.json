@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T10:52:23.583319+00:00",
+  "generated": "2026-12-23T11:35:23.696145+00:00",
   "stats": {
     "pages": 1310,
     "domains": 26,
@@ -8048,7 +8048,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -42814,8 +42814,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T05:40:52-0500",
-      "updated": "2026-12-23T05:40:52-0500",
+      "created": "2026-12-23T06:25:52-0500",
+      "updated": "2026-12-23T06:25:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44483,8 +44483,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T05:40:52-0500",
-      "updated": "2026-12-23T05:40:52-0500",
+      "created": "2026-12-23T06:25:52-0500",
+      "updated": "2026-12-23T06:25:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",

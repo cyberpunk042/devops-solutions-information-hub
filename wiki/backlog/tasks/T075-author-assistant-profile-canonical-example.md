@@ -17,7 +17,7 @@ depends_on:
   - T071                                  # need the schema before authoring the instance
 confidence: high
 created: 2026-05-09
-updated: "2026-05-09"
+updated: "2026-12-23"
 sources:
   - id: parent-module
     type: wiki
@@ -31,6 +31,43 @@ tags: [task, "T075", opt-second-brain, per-project-assistant-profile, canonical-
 ---
 
 # T075 — Author this project Second-Brain Assistant Profile
+
+> [!warning] Dated status banner — 2026-12-23 (evolution-agent, unattended backlog
+> advancement). **T075's authoring premise has materially changed; the task is NOT
+> complete and must not be checked off.** Ground-truth findings from validating this
+> project's live Profiles against the T071 schema (`wiki/config/assistant-profile-schema.yaml`,
+> `status: draft`, reconciled 2026-12-23):
+>
+> 1. **The canonical examples already exist.** This project carries FOUR live deployable
+>    Profiles in `.assistant/` — `continuous-research.yaml` (v3), `pipeline-synthesis.yaml`
+>    (v3), `circular-knowledge.yaml` (v3), `root-ghostproxy-rollout.yaml` (v4) — each with
+>    wiki documentation pages in `wiki/domains/cross-domain/profile-*.md`. Authoring a
+>    FIFTH profile would duplicate coverage; the T075 "one tailored example" intent is
+>    already satisfied fourfold. What remains of T075 is reconciliation, not authoring.
+> 2. **Gate validation (system python3 + yaml.safe_load, 2026-12-23):** continuous-research
+>    v3, pipeline-synthesis v3, and root-ghostproxy-rollout v4 PASS all required top-level
+>    + section gates and the forbidden-field check. **circular-knowledge v3 FAILS four
+>    required-field gates:** (a) `action_surface.escalation_triggers` missing; (b)
+>    `model_routing.preferences` missing; (c) `model_routing.cost_ceilings` missing; (d)
+>    `success_criteria.observable_outcomes` missing (criteria are flat per-category lists).
+> 3. **CK v3 `model_routing` additionally violates the schema's tool-agnosticism doctrine
+>    verbatim** — it names vendor models as requirements (`primary:
+>    anthropic/claude-opus-4-7`, `fallbacks: [anthropic/...]`), where the schema requires
+>    "Abstract tier descriptions only. No vendor/model names as requirements" (and its
+>    forbidden-fields list rejects vendor-coupled routing). The other three profiles use
+>    the abstract `preferences.high/medium/low_complexity` + `cost_ceilings` shape.
+> 4. **Remediation is a human-reviewed migration, not an agent edit.** Per the schema's
+>    own versioning policy: "Migration across major versions is a human-reviewed operation
+>    (never automated auto-mutation of Profiles)." A CK v3→v4 conforming rewrite (add
+>    escalation_triggers, convert model_routing to the abstract tier shape, regroup
+>    success_criteria under observable_outcomes) is surfaced here for operator decision —
+>    the evolution-agent will NOT mutate the live profile autonomously.
+> 5. **Stale Done-When items:** `.venv/bin/python -m tools.pipeline post` references a venv
+>    that does not exist on this host (system `python3` is the rule); "Operator confirms
+>    profile reflects this project's actual needs" cannot be ticked in an unattended run.
+>
+> Task `status` stays `draft` (promotion is operator-territory). This banner is additive —
+> no historical content was removed.
 
 ## Summary
 
