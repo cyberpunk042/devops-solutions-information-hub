@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T05:35:00.743379+00:00",
+  "generated": "2026-12-23T06:20:49.561439+00:00",
   "stats": {
     "pages": 1304,
     "domains": 26,
@@ -21653,7 +21653,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-29",
-      "updated": "2026-05-29",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "index",
@@ -21672,6 +21672,13 @@
           "project": "devops-solutions-information-hub",
           "path": "raw/notes/",
           "note": "Operator-stated 'two ultimate solutions' identification (selfdef + sovereign-os)"
+        },
+        {
+          "id": "ground-truth-read-2026-12-23",
+          "type": "file",
+          "project": "devops-solutions-information-hub",
+          "path": "~/sovereign-os + ~/selfdef (direct live-repo reads, read-only)",
+          "note": "2026-12-23 evolution-agent ground-truth verification \u2014 sovereign-os backlog/INDEX.md catalog totals (84 milestone files \u00b7 14,419 distinct R-rows, max R14590), docs/sdd tracked count 246 (000\u20131000 bands), docs/observability/dashboards 61 JSON, 729 crates, HEAD d9872b29 2026-12-21; selfdef backlog/INDEX.md (48 milestones \u00b7 11,520 R-rows), docs/sdd 84 specs 000\u2013083, 558 crates, HEAD 520b94dc 2026-07-19"
         }
       ],
       "layer": "",
@@ -42630,8 +42637,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T00:25:51-0500",
-      "updated": "2026-12-23T00:25:51-0500",
+      "created": "2026-12-23T01:10:51-0500",
+      "updated": "2026-12-23T01:10:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44299,8 +44306,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T00:25:51-0500",
-      "updated": "2026-12-23T00:25:51-0500",
+      "created": "2026-12-23T01:10:51-0500",
+      "updated": "2026-12-23T01:10:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",

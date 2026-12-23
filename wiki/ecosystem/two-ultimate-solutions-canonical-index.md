@@ -6,13 +6,18 @@ status: draft
 confidence: high
 maturity_tier: 02_synthesized
 created: '2026-05-29'
-updated: '2026-05-29'
+updated: '2026-12-23'
 sources:
   - id: operator-directive-two-ultimate-solutions
     type: directive
     project: devops-solutions-information-hub
     path: raw/notes/
     note: Operator-stated 'two ultimate solutions' identification (selfdef + sovereign-os)
+  - id: ground-truth-read-2026-12-23
+    type: file
+    project: devops-solutions-information-hub
+    path: ~/sovereign-os + ~/selfdef (direct live-repo reads, read-only)
+    note: "2026-12-23 evolution-agent ground-truth verification — sovereign-os backlog/INDEX.md catalog totals (84 milestone files · 14,419 distinct R-rows, max R14590), docs/sdd tracked count 246 (000–1000 bands), docs/observability/dashboards 61 JSON, 729 crates, HEAD d9872b29 2026-12-21; selfdef backlog/INDEX.md (48 milestones · 11,520 R-rows), docs/sdd 84 specs 000–083, 558 crates, HEAD 520b94dc 2026-07-19"
 tags:
   - index
   - ecosystem
@@ -31,6 +36,17 @@ authorship_class: ai_drafted_session_synthesis
 ---
 
 # Two ultimate solutions — canonical architecture index
+
+> [!note] **2026-12-23 layered ground-truth refresh (evolution-agent, unattended)** — This page froze at the 2026-05-29 snapshot while both repos moved on. Verified against live read-only repo inspection on 2026-12-23; the 2026-05-29 tables below are RETAINED VERBATIM as historical state (adding ≠ discarding), superseded by the dated figures in this banner:
+>
+> - **sovereign-os catalog grew:** backlog/INDEX.md now reports **84 milestone files** (M001–M086, was M001–M082) · **14,419 distinct R-rows** (global-distinct across milestone files, max R14590; was 13,910 / R0001–R13910). Combined cross-repo total ≈ **25,939** (11,520 selfdef + 14,419 sovereign-os) — still ≥2.5× the operator's 10k mandate. The stop-hook conclusion on this page therefore still holds, with more headroom.
+> - **sovereign-os SDD catalog grew:** **246 tracked numbered SDD specs**, bands 000–999 plus the 1000-band opened 2026-09-11 (SDD-1000 OpenClaw context/workspace/takeover integrity; per SDD-100 parallel-session band discipline). The 2026-05-29 "000 → 040" line is superseded. Notable landed bands since: 711–724 (tool-use bridge, server-side agentic ReAct, adapter training/curation/eval-gate, goal-lock), 902–903 (compute-plane phase 2, profile-driven inference reconciler), 990–999 (MS003 writer sweep, GPU topology 5090-primary/4090-egpu, crate-inventory gates, first-boot + build-pipeline safety — F-2026-105).
+> - **Dashboards grew:** `docs/observability/dashboards/*.json` now returns **61** (was 41) — git-tracked count 2026-12-23.
+> - **selfdef SDD catalog grew:** **84 numbered specs, 000-charter → 083** (was "000 → 066, latest this session"). The 2026-05-29 "pick up" candidates were realized: session-revocation (SDD-067), netns-isolation (SDD-070), mount-binding unbind (SDD-071) all shipped as numbered SDDs, plus API-token/MFA/socket-FD/env-scrub/capability-drop/keyring-eviction/apparmor-pivot/bpf-map-clear action surfaces (068–078) and the MS003 signing verifier (083, merged 2026-07-19, PR #236).
+> - **Handoff queue closed:** the 2026-05-29 "3 open PRs awaiting operator merge" are history — sovereign-os main HEAD d9872b29 (2026-12-21) and selfdef main HEAD 520b94dc (2026-07-19, merge of #236) show that arc merged and superseding work landed since.
+> - **Scale unchanged at the repo level:** sovereign-os 729 crates (matches hub ecosystem table), selfdef 558 crates (matches selfdef identity profile's 2026-12-21 read).
+>
+> The identification itself (selfdef = IPS/security spine, sovereign-os = operator runtime; combined-but-independent; R10212 read-only boundary) is untouched — no ground truth contradicts it.
 
 ## What the operator means by "two ultimate solutions"
 
@@ -63,6 +79,8 @@ mutation lives in selfdef only; sovereign-os renders the mirrors
 read-only. When operator says "IPS feature," it goes in selfdef.
 
 ## Scope state as of 2026-05-29
+
+<!-- HISTORICAL SNAPSHOT 2026-05-29 — figures superseded by the 2026-12-23 banner above; retained verbatim per adding≠discarding -->
 
 | Dimension | Operator-stated target | Current state | Source |
 |---|---|---|---|
