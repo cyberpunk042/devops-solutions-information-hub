@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-23T14:35:38.441936+00:00",
+  "generated": "2026-12-23T16:04:42.274305+00:00",
   "stats": {
-    "pages": 1317,
+    "pages": 1318,
     "domains": 26,
-    "sources": 338,
+    "sources": 339,
     "comparisons": 14,
-    "relationships": 4759,
+    "relationships": 4764,
     "tags_unique": 4656,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 131,
-      "1": 234,
+      "1": 235,
       "4": 90,
       "0": 3,
       "spine": 86
     },
     "maturity": {
-      "seed": 462,
+      "seed": 463,
       "growing": 348,
       "mature": 23
     }
@@ -1471,7 +1471,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "epic",
@@ -1493,6 +1493,13 @@
           "id": "full-chain",
           "type": "directive",
           "file": "raw/notes/2026-04-12-full-chain-requirement-directive.md"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 info-hub outdated, OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": "",
@@ -4313,7 +4320,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "module",
@@ -42990,8 +42997,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T09:25:52-0500",
-      "updated": "2026-12-23T09:25:52-0500",
+      "created": "2026-12-23T10:55:52-0500",
+      "updated": "2026-12-23T10:55:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44707,8 +44714,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T09:25:52-0500",
-      "updated": "2026-12-23T09:25:52-0500",
+      "created": "2026-12-23T10:55:52-0500",
+      "updated": "2026-12-23T10:55:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59152,6 +59159,67 @@
         {
           "verb": "RELATES TO",
           "target": "Synthesis \u2014 Directive: Answer, Then Present or Ask (2026-04-15)"
+        }
+      ]
+    },
+    {
+      "path": "sources/cross-domain/src-2026-04-11-methodology-standards-directive.md",
+      "slug": "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
+      "title": "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "methodology",
+        "meta-methodology",
+        "agent-compliance",
+        "standards-by-example",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "directive-2026-04-11-methodology-standards-founding",
+          "type": "directive",
+          "file": "raw/notes/2026-04-11-methodology-standards-directive.md",
+          "title": "Directive: Methodology Standards & Agent Compliance Framework (2026-04-11, 72 lines)",
+          "description": "The founding note of the Methodology Standards Initiative, captured verbatim: establish standards + an example document per artifact type; validate structural minimums automatically; the agent-compliance diagnosis (AI ignores methodology 'mostly do to comfusion and broadness vs generic and order of thigs and start and ending and format used'); the operations-plan-vs-design-plan distinction; the 'magic tricks' of structural formatting; the CLAUDE.md-as-control-surface question; the OpenArms methodology.yaml handed over explicitly as 'a first draft... full of random or hardcoded specific stuff... we want better'; four brainstorm clarifications (second-brain scope, dynamic artifact chains, compliance-as-work-in-progress, deferred magic tricks); and the approved four-epic structure (A: Artifact Type System, B: Portable Methodology Engine, C: Agent Compliance Framework, D: Standards-by-Example) with 'Absolutely all 4 of them and with the most effort and complexity point.'",
+          "ingested": "2026-04-11"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Methodology Standards & Agent Compliance Framework Founding Directive (2026-04-11)",
+        "Directive \u2014 Methodology Standards & Agent Compliance Framework (2026-04-11)"
+      ],
+      "relationships": [
+        {
+          "verb": "FEEDS INTO",
+          "target": "Operator Feedback (2026-04-11)"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "Directive Cluster (2026-04-11 \u2192 2026-04-13)"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "Hardcoded Instances Fail"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "2026-04-09 Framework Mandate"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Gap Analysis"
         }
       ]
     },
@@ -82181,7 +82249,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "concept",
@@ -82218,6 +82286,47 @@
           "type": "repository",
           "url": "https://github.com/sst/opencode",
           "title": "sst/opencode"
+        },
+        {
+          "id": "opencode-docs-tools",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/tools/",
+          "title": "OpenCode docs \u2014 Tools (V2)",
+          "ingested": "2026-12-23"
+        },
+        {
+          "id": "opencode-docs-mcp-servers",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/mcp-servers/",
+          "title": "OpenCode docs \u2014 MCP servers (V2)",
+          "ingested": "2026-12-23"
+        },
+        {
+          "id": "opencode-docs-config",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/config/",
+          "title": "OpenCode docs \u2014 Config (V2)",
+          "ingested": "2026-12-23"
+        },
+        {
+          "id": "opencode-docs-instructions",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/instructions/",
+          "title": "OpenCode docs \u2014 Instructions / AGENTS.md (V2)",
+          "ingested": "2026-12-23"
+        },
+        {
+          "id": "opencode-docs-cli",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/cli/",
+          "title": "OpenCode docs \u2014 CLI / background service (V2)",
+          "ingested": "2026-12-23"
+        },
+        {
+          "id": "t051-opencode-skill-format-audit",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-23-opencode-skill-format.md",
+          "title": "T051 \u2014 OpenCode Skill / Agent Format Audit (2026-12-23)"
         }
       ],
       "layer": "spine",
@@ -83777,8 +83886,8 @@
       "relationship_count": 633
     },
     "cross-domain": {
-      "page_count": 405,
-      "relationship_count": 2109
+      "page_count": 406,
+      "relationship_count": 2114
     },
     "ai-agents": {
       "page_count": 153,
@@ -85407,6 +85516,7 @@
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
       "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
+      "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-13-sdlc-methodology-layer-correction-directives",
       "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
@@ -85476,7 +85586,8 @@
       "patterns/03_validated/enforcement/enforcement-hook-patterns",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "patterns/03_validated/knowledge/claude-md-structural-patterns",
-      "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives"
+      "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-standards-directive"
     ],
     "enforcement": [
       "backlog/epics/pre-milestone/E005-agent-compliance-framework",
@@ -88942,6 +89053,7 @@
       "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
       "sources/cross-domain/src-2026-04-12-context-regather-directive",
@@ -89317,6 +89429,7 @@
       "domains/cross-domain/methodology-framework/methodology-framework",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
       "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
+      "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback"
     ],
     "stages": [
@@ -90238,6 +90351,7 @@
       "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
       "sources/cross-domain/src-2026-04-12-context-regather-directive",
@@ -94658,6 +94772,7 @@
       "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
       "sources/cross-domain/src-2026-04-12-context-regather-directive",
@@ -94735,6 +94850,7 @@
       "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
       "sources/cross-domain/src-2026-04-12-context-regather-directive",
@@ -99861,7 +99977,8 @@
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives"
     ],
     "standards-by-example": [
-      "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives"
+      "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-standards-directive"
     ],
     "documentation-standards": [
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
@@ -104775,6 +104892,12 @@
       ]
     },
     {
+      "target": "2026-04-09 Framework Mandate",
+      "referenced_by": [
+        "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
+      ]
+    },
+    {
       "target": "2026-04-22-wsl-migration-to-ubuntu-24-04",
       "referenced_by": [
         "Lint tooling fixes + backlog modules index gap \u2014 wiki health D \u2192 A+",
@@ -105950,6 +106073,12 @@
       ]
     },
     {
+      "target": "Directive Cluster",
+      "referenced_by": [
+        "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
+      ]
+    },
+    {
       "target": "Dual-CCD Cache Partitioning",
       "referenced_by": [
         "BitNet b1.58 Ternary vs FP16 Baseline \u2014 Execution Cost Comparison",
@@ -106498,6 +106627,12 @@
       ]
     },
     {
+      "target": "Gap Analysis",
+      "referenced_by": [
+        "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
+      ]
+    },
+    {
       "target": "Gateway Tools Reference",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-15): Computed Timeline as a Gateway Command \u2014 On-Demand Cross-Project Event Views, Position-Aware Scope, and the Computed-Not-Stored Standing Rule (shipped as tools/timeline.py)"
@@ -106591,6 +106726,12 @@
       "target": "Hanke integration pattern",
       "referenced_by": [
         "root-ghostproxy M005 \u2014 First Specialized Feature Module (Suricata or PolarProxy)"
+      ]
+    },
+    {
+      "target": "Hardcoded Instances Fail",
+      "referenced_by": [
+        "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
       ]
     },
     {
@@ -107481,6 +107622,12 @@
       "target": "Operator Decision Queue Q74-Q76",
       "referenced_by": [
         "Cross-Project Consolidation Candidate \u2014 AGT cascade trio (OpenClaw + OpenArms + OpenFleet share the same adopt-as-substrate-unless-load-bearing-differentiator decision-shape)"
+      ]
+    },
+    {
+      "target": "Operator Feedback",
+      "referenced_by": [
+        "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
       ]
     },
     {

@@ -16,7 +16,7 @@ artifacts:
   - "wiki/spine/references/second-brain-integration-chain.md"
 confidence: high
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-23
 sources:
   - id: milestone
     type: file
@@ -24,10 +24,32 @@ sources:
   - id: full-chain
     type: directive
     file: raw/notes/2026-04-12-full-chain-requirement-directive.md
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — info-hub outdated, OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
 tags: [epic, proof, chain, integration, openarms, end-to-end, v2, milestone-v2]
 ---
 
 # E016 — Integration Chain Proof — End to End with OpenArms
+
+> [!warning] TARGET DEPRECATED — 2026-12-23 (layered status note, epic content retained)
+> Operator directive 2026-12-21 (verbatim):
+> "the second-brain / devops-information-hub is outdated, it still talk about
+> openarms but that is deprecated, an old idea no longer needed".
+> This epic's named target project — **OpenArms** — is no longer an active
+> ecosystem member (see [[openarms|OpenArms — Identity Profile]] deprecation
+> banner + [[four-project-ecosystem|Four-Project Ecosystem]] membership update).
+> The chain-proof methodology (17-step walkthrough, capture-every-output discipline)
+> is sound and reusable, but **cannot execute against OpenArms as written**.
+> Do NOT schedule, re-prioritize, or re-plan this epic without first selecting a
+> **live** integration target. Per the operator's 2026-12-21 directive, the live
+> ecosystem anchors are **sovereign-os + selfdef** (the "two ultimate solutions").
+> The epic's Done-When checkboxes stay unticked — closure or re-targeting is an
+> operator decision, not an agent one. Historical content preserved (adding ≠
+> discarding; operator words are sacrosanct).
+
 ## Summary
 
 PROVE the complete integration chain works by walking OpenArms through every step — discovery, identity, SDLC profile selection, methodology, standards, work loop, feedback. Run every command, capture every output. If a step breaks, fix it and re-prove. The proof document IS the acceptance test.
