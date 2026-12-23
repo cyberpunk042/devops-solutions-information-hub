@@ -12,7 +12,7 @@ confidence: high
 maturity: growing
 priority: P0
 created: 2026-04-23
-updated: 2026-04-30
+updated: 2026-12-23
 sources:
   - id: aicp-perspective-2026-04-24
     type: documentation
@@ -60,6 +60,38 @@ tags: [reference, p0, ai-infrastructure, decision-framework, cost, capability, p
 ---
 
 # AI Infrastructure Decision Framework 2026
+
+> [!warning] Ground-truth refresh 2026-12-23 — hardware premises and re-evaluation triggers have fired
+> This framework froze at 2026-04-30 on the **Tier-0 "RTX 2080 Ti + 64 GB RAM"**
+> premise. The live box has since moved — verified on ai-workstation (SAIN-01)
+> 2026-12-23:
+>
+> - **Hardware delivered (nvidia-smi):** three-card fleet — RTX PRO 6000
+>   Blackwell Max-Q 96 GB + RTX 5090 32 GB + RTX 4090 24 GB, ~257 GB RAM. The
+>   Tier-0 VRAM constraint that made "local K2.6 = 0.3 tok/s, sovereignty
+>   fallback only" true in April **no longer describes this machine**.
+> - **Local serving plane (probed :8082/:8083 +
+>   `/etc/sovereign-os/active-runtime-profile` = `qwen4-nvfp4-dual-candidate`):
+>   Qwen4 NVFP4 oracle @ 512K ctx (vLLM, RTX PRO 6000) + Qwen4-35B-A3B GGUF
+>   logic @ 128K (llama.cpp, RTX 5090) + BitNet b1.58 pulse tier + BGE-M3/
+>   reranker on the 4090. Ground truth:
+>   [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+>   models & active profile (2026-12)]].
+> - **Framework triggers 3 and 4 have fired.** Trigger 3 ("next-gen hardware
+>   landing — Blackwell…") fired via the RTX PRO 6000 Blackwell delivery. The
+>   trigger-4 spirit ("materially smaller memory footprint at capability-tier
+>   models") fired via Qwen4-35B-A3B (MoE, active-3B) serving both GPU tiers at
+>   usable throughput — the local tier is no longer K2.6-only nor 0.3 tok/s.
+>   Per this framework's own rules, a fired trigger means **re-run the math**;
+>   this banner records the trigger state, the full cost re-evaluation is
+>   surfaced as an open question below (deliberately not auto-rewritten — the
+>   April-era pricing/capability tables remain valid as the record of what was
+>   verified then).
+> - **What does NOT change:** the core thesis (cost-optimization vs
+>   sovereignty-insurance are different decisions; smart-routed cloud default;
+>   subscriptions beat per-token only above verified breakeven). The hardware
+>   delivery was made on sovereignty/mission grounds — exactly the
+>   non-economic case this framework said hardware is for.
 
 ## Summary
 
@@ -472,6 +504,19 @@ This framework is valid until one of these triggers fires:
 | Breakeven flat-rate vs per-token ≈ 5.6M output tokens/mo | ✅ | AICP CLOUD-SPEND math |
 | Operator's prior $540 CAD/mo was 2-3× actual workload | ⚠️ Inferred | From token-volume reverse-engineering in AICP CLOUD-SPEND |
 | K2.6 ≥ GPT-5.4 on agentic benchmarks | ✅ | src-kimi-k2-6-moonshot-agent-swarm synthesis |
+| Three-card fleet (PRO 6000 Blackwell 96 GB + 5090 32 GB + 4090 24 GB) on ai-workstation | ✅ | nvidia-smi 2026-12-23 |
+| Active profile `qwen4-nvfp4-dual-candidate`; Qwen4 serving :8082/:8083 | ✅ | `/etc/sovereign-os/active-runtime-profile` + `/v1/models` probes 2026-12-23 |
+| Framework re-evaluation triggers 3 + 4 fired (Blackwell delivered; capability-tier MoE locally servable) | ✅ | This banner, 2026-12-23 |
+| Re-run of 5-year spend math on the new hardware reality | ❌ Open | Surfaced as an open question below |
+
+## Open Questions
+
+> [!question] Re-run the infrastructure math on the delivered three-card fleet?
+> The 2026-12-23 banner fires triggers 3+4. Per the framework's own rules a
+> fired trigger calls for re-running the spend/ROI math — now with the Qwen4
+> dual-tier local plane amortized against the smart-routed cloud baseline.
+> Open for operator review (unattended agent must not fabricate new pricing
+> tables); the April-era numbers stand as the historical record until then.
 
 ## Relationships
 
