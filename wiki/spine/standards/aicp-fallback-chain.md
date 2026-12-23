@@ -223,6 +223,6 @@ fall-through event, not an exception. Operationally, OPEN on tier N means:
 [[T024 — Extend build_breakers() for per_backend Overrides]]
 [[e011-m005-routing-metric-and-review-ritual|E011 M005 — Routing-Split Metric and Weekly Review Ritual]]
 [[T029-author-routing-review-ritual-standard|T029 — Author Routing Review Ritual Standard]]
-[[AI Authority-Partition Patterns — Permission Tiers + Hook-Readable Active State]]
+[[concept-authority-partition-permission-modes-and-active-state|AI Authority-Partition Patterns — Permission Tiers + Hook-Readable Active State]]
 [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
 [[aicp|AICP]]
