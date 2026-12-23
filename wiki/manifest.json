@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T22:50:13.870883+00:00",
+  "generated": "2026-12-23T23:35:41.302906+00:00",
   "stats": {
     "pages": 1322,
     "domains": 26,
@@ -20955,7 +20955,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "obsidian",
@@ -20967,6 +20967,13 @@
         "ecosystem"
       ],
       "sources": [
+        {
+          "id": "src-obsidianmd-obsidian-skills-live-2026-12-23",
+          "type": "documentation",
+          "url": "https://github.com/obsidianmd/obsidian-skills",
+          "title": "obsidianmd/obsidian-skills \u2014 live repo state (GitHub API + raw README/SKILL.md, fetched 2026-12-23)",
+          "ingested": "2026-12-23"
+        },
         {
           "id": "src-kepano-obsidian-skills",
           "type": "documentation",
@@ -43038,8 +43045,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T17:40:52-0500",
-      "updated": "2026-12-23T17:40:52-0500",
+      "created": "2026-12-23T18:25:52-0500",
+      "updated": "2026-12-23T18:25:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44778,8 +44785,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T17:40:52-0500",
-      "updated": "2026-12-23T17:40:52-0500",
+      "created": "2026-12-23T18:25:52-0500",
+      "updated": "2026-12-23T18:25:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",

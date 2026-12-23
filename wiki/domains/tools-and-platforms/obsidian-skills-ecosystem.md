@@ -9,8 +9,13 @@ domain: tools-and-platforms
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-23
 sources:
+  - id: src-obsidianmd-obsidian-skills-live-2026-12-23
+    type: documentation
+    url: https://github.com/obsidianmd/obsidian-skills
+    title: obsidianmd/obsidian-skills — live repo state (GitHub API + raw README/SKILL.md, fetched 2026-12-23)
+    ingested: 2026-12-23
   - id: src-kepano-obsidian-skills
     type: documentation
     url: https://github.com/kepano/obsidian-skills
@@ -33,6 +38,15 @@ tags: [obsidian, skills, agent-skills, claude-code, visual-diagrams, cli, ecosys
 ---
 
 # Obsidian Skills Ecosystem
+
+> [!info] Dated update — 2026-12-23: kepano/obsidian-skills has MOVED + GREW UP (obsidianmd org, v1.2.4)
+> This page froze on 2026-04-10 describing "kepano/obsidian-skills" as a personal repo of five skills. Ground-truth check 2026-12-23 (GitHub API + raw repo files, https://github.com/obsidianmd/obsidian-skills):
+> - **The repo moved from `kepano/obsidian-skills` to `obsidianmd/obsidian-skills`** (the official Obsidian org; repo id 1126947080). The old URL still redirects. ~59.7k stars; last push 2026-12-14; plugin version **1.2.4** (released 2026-12-14). The "official skills from the Obsidian creator" framing is now literally the official **org**.
+> - **The skill set grew from 5 to 7**: `obsidian-markdown`, `obsidian-bases`, `json-canvas`, `defuddle`, `obsidian-cli` (as before) **plus two new skills** — **`knap`** (render Markdown templates + structured data via the Knap CLI, Node 20+) and **`obsidian-headless`** (run Obsidian Sync + Publish from the command line with `ob`, Node 22+, open beta — **no desktop app required**).
+> - **`obsidian-headless` directly answers this page's own headless-limitation claim**: the Deep Analysis below says the desktop-app dependency "limits use in CI/CD pipelines and cloud-based agent deployments." That constraint no longer holds for Sync/Publish: `ob` runs Sync and Publish headless on servers/CI. The desktop-app/IPC constraint still applies to the `obsidian-cli` skill (note control), but the vault sync/publish half is now server-capable.
+> - **Distribution went marketplace-wide**: the README now documents official plugin installs for Claude (plugin directory), ChatGPT/Codex/Dots, Antigravity, Grok Bot, Muse, Cursor, Hermes Agent, Kiro, and **OpenClaw** (`openclaw plugins install @obsidian/obsidian` from ClawHub), plus `npx skills add` for Copilot/OpenCode/other agents. "Cross-agent compatibility" for the official set is no longer "3 agents" — it spans every marketplace listed.
+> - **Community siblings checked same day**: `axtonliu/axton-obsidian-visual-skills` still live (~3.7k stars, last push 2026-06-26 — quiet since this page froze); `pablo-mano/Obsidian-CLI-skill` still live (~469 stars, last push 2026-03-05). The three-layer stratification still holds, but the official layer has absorbed the headless gap the analysis flagged.
+> All historical content below is retained verbatim (adding ≠ discarding); where the update above supersedes a statement, read the dated banner as authoritative.
 
 ## Summary
 
