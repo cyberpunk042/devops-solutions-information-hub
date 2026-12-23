@@ -12,8 +12,8 @@ confidence: medium
 maturity: seed
 priority: P1
 created: 2026-04-27
-updated: 2026-04-28
-last_reviewed: 2026-04-28
+updated: 2026-12-23
+last_reviewed: 2026-12-23
 sources:
   - id: rlm-paper-deep-dive
     type: wiki
@@ -59,10 +59,47 @@ sources:
     type: external
     file: ~/devops-expert-local-ai/docs/SESSION-2026-04-24-HANDOFF.md
     description: "Authoritative compute-side state — operator's tier-0 hardware (X299 + RTX 2080 Ti 11GB + RTX 2080 8GB + 64GB DDR4); AICP backend pattern (`local`/`k2_6_local`/`k2_6_openrouter`/`ollama_cloud`); $540→$100 routing finding the trained model would slot into."
+  - id: ground-truth-2026-12-23
+    type: ground-truth
+    file: /etc/sovereign-os/active-runtime-profile
+    description: "Live host state read 2026-12-23: active profile qwen4-nvfp4-dual-candidate; fleet RTX PRO 6000 Blackwell 96 GB + RTX 5090 32 GB + RTX 4090 24 GB (nvidia-smi); :8082 gpu-oracle (Qwen4-35B-A3B-NVFP4, 524288 ctx) + :8083 gpu-logic serving."
 tags: [operations-plan, rlm, recursive-language-models, qwen3-6-27b, fine-tune, composition-path, post-anthropic-mission, anti-vendor-lock-in, sovereignty-tier, hypothetical, post-t-0, prime-rl, verifiers, longbenchpro, oolong, browsecomp-plus, longbench-v2, deterministic-steps, tier-0-candidate, hardware-tier-0, mission-2026-04-27, p1]
 ---
 
 # Operations Plan — RLM-Qwen3.6-27B Fine-Tune (Hypothetical Composition Path)
+
+> [!warning] Stale-premise refresh — 2026-12-23 (evolution-agent, unattended stale-knowledge refresh)
+> The plan's *recipe* (Steps 1-8) is unchanged and remains the artifact's value, but
+> several premises froze in 2026-04-27/28 while the box moved on. Ground truth read
+> live on 2026-12-23 (source: `/etc/sovereign-os/active-runtime-profile`, nvidia-smi,
+> gateway `/v1/models` on :8081-:8085):
+>
+> 1. **"Tier-0" hardware premise is superseded.** The page's tier-0 is X299 + RTX
+>    2080 Ti (pre-Ampere) + an "ordered, in-transit" RTX 4090. The live host is a
+>    **three-card fleet: RTX PRO 6000 Blackwell 96 GB + RTX 5090 32 GB + RTX 4090
+>    24 GB**, serving profile `qwen4-nvfp4-dual-candidate` (Qwen4-35B-A3B-NVFP4 on
+>    :8082 at 524288 max-model-len; GGUF gpu-logic on :8083; plus bitnet-b1.58-2B on
+>    :8081, gpu-embed :8084, gpu-rerank :8085). The 4090 ETA question resolved; the
+>    2080 Ti tier-0 no longer exists on this box. See
+>    [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+>    models & active profile (2026-12)]] for the serving plane.
+> 2. **Step 8 deployment target is now comfortably covered.** Whatever quantized
+>    artifact this plan would produce fits the RTX 5090 (32 GB) or RTX PRO 6000
+>    (96 GB) with large headroom; the UD-IQ2-on-24GB sizing discussion is historical.
+> 3. **The AICP backend wiring target moved.** This page's Step 8 references
+>    `~/devops-expert-local-ai/aicp/backends/` as authoritative deployment state.
+>    As of the 2026-12-22 audit, `~/aicp` and `~/devops-expert-local-ai` are
+>    **absent on this box**; the live serving layer is **sovereign-os** (gateway
+>    runtimes on :8081-:8085). Any future execution would wire a backend into
+>    sovereign-os, not the April-era AICP working copy.
+> 4. **Phase-1/Phase-2 framing stands as written, status unchanged.** No evidence
+>    was found that the $300-500 cloud fine-tune (Phase 2) was executed or that the
+>    MIT `rlm-qwen3-8b-v0.1` pull-and-run path (Phase 1) was deployed on this
+>    host — so the plan stays **hypothetical/not-executed**, and the spend decision
+>    remains operator-territory. No completion checkboxes were ticked.
+>
+> Historical content (including the 2026-04-27/28 tier-0 hardware tables) is
+> retained verbatim per the adding-≠-discarding doctrine.
 
 ## Summary
 
