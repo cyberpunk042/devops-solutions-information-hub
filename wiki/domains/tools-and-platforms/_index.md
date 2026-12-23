@@ -1,11 +1,11 @@
 # Tools and Platforms
 
-The tools layer: knowledge tools (Obsidian, NotebookLM), ecosystem projects (AICP, OpenArms, Plane), and the multi-channel access pattern that connects them. Covers both the tools themselves and their integrations via CLI, skills, and MCP.
+The tools layer: knowledge tools (Obsidian, NotebookLM), ecosystem projects (AICP, Plane; OpenArms retired 2026-12-21 — historical record retained), and the multi-channel access pattern that connects them. Covers both the tools themselves and their integrations via CLI, skills, and MCP.
 
 ### Start Here
 
 1. [[aicp|AICP]] — The AI Control Platform orchestrating local and cloud backends
-2. [[openarms|OpenArms]] — Local-first personal AI assistant with Gateway daemon
+2. [[openarms|OpenArms]] — ⚠️ DEPRECATED 2026-12-21 (operator directive — "an old idea no longer needed"); retained as historical/architectural record only. Live anchors: sovereign-os + selfdef ([[ecosystem/_index|Ecosystem index]])
 3. [[obsidian-knowledge-vault|Obsidian Knowledge Vault]] — Visual frontend for the LLM Wiki pattern
 
 ### Knowledge Tools
@@ -25,7 +25,7 @@ The tools layer: knowledge tools (Obsidian, NotebookLM), ecosystem projects (AIC
 | Page | What it covers |
 |------|---------------|
 | [[aicp|AICP]] | AI Control Platform — orchestrates AI backends |
-| [[openarms|OpenArms]] | Local-first AI assistant platform with Gateway daemon |
+| [[openarms|OpenArms]] | ⚠️ Deprecated 2026-12-21 — historical record: local-first AI assistant platform with Gateway daemon |
 | [[plane|Plane]] | Open-source project management platform (AGPL-3) |
 
 ## Pages

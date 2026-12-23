@@ -8,7 +8,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-11
-updated: 2026-04-13
+updated: 2026-12-23
 sources:
   - id: infrastructure-analysis
     type: wiki
@@ -16,10 +16,34 @@ sources:
   - id: operator-directive
     type: file
     file: raw/notes/2026-04-11-methodology-standards-directive.md
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
 tags: [methodology, gap-analysis, artifact-system, agent-compliance, epic-planning]
 ---
 
 # Methodology Standards Initiative — Gap Analysis
+
+> [!warning] Status update — 2026-12-23 (OpenArms deprecated; analysis framing retained)
+> OpenArms is **deprecated** per operator directive 2026-12-21 (verbatim,
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-23: `~/openarms` is absent from this host; the
+> registry entry in `wiki/config/sister-projects.yaml` is annotated
+> `status: deprecated` and no longer auto-connects. Every "current state" row
+> below that names OpenArms is a **historical baseline snapshot (2026-04-13)** —
+> the enforcement patterns it pioneered (hooks, stage validation, completion
+> logs, skill-stage mapping) remain valid *patterns to generalize*, but their
+> reference implementation no longer exists locally. Notable partial closures
+> since this page froze: `wiki/config/methodology.yaml` now exists as the generic
+> portable engine (Gap B1's "required state" — see
+> [[methodology-framework|Methodology Framework]]), `wiki/config/domain-profiles/`
+> implements the wiki-authoritative/projects-override answer, and
+> [[model-composition-rules|Model Composition Rules]] formalizes Gap B3.
+> Original analysis retained verbatim per adding≠discarding. See
+> [[openarms|OpenArms (deprecated)]] and [[ecosystem/_index|Ecosystem index]].
 
 ## Summary
 

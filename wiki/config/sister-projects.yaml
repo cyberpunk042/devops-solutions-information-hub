@@ -31,10 +31,23 @@
 projects:
 
   openarms:
-    description: "Personal AI assistant layer — OpenClaw fork, 20+ channels, harness-based solo agent + fleet runtime"
+    # DEPRECATED 2026-12-23 — layered annotation, entry retained verbatim
+    # per adding≠discarding. Operator directive 2026-12-21 (verbatim,
+    # raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+    # "it still talk about openarms but that is deprecated, an old idea no
+    # longer needed". Ground truth 2026-12-23: ~/openarms is ABSENT from this
+    # host — the local backend can never resolve; the remote is a private repo
+    # (404 without auth). auto_connect flipped true→false 2026-12-23 by the
+    # unattended evolution agent so full setup no longer attempts to connect a
+    # retired project. Historical record below is NOT to be treated as live
+    # state. See wiki/domains/tools-and-platforms/openarms.md (deprecation
+    # banner) and the live anchors sovereign-os + selfdef.
+    status: deprecated                   # NEW field value — retired 2026-12-21 per operator directive; annotation added 2026-12-23
+    deprecated: 2026-12-21               # directive date; registry annotation 2026-12-23
+    description: "Personal AI assistant layer — OpenClaw fork, 20+ channels, harness-based solo agent + fleet runtime [DEPRECATED 2026-12-21 — historical record only]"
     path: ~/openarms
     wiki_dir: wiki                       # relative to path
-    auto_connect: true                   # operator-authorized: full setup will connect this sister
+    auto_connect: false                  # FLIPPED 2026-12-23 (was true, operator-authorized pre-deprecation): do NOT auto-connect — project retired per operator directive 2026-12-21
     remote:
       type: github
       owner: cyberpunk042
@@ -157,7 +170,8 @@ projects:
       - priority
 
   openclaw:
-    description: "Upstream parent of OpenArms — fork relationship, features flow both ways"
+    status: deprecated-historical        # 2026-12-23 annotation: relationship to retired OpenArms is historical only; keep for provenance
+    description: "Upstream parent of OpenArms — fork relationship, features flow both ways [historical: OpenArms retired 2026-12-21]"
     path: ~/openclaw
     wiki_dir: docs
     auto_connect: false                  # not locally accessible + not an integration target
