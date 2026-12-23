@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T01:50:51.615573+00:00",
+  "generated": "2026-12-23T02:35:49.141376+00:00",
   "stats": {
     "pages": 1302,
     "domains": 26,
@@ -21456,7 +21456,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-05-04",
-      "updated": "2026-05-04",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
         "ecosystem",
@@ -21475,6 +21475,13 @@
           "type": "file",
           "file": "/root/README.md",
           "description": "root-modules README on this machine (ghostproxy host) \u2014 install.sh + ~/.claude/settings.json + hooks + opencode bridge architecture"
+        },
+        {
+          "id": "github-observation-2026-12-22",
+          "type": "observation",
+          "project": "root-modules",
+          "path": "https://github.com/cyberpunk042/root-modules",
+          "description": "GitHub API direct read 2026-12-22 \u2014 repo tree (main), branches, commit dates. Remote owner cyberpunk042 CONFIRMED (was 'presumed'). Last main push 2026-07-19T20:20Z (rename PR #16 merge). 450 paths incl. wiki/ (214 files), AGENTS.md, CLAUDE.md, 18 .claude/hooks scripts + tests, tools/, scripts/, templates/, ARCHITECTURE/SECURITY/SKILLS/SUMMARY/TOOLS/DESIGN/CONTEXT/BOOTSTRAP.md."
         },
         {
           "id": "operator-directive-2026-05-04-root-prep",
@@ -42616,8 +42623,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T20:40:51-0500",
-      "updated": "2026-12-22T20:40:51-0500",
+      "created": "2026-12-22T21:25:51-0500",
+      "updated": "2026-12-22T21:25:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44238,8 +44245,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T20:40:51-0500",
-      "updated": "2026-12-22T20:40:51-0500",
+      "created": "2026-12-22T21:25:51-0500",
+      "updated": "2026-12-22T21:25:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",

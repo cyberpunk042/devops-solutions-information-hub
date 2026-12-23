@@ -5,7 +5,7 @@ domain: cross-domain
 status: active
 confidence: high
 created: 2026-04-13
-updated: 2026-12-21
+updated: 2026-12-22
 sources: []
 tags: [ecosystem, projects, profiles, integration]
 ---
@@ -44,6 +44,13 @@ The second brain's understanding of each project in the ecosystem. These are NOT
 > The old link target is dead; historical raw-note/epic filenames keep the old
 > name (see `wiki/config/sister-projects.yaml` `root-modules` entry, which
 > retains `root-ghostproxy` as a resolving alias).
+>
+> [!note] Ground-truth update — 2026-12-22 (GitHub API direct)
+> The remote repo (owner **confirmed** public, `github.com/cyberpunk042/root-modules`,
+> last push 2026-07-19) now carries AGENTS.md/CLAUDE.md, a full `wiki/` (backlog +
+> log + methodology config), 18 hook scripts + tests, and the agent-brain layer —
+> i.e. the profile's "pre-Infrastructure / not-yet-connected" state is historical.
+> Details + evidence in [[root-modules — Identity Profile]] (dated banner, 2026-12-22).
 
 ## Cross-cutting indexes
 

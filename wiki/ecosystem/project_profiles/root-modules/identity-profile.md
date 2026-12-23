@@ -8,12 +8,17 @@ status: synthesized
 confidence: medium
 maturity: seed
 created: 2026-05-04
-updated: 2026-05-04
+updated: 2026-12-22
 sources:
   - id: root-modules-readme
     type: file
     file: /root/README.md
     description: "root-modules README on this machine (ghostproxy host) — install.sh + ~/.claude/settings.json + hooks + opencode bridge architecture"
+  - id: github-observation-2026-12-22
+    type: observation
+    project: root-modules
+    path: https://github.com/cyberpunk042/root-modules
+    description: "GitHub API direct read 2026-12-22 — repo tree (main), branches, commit dates. Remote owner cyberpunk042 CONFIRMED (was 'presumed'). Last main push 2026-07-19T20:20Z (rename PR #16 merge). 450 paths incl. wiki/ (214 files), AGENTS.md, CLAUDE.md, 18 .claude/hooks scripts + tests, tools/, scripts/, templates/, ARCHITECTURE/SECURITY/SKILLS/SUMMARY/TOOLS/DESIGN/CONTEXT/BOOTSTRAP.md."
   - id: operator-directive-2026-05-04-root-prep
     type: directive
     file: raw/notes/2026-05-04-prepare-root-ghostproxy-as-sister-type-root-group-operating-system-setup.md
@@ -28,6 +33,43 @@ tags: [ecosystem, project-profile, root-modules, identity, goldilocks, type-root
 # root-modules — Identity Profile
 
 > **Renamed 2026-07-19**: `root-ghostproxy` → `root-modules`, per operator directive (verbatim): *"root-ghostproxy has just been renamed into root-modules. lets update the repo as such. its at first and by default a root or home folder upgrader, evolver and secondly you can install supplementary modules like the ghostproxy combo."* "Ghostproxy" now names the network-inspection module combo (bridge + Suricata + PolarProxy), not the project. The `root-ghostproxy` alias is retained in `sister-projects.yaml`. Historical raw-notes/epic filenames below keep the old name.
+
+> [!warning] Ground-truth update — 2026-12-22 (GitHub API direct; profile below was frozen at 2026-05-04)
+> The project has moved substantially since this profile was written. Verified against the live remote
+> `github.com/cyberpunk042/root-modules` (owner **confirmed** public — the "presumed owner" caveat below is
+> retired; last push to `main` 2026-07-19T20:20Z, the rename PR #16 merge; 4 branches, no tags):
+>
+> - **AGENTS.md + CLAUDE.md now exist** — the Stream-1 gating dependency stated in this profile ("not yet a
+>   connected sister — gated on the project authoring its own AGENTS.md first") is **satisfied on the remote**.
+>   The second-brain hookup itself (`--connect-project`) is still not recorded as done; sister-projects.yaml
+>   keeps `auto_connect: false`.
+> - **`wiki/` exists (214 files)** — `wiki/backlog/` (9 epics / 21 modules / 68 tasks), `wiki/log/` (102 entries
+>   from 2026-05-05 onward), `wiki/config/` (methodology.yaml, sdlc-profile.yaml, domain-profile.yaml,
+>   artifact-types.yaml, quality-standards.yaml, wiki-schema.yaml). The methodology layer + Milestone→Epic→
+>   Module→Task backlog described as "NOT YET STARTED" in the SFIF table below **have shipped on the remote** —
+>   the project is past pre-Infrastructure. (Note: `sister-projects.yaml` `layout`/`wiki_dir` comments still
+>   describe the pre-wiki state — registry drift flagged for a separate hygiene pass, not edited here.)
+> - **Hook surface grown from 5 to 18 scripts** under `.claude/hooks/`: the original policy-block, malware-block,
+>   leak-detector, session-start, session-summary, integrity.py **plus** agent-output-scan, context-warning,
+>   deny-secret-files, end-of-cycle-stamp, mindfulness, mode-enforcement, opt-write-block,
+>   output-discipline-guard, post-compact, pre-compact, premise-guard, session-orient, stamp-control — with a
+>   `tests/` suite (15 pytest files incl. endpoint-safety + idempotency smokes).
+> - **Agent-brain layer shipped**: `.claude/agents/` (root-architect, root-explorer, root-pm-scoper), ~35
+>   `.claude/commands/`, `.claude/modes/` (devops-architect, dual-expert, pm-scrum-master), `.claude/rules/`
+>   (8 rule files incl. operating-principles.md, methodology.md, routing.md), `.mcp.json`, plus `tools/` (25
+>   files), `scripts/` (23), `templates/` (42), and doc set ARCHITECTURE/SECURITY/SKILLS/SUMMARY/TOOLS/DESIGN/
+>   CONTEXT/BOOTSTRAP.md.
+> - **Modules (ghostproxy combo) still facultative/not-yet-integrated** per the live README limitations:
+>   Suricata IDS/IPS and PolarProxy TLS modules are not yet installed as IaC; the transparent-bridge network
+>   config (systemd-networkd `gpbr0`, wpa_supplicant + nftables outbound-only mgmt wifi) ships via
+>   `--mode bridge|hybrid`. Target distro confirmed in-repo: **Debian 13** (operator: *"new machine (non-GUI)
+>   debian 13"*). Install is profile-based (`base`/`full`/`project`/`interactive`) with `--dry-run`/`--check`
+>   (16+ drift checks) and a reversible `uninstall.sh` safety contract.
+> - **Not present on this box**: neither `~/root-modules` nor `/root/root-modules` exists on ai-workstation
+>   (filesystem check 2026-12-22) — the profile's host-side observations remain historical (ghostproxy host).
+>
+> Historical text below is retained verbatim (adding ≠ discarding). Source: GitHub API tree/commits read
+> 2026-12-22 (https://github.com/cyberpunk042/root-modules).
 
 ## Summary
 
