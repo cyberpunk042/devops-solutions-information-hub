@@ -11,7 +11,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-12-23
 sources:
   - id: k2-6-synthesis
     type: wiki
@@ -40,6 +40,15 @@ Three ways to reach K2.6: **OpenRouter** (pay-per-token cloud), **Ollama Cloud**
 
 > [!success] Current short version (post-AICP 2026-04-24 framework)
 > **Ollama Cloud Pro is the personal-daily default** (flat rate, mission-aligned open-weight, $27 CAD/mo). **OpenRouter is the client-daily default** (per-request visibility, pinnable provider). **Local is a sovereignty-insurance fallback**, not a primary path — measured 0.3 tok/s on operator's Tier-0 hardware is technically-working, not practically-usable. See [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]] for the full four-phase framework this update feeds into. All three coexist in AICP's `tier_map` — the choice is per-invocation, not a one-time commitment.
+
+> [!info] Pricing drift — 2026-12-23 (live OpenRouter fetch)
+> K2.6 per-token pricing on OpenRouter has moved since this page's 2026-04 cost
+> math: now **$0.65/M input · $3.41/M output at 262,144 ctx** (was $0.745/$4.655
+> at 256K) — see the 2026-12-23 banner on
+> [[ai-model-provider-harness-decision-matrix-2026|AI Model × Provider × Harness
+> Decision Matrix 2026]]. K2.6's OpenRouter listing is older-generation now
+> (K3/K3.1 and K2.7-code also listed). The decision *flow* here is unaffected;
+> do not quote the 2026-04 dollar figures as current.
 
 ## Comparison Matrix
 

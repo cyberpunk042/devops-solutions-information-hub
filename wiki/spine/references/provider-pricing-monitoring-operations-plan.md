@@ -12,7 +12,7 @@ confidence: high
 maturity: growing
 priority: P1
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-12-23
 sources:
   - id: ai-infra-framework-2026
     type: wiki
@@ -31,6 +31,21 @@ tags: [operations-plan, monitoring, provider-pricing, openrouter, resilience, in
 ---
 
 # Provider Pricing Monitoring — Operations Plan
+
+> [!note] 2026-12-23 repair + re-baseline (evolution-agent, unattended)
+> The `provider-check` subcommand was **broken** under python3.14 — argparse
+> rejects an unescaped `%` in a help string (fatal
+> `ValueError: badly formed help string` at `provider_check.py` `--threshold`).
+> Fixed (`20%` → `20%%`) and re-verified. The repair surfaced 12 real drifts vs
+> the 2026-04-23 cache (DeepSeek V4-Pro/Flash repriced **down**, K2.6 output
+> $4.66 → $3.41, Gemini 2.5 Pro disappeared from the catalog, several context
+> windows moved). Per Step 3 these warranted a matrix review first — the
+> [[ai-model-provider-harness-decision-matrix-2026|decision matrix]] already
+> carries a 2026-12-23 live-fetch banner documenting the same values, so the new
+> baseline was accepted via `--snapshot` (15 models). Re-ran clean
+> (`No changes ≥ 20%`). `--health` verified 11/11 providers reachable.
+> Note: Step 5's watchlist has since grown to 16 models (one — a Gemini 2.5 Pro
+> id — is no longer on OpenRouter, hence `15/16 found`).
 
 ## Summary
 

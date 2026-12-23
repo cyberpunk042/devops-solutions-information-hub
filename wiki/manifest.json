@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T13:06:23.300889+00:00",
+  "generated": "2026-12-23T13:50:58.180776+00:00",
   "stats": {
-    "pages": 1314,
+    "pages": 1315,
     "domains": 26,
-    "sources": 337,
+    "sources": 338,
     "comparisons": 14,
     "relationships": 4756,
-    "tags_unique": 4652,
+    "tags_unique": 4653,
     "layers": {
       "3": 8,
       "5": 40,
@@ -18,7 +18,7 @@
       "spine": 86
     },
     "maturity": {
-      "seed": 460,
+      "seed": 461,
       "growing": 348,
       "mature": 23
     }
@@ -8861,7 +8861,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-23",
-      "updated": "2026-04-23",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "comparison",
@@ -42914,8 +42914,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T07:55:52-0500",
-      "updated": "2026-12-23T07:55:52-0500",
+      "created": "2026-12-23T08:40:52-0500",
+      "updated": "2026-12-23T08:40:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44631,8 +44631,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T07:55:52-0500",
-      "updated": "2026-12-23T07:55:52-0500",
+      "created": "2026-12-23T08:40:52-0500",
+      "updated": "2026-12-23T08:40:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -66877,6 +66877,47 @@
       "relationships": []
     },
     {
+      "path": "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a.md",
+      "slug": "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
+      "title": "Synthesis \u2014 How Senior Engineers Actually Build With AI in 2026 (Ghost AI full-stack build)",
+      "type": "source-synthesis",
+      "domain": "ai-agents",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "spec-driven-development",
+        "agentic-development",
+        "context-engineering",
+        "claude-code",
+        "agent-skills",
+        "workflow",
+        "ghost-ai",
+        "tutorial"
+      ],
+      "sources": [
+        {
+          "id": "how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
+          "type": "youtube-transcript",
+          "file": "raw/transcripts/how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a.txt",
+          "url": "https://www.youtube.com/watch?v=14RP8liACqo",
+          "title": "How Senior Engineers Actually Build With AI in 2026 | Build a Full Stack Systems Architecture App",
+          "author": "Adrian (JS Mastery)",
+          "ingested": "2026-05-04",
+          "description": "Transcript-derived synthesis of a long-form agentic build video: the presenter builds 'Ghost AI' (a real-time collaborative system-design workspace) entirely through coding agents, teaching a spec-driven methodology \u2014 a six-file context system, per-feature spec files, fresh chat per unit, agent-skill installation, current-issues.md bug triage, and PR review \u2014 across ~29 feature specs."
+        }
+      ],
+      "layer": "",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 How Senior Engineers Actually Build With AI in 2026"
+      ],
+      "relationships": []
+    },
+    {
       "path": "sources/src-karpathy-claude-code-10x.md",
       "slug": "sources/src-karpathy-claude-code-10x",
       "title": "Synthesis \u2014 Karpathy's LLM Wiki: Building a Personal Knowledge Base with Claude Code",
@@ -81049,7 +81090,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-23",
-      "updated": "2026-04-23",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "operations-plan",
@@ -83641,7 +83682,7 @@
       "relationship_count": 2109
     },
     "ai-agents": {
-      "page_count": 152,
+      "page_count": 153,
       "relationship_count": 552
     },
     "ai-models": {
@@ -87264,6 +87305,7 @@
       "sources/src-building-claude-code-harness-engineering",
       "sources/src-claude-code-works-better-when-you-do-this",
       "sources/src-claude-notebooklm-content-team",
+      "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
       "sources/src-karpathy-claude-code-10x",
       "sources/src-the-7-levels-of-claude-code-amp-rag",
       "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline",
@@ -89434,6 +89476,7 @@
       "sources/cross-domain/src-2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-internal-cypher-langue-extension",
       "sources/cross-domain/src-2026-05-05-operator-directive-thorough-review-context-engineering-versatility-and-network-spec",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
+      "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
       "sources/src-skillmd-claudemd-agentsmd-three-layer-context",
       "sources/src-skillmd-vs-claudemd-vs-agentsmd-compared-termdock",
       "sources/src-vercel-labsopensrc",
@@ -89888,6 +89931,7 @@
       "sources/claude-code/src-claude-slash-commands",
       "sources/claude-code/src-superpowers-end-of-vibe-coding",
       "sources/src-ai-workflow-rules",
+      "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
       "sources/src-six-file-context-methodology"
     ],
     "developer-experience": [
@@ -89940,6 +89984,7 @@
       "sources/claude-code/src-superpowers-end-of-vibe-coding",
       "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
       "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure",
+      "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
       "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
       "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework",
       "sources/wiki-methodology/src-fission-ai-openspec",
@@ -91687,6 +91732,7 @@
       "domains/tools-and-platforms/obsidian-skills-ecosystem",
       "lessons/03_validated/tools-architecture/skill-specification-is-key-to-interoperability",
       "sources/obsidian-notebooklm/src-kepano-obsidian-skills",
+      "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
       "sources/src-vercel-labsopensrc",
       "sources/tools-integration/src-codex-cli-and-claude-code-plugin",
       "sources/wiki-methodology/src-fission-ai-openspec"
@@ -101502,6 +101548,17 @@
     "environment-scaffolding": [
       "sources/src-effective-harnesses-for-long-running-agents-anthropic"
     ],
+    "agentic-development": [
+      "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a"
+    ],
+    "ghost-ai": [
+      "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
+      "sources/wiki-methodology/src-jsmastery-six-file-context-system-agentic-build"
+    ],
+    "tutorial": [
+      "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
+      "sources/wiki-methodology/src-how-to-train-your-gpt-raiyanyahya-llama3-architecture-pedagogy"
+    ],
     "llm-knowledge-base": [
       "sources/src-karpathy-claude-code-10x"
     ],
@@ -104131,9 +104188,6 @@
     "education": [
       "sources/wiki-methodology/src-how-to-train-your-gpt-raiyanyahya-llama3-architecture-pedagogy"
     ],
-    "tutorial": [
-      "sources/wiki-methodology/src-how-to-train-your-gpt-raiyanyahya-llama3-architecture-pedagogy"
-    ],
     "custom-model-prerequisite": [
       "sources/wiki-methodology/src-how-to-train-your-gpt-raiyanyahya-llama3-architecture-pedagogy"
     ],
@@ -104141,9 +104195,6 @@
       "sources/wiki-methodology/src-jsmastery-six-file-context-system-agentic-build"
     ],
     "code-rabbit": [
-      "sources/wiki-methodology/src-jsmastery-six-file-context-system-agentic-build"
-    ],
-    "ghost-ai": [
       "sources/wiki-methodology/src-jsmastery-six-file-context-system-agentic-build"
     ],
     "agentskills": [

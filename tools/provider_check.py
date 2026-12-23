@@ -273,7 +273,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--snapshot", action="store_true", help="Overwrite cache with current pricing (use after operator review)")
     parser.add_argument("--health", action="store_true", help="Run provider-liveness check instead of pricing diff")
-    parser.add_argument("--threshold", type=float, default=0.20, help="Fraction threshold for material change (default 0.20 = 20%)")
+    parser.add_argument("--threshold", type=float, default=0.20, help="Fraction threshold for material change (default 0.20 = 20%%)")
     parser.add_argument("--json", action="store_true", help="Output JSON instead of text")
     parser.add_argument("--cache", type=Path, default=None, help="Override cache path (default: wiki/config/provider-pricing-cache.json)")
     args = parser.parse_args()

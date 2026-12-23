@@ -86,6 +86,14 @@ tags: [reference, p0, decision-matrix, ai-models, providers, harnesses, k2-6, gp
 > hub's own `pipeline provider-check` tool errored (`badly formed help string`,
 > python3.14 argparse) on 2026-12-23 — a repair backlog item, not done here.
 > Historical tables retained verbatim per adding-≠-discarding.
+>
+> **REPAIRED 2026-12-23 (evolution-agent):** the `provider-check` argparse bug
+> (unescaped `%` in the `--threshold` help string — fatal under python3.14's
+> strict `_check_help`) is fixed in `tools/provider_check.py`. Post-repair run
+> detected the same 12 drifts documented in this banner, `--snapshot` accepted
+> the new baseline (`wiki/config/provider-pricing-cache.json`, 15 models), and
+> `--health` reports 11/11 providers reachable. Re-verified clean on the same day.
+> The banner's "repair backlog item, not done here" caveat is now resolved.
 
 ## Summary
 
