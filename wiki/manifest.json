@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T03:19:42.700386+00:00",
+  "generated": "2026-12-23T04:49:19.080945+00:00",
   "stats": {
     "pages": 1302,
     "domains": 26,
     "sources": 336,
     "comparisons": 14,
-    "relationships": 4715,
-    "tags_unique": 4624,
+    "relationships": 4716,
+    "tags_unique": 4626,
     "layers": {
       "3": 8,
       "5": 40,
@@ -18,7 +18,7 @@
       "spine": 84
     },
     "maturity": {
-      "seed": 453,
+      "seed": 454,
       "growing": 348,
       "mature": 23
     }
@@ -7983,7 +7983,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -42630,8 +42630,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T22:10:51-0500",
-      "updated": "2026-12-22T22:10:51-0500",
+      "created": "2026-12-22T23:40:51-0500",
+      "updated": "2026-12-22T23:40:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44252,8 +44252,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T22:10:51-0500",
-      "updated": "2026-12-22T22:10:51-0500",
+      "created": "2026-12-22T23:40:51-0500",
+      "updated": "2026-12-22T23:40:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -64929,36 +64929,46 @@
     {
       "path": "sources/src-27-questions-to-ask-before-choosing-an-llm-infoworld.md",
       "slug": "sources/src-27-questions-to-ask-before-choosing-an-llm-infoworld",
-      "title": "27 Questions to Ask Before Choosing an LLM",
+      "title": "Synthesis \u2014 27 Questions to Ask Before Choosing an LLM (InfoWorld, Peter Wayner): A Six-Category Model-Selection Checklist",
       "type": "source-synthesis",
-      "domain": "llm",
-      "status": "draft",
+      "domain": "ai-models",
+      "status": "synthesized",
       "confidence": "high",
-      "created": "2026-12-17",
-      "updated": "2026-12-17",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
       "last_reviewed": "",
       "tags": [
-        "llm-evaluation",
-        "model-selection",
-        "technical-specs",
-        "cost-analysis",
-        "compliance"
+        "llm-selection",
+        "model-evaluation",
+        "procurement",
+        "inference",
+        "compliance",
+        "sovereign-ai"
       ],
       "sources": [
         {
-          "id": "27-questions-to-ask-before-choosing-an-llm-infoworld",
+          "id": "infoworld-27-questions-choosing-llm",
           "type": "article",
-          "url": "https://www.infoworld.com/article/4152738/27-questions-to-ask-before-choosing-an-llm.html",
-          "title": "27 Questions to Ask Before Choosing an LLM \u2014 InfoWorld",
+          "title": "27 Questions to Ask Before Choosing an LLM",
           "author": "Peter Wayner",
+          "url": "https://www.infoworld.com/article/4152738/27-questions-to-ask-before-choosing-an-llm.html",
+          "file": "raw/articles/27-questions-to-ask-before-choosing-an-llm.md",
           "ingested": "2026-04-14"
         }
       ],
       "layer": "",
-      "maturity": "",
+      "maturity": "seed",
       "derived_from": [],
-      "aliases": [],
-      "relationships": []
+      "aliases": [
+        "Synthesis \u2014 27 questions before choosing an LLM",
+        "27-questions LLM selection checklist"
+      ],
+      "relationships": [
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Synthesis \u2014 Recursive Language Models"
+        }
+      ]
     },
     {
       "path": "sources/src-3-installation-mdash-suricata-900-dev-documentation.md",
@@ -82844,8 +82854,8 @@
       "relationship_count": 546
     },
     "ai-models": {
-      "page_count": 45,
-      "relationship_count": 153
+      "page_count": 46,
+      "relationship_count": 154
     },
     "devops": {
       "page_count": 25,
@@ -82919,10 +82929,6 @@
       "page_count": 1,
       "relationship_count": 0
     },
-    "llm": {
-      "page_count": 2,
-      "relationship_count": 0
-    },
     "development": {
       "page_count": 8,
       "relationship_count": 0
@@ -82930,6 +82936,10 @@
     "security": {
       "page_count": 2,
       "relationship_count": 4
+    },
+    "llm": {
+      "page_count": 1,
+      "relationship_count": 0
     },
     "wiki-methodology": {
       "page_count": 8,
@@ -87728,7 +87738,6 @@
       "comparisons/rlm-qwen3-8b-vs-qwen3-6-27b-tier-0-long-context-candidate",
       "log/user-directive-mcp-cost-analysis",
       "sources/ai-agents/src-openarms-first-run-and-integration-sprint-2026-04-09",
-      "sources/src-27-questions-to-ask-before-choosing-an-llm-infoworld",
       "sources/src-aicp-cloud-spend-scenarios-2026-04-24",
       "sources/src-aicp-hardware-build-scenarios-2026-04-24",
       "sources/src-aicp-model-ecosystem-full-map-2026-04-24",
@@ -88300,7 +88309,6 @@
       "decisions/02_validated/methodology/methodology-framework-design-decisions",
       "domains/ai-models/reference-local-model-routing-catalog",
       "sources/ai-infrastructure/src-aicp-qwen3-8b-as-main-reasoning-model-2026-04-18",
-      "sources/src-27-questions-to-ask-before-choosing-an-llm-infoworld",
       "sources/src-openarms-lesson-methodology-model-right-sizing"
     ],
     "versioning": [
@@ -90909,6 +90917,7 @@
     ],
     "inference": [
       "ecosystem/project_profiles/sovereign-os/identity-profile",
+      "sources/src-27-questions-to-ask-before-choosing-an-llm-infoworld",
       "sources/src-aicp-hardware-build-scenarios-2026-04-24"
     ],
     "index": [
@@ -100219,10 +100228,16 @@
     "netmap": [
       "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation"
     ],
-    "llm-evaluation": [
+    "llm-selection": [
       "sources/src-27-questions-to-ask-before-choosing-an-llm-infoworld"
     ],
-    "technical-specs": [
+    "model-evaluation": [
+      "sources/src-27-questions-to-ask-before-choosing-an-llm-infoworld"
+    ],
+    "procurement": [
+      "sources/src-27-questions-to-ask-before-choosing-an-llm-infoworld"
+    ],
+    "sovereign-ai": [
       "sources/src-27-questions-to-ask-before-choosing-an-llm-infoworld"
     ],
     "installation": [
