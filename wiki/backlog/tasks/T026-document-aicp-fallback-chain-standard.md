@@ -17,7 +17,7 @@ module: "E011-m004"
 depends_on: []
 confidence: high
 created: 2026-04-22
-updated: 2026-04-22
+updated: 2026-12-23
 sources:
   - id: e011-m004-circuit-breakers-and-fallback-chain
     type: wiki
@@ -26,6 +26,29 @@ tags: [task, p1, e011, aicp, standard, documentation, fallback-chain, wiki-page]
 ---
 
 # T026 — Document AICP Fallback Chain
+
+> [!success] Artifact delivered — 2026-12-23 (evolution-agent, lane 3 backlog advancement)
+> `wiki/spine/standards/aicp-fallback-chain.md` now exists: 5-tier cascade table,
+> mermaid diagram, breaker-state transition table, per-backend threshold rationale,
+> "what OPEN means" explainer, 5-scenario operator playbook, and full
+> Relationships/Backlinks. Post-chain PASS (0 validation errors).
+>
+> **Frontmatter deviation (deliberate, layered not silent):** this task's
+> "Done When" asked for `type: standard, domain: reliability, status: growing` —
+> none of those values exist in `wiki/config/wiki-schema.yaml` enums (no `standard`
+> page type, no `reliability` domain, no `growing` status; the schema's status
+> vocabulary uses `active`/`synthesized` etc., and the maturity axis carries
+> `growing`). Written as `type: concept, domain: cross-domain, layer: spine,
+> status: draft, maturity: seed` — matching the spine-standards precedent
+> (`harness-contract.md`, `gateway-output-contract.md`). Task status stays
+> `draft`; human review owns the Done-When checkbox flips and any schema
+> extension decision (adding `standard`/`reliability` to the enums is an
+> operator call, not an agent one).
+>
+> Note: the AICP working copy (`~/devops-expert-local-ai`) is absent on this
+> host as of 2026-12-23; the standard documents the E011/M004 design as
+> specified, with a ground-truth banner directing re-verification against the
+> git-remote sister project.
 
 ## Summary
 
@@ -81,3 +104,4 @@ python3 -m tools.pipeline post
 
 [[e011-m004-circuit-breakers-and-fallback-chain|e011-m004-circuit-breakers-and-fallback-chain]]
 [[E011-routing-integration-aicp-tiers|E011-routing-integration-aicp-tiers]]
+[[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]
