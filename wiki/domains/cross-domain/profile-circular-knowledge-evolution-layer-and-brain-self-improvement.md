@@ -12,13 +12,13 @@ confidence: high
 maturity: seed
 authorship: agent-authored
 created: 2026-05-15
-updated: 2026-05-15
-last_reviewed: 2026-05-15
+updated: "2026-12-23"
+last_reviewed: "2026-12-23"
 sources:
   - id: profile-yaml
     type: file
     file: .assistant/circular-knowledge.yaml
-    description: "PRIMARY — the canonical YAML profile. 661 lines. Defines identity, knowledge_scope, action surface, workflow, autonomy_levels, sub_agents, cron cadence, success_criteria."
+    description: "PRIMARY — the canonical YAML profile. 557 lines (verified 2026-12-23; the page previously cited 661 lines from the 2026-05-15 authoring snapshot — the YAML has since been re-cut, see 2026-12-23 banner). Defines identity, knowledge_scope, action surface, workflow, autonomy_levels, sub_agents, cron cadence, success_criteria."
   - id: identity-md
     type: file
     file: /home/jfortin/.openclaw/agents/circular-knowledge/workspace/IDENTITY.md
@@ -60,13 +60,40 @@ tags: [profile, circular-knowledge, evolution-layer, brain-self-improvement, kno
 
 # Profile — Circular Knowledge
 
+> [!note] **2026-12-23 layered ground-truth refresh (evolution-agent, unattended)** —
+> This page documented CK v3 as authored 2026-05-15. Verified against the live
+> `.assistant/circular-knowledge.yaml` and the T071 reconciled schema
+> (`wiki/config/assistant-profile-schema.yaml`, v1 draft) on 2026-12-23:
+>
+> 1. **YAML drift:** the file is now **557 lines** (not the 661 cited at authoring);
+>    last modified 2026-08-20. Its header carries the 2026-05-16 reframing verbatim
+>    ("the handoff just conflated the circular knowledge… in general they are all
+>    very early prototype we will keep evolving and adding configuration and
+>    content") — CK v3 is explicitly an **early prototype**, not a frozen contract.
+> 2. **Schema-gate status (unchanged from the 2026-12-23 T075 audit, re-verified):**
+>    CK v3 FAILS four required gates of the draft schema — missing
+>    `action_surface.escalation_triggers`, `model_routing.preferences`,
+>    `model_routing.cost_ceilings`, `success_criteria.observable_outcomes` — and its
+>    `model_routing` names vendor models as requirements
+>    (`primary: anthropic/claude-opus-4-7`, fallbacks sonnet/haiku), which the
+>    schema's tool-agnosticism doctrine forbids ("Abstract tier descriptions only.
+>    No vendor/model names as requirements"). The sibling Profiles CR v3 / PS v3 /
+>    RGP v4 all use the abstract `preferences.high/medium/low_complexity` +
+>    `cost_ceilings` shape.
+> 3. **No autonomous remediation:** the schema's own versioning policy states
+>    "Migration across major versions is a human-reviewed operation (never automated
+>    auto-mutation of Profiles)" — the CK v3→v4 conforming rewrite is surfaced for
+>    operator decision (see T075 status banner), NOT applied here. The live YAML was
+>    not mutated. Nothing on this page is superseded; the conformance gaps are
+>    additions, not corrections.
+
 > [!info] Reference Card
 >
 > | Field | Value |
 > |---|---|
 > | **Profile name** | `circular-knowledge` |
 > | **Project** | `devops-solutions-information-hub` (the research wiki — the second brain) |
-> | **YAML** | `.assistant/circular-knowledge.yaml` (661 lines) |
+> | **YAML** | `.assistant/circular-knowledge.yaml` (557 lines, verified 2026-12-23; was 661 at 2026-05-15 authoring) |
 > | **Role** | EVOLUTION-LAYER — observe convergence, propose promotion through the stages, evolve the brain |
 > | **Cadence** | Slowest of the three project Profiles (daily light · weekly deep · monthly self-audit) |
 > | **Output shape** | DRAFTS + PROPOSALS only. Never auto-promotes. |
@@ -279,6 +306,16 @@ substrate grows past the operator-cognition limit, Vision B becomes a
 candidate worth revisiting.
 
 ## Open questions
+
+> [!note] **2026-12-23 addition (evolution-agent, unattended)** — new open question
+> surfaced by the schema-gate verification above (answers nothing; recorded for the
+> operator alongside the T075 banner):
+>
+> - **When should CK v3 be migrated to schema-conformant v4?** The four missing
+>    required fields + the vendor-named `model_routing` are known since the 2026-12-23
+>    T075/T071 audit; migration is human-reviewed per the schema's versioning policy.
+>    The operator-decision surface for this is `wiki/backlog/operator-decision-queue.md`
+>    + the T075 task banner.
 
 - **Will the declared sub-agent layer (7 sub-agents) actually be exercised?**
   First-tick observation: zero invocations. If this persists across ≥4 weekly

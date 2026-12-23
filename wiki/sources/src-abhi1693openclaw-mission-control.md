@@ -269,79 +269,16 @@ Per-IP rate limits on sensitive endpoints:
 
 ---
 
-## Backlinks
+## Key Insights
 
-- **SOURCE_OF**: OpenClaw gateway configuration and operation
-- **EVIDENCE_FOR**: OpenClaw governance patterns and approval workflows
-- **EVIDENCE_FOR**: Gateway agent lifecycle management
-
----
+- **Mission Control is the operations/governance surface for OpenClaw at team scale** — work orchestration, agent/gateway management, approval-driven governance, and API-backed automation consolidated behind one interface; it assumes a live OpenClaw gateway (`ws://127.0.0.1:18789`) rather than replacing it.
+- **Approval-first governance is the differentiator**: sensitive operations (spawns, config changes) route through explicit approvals, and security defaults push secrets out of the repo (`LOCAL_AUTH_TOKEN` ≥ 50 chars, TLS for production, per-IP rate limits on auth/webhook endpoints).
+- **It is a governance/ops layer, not a runtime**: value accrues only once OpenClaw deployments exist to govern — which is precisely the posture of the OpenClaw subscription/usage-pricing arc it is cross-linked against (see [[src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions|Synthesis — Anthropic Reinstates OpenClaw and Third-Party Agent Usage on Claude Subscriptions (VentureBeat)]]).
 
 ## Relationships
 
-- **CONTAINS**: `backend/templates/` — Jinja2 templates for gateway agent provisioning
-- **CONTAINS**: `backend/app/api/v1/` — REST API routes
-- **CONTAINS**: `frontend/src/app/` — Next.js routes
-- **DEPENDS_ON**: Docker Compose for deployment
-- **DEPENDS_ON**: PostgreSQL for data persistence
-- **DEPENDS_ON**: Redis for queue worker and rate limiting
-
----
-
-## Key Insights
-
-1. **Unified operations surface**: Mission Control consolidates planning, execution, review, and audit into one system, eliminating the need to split work across multiple tools.
-
-2. **Gateway-aware architecture**: Built from the ground up to operate both local and connected runtime environments, making it suitable for distributed OpenClaw deployments.
-
-3. **API-first design**: Both web UI and automation clients act on the same objects and lifecycle, enabling consistent operations regardless of access method.
-
-4. **Governance built in**: Approvals, auth modes, and control boundaries are first-class features, not afterthoughts.
-
-5. **Template-driven agent provisioning**: Agent workspace files (`AGENTS.md`, `TOOLS.md`, `HEARTBEAT.md`, etc.) are rendered from Jinja2 templates, ensuring consistency and reducing manual configuration errors.
-
----
-
-## Quick Reference
-
-### Common Commands
-
-| Action | Command |
-|--------|---------|
-| Start stack | `docker compose -f compose.yml --env-file .env up -d --build` |
-| Watch for UI changes | `docker compose -f compose.yml --env-file .env up --build --watch` |
-| Health check | `curl -f http://localhost:8000/healthz` |
-| Full clean rebuild | `docker compose -f compose.yml --env-file .env build --no-cache --pull && docker compose -f compose.yml --env-file .env up -d --force-recreate` |
-| CI parity check | `make check` |
-| Backend test | `make backend-test` |
-| Backend coverage | `make backend-coverage` |
-
-### Environment Variables
-
-| Variable | Purpose |
-|----------|---------|
-| `AUTH_MODE` | `local` or `clerk` |
-| `LOCAL_AUTH_TOKEN` | Shared bearer token (≥ 50 chars) |
-| `BASE_URL` | Public backend origin |
-| `NEXT_PUBLIC_API_URL` | Public frontend API URL (`auto` resolves to backend host) |
-| `RATE_LIMIT_BACKEND` | `memory` or `redis` |
-| `WEBHOOK_MAX_PAYLOAD_BYTES` | Max webhook payload size (default 1 MiB) |
-
----
-
-## Notes
-
-- The project follows Conventional Commits (`feat:`, `fix:`, `docs:`, `test(core):`, etc.)
-- PRs must follow branch hygiene (branch from latest `origin/master`)
-- The backend uses Black + isort + flake8 + mypy; frontend uses ESLint + Prettier
-- Migration policy: one Alembic migration per PR (enforced by CI)
-- Container images run as non-root user (`appuser:appgroup`) for security hardening
-
----
+- RELATES TO: [[src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions|Synthesis — Anthropic Reinstates OpenClaw and Third-Party Agent Usage on Claude Subscriptions (VentureBeat)]] — Mission Control is the operations/governance surface for the kind of OpenClaw deployments that pricing arc constrains.
 
 ## Backlinks
 
-- [[openclaw-gateway-config]] (OpenClaw gateway configuration reference)
-- [[aicp-hardware-build-scenarios]] (AICP hardware build scenarios)
-- [[session-2026-04-24-handoff]] (AICP session handoff notes)
-- [[postmortem-2026-04-24-k26-local-wrong-path]] (AICP postmortem notes)
+[[src-anthropic-reinstates-openclaw-third-party-agent-usage-claude-subscriptions|Synthesis — Anthropic Reinstates OpenClaw and Third-Party Agent Usage on Claude Subscriptions (VentureBeat)]]

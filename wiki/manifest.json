@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-23T19:50:31.187375+00:00",
+  "generated": "2026-12-23T21:20:11.859576+00:00",
   "stats": {
     "pages": 1320,
     "domains": 26,
     "sources": 341,
     "comparisons": 14,
-    "relationships": 4769,
+    "relationships": 4768,
     "tags_unique": 4662,
     "layers": {
       "3": 8,
@@ -17158,7 +17158,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-11",
-      "updated": "2026-04-13",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "methodology",
@@ -17177,6 +17177,13 @@
           "id": "operator-directive",
           "type": "file",
           "file": "raw/notes/2026-04-11-methodology-standards-directive.md"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": "",
@@ -17458,8 +17465,8 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-05-15",
-      "last_reviewed": "2026-05-15",
+      "updated": "2026-12-23",
+      "last_reviewed": "2026-12-23",
       "tags": [
         "profile",
         "circular-knowledge",
@@ -17479,7 +17486,7 @@
           "id": "profile-yaml",
           "type": "file",
           "file": ".assistant/circular-knowledge.yaml",
-          "description": "PRIMARY \u2014 the canonical YAML profile. 661 lines. Defines identity, knowledge_scope, action surface, workflow, autonomy_levels, sub_agents, cron cadence, success_criteria."
+          "description": "PRIMARY \u2014 the canonical YAML profile. 557 lines (verified 2026-12-23; the page previously cited 661 lines from the 2026-05-15 authoring snapshot \u2014 the YAML has since been re-cut, see 2026-12-23 banner). Defines identity, knowledge_scope, action surface, workflow, autonomy_levels, sub_agents, cron cadence, success_criteria."
         },
         {
           "id": "identity-md",
@@ -43016,8 +43023,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T14:40:52-0500",
-      "updated": "2026-12-23T14:40:52-0500",
+      "created": "2026-12-23T16:10:52-0500",
+      "updated": "2026-12-23T16:10:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44733,8 +44740,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T14:40:52-0500",
-      "updated": "2026-12-23T14:40:52-0500",
+      "created": "2026-12-23T16:10:52-0500",
+      "updated": "2026-12-23T16:10:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -65831,10 +65838,6 @@
         {
           "verb": "RELATES TO",
           "target": "Synthesis \u2014 Anthropic Reinstates OpenClaw and Third-Party Agent Usage on Claude Subscriptions (VentureBeat)"
-        },
-        {
-          "verb": "PART OF",
-          "target": "the OpenClaw ecosystem knowledge cluster (gateway, command-center, billing-proxy pages)."
         }
       ]
     },
@@ -84036,7 +84039,7 @@
     },
     "ai-infrastructure": {
       "page_count": 23,
-      "relationship_count": 64
+      "relationship_count": 63
     },
     "automation": {
       "page_count": 8,
@@ -110413,12 +110416,6 @@
       "target": "src-4-tier-router-with-profiles-over-hardcoded-routing",
       "referenced_by": [
         "Decision: 4-tier router with configurable profiles over hardcoded routing"
-      ]
-    },
-    {
-      "target": "the OpenClaw ecosystem knowledge cluster (gateway, command-center, billing-proxy pages).",
-      "referenced_by": [
-        "OpenClaw Mission Control \u2014 Centralized Operations Platform"
       ]
     },
     {
