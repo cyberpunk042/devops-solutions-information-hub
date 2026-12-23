@@ -3,6 +3,7 @@ title: "AI Authority-Partition Patterns — Operator-Selected Permission Tiers a
 aliases:
   - "Permission Modes + Active State Patterns"
   - "Monotonic Authority Tiers (Think / Edit / Act)"
+  - "AI Authority-Partition Patterns — Permission Tiers + Hook-Readable Active State"
 type: concept
 domain: ai-infrastructure
 status: synthesized
@@ -10,7 +11,7 @@ confidence: high
 maturity: seed
 layer: 1
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 sources:
   - id: aicp-three-permission-modes-draft
     type: article
@@ -79,7 +80,7 @@ Two of the AICP contribution drafts (staged 2026-04-18 in `raw/articles/from-aic
 
 ## Deep Analysis
 
-## Pattern 1 — Three Permission Modes (Think / Edit / Act)
+### Pattern 1 — Three Permission Modes (Think / Edit / Act)
 
 The pattern partitions AI authority into three tiers. **Authority is monotonic**: Edit has every Think capability plus writes; Act has every Edit capability plus command execution. Tier selection happens **before** the session begins — the operator chooses based on the goal and how much autonomous authority they are comfortable granting.
 
@@ -127,7 +128,7 @@ The pattern partitions AI authority into three tiers. **Authority is monotonic**
 | Three names to remember | Names map to intuition (Think → Edit → Act); prompts surface the active mode |
 | Mode + stage + role + scope = 4 authority dimensions | Each axis adds enforcement signal; the profile system bundles mode settings so operators tune one knob |
 
-## Pattern 2 — Hook-Readable Active State (`.aicp/state.yaml`)
+### Pattern 2 — Hook-Readable Active State (`.aicp/state.yaml`)
 
 Mechanical enforcement of modes AND stage gates needs a runtime answer to "what task + stage + mode am I in right now?". AICP's decision adopts a three-layer resolution:
 
@@ -154,7 +155,7 @@ The state file feeds the same hook that ships the stateless safety baseline: `to
 > [!tip] The transferable core
 > Enforcement that depends on runtime state needs the state itself to be (a) per-workspace (multi-repo correctness), (b) bootstrap-able without operator ceremony (branch-name fallback), (c) gitignored (per-operator, never committed), and (d) gracefully degradable (sentinel → baseline rules only). Remove any layer and the system degrades to the next, which is why reversibility is rated **easy**.
 
-## How the two patterns compose
+### How the two patterns compose
 
 The state file's `mode` field is where the permission tier lives at runtime, closing the loop: the operator selects the mode, the CLI/skills write it to `.aicp/state.yaml`, the hook reads it on every Write/Edit/Bash call, and the profiles carry the routing consequence (`force_cloud_modes`). Modes are session-level authority, stages are task-level scope, paths are file-level scope — three composable enforcement layers, all mechanical. This is the AICP instantiation of the vault's own governing principle: **Infrastructure > Instructions** (prose 25% → tables 60% → deterministic infrastructure 100%+).
 
