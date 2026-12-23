@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-23T07:50:04.525525+00:00",
+  "generated": "2026-12-23T08:37:10.607419+00:00",
   "stats": {
-    "pages": 1306,
+    "pages": 1307,
     "domains": 26,
-    "sources": 336,
+    "sources": 337,
     "comparisons": 14,
-    "relationships": 4729,
-    "tags_unique": 4630,
+    "relationships": 4734,
+    "tags_unique": 4647,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 130,
-      "1": 232,
+      "1": 233,
       "4": 90,
       "0": 1,
       "spine": 85
     },
     "maturity": {
-      "seed": 455,
+      "seed": 456,
       "growing": 348,
       "mature": 23
     }
@@ -13416,7 +13416,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "permission-modes",
@@ -13459,7 +13459,8 @@
       "derived_from": [],
       "aliases": [
         "Permission Modes + Active State Patterns",
-        "Monotonic Authority Tiers (Think / Edit / Act)"
+        "Monotonic Authority Tiers (Think / Edit / Act)",
+        "AI Authority-Partition Patterns \u2014 Permission Tiers + Hook-Readable Active State"
       ],
       "relationships": [
         {
@@ -42690,8 +42691,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T02:40:51-0500",
-      "updated": "2026-12-23T02:40:51-0500",
+      "created": "2026-12-23T03:25:51-0500",
+      "updated": "2026-12-23T03:25:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44359,8 +44360,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T02:40:51-0500",
-      "updated": "2026-12-23T02:40:51-0500",
+      "created": "2026-12-23T03:25:51-0500",
+      "updated": "2026-12-23T03:25:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -67980,6 +67981,85 @@
       "relationships": []
     },
     {
+      "path": "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline.md",
+      "slug": "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline",
+      "title": "Synthesis \u2014 Claude Help Center Release Notes (support.claude.com article 12138966): the authoritative Aug-2025\u2192Apr-2026 Claude product timeline \u2014 model cadence (Opus 4.1\u21924.5\u21924.6\u21924.7, Sonnet 4.5\u21924.6, Haiku 4.5), the Cowork arc from research preview to GA, Claude in Chrome maturation, memory/compaction rollout, Excel/PowerPoint add-ins, Enterprise self-serve + HIPAA, and the Agent Skills open standard",
+      "type": "source-synthesis",
+      "domain": "tools-and-platforms",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "anthropic",
+        "claude",
+        "release-notes",
+        "product-timeline",
+        "claude-models",
+        "opus-4-5",
+        "opus-4-6",
+        "opus-4-7",
+        "sonnet-4-5",
+        "sonnet-4-6",
+        "haiku-4-5",
+        "cowork",
+        "claude-in-chrome",
+        "claude-code",
+        "claude-design",
+        "agent-skills-open-standard",
+        "memory",
+        "context-compaction",
+        "computer-use",
+        "enterprise-plans",
+        "hipaa",
+        "analytics-api",
+        "excel-addin",
+        "powerpoint-addin",
+        "claude-for-excel",
+        "source-synthesis",
+        "timeline"
+      ],
+      "sources": [
+        {
+          "id": "claude-help-center-release-notes-12138966",
+          "type": "article",
+          "url": "https://support.claude.com/en/articles/12138966-release-notes",
+          "file": "raw/articles/httpssupportclaudecomenarticles12138966-release-notes.md",
+          "description": "Anthropic's own Claude Help Center release-notes page as captured 2026-05-15 \u2014 the complete dated changelog from August 2025 (Opus 4.1) through April 2026 (Claude Design), covering model launches, Cowork, Claude in Chrome, Claude Code security reviews, memory, context compaction, office add-ins, Analytics API, Enterprise/HIPAA plans, admin controls, and the Agent Skills open standard."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Claude Release Notes Timeline",
+        "Claude Help Center Release Notes"
+      ],
+      "relationships": [
+        {
+          "verb": "CORROBORATES",
+          "target": "Synthesis \u2014 Claude Opus 4.7 (Anthropic, 2026-04-16 GA)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Claude Mythos Preview (restricted, Project Glasswing)"
+        },
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Synthesis \u2014 Claude Design (Anthropic Labs, 2026-04)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Anthropic Programmatic Credit Pool (effective 2026-06-15)"
+        },
+        {
+          "verb": "CONTEXT FOR",
+          "target": "Synthesis \u2014 openclaw-billing-proxy (zacdcook)"
+        }
+      ]
+    },
+    {
       "path": "sources/tools-and-platforms/src-design-md-pattern-research.md",
       "slug": "sources/tools-and-platforms/src-design-md-pattern-research",
       "title": "Synthesis \u2014 Design.md Pattern Research Notes (Google Stitch 9-Section Spec & Markdown-as-AI-Configuration)",
@@ -83094,8 +83174,8 @@
       "relationship_count": 7
     },
     "tools-and-platforms": {
-      "page_count": 45,
-      "relationship_count": 211
+      "page_count": 46,
+      "relationship_count": 216
     },
     "ai-infrastructure": {
       "page_count": 23,
@@ -86137,7 +86217,8 @@
       "domains/ai-agents/patterns/anthropic-building-effective-agents",
       "runbooks/friction-audit-memory",
       "sources/src-7-levels-claude-code-rag",
-      "sources/src-the-7-levels-of-claude-code-amp-rag"
+      "sources/src-the-7-levels-of-claude-code-amp-rag",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
     ],
     "mount": [
       "backlog/modules/e010-m002-dev-sdd-mount-procedure",
@@ -86671,6 +86752,7 @@
       "sources/src-claude-notebooklm-content-team",
       "sources/src-karpathy-claude-code-10x",
       "sources/src-the-7-levels-of-claude-code-amp-rag",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline",
       "sources/tools-and-platforms/src-openclaw-billing-proxy-zacdcook",
       "sources/tools-integration/src-agentic-coding-harness-landscape-2026",
       "sources/tools-integration/src-cavekit-spec-driven-development-claude-code-julius-brussee",
@@ -88643,6 +88725,7 @@
       "sources/ai-models/src-anthropic-claude-opus-4-7-release-2026-04-16",
       "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15",
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline",
       "spine/references/ai-infrastructure-decision-framework-2026",
       "spine/references/root-documentation-map"
     ],
@@ -88913,6 +88996,7 @@
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
       "sources/src-aicp-model-ecosystem-full-map-2026-04-24",
       "sources/src-rethinking-ai-agents-the-rise-of-harness-engineering",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline",
       "sources/tools-and-platforms/src-openclaw-billing-proxy-zacdcook",
       "sources/tools-integration/src-claude-code-harness-features",
       "sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05",
@@ -89558,6 +89642,7 @@
       "sources/src-2026-04-22-directive-post-anthropic-self-autonomous-plan",
       "sources/src-polarproxy-tls-proxy",
       "sources/src-skillmd-claudemd-agentsmd-three-layer-context",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline",
       "sources/tools-and-platforms/src-design-md-pattern-research",
       "sources/tools-and-platforms/src-markdownguide-basic-syntax",
       "sources/tools-and-platforms/src-markdownguide-extended-syntax",
@@ -92605,7 +92690,8 @@
       "lessons/04_principles/hypothesis/infrastructure-over-instructions-for-process-enforcement"
     ],
     "context-compaction": [
-      "lessons/03_validated/context-engineering/context-compaction-is-a-reset-event"
+      "lessons/03_validated/context-engineering/context-compaction-is-a-reset-event",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
     ],
     "reset": [
       "lessons/03_validated/context-engineering/context-compaction-is-a-reset-event"
@@ -98560,7 +98646,8 @@
     ],
     "computer-use": [
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
-      "sources/ai-models/src-gpt-5-5-openai-frontier-2026-04-23"
+      "sources/ai-models/src-gpt-5-5-openai-frontier-2026-04-23",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
     ],
     "tokenizer-change-1-0-to-1-35x": [
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16"
@@ -98921,6 +99008,7 @@
     "opus-4-7": [
       "sources/claude-code/src-research-claude-code-upgrade-2-1-94-to-2-1-111-and-opus-4-7",
       "sources/tools-and-platforms/src-claude-design-anthropic-labs-2026-04",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline",
       "sources/tools-integration/src-claude-code-harness-features"
     ],
     "upgrade-safety": [
@@ -99289,7 +99377,8 @@
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan"
     ],
     "timeline": [
-      "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway"
+      "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
     ],
     "computed-view": [
       "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway"
@@ -101223,7 +101312,8 @@
       "sources/src-vercel-labsopensrc"
     ],
     "claude-design": [
-      "sources/tools-and-platforms/src-claude-design-anthropic-labs-2026-04"
+      "sources/tools-and-platforms/src-claude-design-anthropic-labs-2026-04",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
     ],
     "anthropic-labs": [
       "sources/tools-and-platforms/src-claude-design-anthropic-labs-2026-04"
@@ -101245,6 +101335,57 @@
     ],
     "product-announcement": [
       "sources/tools-and-platforms/src-claude-design-anthropic-labs-2026-04"
+    ],
+    "release-notes": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "product-timeline": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "claude-models": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "opus-4-5": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "opus-4-6": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "sonnet-4-5": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "sonnet-4-6": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "haiku-4-5": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "cowork": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "claude-in-chrome": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "agent-skills-open-standard": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "enterprise-plans": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "hipaa": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "analytics-api": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "excel-addin": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "powerpoint-addin": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "claude-for-excel": [
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
     ],
     "awesome-design-md": [
       "sources/tools-and-platforms/src-design-md-pattern-research"
@@ -104211,12 +104352,6 @@
       "target": "AGENTS.md",
       "referenced_by": [
         "VoltAgent/awesome-design-md"
-      ]
-    },
-    {
-      "target": "AI Authority-Partition Patterns \u2014 Permission Tiers + Hook-Readable Active State",
-      "referenced_by": [
-        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
       ]
     },
     {
@@ -107678,7 +107813,8 @@
       "target": "Synthesis \u2014 Anthropic Programmatic Credit Pool",
       "referenced_by": [
         "Comparison \u2014 Assistant Platforms & Frameworks Frontier (2026-05-09): Claude OS \u00b7 Obsidian PM \u00b7 Multica \u00b7 OpenClaw Command Center / OCMC \u2014 by Type and Frontier",
-        "Lesson \u2014 Metered programmatic agentic economics is the 2026 convergent direction: subscription compute arbitrage is closing; programmatic agent use is being separated from interactive use and billed at marginal-cost-tracking rates"
+        "Lesson \u2014 Metered programmatic agentic economics is the 2026 convergent direction: subscription compute arbitrage is closing; programmatic agent use is being separated from interactive use and billed at marginal-cost-tracking rates",
+        "Synthesis \u2014 Claude Help Center Release Notes (support.claude.com article 12138966): the authoritative Aug-2025\u2192Apr-2026 Claude product timeline \u2014 model cadence (Opus 4.1\u21924.5\u21924.6\u21924.7, Sonnet 4.5\u21924.6, Haiku 4.5), the Cowork arc from research preview to GA, Claude in Chrome maturation, memory/compaction rollout, Excel/PowerPoint add-ins, Enterprise self-serve + HIPAA, and the Agent Skills open standard"
       ]
     },
     {
@@ -107769,6 +107905,24 @@
       "target": "Synthesis \u2014 Claude Code Skill Chaining \u2014 85% less context",
       "referenced_by": [
         "Synthesis \u2014 Skill Chaining in Claude OS: orchestrator skills + modular child skills as the architecture that compounds (YouTube transcript-derived)"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Claude Design",
+      "referenced_by": [
+        "Synthesis \u2014 Claude Help Center Release Notes (support.claude.com article 12138966): the authoritative Aug-2025\u2192Apr-2026 Claude product timeline \u2014 model cadence (Opus 4.1\u21924.5\u21924.6\u21924.7, Sonnet 4.5\u21924.6, Haiku 4.5), the Cowork arc from research preview to GA, Claude in Chrome maturation, memory/compaction rollout, Excel/PowerPoint add-ins, Enterprise self-serve + HIPAA, and the Agent Skills open standard"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Claude Mythos Preview",
+      "referenced_by": [
+        "Synthesis \u2014 Claude Help Center Release Notes (support.claude.com article 12138966): the authoritative Aug-2025\u2192Apr-2026 Claude product timeline \u2014 model cadence (Opus 4.1\u21924.5\u21924.6\u21924.7, Sonnet 4.5\u21924.6, Haiku 4.5), the Cowork arc from research preview to GA, Claude in Chrome maturation, memory/compaction rollout, Excel/PowerPoint add-ins, Enterprise self-serve + HIPAA, and the Agent Skills open standard"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Claude Opus 4.7",
+      "referenced_by": [
+        "Synthesis \u2014 Claude Help Center Release Notes (support.claude.com article 12138966): the authoritative Aug-2025\u2192Apr-2026 Claude product timeline \u2014 model cadence (Opus 4.1\u21924.5\u21924.6\u21924.7, Sonnet 4.5\u21924.6, Haiku 4.5), the Cowork arc from research preview to GA, Claude in Chrome maturation, memory/compaction rollout, Excel/PowerPoint add-ins, Enterprise self-serve + HIPAA, and the Agent Skills open standard"
       ]
     },
     {
@@ -108403,6 +108557,12 @@
         "Synthesis \u2014 gpt-oss-20b & gpt-oss-120b Hugging Face model cards: adoption data, per-provider serving economics, and reasoning-effort benchmarks",
         "Synthesis \u2014 GPT-Rosalind (OpenAI Life Sciences, 2026-04-17): first release in OpenAI's Life Sciences model series; a 'frontier reasoning model built to support research across biology, drug discovery, and translational medicine' for evidence synthesis, hypothesis generation, and experimental planning; research preview in ChatGPT + API for life-science partners; free Codex plugin connecting 50+ scientific tools/data sources; launches amid the 2026-Q2 vertical-specialization race (Amazon Bio Discovery days earlier, Novo Nordisk alliance, Amgen/Moderna/Allen Institute/Thermo Fisher partners)",
         "Synthesis \u2014 Operator Directive (2026-04-17): The Open-Model Ingestion Triad \u2014 AirLLM + NVMe disk-offload question, the gpt-oss 'Open Models Now Compete' push, and the 'I don't know where to look' meta-question that forged the Open-Model Evaluation Framework"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 openclaw-billing-proxy",
+      "referenced_by": [
+        "Synthesis \u2014 Claude Help Center Release Notes (support.claude.com article 12138966): the authoritative Aug-2025\u2192Apr-2026 Claude product timeline \u2014 model cadence (Opus 4.1\u21924.5\u21924.6\u21924.7, Sonnet 4.5\u21924.6, Haiku 4.5), the Cowork arc from research preview to GA, Claude in Chrome maturation, memory/compaction rollout, Excel/PowerPoint add-ins, Enterprise self-serve + HIPAA, and the Agent Skills open standard"
       ]
     },
     {
