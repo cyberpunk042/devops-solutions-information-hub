@@ -10,7 +10,7 @@ status: draft
 confidence: high
 maturity: seed
 created: 2026-04-22
-updated: 2026-04-22
+updated: 2026-12-23
 sources:
   - id: operator-directive
     type: directive
@@ -26,10 +26,50 @@ sources:
     type: repository
     url: https://github.com/sst/opencode
     title: "sst/opencode"
+  - id: opencode-docs-tools
+    type: online-docs
+    url: https://opencode.ai/docs/tools/
+    title: "OpenCode docs — Tools (V2)"
+    ingested: 2026-12-23
+  - id: opencode-docs-mcp-servers
+    type: online-docs
+    url: https://opencode.ai/docs/mcp-servers/
+    title: "OpenCode docs — MCP servers (V2)"
+    ingested: 2026-12-23
+  - id: opencode-docs-config
+    type: online-docs
+    url: https://opencode.ai/docs/config/
+    title: "OpenCode docs — Config (V2)"
+    ingested: 2026-12-23
+  - id: opencode-docs-instructions
+    type: online-docs
+    url: https://opencode.ai/docs/instructions/
+    title: "OpenCode docs — Instructions / AGENTS.md (V2)"
+    ingested: 2026-12-23
+  - id: opencode-docs-cli
+    type: online-docs
+    url: https://opencode.ai/docs/cli/
+    title: "OpenCode docs — CLI / background service (V2)"
+    ingested: 2026-12-23
+  - id: t051-opencode-skill-format-audit
+    type: wiki
+    file: wiki/log/2026-12-23-opencode-skill-format.md
+    title: "T051 — OpenCode Skill / Agent Format Audit (2026-12-23)"
 tags: [concept, spine, harness, contract, standard, consumer-property-doctrine, methodology, mcp, skills, tool-semantics, cost-tracking]
 ---
 
 # Harness Contract — Invariants for a Harness-Neutral Ecosystem
+
+> [!note] **2026-12-23 layered update (evolution-agent, unattended)**
+> E009 M003 empirical data landed: the T051 OpenCode Skill/Agent Format audit
+> ([[T051-audit-opencode-skill-and-agent-format|wiki/log/2026-12-23-opencode-skill-format.md]])
+> plus canonical opencode.ai V2 docs fetched 2026-12-23 (§1 tools, §5 MCP, config,
+> instructions, CLI). The OpenCode rows in §1, §3, §5 are filled from those verified
+> sources; §2 and §6 stay partially open (T051 hook table + a cost-rollup gap are
+> recorded in-section). The binary is still NOT installed on this host (T045 draft),
+> so every OpenCode cell is **docs-verified, not run-verified** — the compliance
+> suite below remains unexecuted for OpenCode until T045 lands. Nothing below
+> replaces the 2026-04-22 skeleton; requirement text is unchanged.
 
 ## Summary
 
@@ -45,6 +85,8 @@ The wiki, the pipeline, the skills, and the MCP servers are the load-bearing art
 
 > [!info] Document status
 > Skeleton drafted 2026-04-22 as part of [[E009-harness-neutrality-and-opencode-parity|E009 M004]]. Sections fill in as E009 M002 (MCP continuity) and M003 (skill portability) produce empirical data from OpenCode. Status will advance from `draft` → `growing` → `mature` as gaps close.
+>
+> 2026-12-23: M003 data (T051) incorporated — §1/§2/§3/§5 OpenCode mappings filled, §4/§6 partially mapped, from canonical V2 docs (doc-verified; live-binary verification owed by T045). Type note: this page carries `type: concept` because the hub schema (`wiki/config/wiki-schema.yaml`) has no `standard` type enum (same deviation class as the T026/T029 standards-page precedents); the M004 checklist's `type: standard` is treated as satisfied by the concept-typed spine-standards convention.
 
 ## Key Insights
 
@@ -103,8 +145,10 @@ A harness MUST expose a core set of file + shell tools with stable names and pre
 | Harness | Read | Write | Edit | Glob | Grep | Shell |
 |---------|------|-------|------|------|------|-------|
 | Claude Code | `Read` | `Write` | `Edit` | `Glob` | `Grep` | `Bash` |
-| OpenCode | (TBD — audit in E009 M001) | (TBD) | (TBD) | (TBD) | (TBD) | (TBD) |
+| OpenCode (docs, 2026-12-23) | `read` (offset/limit paging) | `write` (creates parents) | `edit` (unique oldString match; `replaceAll`) + `patch` (GPT models only) | `glob` | `grep` | `shell` (workdir/timeout/background; 2-min default) |
 | Gemini CLI (hypothetical) | `read_file` | `write_file` | `replace_in_file` | `glob` | `grep` | `run_shell_command` |
+
+All six contract tools have named OpenCode equivalents — **§1 is fully mapped** (docs-verified: opencode.ai/docs/tools). OpenCode additionally exposes `webfetch`/`websearch`, `question`, `skill`, `subagent`, and Code-Mode `execute` beyond the contract minimum. One naming-convention gap for porting: OpenCode tool names are lowercase while Claude Code's are PascalCase — a compliance test must match capability, not string.
 
 ### Minimum compliance test
 
@@ -128,8 +172,10 @@ Harnesses MAY add more events (Stop, PreCompact, SubagentStop, etc.), but the fo
 | Harness | SessionStart | UserPromptSubmit | PreToolUse | PostToolUse |
 |---------|--------------|------------------|-----------|-------------|
 | Claude Code | ✓ (settings.json hooks) | ✓ | ✓ | ✓ |
-| OpenCode | (TBD) | (TBD) | (TBD) | (TBD) |
+| OpenCode (docs, 2026-12-23) | partial — plugin `setup`/session lifecycle (no named event) | ✓ — `session.hook("prompt")` | ✓ — `tool.hook("execute.before")` + `shell.hook("create.before")` + `permission.hook("evaluate")` | ✓ — `tool.hook("execute.after")` |
 | Gemini CLI | (TBD) | (TBD) | (TBD) | (TBD) |
+
+All four minimum events have OpenCode analogues (docs-verified via T051's hook table, opencode.ai/docs/build/plugins/server). **The divergence is form, not capability: OpenCode hooks are programmatic TS/JS plugin registrations, not declarative JSON config.** A Claude-Code `settings.json` guard does not port as a stanza — it ports as code. That is the largest porting-cost item in this contract.
 
 ### Minimum compliance test
 
@@ -150,8 +196,10 @@ A harness MUST allow user-defined "skills" (or "agents" / "commands" / "prompts"
 | Harness | Skill dir | File format | Invocation | Arg passthrough |
 |---------|-----------|-------------|-----------|------------------|
 | Claude Code | `.claude/skills/` + `~/.claude/skills/` | markdown + frontmatter | `/<name> <args>` | yes |
-| OpenCode | (TBD — audit in E009 M003 / T051) | (TBD) | (TBD) | (TBD) |
+| OpenCode (T051 audit, docs 2026-12-23) | `.opencode/skills` + `~/.config/opencode/skills` **plus native compat reads of `.claude/skills` + `.agents/skills`** | markdown + YAML frontmatter; `SKILL.md` exact-case | model-side: `skill` tool by exact ID; user-side: `@skill-id` mention | yes — free text around the mention (raw string) |
 | Gemini CLI | (TBD) | (TBD) | (TBD) | (TBD) |
+
+T051 load-bearing finding: **OpenCode reads `.claude/skills/` as a first-class compatibility source — skills port by copy, not translation.** The real porting cost is invocation-shape: `/name args` vs `@skill-id`/`skill` tool. This contract's §3 requirement is therefore interpreted abstractly ("invoke a named capability with free-text args") and both shapes comply. Remaining naming trap: this hub's repo-root `skills/*/skill.md` (lowercase) is discoverable by neither harness and would need renaming to `SKILL.md` under a recognized source root.
 
 ### Minimum compliance test
 
@@ -174,8 +222,10 @@ Auto-memory (remembered facts about the user, feedback, project context) is dura
 | Harness | Ephemeral state | Per-project | Per-user (memory) |
 |---------|----------------|-------------|-------------------|
 | Claude Code | in-context | `.claude/` | `~/.claude/projects/<slug>/memory/` |
-| OpenCode | (TBD) | (TBD) | (TBD) |
+| OpenCode (docs, 2026-12-23) | in-context sessions owned by the shared background server (sessions survive client restarts) | project `AGENTS.md` + `.opencode/`; **reads `CLAUDE.md` as fallback in any dir without `AGENTS.md`** (and `~/.claude/CLAUDE.md` when no global equivalent) | `~/.config/opencode/AGENTS.md` (global instructions); no first-party auto-memory mechanism documented in V2 — durable per-user facts ride on the global instructions file or plugins |
 | Gemini CLI | (TBD) | (TBD) | (TBD) |
+
+§4's distinction (ephemeral vs durable per-project vs durable per-user) is satisfiable on OpenCode via AGENTS.md scoping (global → repo → workspace chain, CLAUDE.md compat). The gap is **auto-memory**: V2 docs describe no built-in remember-the-user mechanism, so a Claude-Code-style auto-memory Profile expectation needs either a plugin or the durable-instructions pattern. Auto-memory stays a SHOULD-level expectation, not a §4 MUST violation.
 
 ### Minimum compliance test
 
@@ -198,8 +248,10 @@ A harness MUST support the **Model Context Protocol** (MCP) for tool/resource ex
 | Harness | Manifest | Transports | Auth passthrough |
 |---------|----------|-----------|------------------|
 | Claude Code | `.mcp.json` (project) + client config (user) | stdio, http | env vars |
-| OpenCode | (TBD — audit in E009 M002) | (TBD) | (TBD) |
+| OpenCode (docs, 2026-12-23) | `mcp.servers` map in any `opencode.json(c)` (project + `~/.config/opencode` global + managed system dirs); `opencode mcp add` CLI writes it | `type: "local"` = stdio command; `type: "remote"` = Streamable HTTP | `{env:NAME}` substitution for `environment`/`headers` (shell `$NAME` deliberately not expanded); remote OAuth by default (`oauth: false` to disable) |
 | Gemini CLI | (TBD) | (TBD) | (TBD) |
+
+**§5 is fully mapped — both required transports present** (opencode.ai/docs/mcp-servers, fetched 2026-12-23). The research-wiki MCP server (`tools/mcp_server.py`, stdio) maps to an OpenCode `local` server entry with a `command` array; tool discovery/invocation use standard MCP `tools/list`/`tools/call`, so the existing server needs no harness-side change. V2-specific caveat: local MCP servers are fronted by Code Mode by default (`codemode: true`) — the §5 compliance test (`wiki_status` parity) must either set `codemode: false` on the server entry or account for the indirection when counting tools.
 
 ### Minimum compliance test
 
@@ -223,23 +275,32 @@ These fields SHOULD be available both in-session (for display) and in a durable 
 | Harness | Per-call cost | Durable log | Rollup API |
 |---------|---------------|-------------|-----------|
 | Claude Code | yes (status line) | yes (conversation JSONL) | via `/cost` |
-| OpenCode | (TBD) | (TBD) | (TBD) |
+| OpenCode (docs, 2026-12-23) | provider-side visible via the session API (cost fields on message parts) — no in-TUI cost requirement documented | sessions persist in the shared background server's storage (durable by construction; CLI exposes path/print/export surfaces) | **GAP (open):** no documented first-party rollup command equivalent to `aicp routing-report` consumption; the durable session store is the rollup substrate, but the extraction contract is unverified until T045 lands |
 | Gemini CLI | (TBD) | (TBD) | (TBD) |
+
+§6 stays **partially open for OpenCode** — recorded here rather than TBD-by-neglect: the durable-log requirement looks satisfiable via the background server's persisted sessions, but the five-field rollup path (provider / model / tokens in+out / USD) has no verified extraction command in the docs fetched 2026-12-23. T045 (binary install) + T056 (this section's fill pass) own closing it against the live binary.
 
 ### Minimum compliance test
 
 Run a 100-token completion. Read the harness's log. Find an entry with all five fields. Compare the cost to the provider's dashboard for the same request.
 
-## Compliance summary (to be filled by T056)
+## Compliance summary (T056 doc-pass 2026-12-23; live-binary scores still owed)
 
 | Section | Claude Code | OpenCode | Gemini CLI |
 |---------|-------------|----------|-----------|
-| 1. Tool semantics | ✓ full | TBD | TBD |
-| 2. Hook event model | ✓ full | TBD | TBD |
-| 3. Skill invocation | ✓ full | TBD | TBD |
-| 4. Memory/persistence | ✓ full | TBD | TBD |
-| 5. MCP integration | ✓ full | TBD | TBD |
-| 6. Cost tracking | ✓ full | TBD | TBD |
+| 1. Tool semantics | ✓ full | ✓ mapped (docs) — lowercase naming convention only | TBD |
+| 2. Hook event model | ✓ full | ✓ mapped (docs) — programmatic plugins, not declarative config (porting cost) | TBD |
+| 3. Skill invocation | ✓ full | ✓ mapped (T051) — compat `.claude/skills` read; `@skill-id` invocation shape | TBD |
+| 4. Memory/persistence | ✓ full | ◐ mapped (docs) — AGENTS.md scoping ✓; no first-party auto-memory | TBD |
+| 5. MCP integration | ✓ full | ✓ mapped (docs) — stdio + Streamable HTTP; Code-Mode indirection caveat | TBD |
+| 6. Cost tracking | ✓ full | ◐ partial (docs) — durable session store ✓; rollup extraction unverified | TBD |
+
+> [!warning] What "✓ mapped (docs)" does NOT mean
+> Every mapped cell cites canonical opencode.ai V2 docs fetched 2026-12-23 (URLs in
+> frontmatter sources) and the T051 audit. **None has been executed on this host** —
+> the OpenCode binary is not installed (T045 draft, verified 2026-12-23). A
+> docs-mapped row becomes a scored row only when the compliance suite runs against a
+> live binary. Do not quote these rows as verified-parity claims.
 
 ## Compliance test suite (stub — fills in T056)
 

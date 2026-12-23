@@ -17,7 +17,7 @@ depends_on:
   - "E009-m003"
 confidence: high
 created: 2026-04-22
-updated: 2026-04-22
+updated: 2026-12-23
 sources:
   - id: e009-harness-neutrality-and-opencode-parity
     type: wiki
@@ -28,6 +28,18 @@ tags: [module, p1, e009, harness, contract, standard, consumer-property-doctrine
 # E009 M004 — Harness Contract Document
 
 ## Summary
+
+> [!note] **2026-12-23 layered update (evolution-agent, unattended)** — T056's
+> documentation pass executed against canonical sources: the Harness Contract's
+> OpenCode mapping rows (§1 tool semantics, §2 hooks, §3 skills, §4 memory, §5 MCP,
+> §6 cost) are now filled or partially filled from the T051 audit
+> (`wiki/log/2026-12-23-opencode-skill-format.md`) + opencode.ai V2 docs fetched
+> 2026-12-23 (URLs cited in the contract's frontmatter sources). §4 auto-memory and
+> §6 cost-rollup remain openly gap-marked. The OpenCode **binary is still not
+> installed** (T045 draft) so no cell is run-verified and the 12-test compliance
+> suite is unexecuted — T056 stays open pending live-binary verification; T057
+> (side-by-side proof log) likewise. No Done-When checkbox on this module was
+> ticked; operator owns closure.
 
 Author `wiki/spine/standards/harness-contract.md` — the invariants any future harness (Claude Code, OpenCode, Gemini CLI, a custom wrapper) must provide for the wiki + pipeline + skills ecosystem to remain functional. This is the conceptual heart of E009: it turns "harness-neutral" from an aspiration into a measurable contract. Operator's directive: "every `.agents` or `.gemini` or `.claude` can be treated as equivalent to us. Every ecosystem needs one and to us it's the same thing."
 
