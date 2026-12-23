@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T13:50:58.180776+00:00",
+  "generated": "2026-12-23T14:35:38.441936+00:00",
   "stats": {
-    "pages": 1315,
+    "pages": 1317,
     "domains": 26,
     "sources": 338,
     "comparisons": 14,
-    "relationships": 4756,
-    "tags_unique": 4653,
+    "relationships": 4759,
+    "tags_unique": 4656,
     "layers": {
       "3": 8,
       "5": 40,
@@ -14,11 +14,11 @@
       "2": 131,
       "1": 234,
       "4": 90,
-      "0": 2,
+      "0": 3,
       "spine": 86
     },
     "maturity": {
-      "seed": 461,
+      "seed": 462,
       "growing": 348,
       "mature": 23
     }
@@ -7955,7 +7955,7 @@
       "status": "draft",
       "confidence": "medium",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -42381,6 +42381,82 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-23-adapter-dataset-design.md",
+      "slug": "log/2026-12-23-adapter-dataset-design",
+      "title": "T070 \u2014 Adapter Training Dataset Design (methodology-assistant \u00b7 compliance-checker \u00b7 relationship-suggester)",
+      "type": "note",
+      "domain": "ai-models",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "log",
+        "adapter",
+        "dataset-design",
+        "sft",
+        "lora",
+        "unsloth",
+        "methodology-assistant",
+        "compliance-checker",
+        "relationship-suggester",
+        "e012",
+        "t070",
+        "multi-lora"
+      ],
+      "sources": [
+        {
+          "id": "t070-task-page",
+          "type": "wiki",
+          "file": "wiki/backlog/tasks/T070-design-adapter-training-datasets.md",
+          "title": "T070 task page \u2014 Done-When contract"
+        },
+        {
+          "id": "e012-m004-module",
+          "type": "wiki",
+          "file": "wiki/backlog/modules/e012-m004-multi-lora-adapter-architecture-e.md",
+          "title": "E012 M004 \u2014 Multi-LoRA Adapter Architecture"
+        },
+        {
+          "id": "second-brain-custom-model-strategy",
+          "type": "wiki",
+          "file": "wiki/spine/references/second-brain-custom-model-strategy.md",
+          "title": "Second-Brain Custom Model \u2014 Training Strategy (Candidate E)"
+        },
+        {
+          "id": "wiki-manifest",
+          "type": "file",
+          "file": "wiki/manifest.json",
+          "title": "Live manifest \u2014 relationship corpus (verified 2026-12-23: 761/1316 pages carry relationships, 4756 total edges)"
+        },
+        {
+          "id": "wiki-schema",
+          "type": "file",
+          "file": "wiki/config/wiki-schema.yaml",
+          "title": "wiki-schema.yaml \u2014 relationship_verbs canonical list + required frontmatter fields"
+        }
+      ],
+      "layer": 0,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "DERIVED FROM",
+          "target": "Second-Brain Custom Model \u2014 Training Strategy and Roadmap"
+        },
+        {
+          "verb": "PART OF",
+          "target": "E012 M004 \u2014 Multi-LoRA Adapter Architecture (Candidate E, base + N adapters)"
+        },
+        {
+          "verb": "IMPLEMENTS",
+          "target": "T070 \u2014 Design 3 Adapter Training Datasets (methodology, compliance, relationship)"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-23-inventory-models-script-verification.md",
       "slug": "log/2026-12-23-inventory-models-script-verification",
       "title": "T043 Verification Run Log \u2014 tools/inventory_models.sh",
@@ -42914,8 +42990,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T08:40:52-0500",
-      "updated": "2026-12-23T08:40:52-0500",
+      "created": "2026-12-23T09:25:52-0500",
+      "updated": "2026-12-23T09:25:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44631,8 +44707,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T08:40:52-0500",
-      "updated": "2026-12-23T08:40:52-0500",
+      "created": "2026-12-23T09:25:52-0500",
+      "updated": "2026-12-23T09:25:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45301,6 +45377,29 @@
       "confidence": "high",
       "created": "2026-12-22T09:00:03-0500",
       "updated": "2026-12-22T09:00:03-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "upkeep",
+        "sovereign-os"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/upkeep-2026-12-23.md",
+      "slug": "log/ops/upkeep-2026-12-23",
+      "title": "sovereign-os upkeep 2026-12-23",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-23T09:00:00-0500",
+      "updated": "2026-12-23T09:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -83686,8 +83785,8 @@
       "relationship_count": 552
     },
     "ai-models": {
-      "page_count": 48,
-      "relationship_count": 158
+      "page_count": 49,
+      "relationship_count": 161
     },
     "devops": {
       "page_count": 25,
@@ -83730,7 +83829,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 79,
+      "page_count": 80,
       "relationship_count": 0
     },
     "agent-config": {
@@ -85816,6 +85915,7 @@
       "backlog/modules/e012-m001-unsloth-toolchain-install",
       "backlog/tasks/T058-create-unsloth-venv",
       "log/2026-04-23-k2-6-q2-download-complete",
+      "log/2026-12-23-adapter-dataset-design",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/tools-integration/src-qwen3-6-27b-2-bit-26-tool-calls-unsloth-discussion",
       "sources/tools-integration/src-unsloth-fast-lora-consumer-hardware",
@@ -85826,6 +85926,7 @@
       "backlog/modules/e012-m001-unsloth-toolchain-install",
       "backlog/modules/e012-m002-wiki-assistant-candidate-a",
       "backlog/modules/e012-m003-wiki-router-candidate-d",
+      "log/2026-12-23-adapter-dataset-design",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/tools-integration/src-unsloth-fast-lora-consumer-hardware",
       "spine/references/local-training-playbook-2026",
@@ -85851,7 +85952,8 @@
     "multi-lora": [
       "backlog/epics/pre-milestone/E012-custom-model-library-unsloth-loras",
       "backlog/modules/e012-m004-multi-lora-adapter-architecture-e",
-      "backlog/tasks/T070-design-adapter-training-datasets"
+      "backlog/tasks/T070-design-adapter-training-datasets",
+      "log/2026-12-23-adapter-dataset-design"
     ],
     "custom-model": [
       "backlog/epics/pre-milestone/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-2026-05",
@@ -86469,6 +86571,7 @@
       "log/ops/upkeep-2026-12-20",
       "log/ops/upkeep-2026-12-21",
       "log/ops/upkeep-2026-12-22",
+      "log/ops/upkeep-2026-12-23",
       "runbooks/m060-mirror-export-publish-anomalies",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
@@ -86661,6 +86764,7 @@
       "backlog/modules/e009-m003-skill-portability",
       "backlog/modules/e011-m002-k2-6-openrouter-backend-adapter",
       "backlog/modules/e011-m003-k2-6-local-backend-adapter",
+      "log/2026-12-23-adapter-dataset-design",
       "patterns/02_synthesized/adapters-never-raise-failure-as-data-at-integration-boundaries"
     ],
     "continue": [
@@ -86717,6 +86821,7 @@
       "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
       "log/2026-05-29-selfdef-enforcement-layer-pivot-sdd-065-sdd-066",
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
+      "log/2026-12-23-adapter-dataset-design",
       "log/2026-12-23-opencode-skill-format",
       "log/2026-12-23-routing-integration-first-week-STUB",
       "spine/standards/note-page-standards"
@@ -86959,7 +87064,8 @@
       "backlog/tasks/T058-create-unsloth-venv",
       "backlog/tasks/T060-audit-wiki-corpus-training-readiness",
       "backlog/tasks/T070-design-adapter-training-datasets",
-      "log/2026-04-23-corpus-training-readiness-audit"
+      "log/2026-04-23-corpus-training-readiness-audit",
+      "log/2026-12-23-adapter-dataset-design"
     ],
     "training-toolchain": [
       "backlog/modules/e012-m001-unsloth-toolchain-install"
@@ -86981,6 +87087,7 @@
     "sft": [
       "backlog/modules/e012-m002-wiki-assistant-candidate-a",
       "log/2026-04-23-corpus-training-readiness-audit",
+      "log/2026-12-23-adapter-dataset-design",
       "sources/tools-integration/src-prime-intellect-prime-rl-async-rl-training-at-scale",
       "sources/tools-integration/src-rlm-paper-deep-dive-table-1-training-recipe-six-observations"
     ],
@@ -87807,7 +87914,8 @@
       "log/2026-04-23-corpus-training-readiness-audit"
     ],
     "dataset-design": [
-      "backlog/tasks/T070-design-adapter-training-datasets"
+      "backlog/tasks/T070-design-adapter-training-datasets",
+      "log/2026-12-23-adapter-dataset-design"
     ],
     "adapters": [
       "backlog/tasks/T070-design-adapter-training-datasets",
@@ -96806,6 +96914,19 @@
     "bug-report": [
       "log/2026-12-12-claude-code-hook-stamp-bug-cached-settings-local-hot-reload"
     ],
+    "methodology-assistant": [
+      "log/2026-12-23-adapter-dataset-design"
+    ],
+    "compliance-checker": [
+      "log/2026-12-23-adapter-dataset-design",
+      "sources/ai-agents/src-openarms-first-run-and-integration-sprint-2026-04-09"
+    ],
+    "relationship-suggester": [
+      "log/2026-12-23-adapter-dataset-design"
+    ],
+    "t070": [
+      "log/2026-12-23-adapter-dataset-design"
+    ],
     "t043": [
       "log/2026-12-23-inventory-models-script-verification"
     ],
@@ -96934,7 +97055,8 @@
       "log/ops/upkeep-2026-12-19",
       "log/ops/upkeep-2026-12-20",
       "log/ops/upkeep-2026-12-21",
-      "log/ops/upkeep-2026-12-22"
+      "log/ops/upkeep-2026-12-22",
+      "log/ops/upkeep-2026-12-23"
     ],
     "dashboard": [
       "log/ops/DASHBOARD",
@@ -97127,7 +97249,8 @@
       "log/ops/upkeep-2026-12-19",
       "log/ops/upkeep-2026-12-20",
       "log/ops/upkeep-2026-12-21",
-      "log/ops/upkeep-2026-12-22"
+      "log/ops/upkeep-2026-12-22",
+      "log/ops/upkeep-2026-12-23"
     ],
     "modes": [
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
@@ -98761,9 +98884,6 @@
       "sources/ai-agents/src-openarms-first-run-and-integration-sprint-2026-04-09"
     ],
     "bridge-module-pattern": [
-      "sources/ai-agents/src-openarms-first-run-and-integration-sprint-2026-04-09"
-    ],
-    "compliance-checker": [
       "sources/ai-agents/src-openarms-first-run-and-integration-sprint-2026-04-09"
     ],
     "orphaned-code": [
@@ -106004,6 +106124,12 @@
       ]
     },
     {
+      "target": "E012 M004 \u2014 Multi-LoRA Adapter Architecture",
+      "referenced_by": [
+        "T070 \u2014 Adapter Training Dataset Design (methodology-assistant \u00b7 compliance-checker \u00b7 relationship-suggester)"
+      ]
+    },
+    {
       "target": "E012 \u2014 Custom Model Library",
       "referenced_by": [
         "Custom-Tailored Senior-Engineer-Tier Model Group + Recreated Intelligence Layer Pipeline (Operator-Authored 2026-05-04)",
@@ -109358,6 +109484,12 @@
       "target": "T060-audit-wiki-corpus-training-readiness",
       "referenced_by": [
         "Corpus Training Readiness Audit (T060) \u2014 E012 Wiki-Assistant"
+      ]
+    },
+    {
+      "target": "T070 \u2014 Design 3 Adapter Training Datasets",
+      "referenced_by": [
+        "T070 \u2014 Adapter Training Dataset Design (methodology-assistant \u00b7 compliance-checker \u00b7 relationship-suggester)"
       ]
     },
     {

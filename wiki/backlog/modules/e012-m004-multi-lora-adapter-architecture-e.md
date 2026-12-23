@@ -147,3 +147,4 @@ rm -rf /mnt/models/adapters
 [[e012-m001-unsloth-toolchain-install|e012-m001-unsloth-toolchain-install]]
 [[e012-m002-wiki-assistant-candidate-a|e012-m002-wiki-assistant-candidate-a]]
 [[e011-m001-tier-definitions-update|e011-m001-tier-definitions-update]]
+[[2026-12-23-adapter-dataset-design|T070 — Adapter Training Dataset Design (methodology-assistant · compliance-checker · relationship-suggester)]]

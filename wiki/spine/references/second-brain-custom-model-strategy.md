@@ -409,3 +409,4 @@ Every candidate pays back within the first few dozen real queries. **Fine-tuning
 [[aicp|AICP]]
 [[open-model-evaluation-framework|Open-Model Evaluation Framework]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle — Declarations Aspirational Until Verified]]
+[[2026-12-23-adapter-dataset-design|T070 — Adapter Training Dataset Design (methodology-assistant · compliance-checker · relationship-suggester)]]
