@@ -50,7 +50,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-23T04:10:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-23.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-23T04:55:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-23.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-22T23:55:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-22.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-21T23:55:50-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-21.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-20T23:55:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-20.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -111,7 +111,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-22T08:00:00-0500 | [Ops daily digest 2026-12-22](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-23T04:10:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-23T04:55:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-21T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-21](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os`, `speculative-decoding` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
@@ -123,6 +123,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-04-17 | [AICP Stage 3 hardware unlocked 2026-04-17 — 19GB VRAM dual-GPU](aicp-stage-3-hardware-unlocked-2026-04-17-19gb-vram-dual-g.md) | session | `contributed`, `remark` |
 | 2026-04-17 | [AICP identity-profile.md needs reconciliation per consumer-property doctrine + outdated facts](aicp-identity-profile.md-needs-reconciliation-per-consumer-p.md) | session | `contributed`, `correction` |
 | 2026-04-18 | [5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)](5-candidate-behavioral-failure-detection-rules-from-openflee.md) | session | `contributed`, `remark` |
+| 2026-12-23 | [Routing Integration First-Week Review Log — STUB (fill on first weekly ritual run)](2026-12-23-routing-integration-first-week-STUB.md) | session | `log`, `stub`, `aicp`, `routing`, `weekly-review`, `e011` |
 | 2026-12-23 | [T043 Verification Run Log — tools/inventory_models.sh](2026-12-23-inventory-models-script-verification.md) | completion | `note`, `completion`, `t043`, `e010`, `inventory`, `shellcheck`, `verification`, `models`, `evolution-agent` |
 | 2026-12-12 | [Claude Code Hook Stamp Bug — Cached settings.json miswire vs settings.local.json hot-reload](2026-12-12-claude-code-hook-stamp-bug-cached-settings-local-hot-reload.md) | directive | `bug-report`, `claude-code`, `hooks`, `configuration`, `debugging` |
 | 2026-06-06 | [Session log — 2026-06-06 perpetual /goal resumed segment — three-repo CI green-out](2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out.md) | note | `log`, `session-log`, `perpetual-goal`, `ci-green-out`, `three-repo`, `selfdef`, `sovereign-os`, `info-hub`, `ips-quattuordectet` |

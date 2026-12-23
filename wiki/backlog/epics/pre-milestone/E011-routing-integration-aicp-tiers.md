@@ -121,3 +121,4 @@ Update AICP's complexity scorer and backend-routing layer to treat the full tier
 [[Model — Local AI]]
 [[2026 Consumer-Hardware AI Stack]]
 [[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]
+[[routing-review-ritual|AICP Routing Review Ritual — Weekly Routing-Split Review Standard]]

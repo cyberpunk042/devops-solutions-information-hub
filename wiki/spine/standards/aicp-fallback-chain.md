@@ -226,3 +226,4 @@ fall-through event, not an exception. Operationally, OPEN on tier N means:
 [[concept-authority-partition-permission-modes-and-active-state|AI Authority-Partition Patterns — Permission Tiers + Hook-Readable Active State]]
 [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
 [[aicp|AICP]]
+[[routing-review-ritual|AICP Routing Review Ritual — Weekly Routing-Split Review Standard]]

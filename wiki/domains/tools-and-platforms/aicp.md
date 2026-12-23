@@ -138,6 +138,7 @@ Cross-referencing `Knowledge Evolution Pipeline` and `Immune System Rules`: the 
 [[devops-control-plane|devops-control-plane]]
 [[ai-model-provider-harness-decision-matrix-2026|AI Model × Provider × Harness Decision Matrix 2026]]
 [[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]
+[[routing-review-ritual|AICP Routing Review Ritual — Weekly Routing-Split Review Standard]]
 [[identity-profile|AICP — Identity Profile]]
 [[context-management-is-primary-productivity-lever|Context Management Is the Primary LLM Productivity Lever]]
 [[local-model-vs-cloud-api-for-routine-operations|Decision — Local Model vs Cloud API for Routine Operations]]

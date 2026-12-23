@@ -137,6 +137,8 @@ the complexity-scored backend is una...
 - [Pattern Page Standards](standards/pattern-page-standards.md) — Standards for pattern pages — recurring structural phenomena observed across ≥2 independent instances
 - [Per-Project Assistant Profile Standards](standards/per-project-assistant-profile-standards.md) — Standards for **Per-Project Assistant Profile** artifacts — abstract, tool-agnostic definitions of what a focused AI ...
 - [Reference Page Standards](standards/reference-page-standards.md) — Standards for reference pages — LOOKUP material that readers consult for specific answers, not read linearly
+- [AICP Routing Review Ritual — Weekly Routing-Split Review Standard](standards/routing-review-ritual.md) — The routing review ritual is the **weekly cadence that closes the routing
+feedback loop**: telemetry the AICP router ...
 - [Session Handoff Standards](standards/session-handoff-standards.md) — Standards for session handoff documents — the non-wiki genre that lives in `docs/SESSION-*
 - [Source-Synthesis Page Standards](standards/source-synthesis-page-standards.md) — Standards for source-synthesis pages — processed versions of raw sources (articles, videos, papers, repos)
 - [Task Page Standards](standards/task-page-standards.md) — Standards for task pages — the atomic work unit
@@ -149,4 +151,4 @@ the complexity-scored backend is una...
 
 ## Tags
 
-`standards`, `spine`, `quality`, `exemplar`, `model`, `page-type`, `reference`, `methodology`, `domain-overview`, `gold-standard`, `navigation`, `learning-path`, `aicp`, `anti-patterns`, `skills`, `concept`, `second-brain`, `ecosystem`, `integration`, `sub-model`
+`standards`, `spine`, `quality`, `exemplar`, `model`, `page-type`, `reference`, `methodology`, `domain-overview`, `aicp`, `gold-standard`, `navigation`, `learning-path`, `anti-patterns`, `skills`, `concept`, `routing`, `second-brain`, `ecosystem`, `integration`

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T09:20:31.903022+00:00",
+  "generated": "2026-12-23T10:05:34.166488+00:00",
   "stats": {
-    "pages": 1308,
+    "pages": 1310,
     "domains": 26,
     "sources": 337,
     "comparisons": 14,
-    "relationships": 4734,
-    "tags_unique": 4649,
+    "relationships": 4746,
+    "tags_unique": 4650,
     "layers": {
       "3": 8,
       "5": 40,
@@ -15,10 +15,10 @@
       "1": 234,
       "4": 90,
       "0": 1,
-      "spine": 85
+      "spine": 86
     },
     "maturity": {
-      "seed": 457,
+      "seed": 458,
       "growing": 348,
       "mature": 23
     }
@@ -7445,7 +7445,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -42418,6 +42418,60 @@
       ]
     },
     {
+      "path": "log/2026-12-23-routing-integration-first-week-STUB.md",
+      "slug": "log/2026-12-23-routing-integration-first-week-STUB",
+      "title": "Routing Integration First-Week Review Log \u2014 STUB (fill on first weekly ritual run)",
+      "type": "note",
+      "domain": "log",
+      "status": "draft",
+      "confidence": "low",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "log",
+        "stub",
+        "aicp",
+        "routing",
+        "weekly-review",
+        "e011"
+      ],
+      "sources": [
+        {
+          "id": "t029-author-routing-review-ritual-standard",
+          "type": "wiki",
+          "file": "wiki/backlog/tasks/T029-author-routing-review-ritual-standard.md",
+          "title": "T029 \u2014 Author Routing Review Ritual Standard (log-template artifact)"
+        },
+        {
+          "id": "routing-review-ritual",
+          "type": "wiki",
+          "file": "wiki/spine/standards/routing-review-ritual.md",
+          "title": "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "Routing Integration First Week"
+      ],
+      "relationships": [
+        {
+          "verb": "PART OF",
+          "target": "E011 M005 \u2014 Routing-Split Metric and Weekly Review Ritual"
+        },
+        {
+          "verb": "DERIVED FROM",
+          "target": "T029 \u2014 Author Routing Review Ritual Standard"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
+        }
+      ]
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -42760,8 +42814,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T04:10:51-0500",
-      "updated": "2026-12-23T04:10:51-0500",
+      "created": "2026-12-23T04:55:51-0500",
+      "updated": "2026-12-23T04:55:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44429,8 +44483,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T04:10:51-0500",
-      "updated": "2026-12-23T04:10:51-0500",
+      "created": "2026-12-23T04:55:51-0500",
+      "updated": "2026-12-23T04:55:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -82711,6 +82765,104 @@
       ]
     },
     {
+      "path": "spine/standards/routing-review-ritual.md",
+      "slug": "spine/standards/routing-review-ritual",
+      "title": "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard",
+      "type": "concept",
+      "domain": "cross-domain",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "last_reviewed": "",
+      "tags": [
+        "standard",
+        "spine",
+        "aicp",
+        "routing",
+        "ritual",
+        "weekly-review",
+        "observability",
+        "metrics",
+        "circuit-breaker",
+        "cost",
+        "reliability",
+        "tier-tuning"
+      ],
+      "sources": [
+        {
+          "id": "e011-m005-routing-metric-and-review-ritual",
+          "type": "wiki",
+          "file": "wiki/backlog/modules/e011-m005-routing-metric-and-review-ritual.md",
+          "title": "E011 M005 \u2014 Routing-Split Metric and Weekly Review Ritual (module spec, 2026-04-22)"
+        },
+        {
+          "id": "e011-routing-integration-aicp-tiers",
+          "type": "wiki",
+          "file": "wiki/backlog/epics/pre-milestone/E011-routing-integration-aicp-tiers.md",
+          "title": "E011 \u2014 Routing Integration (AICP Tiers Updated for K2.6 + Local Stack)"
+        },
+        {
+          "id": "t029-author-routing-review-ritual-standard",
+          "type": "wiki",
+          "file": "wiki/backlog/tasks/T029-author-routing-review-ritual-standard.md",
+          "title": "T029 \u2014 Author Routing Review Ritual Standard (authoring task)"
+        },
+        {
+          "id": "aicp-fallback-chain",
+          "type": "wiki",
+          "file": "wiki/spine/standards/aicp-fallback-chain.md",
+          "title": "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard (companion standard)"
+        }
+      ],
+      "layer": "spine",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "AICP Routing Review Ritual",
+        "Routing Review Ritual",
+        "routing-review-ritual"
+      ],
+      "relationships": [
+        {
+          "verb": "PART OF",
+          "target": "E011 M005 \u2014 Routing-Split Metric and Weekly Review Ritual"
+        },
+        {
+          "verb": "PART OF",
+          "target": "E011 \u2014 Routing Integration (AICP Tiers Updated for K2.6 + Local Stack)"
+        },
+        {
+          "verb": "DERIVED FROM",
+          "target": "T029 \u2014 Author Routing Review Ritual Standard"
+        },
+        {
+          "verb": "DEPENDS ON",
+          "target": "T028 \u2014 Add aicp routing-report CLI Command (7d Rollup)"
+        },
+        {
+          "verb": "COMPLEMENTS",
+          "target": "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "T023 \u2014 Per-Backend circuit_breaker Config"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "T024 \u2014 Extend build_breakers() for per_backend Overrides"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Sovereign-OS current models & active profile (2026-12)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "AICP"
+        }
+      ]
+    },
+    {
       "path": "spine/standards/session-handoff-standards.md",
       "slug": "spine/standards/session-handoff-standards",
       "title": "Session Handoff Standards",
@@ -83219,8 +83371,8 @@
       "relationship_count": 633
     },
     "cross-domain": {
-      "page_count": 404,
-      "relationship_count": 2100
+      "page_count": 405,
+      "relationship_count": 2109
     },
     "ai-agents": {
       "page_count": 151,
@@ -83263,8 +83415,8 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 198,
-      "relationship_count": 73
+      "page_count": 199,
+      "relationship_count": 76
     },
     "ops": {
       "page_count": 13,
@@ -84174,11 +84326,13 @@
       "domains/ai-agents/patterns/anthropic-building-effective-agents",
       "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
+      "log/2026-12-23-routing-integration-first-week-STUB",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "spine/goldilocks-flow",
       "spine/references/ai-model-provider-harness-decision-matrix-2026",
       "spine/references/open-model-evaluation-framework",
-      "spine/standards/aicp-fallback-chain"
+      "spine/standards/aicp-fallback-chain",
+      "spine/standards/routing-review-ritual"
     ],
     "flow": [
       "backlog/epics/milestone-v2/e014-goldilocks-navigable-system-identity-to-action-in-continuous-flow",
@@ -84461,7 +84615,8 @@
       "backlog/epics/milestone-v2/e023-gateway-wide-output-contract-audit"
     ],
     "stub": [
-      "backlog/epics/milestone-v2/e023-gateway-wide-output-contract-audit"
+      "backlog/epics/milestone-v2/e023-gateway-wide-output-contract-audit",
+      "log/2026-12-23-routing-integration-first-week-STUB"
     ],
     "E024": [
       "backlog/epics/milestone-v2/e024-per-project-assistant-configurations-to-capture-programmatic-credit-and-enable-ecosystem-spawn"
@@ -84640,6 +84795,7 @@
       "domains/devops/four-project-ecosystem",
       "domains/tools-and-platforms/aicp",
       "ecosystem/project_profiles/aicp/identity-profile",
+      "log/2026-12-23-routing-integration-first-week-STUB",
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
       "patterns/00_inbox/single-active-backend-with-lru-eviction",
       "patterns/00_inbox/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
@@ -84676,7 +84832,8 @@
       "spine/references/2026-consumer-hardware-ai-stack",
       "spine/references/second-brain-custom-model-strategy",
       "spine/references/wsl-ubuntu-migration-handoff",
-      "spine/standards/aicp-fallback-chain"
+      "spine/standards/aicp-fallback-chain",
+      "spine/standards/routing-review-ritual"
     ],
     "localai": [
       "backlog/epics/pre-milestone/E001-local-inference-engine",
@@ -85333,7 +85490,8 @@
       "runbooks/responder-circuit-breaker-tripped",
       "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
       "sources/src-devops-control-plane-architecture",
-      "spine/standards/aicp-fallback-chain"
+      "spine/standards/aicp-fallback-chain",
+      "spine/standards/routing-review-ritual"
     ],
     "custom-models": [
       "backlog/epics/pre-milestone/E012-custom-model-library-unsloth-loras"
@@ -86243,6 +86401,7 @@
       "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
       "log/2026-05-29-selfdef-enforcement-layer-pivot-sdd-065-sdd-066",
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
+      "log/2026-12-23-routing-integration-first-week-STUB",
       "spine/standards/note-page-standards"
     ],
     "contract": [
@@ -86256,7 +86415,8 @@
       "backlog/tasks/T029-author-routing-review-ritual-standard",
       "backlog/tasks/T055-draft-harness-contract-outline",
       "spine/standards/aicp-fallback-chain",
-      "spine/standards/harness-contract"
+      "spine/standards/harness-contract",
+      "spine/standards/routing-review-ritual"
     ],
     "doctrine": [
       "backlog/modules/e009-m004-harness-contract-document",
@@ -86369,7 +86529,8 @@
       "backlog/tasks/T026-document-aicp-fallback-chain-standard",
       "backlog/tasks/T027-verify-metrics-capture-k2-6-backends",
       "backlog/tasks/T028-add-routing-report-cli-command",
-      "backlog/tasks/T029-author-routing-review-ritual-standard"
+      "backlog/tasks/T029-author-routing-review-ritual-standard",
+      "log/2026-12-23-routing-integration-first-week-STUB"
     ],
     "tier-config": [
       "backlog/modules/e011-m001-tier-definitions-update"
@@ -86421,7 +86582,8 @@
       "patterns/01_drafts/per-day-jsonl-dlq-with-retry-budget",
       "patterns/03_validated/architecture/deterministic-shell-llm-core",
       "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
-      "spine/standards/aicp-fallback-chain"
+      "spine/standards/aicp-fallback-chain",
+      "spine/standards/routing-review-ritual"
     ],
     "metrics": [
       "backlog/modules/e011-m005-routing-metric-and-review-ritual",
@@ -86432,7 +86594,8 @@
       "runbooks/metrics-correlator-lag",
       "runbooks/metrics-ingest-lag",
       "runbooks/metrics-responder-lag",
-      "runbooks/responder-circuit-breaker-tripped"
+      "runbooks/responder-circuit-breaker-tripped",
+      "spine/standards/routing-review-ritual"
     ],
     "prometheus": [
       "backlog/modules/e011-m005-routing-metric-and-review-ritual",
@@ -86459,11 +86622,13 @@
       "sources/ai-agents/src-openarms-methodology-evolution-2026-04-09",
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
       "sources/cross-domain/src-2026-05-05-governance-layer-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipline",
-      "sources/src-openarms-lesson-harness-turncount-misnamed"
+      "sources/src-openarms-lesson-harness-turncount-misnamed",
+      "spine/standards/routing-review-ritual"
     ],
     "ritual": [
       "backlog/modules/e011-m005-routing-metric-and-review-ritual",
-      "backlog/tasks/T029-author-routing-review-ritual-standard"
+      "backlog/tasks/T029-author-routing-review-ritual-standard",
+      "spine/standards/routing-review-ritual"
     ],
     "review": [
       "backlog/modules/e011-m005-routing-metric-and-review-ritual",
@@ -87180,7 +87345,8 @@
     "cost": [
       "backlog/tasks/T019-extend-pricing-table-for-k2-6",
       "patterns/01_drafts/agent-execution-cost-optimization-stack",
-      "spine/references/ai-infrastructure-decision-framework-2026"
+      "spine/references/ai-infrastructure-decision-framework-2026",
+      "spine/standards/routing-review-ritual"
     ],
     "is-available": [
       "backlog/tasks/T022-implement-fast-tcp-probe-is-available"
@@ -87224,7 +87390,9 @@
       "backlog/tasks/T028-add-routing-report-cli-command"
     ],
     "weekly-review": [
-      "backlog/tasks/T029-author-routing-review-ritual-standard"
+      "backlog/tasks/T029-author-routing-review-ritual-standard",
+      "log/2026-12-23-routing-integration-first-week-STUB",
+      "spine/standards/routing-review-ritual"
     ],
     "nvcc": [
       "backlog/tasks/T030-verify-cuda-toolchain"
@@ -87991,6 +88159,7 @@
       "spine/references/model-registry",
       "spine/standards/aicp-fallback-chain",
       "spine/standards/harness-contract",
+      "spine/standards/routing-review-ritual",
       "spine/super-model/enforcement-hierarchy",
       "spine/super-model/goldilocks-protocol",
       "spine/super-model/integration-ecosystem",
@@ -104022,6 +104191,9 @@
     "sister-project-consumable": [
       "spine/standards/per-project-assistant-profile-standards"
     ],
+    "tier-tuning": [
+      "spine/standards/routing-review-ritual"
+    ],
     "meta-documentation": [
       "spine/standards/session-handoff-standards"
     ],
@@ -105436,7 +105608,8 @@
     {
       "target": "E011 \u2014 Routing Integration",
       "referenced_by": [
-        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard",
+        "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
       ]
     },
     {
@@ -107612,7 +107785,8 @@
       "target": "Sovereign-OS current models & active profile",
       "referenced_by": [
         "Local LLM Quantization",
-        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard",
+        "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
       ]
     },
     {
@@ -108724,7 +108898,8 @@
     {
       "target": "T023 \u2014 Per-Backend circuit_breaker Config",
       "referenced_by": [
-        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard",
+        "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
       ]
     },
     {
@@ -108736,7 +108911,8 @@
     {
       "target": "T024 \u2014 Extend build_breakers() for per_backend Overrides",
       "referenced_by": [
-        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard",
+        "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
       ]
     },
     {
@@ -108749,6 +108925,12 @@
       "target": "T027-verify-metrics-capture-k2-6-backends",
       "referenced_by": [
         "T028 \u2014 Add `aicp routing-report` CLI Command (7d Rollup)"
+      ]
+    },
+    {
+      "target": "T028 \u2014 Add aicp routing-report CLI Command",
+      "referenced_by": [
+        "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
       ]
     },
     {
