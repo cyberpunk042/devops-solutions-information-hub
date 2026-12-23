@@ -31,6 +31,23 @@ schema_version: 1
 last_updated: "2026-12-23"
 status: draft            # draft = authored, pending operator review; promotion stays with human review
 authored_by: evolution-agent (autonomous run 2026-12-23, backlog task T071)
+# 2026-12-23 reconciliation pass (evolution-agent, unattended): the v1 draft was
+# authored from the standards/pattern pages and did NOT match the live Profiles.
+# Ground-truth validation against .assistant/{continuous-research v3,
+# pipeline-synthesis v3, root-ghostproxy-rollout v4}.yaml found 4 systematic
+# drifts, all fixed below (additive; no live Profile was mutated):
+#   1. identity required profile_name/project/job — live Profiles carry them at
+#      TOP LEVEL only -> demoted to optional-in-section (required-in-one-place).
+#   2. knowledge_scope required project_scope — NO live Profile has that key;
+#      territory is expressed via domain-specific keys -> demoted to optional.
+#   3. success_criteria required measurable_value_per_month — RGP v4 uses
+#      measurable_progress_per_week + retirement_criteria instead -> demoted to
+#      optional; invariant restated as "at least ONE measurable criterion".
+#   4. requirements_mapping / workflow / subagents / workspace_mode /
+#      project_role / target_project (+ RGP worker-governance family) were used
+#      by live Profiles but unmodeled -> added as optional top-level blocks.
+# Post-reconciliation validation: all 3 live Profiles PASS the schema's
+# required-field gates (system python3 + yaml.safe_load; 2026-12-23).
 
 # ---------------------------------------------------------------------------
 # TOP-LEVEL CONTRACT
@@ -51,6 +68,10 @@ top_level:
     focus:             { type: string,  description: "One-line statement of what the job keeps current / delivers." }
     tagline:           { type: string,  description: "Public one-liner." }
     runnable_24_7:     { type: boolean, description: "Whether the job is designed for continuous/concurrent operation." }
+    project_role:      { type: string,  description: "Role this Profile plays within its project's knowledge architecture." }
+    workspace_mode:    { type: string,  description: "Where the running assistant operates relative to the project tree (shared | worktree | own-workspace | cross_project_target)." }
+    workspace_target:  { type: string,  description: "Absolute path to workspace when workspace_mode is cross_project_target." }
+    target_project:    { type: string,  description: "Absolute path to the project being worked on (for worker-profiles targeting external projects)." }
 
 # ---------------------------------------------------------------------------
 # THE 6 REQUIRED SECTIONS (structural contract — quality floor)
@@ -65,17 +86,23 @@ sections:
     required: true
     fields:
       required:
+        purpose:         { type: text, description: "Multi-line. What the assistant IS and does — abstractly, independent of any tool." }
+      optional:
+        # NOTE (2026-12-23 reconciliation): profile_name/project/job live at TOP LEVEL
+        # in every live Profile (.assistant/*.yaml); optional here for
+        # redundancy-in-section only, never required-in-both.
         profile_name:    { type: string }
         project:         { type: string }
         job:             { type: string }
-        purpose:         { type: text, description: "Multi-line. What the assistant IS and does — abstractly, independent of any tool." }
-      optional:
         project_role:    { type: string }
         focus:           { type: string }
         tagline:         { type: string }
         owner:           { type: string }
         runnable_24_7:   { type: boolean }
         what_this_profile_is_NOT: { type: text, description: "Explicit non-scope declarations (anti-lumping, anti-drift)." }
+        what_this_profile_IS: { type: text, description: "Positive-scope declaration (companion to what_this_profile_is_NOT; used by worker profiles)." }
+        relationship_to_ecosystem: { type: text, description: "How this Profile relates to companion Profiles / the wider ecosystem." }
+        multi_discipline_competence_frame: { type: text, description: "Multi-discipline competence framing (worker profiles spanning domains)." }
     doctrine:
       - "Identity describes WHAT the assistant IS (role, purpose), never which tool consumes it."
       - "One Profile = ONE focused job. Lumping multiple roles is corruption."
@@ -85,14 +112,28 @@ sections:
     fields:
       required:
         brain_files:        { type: string-list, description: "L0 agent brain files the assistant loads (CLAUDE.md, AGENTS.md, rules, ...)." }
-        project_scope:      { type: string-list, description: "Paths in this project's repo that define the assistant's working territory." }
         forbidden_scope:    { type: string-list, description: "What the assistant must NOT bring into its knowledge or must NOT edit." }
       optional:
+        # NOTE (2026-12-23 reconciliation): project_scope demoted required->optional.
+        # No live Profile (CR v3, PS v3, RGP v4) carries a literal project_scope key;
+        # working territory is expressed via the domain-specific keys below +
+        # brain_files + forbidden_scope. Ground truth beats schema memory.
+        project_scope:      { type: string-list, description: "Paths in this project's repo that define the assistant's working territory (optional; territory may be expressed via the domain-specific keys below)." }
         second_brain_references: { type: string-list, description: "Hub/second-brain content this Profile references (for consumer projects)." }
         external_references:     { type: string-list, description: "Sister-project cross-links (read-only references)." }
         monitoring_surfaces:     { type: string-list, description: "External surfaces the job monitors (research-type jobs)." }
         input_corpus:            { type: string-list, description: "Input corpora the job consumes (synthesis-type jobs)." }
         authoring_substrate:     { type: string-list, description: "Schema/template files the job must honor when authoring." }
+        vision_baselines_to_track: { type: string-list, description: "Wiki vision baselines this job keeps current (research-type jobs)." }
+        ingestion_substrate:       { type: string-list, description: "Tools/MCPs available for fetching (research-type jobs)." }
+        raw_lifecycle:             { type: mapping, description: "Raw-file lifecycle policy (ephemeral default, purge steps, R20 untracked-gate)." }
+        forbidden_inputs:          { type: string-list, description: "Input paths explicitly out of scope (e.g. raw/notes/ for synthesis jobs — sacrosanct verbatim records)." }
+        output_target_paths:       { type: string-list, description: "Where authored outputs land (synthesis-type jobs)." }
+        cross_reference_corpus:    { type: string-list, description: "Existing wiki corpora consulted when cross-referencing (synthesis-type jobs)." }
+        target_project_scope:      { type: string-list, description: "Paths in the target project for cross_project_target worker profiles." }
+        state_files:               { type: string-list, description: "Lock/marker/queue state-file paths the job reads or writes (worker profiles)." }
+        audit_substrate:           { type: string-list, description: "Audit/compliance substrate paths consulted (worker profiles with methodology binding)." }
+        operator_directives:       { type: string-list, description: "Operator-directive files consumed by the job (worker profiles with directive gates)." }
     doctrine:
       - "Knowledge Scope bounds what the assistant can/should know — prevents knowledge bloat."
       - "Sister-project content may be referenced read-only; authoring sister content is a boundary violation."
@@ -137,13 +178,45 @@ sections:
     fields:
       required:
         observable_outcomes:        { type: mapping, description: "Observable outcomes grouped by layer; must be checkable, not aspirational." }
-        measurable_value_per_month: { type: mapping, description: "Value-equivalent USD target + quality proxy + failure signal." }
       optional:
+        # NOTE (2026-12-23 reconciliation): at least ONE measurable criterion is
+        # required (measurable_value_per_month OR measurable_progress_per_week OR
+        # equivalent). RGP v4 uses a weekly throughput target + retirement_criteria
+        # instead of a monthly USD ceiling — both shapes are valid; the invariant
+        # is falsifiability, not the unit.
+        measurable_value_per_month: { type: mapping, description: "Value-equivalent USD target + quality proxy + failure signal." }
+        measurable_progress_per_week: { type: mapping, description: "Weekly throughput/progress targets + quality proxy + failure signals (worker profiles)." }
         telemetry:        { type: string-list, description: "What is logged, where, per cycle." }
         anti_signals_to_watch: { type: string-list, description: "Patterns that signal Profile drift or quality failure." }
+        per_outcome_attestation: { type: text, description: "Per-outcome attestation protocol (worker profiles with verification discipline)." }
+        quality_gates:    { type: string-list, description: "Gates that must pass before an outcome counts as done." }
+        retirement_criteria: { type: string-list, description: "Falsifiable self-retirement criteria (self-deprecating profiles)." }
     doctrine:
       - "Every claim must be falsifiable (Principle 4 — declarations aspirational until verified)."
       - "Failure signals named explicitly (e.g. 'backlog growing instead of shrinking — Profile is failing')."
+
+# ---------------------------------------------------------------------------
+# ADDITIONAL STRUCTURAL BLOCKS (2026-12-23 reconciliation — observed in ALL live
+# Profiles; the schema v1 draft omitted them because it was authored from the
+# standards/pattern pages before re-reading .assistant/*.yaml ground truth)
+# ---------------------------------------------------------------------------
+# These are OPTIONAL at top level. A Profile MAY carry any subset. Worker
+# profiles (e.g. root-ghostproxy-rollout v4) additionally carry a governance
+# family (self_deprecation, bootstrap_idempotency, concurrency_control,
+# output_governance, worker_cadence_doctrine, worker_runtime_model,
+# scope_tier_definitions, methodology_binding, anti_patterns, pre_launch_readiness,
+# announce_channel_policy) — profile-tailored free structure within the
+# Action Surface doctrine (governance of what the assistant may do/emits).
+additional_blocks:
+  optional:
+    requirements_mapping: { type: mapping, description: "Requirement-framework traceability: each named requirement (R1..R21 in this project's framework) -> how this Profile satisfies it. Observed in CR v3 + PS v3 + RGP v4." }
+    workflow:             { type: mapping, description: "Structured workflow contract (canonical_pipeline steps with tools/output/success_gate per step) — 'structured pipeline, NOT prose-in-prompt'. Observed in all 3 live Profiles." }
+    subagents:            { type: list, description: "Named scoped helper contracts (name/purpose/when_to_use/invocation_pattern/output_contract) the main agent dispatches; consumed runtime maps each to its native sub-agent dispatch. Observed in all 3 live Profiles." }
+    worker_governance_family:
+      description: "Worker-profile governance blocks (RGP v4 pattern): self_deprecation, bootstrap_idempotency, concurrency_control, worker_cadence_doctrine, output_governance, announce_channel_policy, worker_runtime_model, scope_tier_definitions, methodology_binding, anti_patterns, pre_launch_readiness. Optional; profile-tailored."
+      doctrine:
+        - "Governance blocks encode Execution-Boundary discipline: what the agent may THINK/PROPOSE/STAGE/SURFACE freely vs what is an operator-territory EXECUTION irreversable (per 2026-05-17 operator recalibration: 'I dont see not real opeartor territory, nothing you can't handle')."
+        - "Anti-pattern lists are additive-and-dated; entries are never deleted (adding != discarding)."
 
 # ---------------------------------------------------------------------------
 # FORBIDDEN FIELDS (vendor-lock corruption — schema-level rejection)
@@ -196,8 +269,14 @@ versioning:
 # PATH CONVENTIONS (from the standards page)
 # ---------------------------------------------------------------------------
 placement:
-  sister_projects: ".assistant/<profile-name>.yaml (one file per focused job) in the project's OWN repo"
-  this_project: "wiki/domains/cross-domain/profile-<job-slug>.md (markdown page wrapping the YAML sections)"
+  # 2026-12-23 reconciliation: BOTH locations are live for this project.
+  # The deployable Profile (the artifact tools consume) is .assistant/<name>.yaml
+  # — same convention as sister projects; the wiki page is the DOCUMENTATION
+  # layer (knowledge-layer narrative wrapping the same sections), per the
+  # .assistant/continuous-research.yaml header comment ("Documentation about
+  # this Profile (knowledge layer, not deployable)").
+  all_projects: ".assistant/<profile-name>.yaml (one file per focused job) in the project's OWN repo — the DEPLOYABLE Profile"
+  documentation_layer: "wiki/domains/cross-domain/profile-<job-slug>.md (markdown page wrapping the YAML sections) — the KNOWLEDGE-LAYER doc, kept narrative; must not contradict the .assistant/ YAML"
 
 # ---------------------------------------------------------------------------
 # RELATIONSHIPS
