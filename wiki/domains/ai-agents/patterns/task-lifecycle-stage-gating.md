@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: authoritative
 created: 2026-04-09
-updated: 2026-04-10
+updated: 2026-12-23
 sources:
   - id: src-openfleet-methodology-scan
     type: documentation
@@ -21,10 +21,24 @@ sources:
     file: raw/articles/openarms-methodology-scan.md
     title: OpenArms Methodology Scan — Deep Research Findings
     ingested: 2026-04-09
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [stage-gating, task-lifecycle, methodology, phase-boundaries, anti-corruption, mcp-tools, sfif, openfleet, openarms, autonomous-agents, readiness-score, one-commit-per-stage, work-modes]
 ---
 
 # Task Lifecycle Stage-Gating
+
+> [!warning] OpenArms deprecated — 2026-12-21 (layered annotation, not deletion)
+> OpenArms is **no longer an active ecosystem member** per operator directive 2026-12-21
+> (verbatim: *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*). This page's OpenArms references stand as **historical methodology evidence** —
+> the 5-stage Document→Design→Scaffold→Implement→Test model and one-commit-per-stage
+> convention remain valid lessons that were independently validated. The ecosystem's live
+> members now anchor on **sovereign-os + selfdef** (the operator's "two ultimate solutions").
+> Do NOT treat OpenArms as a live integration target or roadmap input.
 
 ## Summary
 
@@ -110,6 +124,11 @@ OpenFleet's multi-agent system introduces a sophisticated parallelism: while the
 This contribution model means REASONING is a convergence point — it cannot complete until all required specialist contributions have arrived. The stage gate is not just "plan exists" but "plan exists with all required perspectives."
 
 ### OpenArms: 5-Stage Document→Test Model
+
+> [!info] Historical reference — OpenArms deprecated 2026-12-21
+> The methodology lessons below stand on their own evidence, but OpenArms itself is
+> no longer an active project. See the page-level banner at the top for the operator
+> directive verbatim.
 
 OpenArms adapts OpenFleet's model for a solo agent without a PO or a live agent fleet. The key differences:
 

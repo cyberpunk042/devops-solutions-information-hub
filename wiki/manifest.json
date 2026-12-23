@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T02:35:49.141376+00:00",
+  "generated": "2026-12-23T03:19:42.700386+00:00",
   "stats": {
     "pages": 1302,
     "domains": 26,
@@ -13314,7 +13314,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-10",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "stage-gating",
@@ -13345,6 +13345,13 @@
           "file": "raw/articles/openarms-methodology-scan.md",
           "title": "OpenArms Methodology Scan \u2014 Deep Research Findings",
           "ingested": "2026-04-09"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": 2,
@@ -42623,8 +42630,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T21:25:51-0500",
-      "updated": "2026-12-22T21:25:51-0500",
+      "created": "2026-12-22T22:10:51-0500",
+      "updated": "2026-12-22T22:10:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44245,8 +44252,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-22T21:25:51-0500",
-      "updated": "2026-12-22T21:25:51-0500",
+      "created": "2026-12-22T22:10:51-0500",
+      "updated": "2026-12-22T22:10:51-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
