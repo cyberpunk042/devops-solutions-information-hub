@@ -9,8 +9,13 @@ domain: tools-and-platforms
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-23
 sources:
+  - id: src-obsidian-changelog-2026-12-23-check
+    type: documentation
+    url: https://obsidian.md/changelog/
+    title: Obsidian Changelog — CLI deltas v1.15.0–v1.16.2 (fetched 2026-12-23)
+    ingested: 2026-12-23
   - id: src-obsidian-cli-official
     type: documentation
     url: https://help.obsidian.md/cli
@@ -27,6 +32,16 @@ tags: [obsidian, cli, automation, scripting, tui, vault-management, pipeline-int
 ---
 
 # Obsidian CLI
+
+> [!info] Dated update — 2026-12-23: CLI verified live upstream; version premise advanced from v1.12.7 to v1.16.2
+> This page froze on 2026-04-10 stating the CLI "ship[s] with Obsidian v1.12.7+". Ground-truth check 2026-12-23 (obsidian.md/changelog/ + help site nav, fetched same day): current desktop is **v1.16.2** (released 2026-12-21/22); the official CLI help page (obsidian.md/help/cli) is still live and the CLI is still first-party (site nav keeps a dedicated CLI section under Learn). CLI deltas since the page froze, all from the official changelog:
+> - **v1.15.0 (2026-10-22)**: new URI/CLI commands to **append/prepend content to a heading**, with line-break control around appended/prepended content — extends the `append`/`prepend` family the page documents.
+> - **v1.15.1 (2026-11-03)**: long-running CLI commands no longer print nothing when run from a script or another program (directly relevant to agent/pipeline invocation); `delete` remains exempt from the `.trash` folder (permanent delete — keep treating `delete` as destructive); `eval` gained **top-level `await`** (e.g. `obsidian eval code="await app.vault.adapter.list('/')"`).
+> - **v1.16.0 (2026-12-02)**: `search` and `search:context` much faster in large vaults for filename/path/property queries; `sync:status` no longer falsely reports synced while Sync is reconnecting after a failed connection; `property:set` now rejects invalid dates (e.g. 2026-02-31) — relevant to this hub's frontmatter-automation use case.
+> - **v1.16.1 (2026-12-09)**: fixes for notes created via `obsidian://new` links, the CLI, or daily notes (line-start joining).
+> - **v1.16.2 (2026-12-21)**: security fix — `plugin:install` no longer writes outside an untrusted vault when a plugin folder or file inside it is a symlink. Relevant to any automated plugin setup: keep `plugin:install` automation pointed at trusted vaults only.
+>
+> The page's platform discussion (WSL2/Windows interop) is historical context from the pre-migration era; on the current Linux workstation there is no Obsidian desktop app, so the IPC prerequisite is unmet here and the direct-file + manifest pipeline (`tools/manifest.py`, post-chain) remains the working approach. Core command surface, automation-value table, and answered open questions above remain valid; no historical content removed.
 
 ## Summary
 

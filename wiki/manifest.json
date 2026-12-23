@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T22:05:01.779835+00:00",
+  "generated": "2026-12-23T22:50:13.870883+00:00",
   "stats": {
     "pages": 1322,
     "domains": 26,
@@ -20775,7 +20775,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "obsidian",
@@ -20789,6 +20789,13 @@
         "second-brain"
       ],
       "sources": [
+        {
+          "id": "src-obsidian-changelog-2026-12-23-check",
+          "type": "documentation",
+          "url": "https://obsidian.md/changelog/",
+          "title": "Obsidian Changelog \u2014 CLI deltas v1.15.0\u2013v1.16.2 (fetched 2026-12-23)",
+          "ingested": "2026-12-23"
+        },
         {
           "id": "src-obsidian-cli-official",
           "type": "documentation",
@@ -43031,8 +43038,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T16:55:52-0500",
-      "updated": "2026-12-23T16:55:52-0500",
+      "created": "2026-12-23T17:40:52-0500",
+      "updated": "2026-12-23T17:40:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44771,8 +44778,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T16:55:52-0500",
-      "updated": "2026-12-23T16:55:52-0500",
+      "created": "2026-12-23T17:40:52-0500",
+      "updated": "2026-12-23T17:40:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
