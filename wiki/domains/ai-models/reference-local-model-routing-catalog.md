@@ -50,7 +50,7 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > (HF-verified 2026-07-02, 7 passes — every entry reasoned about; counts
 > re-synced to the registry 2026-12-23 after the 2026-12-21/22/23 refresh
 > passes):
-> **29 real · 27 aspirational · 12 unverified**, of which **20 are base-backed**
+> **29 real · 27 aspirational · 12 unverified**, of which **12 are base-backed**
 > (real upstream confirmed, ternary quant is the only open step). The 12
 > "unverified" are the remaining base-backed targets (plus source-backed
 > gemma-4-litert-2b); the four former research tools not on HF
