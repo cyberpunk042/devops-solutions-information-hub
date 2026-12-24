@@ -12,8 +12,14 @@ domain: devops
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-05-15
+updated: 2026-12-24
 sources:
+  - id: note-ground-truth-dual-ccd-2026-12-24
+    type: observation
+    project: sovereign-os
+    path: /opt/sovereign-os/scripts/inference/start-pulse.sh + /usr/lib/systemd/system/sovereign-pulse.service + profiles/orchestration/*.yaml + lscpu + taskset -cp on the live Pulse llama-server (PID 21838)
+    title: Live ground-truth probe 2026-12-24 — CCD 0 pinning IS deployed; live mask is 0-5, profiles say 0-7
+    ingested: 2026-12-24
   - id: src-zen5-avx512-single-cycle
     type: wiki
     file: "wiki/sources/src-zen5-avx512-single-cycle.md"
@@ -41,6 +47,34 @@ tags:
 ---
 
 # Dual-CCD Cache Partitioning (Zen 5 9900X)
+
+> [!success] Ground-truth verification — 2026-12-24 (live host probe)
+> The partition this page describes **is deployed and live** on ai-workstation, with
+> one measured correction. Verified 2026-12-24:
+> - `sovereign-pulse.service` (`/usr/lib/systemd/system/sovereign-pulse.service`) is
+>   active; its `ExecStart=/opt/sovereign-os/scripts/inference/start-pulse.sh`
+>   enforces `exec taskset --cpu-list "${PULSE_AFFINITY}"` with default
+>   `PULSE_AFFINITY=0-5` — **CCD 0 cores 0-5**, exactly this page's Pulse region.
+>   Live proof: `taskset -cp <pulse llama-server PID>` returns `0-5` (PID 21838,
+>   running `llama-server -m …/microsoft__bitnet-b1.58-2B-4T-gguf/…-i2_s.gguf
+>   --port 8081 -t 12` — gateway tier 8081 probed serving the ternary model).
+> - **Correction to the masks:** the page/spec thread masks (`0xfff` / `0xff000` /
+>   `0xf00000`, i.e. Pulse = cores 0-5 *as SMT thread IDs*) predate the shipped
+>   deployment. Live profiles (`profiles/orchestration/*.yaml`, e.g. `as-deployed`,
+>   `full-orchestration`, `oracle-glm`) all set the pulse `core_mask: "0-7"` —
+>   **8 logical CPUs, not 6**. And R151 in `start-pulse.sh` lets the active runtime
+>   profile override the default, so on the live box the effective Pulse pin is the
+>   profile's mask (`0-7`), while the shipped script default (`0-5`) matches this
+>   page. Both readings are recorded here (adding ≠ discarding); the doctrine —
+>   latency-sensitive CPU inference pinned to a single CCD, host/kernel work isolated
+>   on the other — is validated by the live deployment.
+> - Host CPU confirmed: AMD Ryzen 9 9900X 12-Core, `lscpu` shows **L3 64 MiB
+>   (2 instances)** = 2 × 32 MB per-CCD L3, 24 logical CPUs, 1 NUMA node — the
+>   dual-CCD topology this page assumes.
+> - Not found on the box (2026-12-24): no `CPUAffinity=` in `/etc/systemd/system/`
+>   units (pinning is via taskset-in-script, as the unit comment states), and no
+>   separate Weaver/Auditor core-mask entries were observed in the live pulse path —
+>   the CCD-1 regions remain spec-level design, not verified deployment state.
 
 ## Summary
 
