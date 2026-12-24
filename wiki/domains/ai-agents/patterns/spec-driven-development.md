@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-09
-updated: 2026-12-22
+updated: 2026-12-24
 sources:
   - id: note-operator-directive-2026-12-21-openarms-deprecated
     type: note
@@ -41,7 +41,22 @@ sources:
     url: "https://github.com/Fission-AI/OpenSpec"
     title: "Fission-AI/OpenSpec — Spec-Driven Development Framework"
     ingested: 2026-04-14
-tags: [spec-driven-development, bmad, spec-kit, superpowers, openfleet, planning, artifacts, immutable-checkpoints, multi-agent, sdlc, design-before-code, spec-to-code, phase-gating, brownfield, delta-specs, openspec]
+  - id: src-aidlc-aws-driven-development-lifecycle
+    type: wiki
+    file: "wiki/sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle.md"
+    title: "Synthesis — AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)"
+    ingested: 2026-04-24
+  - id: src-aidlc-cc-plugin-claude-code-port
+    type: wiki
+    file: "wiki/sources/wiki-methodology/src-aidlc-cc-plugin-claude-code-port.md"
+    title: "Synthesis — ijin/aidlc-cc-plugin: Community Claude Code Port of AWS AI-DLC (Grain of Salt)"
+    ingested: 2026-04-24
+  - id: src-aidlc-aws-raw-readme
+    type: documentation
+    file: raw/articles/awslabsaidlc-workflows.md
+    title: "awslabs/aidlc-workflows README (raw capture, 6340 lines)"
+    ingested: 2026-04-24
+tags: [spec-driven-development, bmad, spec-kit, superpowers, openfleet, planning, artifacts, immutable-checkpoints, multi-agent, sdlc, design-before-code, spec-to-code, phase-gating, brownfield, delta-specs, openspec, aidlc, aws]
 ---
 
 # Spec-Driven Development
@@ -195,6 +210,20 @@ OpenSpec explicitly names the bureaucracy trap: applying full spec rigor to ever
 
 The heuristic: "use the lightest level that still makes the change verifiable." This calibration principle is absent from most SDD documentation but is critical for real-world adoption. The same principle appears in our methodology as model selection — `hotfix` and `documentation` models avoid full stage-gate overhead for cases where the overhead exceeds the risk.
 
+### AWS AI-DLC: Methodology-as-Markdown, and Never Vibe Code
+
+> [!note] Layered addition — 2026-12-24 (cross-link closure)
+> The vault's AI-DLC source-syntheses ([[src-aidlc-aws-driven-development-lifecycle|AWS AI-DLC]] and [[src-aidlc-cc-plugin-claude-code-port|the community Claude Code port]], "grain of salt" per operator directive 2026-04-24 verbatim) were never linked from this SDD pattern page — an orphaned-target gap. AI-DLC belongs in the SDD family survey: it is the same Research/Spec/Execute cycle delivered as **methodology-as-markdown** (rules files loaded into any AGENTS.md-aware agent), not an installable tool.
+
+AI-DLC's three-phase adaptive workflow — **🔵 Inception (WHAT/WHY) → 🟢 Construction (HOW) → 🟡 Operations (future)** — maps onto the same convergence this page documents: Inception produces requirements, user stories, and application-design artifacts before any code; Construction runs per-unit design stages (Functional Design, NFR, Infrastructure) gated by approve/request-changes before Code Generation; and the whole flow is approval-gated rather than tool-enforced.
+
+Two AI-DLC contributions are distinct from the frameworks above:
+
+- **"Never Vibe Code"** — the cultural enforcement variant: *"You never fix code directly. If you discover an issue, go back to AIDLC and say: I have discovered issue X. Review the design and make a plan to fix it."* Where OpenFleet enforces spec integrity structurally (MCP tool blocking, `plan_quality.py`) and Superpowers structurally (sub-agent isolation), AI-DLC has no hooks at all and enforces the spec boundary through operator discipline + design-doc-as-source-of-truth. It is the weakest enforcement and the most portable — the same rules file works in Kiro, Cursor, Cline, Claude Code, Copilot, and Codex.
+- **File-based question artifacts** — clarification questions are written to markdown files with multiple-choice options and `[Answer]:` tags (e.g. `aidlc-docs/inception/requirements/requirement-verification-questions.md`), externalizing decision points into durable, version-controlled artifacts rather than ephemeral chat. The community plugin diverges here (chat-based Q&A), which is why its synthesis carries the low-confidence grain-of-salt tier.
+
+On context management, AI-DLC takes the opposite tack from this vault's compaction-recovery pattern: **decline compaction; clear context at every gate** so the next stage reloads artifacts cleanly from disk. Both are implementations of the "context-compaction-is-a-reset-event" lesson ([[context-compaction-is-a-reset-event|Compaction Is a Reset Event]]) — infrastructure-driven recovery here, human-driven discipline there.
+
 ## Open Questions
 
 - ~~How do spec artifacts handle mid-project discovery?~~ **RESOLVED (2026-04-15):** **Multiple mechanisms exist across the ecosystem, each specialized to a timing/scope.** (1) **OpenFleet's REASONING stage** collects architect + QA contributions BEFORE WORK begins — pre-flight spec refinement. (2) **OpenSpec's delta specs** (`ADDED / MODIFIED / REMOVED` sections) handle evolution DURING implementation — mid-flight delta-based updates to living specs (see [[src-openspec-spec-driven-development-framework|OpenSpec synthesis]]). (3) **Spec-Kit's `/speckit.refine` and `/speckit.iterate` extensions** handle cross-branch spec updates (see [[src-github-spec-kit-specification-driven-development|Spec Kit synthesis]]). (4) **Our wiki's methodology** allows re-entering the Document stage from later stages if discovery warrants (rare, operator-gated). The answer: **mid-project discovery is solved, but at different layers**: REASONING pre-flight, delta-specs mid-flight, stage re-entry for major pivots. Choose the mechanism matching your SDLC depth.
@@ -236,6 +265,7 @@ The heuristic: "use the lightest level that still makes the change verifiable." 
 - RELATES TO: [[harness-engineering|Harness Engineering]] (harness is the spec-driven development tooling layer)
 - FEEDS INTO: [[wiki-backlog-pattern|Wiki Backlog Pattern]] (when wiki pages are spec artifacts, the wiki IS the spec system)
 - BUILDS ON: [[src-openspec-spec-driven-development-framework|Synthesis: OpenSpec — Spec-Driven Development Framework]] (primary new source: delta specs, OPSX fluid actions, dependency graph model)
+- RELATES TO: [[src-aidlc-aws-driven-development-lifecycle|Synthesis — AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)]] (methodology-as-markdown SDD variant; Never Vibe Code; file-based question artifacts)
 
 ## Backlinks
 
@@ -248,6 +278,7 @@ The heuristic: "use the lightest level that still makes the change verifiable." 
 [[harness-engineering|Harness Engineering]]
 [[wiki-backlog-pattern|Wiki Backlog Pattern]]
 [[Synthesis: OpenSpec — Spec-Driven Development Framework]]
+[[src-aidlc-aws-driven-development-lifecycle|Synthesis — AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)]]
 [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 [[stage-gate-operational-decisions|Decision — Stage-Gate Operational Decisions]]
 [[methodology-framework|Methodology Framework]]

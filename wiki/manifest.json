@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T07:50:40.297946+00:00",
+  "generated": "2026-12-24T09:21:25.780678+00:00",
   "stats": {
     "pages": 1324,
     "domains": 26,
     "sources": 342,
     "comparisons": 14,
-    "relationships": 4770,
+    "relationships": 4771,
     "tags_unique": 4662,
     "layers": {
       "3": 8,
@@ -13081,7 +13081,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-09",
-      "updated": "2026-04-10",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "slash-commands",
@@ -13113,6 +13113,13 @@
           "file": "raw/articles/backnotpropplannotator.md",
           "title": "Plannotator \u2014 Interactive Plan & Code Review for AI Agents",
           "ingested": "2026-04-09"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": 2,
@@ -13169,7 +13176,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "rework-prevention",
@@ -13198,6 +13205,13 @@
           "path": "CLAUDE.md",
           "title": "OpenFleet \u2014 Local Project Documentation",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": 2,
@@ -13250,7 +13264,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "spec-driven-development",
@@ -13268,7 +13282,9 @@
         "phase-gating",
         "brownfield",
         "delta-specs",
-        "openspec"
+        "openspec",
+        "aidlc",
+        "aws"
       ],
       "sources": [
         {
@@ -13312,6 +13328,27 @@
           "url": "https://github.com/Fission-AI/OpenSpec",
           "title": "Fission-AI/OpenSpec \u2014 Spec-Driven Development Framework",
           "ingested": "2026-04-14"
+        },
+        {
+          "id": "src-aidlc-aws-driven-development-lifecycle",
+          "type": "wiki",
+          "file": "wiki/sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle.md",
+          "title": "Synthesis \u2014 AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)",
+          "ingested": "2026-04-24"
+        },
+        {
+          "id": "src-aidlc-cc-plugin-claude-code-port",
+          "type": "wiki",
+          "file": "wiki/sources/wiki-methodology/src-aidlc-cc-plugin-claude-code-port.md",
+          "title": "Synthesis \u2014 ijin/aidlc-cc-plugin: Community Claude Code Port of AWS AI-DLC (Grain of Salt)",
+          "ingested": "2026-04-24"
+        },
+        {
+          "id": "src-aidlc-aws-raw-readme",
+          "type": "documentation",
+          "file": "raw/articles/awslabsaidlc-workflows.md",
+          "title": "awslabs/aidlc-workflows README (raw capture, 6340 lines)",
+          "ingested": "2026-04-24"
         }
       ],
       "layer": 2,
@@ -13356,6 +13393,10 @@
         {
           "verb": "BUILDS ON",
           "target": "Synthesis: OpenSpec \u2014 Spec-Driven Development Framework"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)"
         }
       ]
     },
@@ -43116,8 +43157,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T02:40:53-0500",
-      "updated": "2026-12-24T02:40:53-0500",
+      "created": "2026-12-24T04:10:53-0500",
+      "updated": "2026-12-24T04:10:53-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44903,8 +44944,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T02:40:53-0500",
-      "updated": "2026-12-24T02:40:53-0500",
+      "created": "2026-12-24T04:10:53-0500",
+      "updated": "2026-12-24T04:10:53-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -84262,7 +84303,7 @@
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 557
+      "relationship_count": 558
     },
     "ai-models": {
       "page_count": 50,
@@ -90627,6 +90668,16 @@
       "domains/ai-agents/patterns/spec-driven-development",
       "lessons/02_synthesized/spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts",
       "sources/wiki-methodology/src-fission-ai-openspec"
+    ],
+    "aidlc": [
+      "domains/ai-agents/patterns/spec-driven-development",
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
+      "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle",
+      "sources/wiki-methodology/src-aidlc-cc-plugin-claude-code-port"
+    ],
+    "aws": [
+      "domains/ai-agents/patterns/spec-driven-development",
+      "sources/tools-integration/src-strands-agents-aws-intent-based-tool-design-96-percent-token-reduction"
     ],
     "task-lifecycle": [
       "domains/ai-agents/patterns/task-lifecycle-stage-gating"
@@ -100726,11 +100777,6 @@
     "swap": [
       "sources/cross-domain/src-2026-04-22-directive-kimi-k2-6-ingest"
     ],
-    "aidlc": [
-      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
-      "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle",
-      "sources/wiki-methodology/src-aidlc-cc-plugin-claude-code-port"
-    ],
     "firecrawl": [
       "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
       "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
@@ -104461,9 +104507,6 @@
     ],
     "anthropic-harness-precedent": [
       "sources/tools-integration/src-rlm-recursive-language-models-mit-oasys"
-    ],
-    "aws": [
-      "sources/tools-integration/src-strands-agents-aws-intent-based-tool-design-96-percent-token-reduction"
     ],
     "agentic-framework": [
       "sources/tools-integration/src-strands-agents-aws-intent-based-tool-design-96-percent-token-reduction"
@@ -109089,6 +109132,7 @@
     {
       "target": "Synthesis \u2014 AWS AI-DLC: AI-Driven Development Lifecycle",
       "referenced_by": [
+        "Spec-Driven Development",
         "Synthesis \u2014 ijin/aidlc-cc-plugin: Community Claude Code Port of AWS AI-DLC (Grain of Salt)"
       ]
     },

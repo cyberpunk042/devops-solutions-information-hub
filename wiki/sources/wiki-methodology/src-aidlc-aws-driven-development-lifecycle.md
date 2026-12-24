@@ -338,3 +338,4 @@ AIDLC's "minimum viable input" before kicking off:
 [[structured-context-governs-agent-behavior-more-than-content|Principle — Structured Context Governs Behavior]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
 [[model-llm-wiki|Model — LLM Wiki]]
+[[spec-driven-development|Spec-Driven Development]]
