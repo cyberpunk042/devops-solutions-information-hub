@@ -12,6 +12,7 @@ sources:
     url: https://pydantic.dev/docs/ai/overview/
     title: "Pydantic AI — Overview"
     ingested: 2026-04-14
+    file: raw/articles/pydantic-ai-pydantic-docs.md
 tags:
   - python
   - agent-framework

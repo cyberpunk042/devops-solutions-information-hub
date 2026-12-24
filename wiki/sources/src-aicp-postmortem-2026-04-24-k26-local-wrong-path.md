@@ -14,6 +14,7 @@ sources:
   - id: aicp-postmortem-2026-04-24-k26-local-wrong-path
     type: documentation
     ingested: 2026-04-23
+    file: raw/articles/aicp-postmortem-2026-04-24-k26-local-wrong-path.md
     url: "devops-expert-local-ai:docs/POSTMORTEM-2026-04-24-k26-local-wrong-path.md"
 tags:
   - postmortem

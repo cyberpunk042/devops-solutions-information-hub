@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24T03:20:09.830757+00:00",
+  "generated": "2026-12-24T07:50:40.297946+00:00",
   "stats": {
-    "pages": 1322,
+    "pages": 1324,
     "domains": 26,
     "sources": 342,
     "comparisons": 14,
@@ -8772,7 +8772,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "cross-domain",
@@ -8787,6 +8787,14 @@
         "ai-agents"
       ],
       "sources": [
+        {
+          "id": "observation-2026-12-24-ground-truth-reverification",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "profiles/orchestration/ + /etc/sovereign-os/active-runtime-profile + gateway /v1/models probes (:8081-:8083)",
+          "description": "2026-12-24 live host re-verification: active runtime profile qwen4-nvfp4-dual-candidate; 30 orchestration profiles; gateway tiers 8081=bitnet I2_S (llama.cpp), 8082=gpu-logic Qwen4-35B-A3B-UD-Q4_K_XL (llama.cpp), 8083=gpu-oracle Qwen4-35B-A3B-NVFP4 (vLLM, 524288 ctx). Host is native Ubuntu 26.04.1 LTS (no WSL2); openfleet/aicp/devops-control-plane/openarms absent from /home/jfortin; live anchors sovereign-os + selfdef present.",
+          "ingested": "2026-12-24"
+        },
         {
           "id": "src-openfleet-local",
           "type": "documentation",
@@ -12391,7 +12399,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "orchestration",
@@ -12420,6 +12428,14 @@
           "url": "https://levelup.gitconnected.com/building-claude-code-with-harness-engineering-d2e8c0da85f0",
           "title": "Building Claude Code with Harness Engineering",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "note-ground-truth-refresh-2026-12-23",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "profiles/orchestration/ + /etc/sovereign-os/active-runtime-profile + gateway /v1/models :8081-:8085",
+          "title": "Live ground-truth probe 2026-12-23 \u2014 sovereign-os orchestration profiles, active profile, gateway tiers",
+          "ingested": "2026-12-23"
         }
       ],
       "layer": 2,
@@ -12873,7 +12889,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-10",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "hooks",
@@ -12899,6 +12915,13 @@
           "file": "raw/articles/claude-code-hooks-reference.md",
           "title": "Claude Code Hooks Reference \u2014 Full Research",
           "ingested": "2026-04-09"
+        },
+        {
+          "id": "src-claude-code-hooks-reference-live-2026-12-23",
+          "type": "documentation",
+          "url": "https://code.claude.com/docs/en/hooks",
+          "title": "Claude Code Hooks Reference \u2014 live official docs (fetched 2026-12-24 04:04 UTC)",
+          "ingested": "2026-12-23"
         }
       ],
       "layer": 2,
@@ -13521,7 +13544,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-05-15",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -13557,6 +13580,14 @@
           "type": "wiki",
           "file": "wiki/sources/src-sain-01-sovereign-node-spec.md",
           "title": "Synthesis \u2014 SAIN-01 Sovereign AI Node Master Specification"
+        },
+        {
+          "id": "note-ground-truth-refresh-2026-12-24",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "scripts/pulse/build-bitnet.sh + profiles/orchestration/*.yaml + /etc/sovereign-os/active-runtime-profile + gateway /v1/models :8081 + ps",
+          "title": "Live ground-truth probe 2026-12-24 \u2014 ternary/Pulse deployment state on SAIN-01",
+          "ingested": "2026-12-24"
         }
       ],
       "layer": 2,
@@ -18634,7 +18665,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-05-15",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -18654,6 +18685,13 @@
         "tank-agents"
       ],
       "sources": [
+        {
+          "id": "live-ground-truth-ai-workstation-2026-12-24",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "zfs get -o all / zpool status",
+          "description": "Live read 2026-12-24: OpenZFS 2.4.1-1ubuntu5.1 on ai-workstation; pool tank = single vdev nvme1n1p1 (1.8T Samsung 990 EVO Plus); scrub 2026-12-20 0 errors; datasets + properties verified: tank/models 1M/lz4/atime=off/redundant_metadata=most (968G used, 830G avail), tank/context 16K/zstd-9/copies=2/sync=always, tank/agents 128K/zstd-3, tank/archive 1M/lz4."
+        },
         {
           "id": "src-sain-01-sovereign-node-spec",
           "type": "wiki",
@@ -43078,8 +43116,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T22:10:52-0500",
-      "updated": "2026-12-23T22:10:52-0500",
+      "created": "2026-12-24T02:40:53-0500",
+      "updated": "2026-12-24T02:40:53-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44170,6 +44208,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/health-2026-12-24.md",
+      "slug": "log/ops/health-2026-12-24",
+      "title": "Health log 2026-12-24",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-24T00:02:32-0500",
+      "updated": "2026-12-24T00:02:32-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "healthwatch",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/ALERT-cleared-2026-12-03T150242.md",
       "slug": "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "title": "ACTIVE ALERT",
@@ -44818,8 +44879,32 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T22:10:52-0500",
-      "updated": "2026-12-23T22:10:52-0500",
+      "created": "2026-12-23T23:55:52-0500",
+      "updated": "2026-12-23T23:55:52-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "dashboard",
+        "sovereign",
+        "backlog"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/dashboard-2026-12-24.md",
+      "slug": "log/ops/reports/dashboard-2026-12-24",
+      "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-24T02:40:53-0500",
+      "updated": "2026-12-24T02:40:53-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -66318,6 +66403,7 @@
           "id": "aicp-postmortem-2026-04-24-k26-local-wrong-path",
           "type": "documentation",
           "ingested": "2026-04-23",
+          "file": "raw/articles/aicp-postmortem-2026-04-24-k26-local-wrong-path.md",
           "url": "devops-expert-local-ai:docs/POSTMORTEM-2026-04-24-k26-local-wrong-path.md"
         }
       ],
@@ -68118,7 +68204,8 @@
           "type": "article",
           "url": "https://pydantic.dev/docs/ai/overview/",
           "title": "Pydantic AI \u2014 Overview",
-          "ingested": "2026-04-14"
+          "ingested": "2026-04-14",
+          "file": "raw/articles/pydantic-ai-pydantic-docs.md"
         }
       ],
       "layer": "",
@@ -79482,7 +79569,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-13",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "model",
@@ -79497,6 +79584,13 @@
         "progressive-distillation"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-zettelkasten-methodology",
           "type": "wiki",
@@ -81440,7 +81534,7 @@
       "status": "verified",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-12-21",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "reference",
@@ -81458,6 +81552,13 @@
         "operator-workstation"
       ],
       "sources": [
+        {
+          "id": "live-ground-truth-ai-workstation-2026-12-24",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "zfs get / zpool status / lsblk / nvidia-smi / df",
+          "description": "Live read of ai-workstation 2026-12-24: ZFS 2.4.1-1ubuntu5.1, pool tank = single vdev nvme1n1p1 (Samsung SSD 990 EVO Plus 2TB, 1.8T), scrub 2026-12-20 0 errors; tank/models 968G used / 830G avail; root ext4 /dev/nvme0n1p2 1.8T 14% used; 3 GPUs (RTX PRO 6000 Blackwell Max-Q 96GB + RTX 5090 32GB + RTX 4090 24GB); MemTotal 257057188 kB; /mnt/models absent."
+        },
         {
           "id": "live-ground-truth-ai-workstation-2026-12-21",
           "type": "observation",
@@ -84208,7 +84309,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 81,
+      "page_count": 83,
       "relationship_count": 0
     },
     "agent-config": {
@@ -87981,6 +88082,7 @@
       "log/ops/reports/dashboard-2026-12-21",
       "log/ops/reports/dashboard-2026-12-22",
       "log/ops/reports/dashboard-2026-12-23",
+      "log/ops/reports/dashboard-2026-12-24",
       "sources/src-openarms-lesson-hook-protects-operator-during-runs",
       "spine/models/foundation/model-methodology",
       "spine/standards/epic-page-standards",
@@ -97396,6 +97498,7 @@
       "log/ops/health-2026-12-21",
       "log/ops/health-2026-12-22",
       "log/ops/health-2026-12-23",
+      "log/ops/health-2026-12-24",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -97424,6 +97527,7 @@
       "log/ops/reports/dashboard-2026-12-21",
       "log/ops/reports/dashboard-2026-12-22",
       "log/ops/reports/dashboard-2026-12-23",
+      "log/ops/reports/dashboard-2026-12-24",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -97477,7 +97581,8 @@
       "log/ops/reports/dashboard-2026-12-20",
       "log/ops/reports/dashboard-2026-12-21",
       "log/ops/reports/dashboard-2026-12-22",
-      "log/ops/reports/dashboard-2026-12-23"
+      "log/ops/reports/dashboard-2026-12-23",
+      "log/ops/reports/dashboard-2026-12-24"
     ],
     "sovereign": [
       "log/ops/DASHBOARD",
@@ -97503,6 +97608,7 @@
       "log/ops/health-2026-12-21",
       "log/ops/health-2026-12-22",
       "log/ops/health-2026-12-23",
+      "log/ops/health-2026-12-24",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -97531,6 +97637,7 @@
       "log/ops/reports/dashboard-2026-12-21",
       "log/ops/reports/dashboard-2026-12-22",
       "log/ops/reports/dashboard-2026-12-23",
+      "log/ops/reports/dashboard-2026-12-24",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -97622,7 +97729,8 @@
       "log/ops/health-2026-12-20",
       "log/ops/health-2026-12-21",
       "log/ops/health-2026-12-22",
-      "log/ops/health-2026-12-23"
+      "log/ops/health-2026-12-23",
+      "log/ops/health-2026-12-24"
     ],
     "alert": [
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",

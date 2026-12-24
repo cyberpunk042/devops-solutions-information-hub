@@ -10,8 +10,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-13
+updated: 2026-12-24
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
   - id: src-zettelkasten-methodology
     type: wiki
     file: wiki/domains/knowledge-systems/pkm-theory/zettelkasten-methodology.md
@@ -26,6 +31,22 @@ tags: [model, concept, spine, second-brain, pkm, zettelkasten, para, obsidian, k
 ---
 
 # Model — Second Brain
+
+> [!warning] Ecosystem-membership annotation — 2026-12-24 (layered; historical text retained)
+> This model page froze at 2026-04-13 and still names openfleet / AICP / DSPD /
+> OpenArms as live export targets and active project profiles. Per the operator
+> directive of 2026-12-21 (verbatim, sacrosanct): *"the second-brain /
+> devops-information-hub is outdated, it still talk about openarms but that is
+> deprecated, an old idea no longer needed"*. Ground truth re-verified on-host
+> 2026-12-22/24: OpenArms is deprecated, and OpenFleet, AICP, and
+> devops-control-plane are **not present on this box** (filesystem-verified).
+> The live ecosystem anchors on the operator's "two ultimate solutions":
+> **sovereign-os + selfdef** — see
+> [[two-ultimate-solutions-canonical-index|Two ultimate solutions — canonical
+> architecture index]] and [[ecosystem/_index|Ecosystem index]]. Every
+> historical claim below is retained verbatim (adding ≠ discarding); read the
+> named projects as *historical* integration evidence, not live routing.
+
 ## Summary
 
 The Second Brain model describes the personal knowledge management (PKM) theoretical foundation that underlies this wiki's architecture. It synthesizes two dominant methodologies — PARA (Tiago Forte's action-oriented framework) and Zettelkasten (Niklas Luhmann's idea-density system) — into a hybrid that this wiki instantiates at scale. PARA organizes information around actionability (Projects, Areas, Resources, Archives); Zettelkasten organizes information around idea density and connection discovery (atomic notes, bidirectional links, permanent notes that compound over time). The wiki implements both simultaneously: `raw/` maps to the Capture step; `wiki/domains/` maps to Areas; progressive distillation through the maturity ladder (seed → growing → mature → canonical) maps to the Zettelkasten note lifecycle (fleeting → literature → permanent). What makes this wiki a second brain rather than a wiki is the property that distinguishes second brains from reference libraries: it compounds, evolves, and self-maintains — with LLM automation eliminating the maintenance problem that has historically killed every personal wiki attempt.

@@ -11,8 +11,13 @@ domain: devops
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-05-15
+updated: 2026-12-24
 sources:
+  - id: live-ground-truth-ai-workstation-2026-12-24
+    type: observation
+    project: devops-solutions-information-hub
+    path: zfs get -o all / zpool status
+    description: "Live read 2026-12-24: OpenZFS 2.4.1-1ubuntu5.1 on ai-workstation; pool tank = single vdev nvme1n1p1 (1.8T Samsung 990 EVO Plus); scrub 2026-12-20 0 errors; datasets + properties verified: tank/models 1M/lz4/atime=off/redundant_metadata=most (968G used, 830G avail), tank/context 16K/zstd-9/copies=2/sync=always, tank/agents 128K/zstd-3, tank/archive 1M/lz4."
   - id: src-sain-01-sovereign-node-spec
     type: wiki
     file: "wiki/sources/src-sain-01-sovereign-node-spec.md"
@@ -40,6 +45,18 @@ tags:
 ---
 
 # ZFS Tiered Storage for LLM Inference
+
+> [!info] Live-host verification — 2026-12-24 (evolution-agent)
+> Verified against ai-workstation (read-only, `zfs get -o all` + `zpool status`):
+> the tiered layout described below **is live and matches the page exactly** —
+> `tank/models` (1M recordsize, lz4, atime=off, redundant_metadata=most; 968G
+> used / 830G avail at `/mnt/vault/models`), `tank/context` (16K, zstd-9,
+> copies=2, sync=always), `tank/agents` (128K, zstd-3). Two facts to carry:
+> (1) a fourth dataset exists in practice — `tank/archive` (1M, lz4, 1021M
+> used) — not covered by the SAIN-01 spec's three-dataset design; (2) the pool
+> is currently **single-vdev** (`nvme1n1p1`, Samsung 990 EVO Plus 2TB, no
+> redundancy), and OpenZFS on the host is **2.4.1**, satisfying the ≥2.2
+> `O_DIRECT` pin below. Scrub 2026-12-20: 0 errors.
 
 ## Summary
 

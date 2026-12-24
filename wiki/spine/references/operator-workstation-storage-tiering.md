@@ -7,8 +7,13 @@ confidence: high
 maturity: mature
 priority: P0
 created: 2026-04-22
-updated: 2026-12-21
+updated: 2026-12-24
 sources:
+  - id: live-ground-truth-ai-workstation-2026-12-24
+    type: observation
+    project: devops-solutions-information-hub
+    path: zfs get / zpool status / lsblk / nvidia-smi / df
+    description: "Live read of ai-workstation 2026-12-24: ZFS 2.4.1-1ubuntu5.1, pool tank = single vdev nvme1n1p1 (Samsung SSD 990 EVO Plus 2TB, 1.8T), scrub 2026-12-20 0 errors; tank/models 968G used / 830G avail; root ext4 /dev/nvme0n1p2 1.8T 14% used; 3 GPUs (RTX PRO 6000 Blackwell Max-Q 96GB + RTX 5090 32GB + RTX 4090 24GB); MemTotal 257057188 kB; /mnt/models absent."
   - id: live-ground-truth-ai-workstation-2026-12-21
     type: observation
     project: sovereign-os
@@ -48,6 +53,29 @@ tags: [reference, p0, hardware, storage, disks, tiering, nvme, sata, raid, wsl, 
 > Everything below the banner is retained verbatim as the historical record of the
 > WSL-era machine (adding ≠ discarding). Do **not** apply its disk map or GPU
 > numbers to ai-workstation.
+
+> [!info] Current-host disk map — verified live 2026-12-24 (evolution-agent)
+> Re-verified against the live box (read-only) three days after the supersession
+> banner. The authoritative disk map for **ai-workstation** (SAIN-01) today:
+>
+> | Device | Size | Media | Mount / role | FS | Notes |
+> |--------|------|-------|-------------|-----|-------|
+> | `/dev/nvme0n1` (Samsung SSD 990 EVO Plus 2TB) | 1.8 TB usable | NVMe | — | mixed | p1 = 1G EFI (`/boot/efi`, vfat); p2 = 1.8T ext4 root `/` — 239G used, 14% (2026-12-24) |
+> | `/dev/nvme1n1` (Samsung SSD 990 EVO Plus 2TB) | 1.8 TB usable | NVMe | ZFS `tank` pool → `/mnt/vault*` | ZFS (OpenZFS 2.4.1) | **Single-vdev pool** (`nvme1n1p1`, no mirror/RAID); `tank/models` 1.8T, 968G used, 830G avail, mounted `/mnt/vault/models` (54%); scrub 2026-12-20 repaired 0B / 0 errors; also `tank/context`, `tank/agents`, `tank/archive` |
+> | `/mnt/models` | — | — | **does not exist** (verified 2026-12-24) | — | WSL-era path is history; model vault is `/mnt/vault/models/` |
+>
+> Dataset tuning verified live 2026-12-24 and matching
+> [[concept-zfs-tiered-storage-llm-inference|ZFS Tiered Storage for LLM Inference]]:
+> `tank/models` 1M recordsize + lz4 + atime=off + redundant_metadata=most;
+> `tank/context` 16K + zstd-9 + copies=2 + sync=always; `tank/agents` 128K +
+> zstd-3. OpenZFS on host: **2.4.1** (≥2.2, so `O_DIRECT` semantics are real —
+> the concept page's pin is satisfied).
+>
+> The 9P / WSL / RAID-0 / VHDX analysis below remains valid knowledge only for
+> the retired Windows machine. For the current host, storage routing means:
+> root ext4 for OS + hot scratch, `tank/models` for weights, `tank/context`
+> for agent state (sync=always), `tank/archive` for cold data. RAM ~245 GiB
+> usable (`MemTotal 257057188 kB`); GPUs as listed in the banner above.
 
 ## Summary
 
