@@ -9,8 +9,13 @@ status: synthesized
 confidence: authoritative
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-13
-sources: []
+updated: 2026-12-24
+sources:
+  - id: live-vault-model-page-census-2026-12-24
+    type: observation
+    project: research-wiki
+    path: wiki/spine/models/
+    description: "Filesystem census 2026-12-24: 17 model pages under wiki/spine/models/ (agent-config 4, depth 5, ecosystem 3, foundation 3, quality 2); model-per-project-assistant-profile.md (created 2026-05-09) + per-project-assistant-profile-standards.md were never registered on this page."
 tags: [models, registry, index, navigation, spine, entry-point]
 ---
 
@@ -19,6 +24,21 @@ tags: [models, registry, index, navigation, spine, entry-point]
 ## Summary
 
 This is the entry point for all named models in the wiki. A model is a coherent system definition — not a reading list but a real specification with standards, schemas, adoption guidance, and real examples. Each model has a companion standards page that defines what GOOD looks like for that domain. Use this page to find any model and assess its maturity.
+
+> [!warning] Registry refresh — 2026-12-24 (stale-knowledge)
+> This registry was frozen at 2026-04-13 while the vault moved on: on
+> **2026-05-09** a 17th model, [[model-per-project-assistant-profile|Model —
+> Per-Project Assistant Profile]] (agent-config), was authored with its companion
+> [[per-project-assistant-profile-standards|Per-Project Assistant Profile
+> Standards]], but was never registered here. A live filesystem census of
+> `wiki/spine/models/` on 2026-12-24 confirms 17 model pages; the registry now
+> lists all 17 (row 16 was the historical last entry; the new model is row 17 at
+> `maturity: seed`, the only registered model below `growing`). The Super-Model
+> page (`spine/super-model/super-model.md`, refreshed 2026-12-22) still states
+> "16 models" in its body — that count predates this registration and is a
+> known drift item for a future super-model refresh, not a contradiction of
+> this page. Historical "16 models" claims in April-era pages are retained
+> verbatim per adding ≠ discarding.
 
 > [!info] The Three-Layer Pattern
 >
@@ -50,12 +70,13 @@ This is the entry point for all named models in the wiki. A model is a coherent 
 | 14 | [[model-automation-pipelines|Model — Automation and Pipelines]] | — | growing | Pipeline orchestration |
 | 15 | [[model-notebooklm|Model — NotebookLM]] | — | growing | Research tooling |
 | 16 | [[model-local-ai|Model — Local AI ($0 Target)]] | — | growing | Cost reduction |
+| 17 | [[model-per-project-assistant-profile|Model — Per-Project Assistant Profile]] | [[per-project-assistant-profile-standards|Per-Project Assistant Profile Standards]] | seed | Agent configuration |
 
-**Status:** All 16 models have standard sections (Key Pages, Lessons Learned, State of Knowledge, How to Adopt). 8 have companion standards pages with annotated exemplars. All at growing maturity — promotions gated by operator.
+**Status (refreshed 2026-12-24):** Rows 1–16 have standard sections (Key Pages, Lessons Learned, State of Knowledge, How to Adopt); 8 of those have companion standards pages with annotated exemplars. Row 17 (Per-Project Assistant Profile, registered 2026-12-24, authored 2026-05-09) has its companion standards page but is at `maturity: seed` — registered here for discoverability, not promoted. Maturity promotions remain gated by operator.
 
 ## The Super-Model
 
-The [[super-model|Super-Model — Research Wiki as Ecosystem Intelligence Hub]] packages all 16 models into a consumable system with 5 sub-super-models for navigation. [[model-methodology|Model — Methodology]] governs how work proceeds. [[model-llm-wiki|Model — LLM Wiki]] defines what the wiki IS. Start with either based on your need.
+The [[super-model|Super-Model — Research Wiki as Ecosystem Intelligence Hub]] packages the model family (16 at the super-model's last body refresh; 17 registered here since 2026-12-24 — see banner above) into a consumable system with 5 sub-super-models for navigation. [[model-methodology|Model — Methodology]] governs how work proceeds. [[model-llm-wiki|Model — LLM Wiki]] defines what the wiki IS. Start with either based on your need.
 
 ## How to Use This Registry
 
