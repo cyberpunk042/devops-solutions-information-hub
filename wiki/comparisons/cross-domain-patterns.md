@@ -9,8 +9,14 @@ domain: cross-domain
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-24
 sources:
+  - id: observation-2026-12-24-ground-truth-reverification
+    type: observation
+    project: sovereign-os
+    path: profiles/orchestration/ + /etc/sovereign-os/active-runtime-profile + gateway /v1/models probes (:8081-:8083)
+    description: "2026-12-24 live host re-verification: active runtime profile qwen4-nvfp4-dual-candidate; 30 orchestration profiles; gateway tiers 8081=bitnet I2_S (llama.cpp), 8082=gpu-logic Qwen4-35B-A3B-UD-Q4_K_XL (llama.cpp), 8083=gpu-oracle Qwen4-35B-A3B-NVFP4 (vLLM, 524288 ctx). Host is native Ubuntu 26.04.1 LTS (no WSL2); openfleet/aicp/devops-control-plane/openarms absent from /home/jfortin; live anchors sovereign-os + selfdef present."
+    ingested: 2026-12-24
   - id: src-openfleet-local
     type: documentation
     project: openfleet
@@ -31,6 +37,30 @@ tags: [cross-domain, patterns, meta-analysis, plan-execute-review, progressive-d
 ---
 
 # Cross-Domain Patterns
+
+> [!warning] Ground-truth re-verification — 2026-12-24 (layered; historical text retained)
+> This survey was frozen 2026-04-10 and its instance tables name OpenFleet and
+> OpenArms as live systems. Ground truth re-probed 2026-12-24:
+> **OpenFleet and OpenArms are not present on this box** (per the 2026-12-21
+> membership directives — OpenArms is deprecated, "an old idea no longer
+> needed"; OpenFleet absent by filesystem verification), and neither is AICP
+> or devops-control-plane. The live orchestration substrate is **sovereign-os**
+> (30 declarative profiles under `~/sovereign-os/profiles/orchestration/`,
+> active profile `qwen4-nvfp4-dual-candidate`) with gateway tiers probed live
+> (:8081 pulse/bitnet, :8082 gpu-logic/Qwen4 GGUF, :8083 gpu-oracle/Qwen4 NVFP4
+> vLLM). The host is native **Ubuntu 26.04.1 LTS** — the page's WSL2-era framing
+> no longer matches the machine.
+> **The patterns themselves are validated as historical evidence** — each was
+> evidenced by real systems (the OpenFleet orchestrator's deterministic
+> 12-step cycle, the OpenArms gateway's channel fan-in, this wiki's post-chain)
+> and remains applicable design doctrine. Only the "current live system" labels
+> in the instance tables are stale; sovereign-os now supplies living instances
+> for Patterns 1, 4, and 6 (deterministic profile orchestration; deterministic
+> gateway config vs LLM inference; gateway-centric model routing). See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> models & active profile (2026-12)]]. Historical rows below retained verbatim
+> (adding ≠ discarding).
 
 ## Summary
 
