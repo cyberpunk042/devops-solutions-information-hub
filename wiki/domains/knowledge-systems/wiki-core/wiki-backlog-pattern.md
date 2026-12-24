@@ -9,7 +9,7 @@ domain: knowledge-systems
 status: synthesized
 confidence: authoritative
 created: 2026-04-09
-updated: 2026-04-13
+updated: 2026-12-24
 sources:
   - id: src-openarms-methodology-scan
     type: documentation
@@ -21,10 +21,36 @@ sources:
     file: raw/articles/openfleet-methodology-scan.md
     title: OpenFleet Methodology Scan — Deep Research Findings
     ingested: 2026-04-09
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [wiki-backlog, frontmatter-state-machine, auto-loop, pm-in-wiki, epics, tasks, llm-wiki, knowledge-base, project-management, autonomous-agents, operator-directives, verbatim-log, second-brain, openarms, openfleet]
 ---
 
 # Wiki Backlog Pattern
+
+> [!warning] Ecosystem-membership update — 2026-12-24
+> The two reference implementations this page cites as *live* — **OpenArms** and
+> **OpenFleet** — are no longer live on this box. Ground truth 2026-12-24
+> (filesystem probe, re-confirmed): `~/OpenArms` and `~/openfleet` are absent,
+> and OpenArms is **deprecated** per operator directive 2026-12-21 (verbatim:
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"* — raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+> All OpenArms/OpenFleet passages below are retained verbatim per adding≠discarding
+> — they are **historical evidence of the pattern working, not current ecosystem
+> state**. The pattern itself stands on its own: this hub **implements the wiki
+> backlog directly** (`wiki/backlog/` with `_index.md`, milestones, epics, modules,
+> tasks; `wiki/log/` as the sacrosanct verbatim directive chain; frontmatter
+> stage-gating via `wiki/config/methodology.yaml` + `wiki/config/wiki-schema.yaml`),
+> and the live ecosystem anchors on **sovereign-os + selfdef** (the operator's
+> "two ultimate solutions"). The "This Wiki's Path" table below is therefore
+> **superseded**: the wiki-backlog adoption it lists as "not yet implemented"
+> has since landed (see also the 2026-12-24 backlog `_index.md` and this hub's
+> own unattended evolution agents running off it). See
+> [[openarms|OpenArms — Identity Profile (deprecated)]] and
+> [[second-brain-integration-requirements|Second Brain Integration Requirements]].
 
 ## Summary
 
