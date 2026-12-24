@@ -9,13 +9,18 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-12-21
-updated: 2026-12-23
+updated: 2026-12-24
 sources:
   - id: sovereign-os-repo-live-2026-12-21
     type: observation
     project: sovereign-os
     path: profiles/orchestration/
     description: "Live read of ~/sovereign-os (main @ 9a0e64e8) + /etc/sovereign-os on ai-workstation, 2026-12-21: active-runtime-profile, inference env files, gateway /v1/models on :8081-:8085."
+  - id: sovereign-os-repo-live-2026-12-24
+    type: observation
+    project: sovereign-os
+    path: profiles/orchestration/
+    description: "Live re-probe 2026-12-24 ~23:4x UTC (post-boot): /etc/sovereign-os/active-runtime-profile, gateway /v1/models on :8081-:8085, ps process identities/PIDs, vault Bonsai dirs, nvidia-smi, ~/sovereign-os HEAD d9872b29."
   - id: operator-directive-info-hub-outdated
     type: directive
     file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
@@ -92,6 +97,25 @@ re-probed 2026-12-22 09:2x UTC — oracle `:8083` gpu-oracle Qwen4 NVFP4
 `/etc/sovereign-os/active-runtime-profile` still `qwen4-nvfp4-dual-candidate`;
 three-card fleet confirmed via nvidia-smi (RTX PRO 6000 Blackwell 96 GB +
 RTX 5090 32 GB + RTX 4090 24 GB). |
+
+**Re-verification 2026-12-24 (evolution-agent, on the box — post-boot):** the host
+**rebooted 2026-12-24 09:02** and all five inference tiers came back up together
+(new PIDs, all started 09:02:14): oracle `:8083` gpu-oracle Qwen4 NVFP4 (vLLM,
+524288 ctx, pid 5702), logic `:8082` gpu-logic Qwen4-35B-A3B-UD-Q4_K_XL GGUF
+(llama-server qwen4-src build, 131072 ctx, pid 5701), pulse `:8081` BitNet b1.58
+2B i2_s (llama-server, pid 5658), embed/rerank `:8084/:8085` BAAI bge-m3 +
+bge-reranker-v2-m3 (vLLM, pids 5659/5662). Same models, same
+`qwen4-nvfp4-dual-candidate` active profile, three-card fleet unchanged (RTX PRO
+6000 Blackwell Max-Q 97887 MiB + RTX 5090 32607 MiB + RTX 4090 24564 MiB,
+nvidia-smi) — the serving plane survived the reboot identical. The 2026-12-23
+re-verification above stays valid as history, but its PIDs (22140/21985/21838)
+are stale — use this row for current process identity. Bonsai 2.5 vault files
+unchanged (Q2_0 7.7 GB + Q2_0-mtp 7.9 GB + mmproj-Q8_0 0.6 GB); still NOT
+serving (zero bonsai processes); `bonsai-27b-test` remains benchmark-only. Old
+`Ternary-Bonsai-27B-dspark` 59 GB dir still on disk (retirement still queued).
+`profiles/orchestration/` still 30 profiles with no commits since 2026-12-21;
+~/sovereign-os HEAD is now d9872b29 (sudoers converge.sh allowlist draft, not
+profile-affecting).
 
 **Standing rule: "what is serving" ≠ "what is good."** As of the late
 2026-12-21 re-verification the serving plane has already converged toward the
