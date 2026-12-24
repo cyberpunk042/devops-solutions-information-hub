@@ -9,7 +9,7 @@ domain: devops
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-24
 sources:
   - id: src-devops-control-plane-local
     type: documentation
@@ -23,10 +23,50 @@ sources:
     path: CLAUDE.md
     title: OpenFleet — Local Project Documentation
     ingested: 2026-04-08
-tags: [devops, immune-system, post-mortem, doctor.py, operational-rules, behavioral-security, 3-strike, anomaly-detection, agent-safety, openfleet]
+  - id: openfleet-immune-system-doc
+    type: documentation
+    project: openfleet
+    path: docs/immune-system.md
+    title: "OpenFleet — Immune System: Disease Detection, Prevention, and Response (ingested 2026-04-18; 566-line primary doc of doctor.py + behavioral_security.py + self_healing.py)"
+    description: "Primary source already in raw/ since 2026-04-18 but never reflected on this page. Ground truth for the 2026-12-24 layered refresh: doctor cycle position, detection inventory, disease catalogue, escalation ladder."
+    ingested: 2026-04-18
+  - id: note-ground-truth-refresh-2026-12-24
+    type: observation
+    project: openfleet
+    path: /home/jfortin/openfleet (absent — probe 2026-12-24)
+    description: "Filesystem probe 2026-12-24: /home/jfortin/openfleet absent (alongside openarms/aicp/devops-control-plane — see deployment-closure-monitoring-artifacts.md banner 2026-12-24). Live-repo verification of doctor.py impossible; refresh rests on ingested raw docs (raw/articles/openfleet-immune-system.md) only."
+tags: [devops, immune-system, post-mortem, doctor.py, operational-rules, behavioral-security, 3-strike, anomaly-detection, agent-safety, openfleet, disease-catalogue, escalation-ladder]
 ---
 
 # Immune System Rules
+
+> [!warning] Ground-truth refresh — 2026-12-24 (layered, nothing deleted)
+> This page was frozen at 2026-04-13 while a primary doc —
+> `raw/articles/openfleet-immune-system.md` (OpenFleet's own 566-line immune-system
+> documentation, ingested 2026-04-18) — sat unreflected in raw/. Verified corrections:
+> **(1) Doctor cycle position**: the doc places `run_doctor_cycle()` at orchestrator
+> **Step 2** (Step 0 refresh contexts → Step 1 security scan → **Step 2 doctor** → …
+> → Step 5 dispatch), corroborated by `openfleet-claude.md` ("9-step execution").
+> This page's earlier claim ("step 6 of the 9-step cycle") matches neither raw source
+> and is superseded; the answered-open-question block referencing a "12-step cycle"
+> is retained verbatim as historical record. **(2) Detection inventory**: only **4 of
+> 11** disease detections were implemented as of the doc
+> (`detect_protocol_violation`, `detect_laziness`, `detect_stuck`,
+> `detect_correction_threshold`); **7 remain unimplemented** (abstraction,
+> code_without_reading, scope_creep, cascading_fix, context_contamination,
+> not_listening, compression) plus 2 contribution-flow-dependent patterns
+> (contribution_avoidance, synergy_bypass). **(3) Escalation ladder** is explicit:
+> NONE → MONITOR → FORCE_COMPACT → TRIGGER_TEACHING → PRUNE → ESCALATE_TO_PO, with
+> the 3-strike rule implemented as `detect_correction_threshold` (3+ corrections on
+> same task → PRUNE). **(4) Framing**: OpenFleet documents the system in "disease"
+> terms — agents "sick by default" (LLMs trained for plausible, not correct,
+> output); doctor is hidden from agents; three lines of defense (structural
+> prevention → detection → correction/teaching). **(5) Host status**: /home/jfortin/openfleet
+> no longer exists on this host (probe 2026-12-24) — all OpenFleet claims below are
+> historical record of a real-but-now-absent project; the transferable-pattern
+> thesis is unaffected. The "24 rules from 16 post-mortems" count traces to the
+> control-plane provenance chain (page's original sources) and does not appear in
+> the OpenFleet immune-system doc; both framings are kept — see Annotated Reconciliation below.
 
 ## Summary
 
@@ -95,6 +135,42 @@ The placement matters: doctor.py runs after the security scan has flagged behavi
 > 2. Session-level tracking — counters persist across the entire task lifecycle
 > 3. Full audit trail — every rule check writes to the append-only ledger
 
+### Annotated Reconciliation — the "24 rules" vs the disease catalogue (2026-12-24)
+
+> [!info] Two framings of one system, from two provenance chains
+> This page's original framing (2026-04-08/13, sourced from devops-control-plane
+> README + OpenFleet CLAUDE.md): **24 rules from 16 post-mortems**, clustering into
+> the 5 categories above. OpenFleet's own immune-system doc (ingested 2026-04-18):
+> **11 disease categories** in `teaching.py`, **4 implemented detections** in
+> `doctor.py` (417 lines), regex-only `behavioral_security.py` (196 lines),
+> `self_healing.py` (133 lines) — 746 lines total, 50+ tests. The two framings are
+> compatible: the rule *categories* (liveness, loop detection, state integrity,
+> behavioral security, resource exhaustion) map onto the disease catalogue
+> (deviation/laziness/confident_but_wrong ≈ behavioral + state; stuck ≈ liveness;
+> retry storms ≈ loop detection), and `self_healing.py`'s issue→action table
+> (stale in_progress, stale review, unassigned inbox, offline agent, stale
+> dependency) is exactly the resource/liveness category made concrete. The "24
+> rules" count remains the control-plane provenance claim; the doc counts were
+> never contradicted by it. Full disease catalogue + per-detection line references:
+> `raw/articles/openfleet-immune-system.md` §8 (catalogue) and §4 (per-file docs).
+
+### What the doctor actually detects (per OpenFleet doc, 2026-04-18)
+
+> [!example] Implemented detections (4 of 11) and their default responses
+> | Detection function | Disease | Signal | Severity | Default action |
+> |---|---|---|---|---|
+> | `detect_protocol_violation` | protocol_violation | fleet_commit in non-work stage | MEDIUM | TRIGGER_TEACHING |
+> | `detect_laziness` | laziness | fast completion (<2min/SP for SP≥3) OR <80% acceptance criteria met | MEDIUM/HIGH | TRIGGER_TEACHING |
+> | `detect_stuck` | deviation (closest match) | no activity ≥60 min | LOW | FORCE_COMPACT |
+> | `detect_correction_threshold` | confident_but_wrong | 3+ corrections on same task (**the 3-strike rule**) | HIGH | PRUNE |
+>
+> Response escalation ladder: **NONE → MONITOR → FORCE_COMPACT → TRIGGER_TEACHING →
+> PRUNE → ESCALATE_TO_PO**. Decision logic skips agents already in a lesson (don't
+> pile on), prunes critical severity and repeat offenders (high + 2 prior lessons)
+> directly, and force-compacts stuck agents ("not sick, just overloaded"). Health
+> profiles (`AgentHealth`) persist across cycles per agent: correction_count,
+> total_lessons, total_prunes, is_in_lesson, is_pruned.
+
 ### From devops-control-plane to OpenFleet
 
 The transfer path is documented: devops-control-plane is where operational incidents were analyzed and rules were written. OpenFleet adopted them via doctor.py. This represents the ecosystem's knowledge transfer mechanism for operational wisdom: the control-plane serves as an incident laboratory; OpenFleet operationalizes the resulting rules at scale.
@@ -104,6 +180,7 @@ This is a model for how operational knowledge should flow in any multi-project e
 ## Open Questions
 
 - What is the full text of all 24 rules? The number is documented but the specific rule definitions are not yet in the wiki. (Requires: direct inspection of openfleet/doctor.py source; not yet ingested into wiki)
+  - **2026-12-24 update (partially answered):** `raw/articles/openfleet-immune-system.md` (ingested 2026-04-18, previously unreflected on this page) documents the doctor's actual detection functions, response ladder, disease catalogue (11 diseases, 4 detections implemented), data shapes, and 50+ test coverage — see *Annotated Reconciliation* and *What the doctor actually detects* above. The literal "24 rules" list remains unlocated (the doc counts in disease/detection terms, not 24 numbered rules), and live verification is now impossible: /home/jfortin/openfleet is absent from this host (probe 2026-12-24). The question narrows to: does a numbered 24-rule artifact exist in control-plane provenance, or was "24" a summary count that OpenFleet's own implementation re-expressed as 11 diseases + security patterns + healing actions?
 - What is the median time-to-detection for each rule category? This would quantify the operational value. (Requires: empirical data from OpenFleet production operation; not available in existing wiki pages)
 
 ### Answered Open Questions

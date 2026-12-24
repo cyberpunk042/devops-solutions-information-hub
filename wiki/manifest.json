@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-24T16:05:28.024680+00:00",
+  "generated": "2026-12-24T17:36:34.895545+00:00",
   "stats": {
     "pages": 1332,
     "domains": 27,
     "sources": 344,
     "comparisons": 14,
     "relationships": 4782,
-    "tags_unique": 4670,
+    "tags_unique": 4672,
     "layers": {
       "3": 8,
       "5": 40,
@@ -19138,7 +19138,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -19150,7 +19150,9 @@
         "3-strike",
         "anomaly-detection",
         "agent-safety",
-        "openfleet"
+        "openfleet",
+        "disease-catalogue",
+        "escalation-ladder"
       ],
       "sources": [
         {
@@ -19168,6 +19170,22 @@
           "path": "CLAUDE.md",
           "title": "OpenFleet \u2014 Local Project Documentation",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "openfleet-immune-system-doc",
+          "type": "documentation",
+          "project": "openfleet",
+          "path": "docs/immune-system.md",
+          "title": "OpenFleet \u2014 Immune System: Disease Detection, Prevention, and Response (ingested 2026-04-18; 566-line primary doc of doctor.py + behavioral_security.py + self_healing.py)",
+          "description": "Primary source already in raw/ since 2026-04-18 but never reflected on this page. Ground truth for the 2026-12-24 layered refresh: doctor cycle position, detection inventory, disease catalogue, escalation ladder.",
+          "ingested": "2026-04-18"
+        },
+        {
+          "id": "note-ground-truth-refresh-2026-12-24",
+          "type": "observation",
+          "project": "openfleet",
+          "path": "/home/jfortin/openfleet (absent \u2014 probe 2026-12-24)",
+          "description": "Filesystem probe 2026-12-24: /home/jfortin/openfleet absent (alongside openarms/aicp/devops-control-plane \u2014 see deployment-closure-monitoring-artifacts.md banner 2026-12-24). Live-repo verification of doctor.py impossible; refresh rests on ingested raw docs (raw/articles/openfleet-immune-system.md) only."
         }
       ],
       "layer": 2,
@@ -43259,8 +43277,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T10:56:02-0500",
-      "updated": "2026-12-24T10:56:02-0500",
+      "created": "2026-12-24T12:26:04-0500",
+      "updated": "2026-12-24T12:26:04-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45140,8 +45158,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T10:56:02-0500",
-      "updated": "2026-12-24T10:56:02-0500",
+      "created": "2026-12-24T12:26:04-0500",
+      "updated": "2026-12-24T12:26:04-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92371,6 +92389,12 @@
     "agent-safety": [
       "domains/devops/immune-system-rules",
       "sources/ai-models/src-anthropic-natural-language-autoencoders-interpretability-2026-05-07"
+    ],
+    "disease-catalogue": [
+      "domains/devops/immune-system-rules"
+    ],
+    "escalation-ladder": [
+      "domains/devops/immune-system-rules"
     ],
     "infrastructure-as-code": [
       "domains/devops/infrastructure-as-code-patterns",
