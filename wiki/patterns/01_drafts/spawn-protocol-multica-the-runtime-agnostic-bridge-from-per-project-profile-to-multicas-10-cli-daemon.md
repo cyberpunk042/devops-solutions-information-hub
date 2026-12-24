@@ -7,7 +7,7 @@ confidence: high
 maturity: seed
 layer: 2
 created: 2026-05-09
-updated: "2026-05-09"
+updated: 2026-12-24
 sources:
   - id: companion-profile-pattern
     type: wiki
@@ -31,6 +31,22 @@ sources:
     description: "Parent E024 Epic — M004 spawn protocols module; this is the first concrete spawn protocol because Multica is the only operator-adopted runtime"
 tags: [pattern, spawn-protocol, multica, runtime-bridge, daemon-cli-auto-detection, per-project-assistant, profile-to-runtime, operator-adopted-runtime, "2026-05-09", ai-agents, "draft", e024-m004]
 ---
+
+> [!warning] Ecosystem-membership note — 2026-12-24 (evolution-agent sweep)
+> This page references **OpenArms**, which is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host — the April-era
+> ecosystem's live projects no longer exist as running code here. The ecosystem's
+> live anchors are **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions"). Everything OpenArms-specific below is retained as historical
+> record (adding ≠ discarding); its independently-validated enforcement lessons
+> stand on their own evidence in the lessons/patterns pages. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
+
 
 # Pattern — Spawn protocol for Multica
 

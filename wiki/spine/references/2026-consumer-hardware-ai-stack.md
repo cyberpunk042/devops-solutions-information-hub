@@ -11,7 +11,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-17
-updated: 2026-12-22
+updated: 2026-12-24
 sources:
   - id: src-unsloth-fast-lora-consumer-hardware
     type: wiki
@@ -35,6 +35,22 @@ sources:
     title: "Open-Model Evaluation Framework"
 tags: [strategic-synthesis, consumer-hardware, local-ai, open-weight, ecosystem, cost-optimization, 2026-landscape, aicp, spine]
 ---
+
+> [!warning] Ecosystem-membership note — 2026-12-24 (evolution-agent sweep)
+> This page references **OpenArms**, which is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host — the April-era
+> ecosystem's live projects no longer exist as running code here. The ecosystem's
+> live anchors are **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions"). Everything OpenArms-specific below is retained as historical
+> record (adding ≠ discarding); its independently-validated enforcement lessons
+> stand on their own evidence in the lessons/patterns pages. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
+
 
 # The 2026 Consumer-Hardware AI Stack — Strategic Synthesis
 

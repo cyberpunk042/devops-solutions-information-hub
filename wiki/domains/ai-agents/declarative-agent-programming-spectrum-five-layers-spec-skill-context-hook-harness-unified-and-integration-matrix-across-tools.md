@@ -6,7 +6,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-05-09
-updated: "2026-05-09"
+updated: 2026-12-24
 sources:
   - id: operator-directive-2026-05-09-turn-3
     type: directive
@@ -46,6 +46,22 @@ sources:
     description: "Parent Epic E024 — the operationalization of this spectrum via per-project Profiles."
 tags: [concept, declarative-agent-programming, spectrum-of-abstractions, sdd, skills, context-engineering, context-injection, hooks, harness-engineering, unification, integration-matrix, claude-os, multica, openclaw, claude-code, opencode, hermes, ai-agents, "2026-05-09", synthesized]
 ---
+
+> [!warning] Ecosystem-membership note — 2026-12-24 (evolution-agent sweep)
+> This page references **OpenArms**, which is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host — the April-era
+> ecosystem's live projects no longer exist as running code here. The ecosystem's
+> live anchors are **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions"). Everything OpenArms-specific below is retained as historical
+> record (adding ≠ discarding); its independently-validated enforcement lessons
+> stand on their own evidence in the lessons/patterns pages. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
+
 
 # Concept — The Declarative Agent Programming Spectrum
 

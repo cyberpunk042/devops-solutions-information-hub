@@ -7,7 +7,7 @@ confidence: high
 maturity: seed
 authorship: agent-authored
 created: 2026-05-08
-updated: 2026-05-08
+updated: 2026-12-24
 sources:
   - id: sister-project-propagation-pattern-fire-76
     type: wiki
@@ -39,6 +39,22 @@ sources:
     description: "the second-brain self-reference rule — defines 5-project ecosystem (research-wiki + OpenArms + OpenFleet + AICP + devops-control-plane)"
 tags: [sister-project-propagation, auto-compact-triplet, 5-projects-adaptation, fires-105-106-107, day-arc-2026-05-08, multi-day-pain-point-resolution, fire-113]
 ---
+
+> [!warning] Ecosystem-membership note — 2026-12-24 (evolution-agent sweep)
+> This page references **OpenArms**, which is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host — the April-era
+> ecosystem's live projects no longer exist as running code here. The ecosystem's
+> live anchors are **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions"). Everything OpenArms-specific below is retained as historical
+> record (adding ≠ discarding); its independently-validated enforcement lessons
+> stand on their own evidence in the lessons/patterns pages. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
+
 
 # Sister-Project Propagation Spec for Auto-Compact Triplet — 5-Projects Adaptation Matrix
 

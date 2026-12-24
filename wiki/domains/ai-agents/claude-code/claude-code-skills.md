@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-12-22
+updated: 2026-12-24
 sources:
   - id: src-claude-notebooklm-content-team
     type: youtube-transcript
@@ -36,6 +36,22 @@ sources:
     ingested: 2026-04-08
 tags: [claude-code, skills, markdown, agent-configuration, extensibility, obsidian-cli, multi-step-workflows, gmail-integration, progressive-disclosure, context-forking, hooks]
 ---
+
+> [!warning] Ecosystem-membership note — 2026-12-24 (evolution-agent sweep)
+> This page references **OpenArms**, which is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host — the April-era
+> ecosystem's live projects no longer exist as running code here. The ecosystem's
+> live anchors are **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions"). Everything OpenArms-specific below is retained as historical
+> record (adding ≠ discarding); its independently-validated enforcement lessons
+> stand on their own evidence in the lessons/patterns pages. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
+
 
 # Claude Code Skills
 

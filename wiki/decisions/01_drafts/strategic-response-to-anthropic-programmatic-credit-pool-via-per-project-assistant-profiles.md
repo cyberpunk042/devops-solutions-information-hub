@@ -6,7 +6,7 @@ status: draft
 confidence: high
 maturity: seed
 created: 2026-05-09
-updated: "2026-05-09"
+updated: 2026-12-24
 decision_owner: operator
 decided: false
 sources:
@@ -24,6 +24,22 @@ sources:
     description: "Epic E024 — the implementation scope for this decision"
 tags: [decision, strategy, anthropic-policy, per-project-assistant, value-capture, "$200-month", max-20x, "2026-06-15", anti-vendor-lock-in-strategic-alignment, "2026-05-09", "draft", ai-models]
 ---
+
+> [!warning] Ecosystem-membership note — 2026-12-24 (evolution-agent sweep)
+> This page references **OpenArms**, which is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host — the April-era
+> ecosystem's live projects no longer exist as running code here. The ecosystem's
+> live anchors are **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions"). Everything OpenArms-specific below is retained as historical
+> record (adding ≠ discarding); its independently-validated enforcement lessons
+> stand on their own evidence in the lessons/patterns pages. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
+
 
 # Decision — Adopt Per-Project Assistant Profiles as Strategic Response to Anthropic Programmatic Credit Pool
 

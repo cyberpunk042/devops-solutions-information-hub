@@ -11,7 +11,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-05-09
-updated: "2026-05-09"
+updated: 2026-12-24
 sources:
   - id: operator-directive-2026-05-09-turn-1
     type: directive
@@ -55,6 +55,22 @@ sources:
     title: "Model — Skills, Commands, and Hooks (sibling model)"
 tags: [model, per-project-assistant-profile, profiles-plural-per-project, focused-assistant-job, tool-agnostic, 24-7-runnable, agent-config, spine, "2026-05-09"]
 ---
+
+> [!warning] Ecosystem-membership note — 2026-12-24 (evolution-agent sweep)
+> This page references **OpenArms**, which is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host — the April-era
+> ecosystem's live projects no longer exist as running code here. The ecosystem's
+> live anchors are **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions"). Everything OpenArms-specific below is retained as historical
+> record (adding ≠ discarding); its independently-validated enforcement lessons
+> stand on their own evidence in the lessons/patterns pages. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
+
 
 # Model — Per-Project Assistant Profile
 

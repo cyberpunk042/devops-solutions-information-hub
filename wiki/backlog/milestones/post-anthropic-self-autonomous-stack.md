@@ -37,7 +37,7 @@ acceptance_criteria:
   - "EXTENDED 2026-05-04 — Anti-vendor-lock-in extends to model-customization stance: operator owns the training data, alignment data, behavioral constitution, base-model choice, fine-tune method, evaluation gate; mission claim is now empirical at a candidate 5th substitutable layer (model-customization / operator-authored-tier) OR a substitutable axis WITHIN the provider layer — operator-decision in the Custom-Tailored Model Group Epic M006"
 confidence: high
 created: 2026-04-22
-updated: 2026-04-28
+updated: 2026-12-24
 sources:
   - id: operator-directive
     type: file
@@ -60,6 +60,22 @@ sources:
     title: "Second-Brain Custom Model Strategy"
 tags: [milestone, self-autonomous, post-anthropic, kimi-k2-6, openrouter, harness-neutral, 5-day-plan, p0]
 ---
+
+> [!warning] Ecosystem-membership note — 2026-12-24 (evolution-agent sweep)
+> This page references **OpenArms**, which is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host — the April-era
+> ecosystem's live projects no longer exist as running code here. The ecosystem's
+> live anchors are **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions"). Everything OpenArms-specific below is retained as historical
+> record (adding ≠ discarding); its independently-validated enforcement lessons
+> stand on their own evidence in the lessons/patterns pages. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
+
 
 # Milestone: Post-Anthropic Self-Autonomous AI Stack
 

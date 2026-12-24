@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T22:05:07.358739+00:00",
+  "generated": "2026-12-24T22:50:10.762435+00:00",
   "stats": {
     "pages": 1332,
     "domains": 27,
@@ -1897,7 +1897,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "epic",
@@ -3536,7 +3536,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-28",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "milestone",
@@ -8279,7 +8279,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "comparison",
@@ -10600,7 +10600,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "decision",
@@ -11909,7 +11909,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "claude-code",
@@ -12235,7 +12235,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "concept",
@@ -12903,7 +12903,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "hooks",
@@ -43303,8 +43303,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T16:56:11-0500",
-      "updated": "2026-12-24T16:56:11-0500",
+      "created": "2026-12-24T17:41:11-0500",
+      "updated": "2026-12-24T17:41:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45184,8 +45184,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T16:56:11-0500",
-      "updated": "2026-12-24T16:56:11-0500",
+      "created": "2026-12-24T17:41:11-0500",
+      "updated": "2026-12-24T17:41:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51505,7 +51505,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-08",
-      "updated": "2026-05-08",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "sister-project-propagation",
@@ -51563,7 +51563,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-08",
-      "updated": "2026-05-08",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "sister-project-propagation",
@@ -51823,7 +51823,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "pattern",
@@ -79411,7 +79411,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "model",
@@ -80911,7 +80911,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-17",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "strategic-synthesis",
@@ -81065,7 +81065,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "reference",
@@ -82089,7 +82089,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "operations-plan",
@@ -83970,7 +83970,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "standards",

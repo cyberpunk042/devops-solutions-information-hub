@@ -12,7 +12,7 @@ confidence: high
 maturity: growing
 priority: P0
 created: 2026-04-23
-updated: 2026-12-23
+updated: 2026-12-24
 sources:
   - id: aicp-perspective-2026-04-24
     type: documentation
@@ -58,6 +58,22 @@ sources:
     description: "Operator's own framing of the 2026-04-24 session outcome, corrections, and open decisions."
 tags: [reference, p0, ai-infrastructure, decision-framework, cost, capability, privacy, sovereignty, claude, gpt, codex, kimi, k2-6, openrouter, ollama-cloud, subscription, hardware-tier, mission, post-anthropic, "2026"]
 ---
+
+> [!warning] Ecosystem-membership note — 2026-12-24 (evolution-agent sweep)
+> This page references **OpenArms**, which is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host — the April-era
+> ecosystem's live projects no longer exist as running code here. The ecosystem's
+> live anchors are **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions"). Everything OpenArms-specific below is retained as historical
+> record (adding ≠ discarding); its independently-validated enforcement lessons
+> stand on their own evidence in the lessons/patterns pages. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
+
 
 # AI Infrastructure Decision Framework 2026
 
