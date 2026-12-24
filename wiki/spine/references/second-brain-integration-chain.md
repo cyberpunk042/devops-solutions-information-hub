@@ -10,8 +10,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-23
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — OpenArms deprecated (verbatim)"
+    ingested: 2026-12-23
   - id: requirements
     type: file
     file: wiki/domains/cross-domain/second-brain-integration-requirements.md
@@ -19,6 +24,21 @@ tags: [operations-plan, integration, chain, second-brain, walkthrough]
 ---
 
 # Operations Plan — Second Brain Integration Chain — Complete Walkthrough
+
+> [!warning] Status update — 2026-12-23
+> OpenArms is **deprecated** per operator directive 2026-12-21 ("it still talk
+> about openarms but that is deprecated, an old idea no longer needed" —
+> verbatim in
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> The "First Consumer Walkthrough — OpenArms (2026-04-16)" section below and the
+> E016 epic reference are **historical evidence**, retained verbatim per
+> adding ≠ discarding. The 17-step chain itself is project-agnostic and remains
+> the current integration procedure — a live project (sovereign-os or another
+> consumer) must run it instead; E016 (chain proof against OpenArms) must not be
+> resumed as an OpenArms integration. See [[openarms|OpenArms (deprecated)]] and
+> [[second-brain-integration-requirements|Second Brain Integration System — Full
+> Chain Requirements]] (carries the same deprecation note).
+
 ## Summary
 
 Complete step-by-step chain for integrating ANY project with the second brain. Covers: discovery → identity → SDLC profile selection → methodology adoption → standards integration → template usage → work loop → feedback. Each step has a command, expected output, and validation. A project following this chain goes from "I know nothing about the second brain" to "I'm fully integrated and feeding knowledge back."
@@ -216,7 +236,7 @@ Each step is independent. To undo:
 - [ ] At least one contribution back to the second brain
 - [ ] `gateway what-do-i-need` shows your declared identity (not "unknown")
 
-### First Consumer Walkthrough — OpenArms (2026-04-16)
+### First Consumer Walkthrough — OpenArms (2026-04-16) — HISTORICAL (OpenArms deprecated 2026-12-21)
 
 > [!success] E016 proof — 10/17 steps completed in first live integration session
 >
