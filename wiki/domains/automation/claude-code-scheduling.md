@@ -9,17 +9,61 @@ domain: automation
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-23
 sources:
   - id: src-claude-notebooklm-content-team
     type: youtube-transcript
     file: raw/transcripts/claude-notebooklm-content-team.txt
     title: Claude + NotebookLM = Your 24/7 Content Team
     ingested: 2026-04-08
+  - id: claude-code-docs-scheduled-tasks-2026-12-23
+    type: web
+    url: https://code.claude.com/docs/en/scheduled-tasks
+    title: "Official Claude Code docs — Run prompts on a schedule (/loop, cloud + Desktop scheduled tasks), fetched 2026-12-23"
+  - id: claude-code-docs-routines-2026-12-23
+    type: web
+    url: https://code.claude.com/docs/en/routines
+    title: "Official Claude Code docs — Automate work with scheduled tasks (cloud scheduled tasks, formerly routines), fetched 2026-12-23"
 tags: [claude-code, scheduling, cron, remote-tasks, automation, anthropic-cloud]
 ---
 
 # Claude Code Scheduling
+
+> [!warning] Ground-truth refresh — 2026-12-23 (upstream docs verified live)
+> This page was frozen at 2026-04-10, when "remote tasks" was the new name for cloud
+> scheduling. Official Claude Code docs (fetched 2026-12-23 from
+> code.claude.com/docs/en/scheduled-tasks and /en/routines) show the landscape has
+> moved; the historical content below is retained verbatim per adding≠discarding.
+>
+> **What changed upstream:**
+> - **Naming/renames**: "remote tasks" → **cloud scheduled tasks**, "formerly routines".
+>   The earlier name survives in `claude.ai/code/routines`, the `/routines` CLI alias,
+>   and API surfaces (`/fire` endpoint, beta header).
+> - **Three scheduling surfaces, not two** (official comparison table): **Cloud**
+>   (Anthropic-managed, or your org's self-hosted environment), **Desktop scheduled
+>   tasks** (on your machine, persistent, no open session needed), and **`/loop`**
+>   (session-scoped bundled skill for in-session polling). The page's local-cron mode
+>   is now superseded by Desktop scheduled tasks as the local persistent option; `/loop`
+>   is session-scoped and only restored on `--resume`/`--continue`.
+> - **Triggers now multi-modal**: a cloud scheduled task can combine **Schedule**
+>   (recurring or one-off), **API** (HTTP POST to the task's endpoint with bearer
+>   token), and **GitHub** (repo events like `pull_request.opened`) triggers; a task
+>   needs no schedule at all if it has API/GitHub triggers.
+> - **Availability/limits** (answers two Open Questions below): Pro/Max/Ultra/Team/
+>   Enterprise plans; create at claude.ai/code/routines or `/schedule` (requires
+>   claude.ai subscription login, not Console API key). Hourly caps: scheduled runs
+>   100/hr per account; Run-now + API fires 30/hr per task; no overage on caps.
+>   Minimum interval: 1 hour (cloud), 1 minute (`/loop`).
+> - **Secrets** (answers Open Question below): API keys for a run are stored as
+>   **network secrets** in the cloud environment, not as plain env vars (env vars are
+>   visible to anyone with environment access).
+> - **Failure handling** (answers Open Question below): runs record outcomes
+>   Succeeded/Failed/Cancelled in task History; over-limit runs wait for reset;
+>   no built-in auto-retry — **Run now** or the next schedule is the retry.
+> - **Off-peak claim unverified**: the docs fetched 2026-12-23 contain no peak/off-peak
+>   usage-multiplier program; search of the docs site returned only rolling
+>   session/weekly/Opus/Sonnet limits and optional usage credits. Treat the
+>   off-peak section below as a historical (2026-04) claim pending re-verification.
 
 ## Summary
 
@@ -67,12 +111,20 @@ Anthropic offers usage multipliers based on time of day. From a scheduling persp
 
 ## Open Questions
 
-- How does the remote task feature handle secrets and authentication (e.g., the NotebookLM Google account login) when running on Anthropic Cloud? (Requires: Anthropic remote tasks documentation or direct testing; authentication in headless cloud environments is not covered by existing wiki pages)
-- What are the cost implications of remote tasks on Anthropic Cloud? (Requires: Anthropic pricing documentation for remote task execution)
-- What is the maximum frequency for scheduled tasks, and are there rate limits? (Requires: Anthropic documentation on scheduling constraints)
-- Will the off-peak 2x usage become permanent or remain promotional? (Requires: Anthropic pricing updates)
+- ~~How does the remote task feature handle secrets and authentication (e.g., the NotebookLM Google account login) when running on Anthropic Cloud?~~ **Answered 2026-12-23**: keys for APIs called during a run are stored as network secrets in the cloud environment (env vars are visible to everyone with environment access); see ground-truth banner. (Original: Requires: Anthropic remote tasks documentation or direct testing; authentication in headless cloud environments is not covered by existing wiki pages)
+- ~~What are the cost implications of remote tasks on Anthropic Cloud?~~ **Answered 2026-12-23**: cloud scheduled tasks draw subscription usage like interactive sessions (claude.ai/settings/usage); optional metered usage-credits overage; hourly caps (100 scheduled runs/hr account, 30 Run-now+API/hr per task) with no overage. (Original: Requires: Anthropic pricing documentation for remote task execution)
+- ~~What is the maximum frequency for scheduled tasks, and are there rate limits?~~ **Answered 2026-12-23**: minimum interval 1 hour (cloud) / 1 minute (Desktop, /loop); hourly limits per above. (Original: Requires: Anthropic documentation on scheduling constraints)
+- Will the off-peak 2x usage become permanent or remain promotional? **Re-framed 2026-12-23**: the official docs fetched that day contain no off-peak program at all — the premise itself needs re-verification against Anthropic pricing/support pages before this question is meaningful. (Original: Requires: Anthropic pricing updates)
 
 ## Answered Open Questions
+
+### How does the cloud task handle secrets (2026-12-23 docs)
+
+Per code.claude.com/docs/en/routines (fetched 2026-12-23): environment variables are visible to anyone who uses the environment; for Anthropic-hosted environments, API keys Claude calls during a run must be stored as **network secrets** in the cloud environment settings. Third-party logins (e.g., a Google/NotebookLM account) ride on the connectors you attach to the task, and anything the task does through your connected GitHub identity appears as you.
+
+### Failure handling and retry (2026-12-23 docs)
+
+Per the same page: each finished run's History row is labelled Error/Cancelled or unlabelled (success); outcomes are how the session ended, not whether the work completed — open the transcript to judge. There is no automatic retry: a failed run is retried via **Run now** on the detail page or by waiting for the next scheduled run (the page notes a failed run may have no session to open). Over-limit scheduled runs queue until the hourly limit resets. This confirms and refines the inference below: upstream ships observability (History + status filters) but leaves bounded-retry policy to the user's own orchestration.
 
 ### What happens when a scheduled task fails — is there retry logic, error reporting, or graceful degradation?
 
