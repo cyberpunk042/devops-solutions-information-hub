@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-23
 sources:
   - id: src-openfleet-local
     type: documentation
@@ -22,10 +22,34 @@ sources:
     url: https://levelup.gitconnected.com/building-claude-code-with-harness-engineering-d2e8c0da85f0
     title: Building Claude Code with Harness Engineering
     ingested: 2026-04-08
+  - id: note-ground-truth-refresh-2026-12-23
+    type: observation
+    project: sovereign-os
+    path: profiles/orchestration/ + /etc/sovereign-os/active-runtime-profile + gateway /v1/models :8081-:8085
+    title: Live ground-truth probe 2026-12-23 — sovereign-os orchestration profiles, active profile, gateway tiers
+    ingested: 2026-12-23
 tags: [orchestration, ai-agents, multi-agent, deterministic-brain, sub-agent, delegation, plan-execute-review, fleet-management, harness-engineering, openfleet]
 ---
 
 # Agent Orchestration Patterns
+
+> [!warning] Ground-truth refresh — 2026-12-23
+> This page was frozen at 2026-04-10 and describes OpenFleet's fleet as if live.
+> Ground truth re-verified 2026-12-23: **OpenFleet is NOT present on this box**
+> (see [[openfleet|OpenFleet]] membership banner 2026-12-21/22). The live
+> orchestration substrate on SAIN-01 is **sovereign-os**: 30 declarative
+> orchestration profiles under `~/sovereign-os/profiles/orchestration/`,
+> active runtime profile `qwen4-nvfp4-dual-candidate`
+> (`/etc/sovereign-os/active-runtime-profile`), gateway tiers serving by ROLE
+> (:8081 pulse/bitnet-1.58, :8082 gpu-logic/Qwen4-GGUF, :8083 gpu-oracle/
+> Qwen4-NVFP4 vLLM 512K ctx, :8084/:8085 embed+rerank) probed live 2026-12-23.
+> The structural patterns on this page (deterministic brain, bounded sub-agent
+> dispatch, plan-execute-review, mechanically-enforced guardrails) remain valid
+> and are now instantiated by sovereign-os's profile/gateway layer rather than
+> OpenFleet's 12-step cycle. All content below is retained verbatim as the
+> historical record (adding ≠ discarding); OpenFleet specifics (10-agent fleet,
+> 30-second cycle, two-board sync) describe the historical OpenFleet design,
+> not current machine state.
 
 ## Summary
 
