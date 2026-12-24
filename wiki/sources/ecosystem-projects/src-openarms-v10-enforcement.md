@@ -9,7 +9,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-24
 sources:
   - id: openarms-behavior-review
     type: documentation
@@ -23,10 +23,32 @@ sources:
     type: documentation
     file: raw/articles/openarms-methodology-scan.md
     description: Full OpenArms methodology scan (745 lines)
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [openarms, enforcement, hooks, agent-behavior, v10, infrastructure, source-synthesis]
 ---
 
 # Synthesis — OpenArms v10 — Infrastructure Enforcement and Agent Behavior
+
+> [!warning] Ecosystem-membership update — 2026-12-24
+> **OpenArms is deprecated and no longer present on this box.** Ground truth
+> probed 2026-12-24 (filesystem): `~/OpenArms` and `~/openfleet` are absent;
+> OpenArms was retired per operator directive 2026-12-21 (verbatim:
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"* — raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+> Everything below is retained verbatim per adding≠discarding: it is **historical
+> evidence from a live project scan (2026-04-12/13), not current ecosystem state**.
+> The enforcement findings (instructions 25% vs infrastructure 100%, the 6+1
+> behavioral failure classes, model-aware validation) remain valid design evidence
+> — but any "as of now" claim about OpenArms is superseded. This hub now anchors
+> the enforcement/harness lineage on **sovereign-os + selfdef**. See
+> [[wiki-backlog-pattern|Wiki Backlog Pattern]] for the same 2026-12-24 banner on
+> the backlog-pattern lineage, and [[src-openarms-openfleet-scan-2026-04-12|OpenArms +
+> OpenFleet Scan (2026-04-12)]] for the side-by-side snapshot.
+
 ## Summary
 
 OpenArms v10 proves that infrastructure enforcement achieves 100% stage boundary compliance where instructions achieved 25%, but reveals that 6 behavioral failure classes persist even with perfect infrastructure — producing only a 20% clean completion rate (1 of 5 runs need no manual fixes). The evolution from v1→v10 documents the complete journey from prompt-based rules to hooks, commands, harness-owned loops, and model-aware validation, providing quantified evidence at every step.

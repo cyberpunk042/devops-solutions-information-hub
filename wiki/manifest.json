@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T19:04:44.745793+00:00",
+  "generated": "2026-12-24T20:34:59.859561+00:00",
   "stats": {
     "pages": 1332,
     "domains": 27,
@@ -43291,8 +43291,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T13:56:06-0500",
-      "updated": "2026-12-24T13:56:06-0500",
+      "created": "2026-12-24T15:26:11-0500",
+      "updated": "2026-12-24T15:26:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45172,8 +45172,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T13:56:06-0500",
-      "updated": "2026-12-24T13:56:06-0500",
+      "created": "2026-12-24T15:26:11-0500",
+      "updated": "2026-12-24T15:26:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -64339,7 +64339,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "openarms",
@@ -64368,6 +64368,13 @@
           "type": "documentation",
           "file": "raw/articles/openarms-methodology-scan.md",
           "description": "Full OpenArms methodology scan (745 lines)"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": "",
@@ -81850,7 +81857,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-13",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "models",
@@ -81860,7 +81867,15 @@
         "spine",
         "entry-point"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "live-vault-model-page-census-2026-12-24",
+          "type": "observation",
+          "project": "research-wiki",
+          "path": "wiki/spine/models/",
+          "description": "Filesystem census 2026-12-24: 17 model pages under wiki/spine/models/ (agent-config 4, depth 5, ecosystem 3, foundation 3, quality 2); model-per-project-assistant-profile.md (created 2026-05-09) + per-project-assistant-profile-standards.md were never registered on this page."
+        }
+      ],
       "layer": "spine",
       "maturity": "growing",
       "derived_from": [],
