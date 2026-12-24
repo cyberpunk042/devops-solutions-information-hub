@@ -9,7 +9,7 @@ domain: knowledge-systems
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-23
 sources:
   - id: src-lightrag-docs
     type: documentation
@@ -22,10 +22,26 @@ sources:
     path: CLAUDE.md
     title: OpenFleet — LightRAG Integration
     ingested: 2026-04-08
+  - id: src-lightrag-live-2026-12-23
+    type: documentation
+    url: https://github.com/HKUDS/LightRAG
+    title: "HKUDS/LightRAG — live repo state (GitHub API, release notes v1.5.6–v1.5.9rc2, raw README; fetched 2026-12-23)"
+    ingested: 2026-12-23
 tags: [lightrag, rag, knowledge-graph, entity-extraction, graph-retrieval, vector-search, hybrid-search, mcp, openfleet]
 ---
 
 # LightRAG
+
+> [!info] Dated update — 2026-12-23: upstream moved fast since this page froze (v1.5.6→v1.5.9rc, 5 query modes, first-party CLI + MCP)
+> This page froze on 2026-04-10. Ground-truth check 2026-12-23 (GitHub API + release notes + raw README, https://github.com/HKUDS/LightRAG; PyPI for version numbers):
+> - **Scale + cadence**: repo ~41.3k stars, last push 2026-12-22. Stable latest **v1.5.8** (2026-11-23); release candidates **v1.5.9rc1** (2026-12-06) and **v1.5.9rc2** (2026-12-09). Between v1.5.6 (2026-08-06) and v1.5.8 the project added: **PGTableGraphStorage** — a PostgreSQL-native graph backend with no Apache AGE dependency, making PostgreSQL a single all-in-one backend for all storage types (v1.5.6); **RAGAS evaluation + Langfuse tracing** integration; **OpenSearch** as a unified storage backend (2026-03); a **setup wizard** with local embedding/reranker/storage deployment via Docker (2026-03); **role-specific LLM configuration** — 4 independent roles: EXTRACT, QUERY, KEYWORDS, VLM (2026-05); **RAG-Anything merged in** — multimodal parsing via MinerU/Docling services (2026-05); selectable **text-chunking strategies** — Fix, Recursive, Vector, Paragraph, custom (2026-05); **Smart Heading** recognition for poorly-formatted DOCX (2026-07, extended in v1.5.9rc2); and an end-user-facing **`/workspace` WebUI entry** — query-only chat surface with customizable branding, vs the `/webui` admin console (v1.5.7).
+> - **Five query modes, and `mix` is the default** — superseding this page's four-mode table and its "Hybrid/Mix with reranking" framing: `local` (entity-centric), `global` (relationship-centric), `hybrid` (local+global merge), `naive` (chunks only, no graph), and `mix` — the **default** mode, merging local + global + naive retrieval. Reranking (recommended local `BAAI/bge-reranker-v2-m3`) can be enabled at query time and adds ~1–2s latency; unlike the embedding model, the reranker can be changed at any time.
+> - **First-party client CLI + MCP server (v1.5.9 RCs)** — superseding the page's MCP framing, which described only OpenFleet's custom `daniel-lightrag-mcp` (22 tools): upstream now ships **`lightrag`**, a REST client for a running `lightrag-server` (one JSON document per command, meaningful exit codes — built for scripts, CI, and coding agents), published standalone as **`lightrag-cli`** (single dependency: aiohttp). `pip install 'lightrag-cli[mcp]'` adds **`lightrag-mcp`**, a stdio MCP adapter exposing **10 read-only tools by default** (server/pipeline status, query with references, raw retrieval, graph label search + subgraph, document listing/status/failures/accepted-types); the two write tools are off until `--allow-write` / `LIGHTRAG_MCP_ALLOW_WRITE=true`. Delete/clear are never exposed over MCP.
+> - **Embedding-lock claim refined, not just "vector table recreation"**: v1.5.8 added a **configuration storage** (KV namespace holding per-workspace embedding baselines). Changing the embedding model on an existing workspace now **refuses startup** instead of failing silently (old behavior could serve wrong neighbours or an empty vector space). The documented switch path is **`lightrag-rebuild-vdb`** (rebuild vectors from graph + chunks) — the README explicitly says not to delete vector tables or the working directory as a substitute. v1.5.9rc1 additionally counts embedding tokens with the embedding model's **own tokenizer** (`EMBEDDING_TOKENIZER` setting; fixes ~1.3x undercount for bge-m3/multilingual-e5/jina-v3) and makes ingestion **survive provider rate limits** (waits out 429s honoring Retry-After; partial-flush recovery with backoff).
+> - **Offline migration tooling (v1.5.9rc2)**: `python -m lightrag.tools.migrate_kv_storage` moves a workspace from JSON files to PostgreSQL without re-indexing (documents, chunks, recovery anchors, status as one unit; graph/vectors/config have their own migration tools).
+> - **Security note the page predates**: `lightrag-server` binds 0.0.0.0 with auth off by default; upstream now warns to bind private or set `LIGHTRAG_API_KEY` / `AUTH_ACCOUNTS` + `TOKEN_SECRET` before any shared-network start (v1.5.9rc1 also hardens CORS to same-origin defaults, revokes tokens on account changes, and bounds untrusted input sizes).
+> OpenFleet-side facts on this page (port 9621, 1,545 entities / 2,295 relationships, kb_sync.py bypass, daniel-lightrag-mcp's 22 tools) describe the OpenFleet deployment as of its last verification and are **not** re-verified here — treat them as historical deployment state, not upstream current state. The OpenFleet page was refreshed 2026-12-21 and still carries those numbers.
+> All historical content below is retained verbatim (adding ≠ discarding); where the update above supersedes a statement, read the dated banner as authoritative.
 
 ## Summary
 

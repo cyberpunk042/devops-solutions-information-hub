@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:05:19.319698+00:00",
+  "generated": "2026-12-24T03:20:09.830757+00:00",
   "stats": {
     "pages": 1322,
     "domains": 26,
@@ -14079,7 +14079,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "claude-code",
@@ -14096,6 +14096,18 @@
           "file": "raw/transcripts/claude-notebooklm-content-team.txt",
           "title": "Claude + NotebookLM = Your 24/7 Content Team",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "claude-code-docs-scheduled-tasks-2026-12-23",
+          "type": "web",
+          "url": "https://code.claude.com/docs/en/scheduled-tasks",
+          "title": "Official Claude Code docs \u2014 Run prompts on a schedule (/loop, cloud + Desktop scheduled tasks), fetched 2026-12-23"
+        },
+        {
+          "id": "claude-code-docs-routines-2026-12-23",
+          "type": "web",
+          "url": "https://code.claude.com/docs/en/routines",
+          "title": "Official Claude Code docs \u2014 Automate work with scheduled tasks (cloud scheduled tasks, formerly routines), fetched 2026-12-23"
         }
       ],
       "layer": 2,
@@ -18543,7 +18555,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-05-15",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -18573,6 +18585,13 @@
           "type": "documentation",
           "url": "https://docs.kernel.org/driver-api/vfio.html",
           "title": "Linux kernel VFIO documentation"
+        },
+        {
+          "id": "host-ground-truth-2026-12-23",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os/active-runtime-profile",
+          "description": "Live read of ai-workstation 2026-12-23: active profile qwen4-nvfp4-dual-candidate; nvidia-smi + lspci -nn show RTX PRO 6000 Blackwell Max-Q (10de:2bb4, group 14) + RTX 5090 (10de:2b85, group 16) + RTX 4090 (10de:2684, audio 10de:22ba, group 18) all host-resident on nvidia driver; /proc/cmdline has no vfio-pci.ids and no amd_iommu=on iommu=pt \u2014 VFIO opt-in, not applied."
         }
       ],
       "layer": 2,
@@ -19917,7 +19936,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-23",
       "last_reviewed": "",
       "tags": [
         "lightrag",
@@ -19945,6 +19964,13 @@
           "path": "CLAUDE.md",
           "title": "OpenFleet \u2014 LightRAG Integration",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "src-lightrag-live-2026-12-23",
+          "type": "documentation",
+          "url": "https://github.com/HKUDS/LightRAG",
+          "title": "HKUDS/LightRAG \u2014 live repo state (GitHub API, release notes v1.5.6\u2013v1.5.9rc2, raw README; fetched 2026-12-23)",
+          "ingested": "2026-12-23"
         }
       ],
       "layer": 2,
@@ -43052,8 +43078,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T19:55:52-0500",
-      "updated": "2026-12-23T19:55:52-0500",
+      "created": "2026-12-23T22:10:52-0500",
+      "updated": "2026-12-23T22:10:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44792,8 +44818,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T19:55:52-0500",
-      "updated": "2026-12-23T19:55:52-0500",
+      "created": "2026-12-23T22:10:52-0500",
+      "updated": "2026-12-23T22:10:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
