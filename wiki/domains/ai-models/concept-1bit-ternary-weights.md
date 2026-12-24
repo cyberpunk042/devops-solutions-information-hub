@@ -12,7 +12,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-05-15
+updated: 2026-12-24
 sources:
   - id: src-bitnet-b158-ternary-llm
     type: wiki
@@ -26,6 +26,12 @@ sources:
     type: wiki
     file: "wiki/sources/src-sain-01-sovereign-node-spec.md"
     title: "Synthesis — SAIN-01 Sovereign AI Node Master Specification"
+  - id: note-ground-truth-refresh-2026-12-24
+    type: observation
+    project: sovereign-os
+    path: scripts/pulse/build-bitnet.sh + profiles/orchestration/*.yaml + /etc/sovereign-os/active-runtime-profile + gateway /v1/models :8081 + ps
+    title: Live ground-truth probe 2026-12-24 — ternary/Pulse deployment state on SAIN-01
+    ingested: 2026-12-24
 tags:
   - ai-models
   - quantization
@@ -44,6 +50,46 @@ tags:
 ---
 
 # 1-bit Ternary Weights
+
+> [!warning] Ground-truth refresh — 2026-12-24
+> This page froze at 2026-05-15 describing ternary/Pulse as SAIN-01 spec-stage
+> design. The design has since become **live deployment reality** on this box,
+> with one runtime substitution worth recording. Verified 2026-12-24 against
+> the live host (read-only):
+>
+> - **The CPU premise held.** SAIN-01 is the Ryzen 9 9900X host
+>   (`/proc/cpuinfo`: "AMD Ryzen 9 9900X 12-Core Processor"); the GPU fleet is
+>   now three cards — RTX PRO 6000 Blackwell Max-Q 96 GB + RTX 5090 32 GB +
+>   RTX 4090 24 GB (`nvidia-smi`) — the page's "Blackwell host + 4090" asymmetry
+>   scaled up, not replaced.
+> - **Pulse is serving live.** Gateway `:8081` answers `/v1/models` with
+>   `microsoft__bitnet-b1.58-2B-4T-gguf/ggml-model-i2_s.gguf` and completes
+>   chat requests (probed 2026-12-24). The serving process is
+>   `llama-server -m …/ggml-model-i2_s.gguf --port 8081 -t 12 --jinja --chat-template-file
+>   /opt/sovereign-os/config/inference/bitnet-chat-template.jinja`.
+> - **Runtime substitution (delta vs this page):** the live Pulse endpoint is
+>   BitNet's **vendored llama.cpp `llama-server`** (I2_S kernel), NOT native
+>   `bitnet-cli`/`bitnet.cpp`-proper. `~/sovereign-os/scripts/pulse/build-bitnet.sh`
+>   installs both (`bitnet-cli` plus `llama-server` as "Pulse's HTTP endpoint",
+>   per its own comment); `/usr/local/bin/bitnet-cli` exists (built 2026-08-20)
+>   but the live process is llama-server. Commit 9f137ae2 (2026-08-20) "default
+>   to the -gguf model variant (safetensors can't serve)" records why: the
+>   catalog's 849.8M-param `-gguf` entry (Dec 2025 HF update, 4T tokens) is the
+>   servable artifact.
+> - **Orchestration binding:** 30 declarative profiles under
+>   `~/sovereign-os/profiles/orchestration/`; several bind the pulse tier
+>   (`engine: bitnet.cpp`, `BitNet-b1.58-3B`, `core_mask: "0-7"` — e.g.
+>   full-orchestration.yaml, coding-focus.yaml); active runtime profile
+>   `qwen4-nvfp4-dual-candidate` (`/etc/sovereign-os/active-runtime-profile`).
+>   The spec's CCD-0/`0xfff` pin is expressed in profiles as `core_mask: "0-7"`.
+> - **I2_S question answered (deployment fact):** the page's open question
+>   "TL2 or I2_S?" resolves operationally — **I2_S is the deployed default**
+>   (`ggml-model-i2_s.gguf`), consistent with the page's own note that I2_S is
+>   the lossless path; TL2-vs-I2_S *throughput* comparison remains unmeasured.
+>
+> All content below is retained verbatim as the historical record
+> (adding ≠ discarding); SAIN-01-spec-stage framing describes the May-2025
+> design, not current machine state.
 
 ## Summary
 
