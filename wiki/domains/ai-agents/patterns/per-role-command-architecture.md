@@ -7,7 +7,7 @@ domain: ai-agents
 status: synthesized
 confidence: medium
 created: 2026-04-09
-updated: 2026-04-10
+updated: 2026-12-24
 layer: 2
 maturity: growing
 sources:
@@ -23,10 +23,30 @@ sources:
     file: raw/articles/backnotpropplannotator.md
     title: Plannotator — Interactive Plan & Code Review for AI Agents
     ingested: 2026-04-09
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [slash-commands, per-role, commands, workflow, developer-experience, methodology, skills, hooks, plannotator, automation, execution-modes, ecosystem-sharing]
 ---
 
 # Per-Role Command Architecture
+
+> [!warning] Membership note — 2026-12-24
+> This page names **openfleet, AICP, DSPD, and devops-control-plane** as the
+> ecosystem the per-role command distribution would serve. Ground-truth re-probe
+> 2026-12-24: none of those four are present on this box (`~/openfleet`,
+> `~/aicp`, `~/devops-control-plane` absent; filesystem sweep 2026-12-22), and
+> adjacent **OpenArms** is **deprecated** per operator directive 2026-12-21
+> (verbatim, raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. The per-role command *pattern* (role taxonomy, scope model, hooks
+> mode-switching, distribution problem) is framework-level knowledge and remains
+> applicable; the live multi-agent surface on this box is OpenClaw + sovereign-os
+> tooling. Named-project references below are historical/architectural record
+> only (adding ≠ discarding) — do NOT treat them as live ecosystem members or
+> integration targets.
 
 ## Summary
 

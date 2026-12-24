@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-24
 sources:
   - id: src-harness-engineering-article
     type: article
@@ -22,10 +22,33 @@ sources:
     path: CLAUDE.md
     title: OpenFleet — Local Project Documentation
     ingested: 2026-04-08
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags: [rework-prevention, planning, quality-gates, spec-compliance, agent-behavior, harness-engineering, openfleet, test-driven, context-management, cost-of-rework]
 ---
 
 # Rework Prevention
+
+> [!warning] Membership note — 2026-12-24
+> This page cites **OpenFleet** throughout as the worked example of fleet-level
+> rework economics (cascade multiplier, upstream quality gating, audit ledger).
+> Ground-truth re-probe 2026-12-24: OpenFleet is **absent from this box**
+> (`~/openfleet` does not exist; ecosystem sweep 2026-12-22 confirmed the same
+> for AICP and devops-control-plane), and the adjacent **OpenArms** ecosystem
+> member is **deprecated** per operator directive 2026-12-21 (verbatim,
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. The four-layer prevention doctrine, the compound-cost model, and the
+> hard-gate-vs-soft-gate analysis below are framework-level knowledge validated
+> by the surveyed design evidence and remain applicable; the live orchestration
+> substrate on this box is **sovereign-os** (see
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> model profile]]). All OpenFleet/AICP/DSPD/devops-control-plane references below
+> are historical/architectural record only (adding ≠ discarding) — do NOT treat
+> them as live integration targets.
 
 ## Summary
 
