@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-24
 sources:
   - id: src-shanraisshan-claude-code-best-practice
     type: documentation
@@ -23,10 +23,58 @@ sources:
     file: raw/transcripts/18-claude-code-token-hacks-in-18-minutes.txt
     title: 18 Claude Code Token Hacks in 18 Minutes
     ingested: 2026-04-08
+  - id: obs-ground-truth-2026-12-24
+    type: observation
+    url: https://github.com/shanraisshan/claude-code-best-practice
+    title: Live upstream re-probe (GitHub API + README + anthropics/claude-code releases + host claude --version), 2026-12-24
+    ingested: 2026-12-24
 tags: [claude-code, best-practices, orchestration, plan-mode, subagents, skills, commands, hooks, workflows, prompting, git, debugging, development-workflow]
 ---
 
 # Claude Code Best Practices
+
+> [!warning] Ground-truth refresh — 2026-12-24 (layered, historical text retained verbatim per adding≠discarding)
+> This synthesis froze 2026-04-13. Re-probed live upstream 2026-12-24; the core
+> doctrine below still holds and is now **better supported**, but the ecosystem
+> numbers and some mechanisms have moved on:
+>
+> - **Convergence is stronger, not weaker.** The upstream repo (shanraisshan/
+>   claude-code-best-practice, ~75.6k stars, 7.3k forks, last push 2026-12-24)
+>   now states outright: *"All major workflows converge on the same architectural
+>   pattern: Research → Plan → Execute → Review → Ship"* — this page's central
+>   claim, independently re-confirmed by the source itself. The credited
+>   framework list has grown past this page's "10 frameworks": it now names
+>   Jesse Kriss (Superpowers), Affaan Mustafa (ECC/everything-claude-code),
+>   Garry Tan (gstack), Dex Horthy (HumanLayer), Kieran Klaassen (Compound Eng),
+>   Tabish Gilani (OpenSpec), Brian McAdams (BMAD), Lex Christopherson (GSD),
+>   Matt Pocock (Skills), Dani Avila (CC Templates), Dan Shipper (Every),
+>   Andrej Karpathy (AutoResearch), Peter Steinberger (OpenClaw), Sigrid Jin
+>   (claw-code), and Yeachan Heo (oh-my-claudecode) among others.
+> - **New first-party surface: auto mode** (docs: permission-modes#eliminate-
+>   permission-prompts-with-auto-mode). Upstream now advises auto mode over
+>   `--dangerously-skip-permissions`: a model-based classifier judges each
+>   command safe → auto-approve; risky → pause and ask. Shift+Tab cycles
+>   Ask → Plan → Auto. This is a productized version of this page's
+>   "permission-routing hooks" pattern — enforcement moved from user hooks into
+>   the harness itself (the v2.1.x release line still iterates on it, e.g.
+>   v2.1.358 2026-12-24 hardens the Windows Git-Bash `rm` check).
+> - **Cross-model QA is now an explicit workflow**: Plan in Claude, QA-review in
+>   Codex via a manual two-terminal flow (upstream `cross-model-workflow` doc).
+>   Echoes this page's multi-agent review guidance with a concrete second
+>   vendor.
+> - **`context: fork` is documented first-party**, with an added `agent:` field
+>   to pin the subagent type — this page's ~100-line fork rule remains the
+>   practical guidance.
+> - **Host ground truth (2026-12-24):** installed CLI is claude 2.1.337
+>   (`claude --version`); latest upstream release v2.1.358 (2026-12-24) — the
+>   2.x line ships near-daily, so version-specific tactics age fast (this page's
+>   own "review tactical on major releases" rule applies).
+> - Hooks lifecycle detail (35 events, 5 handler types, changed defer semantics)
+>   is covered by the refreshed [[hooks-lifecycle-architecture]] page — consult
+>   it rather than this page for current hook mechanics.
+> Sources: GitHub API + README of shanraisshan/claude-code-best-practice,
+> anthropics/claude-code releases API, code.claude.com docs, and host
+> `claude --version` (fetched 2026-12-24).
 
 ## Summary
 
