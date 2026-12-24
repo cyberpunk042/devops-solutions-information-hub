@@ -7,7 +7,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-09
-updated: 2026-04-10
+updated: 2026-12-23
 layer: 2
 maturity: growing
 sources:
@@ -17,10 +17,27 @@ sources:
     file: raw/articles/claude-code-hooks-reference.md
     title: Claude Code Hooks Reference — Full Research
     ingested: 2026-04-09
+  - id: src-claude-code-hooks-reference-live-2026-12-23
+    type: documentation
+    url: https://code.claude.com/docs/en/hooks
+    title: "Claude Code Hooks Reference — live official docs (fetched 2026-12-24 04:04 UTC)"
+    ingested: 2026-12-23
 tags: [hooks, lifecycle, claude-code, pre-tool-use, post-tool-use, session-hooks, composition, stage-gating, context-injection, blocking-pattern, reverse-hook, subagent, compaction, harness-engineering]
 ---
 
 # Hooks Lifecycle Architecture
+
+> [!info] Dated update — 2026-12-23: upstream hook surface grew from 26 events / 4 handler types to 35 events / 5 handler types, and `defer` semantics changed
+> This page froze on 2026-04-10. Ground-truth check 2026-12-23 against the live official reference (https://code.claude.com/docs/en/hooks, fetched 2026-12-24 04:04 UTC):
+> - **35 events, not 26.** Nine events postdate the page: `Setup` (one-time prep under `--init-only` / `--init` / `--maintenance` in `-p` mode), `UserPromptExpansion` (blockable; a user-typed command expanding into a prompt), `PreSkillShellCommand` (blocking; runs before a skill's injected shell command), `PostToolBatch` (after a batch of parallel tool calls resolves; blocks the loop before the next model call), `Interrupt` (an interrupt ends the turn), `MessageDisplay` (display-only, while assistant text streams), `DirectoryAdded` (`/add-dir` or SDK `register_repo_root`), `PreModelSwitch` (blocking; before a requested model switch) and `PostModelSwitch` (async; after the session's model changes, including Claude-initiated restore-on-resume). The page's "no agent boundary is left uncovered" claim holds a fortiori.
+> - **Five handler types, not four.** `type: "mcp_tool"` was added — a hook can call a tool on a configured MCP server. Also: hooks can be declared in **skill and subagent frontmatter** (not just settings files), plugins can register **JavaScript function hooks** ("mods"), and hooks now run in terminal, IDE extensions, the Desktop app, and cloud sessions (cloud sessions do not read local `~/.claude/settings.json`).
+> - **`defer` no longer means "pass to next hook in chain."** Current semantics: `permissionDecision: "defer"` **ends the turn so the tool call can be resumed later**, and requires non-interactive `-p` mode — it exists for Agent-SDK/subprocess integrations that pause Claude at a tool call and resume where it left off. Multi-hook precedence is now explicit: `deny` > `defer` > `ask` > `allow`. The page's "defer = hook composition chains" framing is superseded (composition is what `matcher` groups + parallel handlers already provide).
+> - **Blocking surface expanded.** Exit code 2 / block now also works on `UserPromptExpansion`, `PreSkillShellCommand`, `PostToolBatch`, `PreCompact`, `PreModelSwitch`, `Elicitation`, `ElicitationResult`, and fails `WorktreeCreate`/`WorktreeRemove` on any non-zero exit. `PermissionRequest` no longer reads exit 2 as a decision (deny via the `decision` object instead) — a change from the page's blocking-pattern list.
+> - **New handler fields the page predates:** `once` (skill-frontmatter hooks self-remove after first successful run; failure/exit-2/timeout leaves them in place), `asyncRewake` (background hook wakes Claude on exit 2 with its stderr as a system reminder), `args` (exec form — no shell), `terminalSequence` (allowlisted OSC sequences for notifications, since hooks have no `/dev/tty`), and `PermissionDenied`'s `retry: true` (tells the model it may retry a denied call).
+> - **Operational limits now documented:** command/HTTP/MCP hook timeout default **600 s**; `additionalContext`/`systemMessage`/`initialUserMessage`/plain-stdout capped at **10,000 chars** (overspill saved to a session-dir file with a 2,000-char preview); matching hooks run **in parallel**, with prompt/agent hooks throttled to 12 concurrent; identical handlers across settings files deduplicate. `if` holds exactly one permission rule (no `&&`/`||`/lists) and is only evaluated on tool-family events — on other events a hook with `if` set does not run.
+> - **Scope-hierarchy refinement:** the page's five layers (user → project → local → plugins → policies) are now formalized as **merge, not replace** — user/project/local/plugin hooks add without removing managed ones. Administrators get `allowManagedHooksOnly` in managed settings to block user/project/local/plugin hooks entirely (with `enabledPlugins` exemptions), the org-enforcement substrate this page recommended for shared cross-project guardrails — it is now a shipped setting.
+> - **Matcher syntax widened:** comma is now an accepted list separator alongside `|` (and `,`-lists on most events); regex path unchanged (unanchored `RegExp.test`). Bash `if` matching inspects subcommands inside `$()`/backticks and strips leading `VAR=value` assignments — but the docs stress `if` is best-effort: enforce real allow/deny via the permission system, not hooks. This tempers the page's "impossible to violate" claim: hooks remain the right enforcement surface, but a mis-shaped `if` pattern can skip the handler, so blocking rules should also be backed by permission rules.
+> The page's core architecture — PreToolUse as primary enforcement surface, the Stop/TeammateIdle reverse-hook axis bracketing the task window, context injection, and the 5-hook context-mode selection — is unchanged and still matches the live event table. All historical content below is retained verbatim (adding ≠ discarding); where the update above supersedes a statement, read the dated banner as authoritative.
 
 ## Summary
 
