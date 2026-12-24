@@ -815,3 +815,83 @@ models:
     status: real
     confidence: high
     notes: "HF-API verified 2026-12-22 (sha 8a11e17b, apache-2.0, base_model:finetune:openai/gpt-oss-20b, ~51K downloads, released 2025-09-18). Safety-reasoning finetune of gpt-oss-20b; fits 16GB VRAM. Same bring-your-own-policy safety lane as safeguard-120b."
+
+  # ---- frontier-adjacent code/Qwen line (2026-12-24 registry-hygiene pass — HF-API verified this run) ----
+  # Gap: the sovereign-os catalog + /mnt/vault carry several 2026 real models the
+  # hub registry never entered. All verified via https://huggingface.co/api/models/<repo>
+  # 2026-12-24 ~12:30 UTC; shas + licenses captured per entry.
+  - id: qwen38-27b-gguf
+    name: "Qwen3.8-27B GGUF (Q4_K_M / Q8_0)"
+    family: qwen
+    params: "27B"
+    quantization: int4
+    roles: [chat, coding, agent, reasoning]
+    tiers: [rtx-pro, rtx-4090]
+    source: "https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF"
+    base_model: "Qwen/Qwen3.8-27B"
+    status: real
+    confidence: high
+    context_window: 262144
+    notes: "HF-API verified 2026-12-24 (repo ggml-org/Qwen3.8-27B-GGUF, sha 04022f64, apache-2.0, ~1.22M downloads, created 2026-08-14). Sovereign-os catalog ships Q4_K_M (logic tier) + Q8_0 (oracle tier), operator-must-confirm qualification candidates (operator directive 2026-09-24 dual-GPU qualification; no tool-reliability certification). Vault copies Q4_K_M + Q8_0 resident. This is the base of the Ternary-Bonsai-2/2.5 line."
+  - id: qwen3-coder-30b-a3b-instruct
+    name: "Qwen3-Coder-30B-A3B-Instruct (a.k.a. Qwen3-Coder-32B)"
+    family: qwen
+    params: "30B-A3B"
+    quantization: native
+    roles: [coding, agent, chat]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct"
+    base_model: null
+    status: real
+    confidence: high
+    notes: "HF-API verified 2026-12-24 (repo Qwen/Qwen3-Coder-30B-A3B-Instruct, sha b2cff646, apache-2.0, ~1.48M downloads, created 2025-07-31). Sovereign-os catalog id Qwen3-Coder-32B-Instruct (verified-real, R212 coder-tier addition): 1M-token context, bf16, needs the RTX PRO 6000 for headroom; vault copy resident. Registry name keeps the hub's 32B shorthand mapped to the real 30B-A3B repo."
+  - id: qwen3-coder-next-gguf
+    name: "Qwen3-Coder-Next GGUF (Q6_K)"
+    family: qwen
+    params: "80B"
+    quantization: int8
+    roles: [coding, agent, chat]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/Qwen/Qwen3-Coder-Next-GGUF"
+    base_model: "Qwen/Qwen3-Coder-Next"
+    status: real
+    confidence: high
+    context_window: 262144
+    notes: "HF-API verified 2026-12-24 (repo Qwen/Qwen3-Coder-Next-GGUF, sha b82fb738, apache-2.0, ~70K downloads, created 2026-02-02). Sovereign-os catalog id Qwen3-Coder-Next-Q6_K (oracle-tier qualification candidate, operator directive 2026-09-24; ~64 GiB min VRAM); vault copy resident. Q6_K is one of 4 shards in the repo."
+  - id: qwen36-27b-line
+    name: "Qwen3.6-27B line (BF16 / FP8 / GGUF — dual-agent-autocomplete trio)"
+    family: qwen
+    params: "27B"
+    quantization: fp16
+    roles: [coding, inline-completion, agent]
+    tiers: [rtx-pro, rtx-4090]
+    source: "https://huggingface.co/Qwen/Qwen3.6-27B"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 32768
+    notes: "fp16 = registry's coarsest full-precision slot; the line's real precision spread is BF16 (Dense) + FP8 (Coder). HF-API verified 2026-12-24 — three sovereign-os catalog entries share this base: Qwen3.6-27B-Dense (Qwen/Qwen3.6-27B, sha 1cda14dd, apache-2.0, ~1.13M dl, oracle/bf16), Qwen3.6-27B-Coder (Qwen/Qwen3.6-27B-FP8, sha a56219b8, apache-2.0, ~722K dl, logic/vLLM fp8), GGML-Qwen3.6-27B-Coder (ggml-org/Qwen3.6-27B-GGUF, sha 2a220fd6, apache-2.0, ~122K dl, logic/llama.cpp). All verified-real; operator directive 2026-09-11 dual-agent-autocomplete. The GGUF repo also anchors Ternary-Bonsai-27B-gguf (Qwen3.6-27B base, 2026-07-04) — see prism-ml-ternary-bonsai-27b notes."
+  - id: deepseek-r1-distill-llama-70b-gguf-q4
+    name: "DeepSeek-R1-Distill-Llama-70B GGUF (Q4_K_M)"
+    family: deepseek
+    params: "70B"
+    quantization: int4
+    roles: [reasoning, chat]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF"
+    base_model: "deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+    status: real
+    confidence: high
+    notes: "HF-API verified 2026-12-24 (repo unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF, sha 732dd974, license:llama3.3, ~57K downloads). Sovereign-os catalog ships FP16 (deepseek-ai/DeepSeek-R1-Distill-Llama-70B) + this Q4_K_M; vault copy resident. Distinct from deepseek-r1-ternary-8b (the 8B distill ternary target, base verified 2026-07-02)."
+  - id: qwythos-9b-claude-mythos-5-1m-gguf
+    name: "Qwythos-9B-Claude-Mythos-5-1M GGUF (Q4_K_M)"
+    family: other
+    params: "9B"
+    quantization: int4
+    roles: [chat, reasoning, agent, multimodal]
+    tiers: [rtx-4090, rtx-pro]
+    source: "https://huggingface.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF"
+    base_model: "empero-ai/Qwythos-9B-Claude-Mythos-5-1M"
+    status: real
+    confidence: medium
+    notes: "Sovereign-os catalog ids Qwythos-9B-Claude-Mythos-5-1M + -GGUF (both operator-must-confirm; trial candidate, operator addition 2026-07-24; qwen3.5-family 1M-context multimodal, MTP variants, mmproj included). Vault GGUF copy resident. NOT re-verified against the HF API this pass (empero-ai repo lookup not run 2026-12-24) — status real rests on the sovereign-os catalog's hf_repo_id + resident vault copy; treat confidence accordingly until a live HF check lands."

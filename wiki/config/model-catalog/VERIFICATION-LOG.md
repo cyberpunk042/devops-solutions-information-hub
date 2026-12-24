@@ -370,3 +370,37 @@ HF this pass (searched "Ministral" + "ternary 3B").
 
 Fleet now: 68 models · **29 real · 27 aspirational · 12 unverified** (11 base-
 backed unverified unchanged). `validate_model_catalog`: see run commit.
+
+## 2026-12-24 — thirteenth pass (frontier-adjacent code/Qwen line added; registry synced to sovereign-os reality)
+
+Registry-hygiene run. Checks via HF API direct (`https://huggingface.co/api/models/<repo>`),
+2026-12-24 ~12:30 UTC, plus live ground truth: `/etc/sovereign-os/active-runtime-profile`,
+gateway `/v1/models` :8081-:8085, `~/sovereign-os/models/catalog.yaml`, `/mnt/vault/models/`.
+
+**Gap found:** the sovereign-os catalog + vault carry several 2026 real models the hub
+registry never entered — the Qwen3.6/3.8/3-Coder-Next frontier-adjacent line. The active
+profile is unchanged (`qwen4-nvfp4-dual-candidate`; :8082 gpu-logic Qwen4 GGUF 128K,
+:8083 gpu-oracle Qwen4-35B-A3B-NVFP4 512K vLLM, :8081 BitNet i2_s, :8085 bge-reranker;
+:8084 silent), so those models remain qualification candidates, not serving.
+
+**Additions — 6 new `real` entries** (HF-API verified this pass; shas/licenses in each
+entry's notes):
+
+| catalog id | HF repo | evidence |
+|---|---|---|
+| `qwen38-27b-gguf` | `ggml-org/Qwen3.8-27B-GGUF` | sha 04022f64, apache-2.0, ~1.22M dl; sovereign-os Q4_K_M (logic) + Q8_0 (oracle) candidates; vault copies resident |
+| `qwen3-coder-30b-a3b-instruct` | `Qwen/Qwen3-Coder-30B-A3B-Instruct` | sha b2cff646, apache-2.0, ~1.48M dl; sovereign-os id Qwen3-Coder-32B-Instruct (verified-real, R212); vault resident |
+| `qwen3-coder-next-gguf` | `Qwen/Qwen3-Coder-Next-GGUF` | sha b82fb738, apache-2.0, ~70K dl; sovereign-os Qwen3-Coder-Next-Q6_K oracle candidate; vault resident |
+| `qwen36-27b-line` | `Qwen/Qwen3.6-27B` (+`-FP8`, `ggml-org/Qwen3.6-27B-GGUF`) | shas 1cda14dd / a56219b8 / 2a220fd6, all apache-2.0; sovereign-os dual-agent-autocomplete trio (2026-09-11), all verified-real |
+| `deepseek-r1-distill-llama-70b-gguf-q4` | `unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF` | sha 732dd974, license:llama3.3, ~57K dl; sovereign-os FP16+Q4_K_M; vault resident |
+| `qwythos-9b-claude-mythos-5-1m-gguf` | `empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF` | NOT HF-API re-verified this pass — `status: real` rests on the sovereign-os catalog hf_repo_id + resident vault copy; `confidence: medium` until a live HF check lands |
+
+Schema note: the registry's `KNOWN_QUANT` has no `fp8` slot (validator advisory);
+`qwen36-27b-line` uses `fp16` as the coarsest full-precision category with the
+BF16/FP8 spread documented in its notes. Adding `fp8`/`bf16` to the validator is a
+schema decision left to a later pass/human.
+
+No groups.yaml/profiles.yaml membership changes (additive entries only; wiring into
+tiers is a human/next-pass decision).
+
+Fleet now: 74 models · **35 real · 27 aspirational · 12 unverified**. `validate_model_catalog`: PASS, referential integrity clean, 0 warnings.
