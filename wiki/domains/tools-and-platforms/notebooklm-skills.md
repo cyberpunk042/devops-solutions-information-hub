@@ -9,7 +9,7 @@ domain: tools-and-platforms
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-24
 sources:
   - id: src-claude-world-notebooklm-skill
     type: documentation
@@ -23,10 +23,40 @@ sources:
     file: raw/articles/pleasepromptonotebooklm-skill.md
     title: PleasePrompto/notebooklm-skill
     ingested: 2026-04-08
+  - id: obs-github-api-notebooklm-skill-repos
+    type: web
+    url: https://api.github.com/repos/PleasePrompto/notebooklm-skill
+    title: GitHub API — PleasePrompto/notebooklm-skill + notebooklm-mcp (archived), claude-world/notebooklm-skill v1.4.0 (fetched 2026-12-24)
+    ingested: 2026-12-24
 tags: [notebooklm, claude-code, skills, mcp, browser-automation, content-pipeline, source-grounded]
 ---
 
 # NotebookLM Skills
+
+> [!warning] Ground-truth refresh — 2026-12-24 (evolution-agent, layered per adding≠discarding)
+> This page was frozen at 2026-04-10 and describes both skills as live. Verified
+> against live GitHub (api.github.com + raw READMEs, fetched 2026-12-24) the
+> landscape has shifted:
+> - **PleasePrompto/notebooklm-skill is ARCHIVED** (repo flag `archived: true`,
+>   last push 2026-09-10; README banner: *"This project is no longer maintained.
+>   As of September 2026 the repository is archived: no updates, bug fixes or
+>   support… Feel free to fork."*). Its companion **PleasePrompto/notebooklm-mcp
+>   is also archived** (same push date; 3454 stars). The page's "coexistence of
+>   both skills" analysis below is therefore historical: only the fork path
+>   remains for that side.
+> - **claude-world/notebooklm-skill is alive and matured**: ~520 stars / 69 forks,
+>   not archived, last push 2026-10-21, latest release **v1.4.0** (2026-10-21,
+>   PyPI `notebooklm-skill` + attested artifacts). Its README now documents a
+>   broader surface than the 11-command/13-tool snapshot below: JSON-first core
+>   CLI, **five end-to-end research pipelines** (not just the 4-phase content
+>   pipeline), a 13-tool FastMCP server (now on FastMCP 4 / MCP Python SDK 2.x),
+>   profile-aware auth + Skill installers, built on `notebooklm-py` 0.8.x, with an
+>   explicit "unofficial integration with NotebookLM's web API — Google can change
+>   the service… without notice" caveat (the shared browser-automation risk below,
+>   now confirmed and stated upstream).
+> - Net correction: of the page's "two independent projects", one (PleasePrompto)
+>   is archived-maintenance-ended and one (claude-world) is the actively maintained
+>   survivor. The architectural contrast (pipeline vs. query) remains valid history.
 
 ## Summary
 
