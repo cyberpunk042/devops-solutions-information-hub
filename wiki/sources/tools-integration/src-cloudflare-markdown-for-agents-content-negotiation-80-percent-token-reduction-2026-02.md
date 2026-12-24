@@ -330,7 +330,7 @@ Cloudflare's developer docs reference `llms.txt` and `llms-full.txt` patterns at
 
 ## Backlinks
 
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[Anti-Vendor-Lock-In Lesson]]
 [[Firecrawl Synthesis]]

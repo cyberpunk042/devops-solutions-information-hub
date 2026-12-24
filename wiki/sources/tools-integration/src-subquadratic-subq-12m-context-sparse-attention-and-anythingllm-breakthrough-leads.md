@@ -170,5 +170,5 @@ Within the [[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-ha
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[src-multica-managed-agents-platform|Multica Synthesis]]
 [[src-lfm2-liquid-ai-frontier-small-models-edge-deployment-maxime-labonne|LFM 2 Synthesis]]
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]

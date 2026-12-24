@@ -183,7 +183,7 @@ This milestone delivers the *deadline-absorbed* state. The next natural phase ta
 [[Anti-Vendor-Lock-In Lesson]]
 [[Multi-Layer Compression Lesson]]
 [[Quality-per-Position Lesson]]
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[root-ghostproxy — Identity Profile]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]
 [[E007-openrouter-deadline-de-risk|E007 — OpenRouter Deadline De-Risk (Claude Code CLI → K2.6)]]

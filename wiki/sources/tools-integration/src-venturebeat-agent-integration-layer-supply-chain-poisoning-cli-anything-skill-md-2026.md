@@ -251,7 +251,7 @@ OpenClaw is in [sister-projects.yaml](../../config/sister-projects.yaml) as Open
 
 ## Backlinks
 
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[Spec-Driven Convergence Lesson]]
 [[Anti-Vendor-Lock-In Lesson]]

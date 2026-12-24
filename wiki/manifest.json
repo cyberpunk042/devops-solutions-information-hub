@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-24T11:36:20.786107+00:00",
+  "generated": "2026-12-24T14:37:48.143591+00:00",
   "stats": {
-    "pages": 1327,
+    "pages": 1331,
     "domains": 27,
-    "sources": 343,
+    "sources": 344,
     "comparisons": 14,
-    "relationships": 4774,
-    "tags_unique": 4669,
+    "relationships": 4782,
+    "tags_unique": 4670,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 131,
-      "1": 236,
+      "1": 237,
       "4": 90,
       "0": 4,
       "spine": 86
     },
     "maturity": {
-      "seed": 468,
+      "seed": 469,
       "growing": 348,
       "mature": 23
     }
@@ -18174,7 +18174,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-30",
-      "updated": "2026-04-30",
+      "updated": "2026-12-24",
       "last_reviewed": "2026-04-30",
       "tags": [
         "concept",
@@ -18299,7 +18299,8 @@
         "Secure Tamper-Proof Model Concept",
         "Tamper-Resistant Inference on Shared GPU",
         "Cypher-Decypher Model Concept",
-        "Confidential GPU Inference \u2014 Wiki Synthesis"
+        "Confidential GPU Inference \u2014 Wiki Synthesis",
+        "Trust-Layer Concept"
       ],
       "relationships": [
         {
@@ -20751,7 +20752,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "notebooklm",
@@ -20778,6 +20779,13 @@
           "file": "raw/articles/pleasepromptonotebooklm-skill.md",
           "title": "PleasePrompto/notebooklm-skill",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "obs-github-api-notebooklm-skill-repos",
+          "type": "web",
+          "url": "https://api.github.com/repos/PleasePrompto/notebooklm-skill",
+          "title": "GitHub API \u2014 PleasePrompto/notebooklm-skill + notebooklm-mcp (archived), claude-world/notebooklm-skill v1.4.0 (fetched 2026-12-24)",
+          "ingested": "2026-12-24"
         }
       ],
       "layer": 2,
@@ -43175,38 +43183,15 @@
       ]
     },
     {
-      "path": "log/ops/ALERT.md",
-      "slug": "log/ops/ALERT",
-      "title": "ACTIVE ALERT",
-      "type": "note",
-      "domain": "operations",
-      "status": "active",
-      "confidence": "high",
-      "created": "2026-12-24T06:32:34-0500",
-      "updated": "2026-12-24T06:32:34-0500",
-      "last_reviewed": "",
-      "tags": [
-        "ops",
-        "alert",
-        "sovereign"
-      ],
-      "sources": [],
-      "layer": "",
-      "maturity": "",
-      "derived_from": [],
-      "aliases": [],
-      "relationships": []
-    },
-    {
       "path": "log/ops/BACKLOG.md",
       "slug": "log/ops/BACKLOG",
-      "title": "sovereign-os backlog analyst \u2014 2026-12-23",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-24",
       "type": "note",
       "domain": "ops",
       "status": "draft",
       "confidence": "high",
-      "created": "2026-12-23T07:00:00-0500",
-      "updated": "2026-12-23T07:00:00-0500",
+      "created": "2026-12-24T07:00:00-0500",
+      "updated": "2026-12-24T07:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "backlog",
@@ -43253,8 +43238,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T06:25:53-0500",
-      "updated": "2026-12-24T06:25:53-0500",
+      "created": "2026-12-24T09:25:58-0500",
+      "updated": "2026-12-24T09:25:58-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43272,13 +43257,13 @@
     {
       "path": "log/ops/DIGEST.md",
       "slug": "log/ops/DIGEST",
-      "title": "Ops daily digest 2026-12-23",
+      "title": "Ops daily digest 2026-12-24",
       "type": "note",
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-23T08:00:00-0500",
-      "updated": "2026-12-23T08:00:00-0500",
+      "created": "2026-12-24T08:00:00-0500",
+      "updated": "2026-12-24T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43823,6 +43808,54 @@
       "confidence": "high",
       "created": "2026-12-23T07:00:00-0500",
       "updated": "2026-12-23T07:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "backlog",
+        "analyst",
+        "sovereign-os",
+        "dflash"
+      ],
+      "sources": [
+        {
+          "id": "scan-output",
+          "type": "file",
+          "file": "/home/jfortin/.openclaw/workspace/ops/backlog_scan.py"
+        },
+        {
+          "id": "milestone-files",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "backlog/milestones/*.md"
+        },
+        {
+          "id": "git-log",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "backlog/SHIPPED.md"
+        },
+        {
+          "id": "contract-tests",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "tests/lint/test_m0*.py"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/backlog-2026-12-24.md",
+      "slug": "log/ops/backlog-2026-12-24",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-24",
+      "type": "note",
+      "domain": "ops",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-24T07:00:00-0500",
+      "updated": "2026-12-24T07:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "backlog",
@@ -44529,6 +44562,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-24T090801.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-24T090801",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-24T09:02:59-0500",
+      "updated": "2026-12-24T09:02:59-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -45040,8 +45096,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T06:25:53-0500",
-      "updated": "2026-12-24T06:25:53-0500",
+      "created": "2026-12-24T09:25:58-0500",
+      "updated": "2026-12-24T09:25:58-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45402,6 +45458,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/digest-2026-12-24.md",
+      "slug": "log/ops/reports/digest-2026-12-24",
+      "title": "Ops daily digest 2026-12-24",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-24T08:00:00-0500",
+      "updated": "2026-12-24T08:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "digest",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/upkeep-2026-12-03.md",
       "slug": "log/ops/upkeep-2026-12-03",
       "title": "sovereign-os upkeep 2026-12-03",
@@ -45733,6 +45812,29 @@
       "confidence": "high",
       "created": "2026-12-23T09:00:00-0500",
       "updated": "2026-12-23T09:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "upkeep",
+        "sovereign-os"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/upkeep-2026-12-24.md",
+      "slug": "log/ops/upkeep-2026-12-24",
+      "title": "sovereign-os upkeep 2026-12-24",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-24 09:00:00-05:00",
+      "updated": "2026-12-24 09:00:00-05:00",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59594,6 +59696,84 @@
         {
           "verb": "RELATES TO",
           "target": "Synthesis \u2014 Directive: Answer, Then Present or Ask (2026-04-15)"
+        }
+      ]
+    },
+    {
+      "path": "sources/cross-domain/src-2026-04-11-methodology-full-directive-log.md",
+      "slug": "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
+      "title": "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table",
+      "type": "source-synthesis",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "last_reviewed": "",
+      "tags": [
+        "operator-directive",
+        "sacrosanct",
+        "verbatim",
+        "methodology",
+        "meta-methodology",
+        "methodology-standards-initiative",
+        "framework-vs-instances",
+        "discoverability",
+        "agent-compliance",
+        "artifact-chain",
+        "directive-log",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "methodology-2026-04-11-full-directive-log",
+          "type": "directive",
+          "file": "raw/notes/2026-04-11-methodology-full-directive-log.md",
+          "title": "Full Directive Log: Methodology Standards Initiative (2026-04-11, 136 lines)",
+          "description": "The consolidated directive log of the 2026-04-11 Methodology Standards Initiative session: nine verbatim operator directives (opening standards mandate, second-brain scope, dynamic-artifact-chain correction, compliance-as-work-in-progress, deferred magic tricks, all-four-epics-with-most-effort, follow-the-methodology-ourselves, too-many-questions correction, and the final discoverability-failure feedback) followed by the logged eight-point extraction of what the operator actually asked for, an explicit asked-vs-produced gap table (framework-vs-hardcoded-instances, standards-without-exemplars, surface-level-compliance-patterns, rushed-epics, scattered-fragments, static-chains, non-teaching-config), and a seven-point corrective plan (stop producing artifacts, return to DOCUMENT stage, revisit magic tricks, per-artifact-type deep treatment, coherent entry point, stage-gated epics, and the fundamental instances-vs-system-for-defining-instances question).",
+          "ingested": "2026-04-11"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11)",
+        "Directive \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11)",
+        "src-2026-04-11-methodology-full-directive-log"
+      ],
+      "relationships": [
+        {
+          "verb": "SYNTHESIZES",
+          "target": "raw note \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11)"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "Directive Cluster (2026-04-11\u219213)"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "Directive Cluster (2026-04-12/13)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Founding Note (2026-04-11)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Operator Feedback (2026-04-11)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "2026-04-09 Framework Mandate"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Gap Analysis"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Hardcoded Instances Fail"
         }
       ]
     },
@@ -84442,8 +84622,8 @@
       "relationship_count": 633
     },
     "cross-domain": {
-      "page_count": 406,
-      "relationship_count": 2114
+      "page_count": 407,
+      "relationship_count": 2122
     },
     "ai-agents": {
       "page_count": 155,
@@ -84493,12 +84673,12 @@
       "page_count": 1,
       "relationship_count": 3
     },
-    "operations": {
-      "page_count": 84,
+    "ops": {
+      "page_count": 15,
       "relationship_count": 0
     },
-    "ops": {
-      "page_count": 14,
+    "operations": {
+      "page_count": 86,
       "relationship_count": 0
     },
     "agent-config": {
@@ -85037,6 +85217,7 @@
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-23",
+      "log/ops/backlog-2026-12-24",
       "sources/src-sain-01-sovereign-node-spec",
       "sources/tools-integration/src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04"
     ],
@@ -86079,6 +86260,7 @@
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
       "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-13-sdlc-methodology-layer-correction-directives",
@@ -86150,6 +86332,7 @@
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "patterns/03_validated/knowledge/claude-md-structural-patterns",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-11-methodology-standards-directive"
     ],
     "enforcement": [
@@ -87233,6 +87416,7 @@
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-21",
       "log/ops/backlog-2026-12-23",
+      "log/ops/backlog-2026-12-24",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -87248,6 +87432,7 @@
       "log/ops/upkeep-2026-12-21",
       "log/ops/upkeep-2026-12-22",
       "log/ops/upkeep-2026-12-23",
+      "log/ops/upkeep-2026-12-24",
       "runbooks/m060-mirror-export-publish-anomalies",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
@@ -88255,6 +88440,7 @@
       "log/ops/backlog-2026-12-19",
       "log/ops/backlog-2026-12-21",
       "log/ops/backlog-2026-12-23",
+      "log/ops/backlog-2026-12-24",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -89623,6 +89809,7 @@
       "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
@@ -89999,6 +90186,7 @@
       "domains/cross-domain/methodology-framework/methodology-framework",
       "sources/cross-domain/src-2026-04-09-methodology-framework-and-standards-research-directives",
       "sources/cross-domain/src-2026-04-09-user-directive-domain-as-methodology-selector",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback"
     ],
@@ -90932,6 +91120,7 @@
       "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
@@ -91599,6 +91788,7 @@
       "domains/cross-domain/methodology-artifacts/chains/domain-chain-knowledge",
       "domains/cross-domain/methodology-artifacts/chains/domain-chain-python-wiki",
       "domains/cross-domain/methodology-artifacts/chains/domain-chain-typescript",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-13-domain-chains-bias-directive"
     ],
     "terraform": [
@@ -91965,13 +92155,15 @@
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives"
     ],
     "directive-log": [
-      "domains/cross-domain/src-2026-04-11-methodology-full-directive-log"
+      "domains/cross-domain/src-2026-04-11-methodology-full-directive-log",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log"
     ],
     "2026-04-11": [
       "domains/cross-domain/src-2026-04-11-methodology-full-directive-log"
     ],
     "framework-vs-instances": [
       "domains/cross-domain/src-2026-04-11-methodology-full-directive-log",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback"
     ],
     "post-ingestion": [
@@ -94345,6 +94537,7 @@
     "discoverability": [
       "lessons/03_validated/knowledge-systems/new-content-must-integrate-into-existing-pages",
       "sources/cross-domain/src-2026-04-08-10-early-directive-cluster-ingestion-gating-methodology-enforcement-hard-gate-navigation-hygiene",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives"
     ],
@@ -95362,6 +95555,7 @@
       "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
@@ -95440,6 +95634,7 @@
       "sources/cross-domain/src-2026-04-09-user-directive-systemic-shallow-ingestion",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives",
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log",
       "sources/cross-domain/src-2026-04-11-methodology-standards-directive",
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback",
       "sources/cross-domain/src-2026-04-12-13-wiki-quality-sweep-and-reorg-directives",
@@ -97676,8 +97871,17 @@
     "resolution": [
       "log/obsidian-links-failing"
     ],
+    "analyst": [
+      "log/ops/BACKLOG",
+      "log/ops/backlog-2026-12-13",
+      "log/ops/backlog-2026-12-17",
+      "log/ops/backlog-2026-12-18",
+      "log/ops/backlog-2026-12-19",
+      "log/ops/backlog-2026-12-21",
+      "log/ops/backlog-2026-12-23",
+      "log/ops/backlog-2026-12-24"
+    ],
     "ops": [
-      "log/ops/ALERT",
       "log/ops/DASHBOARD",
       "log/ops/DIGEST",
       "log/ops/health-2026-12-03",
@@ -97709,6 +97913,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-18T131508",
       "log/ops/reports/ALERT-cleared-2026-12-21T115047",
       "log/ops/reports/ALERT-cleared-2026-12-23T164228",
+      "log/ops/reports/ALERT-cleared-2026-12-24T090801",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -97746,6 +97951,7 @@
       "log/ops/reports/digest-2026-12-21",
       "log/ops/reports/digest-2026-12-22",
       "log/ops/reports/digest-2026-12-23",
+      "log/ops/reports/digest-2026-12-24",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -97760,21 +97966,35 @@
       "log/ops/upkeep-2026-12-20",
       "log/ops/upkeep-2026-12-21",
       "log/ops/upkeep-2026-12-22",
-      "log/ops/upkeep-2026-12-23"
+      "log/ops/upkeep-2026-12-23",
+      "log/ops/upkeep-2026-12-24"
     ],
-    "alert": [
-      "log/ops/ALERT",
-      "log/ops/reports/ALERT-cleared-2026-12-03T150242",
-      "log/ops/reports/ALERT-cleared-2026-12-09T112816",
-      "log/ops/reports/ALERT-cleared-2026-12-09T125701",
-      "log/ops/reports/ALERT-cleared-2026-12-17T153432",
-      "log/ops/reports/ALERT-cleared-2026-12-18T131508",
-      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
-      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
-      "runbooks/m060-mirror-export-publish-anomalies"
+    "dashboard": [
+      "log/ops/DASHBOARD",
+      "log/ops/reports/dashboard-2026-12-03",
+      "log/ops/reports/dashboard-2026-12-04",
+      "log/ops/reports/dashboard-2026-12-05",
+      "log/ops/reports/dashboard-2026-12-06",
+      "log/ops/reports/dashboard-2026-12-07",
+      "log/ops/reports/dashboard-2026-12-08",
+      "log/ops/reports/dashboard-2026-12-09",
+      "log/ops/reports/dashboard-2026-12-10",
+      "log/ops/reports/dashboard-2026-12-11",
+      "log/ops/reports/dashboard-2026-12-12",
+      "log/ops/reports/dashboard-2026-12-13",
+      "log/ops/reports/dashboard-2026-12-14",
+      "log/ops/reports/dashboard-2026-12-15",
+      "log/ops/reports/dashboard-2026-12-16",
+      "log/ops/reports/dashboard-2026-12-17",
+      "log/ops/reports/dashboard-2026-12-18",
+      "log/ops/reports/dashboard-2026-12-19",
+      "log/ops/reports/dashboard-2026-12-20",
+      "log/ops/reports/dashboard-2026-12-21",
+      "log/ops/reports/dashboard-2026-12-22",
+      "log/ops/reports/dashboard-2026-12-23",
+      "log/ops/reports/dashboard-2026-12-24"
     ],
     "sovereign": [
-      "log/ops/ALERT",
       "log/ops/DASHBOARD",
       "log/ops/DIGEST",
       "log/ops/health-2026-12-03",
@@ -97806,6 +98026,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-18T131508",
       "log/ops/reports/ALERT-cleared-2026-12-21T115047",
       "log/ops/reports/ALERT-cleared-2026-12-23T164228",
+      "log/ops/reports/ALERT-cleared-2026-12-24T090801",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -97842,41 +98063,8 @@
       "log/ops/reports/digest-2026-12-20",
       "log/ops/reports/digest-2026-12-21",
       "log/ops/reports/digest-2026-12-22",
-      "log/ops/reports/digest-2026-12-23"
-    ],
-    "analyst": [
-      "log/ops/BACKLOG",
-      "log/ops/backlog-2026-12-13",
-      "log/ops/backlog-2026-12-17",
-      "log/ops/backlog-2026-12-18",
-      "log/ops/backlog-2026-12-19",
-      "log/ops/backlog-2026-12-21",
-      "log/ops/backlog-2026-12-23"
-    ],
-    "dashboard": [
-      "log/ops/DASHBOARD",
-      "log/ops/reports/dashboard-2026-12-03",
-      "log/ops/reports/dashboard-2026-12-04",
-      "log/ops/reports/dashboard-2026-12-05",
-      "log/ops/reports/dashboard-2026-12-06",
-      "log/ops/reports/dashboard-2026-12-07",
-      "log/ops/reports/dashboard-2026-12-08",
-      "log/ops/reports/dashboard-2026-12-09",
-      "log/ops/reports/dashboard-2026-12-10",
-      "log/ops/reports/dashboard-2026-12-11",
-      "log/ops/reports/dashboard-2026-12-12",
-      "log/ops/reports/dashboard-2026-12-13",
-      "log/ops/reports/dashboard-2026-12-14",
-      "log/ops/reports/dashboard-2026-12-15",
-      "log/ops/reports/dashboard-2026-12-16",
-      "log/ops/reports/dashboard-2026-12-17",
-      "log/ops/reports/dashboard-2026-12-18",
-      "log/ops/reports/dashboard-2026-12-19",
-      "log/ops/reports/dashboard-2026-12-20",
-      "log/ops/reports/dashboard-2026-12-21",
-      "log/ops/reports/dashboard-2026-12-22",
-      "log/ops/reports/dashboard-2026-12-23",
-      "log/ops/reports/dashboard-2026-12-24"
+      "log/ops/reports/digest-2026-12-23",
+      "log/ops/reports/digest-2026-12-24"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -97894,7 +98082,8 @@
       "log/ops/reports/digest-2026-12-20",
       "log/ops/reports/digest-2026-12-21",
       "log/ops/reports/digest-2026-12-22",
-      "log/ops/reports/digest-2026-12-23"
+      "log/ops/reports/digest-2026-12-23",
+      "log/ops/reports/digest-2026-12-24"
     ],
     "shipped-tracker": [
       "log/ops/backlog-2026-12-09",
@@ -97956,6 +98145,17 @@
       "log/ops/health-2026-12-23",
       "log/ops/health-2026-12-24"
     ],
+    "alert": [
+      "log/ops/reports/ALERT-cleared-2026-12-03T150242",
+      "log/ops/reports/ALERT-cleared-2026-12-09T112816",
+      "log/ops/reports/ALERT-cleared-2026-12-09T125701",
+      "log/ops/reports/ALERT-cleared-2026-12-17T153432",
+      "log/ops/reports/ALERT-cleared-2026-12-18T131508",
+      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
+      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
+      "log/ops/reports/ALERT-cleared-2026-12-24T090801",
+      "runbooks/m060-mirror-export-publish-anomalies"
+    ],
     "upkeep": [
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
@@ -97971,7 +98171,8 @@
       "log/ops/upkeep-2026-12-20",
       "log/ops/upkeep-2026-12-21",
       "log/ops/upkeep-2026-12-22",
-      "log/ops/upkeep-2026-12-23"
+      "log/ops/upkeep-2026-12-23",
+      "log/ops/upkeep-2026-12-24"
     ],
     "modes": [
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
@@ -100650,6 +100851,9 @@
     ],
     "iterative-reasoning": [
       "sources/cross-domain/src-2026-04-11-13-methodology-standards-documentation-standards-decision-queue-directives"
+    ],
+    "methodology-standards-initiative": [
+      "sources/cross-domain/src-2026-04-11-methodology-full-directive-log"
     ],
     "hardcoding": [
       "sources/cross-domain/src-2026-04-11-methodology-standards-initiative-feedback"
@@ -105540,6 +105744,7 @@
     {
       "target": "2026-04-09 Framework Mandate",
       "referenced_by": [
+        "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table",
         "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
       ]
     },
@@ -106721,6 +106926,8 @@
     {
       "target": "Directive Cluster",
       "referenced_by": [
+        "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table",
+        "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table",
         "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
       ]
     },
@@ -107259,6 +107466,12 @@
       ]
     },
     {
+      "target": "Founding Note",
+      "referenced_by": [
+        "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table"
+      ]
+    },
+    {
       "target": "Fowler SPDD Synthesis",
       "referenced_by": [
         "Spec-Driven Agentic Build Is the 2026 Convergent Pattern \u2014 Eight+ Independent Practitioners Treat Prompts/Specs/Contexts as Version-Controlled First-Class Artifacts (Not Ad-Hoc Chat)",
@@ -107275,6 +107488,7 @@
     {
       "target": "Gap Analysis",
       "referenced_by": [
+        "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table",
         "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
       ]
     },
@@ -107377,6 +107591,7 @@
     {
       "target": "Hardcoded Instances Fail",
       "referenced_by": [
+        "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table",
         "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
       ]
     },
@@ -108273,6 +108488,7 @@
     {
       "target": "Operator Feedback",
       "referenced_by": [
+        "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table",
         "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
       ]
     },
@@ -110421,27 +110637,6 @@
       ]
     },
     {
-      "target": "Trust-Layer Concept",
-      "referenced_by": [
-        "Milestone: Post-Anthropic Self-Autonomous AI Stack",
-        "End-to-End Compression Across the AI Stack Composes Multiplicatively \u2014 6+ Independent Mechanisms at 6 Distinct Layers, Each Substitutable Per Anti-Vendor-Lock-In",
-        "2026-05-04 Session Log \u2014 Multi-Source Ingestion Arc (7 Layer-1 Syntheses) + Internal-Cypher-Langue Extension + 3-Tier Programming Hyperstructure (proto/proto-proto/literal)",
-        "Synthesis \u2014 Cloudflare AI Platform (Apr 16 2026): Unified Inference Layer for 12+ Providers + 70+ Models with Automatic Failover + Bring-Your-Own-Model via Replicate Cog",
-        "Synthesis \u2014 Cloudflare Markdown for Agents (Feb 2026): Server-Side HTML\u2192Markdown Content Negotiation Delivers 80% Token Reduction at the Content Source",
-        "Synthesis \u2014 Cloudflare Mesh (Apr 14 2026): Private Networking for Users + Nodes + Agents + Workers \u2014 Direct root-ghostproxy Mission Overlap",
-        "Synthesis \u2014 DeepSeek V4 (Apr 2026): Token-Wise Compression + DSA (DeepSeek Sparse Attention) Delivers 1M Context as Default at 27% FLOPs / 10% KV Cache vs V3.2",
-        "Synthesis \u2014 Google TPU + UCSD DFlash (May 4 2026): Diffusion-Style Speculative Decoding Achieves 3.13\u00d7 Average / 6\u00d7 Peak Speedup on TPU v5p \u2014 O(1) Block Drafting Replaces O(K) Sequential",
-        "Synthesis \u2014 Qwen-Scope: Open-Source Sparse Autoencoder Suite That Decodes Qwen3/Qwen3.5 Internal Features Into Interpretable Concepts",
-        "Synthesis \u2014 RecursiveMAS: Recursive Multi-Agent Systems (Stanford, arXiv 2604.25917) \u2014 8.3% Accuracy + 1.2-2.4\u00d7 Speedup + 34.6-75.6% Token Reduction",
-        "Synthesis \u2014 Strands Agents (AWS): Intent-Based Tool Design Cuts Token Usage 96% (52K \u2192 2K) via Narrow Scope + Semantic-Search MCP Gateway",
-        "Synthesis \u2014 SubQuadratic SubQ (12M Context Claim, Sparse Attention) + AnythingLLM (Operator-Named Breakthrough Leads, Tracked Skeptically)",
-        "Synthesis \u2014 VentureBeat: Agent Integration Layer Is the Supply-Chain Attack Surface No Scanner Sees (CLI-Anything \u00b7 SKILL.md Poisoning \u00b7 ClawHavoc 1,184 Compromised \u00b7 Cisco/Snyk First Tools April 2026)",
-        "Synthesis \u2014 How To Train Your GPT (Raiyan Yahya): 12-Chapter Pedagogical Guide to Building a LLaMA-3-Style 124M GPT From Scratch",
-        "Synthesis \u2014 Effective Context Engineering for AI Agents (MachineLearningMastery, April 2026): Treat Context Window as RAM, Token Budgets Across Agent Loops, Probe-Based Evaluation, 60-80% Utilization Target",
-        "Learning Path \u2014 Custom-Tailored Senior-Engineer-Tier Model Group + Recreated Intelligence Layer (Mission Arc 2026-05-04)"
-      ]
-    },
-    {
       "target": "Trust-Layer Epic \u2014 Cypher + Decypher + Compression",
       "referenced_by": [
         "Post-Anthropic Stack 3-Layer Composability \u2014 Multica Orchestrator + Harness + AICP Provider Routing (Operator-Driven Assembly, Mid-May 2026 Hardware Delivery)"
@@ -110883,6 +111078,12 @@
         "Synthesis \u2014 LFM 2 / 2.5 (Liquid AI): Frontier Small Models for Edge Deployment \u2014 Hybrid Short-Conv + GQA Architecture, 28T-Token Pre-Training, Doom-Loop Solution",
         "Synthesis \u2014 Qwen-Scope: Open-Source Sparse Autoencoder Suite That Decodes Qwen3/Qwen3.5 Internal Features Into Interpretable Concepts",
         "Synthesis \u2014 How To Train Your GPT (Raiyan Yahya): 12-Chapter Pedagogical Guide to Building a LLaMA-3-Style 124M GPT From Scratch"
+      ]
+    },
+    {
+      "target": "raw note \u2014 Full Directive Log: Methodology Standards Initiative",
+      "referenced_by": [
+        "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table"
       ]
     },
     {

@@ -245,7 +245,7 @@ Each arc is independently substantive AND composes orthogonally with the others.
 [[Anti-Vendor-Lock-In Lesson]]
 [[E012 — Custom Model Library (Unsloth LoRAs)]]
 [[second-brain-custom-model-strategy|Second-Brain Custom Model Strategy]]
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[Spec-Driven Convergence Lesson]]
 [[2026-05-04 Session Log]]
 [[trust-layer-tamper-proof-inference-2026-04-30|Trust-Layer Learning Path]]

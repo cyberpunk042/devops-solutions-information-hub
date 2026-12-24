@@ -262,4 +262,4 @@ The multi-source ingestion arc closes with **substantively richer cross-source p
 [[Saturation Lesson]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]

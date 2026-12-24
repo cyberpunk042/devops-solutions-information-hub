@@ -5,13 +5,14 @@ aliases:
   - "Tamper-Resistant Inference on Shared GPU"
   - "Cypher-Decypher Model Concept"
   - "Confidential GPU Inference — Wiki Synthesis"
+  - "Trust-Layer Concept"
 type: concept
 domain: cross-domain
 status: synthesized
 confidence: medium
 maturity: seed
 created: 2026-04-30
-updated: 2026-04-30
+updated: 2026-12-24
 last_reviewed: 2026-04-30
 sources:
   - id: operator-directive
@@ -82,6 +83,14 @@ tags: [concept, security, confidential-computing, tee, gpu, nvidia-h100, rlm, ma
 ---
 
 # Secure Tamper-Proof Model on Shared GPU — Research Synthesis
+
+> [!info] Canonical name: "Trust-Layer Concept" — 2026-12-24
+> Across the hub (15+ source/lesson/epic pages) this page is referenced as
+> **[[Trust-Layer Concept]]**; the alias is now registered in frontmatter so
+> the wikilink resolves and the gap analysis stops counting it as an orphaned
+> target. Sibling references: the work scope lives in the
+> [[Trust-Layer Epic]] (`wiki/backlog/epics/pre-milestone/secure-tamper-proof-inference-pipeline-cypher-decypher-compression-2026-04.md`);
+> the reading order lives in the [[Trust-Layer Learning Path]].
 
 ## Summary
 

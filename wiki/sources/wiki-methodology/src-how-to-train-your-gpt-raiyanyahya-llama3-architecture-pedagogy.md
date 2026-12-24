@@ -154,7 +154,7 @@ The repo doesn't address compression or trust directly — that's outside its 12
 [[src-tokenization-drift-and-automated-prompt-optimization-marktechpost|Tokenization Drift Synthesis]]
 [[Unsloth Synthesis]]
 [[RLM Synthesis]]
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[prime-rl Synthesis]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle 2 — Structured Context Governs Agent Behavior]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]

@@ -149,7 +149,7 @@ RecursiveMAS's latent-state transfer between agents is **already an internal-rep
 [[RLM Synthesis]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[Anti-Vendor-Lock-In Lesson]]
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[src-qwen-scope-sparse-autoencoders-llm-interpretability-suite|Qwen-Scope Synthesis]]
 [[src-strands-agents-aws-intent-based-tool-design-96-percent-token-reduction|Strands Agents Synthesis]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]

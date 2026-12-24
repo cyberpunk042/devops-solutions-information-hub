@@ -282,7 +282,7 @@ By mid-2026, **at least six independent practitioners** — spanning open-source
 
 [[Anti-Vendor-Lock-In Lesson]]
 [[src-caveman-prompt-output-compressor-julius-brussee|Caveman Synthesis]]
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[Spec-Driven Convergence Lesson]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle 2 — Structured Context Governs Agent Behavior]]

@@ -124,6 +124,6 @@ The semantic-search gateway pattern is **vendor-neutral**: the same pattern work
 [[Custom-Tailored Senior-Engineer-Tier Model Group Concept]]
 [[Spec-Driven Convergence Lesson]]
 [[Anti-Vendor-Lock-In Lesson]]
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle 2 — Structured Context Governs Agent Behavior]]

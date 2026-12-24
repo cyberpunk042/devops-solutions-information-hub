@@ -224,7 +224,7 @@ The K-Flat insight ("verification cost is constant; draft quality is the lever")
 [[Multi-Layer Compression Lesson]]
 [[Anti-Vendor-Lock-In Lesson]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[DeepSeek V4 DSA Synthesis]]
 [[RLM Synthesis]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]

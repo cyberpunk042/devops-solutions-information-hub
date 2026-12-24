@@ -136,7 +136,7 @@ Per [`raw/notes/2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-i
 
 ## Backlinks
 
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[Anti-Vendor-Lock-In Lesson]]
 [[RLM Synthesis]]

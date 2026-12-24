@@ -217,7 +217,7 @@ Per [[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper
 [[Multi-Layer Compression Lesson]]
 [[Anti-Vendor-Lock-In Lesson]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
-[[Trust-Layer Concept]]
+[[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[RLM Synthesis]]
 [[src-qwen-scope-sparse-autoencoders-llm-interpretability-suite|Qwen-Scope Synthesis]]
 [[SubQuadratic + AnythingLLM Synthesis]]
