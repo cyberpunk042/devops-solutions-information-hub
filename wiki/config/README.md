@@ -9,6 +9,19 @@ Every tool in `tools/`, every skill in `.claude/skills/`, and every agent in the
 derives its behavior from files in this directory. Changing a value here changes the
 system's behavior everywhere that file is consumed.
 
+> [!warning] Ground-truth refresh 2026-12-24 (unattended evolution agent)
+> This README froze in April 2026 and had drifted from the actual config files on
+> disk. Per the search-before-hedging and ground-truth-beats-memory directives, every
+> count and file reference below was re-verified against the live `wiki/config/`
+> contents on 2026-12-24 and corrected in place: 12 statuses (not 11), 23 relationship
+> verbs (not 17), 19 types across 5 categories (not 78 across 11), 7 methodology
+> templates (not 6 — ADR was added), 4 methodology profiles (not 1 — spec-driven,
+> agile-ai, and test-driven shipped), 4 domain profiles (not 3 — knowledge.yaml added),
+> and `agent-directive.md` is ARCHIVED at `wiki/log/archived/agent-directive-original.md`
+> (moved 2026-04-14 in commit `c471bd8`; superseded by AGENTS.md + CLAUDE.md + the
+> ops/prompts agent files). Original wording is retained in the dated banners where
+> a statement changed meaning; historical text is never deleted (adding ≠ discarding).
+
 ---
 
 ## The Flexibility Principle — Everything Is Adaptable
@@ -44,7 +57,7 @@ specifics. When two layers disagree, the higher-numbered layer wins at runtime.
 ```
 Layer 0 — Schema / Catalog
   wiki-schema.yaml         ← required fields, enums, valid section names, relationship verbs
-  artifact-types.yaml      ← 78 artifact types, content thresholds, callout maps
+  artifact-types.yaml      ← 19 artifact types, content thresholds, callout maps (verified 2026-12-24; README previously said 78 — see banner above)
   domains.yaml             ← domain registry (which domains exist and what they mean)
   quality-standards.yaml   ← numeric quality thresholds for linting and export
 
@@ -54,13 +67,17 @@ Layer 1 — Methodology Definitions
 Layer 2 — Methodology Profiles
   methodology-profiles/    ← execution STYLE (which artifacts emphasized, stage weights)
     stage-gated.yaml       ← balanced 5-stage — the Goldilocks default
-    (spec-driven, agile-ai, test-driven — to be added)
+    spec-driven.yaml       ← SDD/spec-kit-inspired — specs as source of truth (shipped)
+    agile-ai.yaml          ← BMAD-inspired — personas + party mode (shipped)
+    test-driven.yaml       ← TDD style — tests precede implementation (shipped)
+    (all four exist as of 2026-12-24; this diagram previously said "to be added")
 
 Layer 3 — Domain Profiles
   domain-profiles/         ← RESOLUTION — concrete paths and gate commands per stack
     infrastructure.yaml
     python-wiki.yaml
     typescript.yaml
+    knowledge.yaml         ← pure knowledge projects, no code (shipped; see below)
 
 Layer 4 — SDLC Profiles
   sdlc-profiles/           ← PROJECT-LEVEL POLICY — how much methodology a project needs
@@ -101,15 +118,17 @@ Override precedence at runtime: `CLAUDE.md` > `sdlc-profile` > `methodology-prof
 **What it contains:** Nine sections that together specify what a valid page looks like:
 - `required_fields` — the 9 frontmatter keys every page must have (`title`, `type`, `domain`,
   `status`, `confidence`, `created`, `updated`, `sources`, `tags`)
-- `optional_fields` — 30+ additional frontmatter keys available for specific types (`readiness`,
+- `optional_fields` — 41 additional frontmatter keys available for specific types (`readiness`,
   `progress`, `maturity`, `reversibility`, `impediment_type`, `depends_on`, etc.)
-- `enums` — valid values for every enumerated field: 19 page types, 11 statuses, 4 confidence
-  levels, 5 complexity levels, 4 maturity levels, 8 task types, 8 stages, 8 impediment types
+- `enums` — valid values for every enumerated field: 19 page types, 12 statuses, 4 confidence
+  levels, 5 complexity levels, 4 maturity levels, 8 task types, 5 stages, 8 impediment types
+  (counts re-verified against the live file 2026-12-24; previously said 11 statuses / 8 stages)
 - `required_sections` — per-type section structure (e.g., `concept` requires Summary, Key
   Insights, Deep Analysis, Relationships; `lesson` requires Summary, Context, Insight, Evidence,
   Applicability, Relationships)
-- `relationship_verbs` — 17 valid ALL_CAPS relationship verbs (BUILDS ON, ENABLES, COMPARES TO,
-  CONTRADICTS, FEEDS INTO, DERIVED FROM, SUPERSEDES, etc.)
+- `relationship_verbs` — 23 valid ALL_CAPS relationship verbs (BUILDS ON, ENABLES, COMPARES TO,
+  CONTRADICTS, FEEDS INTO, DERIVED FROM, SUPERSEDES, DEMONSTRATED BY, etc.)
+  (count re-verified 2026-12-24; previously said 17)
 
 **Consumed by:** `tools/validate.py` (schema validation), `tools/pipeline.py` (post-chain
 validation step 3), `tools/gateway.py` (field queries via `--field`), `tools/lint.py`
@@ -164,7 +183,14 @@ after editing. The operator should approve changes that remove valid values (bre
 
 ---
 
-### `artifact-types.yaml` — 78 Artifact Types Across 11 Categories
+### `artifact-types.yaml` — 19 Artifact Types Across 5 Categories
+
+> [!note] Count corrected 2026-12-24.
+> This section previously said "78 Artifact Types Across 11 Categories". Verified against the
+> live `artifact-types.yaml` on 2026-12-24: `categories` has 5 entries, `types` has 19 entries,
+> `artifact_classes` has 3, `methodology_templates` has 7, `stage_artifacts` has 10. The
+> "78/11" figure never matched the file in this directory; it is retained here only as a
+> record of the drift, not as live state.
 
 **Purpose:** Extends `wiki-schema.yaml` with content thresholds, styling requirements,
 verification methods, and template references for every wiki page type.
@@ -178,8 +204,8 @@ verification methods, and template references for every wiki page type.
   work), `artifact` (tangible by-product), `documentation` (explanatory)
 - `types` — per-type definitions with `content_thresholds`, `styling` (callouts required/
   recommended, callout maps), `verification`, and `required_frontmatter` extensions
-- `methodology_templates` — 6 specialized templates (requirements-spec, infrastructure-analysis,
-  gap-analysis, design-plan, tech-spec, test-plan) that use existing wiki types but with
+- `methodology_templates` — 7 specialized templates (requirements-spec, infrastructure-analysis,
+  gap-analysis, design-plan, tech-spec, test-plan, ADR) that use existing wiki types but with
   methodology-specific structure; scaffolded via `pipeline scaffold methodology/<name> "Title"`
 - `stage_artifacts` — generic artifact categories (wiki-page, type-definition, implementation,
   test-stub, etc.) used by methodology.yaml chain definitions; domain profiles resolve these
@@ -446,9 +472,10 @@ modes, quality tiers, and end conditions that govern all work in this system.
   compression), `mountain` (anti-pattern — never choose)
 
 **Consumed by:** `tools/gateway.py` (model and chain queries), `tools/pipeline.py`
-(stage awareness, scaffold template selection), `wiki/config/agent-directive.md`
-(the autonomous agent reads this as law), all domain profiles (they override stage
-definitions defined here).
+(stage awareness, scaffold template selection), the autonomous agent operating procedure
+(archived — see `wiki/log/archived/agent-directive-original.md`, moved 2026-04-14 in
+`c471bd8` and superseded by AGENTS.md + CLAUDE.md + the ops/prompts agent files), all
+domain profiles (they override stage definitions defined here).
 
 **Overrides / Layered on by:** Domain profiles resolve `type-definition`, `implementation`,
 `test-implementation`, etc. to concrete path patterns and gate commands. Methodology
@@ -498,7 +525,14 @@ can and cannot do at that stage. Version-bump the header comment when making non
 
 ---
 
-### `agent-directive.md` — Autonomous Agent Operating Procedure
+### `agent-directive.md` — Autonomous Agent Operating Procedure (ARCHIVED 2026-04-14)
+
+> [!warning] This file no longer lives in `wiki/config/`.
+> Verified 2026-12-24: `wiki/config/agent-directive.md` does not exist. It was archived
+> in commit `c471bd8` (2026-04-14) to `wiki/log/archived/agent-directive-original.md`,
+> superseded by AGENTS.md + CLAUDE.md + the ops/prompts agent files. The description
+> below is retained verbatim as a historical record (adding ≠ discarding); do not treat
+> the file as live config.
 
 **Purpose:** Defines the 14-step work loop, stage enforcement rules, git discipline, and
 hard prohibition list for autonomous agents working on this wiki.
@@ -532,7 +566,8 @@ Domain profiles are the bridge between the generic model definitions in `methodo
 and the concrete toolchain of a specific project. They translate abstract artifact categories
 (type-definition, test-stub, implementation) into real file paths and real gate commands.
 
-Three profiles exist:
+Four profiles exist (verified 2026-12-24; README previously said three — `knowledge.yaml`
+was added in `c471bd8` and never documented here):
 
 #### `domain-profiles/infrastructure.yaml`
 
@@ -680,7 +715,9 @@ and signature practices. They sit between SDLC profiles (policy) and domain prof
 (resolution). A project can combine any SDLC profile with any methodology profile and any
 domain profile independently.
 
-Currently only one profile exists:
+Currently four profiles exist (verified 2026-12-24; the "only one profile exists" +
+"three additional profiles are planned" statements below were stale — spec-driven,
+agile-ai, and test-driven all shipped in `c471bd8`, 2026-04-14):
 
 #### `methodology-profiles/stage-gated.yaml`
 
@@ -699,8 +736,10 @@ selected and compared against future profiles. It defines:
 
 **Related wiki pages:** [[model-methodology|Model — Methodology]]
 
-Three additional profiles are planned (spec-driven, agile-ai, test-driven) and will be
-added to this directory as they are defined.
+The three additional profiles (spec-driven — SDD/spec-kit-inspired, specs as source of
+truth; agile-ai — BMAD-inspired, personas + party mode + brainstorming; test-driven — TDD
+style, tests precede implementation) shipped in `c471bd8` (2026-04-14) and are documented
+in `methodology-profiles/README.md`.
 
 ---
 
@@ -881,7 +920,7 @@ in export profiles must exist in `domains.yaml`).
 
 ---
 
-## Current State (snapshot — 2026-04-14)
+## Current State (snapshot — 2026-04-14; re-verified 2026-12-24)
 
 | Category | Count | Files |
 |----------|-------|-------|
@@ -895,3 +934,22 @@ in export profiles must exist in `domains.yaml`).
 
 Total: 39 config files defining every rule, standard, type, threshold, gate, and convention
 the wiki system enforces.
+
+> [!note] Corrected snapshot 2026-12-24 — the April table above is retained verbatim as the
+> historical record; this table is the live state.
+
+| Category | Count | Files |
+|----------|-------|-------|
+| Root-level YAMLs | 10 | wiki-schema, artifact-types, domains, quality-standards, export-profiles, methodology, contribution-policy, sister-projects, mcp-runtime-values, assistant-profile-schema |
+| Additional root | 0 | agent-directive.md ARCHIVED → `wiki/log/archived/agent-directive-original.md` (2026-04-14, `c471bd8`) |
+| Domain profiles | 4 | infrastructure, python-wiki, typescript, knowledge |
+| SDLC profiles | 3 | simplified, default, full |
+| Methodology profiles | 4 | stage-gated, spec-driven, agile-ai, test-driven (+ README.md) |
+| Root templates | 18 | concept, source-synthesis, comparison, reference, deep-dive, lesson, pattern, decision, principle, domain-overview, learning-path, evolution, epic, module, task, milestone, operations-plan, note (2 subdirectories: second-brain-integration, sister-project-preparation) |
+| Methodology templates | 7 | requirements-spec, infrastructure-analysis, gap-analysis, design-plan, tech-spec, test-plan, ADR |
+
+Ecosystem note (2026-12-24): the `openfleet` export profile and the `openarms` entries in
+`sister-projects.yaml` / `contribution-policy.yaml` reference projects that are deprecated
+or absent from this host (OpenArms retired 2026-12-21 per operator directive — see the
+banner in `wiki/config/sister-projects.yaml`). They are retained for provenance, not live
+state.
