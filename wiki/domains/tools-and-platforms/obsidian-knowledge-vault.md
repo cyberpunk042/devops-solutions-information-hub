@@ -9,8 +9,12 @@ domain: tools-and-platforms
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-24
 sources:
+  - id: obsidian-ground-truth-2026-12-24
+    type: documentation
+    url: https://obsidian.md/changelog/
+    description: "Live host check 2026-12-24: /usr/bin/obsidian on ai-workstation is desktop v1.16.2 (obsidian-1.16.2.asar loaded, ~/.config/obsidian/obsidian.json registers THIS hub vault as the sole open vault); GitHub obsidianmd/obsidian-releases desktop-releases.json latestVersion=1.16.2, release tag v1.16.2 (2026-12-21/22) — host install is current upstream."
   - id: src-karpathy-claude-code-10x
     type: youtube-transcript
     file: raw/transcripts/karpathy-claude-code-10x.txt
@@ -32,6 +36,14 @@ tags: [obsidian, knowledge-vault, graph-view, web-clipper, markdown, second-brai
 ---
 
 # Obsidian Knowledge Vault
+
+> [!info] Dated update — 2026-12-24: ground-truth refresh (host + upstream version; ecosystem membership)
+> This page froze on 2026-04-10. Verified 2026-12-24 against live host + canonical upstream (obsidian.md/changelog/, GitHub obsidianmd/obsidian-releases desktop-releases.json):
+> - **Version premise**: current desktop is **v1.16.2** (released 2026-12-21/22); this host runs exactly that build (`/usr/bin/obsidian` loads obsidian-1.16.2.asar). Host install is current — no drift.
+> - **This hub IS an Obsidian vault on this host**: `~/.config/obsidian/obsidian.json` registers `/home/jfortin/devops-solutions-information-hub` as the sole open vault. The page's abstract "Obsidian renders the markdown" claim is now concrete: the graph view can be pointed at this 1300+ page vault directly.
+> - **CLI is first-party and matured** since the page froze — see [[obsidian-cli|Obsidian CLI]] (refreshed 2026-12-23) for the v1.15.0–v1.16.2 delta walk (append/prepend-to-heading, script-visible CLI output, top-level `await` in `eval`, faster large-vault search). The page's "enable the CLI in Settings > General" bridge is unchanged in substance.
+> - **WSL2-era sync framing is historical**: the answered questions below describe the Windows↔WSL2 `tools/sync.py` topology from the 2026-04 era. Host is now native Ubuntu (see the 2026-12-23/24 ground-truth refreshes across the hub); the vault lives directly on the Linux filesystem, so the reverse-sync hop described there no longer applies. Retained verbatim per adding ≠ discarding.
+> - **Core pattern claims re-validated**: "Obsidian is optional — the underlying system is just markdown files", graph-view feedback loop, web-clipper ingestion into `raw/`, and the knowledge-accumulation vs operational-management dual use mode all remain accurate.
 
 ## Summary
 
