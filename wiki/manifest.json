@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-24T09:21:25.780678+00:00",
+  "generated": "2026-12-24T11:36:20.786107+00:00",
   "stats": {
-    "pages": 1324,
-    "domains": 26,
-    "sources": 342,
+    "pages": 1327,
+    "domains": 27,
+    "sources": 343,
     "comparisons": 14,
-    "relationships": 4771,
-    "tags_unique": 4662,
+    "relationships": 4774,
+    "tags_unique": 4669,
     "layers": {
       "3": 8,
       "5": 40,
@@ -14,11 +14,11 @@
       "2": 131,
       "1": 236,
       "4": 90,
-      "0": 3,
+      "0": 4,
       "spine": 86
     },
     "maturity": {
-      "seed": 466,
+      "seed": 468,
       "growing": 348,
       "mature": 23
     }
@@ -7505,7 +7505,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -11711,7 +11711,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "claude-code",
@@ -11744,6 +11744,13 @@
           "file": "raw/transcripts/18-claude-code-token-hacks-in-18-minutes.txt",
           "title": "18 Claude Code Token Hacks in 18 Minutes",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "obs-ground-truth-2026-12-24",
+          "type": "observation",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "title": "Live upstream re-probe (GitHub API + README + anthropics/claude-code releases + host claude --version), 2026-12-24",
+          "ingested": "2026-12-24"
         }
       ],
       "layer": 2,
@@ -18545,7 +18552,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-05-15",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -18565,6 +18572,14 @@
         "srp"
       ],
       "sources": [
+        {
+          "id": "note-ground-truth-dual-ccd-2026-12-24",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/opt/sovereign-os/scripts/inference/start-pulse.sh + /usr/lib/systemd/system/sovereign-pulse.service + profiles/orchestration/*.yaml + lscpu + taskset -cp on the live Pulse llama-server (PID 21838)",
+          "title": "Live ground-truth probe 2026-12-24 \u2014 CCD 0 pinning IS deployed; live mask is 0-5, profiles say 0-7",
+          "ingested": "2026-12-24"
+        },
         {
           "id": "src-zen5-avx512-single-cycle",
           "type": "wiki",
@@ -42815,6 +42830,64 @@
       ]
     },
     {
+      "path": "log/2026-12-24-ktransformers-install.md",
+      "slug": "log/2026-12-24-ktransformers-install",
+      "title": "T030 \u2014 CUDA Toolchain Verification (KTransformers prerequisite) \u2014 executed 2026-12-24",
+      "type": "note",
+      "domain": "hardware",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "last_reviewed": "",
+      "tags": [
+        "note",
+        "cuda",
+        "ktransformers",
+        "e008",
+        "verification",
+        "gpu",
+        "wsl2-superseded"
+      ],
+      "sources": [
+        {
+          "id": "t030-task",
+          "type": "wiki",
+          "file": "wiki/backlog/tasks/T030-verify-cuda-toolchain.md",
+          "title": "T030 \u2014 Verify CUDA Toolchain + GPU Driver Compatibility"
+        },
+        {
+          "id": "e008-m001-module",
+          "type": "wiki",
+          "file": "wiki/backlog/modules/e008-m001-ktransformers-install-and-config.md"
+        },
+        {
+          "id": "host-probe",
+          "type": "online-docs",
+          "url": "file://ai-workstation/live-probe",
+          "title": "Live host probes: nvidia-smi -L, nvcc --version, dpkg cuda packages (2026-12-24, unattended evolution run)"
+        }
+      ],
+      "layer": 0,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "VERIFIES PREREQUISITE OF",
+          "target": "T030 \u2014 Verify CUDA Toolchain"
+        },
+        {
+          "verb": "PART OF",
+          "target": "E008 M001 \u2014 KTransformers Install and CUDA Config"
+        },
+        {
+          "verb": "FEEDS",
+          "target": "T031 \u2014 Create KTransformers venv"
+        }
+      ]
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -43102,6 +43175,29 @@
       ]
     },
     {
+      "path": "log/ops/ALERT.md",
+      "slug": "log/ops/ALERT",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-24T06:32:34-0500",
+      "updated": "2026-12-24T06:32:34-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/BACKLOG.md",
       "slug": "log/ops/BACKLOG",
       "title": "sovereign-os backlog analyst \u2014 2026-12-23",
@@ -43157,8 +43253,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T04:10:53-0500",
-      "updated": "2026-12-24T04:10:53-0500",
+      "created": "2026-12-24T06:25:53-0500",
+      "updated": "2026-12-24T06:25:53-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44944,8 +45040,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T04:10:53-0500",
-      "updated": "2026-12-24T04:10:53-0500",
+      "created": "2026-12-24T06:25:53-0500",
+      "updated": "2026-12-24T06:25:53-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -57203,6 +57299,54 @@
       "derived_from": [],
       "aliases": [
         "Synthesis \u2014 RLM arXiv Abstract Capture (2512.24601)"
+      ],
+      "relationships": []
+    },
+    {
+      "path": "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency.md",
+      "slug": "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
+      "title": "Synthesis \u2014 AirLLM Review (datasharepro.in, 2026-03-07): Democratizing Access vs. The Unavoidable Physics of Latency \u2014 the Disk-Bandwidth Ceiling Quantified, the Batch-Tier Use-Case Map, and the 'No Quantization Required' Marketing Correction",
+      "type": "source-synthesis",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "last_reviewed": "",
+      "tags": [
+        "synthesis",
+        "airllm",
+        "layer-wise-inference",
+        "weight-streaming",
+        "disk-io-bottleneck",
+        "latency-budget",
+        "nvme",
+        "quantization-marketing",
+        "batch-inference",
+        "prototyping",
+        "privacy-preserving-inference",
+        "local-llm",
+        "consumer-hardware",
+        "use-case-analysis",
+        "datasharepro"
+      ],
+      "sources": [
+        {
+          "id": "src-datasharepro-airllm-review",
+          "type": "article",
+          "url": "https://datasharepro.in/airllm/",
+          "file": "raw/articles/airllm-review-democratizing-access-vs-the-unavoidable-physics-of-latency-datasha.md",
+          "title": "AirLLM Review: Democratizing Access vs. The Unavoidable Physics of Latency (datasharepro.in, posted 2026-03-07)",
+          "ingested": "2026-04-17"
+        }
+      ],
+      "layer": "",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 AirLLM Review (datasharepro.in)",
+        "AirLLM Review: Democratizing Access vs. Latency",
+        "AirLLM Latency Physics"
       ],
       "relationships": []
     },
@@ -84306,7 +84450,7 @@
       "relationship_count": 558
     },
     "ai-models": {
-      "page_count": 50,
+      "page_count": 51,
       "relationship_count": 161
     },
     "devops": {
@@ -84345,12 +84489,16 @@
       "page_count": 199,
       "relationship_count": 76
     },
-    "ops": {
-      "page_count": 14,
-      "relationship_count": 0
+    "hardware": {
+      "page_count": 1,
+      "relationship_count": 3
     },
     "operations": {
-      "page_count": 83,
+      "page_count": 84,
+      "relationship_count": 0
+    },
+    "ops": {
+      "page_count": 14,
       "relationship_count": 0
     },
     "agent-config": {
@@ -84565,6 +84713,7 @@
       "backlog/epics/milestone-sain01/e102-zfs-storage-layout",
       "backlog/epics/pre-milestone/E010-storage-and-hardware-enablement",
       "domains/devops/concept-zfs-tiered-storage-llm-inference",
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
       "sources/tools-integration/src-airllm-layer-wise-inference-nvme-ssd-offload",
       "spine/references/operator-workstation-storage-tiering"
@@ -86294,6 +86443,7 @@
       "backlog/modules/e011-m003-k2-6-local-backend-adapter",
       "comparisons/kimi-k2-6-access-paths-openrouter-ollama-cloud-local",
       "log/2026-04-22-wsl-migration-to-ubuntu-24-04",
+      "log/2026-12-24-ktransformers-install",
       "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm",
       "spine/references/wsl-ubuntu-migration-handoff"
     ],
@@ -86951,6 +87101,7 @@
       "decisions/01_drafts/asymmetric-kv-cache-quantization-q4-keys-q2-values",
       "domains/cross-domain/secure-tamper-proof-model-on-shared-gpu-research-synthesis",
       "log/2026-04-30-session-log-trust-layer-arc-tamper-proof-inference-cypher-decypher-compression",
+      "log/2026-12-24-ktransformers-install",
       "patterns/00_inbox/single-active-backend-with-lru-eviction",
       "patterns/01_drafts/single-active-backend-with-lru-eviction"
     ],
@@ -87187,7 +87338,8 @@
       "backlog/tasks/T031-create-ktransformers-venv",
       "backlog/tasks/T033-author-kt-smoke-script",
       "log/2026-04-22-wsl-migration-to-ubuntu-24-04",
-      "log/2026-04-23-k2-6-q2-download-complete"
+      "log/2026-04-23-k2-6-q2-download-complete",
+      "log/2026-12-24-ktransformers-install"
     ],
     "install": [
       "backlog/modules/e008-m001-ktransformers-install-and-config",
@@ -87202,7 +87354,8 @@
     "cuda": [
       "backlog/modules/e008-m001-ktransformers-install-and-config",
       "backlog/modules/e012-m001-unsloth-toolchain-install",
-      "backlog/tasks/T030-verify-cuda-toolchain"
+      "backlog/tasks/T030-verify-cuda-toolchain",
+      "log/2026-12-24-ktransformers-install"
     ],
     "download": [
       "backlog/modules/e008-m002-k2-6-q2-gguf-download-and-verify",
@@ -88332,6 +88485,7 @@
       "lessons/03_validated/methodology-quality/never-present-speculation-as-fact",
       "lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them",
       "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-24-ktransformers-install",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "sources/ai-agents/src-openarms-all-distilled-lessons",
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug"
@@ -90997,6 +91151,7 @@
     "local-llm": [
       "domains/ai-models/local-llm-quantization",
       "lessons/01_drafts/if-you-can-verify-you-converge",
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
       "sources/src-autobe-compiler-verified-backend-generation",
       "sources/src-lyogavinairllm",
       "sources/src-turboquant-122b-macbook",
@@ -91027,6 +91182,7 @@
     "consumer-hardware": [
       "domains/ai-models/local-llm-quantization",
       "log/2026-04-17/2026-04-17-session-summary",
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
       "sources/src-lyogavinairllm",
       "sources/src-qwopus-claude-opus-reasoning-distilled-qwen-27b",
@@ -94813,6 +94969,7 @@
       "log/2026-04-23-vhdx-attach-procedure-and-hcs-fix",
       "log/2026-05-05-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipl",
       "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-24-ktransformers-install",
       "spine/standards/note-page-standards"
     ],
     "ubuntu-20-04": [
@@ -97492,6 +97649,9 @@
     "t051": [
       "log/2026-12-23-opencode-skill-format"
     ],
+    "wsl2-superseded": [
+      "log/2026-12-24-ktransformers-install"
+    ],
     "correction": [
       "log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p",
       "log/amendment-to-prior-compliance-checker-correction-root-depth",
@@ -97516,16 +97676,8 @@
     "resolution": [
       "log/obsidian-links-failing"
     ],
-    "analyst": [
-      "log/ops/BACKLOG",
-      "log/ops/backlog-2026-12-13",
-      "log/ops/backlog-2026-12-17",
-      "log/ops/backlog-2026-12-18",
-      "log/ops/backlog-2026-12-19",
-      "log/ops/backlog-2026-12-21",
-      "log/ops/backlog-2026-12-23"
-    ],
     "ops": [
+      "log/ops/ALERT",
       "log/ops/DASHBOARD",
       "log/ops/DIGEST",
       "log/ops/health-2026-12-03",
@@ -97610,32 +97762,19 @@
       "log/ops/upkeep-2026-12-22",
       "log/ops/upkeep-2026-12-23"
     ],
-    "dashboard": [
-      "log/ops/DASHBOARD",
-      "log/ops/reports/dashboard-2026-12-03",
-      "log/ops/reports/dashboard-2026-12-04",
-      "log/ops/reports/dashboard-2026-12-05",
-      "log/ops/reports/dashboard-2026-12-06",
-      "log/ops/reports/dashboard-2026-12-07",
-      "log/ops/reports/dashboard-2026-12-08",
-      "log/ops/reports/dashboard-2026-12-09",
-      "log/ops/reports/dashboard-2026-12-10",
-      "log/ops/reports/dashboard-2026-12-11",
-      "log/ops/reports/dashboard-2026-12-12",
-      "log/ops/reports/dashboard-2026-12-13",
-      "log/ops/reports/dashboard-2026-12-14",
-      "log/ops/reports/dashboard-2026-12-15",
-      "log/ops/reports/dashboard-2026-12-16",
-      "log/ops/reports/dashboard-2026-12-17",
-      "log/ops/reports/dashboard-2026-12-18",
-      "log/ops/reports/dashboard-2026-12-19",
-      "log/ops/reports/dashboard-2026-12-20",
-      "log/ops/reports/dashboard-2026-12-21",
-      "log/ops/reports/dashboard-2026-12-22",
-      "log/ops/reports/dashboard-2026-12-23",
-      "log/ops/reports/dashboard-2026-12-24"
+    "alert": [
+      "log/ops/ALERT",
+      "log/ops/reports/ALERT-cleared-2026-12-03T150242",
+      "log/ops/reports/ALERT-cleared-2026-12-09T112816",
+      "log/ops/reports/ALERT-cleared-2026-12-09T125701",
+      "log/ops/reports/ALERT-cleared-2026-12-17T153432",
+      "log/ops/reports/ALERT-cleared-2026-12-18T131508",
+      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
+      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
+      "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "sovereign": [
+      "log/ops/ALERT",
       "log/ops/DASHBOARD",
       "log/ops/DIGEST",
       "log/ops/health-2026-12-03",
@@ -97704,6 +97843,40 @@
       "log/ops/reports/digest-2026-12-21",
       "log/ops/reports/digest-2026-12-22",
       "log/ops/reports/digest-2026-12-23"
+    ],
+    "analyst": [
+      "log/ops/BACKLOG",
+      "log/ops/backlog-2026-12-13",
+      "log/ops/backlog-2026-12-17",
+      "log/ops/backlog-2026-12-18",
+      "log/ops/backlog-2026-12-19",
+      "log/ops/backlog-2026-12-21",
+      "log/ops/backlog-2026-12-23"
+    ],
+    "dashboard": [
+      "log/ops/DASHBOARD",
+      "log/ops/reports/dashboard-2026-12-03",
+      "log/ops/reports/dashboard-2026-12-04",
+      "log/ops/reports/dashboard-2026-12-05",
+      "log/ops/reports/dashboard-2026-12-06",
+      "log/ops/reports/dashboard-2026-12-07",
+      "log/ops/reports/dashboard-2026-12-08",
+      "log/ops/reports/dashboard-2026-12-09",
+      "log/ops/reports/dashboard-2026-12-10",
+      "log/ops/reports/dashboard-2026-12-11",
+      "log/ops/reports/dashboard-2026-12-12",
+      "log/ops/reports/dashboard-2026-12-13",
+      "log/ops/reports/dashboard-2026-12-14",
+      "log/ops/reports/dashboard-2026-12-15",
+      "log/ops/reports/dashboard-2026-12-16",
+      "log/ops/reports/dashboard-2026-12-17",
+      "log/ops/reports/dashboard-2026-12-18",
+      "log/ops/reports/dashboard-2026-12-19",
+      "log/ops/reports/dashboard-2026-12-20",
+      "log/ops/reports/dashboard-2026-12-21",
+      "log/ops/reports/dashboard-2026-12-22",
+      "log/ops/reports/dashboard-2026-12-23",
+      "log/ops/reports/dashboard-2026-12-24"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -97782,16 +97955,6 @@
       "log/ops/health-2026-12-22",
       "log/ops/health-2026-12-23",
       "log/ops/health-2026-12-24"
-    ],
-    "alert": [
-      "log/ops/reports/ALERT-cleared-2026-12-03T150242",
-      "log/ops/reports/ALERT-cleared-2026-12-09T112816",
-      "log/ops/reports/ALERT-cleared-2026-12-09T125701",
-      "log/ops/reports/ALERT-cleared-2026-12-17T153432",
-      "log/ops/reports/ALERT-cleared-2026-12-18T131508",
-      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
-      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
-      "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
       "log/ops/upkeep-2026-12-03",
@@ -98766,6 +98929,7 @@
     ],
     "synthesis": [
       "patterns/03_validated/architecture/progressive-distillation",
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
       "sources/tools-integration/src-claude-code-skill-chaining-fork-files-commands-85-percent-less-context",
       "sources/tools-integration/src-cloudflare-agent-memory-rrf-retrieval-context-rot-solution-2026-04-17",
       "sources/tools-integration/src-cloudflare-agents-week-2026-summary-and-cross-cutting-announcements",
@@ -99703,6 +99867,47 @@
     "arxiv-abstract": [
       "sources/ai-models/src-251224601-recursive-language-models",
       "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong"
+    ],
+    "airllm": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
+      "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
+      "sources/src-lyogavinairllm",
+      "sources/tools-integration/src-airllm-layer-wise-inference-nvme-ssd-offload"
+    ],
+    "layer-wise-inference": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
+      "sources/src-lyogavinairllm",
+      "sources/tools-integration/src-airllm-layer-wise-inference-nvme-ssd-offload"
+    ],
+    "weight-streaming": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
+      "sources/src-lyogavinairllm"
+    ],
+    "disk-io-bottleneck": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency"
+    ],
+    "latency-budget": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency"
+    ],
+    "quantization-marketing": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency"
+    ],
+    "batch-inference": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
+      "sources/tools-integration/src-airllm-layer-wise-inference-nvme-ssd-offload"
+    ],
+    "prototyping": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
+      "sources/tools-and-platforms/src-claude-design-anthropic-labs-2026-04"
+    ],
+    "privacy-preserving-inference": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency"
+    ],
+    "use-case-analysis": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency"
+    ],
+    "datasharepro": [
+      "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency"
     ],
     "claude-opus-4-6": [
       "sources/ai-models/src-anthropic-claude-opus-4-7-release-2026-04-16",
@@ -100736,11 +100941,6 @@
     ],
     "schema-follows-usage": [
       "sources/cross-domain/src-2026-04-16-openarms-corrections-lint-page-type-and-hook-count"
-    ],
-    "airllm": [
-      "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
-      "sources/src-lyogavinairllm",
-      "sources/tools-integration/src-airllm-layer-wise-inference-nvme-ssd-offload"
     ],
     "qwopus": [
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
@@ -102323,13 +102523,6 @@
     "arxiv-2412.15204": [
       "sources/src-longbench-v2-towards-deeper-understanding-and-reasoning-on-realistic-long-contex"
     ],
-    "layer-wise-inference": [
-      "sources/src-lyogavinairllm",
-      "sources/tools-integration/src-airllm-layer-wise-inference-nvme-ssd-offload"
-    ],
-    "weight-streaming": [
-      "sources/src-lyogavinairllm"
-    ],
     "low-vram": [
       "sources/src-lyogavinairllm"
     ],
@@ -102634,9 +102827,6 @@
     "visual-work": [
       "sources/tools-and-platforms/src-claude-design-anthropic-labs-2026-04"
     ],
-    "prototyping": [
-      "sources/tools-and-platforms/src-claude-design-anthropic-labs-2026-04"
-    ],
     "claude-code-handoff": [
       "sources/tools-and-platforms/src-claude-design-anthropic-labs-2026-04"
     ],
@@ -102821,9 +103011,6 @@
       "spine/references/provider-pricing-monitoring-operations-plan"
     ],
     "ssd-offload": [
-      "sources/tools-integration/src-airllm-layer-wise-inference-nvme-ssd-offload"
-    ],
-    "batch-inference": [
       "sources/tools-integration/src-airllm-layer-wise-inference-nvme-ssd-offload"
     ],
     "alphaevolve": [
@@ -110058,9 +110245,21 @@
       ]
     },
     {
+      "target": "T030 \u2014 Verify CUDA Toolchain",
+      "referenced_by": [
+        "T030 \u2014 CUDA Toolchain Verification (KTransformers prerequisite) \u2014 executed 2026-12-24"
+      ]
+    },
+    {
       "target": "T030-verify-cuda-toolchain",
       "referenced_by": [
         "T031 \u2014 Create Dedicated venv at /home/jfortin/ktransformers-env/"
+      ]
+    },
+    {
+      "target": "T031 \u2014 Create KTransformers venv",
+      "referenced_by": [
+        "T030 \u2014 CUDA Toolchain Verification (KTransformers prerequisite) \u2014 executed 2026-12-24"
       ]
     },
     {

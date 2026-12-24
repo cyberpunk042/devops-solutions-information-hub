@@ -142,3 +142,4 @@ No system-level changes; venv is self-contained.
 [[E008-local-k2-6-offline-frontier-tier|E008-local-k2-6-offline-frontier-tier]]
 [[e008-m003-first-light-benchmark|e008-m003-first-light-benchmark]]
 [[e008-m004-local-backend-adapter|e008-m004-local-backend-adapter]]
+[[2026-12-24-ktransformers-install|T030 — CUDA Toolchain Verification (KTransformers prerequisite) — executed 2026-12-24]]
