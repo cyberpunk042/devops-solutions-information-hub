@@ -9,12 +9,22 @@ status: synthesized
 confidence: authoritative
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-28
+updated: 2026-12-24
 sources: []
 tags: [adoption, transferable, methodology, standards, ecosystem, guide]
 ---
 
 # Adoption Guide — How to Use This Wiki's Standards
+
+> [!warning] OpenArms deprecation — 2026-12-24
+> OpenArms was **deprecated** by operator directive 2026-12-21 — "an old idea no
+> longer needed" (see [[src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated]]
+> and [[openarms — Identity Profile]]). Wherever this guide cites OpenArms as a
+> reference implementation, read it as a **historical** validation of
+> transferability, not a live consumer: no project should treat OpenArms as an
+> integration target today. OpenFleet (structural enforcement) and the Research
+> Wiki (knowledge work) remain the live reference implementations. Historical
+> text is retained per "adding ≠ discarding".
 
 ## Summary
 
@@ -273,6 +283,8 @@ Your project can consume wiki exports (methodology definitions, patterns, lesson
 ### Reference Implementations
 
 #### OpenArms (Fullest Adoption)
+
+> [!note] Historical status — 2026-12-24: OpenArms is deprecated (operator directive 2026-12-21, "an old idea no longer needed"). The fullest-adoption evidence below stands as historical validation of transferability; OpenArms is no longer a live consumer.
 
 OpenArms is the reference implementation. It adopted the complete stack:
 

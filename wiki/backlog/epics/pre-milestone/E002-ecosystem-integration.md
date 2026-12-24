@@ -16,12 +16,21 @@ artifacts:
   - [[adoption-guide|Adoption Guide — How to Use This Wiki's Standards]]
 confidence: high
 created: 2026-04-09
-updated: 2026-04-09
+updated: 2026-12-24
 sources: []
 tags: [ecosystem, integration, openfleet, openarms, aicp, export]
 ---
 
 # Ecosystem Integration Interfaces
+
+> [!warning] Membership update — 2026-12-24
+> OpenArms was **deprecated** (operator directive 2026-12-21 — "an old idea no
+> longer needed"; see [[openarms — Identity Profile]]). OpenArms must not be
+> treated as a live integration target. The export-profile / methodology-transfer
+> goals below that name OpenArms are retained verbatim as historical record, but
+> are no longer actionable; live consumer candidates are OpenFleet, AICP, and
+> devops-control-plane. Epic scope (readiness 15, stage `document`) needs human
+> review before any re-scoping — no maturity promotion here.
 
 ## Summary
 
