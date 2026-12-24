@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T17:36:34.895545+00:00",
+  "generated": "2026-12-24T18:20:54.317899+00:00",
   "stats": {
     "pages": 1332,
     "domains": 27,
@@ -12610,7 +12610,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-12-21",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "openclaw",
@@ -12628,9 +12628,16 @@
         {
           "id": "src-openclaw-docs",
           "type": "documentation",
-          "url": "https://github.com/anthropics/claude-code",
-          "title": "OpenClaw \u2014 Agent Framework Documentation",
+          "url": "https://github.com/openclaw/openclaw",
+          "title": "OpenClaw \u2014 Agent Framework Documentation (canonical repo; corrected 2026-12-24 \u2014 frontmatter previously pointed at anthropics/claude-code)",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "gh-api-openclaw-2026-12-24",
+          "type": "documentation",
+          "url": "https://api.github.com/repos/openclaw/openclaw",
+          "title": "GitHub API snapshot 2026-12-24 \u2014 396,734 stars, 83,281 forks, MIT, created 2025-11-24, homepage openclaw.ai",
+          "ingested": "2026-12-24"
         },
         {
           "id": "src-openfleet-local",
@@ -43277,8 +43284,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T12:26:04-0500",
-      "updated": "2026-12-24T12:26:04-0500",
+      "created": "2026-12-24T13:11:06-0500",
+      "updated": "2026-12-24T13:11:06-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45158,8 +45165,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T12:26:04-0500",
-      "updated": "2026-12-24T12:26:04-0500",
+      "created": "2026-12-24T13:11:06-0500",
+      "updated": "2026-12-24T13:11:06-0500",
       "last_reviewed": "",
       "tags": [
         "ops",

@@ -9,13 +9,18 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-12-21
+updated: 2026-12-24
 sources:
   - id: src-openclaw-docs
     type: documentation
-    url: https://github.com/anthropics/claude-code
-    title: OpenClaw — Agent Framework Documentation
+    url: https://github.com/openclaw/openclaw
+    title: OpenClaw — Agent Framework Documentation (canonical repo; corrected 2026-12-24 — frontmatter previously pointed at anthropics/claude-code)
     ingested: 2026-04-08
+  - id: gh-api-openclaw-2026-12-24
+    type: documentation
+    url: https://api.github.com/repos/openclaw/openclaw
+    title: "GitHub API snapshot 2026-12-24 — 396,734 stars, 83,281 forks, MIT, created 2025-11-24, homepage openclaw.ai"
+    ingested: 2026-12-24
   - id: src-openfleet-local
     type: documentation
     project: openfleet
@@ -26,6 +31,33 @@ tags: [openclaw, agent-framework, gateway, brain, memory, skills, heartbeat, mis
 ---
 
 # OpenClaw
+
+> [!info] Ground-truth refresh — 2026-12-24 (evolution-agent)
+> Re-verified against the live canonical repo `openclaw/openclaw` (GitHub API,
+> fetched 2026-12-24) and the installed runtime on THIS box. Corrections layered
+> over the April-2026 text (which is retained verbatim per adding≠discarding):
+> **(1) Star count** — the page said "352k+"; the repo now stands at **396,734
+> stars / 83,281 forks** (MIT, created 2025-11-24, pushed 2026-12-24, homepage
+> openclaw.ai). **(2) Canonical repo URL** — the frontmatter source URL pointed
+> at `anthropics/claude-code` (160,324 stars — that is the Claude Code repo, not
+> OpenClaw); corrected to `openclaw/openclaw`. **(3) Version** — this host runs
+> **OpenClaw 2026.9.1 (ad6fe23)** (installed npm global + live gateway process
+> `dist/index.js gateway --port 18789` probed 2026-12-24). **(4) Gateway port** —
+> `ws://127.0.0.1:18789` confirmed live (config `gateway.port: 18789`, LISTEN on
+> 127.0.0.1:18789). **(5) Mission Control** — the "3.6k stars" dashboard named in
+> this page could not be re-verified as an upstream repo; a same-named community
+> project (`jontsai/openclaw-command-center`, 251 stars, pushed 2026-12-12,
+> homepage clawhub.ai/jontsai/command-center) exists — treat Mission Control
+> claims as unverified-until-confirmed rather than canonical. **(6) Hooks** — the
+> hook names listed below (before_model_resolve, before_prompt_build,
+> before_tool_call, after_tool_call, tool_result_persist, before/after_compaction)
+> all still appear in the 2026.9.1 installed dist; the current hook surface is
+> larger (adds e.g. before_agent_start, before_agent_run, before_agent_reply,
+> before_agent_finalize, before_dispatch, after_provider_response, before_model_fallback).
+> **(7) OpenFleet** — absent from this box (filesystem probe 2026-12-24);
+> OpenFleet passages in this page describe the historical deployment pattern, not
+> local state. OpenClaw itself is the LIVE agent runtime serving this hub's own
+> assistant on this host.
 
 > [!warning] Historical-integration note — 2026-12-21
 > The integration analysis in the "Answered Open Questions" section below
@@ -39,7 +71,7 @@ tags: [openclaw, agent-framework, gateway, brain, memory, skills, heartbeat, mis
 
 ## Summary
 
-OpenClaw is an open-source (MIT), local-first AI agent framework (352k+ GitHub stars) that runs persistent AI assistants on your own devices, connected through 24+ messaging channels. It wraps a core agent loop in a persistent daemon (Gateway at ws://127.0.0.1:18789) with five components: Gateway (WebSocket daemon, auth, channel management), Brain (ReAct reasoning engine, 10-stage agent loop), Memory (plain Markdown on disk — daily notes + curated MEMORY.md), Skills (hierarchical plugin system via SKILL.md), and Heartbeat (periodic autonomous task execution). OpenFleet builds on OpenClaw as its execution substrate, deploying 10 agent instances through a single gateway with Mission Control as the governance dashboard.
+OpenClaw is an open-source (MIT), local-first AI agent framework (396k+ GitHub stars as of 2026-12-24; the page previously said 352k+ — April-2026 figure, retained in log history) that runs persistent AI assistants on your own devices, connected through 24+ messaging channels. It wraps a core agent loop in a persistent daemon (Gateway at ws://127.0.0.1:18789) with five components: Gateway (WebSocket daemon, auth, channel management), Brain (ReAct reasoning engine, 10-stage agent loop), Memory (plain Markdown on disk — daily notes + curated MEMORY.md), Skills (hierarchical plugin system via SKILL.md), and Heartbeat (periodic autonomous task execution). OpenFleet builds on OpenClaw as its execution substrate, deploying 10 agent instances through a single gateway with Mission Control as the governance dashboard.
 
 ## Key Insights
 
