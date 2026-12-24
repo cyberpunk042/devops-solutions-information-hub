@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24T14:37:48.143591+00:00",
+  "generated": "2026-12-24T16:05:28.024680+00:00",
   "stats": {
-    "pages": 1331,
+    "pages": 1332,
     "domains": 27,
     "sources": 344,
     "comparisons": 14,
@@ -15614,7 +15614,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "methodology",
@@ -15636,6 +15636,21 @@
           "id": "sdlcforms",
           "type": "article",
           "url": "https://www.sdlcforms.com/UnderstandingSDLC.html"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
+        {
+          "id": "observation-info-hub-self-ops-log-2026-12-24",
+          "type": "observation",
+          "project": "research-wiki",
+          "path": "wiki/log/ops/upkeep-2026-12-24.md",
+          "title": "This hub's own ops log \u2014 wiki-as-sole-tracker live instance (completion logs, digests, health reports, ALERT lifecycle)",
+          "ingested": "2026-12-24"
         }
       ],
       "layer": "",
@@ -20998,7 +21013,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "obsidian",
@@ -21012,6 +21027,12 @@
         "project-management"
       ],
       "sources": [
+        {
+          "id": "obsidian-ground-truth-2026-12-24",
+          "type": "documentation",
+          "url": "https://obsidian.md/changelog/",
+          "description": "Live host check 2026-12-24: /usr/bin/obsidian on ai-workstation is desktop v1.16.2 (obsidian-1.16.2.asar loaded, ~/.config/obsidian/obsidian.json registers THIS hub vault as the sole open vault); GitHub obsidianmd/obsidian-releases desktop-releases.json latestVersion=1.16.2, release tag v1.16.2 (2026-12-21/22) \u2014 host install is current upstream."
+        },
         {
           "id": "src-karpathy-claude-code-10x",
           "type": "youtube-transcript",
@@ -43238,8 +43259,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T09:25:58-0500",
-      "updated": "2026-12-24T09:25:58-0500",
+      "created": "2026-12-24T10:56:02-0500",
+      "updated": "2026-12-24T10:56:02-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44585,6 +44606,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-24T104453.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-24T104453",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-24T10:38:06-0500",
+      "updated": "2026-12-24T10:38:06-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -45096,8 +45140,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T09:25:58-0500",
-      "updated": "2026-12-24T09:25:58-0500",
+      "created": "2026-12-24T10:56:02-0500",
+      "updated": "2026-12-24T10:56:02-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -84678,7 +84722,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 86,
+      "page_count": 87,
       "relationship_count": 0
     },
     "agent-config": {
@@ -97914,6 +97958,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-21T115047",
       "log/ops/reports/ALERT-cleared-2026-12-23T164228",
       "log/ops/reports/ALERT-cleared-2026-12-24T090801",
+      "log/ops/reports/ALERT-cleared-2026-12-24T104453",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -98027,6 +98072,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-21T115047",
       "log/ops/reports/ALERT-cleared-2026-12-23T164228",
       "log/ops/reports/ALERT-cleared-2026-12-24T090801",
+      "log/ops/reports/ALERT-cleared-2026-12-24T104453",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -98154,6 +98200,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-21T115047",
       "log/ops/reports/ALERT-cleared-2026-12-23T164228",
       "log/ops/reports/ALERT-cleared-2026-12-24T090801",
+      "log/ops/reports/ALERT-cleared-2026-12-24T104453",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [

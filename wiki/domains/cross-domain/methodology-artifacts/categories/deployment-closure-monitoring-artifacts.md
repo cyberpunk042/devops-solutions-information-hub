@@ -8,7 +8,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-24
 sources:
   - id: taxonomy
     type: wiki
@@ -16,10 +16,37 @@ sources:
   - id: sdlcforms
     type: article
     url: https://www.sdlcforms.com/UnderstandingSDLC.html
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
+  - id: observation-info-hub-self-ops-log-2026-12-24
+    type: observation
+    project: research-wiki
+    path: wiki/log/ops/upkeep-2026-12-24.md
+    title: This hub's own ops log — wiki-as-sole-tracker live instance (completion logs, digests, health reports, ALERT lifecycle)
+    ingested: 2026-12-24
 tags: [methodology, deployment, closure, monitoring, artifacts, operations, lessons-learned, standards]
 ---
 
 # Deployment, Closure, and Monitoring Artifacts — Standards and Guide
+
+> [!warning] Membership note — 2026-12-24 (ground-truth refresh)
+> This page cites **OpenArms** and **OpenFleet** as the ecosystem reference
+> implementations of the closure/monitoring artifact standards. Ground truth:
+> OpenArms is **deprecated** per operator directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Neither project is present on this host (filesystem probe
+> 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, `~/devops-control-plane`
+> all absent). The artifact standards below remain valid doctrine, and the
+> "monitoring artifacts are the missing category" gap is now **partially
+> answered by this hub's own ops surface**: `wiki/log/ops/` carries Status
+> Reports (daily digest), health reports, an ALERT lifecycle file, dashboards,
+> and upkeep/completion logs maintained by the 24/7 research and evolution
+> agents. Historical OpenArms/OpenFleet specifics are retained verbatim per
+> adding ≠ discarding.
 
 > [!tip] AI Quick Start — AFTER Implementation Is Done
 >
@@ -125,7 +152,7 @@ Guide to the artifacts produced AFTER implementation — deployment (how to ship
 > | Concerns | Anything that felt wrong or uncertain |
 > | Commit hashes | One per stage |
 >
-> **In our methodology:** OpenArms generates these automatically via write-completion-log.cjs. The wiki records them manually in wiki/log/. They should be REQUIRED, not optional.
+> **In our methodology:** OpenArms generates these automatically via write-completion-log.cjs. The wiki records them manually in wiki/log/. They should be REQUIRED, not optional. *(2026-12-24 note: the auto-generation reference is historical — OpenArms deprecated; this hub's own agents now produce completion/upkeep logs in `wiki/log/` automatically, e.g. `wiki/log/ops/upkeep-*.md`.)*
 
 ### Monitoring Artifacts (5 types)
 
