@@ -11,7 +11,7 @@ domain: devops
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-05-15
+updated: 2026-12-23
 sources:
   - id: src-sain-01-sovereign-node-spec
     type: wiki
@@ -21,6 +21,11 @@ sources:
     type: documentation
     url: "https://docs.kernel.org/driver-api/vfio.html"
     title: "Linux kernel VFIO documentation"
+  - id: host-ground-truth-2026-12-23
+    type: observation
+    project: sovereign-os
+    path: /etc/sovereign-os/active-runtime-profile
+    description: "Live read of ai-workstation 2026-12-23: active profile qwen4-nvfp4-dual-candidate; nvidia-smi + lspci -nn show RTX PRO 6000 Blackwell Max-Q (10de:2bb4, group 14) + RTX 5090 (10de:2b85, group 16) + RTX 4090 (10de:2684, audio 10de:22ba, group 18) all host-resident on nvidia driver; /proc/cmdline has no vfio-pci.ids and no amd_iommu=on iommu=pt — VFIO opt-in, not applied."
 tags:
   - devops
   - vfio
@@ -39,6 +44,13 @@ tags:
 ---
 
 # VFIO GPU Isolation with AMD IOMMU
+
+> [!info] GROUND-TRUTH UPDATE — 2026-12-23 (live host verification)
+> This page froze at the SAIN-01 *spec* stage; the mechanism is still correct, but the deployment premise changed underneath it. Verified on the live box 2026-12-23 (`lspci -nn`, `/proc/cmdline`, `/sys/kernel/iommu_groups/`, `nvidia-smi`):
+> - **All three GPUs are host-resident today.** RTX PRO 6000 Blackwell Max-Q 96 GB (`10de:2bb4`, 01:00.0, group 14) + RTX 5090 32 GB (`10de:2b85`, 03:00.0, group 16) + RTX 4090 24 GB (`10de:2684`, 06:00.0, group 18) all bind to the host `nvidia` driver; `nvidia-smi` reports all three; serving profile `qwen4-nvfp4-dual-candidate`. No `vfio-pci.ids`, no `amd_iommu=on iommu=pt` on the current `/proc/cmdline` — VFIO is **opt-in, not applied** (consistent with the SDD-993 three-card update layered on [[src-sain-01-sovereign-node-spec|the SAIN-01 synthesis]] 2026-07-13: 4090 moved to an OcuLink eGPU and VFIO demoted from hardcoded to opt-in).
+> - **The isolation geometry this page assumes is now real and clean**: the 4090's GPU + AD102 audio companion (`10de:2684` + `10de:22ba`) share IOMMU group 18 — a self-contained, bind-together-as-a-unit group, exactly the page's claim. If VFIO is ever enabled, these are the correct IDs for this box's card.
+> - **The page's device-ID history is settled** (matches the 2026-12-20 correction on the synthesis): the original L0 dump carried 3090-era IDs (`10de:2204`/`10de:1ad8`); `10de:2684,10de:22ba` are the *actual* RTX 4090 (AD102) IDs, confirmed live. The Blackwell Max-Q is `10de:2bb4` with GB202 audio `10de:22e8` — neither appears anywhere in this page's body, which predates the 5090/Max-Q SKUs.
+> Historical content below is retained verbatim per adding≠discarding.
 
 ## Summary
 
@@ -205,6 +217,7 @@ The two GPUs are **architecturally different tiers**, not just "more GPUs." The 
 
 ## Open Questions
 
+- *(2026-12-23 status note, layered not answered):* the "does the ProArt deliver clean IOMMU group separation" question now has a **partial live answer** — the 4090 pair sits in its own group 18 while the Blackwell (14) and 5090 (16) hold separate groups — but IOMMU is currently idle (no `iommu=pt` in the live cmdline), so separation is untested under active pass-through.
 - Does the ASUS ProArt X870E-Creator's specific PCIe topology consistently deliver clean IOMMU group separation across BIOS revisions? Firmware updates have been known to change IOMMU group composition. (Requires: deployment verification + BIOS version pinning.)
 - The Weaver's Podman launch command should include `--security-opt no-new-privileges` + appropriate cgroup limits to prevent the sandboxed agent from privilege-escalating inside the container. The SAIN-01 spec doesn't address container-side hardening. (Requires: container-security policy decision.)
 - For multi-tenant agent fleets (multiple sub-agents sharing the 4090 sequentially), is the 4090's memory cleared between handoffs? GPU memory is not automatically zeroed on driver detach; a malicious agent could leave secrets in VRAM. (Requires: explicit memory-clear protocol or NVIDIA MIG-style isolation; not natively supported on consumer Ada.)
