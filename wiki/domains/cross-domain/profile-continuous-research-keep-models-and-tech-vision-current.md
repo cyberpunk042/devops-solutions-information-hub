@@ -6,7 +6,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-05-09
-updated: "2026-05-09"
+updated: "2026-12-24"
 sources:
   - id: operator-correction-2026-05-09-turn-6
     type: directive
@@ -28,10 +28,33 @@ sources:
     type: wiki
     file: wiki/domains/cross-domain/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis.md
     description: "Mission center for the operator's stack vision — Continuous Research Profile monitors the technology landscape to keep this concept current"
+  - id: operator-directive-info-hub-outdated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    description: "Operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed' — ecosystem membership supersession applied to this Profile's monitoring scope"
+  - id: host-probe-2026-12-24
+    type: observation
+    file: wiki/config/sister-projects.yaml
+    description: "Live home-dir census 2026-12-24: only ~/sovereign-os and ~/selfdef exist; ~/OpenArms, ~/openfleet, ~/AICP absent from this host. Sister registry (openarms: status deprecated) corroborates."
 tags: [concept, per-project-profile, continuous-research, focused-assistant-job, 24-7-agent-runnable, openclaw-runnable, model-monitoring, tech-vision-currency, frontier-tracking, tool-agnostic, "2026-05-09", profiles-plural-per-project, cross-domain, synthesized]
 ---
 
 # Profile — this project Continuous Research
+
+> [!warning] Ecosystem-membership supersession — 2026-12-24
+> The monitoring-scope entries below that name **OpenArms / OpenFleet / AICP** as
+> live sister projects are **historical as of 2026-12-21**. Operator directive
+> 2026-12-21 (verbatim, sacrosanct): *"it still talk about openarms but that is
+> deprecated, an old idea no longer needed"* (`raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> Host census 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP` are all absent
+> from this box; the live ecosystem anchors on **sovereign-os + selfdef** (the
+> operator's "two ultimate solutions"). The YAML blocks below are retained
+> verbatim per adding≠discarding — read their ecosystem lists with this
+> supersession in mind. The Profile's job, lanes, and contracts are unchanged;
+> only the named ecosystem membership is stale. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> models & active profile (2026-12)]] for the live anchors.
 
 > [!info] **Operator-named example Profile (2026-05-09 turn 6, verbatim, sacrosanct)**: *"one Profile would be Continuous Research = e.g. Do research to make sure the models are up to date and our vision of the technogies are still acquire, and we do the proper update and etc..."*. This Profile implements operator's named example.
 

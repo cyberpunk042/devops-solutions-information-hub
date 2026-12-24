@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T20:34:59.859561+00:00",
+  "generated": "2026-12-24T21:21:17.302256+00:00",
   "stats": {
     "pages": 1332,
     "domains": 27,
@@ -17717,7 +17717,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "concept",
@@ -17765,6 +17765,18 @@
           "type": "wiki",
           "file": "wiki/domains/cross-domain/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis.md",
           "description": "Mission center for the operator's stack vision \u2014 Continuous Research Profile monitors the technology landscape to keep this concept current"
+        },
+        {
+          "id": "operator-directive-info-hub-outdated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "description": "Operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed' \u2014 ecosystem membership supersession applied to this Profile's monitoring scope"
+        },
+        {
+          "id": "host-probe-2026-12-24",
+          "type": "observation",
+          "file": "wiki/config/sister-projects.yaml",
+          "description": "Live home-dir census 2026-12-24: only ~/sovereign-os and ~/selfdef exist; ~/OpenArms, ~/openfleet, ~/AICP absent from this host. Sister registry (openarms: status deprecated) corroborates."
         }
       ],
       "layer": "",
@@ -43291,8 +43303,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T15:26:11-0500",
-      "updated": "2026-12-24T15:26:11-0500",
+      "created": "2026-12-24T16:11:11-0500",
+      "updated": "2026-12-24T16:11:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45172,8 +45184,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T15:26:11-0500",
-      "updated": "2026-12-24T15:26:11-0500",
+      "created": "2026-12-24T16:11:11-0500",
+      "updated": "2026-12-24T16:11:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
