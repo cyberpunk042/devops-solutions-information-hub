@@ -9,8 +9,13 @@ domain: tools-and-platforms
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-23
 sources:
+  - id: src-notebooklm-py-upstream-2026-12-23
+    type: documentation
+    url: https://github.com/teng-lin/notebooklm-py/releases
+    title: notebooklm-py GitHub releases + PyPI + README (live-verified 2026-12-23)
+    ingested: 2026-12-23
   - id: src-notebooklm-py-official
     type: documentation
     url: https://github.com/teng-lin/notebooklm-py
@@ -33,6 +38,15 @@ tags: [notebooklm, cli, python, api, automation, browser-automation, content-pip
 ---
 
 # notebooklm-py CLI
+
+> [!info]- Ground-truth refresh — 2026-12-23 (layered banner; historical content below retained verbatim)
+> This page froze at 2026-04-10. Live-verified against upstream 2026-12-23 (GitHub API, PyPI JSON API, repo README):
+> - **Rebrand:** Google renamed NotebookLM to **Gemini Notebook** (July 2026, per upstream README). Same standalone product, now also reachable inside the Gemini app; old links redirect; the package keeps the `notebooklm-py` name and drives the same service unchanged. Mentions of "NotebookLM" below remain accurate as the product's former name.
+> - **Scale/momentum:** ~20.6k GitHub stars (page claimed 9.5k at freeze), last push 2026-12-20; current release **v0.8.7** (2026-12-03/04), Python 3.10–3.15.
+> - **Release deltas since freeze (0.8.3 → 0.8.7):** multi-profile REST/MCP serving for Web *and* Android backends (0.8.4); owner-grouped `ClientConfig` + Web-vs-Android behavior inventory (0.8.3); Python 3.15 support and cold-start-auth `AuthError` surfacing (0.8.5); deferred generation queueing `--later`/`later=True` for audio, Studio artifacts, quizzes, flashcards, reports (0.8.6); MCP `source_search`, `--read-only` MCP mode, `notebooks.get_toolset_preferences()`, `AskResult.unresolved_citation_count` (0.8.7).
+> - **Architecture deltas:** opt-in **Android backend** (mobile gRPC + bearer auth via `master_token.json`, `--backend android` / `NOTEBOOKLM_BACKEND=android`) removes the browser-cookie session dependency for typed calls; a **REST server** transport exists alongside CLI/MCP; `source add --fallback-fetch` URL-recovery extras. The page's "browser automation, no official API" warning still holds as the default Web backend's character, but auth fragility now has an alternative path.
+> - **Answered question below ("Should notebooklm-py be wrapped as an MCP server?") is now partly moot:** upstream ships a first-party MCP server (`notebooklm-mcp`) with read-only mode and multi-profile routing, plus a self-hostable remote connector for claude.ai/ChatGPT mobile. The CLI+skill preference for this wiki still stands on token-overhead grounds; the factual claim "PleasePrompto has a companion MCP server" is no longer the only MCP option.
+> - Artifact table below (10 types) is slightly behind upstream's current matrix (study-guide report formats, note-backed vs interactive studio mind maps, cinematic-video alias); no change made to the frozen table — this banner is the current-state layer.
 
 ## Summary
 
