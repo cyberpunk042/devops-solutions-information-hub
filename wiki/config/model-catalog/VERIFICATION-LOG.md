@@ -404,3 +404,31 @@ No groups.yaml/profiles.yaml membership changes (additive entries only; wiring i
 tiers is a human/next-pass decision).
 
 Fleet now: 74 models · **35 real · 27 aspirational · 12 unverified**. `validate_model_catalog`: PASS, referential integrity clean, 0 warnings.
+
+---
+
+## 2026-12-24 ~13:55 UTC — 14th verification pass: qwythos-9b HF-API check closes the 13th pass's open item
+
+hub-evolve run. The 13th pass (same day) added `qwythos-9b-claude-mythos-5-1m-gguf`
+at `confidence: medium` because the live HF-API check had not been run. This pass
+runs it:
+
+- `web_fetch https://huggingface.co/api/models/empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF`
+  → HTTP 200, repo live: sha `5cebd89dd078b033c26988248740ddadf40f2fbd`,
+  `license:apache-2.0`, downloads **174,738**, likes **2,990**, lastModified
+  **2026-07-14**. Tags confirm the family claims: `base_model:empero-ai/Qwythos-9B-Claude-Mythos-5-1M`,
+  `qwen3.5`, `1M-context`, `multimodal`/`vision`, `function-calling`, `gguf`/`llama.cpp`.
+- Read-only cross-check `~/sovereign-os/models/catalog.yaml` lines 707-763:
+  ids `Qwythos-9B-Claude-Mythos-5-1M` (logic, transformers, bf16) + `-GGUF`
+  (llama.cpp, Q4_K_M, ~7 GiB floor), both `status=operator-must-confirm`
+  trial candidates (operator addition 2026-07-24).
+
+**Change:** `qwythos-9b-claude-mythos-5-1m-gguf` notes replaced with the dated
+HF-API evidence line (adding ≠ discarding — the prior "NOT re-verified" note is
+superseded, not deleted from history: this log entry records both states) and
+`confidence: medium → high`. `status` stays `real`; the open item is now only the
+operator's trial decision (`operator-must-confirm` in sovereign-os), not repo
+existence.
+
+No other entries touched. Fleet unchanged: 74 models · 35 real · 27 aspirational ·
+12 unverified. `validate_model_catalog`: PASS, referential integrity clean.

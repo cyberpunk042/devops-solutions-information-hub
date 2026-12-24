@@ -893,5 +893,5 @@ models:
     source: "https://huggingface.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF"
     base_model: "empero-ai/Qwythos-9B-Claude-Mythos-5-1M"
     status: real
-    confidence: medium
-    notes: "Sovereign-os catalog ids Qwythos-9B-Claude-Mythos-5-1M + -GGUF (both operator-must-confirm; trial candidate, operator addition 2026-07-24; qwen3.5-family 1M-context multimodal, MTP variants, mmproj included). Vault GGUF copy resident. NOT re-verified against the HF API this pass (empero-ai repo lookup not run 2026-12-24) — status real rests on the sovereign-os catalog's hf_repo_id + resident vault copy; treat confidence accordingly until a live HF check lands."
+    confidence: high
+    notes: "Sovereign-os catalog ids Qwythos-9B-Claude-Mythos-5-1M + -GGUF (both operator-must-confirm; trial candidate, operator addition 2026-07-24; qwen3.5-family 1M-context multimodal, MTP variants, mmproj included). Vault GGUF copy resident. HF-API re-verified 2026-12-24 (hub-evolve pass): repo empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF live, sha 5cebd89d, license:apache-2.0, 174738 downloads / 2990 likes, lastModified 2026-07-14, tags confirm qwen3.5 base, 1M-context, multimodal/vision, function-calling; sovereign-os catalog corroborates (2.2M downloads across the shelf, Q4_K_M ~7 GiB floor). status real now rests on a live HF check + catalog + vault copy — only the operator trial decision (operator-must-confirm) remains open."
