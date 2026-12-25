@@ -9,8 +9,14 @@ domain: ai-models
 status: synthesized
 confidence: medium
 created: 2026-04-08
-updated: 2026-12-21
+updated: 2026-12-25
 sources:
+  - id: src-quantization-280gb-outliers-villain
+    type: youtube-transcript
+    url: https://www.youtube.com/watch?v=Quj3M5gqxT8
+    file: raw/transcripts/how-your-laptop-can-run-a-280-gb-ai-model-quantization.txt
+    title: "Synthesis — Quantization: How a 280GB Model Runs on Your Laptop (outliers as central villain · 5 algorithms · NF4 smart grid · Q4_K_M decoded)"
+    ingested: 2026-05-08
   - id: src-model-catalog-registry-2026-12
     type: config
     file: wiki/config/model-catalog/models.yaml
@@ -42,6 +48,9 @@ tags: [quantization, local-llm, mlx, ollama, apple-silicon, moe, turboquant, gem
 > See [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]] and [[reference-local-model-routing-catalog|Local Model Routing Catalog]] for live routing reality. The Apple-Silicon/MacBook examples in this page remain valid for Apple hardware.
 
 ## Summary
+
+> [!info] Cross-link strengthening — 2026-12-25
+> The page's 2026-12-21 refresh banner covers *what* the fleet is quantized to (per the sovereign-os catalog). The *mechanism layer* — why per-group scaling, NF4, and the five outlier-handling algorithms exist, and what the `Q4_K_M` suffix on a downloaded GGUF actually means — is documented in [[src-quantization-280gb-model-on-laptop-outliers-as-central-villain-and-five-algorithms|Synthesis — Quantization: 280GB-on-a-Laptop (outliers as central villain · 5 algorithms · NF4 smart grid · Q4_K_M decoded)]], now linked from this page (see Relationships). Both layers are needed: the catalog says *what is deployed*; the mechanism synthesis says *why it works and where the quality cliff is* (hockey-stick accuracy-vs-bits curve: flat 16→5, small dip at 4, cliff below 3).
 
 Local LLM quantization enables running large language models (up to 122B parameters) on consumer hardware like MacBooks by reducing precision from full floating-point to lower bit-widths. Two approaches dominate: TurboQuant-MLX achieves 44 tok/s for 122B MoE models on M4 Max (64GB RAM), outperforming Apple's native MXFP4 format. Ollama provides a simpler path, packaging quantized models (GGUF format) for one-command download and native integration with AI agent frameworks like OpenClaw. The Gemma 4 family demonstrates that even 7GB models (E2B) can reliably handle multi-step agentic tool calling — a capability that previously required much larger models.
 
@@ -108,6 +117,7 @@ Cross-referencing `AICP` and `OpenFleet`: the AICP page documents that 9 models 
 - RELATES TO: [[claude-code|Claude Code]]
 - RELATES TO: [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
 - RELATES TO: [[reference-local-model-routing-catalog|Local Model Routing Catalog (task × hardware tier)]]
+- MECHANISM FOR: [[src-quantization-280gb-model-on-laptop-outliers-as-central-villain-and-five-algorithms|Synthesis — Quantization: outliers as central villain · 5 algorithms · NF4 · Q4_K_M]] (per-group scaling, outlier handling, and the accuracy-vs-bits hockey stick underlying every format this page's catalog references)
 
 ## Backlinks
 
@@ -118,6 +128,7 @@ Cross-referencing `AICP` and `OpenFleet`: the AICP page documents that 9 models 
 [[claude-code|Claude Code]]
 [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
 [[reference-local-model-routing-catalog|Local Model Routing Catalog (task × hardware tier)]]
+[[Synthesis — Quantization: outliers as central villain · 5 algorithms · NF4 · Q4_K_M]]
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[cmp-bitnet-vs-fp16-execution-cost|BitNet b1.58 Ternary vs FP16 Baseline — Execution Cost Comparison]]
 [[local-model-vs-cloud-api-for-routine-operations|Decision — Local Model vs Cloud API for Routine Operations]]

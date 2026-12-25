@@ -54,7 +54,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-25T03:26:11-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-25.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-25T04:11:11-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-25.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-24T23:56:11-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-24.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-23T23:55:52-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-23.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-22T23:55:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-22.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -124,7 +124,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-24T08:00:00-0500 | [Ops daily digest 2026-12-24](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-25T03:26:11-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-25T04:11:11-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-24T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-24](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os`, `dflash` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |

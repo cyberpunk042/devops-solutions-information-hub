@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-25T08:35:20.872491+00:00",
+  "generated": "2026-12-25T09:20:12.929678+00:00",
   "stats": {
     "pages": 1339,
     "domains": 27,
     "sources": 347,
     "comparisons": 14,
-    "relationships": 4795,
+    "relationships": 4796,
     "tags_unique": 4687,
     "layers": {
       "3": 8,
@@ -13954,7 +13954,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-08",
-      "updated": "2026-12-21",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "quantization",
@@ -13969,6 +13969,14 @@
         "local-first"
       ],
       "sources": [
+        {
+          "id": "src-quantization-280gb-outliers-villain",
+          "type": "youtube-transcript",
+          "url": "https://www.youtube.com/watch?v=Quj3M5gqxT8",
+          "file": "raw/transcripts/how-your-laptop-can-run-a-280-gb-ai-model-quantization.txt",
+          "title": "Synthesis \u2014 Quantization: How a 280GB Model Runs on Your Laptop (outliers as central villain \u00b7 5 algorithms \u00b7 NF4 smart grid \u00b7 Q4_K_M decoded)",
+          "ingested": "2026-05-08"
+        },
         {
           "id": "src-model-catalog-registry-2026-12",
           "type": "config",
@@ -14027,6 +14035,10 @@
         {
           "verb": "RELATES TO",
           "target": "Local Model Routing Catalog (task \u00d7 hardware tier)"
+        },
+        {
+          "verb": "MECHANISM FOR",
+          "target": "Synthesis \u2014 Quantization: outliers as central villain \u00b7 5 algorithms \u00b7 NF4 \u00b7 Q4_K_M"
         }
       ]
     },
@@ -43476,8 +43488,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T03:26:11-0500",
-      "updated": "2026-12-25T03:26:11-0500",
+      "created": "2026-12-25T04:11:11-0500",
+      "updated": "2026-12-25T04:11:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45404,8 +45416,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T03:26:11-0500",
-      "updated": "2026-12-25T03:26:11-0500",
+      "created": "2026-12-25T04:11:11-0500",
+      "updated": "2026-12-25T04:11:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -75189,8 +75201,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-08",
-      "updated": "2026-05-08",
-      "last_reviewed": "2026-05-08",
+      "updated": "2026-12-25",
+      "last_reviewed": "2026-12-25",
       "tags": [
         "synthesis",
         "quantization",
@@ -85203,7 +85215,7 @@
     },
     "ai-models": {
       "page_count": 53,
-      "relationship_count": 168
+      "relationship_count": 169
     },
     "devops": {
       "page_count": 25,
@@ -110807,6 +110819,12 @@
       "target": "Synthesis \u2014 Programmatic Credit Pool Policy Change",
       "referenced_by": [
         "Synthesis \u2014 Claude Cheat Sheet: A Complete Guide to Anthropic's AI (eWeek, Aminu Abdullahi, Apr 7 2026): consumer-facing state-of-the-product snapshot \u2014 Opus 4.6/Sonnet 4.6/Haiku 4.5 tier line, $0\u2013$200 pricing ladder, Cowork plugin marketplaces, Code Review agents (16%\u219254% substantive-review stat), default-training privacy flip, Pentagon-contract legal standoff, and threat-intel misuse cases"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Quantization: outliers as central villain \u00b7 5 algorithms \u00b7 NF4 \u00b7 Q4_K_M",
+      "referenced_by": [
+        "Local LLM Quantization"
       ]
     },
     {

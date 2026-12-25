@@ -13,8 +13,8 @@ confidence: high
 maturity: seed
 layer: 1
 created: 2026-05-08
-updated: 2026-05-08
-last_reviewed: 2026-05-08
+updated: 2026-12-25
+last_reviewed: 2026-12-25
 sources:
   - id: youtube-quantization-280gb
     type: video
