@@ -10,7 +10,7 @@ domain: ai-models
 status: processing
 confidence: medium
 created: 2026-07-02
-updated: 2026-12-24
+updated: 2026-12-25
 sources:
   - id: note-operator-model-routing-catalog-2026-07-02
     type: note
@@ -45,8 +45,12 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > and **routing profiles** — lives as config in
 > [`wiki/config/model-catalog/`](../../config/model-catalog/README.md). Adding a
 > model is a one-line data edit there; `tools/validate_model_catalog.py` checks
-> every group member and profile selection resolves. Current fleet: **74 models
-> (43 ternary/BitNet-1.58), 3 group models, 11 profiles.** Reality-check status
+> every group member and profile selection resolves. Current fleet: **76 models
+> (43 ternary/BitNet-1.58), 3 group models, 11 profiles** (2026-12-25: two
+> HF-API-verified `real` entries added — SmolLM2-1.7B-Instruct, the model the
+> sovereign-os catalog calls "THE MODEL THIS BOX IS ACTUALLY SERVING", and
+> Nemotron-3-Nano-Omni-30B NVFP4, carried with its 2026-12-21 operator-BAD
+> verdict noted in the entry). Reality-check status
 > (HF-verified 2026-07-02, 7 passes — every entry reasoned about; counts
 > re-synced to the registry 2026-12-24 after the 2026-12-21→24 refresh passes —
 > the 2026-12-24 thirteenth/fourteenth verification passes added six `real`

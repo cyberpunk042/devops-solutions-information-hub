@@ -432,3 +432,21 @@ existence.
 
 No other entries touched. Fleet unchanged: 74 models · 35 real · 27 aspirational ·
 12 unverified. `validate_model_catalog`: PASS, referential integrity clean.
+
+## 2026-12-25 — hub-evolve registry hygiene: two verified-real additions
+
+Ground truth probed first (rule 6): `~/sovereign-os/models/catalog.yaml`,
+`/mnt/vault/models/` listing, gateway `/v1/models` :8081-:8085, active profile
+`qwen4-nvfp4-dual-candidate`. Two sovereign-os catalog entries with resident
+vault copies were absent from the hub registry:
+
+| catalog id | HF repo | evidence |
+|---|---|---|
+| `smollm2-1.7b-instruct` | `HuggingFaceTB/SmolLM2-1.7B-Instruct` | HF-API verified: sha `31b70e2e`, apache-2.0, ~225K downloads / 782 likes, lastModified 2025-04-21. Sovereign-os catalog: verified-real, pulse tier, engine `custom` (gatewayd pure-Rust safetensors decoder), operator addition 2026-08-01 — "THE MODEL THIS BOX IS ACTUALLY SERVING". Vault copy resident `/mnt/vault/models/smollm2-1.7b-instruct`. |
+| `nemotron-3-nano-omni-30b-reasoning-nvfp4` | `nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4` | HF-API verified: sha `16993199`, license:other, ~42.8K downloads / 208 likes, lastModified 2026-08-24, NemotronH_Nano_Omni_Reasoning_V3, ModelOpt NVFP4 of the live BF16 base. Sovereign-os catalog: oracle tier, verified-real, §1g operator paste 2026-05-18. Vault copy resident. **Operator caveat carried in the entry:** verdict 2026-12-21 "gpt-oss-120b and Nemotron-3-Nano-Omni-30B are BAD" — `real` records upstream existence, not a serving recommendation. |
+
+Fleet now: 76 models · **37 real · 27 aspirational · 12 unverified**.
+`validate_model_catalog`: PASS, referential integrity clean.
+`model-catalog.generated.json` re-exported. No groups/profiles touched
+(both additions are standalone; profile bindings stay empty — routing
+selection is operator territory).

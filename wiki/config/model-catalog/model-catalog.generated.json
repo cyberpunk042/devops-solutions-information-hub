@@ -210,23 +210,25 @@
       "notes": "size digit uncertain in source"
     },
     {
-      "id": "prism-ml-ternary-bonsai-70b",
-      "name": "Prism-ML-Ternary-Bonsai-70B",
+      "id": "prism-ml-ternary-bonsai-27b",
+      "name": "Prism-ML-Ternary-Bonsai-27B (Bonsai 2)",
       "family": "qwen",
-      "params": "70B",
+      "params": "27B",
       "quantization": "ternary",
       "roles": [
         "general",
-        "coding"
+        "coding",
+        "agents"
       ],
       "tiers": [
+        "rtx-4090",
         "rtx-pro"
       ],
-      "source": null,
-      "base_model": "prism-ml/Ternary-Bonsai-8B-unpacked",
-      "confidence": "medium",
-      "status": "aspirational",
-      "notes": "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit). UPDATE 2026-12-21: the line grew a real 27B (Bonsai 2, 2026-09) and the AGENTIC Bonsai 2.5 27B (2026-11-24, see prism-ml-ternary-bonsai-2.5-27b below \u2014 operator-verified GOOD). The 70B size remains aspirational; base_model points at the real 8B."
+      "source": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf",
+      "base_model": "Qwen/Qwen3.8-27B",
+      "confidence": "high",
+      "status": "real",
+      "notes": "[eleventh-pass drift repair 2026-12-23] This entry was previously 'prism-ml-ternary-bonsai-70b' (status: aspirational, base pointed at the real 8B): the 27B Bonsai 2 line is REAL and HF-API-verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-27B-gguf, sha 839bd570, apache-2.0, base_model:quantized:Qwen/Qwen3.8-27B, ~1.10M downloads, created 2026-09-16). The old 70B entry was superseded by reality \u2014 no 70B (or any >27B) Bonsai exists on HF (all 44 prism-ml Bonsai repos searched 2026-12-23). Id renamed to match the real size; members/references updated in the same change (groups.yaml merge pool, profiles.yaml default-coding). Related real siblings: Bonsai-27B-gguf (Qwen3.6-27B base, 2026-07-04) and the agentic Ternary-Bonsai-2.5-27B-GGUF (2026-11-24, sha 28a7093c \u2014 operator-verified GOOD; sovereign-os vault copy resident, benchmark-only)."
     },
     {
       "id": "prism-ml-ternary-bonsai-2.5-27b",
@@ -282,10 +284,10 @@
         "cpu"
       ],
       "status": "unverified",
-      "source": null,
+      "source": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm",
       "base_model": "litert-community/gemma-4-E2B-it-litert-lm",
       "confidence": "medium",
-      "notes": "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) \u2014 base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming."
+      "notes": "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) \u2014 base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming. [HF-API re-verified 2026-12-23] source filled with the live repo (sha c6a1202a, apache-2.0, ~2.12M downloads); status stays unverified \u2014 the entry describes an orchestration target, and promotion stays with human review per lane rules."
     },
     {
       "id": "spectra-trilm-3.9b",
@@ -412,7 +414,85 @@
       "source": null,
       "base_model": "mistralai/Ministral-8B-Instruct-2410",
       "confidence": "low",
-      "notes": "Ministral-3B is Mistral's ~3B but API-only (not openly downloadable); Ministral-8B-Instruct-2410 is the open small Mistral (verified real on HF 2026-07-02, 8020M). ternary quant is a target [live check 2026-12-21] Ministral-3B is API-only; base mistralai/Ministral-8B-Instruct-2410 re-confirmed live on HF 2026-12-21"
+      "notes": "Ministral-3B is Mistral's ~3B but API-only (not openly downloadable); Ministral-8B-Instruct-2410 is the open small Mistral (verified real on HF 2026-07-02, 8020M). ternary quant is a target [live check 2026-12-21] Ministral-3B is API-only; base mistralai/Ministral-8B-Instruct-2410 re-confirmed live on HF 2026-12-21. [superseded 2026-12-23] the 'Ministral-3B is API-only' claim is STALE: mistralai/Ministral-3-3B-Instruct-2512 is openly downloadable on HF (apache-2.0, ungated, ~85.5K downloads, created 2025-10-31) plus -GGUF/-BF16/-ONNX siblings (~93.4K/~43.9K/~1.4K downloads); the 2512 line supersedes the old 2410-era Ministral-3B the note referred to. The 8B base is still live but is no longer needed as a stand-in \u2014 see catalog notes."
+    },
+    {
+      "id": "prism-ml-ternary-bonsai-2-2b",
+      "name": "Prism-ML-Ternary-Bonsai-2-2B",
+      "family": "qwen",
+      "params": "2B",
+      "quantization": "ternary",
+      "roles": [
+        "agent",
+        "chat"
+      ],
+      "tiers": [
+        "cpu",
+        "rtx-4090"
+      ],
+      "status": "real",
+      "source": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-2B-gguf",
+      "base_model": "Qwen/Qwen3.5-2B",
+      "confidence": "high",
+      "notes": "HF-API verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-2B-gguf, sha a6032a50, apache-2.0, base_model:quantized:Qwen/Qwen3.5-2B, ~2.79M downloads, created 2026-09-23). GGUF flavors: PQ2_0 / PTQ1_0 / Q2_0. The smallest real released Ternary Bonsai 2 size \u2014 natural CPU-tier agent slot."
+    },
+    {
+      "id": "prism-ml-ternary-bonsai-2-4b",
+      "name": "Prism-ML-Ternary-Bonsai-2-4B",
+      "family": "qwen",
+      "params": "4B",
+      "quantization": "ternary",
+      "roles": [
+        "agent",
+        "chat"
+      ],
+      "tiers": [
+        "rtx-4090"
+      ],
+      "status": "real",
+      "source": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-4B-gguf",
+      "base_model": "Qwen/Qwen3.5-4B",
+      "confidence": "high",
+      "notes": "HF-API verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-4B-gguf, sha 50ebba61, apache-2.0, base_model:quantized:Qwen/Qwen3.5-4B, ~859K downloads, created 2026-09-23). GGUF flavors incl. PQ2_0 / PTQ1_0 / Q2_0 plus DFlash2-BF16 and MTP-Q8_0 variants and mmproj files (multimodal projector)."
+    },
+    {
+      "id": "prism-ml-ternary-bonsai-2-9b",
+      "name": "Prism-ML-Ternary-Bonsai-2-9B",
+      "family": "qwen",
+      "params": "9B",
+      "quantization": "ternary",
+      "roles": [
+        "agent",
+        "chat",
+        "coding"
+      ],
+      "tiers": [
+        "rtx-4090"
+      ],
+      "status": "real",
+      "source": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-9B-gguf",
+      "base_model": "Qwen/Qwen3.5-9B",
+      "confidence": "high",
+      "notes": "HF-API verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-9B-gguf, sha 82265ccc, apache-2.0, base_model:quantized:Qwen/Qwen3.5-9B, ~2.81M downloads, created 2026-09-23). GGUF flavors incl. PQ2_0 / PQ2_0-MTP-Q8_0 (MTP draft head) and a DFlash2-Q8_0 companion file."
+    },
+    {
+      "id": "feather-3b-ternary",
+      "name": "Feather-3B-Ternary",
+      "family": "nanbeige",
+      "params": "3B",
+      "quantization": "ternary",
+      "roles": [
+        "chat"
+      ],
+      "tiers": [
+        "cpu",
+        "rtx-4090"
+      ],
+      "status": "real",
+      "source": "https://huggingface.co/TobiasLogic/Feather-3B-Ternary",
+      "base_model": "Nanbeige/Nanbeige4.3-3B",
+      "confidence": "high",
+      "notes": "HF-API verified 2026-12-23 (repo TobiasLogic/Feather-3B-Ternary, sha a05679e4, apache-2.0, base_model:quantized:Nanbeige/Nanbeige4.3-3B, ~413 downloads, created 2026-12-15). Ships a ternary GGUF plus hand-written CUDA kernels (cuda/feather.cu/.ptx). Community ternary quant, lower download count than the prism-ml line \u2014 confidence high on existence, but treat performance claims as untested."
     },
     {
       "id": "ternarylm-132m",
@@ -1109,6 +1189,257 @@
       "confidence": "high",
       "context_window": 262144,
       "notes": "HF-API verified 2026-12-21 (repo ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF, sha ed59f920, apache-2.0 tag; multimodal/image-text-to-text, base Qwen/Qwen3.8-Flash-Next). Mixed IQ3_S GSQ-RCO (~3.5 bpw) \u2014 int4 is the registry's coarse precision category. Both shards required (~54.8GB transformer + ~28.8GB n-gram lookup). Sovereign-os catalog: operator-must-confirm; qwen38-flash-next-256k profile carries readiness: ready (128K/230K retrieval + OpenClaw tool checks passed 2026-10-06, documented limits). Operator verdict 2026-12-21: qwen flash next is GOOD (oracle candidate). Text-only qualification; no vision projector selected."
+    },
+    {
+      "id": "gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "family": "other",
+      "params": "117B-A5.1B",
+      "quantization": "native",
+      "roles": [
+        "chat",
+        "coding",
+        "agent",
+        "reasoning"
+      ],
+      "tiers": [
+        "rtx-pro"
+      ],
+      "source": "https://huggingface.co/openai/gpt-oss-120b",
+      "base_model": null,
+      "status": "real",
+      "confidence": "high",
+      "notes": "HF-API verified 2026-12-22 (sha b5c939de, apache-2.0, arxiv 2508.10925, ~1.58M downloads). OpenAI open-weight MoE; native MXFP4 on MoE linear weights, 5.1B active params/token \u2014 fits a single 80GB GPU (H100/MI300X class). 'native' = ships in its post-trained MXFP4 form; not a ternary/BitNet-quant target. Harmony response format mandatory. Vault coverage: src-gpt-oss-openai-open-weight-moe."
+    },
+    {
+      "id": "gpt-oss-20b",
+      "name": "gpt-oss-20b",
+      "family": "other",
+      "params": "21B-A3.6B",
+      "quantization": "native",
+      "roles": [
+        "chat",
+        "coding",
+        "agent",
+        "reasoning"
+      ],
+      "tiers": [
+        "rtx-4090"
+      ],
+      "source": "https://huggingface.co/openai/gpt-oss-20b",
+      "base_model": null,
+      "status": "real",
+      "confidence": "high",
+      "notes": "HF-API verified 2026-12-22 (sha 6cee5e81, apache-2.0, arxiv 2508.10925, ~5.03M downloads). OpenAI open-weight MoE; native MXFP4, 3.6B active params/token \u2014 runs within ~16GB VRAM, so RTX 4090 tier (not the historical 19GB-VRAM era machine). Harmony response format mandatory. Vault coverage: src-gpt-oss-openai-open-weight-moe."
+    },
+    {
+      "id": "gpt-oss-safeguard-120b",
+      "name": "gpt-oss-safeguard-120b",
+      "family": "other",
+      "params": "117B-A5.1B",
+      "quantization": "native",
+      "roles": [
+        "security",
+        "guardrails"
+      ],
+      "tiers": [
+        "rtx-pro"
+      ],
+      "source": "https://huggingface.co/openai/gpt-oss-safeguard-120b",
+      "base_model": "openai/gpt-oss-120b",
+      "status": "real",
+      "confidence": "high",
+      "notes": "HF-API verified 2026-12-22 (sha 3c739118, apache-2.0, base_model:finetune:openai/gpt-oss-120b, ~22K downloads, released 2025-09-18). Safety-reasoning finetune of gpt-oss-120b: classifies content against operator-supplied written policies with full CoT access; bring-your-own-policy. Not a general chat model \u2014 safety/T&S filtering lane only."
+    },
+    {
+      "id": "gpt-oss-safeguard-20b",
+      "name": "gpt-oss-safeguard-20b",
+      "family": "other",
+      "params": "21B-A3.6B",
+      "quantization": "native",
+      "roles": [
+        "security",
+        "guardrails"
+      ],
+      "tiers": [
+        "rtx-4090"
+      ],
+      "source": "https://huggingface.co/openai/gpt-oss-safeguard-20b",
+      "base_model": "openai/gpt-oss-20b",
+      "status": "real",
+      "confidence": "high",
+      "notes": "HF-API verified 2026-12-22 (sha 8a11e17b, apache-2.0, base_model:finetune:openai/gpt-oss-20b, ~51K downloads, released 2025-09-18). Safety-reasoning finetune of gpt-oss-20b; fits 16GB VRAM. Same bring-your-own-policy safety lane as safeguard-120b."
+    },
+    {
+      "id": "qwen38-27b-gguf",
+      "name": "Qwen3.8-27B GGUF (Q4_K_M / Q8_0)",
+      "family": "qwen",
+      "params": "27B",
+      "quantization": "int4",
+      "roles": [
+        "chat",
+        "coding",
+        "agent",
+        "reasoning"
+      ],
+      "tiers": [
+        "rtx-pro",
+        "rtx-4090"
+      ],
+      "source": "https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF",
+      "base_model": "Qwen/Qwen3.8-27B",
+      "status": "real",
+      "confidence": "high",
+      "context_window": 262144,
+      "notes": "HF-API verified 2026-12-24 (repo ggml-org/Qwen3.8-27B-GGUF, sha 04022f64, apache-2.0, ~1.22M downloads, created 2026-08-14). Sovereign-os catalog ships Q4_K_M (logic tier) + Q8_0 (oracle tier), operator-must-confirm qualification candidates (operator directive 2026-09-24 dual-GPU qualification; no tool-reliability certification). Vault copies Q4_K_M + Q8_0 resident. This is the base of the Ternary-Bonsai-2/2.5 line."
+    },
+    {
+      "id": "qwen3-coder-30b-a3b-instruct",
+      "name": "Qwen3-Coder-30B-A3B-Instruct (a.k.a. Qwen3-Coder-32B)",
+      "family": "qwen",
+      "params": "30B-A3B",
+      "quantization": "native",
+      "roles": [
+        "coding",
+        "agent",
+        "chat"
+      ],
+      "tiers": [
+        "rtx-pro"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "base_model": null,
+      "status": "real",
+      "confidence": "high",
+      "notes": "HF-API verified 2026-12-24 (repo Qwen/Qwen3-Coder-30B-A3B-Instruct, sha b2cff646, apache-2.0, ~1.48M downloads, created 2025-07-31). Sovereign-os catalog id Qwen3-Coder-32B-Instruct (verified-real, R212 coder-tier addition): 1M-token context, bf16, needs the RTX PRO 6000 for headroom; vault copy resident. Registry name keeps the hub's 32B shorthand mapped to the real 30B-A3B repo."
+    },
+    {
+      "id": "qwen3-coder-next-gguf",
+      "name": "Qwen3-Coder-Next GGUF (Q6_K)",
+      "family": "qwen",
+      "params": "80B",
+      "quantization": "int8",
+      "roles": [
+        "coding",
+        "agent",
+        "chat"
+      ],
+      "tiers": [
+        "rtx-pro"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3-Coder-Next-GGUF",
+      "base_model": "Qwen/Qwen3-Coder-Next",
+      "status": "real",
+      "confidence": "high",
+      "context_window": 262144,
+      "notes": "HF-API verified 2026-12-24 (repo Qwen/Qwen3-Coder-Next-GGUF, sha b82fb738, apache-2.0, ~70K downloads, created 2026-02-02). Sovereign-os catalog id Qwen3-Coder-Next-Q6_K (oracle-tier qualification candidate, operator directive 2026-09-24; ~64 GiB min VRAM); vault copy resident. Q6_K is one of 4 shards in the repo."
+    },
+    {
+      "id": "qwen36-27b-line",
+      "name": "Qwen3.6-27B line (BF16 / FP8 / GGUF \u2014 dual-agent-autocomplete trio)",
+      "family": "qwen",
+      "params": "27B",
+      "quantization": "fp16",
+      "roles": [
+        "coding",
+        "inline-completion",
+        "agent"
+      ],
+      "tiers": [
+        "rtx-pro",
+        "rtx-4090"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen3.6-27B",
+      "base_model": null,
+      "status": "real",
+      "confidence": "high",
+      "context_window": 32768,
+      "notes": "fp16 = registry's coarsest full-precision slot; the line's real precision spread is BF16 (Dense) + FP8 (Coder). HF-API verified 2026-12-24 \u2014 three sovereign-os catalog entries share this base: Qwen3.6-27B-Dense (Qwen/Qwen3.6-27B, sha 1cda14dd, apache-2.0, ~1.13M dl, oracle/bf16), Qwen3.6-27B-Coder (Qwen/Qwen3.6-27B-FP8, sha a56219b8, apache-2.0, ~722K dl, logic/vLLM fp8), GGML-Qwen3.6-27B-Coder (ggml-org/Qwen3.6-27B-GGUF, sha 2a220fd6, apache-2.0, ~122K dl, logic/llama.cpp). All verified-real; operator directive 2026-09-11 dual-agent-autocomplete. The GGUF repo also anchors Ternary-Bonsai-27B-gguf (Qwen3.6-27B base, 2026-07-04) \u2014 see prism-ml-ternary-bonsai-27b notes."
+    },
+    {
+      "id": "deepseek-r1-distill-llama-70b-gguf-q4",
+      "name": "DeepSeek-R1-Distill-Llama-70B GGUF (Q4_K_M)",
+      "family": "deepseek",
+      "params": "70B",
+      "quantization": "int4",
+      "roles": [
+        "reasoning",
+        "chat"
+      ],
+      "tiers": [
+        "rtx-pro"
+      ],
+      "source": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF",
+      "base_model": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+      "status": "real",
+      "confidence": "high",
+      "notes": "HF-API verified 2026-12-24 (repo unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF, sha 732dd974, license:llama3.3, ~57K downloads). Sovereign-os catalog ships FP16 (deepseek-ai/DeepSeek-R1-Distill-Llama-70B) + this Q4_K_M; vault copy resident. Distinct from deepseek-r1-ternary-8b (the 8B distill ternary target, base verified 2026-07-02)."
+    },
+    {
+      "id": "qwythos-9b-claude-mythos-5-1m-gguf",
+      "name": "Qwythos-9B-Claude-Mythos-5-1M GGUF (Q4_K_M)",
+      "family": "other",
+      "params": "9B",
+      "quantization": "int4",
+      "roles": [
+        "chat",
+        "reasoning",
+        "agent",
+        "multimodal"
+      ],
+      "tiers": [
+        "rtx-4090",
+        "rtx-pro"
+      ],
+      "source": "https://huggingface.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF",
+      "base_model": "empero-ai/Qwythos-9B-Claude-Mythos-5-1M",
+      "status": "real",
+      "confidence": "high",
+      "notes": "Sovereign-os catalog ids Qwythos-9B-Claude-Mythos-5-1M + -GGUF (both operator-must-confirm; trial candidate, operator addition 2026-07-24; qwen3.5-family 1M-context multimodal, MTP variants, mmproj included). Vault GGUF copy resident. HF-API re-verified 2026-12-24 (hub-evolve pass): repo empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF live, sha 5cebd89d, license:apache-2.0, 174738 downloads / 2990 likes, lastModified 2026-07-14, tags confirm qwen3.5 base, 1M-context, multimodal/vision, function-calling; sovereign-os catalog corroborates (2.2M downloads across the shelf, Q4_K_M ~7 GiB floor). status real now rests on a live HF check + catalog + vault copy \u2014 only the operator trial decision (operator-must-confirm) remains open."
+    },
+    {
+      "id": "smollm2-1.7b-instruct",
+      "name": "SmolLM2-1.7B-Instruct",
+      "family": "other",
+      "params": "1.7B",
+      "quantization": "fp16",
+      "roles": [
+        "chat",
+        "agent"
+      ],
+      "tiers": [
+        "cpu",
+        "rtx-4090"
+      ],
+      "source": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "base_model": null,
+      "status": "real",
+      "confidence": "high",
+      "context_window": 8192,
+      "notes": "HF-API verified 2026-12-25 (hub-evolve pass): repo HuggingFaceTB/SmolLM2-1.7B-Instruct live, sha 31b70e2e, apache-2.0, ~225K downloads / 782 likes, lastModified 2025-04-21. Sovereign-os catalog id SmolLM2-1.7B-Instruct (verified-real, pulse tier, engine: custom \u2014 sovereign-gatewayd's own pure-Rust safetensors decoder, operator catalog addition 2026-08-01 'THE MODEL THIS BOX IS ACTUALLY SERVING'). Vault copy resident at /mnt/vault/models/smollm2-1.7b-instruct (3.2 GB bf16 safetensors); historical sovereign-gatewayd serving id 'local-oracle' (role, not a size claim). Registry had no entry for a model physically resident on this box since 2026-08-01."
+    },
+    {
+      "id": "nemotron-3-nano-omni-30b-reasoning-nvfp4",
+      "name": "Nemotron-3-Nano-Omni-30B-A3B-Reasoning NVFP4",
+      "family": "other",
+      "params": "30B-A3B",
+      "quantization": "nvfp4",
+      "roles": [
+        "multimodal",
+        "reasoning",
+        "vision",
+        "audio"
+      ],
+      "tiers": [
+        "rtx-4090",
+        "rtx-pro"
+      ],
+      "source": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4",
+      "base_model": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+      "status": "real",
+      "confidence": "high",
+      "context_window": 32768,
+      "notes": "HF-API verified 2026-12-25 (hub-evolve pass): repo nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4 live, sha 16993199, license:other (NVIDIA open model license), ~42.8K downloads / 208 likes, lastModified 2026-08-24; NemotronH_Nano_Omni_Reasoning_V3 architecture, any-to-any multimodal, ModelOpt NVFP4 quantization of the BF16 base (BF16 + FP8 siblings also live on HF). Sovereign-os catalog id Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 (oracle tier, verified-real, \u00a71g operator paste 2026-05-18; ~22.4 GiB checkpoint; Blackwell-native FP4 path, Ada/Hopper fallback loses the advantage). Vault copy resident at /mnt/vault/models/Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 (hub-listed 2026-12-25). OPERATOR CAVEAT: verdict 2026-12-21 in the sovereign-os catalog \u2014 'gpt-oss-120b and Nemotron-3-Nano-Omni-30B are BAD' (replaced by Bonsai 2.5 per operator directive); status: real records upstream existence only, not a serving recommendation. No runtime_profile_bindings; operator-must-confirm trial never made."
     }
   ],
   "groups": [
@@ -1156,7 +1487,7 @@
       "kind": "merged",
       "members": [
         "qwen25-32b-trit-uniform",
-        "prism-ml-ternary-bonsai-70b",
+        "prism-ml-ternary-bonsai-27b",
         "1bitllm-bitnet-b158-large",
         "xinyuan-t-moe-8x7b",
         "falcon3-10b-158bit-prequantized",
@@ -1189,23 +1520,25 @@
           "notes": "leading token uncertain (Ent/it?); base Qwen2.5-32B verified real on HF 2026-07-02 (32764M); trit-uniform quant is a target [live check 2026-12-21] base Qwen/Qwen2.5-32B re-confirmed live on HF 2026-12-21; leading token of handwriting reading still uncertain"
         },
         {
-          "id": "prism-ml-ternary-bonsai-70b",
-          "name": "Prism-ML-Ternary-Bonsai-70B",
+          "id": "prism-ml-ternary-bonsai-27b",
+          "name": "Prism-ML-Ternary-Bonsai-27B (Bonsai 2)",
           "family": "qwen",
-          "params": "70B",
+          "params": "27B",
           "quantization": "ternary",
           "roles": [
             "general",
-            "coding"
+            "coding",
+            "agents"
           ],
           "tiers": [
+            "rtx-4090",
             "rtx-pro"
           ],
-          "source": null,
-          "base_model": "prism-ml/Ternary-Bonsai-8B-unpacked",
-          "confidence": "medium",
-          "status": "aspirational",
-          "notes": "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit). UPDATE 2026-12-21: the line grew a real 27B (Bonsai 2, 2026-09) and the AGENTIC Bonsai 2.5 27B (2026-11-24, see prism-ml-ternary-bonsai-2.5-27b below \u2014 operator-verified GOOD). The 70B size remains aspirational; base_model points at the real 8B."
+          "source": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf",
+          "base_model": "Qwen/Qwen3.8-27B",
+          "confidence": "high",
+          "status": "real",
+          "notes": "[eleventh-pass drift repair 2026-12-23] This entry was previously 'prism-ml-ternary-bonsai-70b' (status: aspirational, base pointed at the real 8B): the 27B Bonsai 2 line is REAL and HF-API-verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-27B-gguf, sha 839bd570, apache-2.0, base_model:quantized:Qwen/Qwen3.8-27B, ~1.10M downloads, created 2026-09-16). The old 70B entry was superseded by reality \u2014 no 70B (or any >27B) Bonsai exists on HF (all 44 prism-ml Bonsai repos searched 2026-12-23). Id renamed to match the real size; members/references updated in the same change (groups.yaml merge pool, profiles.yaml default-coding). Related real siblings: Bonsai-27B-gguf (Qwen3.6-27B base, 2026-07-04) and the agentic Ternary-Bonsai-2.5-27B-GGUF (2026-11-24, sha 28a7093c \u2014 operator-verified GOOD; sovereign-os vault copy resident, benchmark-only)."
         },
         {
           "id": "1bitllm-bitnet-b158-large",
@@ -1402,7 +1735,7 @@
           "bitnet-70b",
           "llama3-8b-ternary",
           "mistral-2b-ternary",
-          "prism-ml-ternary-bonsai-70b",
+          "prism-ml-ternary-bonsai-27b",
           "deepseek-v3-ternary"
         ]
       },
@@ -1421,7 +1754,7 @@
         },
         {
           "band": "expert",
-          "prefer": "prism-ml-ternary-bonsai-70b"
+          "prefer": "prism-ml-ternary-bonsai-27b"
         }
       ],
       "notes": "Qwen-Coder: 1.5B inline completion + 14B chat/refactoring",
@@ -1501,26 +1834,28 @@
         },
         {
           "band": "expert",
-          "prefer": "prism-ml-ternary-bonsai-70b",
+          "prefer": "prism-ml-ternary-bonsai-27b",
           "model": {
             "record_type": "model",
-            "id": "prism-ml-ternary-bonsai-70b",
-            "name": "Prism-ML-Ternary-Bonsai-70B",
+            "id": "prism-ml-ternary-bonsai-27b",
+            "name": "Prism-ML-Ternary-Bonsai-27B (Bonsai 2)",
             "family": "qwen",
-            "params": "70B",
+            "params": "27B",
             "quantization": "ternary",
             "roles": [
               "general",
-              "coding"
+              "coding",
+              "agents"
             ],
             "tiers": [
+              "rtx-4090",
               "rtx-pro"
             ],
-            "source": null,
-            "base_model": "prism-ml/Ternary-Bonsai-8B-unpacked",
-            "confidence": "medium",
-            "status": "aspirational",
-            "notes": "prism-ml/Ternary-Bonsai is a REAL line (verified on HF 2026-07-02: 1.7B/4B/8B unpacked + gguf + mlx-2bit, Qwen3-based, ternary/1.58-bit). UPDATE 2026-12-21: the line grew a real 27B (Bonsai 2, 2026-09) and the AGENTIC Bonsai 2.5 27B (2026-11-24, see prism-ml-ternary-bonsai-2.5-27b below \u2014 operator-verified GOOD). The 70B size remains aspirational; base_model points at the real 8B."
+            "source": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf",
+            "base_model": "Qwen/Qwen3.8-27B",
+            "confidence": "high",
+            "status": "real",
+            "notes": "[eleventh-pass drift repair 2026-12-23] This entry was previously 'prism-ml-ternary-bonsai-70b' (status: aspirational, base pointed at the real 8B): the 27B Bonsai 2 line is REAL and HF-API-verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-27B-gguf, sha 839bd570, apache-2.0, base_model:quantized:Qwen/Qwen3.8-27B, ~1.10M downloads, created 2026-09-16). The old 70B entry was superseded by reality \u2014 no 70B (or any >27B) Bonsai exists on HF (all 44 prism-ml Bonsai repos searched 2026-12-23). Id renamed to match the real size; members/references updated in the same change (groups.yaml merge pool, profiles.yaml default-coding). Related real siblings: Bonsai-27B-gguf (Qwen3.6-27B base, 2026-07-04) and the agentic Ternary-Bonsai-2.5-27B-GGUF (2026-11-24, sha 28a7093c \u2014 operator-verified GOOD; sovereign-os vault copy resident, benchmark-only)."
           }
         }
       ]
@@ -1641,10 +1976,10 @@
               "cpu"
             ],
             "status": "unverified",
-            "source": null,
+            "source": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm",
             "base_model": "litert-community/gemma-4-E2B-it-litert-lm",
             "confidence": "medium",
-            "notes": "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) \u2014 base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming."
+            "notes": "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) \u2014 base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming. [HF-API re-verified 2026-12-23] source filled with the live repo (sha c6a1202a, apache-2.0, ~2.12M downloads); status stays unverified \u2014 the entry describes an orchestration target, and promotion stays with human review per lane rules."
           }
         },
         {

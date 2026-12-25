@@ -895,3 +895,31 @@ models:
     status: real
     confidence: high
     notes: "Sovereign-os catalog ids Qwythos-9B-Claude-Mythos-5-1M + -GGUF (both operator-must-confirm; trial candidate, operator addition 2026-07-24; qwen3.5-family 1M-context multimodal, MTP variants, mmproj included). Vault GGUF copy resident. HF-API re-verified 2026-12-24 (hub-evolve pass): repo empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF live, sha 5cebd89d, license:apache-2.0, 174738 downloads / 2990 likes, lastModified 2026-07-14, tags confirm qwen3.5 base, 1M-context, multimodal/vision, function-calling; sovereign-os catalog corroborates (2.2M downloads across the shelf, Q4_K_M ~7 GiB floor). status real now rests on a live HF check + catalog + vault copy — only the operator trial decision (operator-must-confirm) remains open."
+  # ---- hub-evolve 2026-12-25: registry-hygiene additions from verified sovereign-os
+  # ---- catalog entries + live vault copies absent from the hub registry ----
+  - id: smollm2-1.7b-instruct
+    name: "SmolLM2-1.7B-Instruct"
+    family: other
+    params: "1.7B"
+    quantization: fp16
+    roles: [chat, agent]
+    tiers: [cpu, rtx-4090]
+    source: "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 8192
+    notes: "HF-API verified 2026-12-25 (hub-evolve pass): repo HuggingFaceTB/SmolLM2-1.7B-Instruct live, sha 31b70e2e, apache-2.0, ~225K downloads / 782 likes, lastModified 2025-04-21. Sovereign-os catalog id SmolLM2-1.7B-Instruct (verified-real, pulse tier, engine: custom — sovereign-gatewayd's own pure-Rust safetensors decoder, operator catalog addition 2026-08-01 'THE MODEL THIS BOX IS ACTUALLY SERVING'). Vault copy resident at /mnt/vault/models/smollm2-1.7b-instruct (3.2 GB bf16 safetensors); historical sovereign-gatewayd serving id 'local-oracle' (role, not a size claim). Registry had no entry for a model physically resident on this box since 2026-08-01."
+  - id: nemotron-3-nano-omni-30b-reasoning-nvfp4
+    name: "Nemotron-3-Nano-Omni-30B-A3B-Reasoning NVFP4"
+    family: other
+    params: "30B-A3B"
+    quantization: nvfp4
+    roles: [multimodal, reasoning, vision, audio]
+    tiers: [rtx-4090, rtx-pro]
+    source: "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4"
+    base_model: "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16"
+    status: real
+    confidence: high
+    context_window: 32768
+    notes: "HF-API verified 2026-12-25 (hub-evolve pass): repo nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4 live, sha 16993199, license:other (NVIDIA open model license), ~42.8K downloads / 208 likes, lastModified 2026-08-24; NemotronH_Nano_Omni_Reasoning_V3 architecture, any-to-any multimodal, ModelOpt NVFP4 quantization of the BF16 base (BF16 + FP8 siblings also live on HF). Sovereign-os catalog id Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 (oracle tier, verified-real, §1g operator paste 2026-05-18; ~22.4 GiB checkpoint; Blackwell-native FP4 path, Ada/Hopper fallback loses the advantage). Vault copy resident at /mnt/vault/models/Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 (hub-listed 2026-12-25). OPERATOR CAVEAT: verdict 2026-12-21 in the sovereign-os catalog — 'gpt-oss-120b and Nemotron-3-Nano-Omni-30B are BAD' (replaced by Bonsai 2.5 per operator directive); status: real records upstream existence only, not a serving recommendation. No runtime_profile_bindings; operator-must-confirm trial never made."
