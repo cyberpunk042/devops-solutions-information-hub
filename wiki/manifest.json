@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-25T07:05:00.086641+00:00",
+  "generated": "2026-12-25T08:35:20.872491+00:00",
   "stats": {
-    "pages": 1338,
+    "pages": 1339,
     "domains": 27,
-    "sources": 346,
+    "sources": 347,
     "comparisons": 14,
-    "relationships": 4789,
-    "tags_unique": 4679,
+    "relationships": 4795,
+    "tags_unique": 4687,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 132,
-      "1": 238,
+      "1": 239,
       "4": 90,
       "0": 4,
       "spine": 86
     },
     "maturity": {
-      "seed": 471,
+      "seed": 472,
       "growing": 348,
       "mature": 23
     }
@@ -7601,7 +7601,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -43476,8 +43476,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T01:56:11-0500",
-      "updated": "2026-12-25T01:56:11-0500",
+      "created": "2026-12-25T03:26:11-0500",
+      "updated": "2026-12-25T03:26:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45404,8 +45404,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T01:56:11-0500",
-      "updated": "2026-12-25T01:56:11-0500",
+      "created": "2026-12-25T03:26:11-0500",
+      "updated": "2026-12-25T03:26:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -58256,6 +58256,91 @@
       "derived_from": [],
       "aliases": [],
       "relationships": []
+    },
+    {
+      "path": "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai.md",
+      "slug": "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai",
+      "title": "Synthesis \u2014 Claude Cheat Sheet: A Complete Guide to Anthropic's AI (eWeek, Aminu Abdullahi, Apr 7 2026): consumer-facing state-of-the-product snapshot \u2014 Opus 4.6/Sonnet 4.6/Haiku 4.5 tier line, $0\u2013$200 pricing ladder, Cowork plugin marketplaces, Code Review agents (16%\u219254% substantive-review stat), default-training privacy flip, Pentagon-contract legal standoff, and threat-intel misuse cases",
+      "type": "source-synthesis",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "medium",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "last_reviewed": "2026-12-25",
+      "tags": [
+        "synthesis",
+        "anthropic",
+        "claude",
+        "consumer-guide",
+        "model-tier-line",
+        "opus-4-6",
+        "sonnet-4-6",
+        "haiku-4-5",
+        "mythos-preview",
+        "claude-cowork",
+        "code-review-agents",
+        "pricing",
+        "privacy-policy",
+        "pentagon-contract-dispute",
+        "ai-misuse",
+        "competitor-landscape",
+        "e021",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "ewek-claude-cheat-sheet-2026-04-07",
+          "type": "article",
+          "url": "https://www.eweek.com/news/claude-ai-anthropic-guide-2026/",
+          "file": "raw/articles/ewek-claude-cheat-sheet-complete-guide-anthropic-ai.md",
+          "title": "Claude Cheat Sheet: A Complete Guide to Anthropic's AI (eWeek, Aminu Abdullahi, Apr 7 2026)",
+          "description": "Full-article capture (2026-12-25, browser-UA curl after Cloudflare block; direct web_fetch and search providers failed \u2014 search-before-hedging rule honored, then archived locally). Tier 4 source 15 of the operator's 2026-04-14 17-source batch directive; the last un-ingested member of that batch.",
+          "ingested": "2026-12-25"
+        },
+        {
+          "id": "operator-batch-directive-2026-04-14",
+          "type": "directive",
+          "file": "raw/notes/2026-04-14-new-source-batch-ingestion-directive.md",
+          "title": "Directive \u2014 New Source Batch Ingestion (2026-04-14), Tier 4 source 15: 'an eWeek Claude guide'",
+          "ingested": "2026-04-14"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 eWeek Claude Cheat Sheet",
+        "Claude Cheat Sheet (eWeek)",
+        "eWeek Claude guide 2026",
+        "claude-ai-anthropic-guide-2026"
+      ],
+      "relationships": [
+        {
+          "verb": "CORROBORATES",
+          "target": "Synthesis \u2014 Claude Opus 4.7 Release"
+        },
+        {
+          "verb": "CORROBORATES",
+          "target": "Synthesis \u2014 Claude Mythos Preview"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 27 Questions to Ask Before Choosing an LLM"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Programmatic Credit Pool Policy Change"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 BMAD-METHOD"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "Synthesis \u2014 New Source Batch Ingestion Directive (2026-04-14)"
+        }
+      ]
     },
     {
       "path": "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24.md",
@@ -85117,8 +85202,8 @@
       "relationship_count": 558
     },
     "ai-models": {
-      "page_count": 52,
-      "relationship_count": 162
+      "page_count": 53,
+      "relationship_count": 168
     },
     "devops": {
       "page_count": 25,
@@ -89131,6 +89216,7 @@
     ],
     "pricing": [
       "backlog/tasks/T019-extend-pricing-table-for-k2-6",
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai",
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards"
     ],
     "cost": [
@@ -90779,6 +90865,7 @@
       "sources/ai-models/src-anthropic-claude-opus-4-7-release-2026-04-16",
       "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15",
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai",
       "sources/tools-and-platforms/src-claude-design-md-example",
       "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline",
       "spine/references/ai-infrastructure-decision-framework-2026",
@@ -91050,6 +91137,7 @@
       "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15",
       "sources/ai-models/src-anthropic-spacex-colossus-claude-code-limits-doubled-2026-05-06",
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai",
       "sources/src-aicp-model-ecosystem-full-map-2026-04-24",
       "sources/src-rethinking-ai-agents-the-rise-of-harness-engineering",
       "sources/tools-and-platforms/src-claude-design-md-example",
@@ -91618,6 +91706,7 @@
       "sources/ai-models/src-anthropic-spacex-colossus-claude-code-limits-doubled-2026-05-06",
       "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai",
       "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
       "sources/ai-models/src-gemini-spark-intelligence-google-agent-tier-2026-05-12-14",
       "sources/ai-models/src-gpt-5-5-instant-chatgpt-default-2026-05-05",
@@ -99689,6 +99778,7 @@
     "synthesis": [
       "patterns/03_validated/architecture/progressive-distillation",
       "sources/ai-models/src-airllm-review-democratizing-access-vs-unavoidable-physics-of-latency",
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai",
       "sources/tools-integration/src-claude-code-skill-chaining-fork-files-commands-85-percent-less-context",
       "sources/tools-integration/src-cloudflare-agent-memory-rrf-retrieval-context-rot-solution-2026-04-17",
       "sources/tools-integration/src-cloudflare-agents-week-2026-summary-and-cross-cutting-announcements",
@@ -100728,7 +100818,8 @@
       "sources/claude-code/src-research-claude-code-upgrade-2-1-94-to-2-1-111-and-opus-4-7"
     ],
     "mythos-preview": [
-      "sources/ai-models/src-anthropic-claude-opus-4-7-release-2026-04-16"
+      "sources/ai-models/src-anthropic-claude-opus-4-7-release-2026-04-16",
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai"
     ],
     "cyber-verification-program": [
       "sources/ai-models/src-anthropic-claude-opus-4-7-release-2026-04-16",
@@ -100909,6 +101000,46 @@
     ],
     "rigor": [
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16"
+    ],
+    "consumer-guide": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai"
+    ],
+    "model-tier-line": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai"
+    ],
+    "opus-4-6": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "sonnet-4-6": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "haiku-4-5": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai",
+      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
+    ],
+    "claude-cowork": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai"
+    ],
+    "code-review-agents": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai"
+    ],
+    "privacy-policy": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai"
+    ],
+    "pentagon-contract-dispute": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai"
+    ],
+    "ai-misuse": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai"
+    ],
+    "competitor-landscape": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai"
+    ],
+    "e021": [
+      "sources/ai-models/src-ewek-claude-cheat-sheet-complete-guide-anthropic-ai",
+      "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion"
     ],
     "http-413": [
       "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24"
@@ -102536,9 +102667,6 @@
     "deep-integration": [
       "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion"
     ],
-    "e021": [
-      "sources/knowledge-systems/src-2026-04-14-directive-new-source-batch-ingestion"
-    ],
     "remediation": [
       "sources/knowledge-systems/src-2026-05-05-second-brain-co-evolution-strictness-graduation-and-self-arming-loop-permission"
     ],
@@ -103603,16 +103731,7 @@
     "opus-4-5": [
       "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
     ],
-    "opus-4-6": [
-      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
-    ],
     "sonnet-4-5": [
-      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
-    ],
-    "sonnet-4-6": [
-      "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
-    ],
-    "haiku-4-5": [
       "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
     ],
     "cowork": [
@@ -109964,6 +110083,12 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 27 Questions to Ask Before Choosing an LLM",
+      "referenced_by": [
+        "Synthesis \u2014 Claude Cheat Sheet: A Complete Guide to Anthropic's AI (eWeek, Aminu Abdullahi, Apr 7 2026): consumer-facing state-of-the-product snapshot \u2014 Opus 4.6/Sonnet 4.6/Haiku 4.5 tier line, $0\u2013$200 pricing ladder, Cowork plugin marketplaces, Code Review agents (16%\u219254% substantive-review stat), default-training privacy flip, Pentagon-contract legal standoff, and threat-intel misuse cases"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 AI-DLC Claude Code Port",
       "referenced_by": [
         "Synthesis \u2014 Fission-AI OpenSpec: Fluid Action-Based SDD with Delta Specs and the OPSX Rebuild (spec/changes split, schema DAG, semantic spec syncing)",
@@ -110164,6 +110289,12 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 BMAD-METHOD",
+      "referenced_by": [
+        "Synthesis \u2014 Claude Cheat Sheet: A Complete Guide to Anthropic's AI (eWeek, Aminu Abdullahi, Apr 7 2026): consumer-facing state-of-the-product snapshot \u2014 Opus 4.6/Sonnet 4.6/Haiku 4.5 tier line, $0\u2013$200 pricing ladder, Cowork plugin marketplaces, Code Review agents (16%\u219254% substantive-review stat), default-training privacy flip, Pentagon-contract legal standoff, and threat-intel misuse cases"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 BitNet b1.58 family",
       "referenced_by": [
         "Milestone \u2014 SAIN-01 Sovereign AI Node"
@@ -110244,6 +110375,7 @@
     {
       "target": "Synthesis \u2014 Claude Mythos Preview",
       "referenced_by": [
+        "Synthesis \u2014 Claude Cheat Sheet: A Complete Guide to Anthropic's AI (eWeek, Aminu Abdullahi, Apr 7 2026): consumer-facing state-of-the-product snapshot \u2014 Opus 4.6/Sonnet 4.6/Haiku 4.5 tier line, $0\u2013$200 pricing ladder, Cowork plugin marketplaces, Code Review agents (16%\u219254% substantive-review stat), default-training privacy flip, Pentagon-contract legal standoff, and threat-intel misuse cases",
         "Synthesis \u2014 Claude Help Center Release Notes (support.claude.com article 12138966): the authoritative Aug-2025\u2192Apr-2026 Claude product timeline \u2014 model cadence (Opus 4.1\u21924.5\u21924.6\u21924.7, Sonnet 4.5\u21924.6, Haiku 4.5), the Cowork arc from research preview to GA, Claude in Chrome maturation, memory/compaction rollout, Excel/PowerPoint add-ins, Enterprise self-serve + HIPAA, and the Agent Skills open standard"
       ]
     },
@@ -110251,6 +110383,12 @@
       "target": "Synthesis \u2014 Claude Opus 4.7",
       "referenced_by": [
         "Synthesis \u2014 Claude Help Center Release Notes (support.claude.com article 12138966): the authoritative Aug-2025\u2192Apr-2026 Claude product timeline \u2014 model cadence (Opus 4.1\u21924.5\u21924.6\u21924.7, Sonnet 4.5\u21924.6, Haiku 4.5), the Cowork arc from research preview to GA, Claude in Chrome maturation, memory/compaction rollout, Excel/PowerPoint add-ins, Enterprise self-serve + HIPAA, and the Agent Skills open standard"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Claude Opus 4.7 Release",
+      "referenced_by": [
+        "Synthesis \u2014 Claude Cheat Sheet: A Complete Guide to Anthropic's AI (eWeek, Aminu Abdullahi, Apr 7 2026): consumer-facing state-of-the-product snapshot \u2014 Opus 4.6/Sonnet 4.6/Haiku 4.5 tier line, $0\u2013$200 pricing ladder, Cowork plugin marketplaces, Code Review agents (16%\u219254% substantive-review stat), default-training privacy flip, Pentagon-contract legal standoff, and threat-intel misuse cases"
       ]
     },
     {
@@ -110445,6 +110583,12 @@
       "target": "Synthesis \u2014 NLAH",
       "referenced_by": [
         "Harness Engineering Is the Dominant Performance Lever"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 New Source Batch Ingestion Directive",
+      "referenced_by": [
+        "Synthesis \u2014 Claude Cheat Sheet: A Complete Guide to Anthropic's AI (eWeek, Aminu Abdullahi, Apr 7 2026): consumer-facing state-of-the-product snapshot \u2014 Opus 4.6/Sonnet 4.6/Haiku 4.5 tier line, $0\u2013$200 pricing ladder, Cowork plugin marketplaces, Code Review agents (16%\u219254% substantive-review stat), default-training privacy flip, Pentagon-contract legal standoff, and threat-intel misuse cases"
       ]
     },
     {
@@ -110657,6 +110801,12 @@
       "target": "Synthesis \u2014 Prime Intellect Verifiers",
       "referenced_by": [
         "Synthesis \u2014 Prime Intellect PRIME-RL: Async RL Training at Scale (1000+ GPUs, FSDP2 + vLLM, Used to Train RLM-Qwen3-8B)"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Programmatic Credit Pool Policy Change",
+      "referenced_by": [
+        "Synthesis \u2014 Claude Cheat Sheet: A Complete Guide to Anthropic's AI (eWeek, Aminu Abdullahi, Apr 7 2026): consumer-facing state-of-the-product snapshot \u2014 Opus 4.6/Sonnet 4.6/Haiku 4.5 tier line, $0\u2013$200 pricing ladder, Cowork plugin marketplaces, Code Review agents (16%\u219254% substantive-review stat), default-training privacy flip, Pentagon-contract legal standoff, and threat-intel misuse cases"
       ]
     },
     {
