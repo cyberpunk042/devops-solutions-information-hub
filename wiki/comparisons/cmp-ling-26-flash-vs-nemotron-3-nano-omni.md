@@ -11,8 +11,13 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-05-15
+updated: 2026-12-25
 sources:
+  - id: operator-directive-2026-12-21-quality-verdict
+    type: directive
+    file: "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md"
+    title: "Operator directive 2026-12-21 — quality verdict: 'gpt-oss-120b and Nemotron-3-Nano-Omni-30B are bad; qwen flash next, qwen4, bonsai 2.5 are good' (verbatim)"
+    ingested: 2026-12-21
   - id: ling-2-6-flash-hf
     type: documentation
     url: "https://hf.co/inclusionAI/Ling-2.6-flash"
@@ -62,6 +67,25 @@ tags:
 ---
 
 # Ling-2.6-flash vs Nemotron-3-Nano-Omni — Blackwell 96GB Resident Model Comparison
+
+> [!warning] Operator verdict postdates this analysis — 2026-12-25 (layered refresh)
+> This comparison was written 2026-05-15 and frozen; it still presents
+> Nemotron-3-Nano-Omni as the recommended general-purpose Oracle-Core pick.
+> The operator has since issued a quality verdict, 2026-12-21 (verbatim):
+> *"gpt-oss-120b (oracle :8083), Nemotron-3-Nano-Omni-30B are bad. its the
+> qwen flash next and qwen4 and bonsai 2.5 that are good"*
+> (`raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> Ground truth re-probed 2026-12-25: active profile `qwen4-nvfp4-dual-candidate`;
+> gateway :8083 serves `Qwen4-35B-A3B-NVFP4` (512K ctx); neither Nemotron nor Ling
+> is resident or profile-bound (sovereign-os catalog: `runtime_profile_bindings: []`
+> on all Nemotron variants). **How to read this page now:** the deployment-fit
+> analysis (VRAM math, BF16/Q4 sizing, Mamba-Transformer long-context mechanics,
+> license posture) remains valid engineering knowledge, but the *recommendations*
+> are superseded by the operator verdict — on this box the GOOD models are
+> **qwen flash next, qwen4, and bonsai 2.5**; see
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> models & active profile (2026-12)]] for what is actually serving. Adding ≠
+> discarding: all May-2026 content retained as the dated pre-verdict analysis.
 
 ## Summary
 
