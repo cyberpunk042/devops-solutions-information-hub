@@ -9,8 +9,14 @@ domain: cross-domain
 status: synthesized
 confidence: medium
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 scale-boundary + LightRAG-facts refresh banner added by unattended evolution agent (historical text retained verbatim; one broken self-link corrected)"
 sources:
+  - id: note-hub-evolve-scale-boundary-2026-12-25
+    type: note
+    file: wiki/config/model-catalog/VERIFICATION-LOG.md
+    title: Hub-evolve 2026-12-25 scale-boundary refresh (manifest.json 1,350-page probe; PyPI lightrag-hku 1.5.8 + GitHub releases/latest v1.5.9rc2 re-fetched)
+    ingested: 2026-12-25
   - id: src-karpathy-claude-code-10x
     type: youtube-transcript
     file: wiki/sources/src-karpathy-claude-code-10x.md
@@ -35,6 +41,25 @@ tags: [agentic-search, vector-search, rag, hybrid-search, knowledge-retrieval, c
 ---
 
 # Agentic Search vs Vector Search
+
+> [!warning] Scale-boundary + LightRAG-facts refresh — 2026-12-25 (evolution-agent, lane 1 stale-knowledge refresh)
+> This page froze on 2026-04-10 and frames the decision around the ~200-page agentic-vs-hybrid
+> transition. Ground truth probe 2026-12-25: this hub's own `wiki/manifest.json` reports
+> **1,350 pages** — well past the page's "Combine both" trigger ("approaching or exceeding 200
+> pages"). By this page's own verdict criteria the hub sits in the **hybrid** zone; the upgrade
+> has not been activated here — the kb_sync.py → LightRAG bridge described in the answered
+> questions belonged to the **OpenFleet** deployment, and 2026-12-25 host probes confirm
+> `~/OpenFleet`/`~/openfleet` are absent from ai-workstation (see the ecosystem-membership
+> banners on [[llm-wiki-pattern|LLM Wiki Pattern]] and [[wiki-knowledge-graph|Wiki Knowledge
+> Graph]], 2026-12-25). Upstream facts also moved: LightRAG **four query modes → five**, with
+> **`mix` as default**, stable **v1.5.8** (PyPI `lightrag-hku`, re-fetched 2026-12-25) and
+> release **v1.5.9rc2** as GitHub latest (re-fetched 2026-12-25, https://github.com/HKUDS/LightRAG/releases/latest);
+> first-party `lightrag-cli` + `lightrag-mcp` (10 read-only tools) shipped in the v1.5.9 RCs.
+> The dated banner on [[lightrag|LightRAG]] (2026-12-23) is authoritative for all LightRAG facts.
+> Historical text below is retained verbatim (adding ≠ discarding); the banner is authoritative
+> where they diverge. One correction, non-destructive: the Verdict's "practical bridge" link
+> `[[agentic-search-vs-vector-search|LightRAG]]` was a broken self-link and is fixed to
+> `[[lightrag|LightRAG]]`.
 
 ## Summary
 
@@ -143,7 +168,7 @@ Cross-referencing `Wiki Knowledge Graph` and `LightRAG`: yes, they converge subs
 >
 > **Choose agentic search when:** The knowledge base is well-organized with explicit indexes and typed links, content changes frequently (code, active wikis), multi-hop reasoning across related concepts is needed, infrastructure budget is zero, or the use case is code navigation where embeddings go stale faster than the code changes.
 > **Choose vector search when:** The document collection exceeds what any index can hold in a single context window, content is loosely structured or unstructured, queries are primarily single-hop factual retrieval, or an existing embedding infrastructure is already in place.
-> **Combine both when:** The wiki is approaching or exceeding 200 pages, or query frequency is high enough that RAG infrastructure cost amortizes. The practical bridge is [[agentic-search-vs-vector-search|LightRAG]]: export typed wiki relationships into its graph backend, use BM25/vector as the first-pass filter, and follow explicit page links as the graph traversal pass. This is the LLM Wiki v2 three-stream hybrid, and it is additive — markdown files stay unchanged.
+> **Combine both when:** The wiki is approaching or exceeding 200 pages, or query frequency is high enough that RAG infrastructure cost amortizes. The practical bridge is [[lightrag|LightRAG]]: export typed wiki relationships into its graph backend, use BM25/vector as the first-pass filter, and follow explicit page links as the graph traversal pass. This is the LLM Wiki v2 three-stream hybrid, and it is additive — markdown files stay unchanged.
 
 ### How This Connects — Navigate From Here
 

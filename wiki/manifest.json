@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T22:56:03.041106+00:00",
+  "generated": "2026-12-25T23:40:41.980759+00:00",
   "stats": {
     "pages": 1350,
     "domains": 27,
@@ -8256,7 +8256,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "agentic-search",
@@ -8269,6 +8269,13 @@
         "index-navigation"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-scale-boundary-2026-12-25",
+          "type": "note",
+          "file": "wiki/config/model-catalog/VERIFICATION-LOG.md",
+          "title": "Hub-evolve 2026-12-25 scale-boundary refresh (manifest.json 1,350-page probe; PyPI lightrag-hku 1.5.8 + GitHub releases/latest v1.5.9rc2 re-fetched)",
+          "ingested": "2026-12-25"
+        },
         {
           "id": "src-karpathy-claude-code-10x",
           "type": "youtube-transcript",
@@ -43508,29 +43515,6 @@
       ]
     },
     {
-      "path": "log/ops/ALERT.md",
-      "slug": "log/ops/ALERT",
-      "title": "ACTIVE ALERT",
-      "type": "note",
-      "domain": "operations",
-      "status": "active",
-      "confidence": "high",
-      "created": "2026-12-25T17:52:06-0500",
-      "updated": "2026-12-25T17:52:06-0500",
-      "last_reviewed": "",
-      "tags": [
-        "ops",
-        "alert",
-        "sovereign"
-      ],
-      "sources": [],
-      "layer": "",
-      "maturity": "",
-      "derived_from": [],
-      "aliases": [],
-      "relationships": []
-    },
-    {
       "path": "log/ops/BACKLOG.md",
       "slug": "log/ops/BACKLOG",
       "title": "sovereign-os backlog analyst \u2014 2026-12-25",
@@ -43586,8 +43570,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T17:43:36-0500",
-      "updated": "2026-12-25T17:43:36-0500",
+      "created": "2026-12-25T18:28:36-0500",
+      "updated": "2026-12-25T18:28:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45165,6 +45149,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-25T175706.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-25T175706",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-25T17:52:06-0500",
+      "updated": "2026-12-25T17:52:06-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -45700,8 +45707,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T17:43:36-0500",
-      "updated": "2026-12-25T17:43:36-0500",
+      "created": "2026-12-25T18:28:36-0500",
+      "updated": "2026-12-25T18:28:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -85732,12 +85739,12 @@
       "page_count": 1,
       "relationship_count": 3
     },
-    "operations": {
-      "page_count": 98,
-      "relationship_count": 0
-    },
     "ops": {
       "page_count": 16,
+      "relationship_count": 0
+    },
+    "operations": {
+      "page_count": 98,
       "relationship_count": 0
     },
     "agent-config": {
@@ -99002,8 +99009,18 @@
     "resolution": [
       "log/obsidian-links-failing"
     ],
+    "analyst": [
+      "log/ops/BACKLOG",
+      "log/ops/backlog-2026-12-13",
+      "log/ops/backlog-2026-12-17",
+      "log/ops/backlog-2026-12-18",
+      "log/ops/backlog-2026-12-19",
+      "log/ops/backlog-2026-12-21",
+      "log/ops/backlog-2026-12-23",
+      "log/ops/backlog-2026-12-24",
+      "log/ops/backlog-2026-12-25"
+    ],
     "ops": [
-      "log/ops/ALERT",
       "log/ops/DASHBOARD",
       "log/ops/DIGEST",
       "log/ops/health-2026-12-03",
@@ -99044,6 +99061,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-25T123246",
       "log/ops/reports/ALERT-cleared-2026-12-25T160751",
       "log/ops/reports/ALERT-cleared-2026-12-25T162253",
+      "log/ops/reports/ALERT-cleared-2026-12-25T175706",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -99102,27 +99120,33 @@
       "log/ops/upkeep-2026-12-24",
       "log/ops/upkeep-2026-12-25"
     ],
-    "alert": [
-      "log/ops/ALERT",
-      "log/ops/reports/ALERT-cleared-2026-12-03T150242",
-      "log/ops/reports/ALERT-cleared-2026-12-09T112816",
-      "log/ops/reports/ALERT-cleared-2026-12-09T125701",
-      "log/ops/reports/ALERT-cleared-2026-12-17T153432",
-      "log/ops/reports/ALERT-cleared-2026-12-18T131508",
-      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
-      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
-      "log/ops/reports/ALERT-cleared-2026-12-24T090801",
-      "log/ops/reports/ALERT-cleared-2026-12-24T104453",
-      "log/ops/reports/ALERT-cleared-2026-12-25T083633",
-      "log/ops/reports/ALERT-cleared-2026-12-25T101141",
-      "log/ops/reports/ALERT-cleared-2026-12-25T120147",
-      "log/ops/reports/ALERT-cleared-2026-12-25T123246",
-      "log/ops/reports/ALERT-cleared-2026-12-25T160751",
-      "log/ops/reports/ALERT-cleared-2026-12-25T162253",
-      "runbooks/m060-mirror-export-publish-anomalies"
+    "dashboard": [
+      "log/ops/DASHBOARD",
+      "log/ops/reports/dashboard-2026-12-03",
+      "log/ops/reports/dashboard-2026-12-04",
+      "log/ops/reports/dashboard-2026-12-05",
+      "log/ops/reports/dashboard-2026-12-06",
+      "log/ops/reports/dashboard-2026-12-07",
+      "log/ops/reports/dashboard-2026-12-08",
+      "log/ops/reports/dashboard-2026-12-09",
+      "log/ops/reports/dashboard-2026-12-10",
+      "log/ops/reports/dashboard-2026-12-11",
+      "log/ops/reports/dashboard-2026-12-12",
+      "log/ops/reports/dashboard-2026-12-13",
+      "log/ops/reports/dashboard-2026-12-14",
+      "log/ops/reports/dashboard-2026-12-15",
+      "log/ops/reports/dashboard-2026-12-16",
+      "log/ops/reports/dashboard-2026-12-17",
+      "log/ops/reports/dashboard-2026-12-18",
+      "log/ops/reports/dashboard-2026-12-19",
+      "log/ops/reports/dashboard-2026-12-20",
+      "log/ops/reports/dashboard-2026-12-21",
+      "log/ops/reports/dashboard-2026-12-22",
+      "log/ops/reports/dashboard-2026-12-23",
+      "log/ops/reports/dashboard-2026-12-24",
+      "log/ops/reports/dashboard-2026-12-25"
     ],
     "sovereign": [
-      "log/ops/ALERT",
       "log/ops/DASHBOARD",
       "log/ops/DIGEST",
       "log/ops/health-2026-12-03",
@@ -99163,6 +99187,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-25T123246",
       "log/ops/reports/ALERT-cleared-2026-12-25T160751",
       "log/ops/reports/ALERT-cleared-2026-12-25T162253",
+      "log/ops/reports/ALERT-cleared-2026-12-25T175706",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -99203,43 +99228,6 @@
       "log/ops/reports/digest-2026-12-23",
       "log/ops/reports/digest-2026-12-24",
       "log/ops/reports/digest-2026-12-25"
-    ],
-    "analyst": [
-      "log/ops/BACKLOG",
-      "log/ops/backlog-2026-12-13",
-      "log/ops/backlog-2026-12-17",
-      "log/ops/backlog-2026-12-18",
-      "log/ops/backlog-2026-12-19",
-      "log/ops/backlog-2026-12-21",
-      "log/ops/backlog-2026-12-23",
-      "log/ops/backlog-2026-12-24",
-      "log/ops/backlog-2026-12-25"
-    ],
-    "dashboard": [
-      "log/ops/DASHBOARD",
-      "log/ops/reports/dashboard-2026-12-03",
-      "log/ops/reports/dashboard-2026-12-04",
-      "log/ops/reports/dashboard-2026-12-05",
-      "log/ops/reports/dashboard-2026-12-06",
-      "log/ops/reports/dashboard-2026-12-07",
-      "log/ops/reports/dashboard-2026-12-08",
-      "log/ops/reports/dashboard-2026-12-09",
-      "log/ops/reports/dashboard-2026-12-10",
-      "log/ops/reports/dashboard-2026-12-11",
-      "log/ops/reports/dashboard-2026-12-12",
-      "log/ops/reports/dashboard-2026-12-13",
-      "log/ops/reports/dashboard-2026-12-14",
-      "log/ops/reports/dashboard-2026-12-15",
-      "log/ops/reports/dashboard-2026-12-16",
-      "log/ops/reports/dashboard-2026-12-17",
-      "log/ops/reports/dashboard-2026-12-18",
-      "log/ops/reports/dashboard-2026-12-19",
-      "log/ops/reports/dashboard-2026-12-20",
-      "log/ops/reports/dashboard-2026-12-21",
-      "log/ops/reports/dashboard-2026-12-22",
-      "log/ops/reports/dashboard-2026-12-23",
-      "log/ops/reports/dashboard-2026-12-24",
-      "log/ops/reports/dashboard-2026-12-25"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -99321,6 +99309,25 @@
       "log/ops/health-2026-12-23",
       "log/ops/health-2026-12-24",
       "log/ops/health-2026-12-25"
+    ],
+    "alert": [
+      "log/ops/reports/ALERT-cleared-2026-12-03T150242",
+      "log/ops/reports/ALERT-cleared-2026-12-09T112816",
+      "log/ops/reports/ALERT-cleared-2026-12-09T125701",
+      "log/ops/reports/ALERT-cleared-2026-12-17T153432",
+      "log/ops/reports/ALERT-cleared-2026-12-18T131508",
+      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
+      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
+      "log/ops/reports/ALERT-cleared-2026-12-24T090801",
+      "log/ops/reports/ALERT-cleared-2026-12-24T104453",
+      "log/ops/reports/ALERT-cleared-2026-12-25T083633",
+      "log/ops/reports/ALERT-cleared-2026-12-25T101141",
+      "log/ops/reports/ALERT-cleared-2026-12-25T120147",
+      "log/ops/reports/ALERT-cleared-2026-12-25T123246",
+      "log/ops/reports/ALERT-cleared-2026-12-25T160751",
+      "log/ops/reports/ALERT-cleared-2026-12-25T162253",
+      "log/ops/reports/ALERT-cleared-2026-12-25T175706",
+      "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
       "log/ops/upkeep-2026-12-03",
