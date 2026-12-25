@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T01:52:29.487162+00:00",
+  "generated": "2026-12-25T02:36:12.791287+00:00",
   "stats": {
     "pages": 1334,
     "domains": 27,
@@ -43391,8 +43391,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T20:41:11-0500",
-      "updated": "2026-12-24T20:41:11-0500",
+      "created": "2026-12-24T21:26:11-0500",
+      "updated": "2026-12-24T21:26:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45272,8 +45272,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T20:41:11-0500",
-      "updated": "2026-12-24T20:41:11-0500",
+      "created": "2026-12-24T21:26:11-0500",
+      "updated": "2026-12-24T21:26:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -81709,7 +81709,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "reference",
@@ -81724,6 +81724,12 @@
           "id": "gateway-code",
           "type": "file",
           "file": "tools/gateway.py"
+        },
+        {
+          "id": "gateway-help-live-2026-12-25",
+          "type": "file",
+          "file": "tools/gateway.py",
+          "note": "python3 tools/gateway.py --help + subcommand --help probes against live code, 2026-12-25"
         }
       ],
       "layer": "spine",
