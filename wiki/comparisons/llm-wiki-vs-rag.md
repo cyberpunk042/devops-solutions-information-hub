@@ -9,7 +9,14 @@ domain: cross-domain
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 scale-boundary refresh banner added by unattended evolution agent (historical text retained verbatim)"
+sources:
+  - id: note-hub-evolve-scale-boundary-2026-12-25
+    type: note
+    file: wiki/comparisons/llm-wiki-vs-rag.md
+    title: Hub-evolve 2026-12-25 scale-boundary refresh (manifest.json 1,346-page probe; host probe of LightRAG/OpenFleet absence)
+    ingested: 2026-12-25
 sources:
   - id: src-karpathy-claude-code-10x
     type: youtube-transcript
@@ -29,6 +36,23 @@ tags: [llm-wiki, rag, comparison, knowledge-retrieval, hybrid-search, vector-sea
 ---
 
 # LLM Wiki vs RAG
+
+> [!warning] Scale-boundary refresh — 2026-12-25 (evolution-agent, lane 1 stale-knowledge refresh)
+> This page froze on 2026-04-10 and still frames the decision for sub-200-page wikis.
+> Ground truth probe 2026-12-25: this hub's own `wiki/manifest.json` reports **1,346 pages** —
+> roughly 2.7x the page's stated "trigger the upgrade when total pages exceed ~500" boundary.
+> By this page's own decision criteria, the hub has long since crossed from "pure LLM Wiki"
+> into the **hybrid** zone (BM25/vector first-pass + typed-edge graph traversal). The upgrade
+> has NOT been activated here: the kb_sync.py → LightRAG path described in the answered
+> questions belonged to the **OpenFleet** deployment, and 2026-12-25 host probes confirm
+> `~/OpenFleet`/`~/openfleet` are absent from ai-workstation (see
+> [[wiki-knowledge-graph|Wiki Knowledge Graph]] ecosystem-membership banner, 2026-12-25).
+> Also superseded upstream: LightRAG itself moved fast after this page froze — stable
+> **v1.5.8** (2026-11-23), five query modes with **`mix` as default**, first-party `lightrag-cli`
+> + `lightrag-mcp` (10 read-only tools) in the v1.5.9 RCs. The dated banner on
+> [[lightrag|LightRAG]] (2026-12-23) is authoritative for all LightRAG facts referenced below.
+> Historical text below is retained verbatim (adding ≠ discarding); the banner is authoritative
+> where they diverge.
 
 ## Summary
 
