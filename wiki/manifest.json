@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T06:20:24.102573+00:00",
+  "generated": "2026-12-25T07:05:00.086641+00:00",
   "stats": {
     "pages": 1338,
     "domains": 27,
@@ -43476,8 +43476,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T01:11:11-0500",
-      "updated": "2026-12-25T01:11:11-0500",
+      "created": "2026-12-25T01:56:11-0500",
+      "updated": "2026-12-25T01:56:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45404,8 +45404,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T01:11:11-0500",
-      "updated": "2026-12-25T01:11:11-0500",
+      "created": "2026-12-25T01:56:11-0500",
+      "updated": "2026-12-25T01:56:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -64574,7 +64574,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-12-20",
-      "updated": "2026-12-20",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "openarms",
@@ -64594,6 +64594,13 @@
           "type": "note",
           "file": "raw/notes/2026-04-12-openarms-openfleet-scan.md",
           "description": "Same-day operational scan note from the operator session that ran the OpenArms (v10, E016 in progress) and OpenFleet (production fleet, 10 agents) sweep. 50 lines, two project sections; every fact below is corroborated by the deeper L1 syntheses cited in Relationships. Captured here so the scan itself has a wiki provenance trail."
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": 1,

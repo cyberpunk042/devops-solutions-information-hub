@@ -10,12 +10,17 @@ confidence: medium
 maturity: seed
 layer: 1
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-25
 sources:
   - id: openarms-openfleet-scan-2026-04-12
     type: note
     file: raw/notes/2026-04-12-openarms-openfleet-scan.md
     description: "Same-day operational scan note from the operator session that ran the OpenArms (v10, E016 in progress) and OpenFleet (production fleet, 10 agents) sweep. 50 lines, two project sections; every fact below is corroborated by the deeper L1 syntheses cited in Relationships. Captured here so the scan itself has a wiki provenance trail."
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
 tags:
   - openarms
   - openfleet
@@ -40,6 +45,22 @@ relationships:
 ---
 
 # Synthesis — OpenArms + OpenFleet Scan Results (2026-04-12): Side-by-Side Sister-Project Snapshot
+
+> [!warning] Ecosystem-membership update — 2026-12-25
+> **Both scanned projects are gone from this box, and OpenArms is formally
+> deprecated.** Ground truth probed 2026-12-25 (filesystem): `~/OpenArms`
+> (and case variants), `~/openarms`, and `~/openfleet` are all absent. OpenArms
+> was retired per operator directive 2026-12-21 (verbatim: *"it still talk
+> about openarms but that is deprecated, an old idea no longer needed"* —
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+> Everything below is retained verbatim per adding≠discarding: this page is
+> **historical evidence from the 2026-04-12 same-day scan, not current
+> ecosystem state**. Its durable value — the side-by-side comparison framing
+> and the pointers to the deeper syntheses — stands as design evidence; any
+> "as of now" claim about OpenArms/OpenFleet is superseded. The live anchors
+> are **sovereign-os + selfdef**. See [[src-openarms-v10-enforcement|OpenArms
+> v10]] and [[identity-profile|OpenFleet Identity Profile]] for
+> the same banner applied to the deeper lineage pages.
 
 ## Summary
 
