@@ -56,7 +56,15 @@ MODEL_WATCHLIST = {
     "anthropic/claude-opus-4.6",
     "anthropic/claude-opus-4.7",
     "google/gemini-3.1-pro-preview",  # correct OpenRouter ID
-    "google/gemini-2.5-pro",          # stable fallback
+    # google/gemini-2.5-pro retired from watchlist 2026-12-25: delisted from
+    # OpenRouter (15/16 found persisted since the 2026-12-23 re-baseline).
+    # 2026-12-25 expansion — current-generation listings (live fetch same day):
+    "moonshotai/kimi-k3",               # Moonshot flagship, 1M ctx
+    "moonshotai/kimi-k3.1-pro",         # Moonshot pro tier, 1M ctx
+    "moonshotai/kimi-k2.7-code",        # K2.7 coding tier, 262K ctx
+    "z-ai/glm-5.4",                     # GLM current flagship, 1M ctx
+    "anthropic/claude-opus-5.6",        # Anthropic current default line, 1M ctx
+    "openai/gpt-5.5",                   # OpenAI current flagship, 1.05M ctx
 }
 
 # Provider liveness endpoints — checked by --health subcommand.
@@ -319,7 +327,12 @@ def main() -> int:
         return 2
 
     cached_models = cached_payload.get("models", {})
-    changes = diff_pricing(cached_models, current_watched, MODEL_WATCHLIST, args.threshold)
+    # Only diff models present in BOTH the current watchlist and the cache.
+    # Models removed from MODEL_WATCHLIST (e.g. delisted from OpenRouter) must
+    # not keep firing "disappeared" forever — the cache holds no record of them
+    # once re-snapshotted, and stale watchlist entries are intentional removals.
+    diff_ids = MODEL_WATCHLIST & (set(cached_models) | set(current_watched))
+    changes = diff_pricing(cached_models, current_watched, diff_ids, args.threshold)
 
     if args.json:
         print(json.dumps({

@@ -11,7 +11,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-23
-updated: 2026-12-23
+updated: 2026-12-25
 sources:
   - id: k2-6-synthesis
     type: wiki
@@ -26,6 +26,16 @@ sources:
     url: https://medium.com/@joe.njenga/i-tried-kimi-k2-6-on-claude-code-and-forgot-opus-4-6-exists-5d9ba4c01911
     file: raw/articles/kimi-k2-6-claude-code-ollama-cloud-joe-njenga-medium.md
     title: "I Tried Kimi k2.6 on Claude Code (And Forgot Opus 4.6 Exists) — Joe Njenga"
+  - id: openrouter-live-fetch-2026-12-25
+    type: api-documentation
+    url: https://openrouter.ai/api/v1/models
+    title: "OpenRouter /api/v1/models — live catalog fetch 2026-12-25 (K2.6 $0.65/$3.41 @262K unchanged; K3/K3.1-Pro/K2.7-code/GLM-5.4/Opus-5.6/GPT-5.5 verified)"
+    ingested: 2026-12-25
+  - id: provider-check-watchlist-rebaseline-2026-12-25
+    type: wiki
+    file: wiki/config/provider-pricing-cache.json
+    title: "provider-pricing cache — 21-model watchlist snapshot accepted 2026-12-25 (evolution-agent)"
+    ingested: 2026-12-25
 tags: [comparison, kimi, k2-6, openrouter, ollama-cloud, ktransformers, routing, access-paths, cost-optimization, privacy, decision-support]
 ---
 
@@ -49,6 +59,17 @@ Three ways to reach K2.6: **OpenRouter** (pay-per-token cloud), **Ollama Cloud**
 > Decision Matrix 2026]]. K2.6's OpenRouter listing is older-generation now
 > (K3/K3.1 and K2.7-code also listed). The decision *flow* here is unaffected;
 > do not quote the 2026-04 dollar figures as current.
+>
+> [!success] Re-baseline — 2026-12-25 (evolution-agent, live OpenRouter fetch)
+> The provider-check watchlist was expanded 16 → 21 models against the live
+> `/api/v1/models` catalog (all 21 found, cache re-snapshotted, diff re-run
+> clean): `google/gemini-2.5-pro` retired (delisted from OpenRouter — it had
+> been the persistent `15/16 found`), and six current-generation listings
+> added with verified prices: **Kimi K3 $0.192/$15.90 (1M ctx) · Kimi K3.1-Pro
+> $0.30/$8.00 (1M) · Kimi K2.7-code $0.63/$3.50 (262K) · GLM 5.4 $1.40/$4.40
+> (1M) · Claude Opus 5.6 $4/$20 (1M) · GPT-5.5 $5/$30 (1.05M)**. K2.6 itself
+> is unchanged at $0.65/$3.41 (262K) — the 2026-12-23 drift banner above
+> still holds. `--health`: 11/11 providers reachable (2026-12-25).
 
 ## Comparison Matrix
 

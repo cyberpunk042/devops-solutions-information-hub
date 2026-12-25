@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T17:34:59.820886+00:00",
+  "generated": "2026-12-25T19:07:39.250454+00:00",
   "stats": {
     "pages": 1346,
     "domains": 27,
@@ -8962,7 +8962,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "comparison",
@@ -8996,6 +8996,20 @@
           "url": "https://medium.com/@joe.njenga/i-tried-kimi-k2-6-on-claude-code-and-forgot-opus-4-6-exists-5d9ba4c01911",
           "file": "raw/articles/kimi-k2-6-claude-code-ollama-cloud-joe-njenga-medium.md",
           "title": "I Tried Kimi k2.6 on Claude Code (And Forgot Opus 4.6 Exists) \u2014 Joe Njenga"
+        },
+        {
+          "id": "openrouter-live-fetch-2026-12-25",
+          "type": "api-documentation",
+          "url": "https://openrouter.ai/api/v1/models",
+          "title": "OpenRouter /api/v1/models \u2014 live catalog fetch 2026-12-25 (K2.6 $0.65/$3.41 @262K unchanged; K3/K3.1-Pro/K2.7-code/GLM-5.4/Opus-5.6/GPT-5.5 verified)",
+          "ingested": "2026-12-25"
+        },
+        {
+          "id": "provider-check-watchlist-rebaseline-2026-12-25",
+          "type": "wiki",
+          "file": "wiki/config/provider-pricing-cache.json",
+          "title": "provider-pricing cache \u2014 21-model watchlist snapshot accepted 2026-12-25 (evolution-agent)",
+          "ingested": "2026-12-25"
         }
       ],
       "layer": 5,
@@ -43531,8 +43545,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T12:27:46-0500",
-      "updated": "2026-12-25T12:27:46-0500",
+      "created": "2026-12-25T13:57:48-0500",
+      "updated": "2026-12-25T13:57:48-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45599,8 +45613,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T12:27:46-0500",
-      "updated": "2026-12-25T12:27:46-0500",
+      "created": "2026-12-25T13:57:48-0500",
+      "updated": "2026-12-25T13:57:48-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -82821,7 +82835,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-23",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "operations-plan",

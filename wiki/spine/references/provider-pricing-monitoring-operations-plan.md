@@ -12,7 +12,7 @@ confidence: high
 maturity: growing
 priority: P1
 created: 2026-04-23
-updated: 2026-12-24
+updated: 2026-12-25
 sources:
   - id: ai-infra-framework-2026
     type: wiki
@@ -62,6 +62,23 @@ tags: [operations-plan, monitoring, provider-pricing, openrouter, resilience, in
 > (`No changes ≥ 20%`). `--health` verified 11/11 providers reachable.
 > Note: Step 5's watchlist has since grown to 16 models (one — a Gemini 2.5 Pro
 > id — is no longer on OpenRouter, hence `15/16 found`).
+
+> [!success] Watchlist rebaseline — 2026-12-25 (evolution-agent, unattended)
+> The persistent `15/16 found` was resolved: **`google/gemini-2.5-pro` is
+delisted from OpenRouter** (verified against the live `/api/v1/models` catalog
+2026-12-25) and was retired from `MODEL_WATCHLIST` with an in-code comment.
+Six current-generation listings verified in the same fetch were ADDED per Step
+5 (watchlist 16 → 21, all 21 found): `moonshotai/kimi-k3` ($0.192/$15.90, 1M
+ctx), `moonshotai/kimi-k3.1-pro` ($0.30/$8.00, 1M),
+`moonshotai/kimi-k2.7-code` ($0.63/$3.50, 262K), `z-ai/glm-5.4` ($1.40/$4.40,
+1M), `anthropic/claude-opus-5.6` ($4/$20, 1M), `openai/gpt-5.5` ($5/$30,
+1.05M). New baseline accepted via `--snapshot` (21 models); re-run clean
+(`No changes ≥ 20%`); `--health` 11/11 providers reachable. The diff logic was
+also hardened so watchlist removals no longer fire a permanent
+`disappeared` record: the diff set is now `MODEL_WATCHLIST ∩ (cache ∪ current)`
+instead of the full watchlist. K2.6 itself unchanged at $0.65/$3.41 (262K) —
+the [[ai-model-provider-harness-decision-matrix-2026|decision matrix]] 2026-
+12-23 drift banner remains accurate; the [[kimi-k2-6-access-paths-openrouter-ollama-cloud-local|K2.6 access-paths comparison]] carries a matching 2026-12-25 re-baseline banner.
 
 ## Summary
 
