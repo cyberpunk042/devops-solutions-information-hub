@@ -10,7 +10,7 @@ domain: ai-models
 status: processing
 confidence: medium
 created: 2026-07-02
-updated: 2026-12-23
+updated: 2026-12-24
 sources:
   - id: note-operator-model-routing-catalog-2026-07-02
     type: note
@@ -45,12 +45,16 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > and **routing profiles** — lives as config in
 > [`wiki/config/model-catalog/`](../../config/model-catalog/README.md). Adding a
 > model is a one-line data edit there; `tools/validate_model_catalog.py` checks
-> every group member and profile selection resolves. Current fleet: **68 models
+> every group member and profile selection resolves. Current fleet: **74 models
 > (43 ternary/BitNet-1.58), 3 group models, 11 profiles.** Reality-check status
 > (HF-verified 2026-07-02, 7 passes — every entry reasoned about; counts
-> re-synced to the registry 2026-12-23 after the 2026-12-21/22/23 refresh
-> passes):
-> **29 real · 27 aspirational · 12 unverified**, of which **12 are base-backed**
+> re-synced to the registry 2026-12-24 after the 2026-12-21→24 refresh passes —
+> the 2026-12-24 thirteenth/fourteenth verification passes added six `real`
+> frontier-adjacent entries: the Qwen3.6/3.8/Qwen3-Coder(-Next) line,
+> DeepSeek-R1-Distill-Llama-70B-GGUF, and Qwythos-9B-Claude-Mythos-5-1M-GGUF
+> (HF-API verified, sha- and license-level evidence in
+> [`VERIFICATION-LOG.md`](../../config/model-catalog/VERIFICATION-LOG.md))):
+> **35 real · 27 aspirational · 12 unverified**, of which **12 are base-backed**
 > (real upstream confirmed, ternary quant is the only open step). The 12
 > "unverified" are the remaining base-backed targets (plus source-backed
 > gemma-4-litert-2b); the four former research tools not on HF
