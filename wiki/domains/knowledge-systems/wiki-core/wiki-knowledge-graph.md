@@ -9,8 +9,15 @@ domain: knowledge-systems
 status: synthesized
 confidence: medium
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
+
   - id: src-llm-wiki-v2-agentmemory
     type: documentation
     url: https://gist.github.com/rohitg00/2067ab416f7bbe447c1977edaaa681e2
@@ -21,6 +28,22 @@ tags: [knowledge-graph, entity-extraction, typed-relationships, graph-traversal,
 ---
 
 # Wiki Knowledge Graph
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> The `[[openfleet|OpenFleet]]` / `[[aicp|AICP]]` references below (the kb_sync.py +
+> LightRAG "already integrated" claims and backlinks) are **historical ecosystem
+> references**, not live projects. Per operator directive 2026-12-21 (verbatim,
+> sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth re-probed 2026-12-25: `~/OpenFleet`, `~/openfleet`,
+> `~/OpenArms`, `~/openarms`, `~/AICP`, `~/devops-control-plane` all absent from
+> ai-workstation. The **architecture reasoning stands** (typed markdown/YAML edges,
+> ALL_CAPS verb set, LightRAG-as-upgrade-path at scale) and is executor-agnostic;
+> the live anchors are sovereign-os + OpenClaw (see
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> models & active profile (2026-12)]] and [[ecosystem/_index|Ecosystem index]]).
+> All historical text is retained verbatim (adding ≠ discarding).
 
 ## Summary
 
@@ -104,7 +127,7 @@ Cross-referencing `Context-Aware Tool Loading` and `CLI Tools Beat MCP for Token
 - RELATES TO: [[obsidian-knowledge-vault|Obsidian Knowledge Vault]]
 - RELATES TO: [[llm-knowledge-linting|LLM Knowledge Linting]]
 - PARALLELS: [[lightrag|LightRAG]]
-- FEEDS INTO: [[openfleet|OpenFleet]]
+- FEEDS INTO: [[openfleet|OpenFleet]] <!-- historical ecosystem reference — OpenFleet absent from host as of 2026-12-25 probe; retained verbatim -->
 
 ## Backlinks
 

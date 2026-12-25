@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T16:51:32.960509+00:00",
+  "generated": "2026-12-25T17:34:59.820886+00:00",
   "stats": {
-    "pages": 1344,
+    "pages": 1346,
     "domains": 27,
     "sources": 347,
     "comparisons": 14,
@@ -20719,7 +20719,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "knowledge-graph",
@@ -20730,6 +20730,13 @@
         "hybrid-search"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-llm-wiki-v2-agentmemory",
           "type": "documentation",
@@ -43524,8 +43531,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T11:41:14-0500",
-      "updated": "2026-12-25T11:41:14-0500",
+      "created": "2026-12-25T12:27:46-0500",
+      "updated": "2026-12-25T12:27:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45011,6 +45018,52 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-25T120147.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-25T120147",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-25T11:56:47-0500",
+      "updated": "2026-12-25T11:56:47-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-25T123246.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-25T123246",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-25T12:27:46-0500",
+      "updated": "2026-12-25T12:27:46-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -45546,8 +45599,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T11:41:14-0500",
-      "updated": "2026-12-25T11:41:14-0500",
+      "created": "2026-12-25T12:27:46-0500",
+      "updated": "2026-12-25T12:27:46-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -85477,7 +85530,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 93,
+      "page_count": 95,
       "relationship_count": 0
     },
     "agent-config": {
@@ -98784,6 +98837,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-24T104453",
       "log/ops/reports/ALERT-cleared-2026-12-25T083633",
       "log/ops/reports/ALERT-cleared-2026-12-25T101141",
+      "log/ops/reports/ALERT-cleared-2026-12-25T120147",
+      "log/ops/reports/ALERT-cleared-2026-12-25T123246",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -98905,6 +98960,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-24T104453",
       "log/ops/reports/ALERT-cleared-2026-12-25T083633",
       "log/ops/reports/ALERT-cleared-2026-12-25T101141",
+      "log/ops/reports/ALERT-cleared-2026-12-25T120147",
+      "log/ops/reports/ALERT-cleared-2026-12-25T123246",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -99039,6 +99096,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-24T104453",
       "log/ops/reports/ALERT-cleared-2026-12-25T083633",
       "log/ops/reports/ALERT-cleared-2026-12-25T101141",
+      "log/ops/reports/ALERT-cleared-2026-12-25T120147",
+      "log/ops/reports/ALERT-cleared-2026-12-25T123246",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
