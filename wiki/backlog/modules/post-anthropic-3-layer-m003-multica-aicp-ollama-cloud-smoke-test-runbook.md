@@ -20,8 +20,8 @@ artifacts:
   - "wiki/sources/tools-integration/src-multica-managed-agents-platform.md"
 confidence: high
 created: 2026-04-28
-updated: 2026-04-28
-last_reviewed: 2026-04-28
+updated: 2026-12-25
+last_reviewed: 2026-12-25
 sources:
   - id: parent-epic
     type: wiki
@@ -39,6 +39,22 @@ tags: [module, p0, smoke-test, runbook, multica, aicp, ollama-cloud, claude-code
 ---
 
 # M003 — Multica → Harness → AICP → Ollama Cloud Smoke-Test Runbook
+
+> [!warning] Ground-truth banner — 2026-12-25 (evolution-agent, unattended stale-knowledge lane)
+> **This runbook is not executable on this host as written.** Pre-flight checks below
+> will fail: `/home/jfortin/.multica` is absent, the `multica` CLI is not on PATH, and
+> `~/devops-expert-local-ai` (AICP — the routing layer Variant A depends on) is absent
+> (all probed 2026-12-25). The live orchestration/inference plane is sovereign-os +
+> OpenClaw (gateway tiers :8081-:8085, active profile `qwen4-nvfp4-dual-candidate`;
+> `ollama` CLI is still installed at /usr/local/bin/ollama). The runbook survives as a
+> documented verification-gate pattern: if Multica is re-adopted (after re-checking
+> upstream license/CLI drift per the 2026-12-24 refresh on
+> [[src-multica-managed-agents-platform|Multica Synthesis]]), this sequence is the
+> template — and the analogous live verification on this box is the sovereign-os
+> gateway tier probes documented in
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models &
+> active profile (2026-12)]]. Status left unchanged for operator review; see the parent
+> epic's 2026-12-25 banner.
 
 ## Summary
 

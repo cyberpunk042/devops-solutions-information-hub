@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T03:20:59.058367+00:00",
+  "generated": "2026-12-25T04:06:44.935426+00:00",
   "stats": {
     "pages": 1335,
     "domains": 27,
@@ -2978,8 +2978,8 @@
       "status": "in-progress",
       "confidence": "high",
       "created": "2026-04-28",
-      "updated": "2026-04-28",
-      "last_reviewed": "2026-04-28",
+      "updated": "2026-12-25",
+      "last_reviewed": "2026-12-25",
       "tags": [
         "epic",
         "p0",
@@ -3034,7 +3034,14 @@
           "id": "aicp-handoff",
           "type": "external",
           "file": "~/devops-expert-local-ai/docs/SESSION-2026-04-24-HANDOFF.md",
-          "description": "Authoritative AICP-side state \u2014 `local`, `k2_6_local`, `k2_6_openrouter`, `ollama_cloud` backends wired; $540\u2192$100 routing finding measured"
+          "description": "Authoritative AICP-side state \u2014 `local`, `k2_6_local`, `k2_6_openrouter`, `ollama_cloud` backends wired; $540\u2192$100 routing finding measured [historical: repo absent from this host as of 2026-12-25 probe]"
+        },
+        {
+          "id": "host-probe-2026-12-25",
+          "type": "observation",
+          "file": "/etc/sovereign-os/active-runtime-profile",
+          "description": "Host probes 2026-12-25 (evolution-agent): ~/.multica ABSENT, `multica` CLI not on PATH, ~/devops-expert-local-ai (AICP) ABSENT; live orchestration/inference plane = sovereign-os (gateway tiers :8081-:8085, active profile qwen4-nvfp4-dual-candidate) + OpenClaw.",
+          "ingested": "2026-12-25"
         }
       ],
       "layer": "",
@@ -5491,8 +5498,8 @@
       "status": "active",
       "confidence": "high",
       "created": "2026-04-28",
-      "updated": "2026-04-28",
-      "last_reviewed": "2026-04-28",
+      "updated": "2026-12-25",
+      "last_reviewed": "2026-12-25",
       "tags": [
         "module",
         "p0",
@@ -5566,8 +5573,8 @@
       "status": "active",
       "confidence": "high",
       "created": "2026-04-28",
-      "updated": "2026-04-28",
-      "last_reviewed": "2026-04-28",
+      "updated": "2026-12-25",
+      "last_reviewed": "2026-12-25",
       "tags": [
         "module",
         "p0",
@@ -5654,8 +5661,8 @@
       "status": "active",
       "confidence": "high",
       "created": "2026-04-28",
-      "updated": "2026-04-28",
-      "last_reviewed": "2026-04-28",
+      "updated": "2026-12-25",
+      "last_reviewed": "2026-12-25",
       "tags": [
         "module",
         "p0",
@@ -43463,8 +43470,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T22:11:11-0500",
-      "updated": "2026-12-24T22:11:11-0500",
+      "created": "2026-12-24T22:56:11-0500",
+      "updated": "2026-12-24T22:56:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45344,8 +45351,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T22:11:11-0500",
-      "updated": "2026-12-24T22:11:11-0500",
+      "created": "2026-12-24T22:56:11-0500",
+      "updated": "2026-12-24T22:56:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",

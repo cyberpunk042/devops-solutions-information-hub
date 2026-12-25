@@ -21,8 +21,8 @@ artifacts:
   - "raw/articles/multica-aimultica.md (Multica README + 29 fetched files)"
 confidence: high
 created: 2026-04-28
-updated: 2026-04-28
-last_reviewed: 2026-04-28
+updated: 2026-12-25
+last_reviewed: 2026-12-25
 sources:
   - id: parent-epic
     type: wiki
@@ -40,6 +40,21 @@ tags: [module, p0, multica, custom_env, per-agent-provider, anthropic-base-url, 
 ---
 
 # M001 — Multica Per-Agent Provider Config: `custom_env` is the Answer
+
+> [!warning] Ground-truth banner — 2026-12-25 (evolution-agent, unattended stale-knowledge lane)
+> The `custom_env` investigation findings below are retained as valid documented
+> history, but the deployment they describe no longer exists on this box:
+> `/home/jfortin/.multica` is absent and the `multica` CLI is not on PATH (probe
+> 2026-12-25); `~/devops-expert-local-ai` (AICP, the routing target in Recipes 1/4)
+> is likewise absent. The live orchestration/inference plane is sovereign-os +
+> OpenClaw (gateway tiers :8081-:8085, active profile `qwen4-nvfp4-dual-candidate`).
+> The open Done-When items (operator smoke task on a `custom_env` agent) are
+> **historical and not executable as written** unless Multica is re-adopted — and
+> re-adoption must first re-check upstream drift (31 supported CLIs, Gemini removed;
+> license now "Multica License" = Apache 2.0 base + extra conditions, spdx
+> NOASSERTION) per the 2026-12-24 refresh on [[src-multica-managed-agents-platform|Multica
+> Synthesis]]. Status left unchanged for operator review (promotion/retirement is
+> operator-territory). See the parent epic's 2026-12-25 banner.
 
 ## Summary
 

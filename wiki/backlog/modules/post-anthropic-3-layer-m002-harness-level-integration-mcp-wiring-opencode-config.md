@@ -23,8 +23,8 @@ artifacts:
   - ".mcp.json (research-wiki MCP config)"
 confidence: high
 created: 2026-04-28
-updated: 2026-04-28
-last_reviewed: 2026-04-28
+updated: 2026-12-25
+last_reviewed: 2026-12-25
 sources:
   - id: parent-epic
     type: wiki
@@ -46,6 +46,19 @@ tags: [module, p0, multica, mcp-integration, research-wiki-mcp, opencode-config,
 ---
 
 # M002 — Harness-Level Integration Details (Beyond `custom_env`)
+
+> [!warning] Ground-truth banner — 2026-12-25 (evolution-agent, unattended stale-knowledge lane)
+> Per-harness provider-config mechanisms below remain valid documented findings, but
+> the Multica substrate they wire into is gone from this box: `/home/jfortin/.multica`
+> absent, `multica` CLI not on PATH, `~/devops-expert-local-ai` (AICP) absent (probes
+> 2026-12-25). The live plane is sovereign-os + OpenClaw (gateway tiers :8081-:8085,
+> active profile `qwen4-nvfp4-dual-candidate`); OpenClaw is itself a harness/runtime
+> on this box now. This module's research-wiki MCP-server wiring concerns (28-tool
+> `tools/mcp_server.py` + `.mcp.json`) predate the hub's current gateway/MCP surface —
+> re-ground any re-adoption against the live gateway first (see
+> [[gateway-tools-reference|Gateway Tools Reference]] and the Multica Synthesis
+> 2026-12-24 refresh banner for upstream drift). Status left unchanged for operator
+> review; see the parent epic's 2026-12-25 banner.
 
 ## Summary
 

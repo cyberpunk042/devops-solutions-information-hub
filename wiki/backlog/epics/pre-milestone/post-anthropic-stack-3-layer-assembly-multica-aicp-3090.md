@@ -26,8 +26,8 @@ artifacts:
   - "wiki/sources/tools-integration/src-opencode-harness-features.md"
 confidence: high
 created: 2026-04-28
-updated: 2026-04-28
-last_reviewed: 2026-04-28
+updated: 2026-12-25
+last_reviewed: 2026-12-25
 sources:
   - id: post-anthropic-milestone
     type: wiki
@@ -52,11 +52,48 @@ sources:
   - id: aicp-handoff
     type: external
     file: ~/devops-expert-local-ai/docs/SESSION-2026-04-24-HANDOFF.md
-    description: "Authoritative AICP-side state — `local`, `k2_6_local`, `k2_6_openrouter`, `ollama_cloud` backends wired; $540→$100 routing finding measured"
+    description: "Authoritative AICP-side state — `local`, `k2_6_local`, `k2_6_openrouter`, `ollama_cloud` backends wired; $540→$100 routing finding measured [historical: repo absent from this host as of 2026-12-25 probe]"
+  - id: host-probe-2026-12-25
+    type: observation
+    file: /etc/sovereign-os/active-runtime-profile
+    description: "Host probes 2026-12-25 (evolution-agent): ~/.multica ABSENT, `multica` CLI not on PATH, ~/devops-expert-local-ai (AICP) ABSENT; live orchestration/inference plane = sovereign-os (gateway tiers :8081-:8085, active profile qwen4-nvfp4-dual-candidate) + OpenClaw."
+    ingested: 2026-12-25
 tags: [epic, p0, post-anthropic, 3-layer-stack, multica, orchestrator, harness, aicp, provider-routing, ollama-cloud, rtx-4090, rlm-qwen3-8b, qwen3-6-27b, anti-vendor-lock-in, mission-2026-04, milestone-class, in-progress]
 ---
 
 # Epic — Post-Anthropic Stack 3-Layer Composability (Multica + Harness + AICP)
+
+> [!warning] Ground-truth banner — 2026-12-25 (evolution-agent, unattended stale-knowledge lane)
+> This epic was frozen at 2026-04-28 and is **not reversed and not status-changed by
+> this banner** — the April-era assembly record stands as historical record — but its
+> deployment premises changed by 2026-12-25 (probed live; upstream re-verification
+> cited on [[src-multica-managed-agents-platform|Multica Synthesis]]):
+>
+> 1. **Multica self-host is gone from this box.** `/home/jfortin/.multica` is absent
+>    and the `multica` CLI is not on PATH (probe 2026-12-25). The hub's live
+>    orchestration plane is **sovereign-os + OpenClaw** (gateway tiers :8081-:8085,
+>    active runtime profile `qwen4-nvfp4-dual-candidate`).
+> 2. **AICP is gone from this box.** `~/devops-expert-local-ai` (the AICP repo the
+>    provider-routing layer depended on) is absent (probe 2026-12-25), as are
+>    `~/OpenArms`, `~/openfleet`, `~/devops-control-plane` — the April-era ecosystem
+>    no longer exists as running code here (operator directive 2026-12-21 deprecated
+>    OpenArms; see the ecosystem-membership notes on this milestone's page).
+> 3. **Upstream Multica drifted.** Supported CLI list grew 10 → 31 and Gemini CLI was
+>    removed; the license is now the *"Multica License"* (Apache 2.0 base + extra
+>    conditions; third-party hosted/embedded service needs a commercial license;
+>    GitHub `spdx_id: NOASSERTION`). Any re-adoption needs re-checking license and
+>    CLI surface — see the 2026-12-24 refresh banner on the Multica Synthesis and the
+>    decision page [[adopt-multica-as-orchestrator-layer-post-anthropic-stack-2026-04]].
+>
+> The **architectural reasoning survives**: the 3-layer composability argument
+> (orchestrator × harness × provider, no single-vendor multi-layer control) and the
+> `custom_env` per-agent provider-routing mechanism remain valid documented findings,
+> and the sovereign-os gateway's role-based tiers (oracle/logic/pulse/embed/rerank)
+> are a live working example of substitutable provider layers. The Done-When checklist
+> below is **historical and not executable as written** — re-scoping any of it against
+> the live sovereign-os/OpenClaw plane is an operator decision (checkbox flips and
+> status changes stay with the operator; T026/T029/T055 precedent). April text retained
+> verbatim per adding ≠ discarding.
 
 ## Summary
 
