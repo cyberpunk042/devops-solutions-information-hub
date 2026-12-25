@@ -9,8 +9,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-11
-updated: 2026-04-13
+updated: 2026-12-25
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    description: "Ground truth for the 2026-12-25 ecosystem-membership banner: OpenArms is deprecated ('an old idea no longer needed'); historical adoption evidence below is retained as record."
   - id: methodology-config
     type: file
     file: wiki/config/methodology.yaml
@@ -28,6 +33,24 @@ tags: [methodology, adoption, guide, onboarding, ecosystem]
 ---
 
 # Methodology Adoption Guide
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> This guide's primary evidence case, **OpenArms**, is **deprecated** per operator
+> directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-24: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host. Every OpenArms
+> configuration example, hook line-count, and adoption-log reference below is
+> retained as **historical/architectural record** (adding ≠ discarding) — the
+> independently-validated enforcement lessons (infrastructure-enforcement-proves-instructions-fail,
+> structural-vs-operational-compliance, etc.) stand on their own evidence and
+> remain applicable to any consumer project. The methodology itself is consumed
+> today by **sovereign-os + selfdef** (the operator's "two ultimate solutions")
+> and this hub's own agent fleet. See [[openarms|OpenArms — Identity Profile
+> (historical record)]] and
+> [[src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated|Synthesis —
+> Hub-Outdated Directive (2026-12-21)]].
 
 > [!tip] AI Quick Start — Setting Up Methodology for Your Project
 >

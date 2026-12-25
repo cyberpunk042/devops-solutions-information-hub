@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T13:04:58.182387+00:00",
+  "generated": "2026-12-25T13:50:43.143976+00:00",
   "stats": {
-    "pages": 1341,
+    "pages": 1342,
     "domains": 27,
     "sources": 347,
     "comparisons": 14,
@@ -43502,8 +43502,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T07:56:11-0500",
-      "updated": "2026-12-25T07:56:11-0500",
+      "created": "2026-12-25T08:41:12-0500",
+      "updated": "2026-12-25T08:41:12-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44943,6 +44943,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-25T083633.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-25T083633",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-25T08:31:31-0500",
+      "updated": "2026-12-25T08:31:31-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -45478,8 +45501,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T07:56:11-0500",
-      "updated": "2026-12-25T07:56:11-0500",
+      "created": "2026-12-25T08:41:12-0500",
+      "updated": "2026-12-25T08:41:12-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -82269,7 +82292,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-11",
-      "updated": "2026-04-13",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "methodology",
@@ -82279,6 +82302,13 @@
         "ecosystem"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "description": "Ground truth for the 2026-12-25 ecosystem-membership banner: OpenArms is deprecated ('an old idea no longer needed'); historical adoption evidence below is retained as record."
+        },
         {
           "id": "methodology-config",
           "type": "file",
@@ -85358,7 +85388,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 90,
+      "page_count": 91,
       "relationship_count": 0
     },
     "agent-config": {
@@ -98662,6 +98692,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-23T164228",
       "log/ops/reports/ALERT-cleared-2026-12-24T090801",
       "log/ops/reports/ALERT-cleared-2026-12-24T104453",
+      "log/ops/reports/ALERT-cleared-2026-12-25T083633",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -98780,6 +98811,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-23T164228",
       "log/ops/reports/ALERT-cleared-2026-12-24T090801",
       "log/ops/reports/ALERT-cleared-2026-12-24T104453",
+      "log/ops/reports/ALERT-cleared-2026-12-25T083633",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -98912,6 +98944,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-23T164228",
       "log/ops/reports/ALERT-cleared-2026-12-24T090801",
       "log/ops/reports/ALERT-cleared-2026-12-24T104453",
+      "log/ops/reports/ALERT-cleared-2026-12-25T083633",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
