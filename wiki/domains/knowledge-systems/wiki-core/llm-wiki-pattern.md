@@ -9,8 +9,14 @@ domain: knowledge-systems
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: src-karpathy-claude-code-10x
     type: youtube-transcript
     file: raw/transcripts/karpathy-claude-code-10x.txt
@@ -32,6 +38,25 @@ tags: [llm-wiki, knowledge-base, markdown, karpathy, second-brain, index-files, 
 ---
 
 # LLM Wiki Pattern
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> The OpenFleet `kb_sync.py` → LightRAG "already implemented" claims below (and the
+> `[[openfleet|OpenFleet]]` USED BY edge / backlink) are **historical ecosystem
+> references**, not live integration. Per operator directive 2026-12-21 (verbatim,
+> sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth re-probed 2026-12-25: `~/OpenFleet`, `~/openfleet`,
+> `~/OpenArms`, `~/openarms`, `~/AICP`, `~/devops-control-plane` all absent from
+> ai-workstation; no `manifest.json` exists at hub root. The **pattern knowledge
+> stands** (Karpathy's index + interlink + compounding-maintenance architecture is
+> executor-agnostic) and is what this hub implements today; the LightRAG upgrade-path
+> remains a *documented option*, not a running component (see
+> [[llm-wiki-vs-rag|LLM Wiki vs RAG]] 2026-12-25 banner and
+> [[wiki-knowledge-graph|Wiki Knowledge Graph]] 2026-12-25 banner). Live anchors:
+> sovereign-os + OpenClaw ([[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS
+> current models & active profile (2026-12)]], [[ecosystem/_index|Ecosystem index]]).
+> All historical text is retained verbatim (adding ≠ discarding).
 
 ## Summary
 
@@ -183,7 +208,7 @@ A practical advantage is radical simplicity. No databases, no embedding models, 
 - RELATES TO: [[skills-architecture-patterns|Skills Architecture Patterns]]
 - RELATES TO: [[agentic-search-vs-vector-search|Agentic Search vs Vector Search]]
 - CONTRASTS WITH: [[lightrag|LightRAG]]
-- USED BY: [[openfleet|OpenFleet]]
+- USED BY: [[openfleet|OpenFleet]] <!-- historical ecosystem reference — OpenFleet absent from host as of 2026-12-25 probe; retained verbatim -->
 - ENABLED BY: [[claude-code|Claude Code]]
 
 ## Backlinks
