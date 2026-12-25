@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T13:50:43.143976+00:00",
+  "generated": "2026-12-25T15:19:59.362180+00:00",
   "stats": {
-    "pages": 1342,
+    "pages": 1344,
     "domains": 27,
     "sources": 347,
     "comparisons": 14,
@@ -12903,7 +12903,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "design-md",
@@ -12916,6 +12916,13 @@
         "agent-context"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-design-md-research",
           "type": "article",
@@ -14207,7 +14214,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "content-pipeline",
@@ -14218,6 +14225,13 @@
         "content-generation"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "src-claude-notebooklm-content-team",
           "type": "youtube-transcript",
@@ -43502,8 +43516,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T08:41:12-0500",
-      "updated": "2026-12-25T08:41:12-0500",
+      "created": "2026-12-25T10:11:14-0500",
+      "updated": "2026-12-25T10:11:14-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44966,6 +44980,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-25T101141.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-25T101141",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-25T10:06:41-0500",
+      "updated": "2026-12-25T10:06:41-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -45501,8 +45538,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T08:41:12-0500",
-      "updated": "2026-12-25T08:41:12-0500",
+      "created": "2026-12-25T10:11:14-0500",
+      "updated": "2026-12-25T10:11:14-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46263,6 +46300,29 @@
       "confidence": "high",
       "created": "2026-12-24 09:00:00-05:00",
       "updated": "2026-12-24 09:00:00-05:00",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "upkeep",
+        "sovereign-os"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/upkeep-2026-12-25.md",
+      "slug": "log/ops/upkeep-2026-12-25",
+      "title": "sovereign-os upkeep 2026-12-25",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-25T09:00:02-0500",
+      "updated": "2026-12-25T09:00:02-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -85388,7 +85448,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 91,
+      "page_count": 93,
       "relationship_count": 0
     },
     "agent-config": {
@@ -88143,6 +88203,7 @@
       "log/ops/upkeep-2026-12-22",
       "log/ops/upkeep-2026-12-23",
       "log/ops/upkeep-2026-12-24",
+      "log/ops/upkeep-2026-12-25",
       "runbooks/m060-mirror-export-publish-anomalies",
       "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
@@ -98693,6 +98754,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-24T090801",
       "log/ops/reports/ALERT-cleared-2026-12-24T104453",
       "log/ops/reports/ALERT-cleared-2026-12-25T083633",
+      "log/ops/reports/ALERT-cleared-2026-12-25T101141",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -98748,7 +98810,8 @@
       "log/ops/upkeep-2026-12-21",
       "log/ops/upkeep-2026-12-22",
       "log/ops/upkeep-2026-12-23",
-      "log/ops/upkeep-2026-12-24"
+      "log/ops/upkeep-2026-12-24",
+      "log/ops/upkeep-2026-12-25"
     ],
     "dashboard": [
       "log/ops/DASHBOARD",
@@ -98812,6 +98875,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-24T090801",
       "log/ops/reports/ALERT-cleared-2026-12-24T104453",
       "log/ops/reports/ALERT-cleared-2026-12-25T083633",
+      "log/ops/reports/ALERT-cleared-2026-12-25T101141",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -98945,6 +99009,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-24T090801",
       "log/ops/reports/ALERT-cleared-2026-12-24T104453",
       "log/ops/reports/ALERT-cleared-2026-12-25T083633",
+      "log/ops/reports/ALERT-cleared-2026-12-25T101141",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
@@ -98963,7 +99028,8 @@
       "log/ops/upkeep-2026-12-21",
       "log/ops/upkeep-2026-12-22",
       "log/ops/upkeep-2026-12-23",
-      "log/ops/upkeep-2026-12-24"
+      "log/ops/upkeep-2026-12-24",
+      "log/ops/upkeep-2026-12-25"
     ],
     "modes": [
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",

@@ -9,8 +9,14 @@ domain: automation
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: src-claude-notebooklm-content-team
     type: youtube-transcript
     file: raw/transcripts/claude-notebooklm-content-team.txt
@@ -20,6 +26,20 @@ tags: [content-pipeline, automation, claude-code, notebooklm, orchestration, con
 ---
 
 # AI-Driven Content Pipeline
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> The `[[openfleet|OpenFleet]]` backlink below is a **historical ecosystem
+> reference**, not a live project. Per operator directive 2026-12-21 (verbatim,
+> sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth re-probed 2026-12-25: `~/OpenFleet`, `~/openfleet`,
+> `~/OpenArms`, `~/openarms`, `~/AICP`, `~/devops-control-plane` all absent from
+> ai-workstation. The **pipeline pattern itself stands** (Claude Code as
+> orchestration agent over NotebookLM) and is channel-agnostic; the live
+> automation plane is sovereign-os + OpenClaw. The OpenFleet backlink is
+> retained verbatim per adding≠discarding; read it as ecosystem-history,
+> not current deployment state.
 
 ## Summary
 

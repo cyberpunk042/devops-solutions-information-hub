@@ -9,8 +9,14 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: src-design-md-research
     type: article
     url: "https://github.com/VoltAgent/awesome-design-md"
@@ -37,6 +43,25 @@ tags: [design-md, design-system, ai-agents, claude-md, google-stitch, markdown-c
 ---
 
 # Design.md Pattern
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> The ecosystem citations below (OpenFleet agent-configuration files, OpenFleet
+> model tiering "Claude indexes / LocalAI hermes-3b queries", AICP routing to
+> smaller local models) are **historical evidence**, not live state. Per
+> operator directive 2026-12-21 (verbatim, sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth re-probed 2026-12-25: `~/OpenFleet`, `~/openfleet`,
+> `~/OpenArms`, `~/openarms`, `~/AICP`, `~/devops-control-plane` all absent from
+> ai-workstation. The **pattern itself stands** — Design.md/CLAUDE.md/AGENTS.md
+> as markdown agent-configuration is field-validated independently of those
+> projects, and the live plane (sovereign-os + OpenClaw) is where agent
+> configuration lives today (see
+> [[reference-sovereign-os-current-model-profile-2026-12|Current Sovereign-OS
+> Model Profile (2026-12)]] for the live local-model tiering that replaced the
+> hermes-3b-era routing). All project-specific text below is retained verbatim
+> per adding≠discarding; read it as architecture evidence, not current
+> deployment state.
 
 ## Summary
 

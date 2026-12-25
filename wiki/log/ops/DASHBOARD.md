@@ -4,33 +4,35 @@ type: note
 domain: operations
 status: active
 confidence: high
-created: 2026-12-25T08:41:12-0500
-updated: 2026-12-25T08:41:12-0500
+created: 2026-12-25T10:11:14-0500
+updated: 2026-12-25T10:11:14-0500
 sources: []
 tags: [ops, dashboard, sovereign, backlog]
 ---
 
 # 🧠 Sovereign AI Powerhouse — Live Dashboard
 
-> [!info] Read-only, auto-generated 2026-12-25T08:41:12-0500. Mirrors the CI-locked backlog generators; never edits source. Refreshed by the `ops-dashboard` automation.
+> [!info] Read-only, auto-generated 2026-12-25T10:11:14-0500. Mirrors the CI-locked backlog generators; never edits source. Refreshed by the `ops-dashboard` automation.
 
 ## Summary
-Auto-generated ops dashboard. Host health: **OK**. Knowledge pipeline: 77 of 347 raw sources synthesized. Backlog: 7 of 84 milestones delivered (14,419 distinct R-rows).
+Auto-generated ops dashboard. Host health: **ALERT(1)**. Knowledge pipeline: 77 of 347 raw sources synthesized. Backlog: 7 of 84 milestones delivered (14,419 distinct R-rows).
 
 ## 🩺 Host health
-🟢 **OK** · updated 2026-12-25T08:36:33-0500
+🔴 **ALERT(1)** · updated 2026-12-25T10:06:41-0500
 
 | signal | value |
 |---|---|
 | Inference tiers (router/gatewayd/embed) | 200 / 200 / 200 |
-| gpu-oracle (liveness / vram) | ok / 96.0 GB |
+| gpu-oracle (liveness / vram) | FAIL / 96.0 GB |
 | GPU0 utilization | 99% |
-| Max GPU temp | 56°C |
-| python3 threads (256-wedge watch) | 185 |
-| Load (1m) | 1.54 |
+| Max GPU temp | 72°C |
+| python3 threads (256-wedge watch) | 209 |
+| Load (1m) | 1.01 |
 | SAIN-01 Tetragon fence | disarmed (expected) |
 | Agent prompt files | ok |
-| Active alerts | 0 |
+| Active alerts | 1 |
+
+> [!danger] Active alert — see [[ALERT]]
 
 ## 📚 Knowledge pipeline (info-hub)
 Raw sources captured: **347** · synthesized `src-` pages: **77**
