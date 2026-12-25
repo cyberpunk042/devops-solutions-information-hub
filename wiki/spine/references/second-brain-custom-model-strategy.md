@@ -11,8 +11,17 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-04-18
-updated: 2026-04-28
+updated: 2026-12-25
 sources:
+  - id: host-probe-2026-12-25-hardware
+    type: observation
+    file: nvidia-smi
+    description: "Live read-only probe 2026-12-25 ~16:0x UTC on ai-workstation: three-card fleet = RTX PRO 6000 Blackwell Max-Q 97887 MiB + RTX 5090 32607 MiB + RTX 4090 24564 MiB; 245 GiB system RAM; active profile qwen4-nvfp4-dual-candidate. Supersedes the 19 GB VRAM premise throughout the body below (added per adding≠discarding — body retained verbatim)."
+  - id: sovereign-os-model-profile-2026-12
+    type: wiki
+    file: wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md
+    title: "Sovereign-OS current models & active profile (2026-12)"
+    description: "Live serving-plane ground truth 2026-12-25: Qwen4 both GPU tiers; Bonsai 2.5 operator-verified GOOD (benchmark-only); gpt-oss-120b + Nemotron-3-Nano-Omni-30B operator-verified BAD."
   - id: src-unsloth-fast-lora-consumer-hardware
     type: wiki
     file: wiki/sources/tools-integration/src-unsloth-fast-lora-consumer-hardware.md
@@ -33,6 +42,38 @@ tags: [strategy, custom-model, fine-tuning, lora, second-brain, wiki-corpus, aic
 ---
 
 # Second-Brain Custom Model — Training Strategy and Roadmap
+
+> [!warning] Hardware + ecosystem supersession — 2026-12-25 (evolution-agent, layered update)
+> This page's body (2026-04-18 → 2026-05-06) is retained verbatim per
+> adding≠discarding, but three premises it states are stale against 2026-12-25
+> ground truth:
+> 1. **Hardware.** The body's "19 GB VRAM dual-GPU setup" premise is superseded:
+>    live `nvidia-smi` 2026-12-25 shows a three-card fleet — RTX PRO 6000
+>    Blackwell Max-Q 96 GB + RTX 5090 32 GB + RTX 4090 24 GB — and 245 GiB
+>    system RAM. Every per-candidate latency/fit number computed against 19 GB
+>    underestimates what this box can do; Candidate C's "needs rented compute"
+>    constraint is no longer binding for a 27B-class Q4 deploy (it fits on the
+>    PRO 6000 alone). Retrain budgets, not the strategy shape.
+> 2. **Model landscape.** The live serving plane is **Qwen4 on both GPU tiers**
+>    (profile `qwen4-nvfp4-dual-candidate`), with **Bonsai 2.5** (Ternary-Bonsai-2.5-27B,
+>    operator-verified GOOD, benchmark-only on the box) as the strong small-footprint
+>    base candidate, and **gpt-oss-120b / Nemotron-3-Nano-Omni-30B operator-verified
+>    BAD** — Candidate B's gpt-oss-20b base now has an operator quality verdict
+>    against its larger sibling that should temper that candidate. See
+>    [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+>    models & active profile (2026-12)]] (verified live, re-probed daily) before
+>    acting on any candidate.
+> 3. **Ecosystem membership.** References to **OpenArms** below are historical —
+>    deprecated per operator directive 2026-12-21 (*"an old idea no longer
+>    needed"*); host census 2026-12-24 confirms `~/OpenArms`, `~/openfleet`,
+>    `~/AICP`, `~/devops-control-plane` absent from this host. Live ecosystem
+>    anchors: **sovereign-os + selfdef** ("the two ultimate solutions"). The
+>    integration points below that name AICP/OpenFleet/devops-control-plane as
+>    live consumers are frozen at their source-capture date; the equivalent live
+>    consumer path is sovereign-os's gateway/routing plane.
+> The strategy shape (5 candidates · evaluation framework · phased rollout ·
+> alignment-over-retrieval thesis) is unaffected — only the hardware numbers,
+> base-model picks, and consumer names are stale.
 
 ## Summary
 
