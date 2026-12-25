@@ -9,8 +9,14 @@ domain: automation
 status: synthesized
 confidence: medium
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: src-llm-wiki-v2-agentmemory
     type: documentation
     url: https://gist.github.com/rohitg00/2067ab416f7bbe447c1977edaaa681e2
@@ -27,6 +33,26 @@ tags: [automation, event-driven, hooks, auto-ingest, auto-lint, wiki-maintenance
 ---
 
 # Wiki Event-Driven Automation
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> This page froze 2026-04-10 and its Answered sections cite the historical
+> WSL2-era automation stack and `OpenFleet` as if live. Ground truth re-verified
+> 2026-12-25: `~/OpenFleet`, `~/openfleet`, `~/OpenArms`, `~/openarms`, `~/AICP`,
+> `~/devops-control-plane` are all absent from ai-workstation; there is no
+> `manifest.json` at this hub's root; no `tools-watcher` systemd unit exists on
+> this host; and this vault lives directly on the Linux host (no WSL2 bridge —
+> see [[wsl2-development-patterns|WSL2 Development Patterns]] 2026-12-21 banner).
+> Per operator directive 2026-12-21 (verbatim, sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. The **pattern knowledge stands** — the six-hook architecture is
+> executor-agnostic and is what this hub implements today via its own
+> pipeline tooling (`python3 -m tools.pipeline post` post-chain, scheduled
+> research/evolution agent runs); the watcher.py/sync.py systemd story is
+> **history** of the former WSL2 vault, not current infrastructure.
+> All historical text is retained verbatim (adding ≠ discarding). Cross-refs:
+> [[llm-wiki-pattern|LLM Wiki Pattern]] 2026-12-25 banner,
+> [[ai-driven-content-pipeline|AI-Driven Content Pipeline]] 2026-12-25 banner.
 
 ## Summary
 
