@@ -9,7 +9,8 @@ domain: devops
 status: synthesized
 confidence: authoritative
 created: 2026-04-08
-updated: 2026-12-22
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
   - id: note-operator-directive-2026-12-21-openarms-deprecated
     type: note
@@ -41,6 +42,26 @@ tags: [devops, control-plane, project-management, tech-detection, vault, encrypt
 ---
 
 # devops-control-plane
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> The devops-control-plane itself and the ecosystem relationships described
+> below (OpenFleet doctor.py, AICP, the four/five-project framing) are
+> **historical record**, not live state. Per operator directive 2026-12-21
+> (verbatim, sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth re-probed 2026-12-25: `~/devops-control-plane`,
+> `~/OpenFleet`, `~/openfleet`, `~/OpenArms`, `~/openarms`, `~/AICP` all absent
+> from ai-workstation. The live ecosystem anchors on the operator's two ultimate
+> solutions — **sovereign-os** + **selfdef** (see
+> [[four-project-ecosystem|Four-Project Ecosystem]] membership banner and
+> [[reference-sovereign-os-current-model-profile-2026-12|Current Sovereign-OS
+> Model Profile (2026-12)]]). The architectural knowledge on this page —
+> layered/hexagonal layering, adapters-never-raise, dual AES-256-GCM vaults,
+> append-only audit ledger, the 24 immune-system rules — remains valid and
+> channel-agnostic knowledge; all project-specific text below is retained
+> verbatim per adding≠discarding, to be read as architecture evidence, not
+> current deployment state.
 
 ## Summary
 

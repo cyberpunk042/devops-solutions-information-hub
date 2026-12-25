@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T12:21:34.153755+00:00",
+  "generated": "2026-12-25T13:04:58.182387+00:00",
   "stats": {
-    "pages": 1340,
+    "pages": 1341,
     "domains": 27,
     "sources": 347,
     "comparisons": 14,
@@ -18951,7 +18951,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-08",
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -43502,8 +43502,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T07:11:11-0500",
-      "updated": "2026-12-25T07:11:11-0500",
+      "created": "2026-12-25T07:56:11-0500",
+      "updated": "2026-12-25T07:56:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43521,13 +43521,13 @@
     {
       "path": "log/ops/DIGEST.md",
       "slug": "log/ops/DIGEST",
-      "title": "Ops daily digest 2026-12-24",
+      "title": "Ops daily digest 2026-12-25",
       "type": "note",
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T08:00:00-0500",
-      "updated": "2026-12-24T08:00:00-0500",
+      "created": "2026-12-25T08:00:00-0500",
+      "updated": "2026-12-25T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45478,8 +45478,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T07:11:11-0500",
-      "updated": "2026-12-25T07:11:11-0500",
+      "created": "2026-12-25T07:56:11-0500",
+      "updated": "2026-12-25T07:56:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45849,6 +45849,29 @@
       "confidence": "high",
       "created": "2026-12-24T08:00:00-0500",
       "updated": "2026-12-24T08:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "digest",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/digest-2026-12-25.md",
+      "slug": "log/ops/reports/digest-2026-12-25",
+      "title": "Ops daily digest 2026-12-25",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-25T08:00:00-0500",
+      "updated": "2026-12-25T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -85335,7 +85358,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 89,
+      "page_count": 90,
       "relationship_count": 0
     },
     "agent-config": {
@@ -98678,6 +98701,7 @@
       "log/ops/reports/digest-2026-12-22",
       "log/ops/reports/digest-2026-12-23",
       "log/ops/reports/digest-2026-12-24",
+      "log/ops/reports/digest-2026-12-25",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -98794,7 +98818,8 @@
       "log/ops/reports/digest-2026-12-21",
       "log/ops/reports/digest-2026-12-22",
       "log/ops/reports/digest-2026-12-23",
-      "log/ops/reports/digest-2026-12-24"
+      "log/ops/reports/digest-2026-12-24",
+      "log/ops/reports/digest-2026-12-25"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -98813,7 +98838,8 @@
       "log/ops/reports/digest-2026-12-21",
       "log/ops/reports/digest-2026-12-22",
       "log/ops/reports/digest-2026-12-23",
-      "log/ops/reports/digest-2026-12-24"
+      "log/ops/reports/digest-2026-12-24",
+      "log/ops/reports/digest-2026-12-25"
     ],
     "shipped-tracker": [
       "log/ops/backlog-2026-12-09",
