@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T11:35:29.688357+00:00",
+  "generated": "2026-12-25T12:21:34.153755+00:00",
   "stats": {
-    "pages": 1339,
+    "pages": 1340,
     "domains": 27,
     "sources": 347,
     "comparisons": 14,
@@ -43449,13 +43449,13 @@
     {
       "path": "log/ops/BACKLOG.md",
       "slug": "log/ops/BACKLOG",
-      "title": "sovereign-os backlog analyst \u2014 2026-12-24",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-25",
       "type": "note",
       "domain": "ops",
       "status": "draft",
       "confidence": "high",
-      "created": "2026-12-24T07:00:00-0500",
-      "updated": "2026-12-24T07:00:00-0500",
+      "created": "2026-12-25T07:00:00-0500",
+      "updated": "2026-12-25T07:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "backlog",
@@ -43502,8 +43502,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T06:26:11-0500",
-      "updated": "2026-12-25T06:26:11-0500",
+      "created": "2026-12-25T07:11:11-0500",
+      "updated": "2026-12-25T07:11:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44113,13 +44113,61 @@
     {
       "path": "log/ops/backlog-2026-12-24.md",
       "slug": "log/ops/backlog-2026-12-24",
-      "title": "sovereign-os backlog analyst \u2014 2026-12-24",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-25",
       "type": "note",
       "domain": "ops",
       "status": "draft",
       "confidence": "high",
-      "created": "2026-12-24T07:00:00-0500",
-      "updated": "2026-12-24T07:00:00-0500",
+      "created": "2026-12-25T07:00:00-0500",
+      "updated": "2026-12-25T07:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "backlog",
+        "analyst",
+        "sovereign-os",
+        "dflash"
+      ],
+      "sources": [
+        {
+          "id": "scan-output",
+          "type": "file",
+          "file": "/home/jfortin/.openclaw/workspace/ops/backlog_scan.py"
+        },
+        {
+          "id": "milestone-files",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "backlog/milestones/*.md"
+        },
+        {
+          "id": "git-log",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "backlog/SHIPPED.md"
+        },
+        {
+          "id": "contract-tests",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "tests/lint/test_m0*.py"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/backlog-2026-12-25.md",
+      "slug": "log/ops/backlog-2026-12-25",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-25",
+      "type": "note",
+      "domain": "ops",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-25T07:00:00-0500",
+      "updated": "2026-12-25T07:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "backlog",
@@ -45430,8 +45478,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T06:26:11-0500",
-      "updated": "2026-12-25T06:26:11-0500",
+      "created": "2026-12-25T07:11:11-0500",
+      "updated": "2026-12-25T07:11:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -53577,7 +53625,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "harness",
@@ -53599,6 +53647,13 @@
           "type": "observation",
           "file": "raw/articles/openfleet-methodology-scan.md",
           "description": "OpenFleet orchestrator.py (2,246 lines) \u2014 6-step deterministic cycle with storm response and budget sync"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
         }
       ],
       "layer": 5,
@@ -85276,7 +85331,7 @@
       "relationship_count": 3
     },
     "ops": {
-      "page_count": 15,
+      "page_count": 16,
       "relationship_count": 0
     },
     "operations": {
@@ -85816,6 +85871,7 @@
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-23",
       "log/ops/backlog-2026-12-24",
+      "log/ops/backlog-2026-12-25",
       "sources/src-sain-01-sovereign-node-spec",
       "sources/tools-integration/src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04"
     ],
@@ -88017,6 +88073,7 @@
       "log/ops/backlog-2026-12-21",
       "log/ops/backlog-2026-12-23",
       "log/ops/backlog-2026-12-24",
+      "log/ops/backlog-2026-12-25",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -89046,6 +89103,7 @@
       "log/ops/backlog-2026-12-21",
       "log/ops/backlog-2026-12-23",
       "log/ops/backlog-2026-12-24",
+      "log/ops/backlog-2026-12-25",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -98543,7 +98601,8 @@
       "log/ops/backlog-2026-12-19",
       "log/ops/backlog-2026-12-21",
       "log/ops/backlog-2026-12-23",
-      "log/ops/backlog-2026-12-24"
+      "log/ops/backlog-2026-12-24",
+      "log/ops/backlog-2026-12-25"
     ],
     "ops": [
       "log/ops/DASHBOARD",
