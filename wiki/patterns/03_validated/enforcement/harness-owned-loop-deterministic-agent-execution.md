@@ -16,7 +16,8 @@ instances:
   - {'page': 'Model: Quality and Failure Prevention', 'context': 'Three-layer defense model — harness owns the outer loop as the highest enforcement layer'}
   - {'page': 'Three Lines of Defense — Immune System for Agent Quality', 'context': 'OpenFleet orchestrator is a harness-owned loop with 6-step deterministic cycle'}
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
   - id: openarms-harness
     type: observation
@@ -26,10 +27,29 @@ sources:
     type: observation
     file: raw/articles/openfleet-methodology-scan.md
     description: OpenFleet orchestrator.py (2,246 lines) — 6-step deterministic cycle with storm response and budget sync
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
 tags: [harness, deterministic, orchestration, agent-execution, loop-ownership, pattern]
 ---
 
 # Harness-Owned Loop — Deterministic Agent Execution
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> The OpenArms + OpenFleet implementations described below are **historical
+> evidence**, not live projects. Per operator directive 2026-12-21 (verbatim):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"* (`raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> Ground truth re-probed 2026-12-25: `~/OpenArms`, `~/openarms`, `~/OpenFleet`,
+> `~/openfleet` all absent from this host. The **pattern itself stands** — it is
+> field-validated by the five convergent sources below (Anthropic production
+> harness, NLAH, Meta-Harness, LangChain) and is what the live plane
+> (sovereign-os + OpenClaw) implements today. All project-specific text below is
+> retained verbatim per adding≠discarding; read it as architecture evidence,
+> not current state. Live anchors: [[ecosystem/_index|Ecosystem index]]
+> (sovereign-os + selfdef).
 
 ## Summary
 
