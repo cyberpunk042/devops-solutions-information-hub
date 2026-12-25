@@ -1,5 +1,24 @@
 # DevOps
 
+> [!warning] Membership update — 2026-12-25 (banner layered by unattended evolution agent)
+> This domain index still links pages whose subject matter originated in
+> **OpenArms** (Backlog Hierarchy Rules, Execution Modes and End Conditions,
+> Task Type Artifact Matrix) and in the retired **four/five-project ecosystem**
+> framing (openfleet, AICP, DSPD, devops-control-plane). Per operator directive
+> 2026-12-21 (verbatim, sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. OpenArms, OpenFleet, AICP, and devops-control-plane are no longer
+> live ecosystem members (filesystem probe 2026-12-24/25: all absent from host).
+> The methodology PAGES remain valid knowledge — stage-gates, task types, and
+> backlog structure are channel-agnostic and were re-anchored on sovereign-os +
+> selfdef (the operator's "two ultimate solutions"); the OpenArms attributions in
+> the descriptions below are historical, kept verbatim per adding≠discarding.
+> The live ecosystem is anchored on **sovereign-os** — see
+> [[four-project-ecosystem|Four-Project Ecosystem]] (membership banner inside)
+> and [[reference-sovereign-os-current-model-profile-2026-12|Current Sovereign-OS
+> Model Profile (2026-12)]].
+
 The operational backbone: stage-gate methodology, ecosystem topology, backlog management, task governance, infrastructure patterns, and the control plane vision. This domain defines how work proceeds across all projects.
 
 **Model:** [[model-methodology|Model — Methodology]] | **Standards:** [[model-methodology-standards|Methodology Standards — What Good Execution Looks Like]]
