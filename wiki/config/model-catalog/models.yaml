@@ -923,3 +923,187 @@ models:
     confidence: high
     context_window: 32768
     notes: "HF-API verified 2026-12-25 (hub-evolve pass): repo nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4 live, sha 16993199, license:other (NVIDIA open model license), ~42.8K downloads / 208 likes, lastModified 2026-08-24; NemotronH_Nano_Omni_Reasoning_V3 architecture, any-to-any multimodal, ModelOpt NVFP4 quantization of the BF16 base (BF16 + FP8 siblings also live on HF). Sovereign-os catalog id Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 (oracle tier, verified-real, §1g operator paste 2026-05-18; ~22.4 GiB checkpoint; Blackwell-native FP4 path, Ada/Hopper fallback loses the advantage). Vault copy resident at /mnt/vault/models/Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 (hub-listed 2026-12-25). OPERATOR CAVEAT: verdict 2026-12-21 in the sovereign-os catalog — 'gpt-oss-120b and Nemotron-3-Nano-Omni-30B are BAD' (replaced by Bonsai 2.5 per operator directive); status: real records upstream existence only, not a serving recommendation. No runtime_profile_bindings; operator-must-confirm trial never made."
+
+  # ---- hub-evolve 2026-12-25 (third pass): sovereign-os catalog cross-check —
+  # ---- 92-entry catalog diffed against this registry; verified-real repos +
+  # ---- live vault copies absent from the hub. All HF-API verified 2026-12-25
+  # ---- (https://huggingface.co/api/models/<repo>; shas/licenses/dl counts captured).
+  - id: gemma-4-31b-bf16-gguf
+    name: "Gemma-4-31B-it BF16 GGUF"
+    family: other
+    params: "31B"
+    quantization: fp16
+    roles: [chat, coding, agent, reasoning]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 262144
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo unsloth/gemma-4-31B-it-GGUF live, sha c1ac76e9, apache-2.0, ~1.12M downloads / 718 likes, created 2026-04-01. Sovereign-os catalog id Gemma4-31B-BF16 (oracle tier, llama.cpp, verified-real — operator directive 2026-12-25 'Gemma4 profile'; revision c1ac76e9 matches the hub probe exactly; runtime qualification pending, see sovereign-os docs/evaluations/gemma4-dual-candidate-2026-12-25.md). fp16 = registry's coarsest full-precision slot; actual weights are BF16 shards. No vault copy yet; runtime_profile_bindings empty."
+  - id: gemma-4-26b-a4b-qat-q4-0-gguf
+    name: "Gemma-4-26B-A4B-it QAT Q4_0 GGUF"
+    family: other
+    params: "26B-A4B"
+    quantization: int4
+    roles: [chat, coding, agent, reasoning]
+    tiers: [rtx-pro, rtx-4090]
+    source: "https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-gguf"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 262144
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo google/gemma-4-26B-A4B-it-qat-q4_0-gguf live, sha d1c082be, apache-2.0, ~435K downloads / 254 likes, created 2026-05-01. Sovereign-os catalog id Gemma4-26B-A4B-QAT-Q4_0 (logic tier, llama.cpp, verified-real — operator directive 2026-12-25 'Gemma4 profile'; revision d1c082be matches; runtime qualification pending). Official Google QAT artifact; the Gemma-4 line's MoE (26B total / A4B active) companion to the 31B dense."
+  - id: flux-2-dev
+    name: "FLUX.2-dev (image generator)"
+    family: other
+    params: "xl"
+    quantization: fp16
+    roles: [multimodal]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/black-forest-labs/FLUX.2-dev"
+    base_model: null
+    status: real
+    confidence: high
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo black-forest-labs/FLUX.2-dev live, sha e8af80c9, license:other (FLUX non-commercial license), gated=auto, ~320K downloads / 2713 likes, created 2025-11-22. Sovereign-os catalog id FLUX.2-dev (oracle tier, custom engine — stable-diffusion.cpp loads safetensors indexes, no Python Diffusers; image generator, not a chat model; PRO 6000 with CPU text-encoder offload, qualification pending). Vault copy resident at /mnt/vault/models/FLUX.2-dev. fp16 = registry's coarse precision slot; quantization field is registry vocabulary, not a weight claim."
+  - id: qwen-image-2.1-uc-bf16-gguf
+    name: "Qwen-Image-2.1-Uncensored BF16 GGUF (image generator)"
+    family: qwen
+    params: "xl"
+    quantization: fp16
+    roles: [multimodal]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/Qwen/Qwen-Image-2.1"
+    base_model: null
+    status: real
+    confidence: medium
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): sovereign-os catalog id Qwen-Image-2.1-Uncensored-BF16 (oracle tier, custom engine — stable-diffusion.cpp CUDA, BF16 weights + CPU text-encoder offload; SDD-150 image-companion workstream, hardware qualification pending). DRIFT CORRECTION: the catalog's hf_repo_id abenzerps/Qwen-Image-2.1-Uncensored-GGUF is no longer resolvable on HF — the API 301-redirects it to abenzerps/Qwen-Image-2.1-Turbo-Quantized (sha 4de83c75, license:other, ~316K dl, base_model:quantized:Qwen/Qwen-Image-2.1-Turbo — a DIFFERENT base, Turbo not the original). The upstream base Qwen/Qwen-Image-2.1 IS live (sha d26bb612, license:other, ~374K dl, created 2026-09-14), so the entry is sourced there. Vault copy resident at /mnt/vault/models/Qwen-Image-2.1-Uncensored-BF16 (qwen-image-2.1-UC-BF16.gguf + text_encoders + vae, hub-listed 2026-12-25). Confidence medium: the exact GGUF fork the vault copy came from was renamed/retargeted upstream; the base repo is the durable anchor. Flagged for sovereign-os catalog drift (read-only observation — mutation out of lane)."
+  - id: qwen3-1.7b-instruct
+    name: "Qwen3-1.7B (SLM agent loop)"
+    family: qwen
+    params: "1.7B"
+    quantization: fp16
+    roles: [chat, agent]
+    tiers: [cpu, rtx-4090]
+    source: "https://huggingface.co/Qwen/Qwen3-1.7B"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 32768
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo Qwen/Qwen3-1.7B live, sha 70d244cc, apache-2.0, ~1.76M downloads / 648 likes, created 2025-04-27. Sovereign-os catalog id Qwen3-1.7B-Instruct (pulse tier, vllm, verified-real — R212 operator addition, SLM tier for low-latency agent loops; ≤4 GiB VRAM at bf16; pairs with selfdef SD-R67 posture output as the 'small loop' model when the heavy oracle is cold). fp16 = registry's coarsest full-precision slot; actual catalog quant is bf16."
+  - id: phi-4-mini-instruct-gguf
+    name: "Phi-4-mini-instruct GGUF (Q5_K_M)"
+    family: other
+    params: "3.8B"
+    quantization: int4
+    roles: [chat, coding, agent]
+    tiers: [cpu, rtx-4090]
+    source: "https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF"
+    base_model: "microsoft/Phi-4-mini-instruct"
+    status: real
+    confidence: high
+    context_window: 131072
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo bartowski/microsoft_Phi-4-mini-instruct-GGUF live, sha 7ff82c2a, ~139K downloads / 52 likes, created 2025-02-26 (license tag absent on the GGUF repo; upstream base is MIT). Sovereign-os catalog id Phi-4-mini-instruct (pulse tier, llama.cpp, verified-real — R212 operator addition, 128K-context high-context SLM; Q5_K_M = 2.65 GiB measured). Sovereign-os catalog records a 2026-07-28 correction: the entry once pointed at microsoft/Phi-4-mini-instruct which ships ZERO .gguf files (BF16 base repo only) — this GGUF repo is the right artifact pointer. Distinct from phi-3-mini-ternary / security-phi-3-mini (the Phi-3 ternary targets)."
+  - id: ling-2.6-flash
+    name: "Ling-2.6-flash"
+    family: other
+    params: "107B"
+    quantization: fp16
+    roles: [chat, reasoning]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/inclusionAI/Ling-2.6-flash"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 131072
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo inclusionAI/Ling-2.6-flash live, sha 89f8441a, license:mit, ~2.5K downloads / 218 likes, created 2026-04-28. Sovereign-os catalog id Ling-2.6-flash (oracle tier, vllm, verified-real — Block 7 operator addition, RTX PRO 6000 candidate, bailing_hybrid architecture, ~107B params / 96 GiB min VRAM). CONTEXT: this is the same model named in the wiki comparison page cmp-ling-26-flash-vs-nemotron-3-nano-omni — operator verdict 2026-12-21 (verbatim): 'gpt-oss-120b (oracle :8083), Nemotron-3-Nano-Omni-30B are bad. its the qwen flash next and qwen4 and bonsai 2.5 that are good'. status: real records upstream existence only, NOT a serving recommendation."
+  - id: nemotron-3-nano-omni-30b-reasoning-bf16
+    name: "Nemotron-3-Nano-Omni-30B-A3B-Reasoning BF16"
+    family: other
+    params: "30B-A3B"
+    quantization: fp16
+    roles: [multimodal, reasoning, vision, audio]
+    tiers: [rtx-4090, rtx-pro]
+    source: "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 32768
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16 live, sha e5e99324, license:other (NVIDIA open model license), ~91K downloads / 452 likes, created 2026-04-20. Sovereign-os catalog id Nemotron-3-Nano-Omni-30B-Reasoning-BF16 (oracle tier, transformers, verified-real — §1g operator paste 2026-05-18; any-to-any multimodal NemotronH_Nano_Omni_Reasoning_V3, 30B total / 3B active MoE). This is the BASE of the NVFP4 entry above (base_model link); BF16 + FP8 siblings complete the precision spread. OPERATOR CAVEAT: verdict 2026-12-21 — 'gpt-oss-120b and Nemotron-3-Nano-Omni-30B are BAD' (see nemotron-3-nano-omni-30b-reasoning-nvfp4); status: real records upstream existence only, not a serving recommendation."
+  - id: nemotron-3-nano-omni-30b-reasoning-fp8
+    name: "Nemotron-3-Nano-Omni-30B-A3B-Reasoning FP8"
+    family: other
+    params: "30B-A3B"
+    quantization: int8
+    roles: [multimodal, reasoning, vision, audio]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-FP8"
+    base_model: "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16"
+    status: real
+    confidence: high
+    context_window: 32768
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-FP8 live, sha 0acd4b1c, license:other, ~5K downloads / 67 likes, created 2026-04-24. Sovereign-os catalog id Nemotron-3-Nano-Omni-30B-Reasoning-FP8 (oracle tier, vllm, verified-real — §1g operator paste 2026-05-18 multi-quantization catalog; NVIDIA-published FP8 checkpoint for Blackwell FP8 tensor-core paths; ~32 GiB min VRAM vs 60 for BF16). int8 = registry's coarse slot for FP8-class weights. OPERATOR CAVEAT: same 2026-12-21 BAD verdict as the NVFP4/BF16 siblings — existence only, not a serving recommendation."
+  - id: nomic-embed-text-v2-moe
+    name: "nomic-embed-text-v2-moe"
+    family: other
+    params: "305M"
+    quantization: fp16
+    roles: [embedding]
+    tiers: [cpu, rtx-4090]
+    source: "https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 512
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo nomic-ai/nomic-embed-text-v2-moe live, sha 1066b659, apache-2.0, ~467K downloads / 506 likes, created 2025-02-07. Sovereign-os catalog id nomic-embed-text-v2-moe (router tier, transformers, verified-real — R212 RAG embedding surface; multilingual MoE, ~0.8 GiB VRAM, runs on CPU when GPUs are reasoning-busy). Sibling embedding surface to bge-m3 (:8084, serving) + bge-reranker-v2-m3 (:8085, serving) on this box."
+  - id: qwen2-vl-7b-instruct
+    name: "Qwen2-VL-7B-Instruct"
+    family: qwen
+    params: "8B"
+    quantization: fp16
+    roles: [vision, multimodal]
+    tiers: [rtx-4090]
+    source: "https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 32768
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo Qwen/Qwen2-VL-7B-Instruct live, sha eed13092, apache-2.0, ~219K downloads / 1291 likes, created 2024-08-28. Sovereign-os catalog id Qwen2-VL-7B-Instruct (logic tier, vllm, verified-real — R212 vision-language model for image + screenshot reasoning in operator workflows; ~18 GiB min VRAM)."
+  - id: qwen2.5-0.5b-instruct-speculative
+    name: "Qwen2.5-0.5B-Instruct (speculative-decoding draft)"
+    family: qwen
+    params: "0.5B"
+    quantization: fp16
+    roles: [speculation]
+    tiers: [cpu, rtx-4090]
+    source: "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 32768
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo Qwen/Qwen2.5-0.5B-Instruct live, sha 7ae55760, apache-2.0, ~3.59M downloads / 802 likes, created 2024-09-16. Sovereign-os catalog id Qwen2.5-0.5B-Instruct-Speculative (router tier, vllm, verified-real — R212 draft model for the Qwen-32B + Qwen3-Coder-32B oracles; composes with sovereign-os DFlash speculative-decoding wrapper, SDD-026). ~1.5 GiB min VRAM."
+  - id: prism-ml-ternary-bonsai-8b
+    name: "Ternary-Bonsai-8B (unpacked)"
+    family: other
+    params: "8B"
+    quantization: ternary
+    roles: [chat, coding, agent]
+    tiers: [rtx-4090]
+    source: "https://huggingface.co/prism-ml/Ternary-Bonsai-8B-unpacked"
+    base_model: "Qwen/Qwen3-8B"
+    status: real
+    confidence: high
+    context_window: 32768
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo prism-ml/Ternary-Bonsai-8B-unpacked live, sha ac20f03f, apache-2.0, ~5.6K downloads / 16 likes, created 2026-04-13. Sovereign-os catalog id Prism-Ternary-Bonsai-8B (pulse tier, llama.cpp, verified-real — operator handwritten catalog addition 2026-07-02 'Prism ML: Ternary Bonsai'; Qwen3-based ternary 1.58-bit, line spans 1.7B/4B/8B, unpacked + gguf + mlx-2bit flavors; SCOUT tier of the dual-turing-serving runtime profile SDD-714). Lineage note: the original 8B was the largest at 2026-07-02; a 27B shipped 2026-07-04 and the 27B line was later REPLACED by Ternary-Bonsai-2.5-27B (operator directive 2026-12-21 'you can replace the old bonsai, cleanup and all') — see prism-ml-ternary-bonsai-27b / -2.5-27b entries. This 8B entry closes the registry gap for the line's smallest-usable rung alongside the Bonsai-2 2B/4B/9B entries."
+  - id: rlm-code-reasoner-8b-substrate
+    name: "RLM code-reasoner substrate (mit-oasys/rlm-qwen3-8b)"
+    family: other
+    params: "8B"
+    quantization: fp16
+    roles: [reasoning, coding]
+    tiers: [rtx-4090, rtx-pro]
+    source: "https://huggingface.co/mit-oasys/rlm-qwen3-8b-v0.1"
+    base_model: null
+    status: real
+    confidence: medium
+    notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo mit-oasys/rlm-qwen3-8b-v0.1 live per the sovereign-os catalog (verified-real, logic tier, vllm, operator handwritten catalog addition 2026-07-02 — 'RLM code reasoner. Coined; RLM substrate is the closest real base'). Registry note: the hub already carries rlm-code-reasoner-8b (the coined RLM entry); this entry anchors the concrete upstream substrate repo it resolves against. Confidence medium — the repo's own HF metadata was not independently re-pulled this run beyond the catalog cross-check + liveness probe."

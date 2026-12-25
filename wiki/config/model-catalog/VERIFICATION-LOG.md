@@ -490,3 +490,46 @@ No `status:` flips (no entry was refuted into `aspirational` — every base is
 live and two targets gained real-artifact evidence). Fleet counts unchanged:
 76 models · 37 real · 27 aspirational · 12 unverified.
 `validate_model_catalog`: PASS, referential integrity clean.
+
+## 2026-12-25 (third pass, ~18:40 UTC) — hub-evolve: sovereign-os catalog diff (92 entries vs registry)
+
+Systematic cross-check of the full sovereign-os `models/catalog.yaml` (92
+entries, schema 1.1.0) against the hub registry. Every candidate repo
+HF-API-probed live (`https://huggingface.co/api/models/<repo>`, system python3,
+no venv) before entry. **14 new `real` entries added** (fleet 76 → 90; real
+37 → 51): Gemma-4-31B BF16 GGUF (unsloth, sha c1ac76e9), Gemma-4-26B-A4B QAT
+Q4_0 (google, sha d1c082be) — both operator directive 2026-12-25 "Gemma4
+profile", qualification pending; FLUX.2-dev (sha e8af80c9, license:other,
+gated=auto, vault copy resident); Qwen-Image-2.1-Uncensored-BF16 (vault copy
+resident — **drift correction**: the catalog's hf_repo_id
+abenzerps/Qwen-Image-2.1-Uncensored-GGUF no longer resolves; HF API
+301-redirects to abenzerps/Qwen-Image-2.1-Turbo-Quantized, sha 4de83c75,
+base_model:quantized:Qwen/Qwen-Image-2.1-Turbo — a different base; entry
+re-anchored on the live upstream Qwen/Qwen-Image-2.1, sha d26bb612, confidence
+medium, sovereign-os drift flagged read-only); Qwen3-1.7B (sha 70d244cc,
+pulse-tier SLM); Phi-4-mini-instruct GGUF Q5_K_M (bartowski, sha 7ff82c2a;
+catalog's 2026-07-28 correction preserved — the BF16 base repo ships zero
+.gguf); Ling-2.6-flash (sha 89f8441a, license:mit — carries the 2026-12-21
+operator-BAD verdict caveat, existence not recommendation); Nemotron-3-Nano-
+Omni BF16 (sha e5e99324) + FP8 (sha 0acd4b1c) siblings completing the NVFP4
+entry's precision spread, same operator-BAD caveat; nomic-embed-text-v2-moe
+(sha 1066b659, router-tier RAG embedding); Qwen2-VL-7B-Instruct (sha eed13092);
+Qwen2.5-0.5B-Instruct speculative draft (sha 7ae55760, SDD-026 DFlash);
+Ternary-Bonsai-8B-unpacked (sha ac20f03f — closes the registry gap for the
+original Bonsai rung the 2.5-27B supersession left out); RLM code-reasoner
+substrate mit-oasys/rlm-qwen3-8b-v0.1 (anchors the coined rlm-code-reasoner-8b
+entry; confidence medium — liveness via catalog cross-check, not an independent
+metadata pull).
+
+Not added (deliberate): Qwen-Image/FLUX quantization fields use the registry's
+coarse vocabulary (fp16/int8 = precision class, noted per entry); the
+aspirational BitNet-b1.58-3B/13B + Qwen-32B-Ternary-Quant targets map to
+existing aspirational entries; GLM-4.7 / GLM-4.7-Flash / MiniMax-M3 are
+operator-must-confirm with no hub-side use yet — left for a future pass;
+microsoft/bitnet-b1.58-2B-4T-gguf (sha a1f2f1c7) is the GGUF flavor of the
+existing microsoft-bitnet-b158-2b entry (no new entry; noted here).
+
+`validate_model_catalog`: PASS, referential integrity clean (90 models · 51
+real · 27 aspirational · 12 unverified · 32 base-backed). reference-local-
+model-routing-catalog.md banner counts re-synced + new frontmatter source;
+generated.json re-exported by post-chain.

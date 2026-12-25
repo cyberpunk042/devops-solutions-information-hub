@@ -12,6 +12,12 @@ confidence: medium
 created: 2026-07-02
 updated: 2026-12-25
 sources:
+  - id: note-hub-evolve-sovereign-os-catalog-diff-2026-12-25
+    type: note
+    file: wiki/config/model-catalog/VERIFICATION-LOG.md
+    title: Hub-evolve 2026-12-25 third-pass sovereign-os catalog diff (HF-API verified)
+    ingested: 2026-12-25
+sources:
   - id: note-operator-model-routing-catalog-2026-07-02
     type: note
     file: raw/notes/2026-07-02-operator-model-routing-catalog-handwritten-verbatim.md
@@ -45,12 +51,21 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > and **routing profiles** — lives as config in
 > [`wiki/config/model-catalog/`](../../config/model-catalog/README.md). Adding a
 > model is a one-line data edit there; `tools/validate_model_catalog.py` checks
-> every group member and profile selection resolves. Current fleet: **76 models
-> (43 ternary/BitNet-1.58), 3 group models, 11 profiles** (2026-12-25: two
+> every group member and profile selection resolves. Current fleet: **90 models
+> (44 ternary/BitNet-1.58), 3 group models, 11 profiles** (2026-12-25: two
 > HF-API-verified `real` entries added — SmolLM2-1.7B-Instruct, the model the
 > sovereign-os catalog calls "THE MODEL THIS BOX IS ACTUALLY SERVING", and
 > Nemotron-3-Nano-Omni-30B NVFP4, carried with its 2026-12-21 operator-BAD
-> verdict noted in the entry). Reality-check status
+> verdict noted in the entry. 2026-12-25 third pass: the 92-entry sovereign-os
+> catalog was diffed against this registry and **14 more HF-API-verified `real`
+> entries added** — Gemma-4 31B BF16 + 26B-A4B QAT Q4_0 (operator directive
+> 2026-12-25 "Gemma4 profile"), FLUX.2-dev + Qwen-Image-2.1-Uncensored-BF16
+> (SDD-150 image companions; the Qwen-Image entry also records upstream drift —
+> the catalog's GGUF fork now redirects to a Turbo-Quantized repo, base
+> Qwen/Qwen-Image-2.1 re-anchored instead), Qwen3-1.7B, Phi-4-mini GGUF Q5_K_M,
+> Ling-2.6-flash, Nemotron BF16 + FP8 siblings, nomic-embed-text-v2-moe,
+> Qwen2-VL-7B-Instruct, Qwen2.5-0.5B-Instruct speculative draft, Ternary-Bonsai-
+> 8B-unpacked, and the RLM code-reasoner substrate repo). Reality-check status
 > (HF-verified 2026-07-02, 7 passes — every entry reasoned about; counts
 > re-synced to the registry 2026-12-24 after the 2026-12-21→24 refresh passes —
 > the 2026-12-24 thirteenth/fourteenth verification passes added six `real`
@@ -58,10 +73,11 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > DeepSeek-R1-Distill-Llama-70B-GGUF, and Qwythos-9B-Claude-Mythos-5-1M-GGUF
 > (HF-API verified, sha- and license-level evidence in
 > [`VERIFICATION-LOG.md`](../../config/model-catalog/VERIFICATION-LOG.md))):
-> **35 real · 27 aspirational · 12 unverified**, of which **12 are base-backed**
-> (real upstream confirmed, ternary quant is the only open step). The 12
-> "unverified" are the remaining base-backed targets (plus source-backed
-> gemma-4-litert-2b); the four former research tools not on HF
+> **51 real · 27 aspirational · 12 unverified**, of which **32 are base-backed**
+> (real upstream confirmed, quantization is the only open step — the 12
+> base-backed ternary/BitNet targets plus source-backed entries whose quant is
+> a target). The 12 "unverified" are the remaining base-backed ternary targets
+> (plus source-backed gemma-4-litert-2b); the four former research tools not on HF
 > (RoseTTAFold/AlphaFold3/OpenFold/Warp) are `real` per the VERIFICATION-LOG
 > 2026-12-21 passes. Real finds: `prism-ml/Ternary-Bonsai`
 > (1.7B/4B/8B, the **Bonsai 2 27B** — HF-verified real 2026-12-23, replacing
