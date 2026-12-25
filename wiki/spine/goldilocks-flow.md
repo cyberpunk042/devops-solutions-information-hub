@@ -9,7 +9,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-28
+updated: 2026-12-25
 sources:
   - id: goldilocks-protocol
     type: wiki
@@ -17,10 +17,33 @@ sources:
   - id: operator-directive
     type: directive
     file: raw/notes/2026-04-12-goldilocks-higher-ground-directive.md
+  - id: operator-directive-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    description: OpenArms deprecated 2026-12-21 — Walkthrough B is historical record
+  - id: host-probe-2026-12-25
+    type: observation
+    file: wiki/log/ops/health-2026-12-25.md
+    description: "Filesystem probe 2026-12-25: ~/OpenArms, ~/openfleet, ~/AICP, ~/devops-control-plane all absent from this host"
 tags: [goldilocks, flow, navigation, identity, routing, reference]
 ---
 
 # Goldilocks Flow — From Identity to Action
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> This page's Walkthrough B uses **OpenArms** as its worked example, and
+> Walkthrough C references the OpenFleet fleet pattern. **OpenArms is deprecated**
+> per operator directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-25: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host. The ecosystem's live
+> anchors are **sovereign-os + selfdef** (the operator's "two ultimate solutions").
+> Both walkthroughs are retained as historical record (adding ≠ discarding); the
+> 8-step flow itself is project-agnostic and fully live — today's canonical
+> consumer examples are this wiki itself (Walkthrough A) and sovereign-os. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
 
 > [!tip] This Is the Flow You FOLLOW — Not a Page You READ
 >

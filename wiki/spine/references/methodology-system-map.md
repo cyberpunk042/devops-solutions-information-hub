@@ -9,7 +9,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-11
-updated: 2026-04-28
+updated: 2026-12-25
 sources:
   - id: methodology-config
     type: file
@@ -17,10 +17,35 @@ sources:
   - id: artifact-types
     type: file
     file: wiki/config/artifact-types.yaml
+  - id: operator-directive-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    description: OpenArms deprecated 2026-12-21 — evidence-citation rows below are historical
+  - id: host-probe-2026-12-25
+    type: observation
+    file: wiki/log/ops/health-2026-12-25.md
+    description: "Filesystem probe 2026-12-25: ~/OpenArms, ~/openfleet, ~/AICP, ~/devops-control-plane all absent from this host"
 tags: [methodology, system-map, reference, navigation, framework]
 ---
 
 # Methodology System Map
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> Several evidence-citation cells in the Knowledge/Patterns tables below name
+> **OpenArms** and **OpenFleet** as the source projects for enforcement/harness
+> evidence. **OpenArms is deprecated** per operator directive 2026-12-21
+> (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-25: `~/OpenArms`, `~/openfleet`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host. Those citations are
+> retained as historical provenance (adding ≠ discarding) — the quantified
+> enforcement findings (25% vs 100% compliance, hook line-counts) remain valid
+> evidence regardless of the source project's status. The live ecosystem anchors
+> are **sovereign-os + selfdef**. The methodology system this map documents is
+> fully live and project-agnostic — this very hub implements it today. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
 
 > [!tip] AI Quick Start — This Is Your Navigation Hub
 >

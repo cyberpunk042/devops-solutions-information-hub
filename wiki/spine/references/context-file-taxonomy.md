@@ -10,7 +10,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-14
-updated: 2026-04-14
+updated: 2026-12-25
 sources:
   - id: three-layer-pattern
     type: wiki
@@ -26,10 +26,32 @@ sources:
     type: wiki
     file: wiki/sources/ecosystem-projects/src-openfleet-fleet-architecture.md
     description: Source of the workspace-expansion pattern (tasks/heartbeat/feed folders)
+  - id: operator-directive-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    description: OpenArms deprecated 2026-12-21 — source attributions below are historical
+  - id: host-probe-2026-12-25
+    type: observation
+    file: wiki/log/ops/health-2026-12-25.md
+    description: "Filesystem probe 2026-12-25: ~/OpenArms, ~/openfleet absent from this host"
 tags: [reference, context, taxonomy, agents, configuration, cognitive-contexts, agent-config, multi-dimensional, flexibility]
 ---
 
 # Context File Taxonomy — The 8 Dimensions of Agent Context
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> This page's two foundational source attributions are **OpenArms** (five
+> cognitive contexts) and **OpenFleet** (workspace-expansion pattern). **OpenArms
+> is deprecated** per operator directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-25: `~/OpenArms` and `~/openfleet` are absent
+> from this host. The attributions are retained as historical provenance (adding
+> ≠ discarding) — the 8-dimension taxonomy itself is project-agnostic and fully
+> live; the same dimensions describe this hub's and OpenClaw's context composition
+> today. The live ecosystem anchors are **sovereign-os + selfdef**. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
 
 > [!tip] Quick Orient
 >

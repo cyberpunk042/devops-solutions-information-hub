@@ -10,13 +10,21 @@ status: synthesized
 confidence: medium
 maturity: growing
 created: 2026-04-16
-updated: 2026-04-16
+updated: 2026-12-25
 sources:
   - id: openarms-integration-plan
     type: file
     project: openarms
     path: wiki/log/2026-04-16-second-brain-integration-notes.md
     description: "Parts 6 and 14-19 — OpenArms's own 5-milestone integration plan produced during first consumer integration. ~27-30 epics, ~150-200 tasks, 800-1200 hours."
+  - id: operator-directive-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    description: OpenArms deprecated 2026-12-21 — exemplar status retained as historical record
+  - id: host-probe-2026-12-25
+    type: observation
+    file: wiki/log/ops/health-2026-12-25.md
+    description: "Filesystem probe 2026-12-25: ~/OpenArms absent from this host"
   - id: integration-chain
     type: wiki
     file: wiki/spine/references/second-brain-integration-chain.md
@@ -27,6 +35,18 @@ tags: [reference, integration, roadmap, milestones, adoption, consumer, exemplar
 ---
 
 # Consumer Integration Roadmap — OpenArms Exemplar (First Full Plan)
+
+> [!warning] Ecosystem-membership note — 2026-12-25 (evolution-agent sweep)
+> **OpenArms is deprecated** per operator directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth 2026-12-25: `~/OpenArms` is absent from this host. This
+> page is retained explicitly as an EXEMPLAR of adoption SCALE (adding ≠ discarding)
+> — the milestone/epic/task decomposition structure and the "graduated adoption
+> over months, not a weekend" finding stand on their own evidence. No live project
+> today owes this roadmap; the live ecosystem anchors are **sovereign-os + selfdef**.
+> See [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
 
 ## Summary
 

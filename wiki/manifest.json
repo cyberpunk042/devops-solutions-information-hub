@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T04:52:32.475059+00:00",
+  "generated": "2026-12-25T05:35:56.635339+00:00",
   "stats": {
-    "pages": 1336,
+    "pages": 1338,
     "domains": 27,
     "sources": 346,
     "comparisons": 14,
@@ -43476,8 +43476,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T23:41:11-0500",
-      "updated": "2026-12-24T23:41:11-0500",
+      "created": "2026-12-25T00:26:11-0500",
+      "updated": "2026-12-25T00:26:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44639,6 +44639,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/health-2026-12-25.md",
+      "slug": "log/ops/health-2026-12-25",
+      "title": "Health log 2026-12-25",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-25T00:01:21-0500",
+      "updated": "2026-12-25T00:01:21-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "healthwatch",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/ALERT-cleared-2026-12-03T150242.md",
       "slug": "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "title": "ACTIVE ALERT",
@@ -45357,8 +45380,32 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T23:41:11-0500",
-      "updated": "2026-12-24T23:41:11-0500",
+      "created": "2026-12-24T23:56:11-0500",
+      "updated": "2026-12-24T23:56:11-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "dashboard",
+        "sovereign",
+        "backlog"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/dashboard-2026-12-25.md",
+      "slug": "log/ops/reports/dashboard-2026-12-25",
+      "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-25T00:26:11-0500",
+      "updated": "2026-12-25T00:26:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -78804,7 +78851,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-28",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "goldilocks",
@@ -78824,6 +78871,18 @@
           "id": "operator-directive",
           "type": "directive",
           "file": "raw/notes/2026-04-12-goldilocks-higher-ground-directive.md"
+        },
+        {
+          "id": "operator-directive-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "description": "OpenArms deprecated 2026-12-21 \u2014 Walkthrough B is historical record"
+        },
+        {
+          "id": "host-probe-2026-12-25",
+          "type": "observation",
+          "file": "wiki/log/ops/health-2026-12-25.md",
+          "description": "Filesystem probe 2026-12-25: ~/OpenArms, ~/openfleet, ~/AICP, ~/devops-control-plane all absent from this host"
         }
       ],
       "layer": "spine",
@@ -81613,7 +81672,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-16",
-      "updated": "2026-04-16",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "reference",
@@ -81632,6 +81691,18 @@
           "project": "openarms",
           "path": "wiki/log/2026-04-16-second-brain-integration-notes.md",
           "description": "Parts 6 and 14-19 \u2014 OpenArms's own 5-milestone integration plan produced during first consumer integration. ~27-30 epics, ~150-200 tasks, 800-1200 hours."
+        },
+        {
+          "id": "operator-directive-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "description": "OpenArms deprecated 2026-12-21 \u2014 exemplar status retained as historical record"
+        },
+        {
+          "id": "host-probe-2026-12-25",
+          "type": "observation",
+          "file": "wiki/log/ops/health-2026-12-25.md",
+          "description": "Filesystem probe 2026-12-25: ~/OpenArms absent from this host"
         },
         {
           "id": "integration-chain",
@@ -81691,7 +81762,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-14",
-      "updated": "2026-04-14",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "reference",
@@ -81726,6 +81797,18 @@
           "type": "wiki",
           "file": "wiki/sources/ecosystem-projects/src-openfleet-fleet-architecture.md",
           "description": "Source of the workspace-expansion pattern (tasks/heartbeat/feed folders)"
+        },
+        {
+          "id": "operator-directive-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "description": "OpenArms deprecated 2026-12-21 \u2014 source attributions below are historical"
+        },
+        {
+          "id": "host-probe-2026-12-25",
+          "type": "observation",
+          "file": "wiki/log/ops/health-2026-12-25.md",
+          "description": "Filesystem probe 2026-12-25: ~/OpenArms, ~/openfleet absent from this host"
         }
       ],
       "layer": "spine",
@@ -82092,7 +82175,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-11",
-      "updated": "2026-04-28",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "methodology",
@@ -82111,6 +82194,18 @@
           "id": "artifact-types",
           "type": "file",
           "file": "wiki/config/artifact-types.yaml"
+        },
+        {
+          "id": "operator-directive-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "description": "OpenArms deprecated 2026-12-21 \u2014 evidence-citation rows below are historical"
+        },
+        {
+          "id": "host-probe-2026-12-25",
+          "type": "observation",
+          "file": "wiki/log/ops/health-2026-12-25.md",
+          "description": "Filesystem probe 2026-12-25: ~/OpenArms, ~/openfleet, ~/AICP, ~/devops-control-plane all absent from this host"
         }
       ],
       "layer": "spine",
@@ -85067,7 +85162,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 87,
+      "page_count": 89,
       "relationship_count": 0
     },
     "agent-config": {
@@ -88855,6 +88950,7 @@
       "log/ops/reports/dashboard-2026-12-22",
       "log/ops/reports/dashboard-2026-12-23",
       "log/ops/reports/dashboard-2026-12-24",
+      "log/ops/reports/dashboard-2026-12-25",
       "sources/src-openarms-lesson-hook-protects-operator-during-runs",
       "spine/models/foundation/model-methodology",
       "spine/standards/epic-page-standards",
@@ -98352,6 +98448,7 @@
       "log/ops/health-2026-12-22",
       "log/ops/health-2026-12-23",
       "log/ops/health-2026-12-24",
+      "log/ops/health-2026-12-25",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -98383,6 +98480,7 @@
       "log/ops/reports/dashboard-2026-12-22",
       "log/ops/reports/dashboard-2026-12-23",
       "log/ops/reports/dashboard-2026-12-24",
+      "log/ops/reports/dashboard-2026-12-25",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -98439,7 +98537,8 @@
       "log/ops/reports/dashboard-2026-12-21",
       "log/ops/reports/dashboard-2026-12-22",
       "log/ops/reports/dashboard-2026-12-23",
-      "log/ops/reports/dashboard-2026-12-24"
+      "log/ops/reports/dashboard-2026-12-24",
+      "log/ops/reports/dashboard-2026-12-25"
     ],
     "sovereign": [
       "log/ops/DASHBOARD",
@@ -98466,6 +98565,7 @@
       "log/ops/health-2026-12-22",
       "log/ops/health-2026-12-23",
       "log/ops/health-2026-12-24",
+      "log/ops/health-2026-12-25",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -98497,6 +98597,7 @@
       "log/ops/reports/dashboard-2026-12-22",
       "log/ops/reports/dashboard-2026-12-23",
       "log/ops/reports/dashboard-2026-12-24",
+      "log/ops/reports/dashboard-2026-12-25",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -98591,7 +98692,8 @@
       "log/ops/health-2026-12-21",
       "log/ops/health-2026-12-22",
       "log/ops/health-2026-12-23",
-      "log/ops/health-2026-12-24"
+      "log/ops/health-2026-12-24",
+      "log/ops/health-2026-12-25"
     ],
     "alert": [
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
