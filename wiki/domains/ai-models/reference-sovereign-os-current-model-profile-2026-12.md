@@ -259,6 +259,7 @@ profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
 - SUPERSEDES (live routing) [[reference-local-model-routing-catalog|Local Model Routing Catalog]].
 - PART OF [[two-ultimate-solutions-canonical-index|Two ultimate solutions index]].
 - RELATED [[concept-speculative-decoding-block-diffusion|DFlash / block-diffusion spec-decode]] — still OFF on this box (no dflash binary); 4090 draft-accel role dormant. Note: Bonsai 2.5's built-in MTP draft head IS a shipping speculative-decoding path on this box's future logic tier (downloaded, not yet serving) — see the concept page's 2026-12-23 update.
+- RELATED [[src-m083-dflash-speculative-decoding-contract-2026-12-25|Synthesis — M083 DFlash Contract Materialized (2026-12-25)]] — M083 plumbing (gated wrapper `dflash-wrap.sh`, contract YAML, contract test, `ORACLE_DFLASH_DRAFT` start-script knob) is on disk and lint-locked, but serving state verified still OFF 2026-12-25: `/opt/dflash` absent, `ORACLE_DFLASH_DRAFT` unset, live oracle vLLM argv carries no `--speculative-config` — designed dormant state per E0804 graceful degradation.
 
 ## Backlinks
 

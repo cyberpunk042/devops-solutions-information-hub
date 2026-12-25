@@ -12,7 +12,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-12-23
+updated: 2026-12-25
 sources:
   - id: src-dflash-block-diffusion-spec-dec
     type: wiki
@@ -176,7 +176,8 @@ The three can stack: deploy a Q4-quantized target with fp8 KV cache and a block-
 - USED BY: [[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]] (Logic Engine + Oracle Core tiers on code/math workloads)
 - COMPLEMENTS: [[concept-1bit-ternary-weights|1-bit Ternary Weights]] (orthogonal acceleration; composable on different tiers)
 - RELATES TO: [[local-llm-quantization|Local LLM Quantization]] (broader acceleration landscape; SpecDec stacks with quantization)
-- RELATES TO: [[src-hrm-trm-tiny-recursion-models|HRM/TRM Tiny Recursion Models]] (alternative compute-efficiency strategy)
+- RELATED TO: [[src-hrm-trm-tiny-recursion-models|HRM/TRM Tiny Recursion Models]] (alternative compute-efficiency strategy)
+- RELATES TO: [[src-m083-dflash-speculative-decoding-contract-2026-12-25|Synthesis — M083 DFlash Contract Materialized on sovereign-os (2026-12-25)]] (deployment-contract layer: gated wrapper + task-type gate + operator overrides on the real box; serving plane verified still OFF — /opt/dflash absent, no --speculative-config in live oracle argv)
 
 ## Backlinks
 
@@ -185,5 +186,7 @@ The three can stack: deploy a Q4-quantized target with fp8 KV cache and a block-
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[local-llm-quantization|Local LLM Quantization]]
 [[src-hrm-trm-tiny-recursion-models|HRM/TRM Tiny Recursion Models]]
+[[Synthesis — M083 DFlash Contract Materialized on sovereign-os (2026-12-25)]]
 [[concept-srp-trinity-pulse-weaver-auditor|SRP Trinity — Pulse, Weaver, Auditor]]
 [[src-hrm-trm-tiny-recursion-models|Synthesis — HRM/TRM: Tiny Recursive Models (27M/7M parameters) Beat Frontier LLMs on ARC-AGI — Latent-Space Recursion, Two-Timescale Networks, and the Anti-Scaling Data Point (transcript-derived)]]
+[[src-m083-dflash-speculative-decoding-contract-2026-12-25|Synthesis — M083 DFlash Speculative-Decoding Contract Materialized on sovereign-os (gated wrapper + task-type gating + operator overrides), serving plane still OFF on ai-workstation (verified 2026-12-25)]]

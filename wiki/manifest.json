@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-25T22:05:00.130261+00:00",
+  "generated": "2026-12-25T22:56:03.041106+00:00",
   "stats": {
-    "pages": 1348,
+    "pages": 1350,
     "domains": 27,
-    "sources": 347,
+    "sources": 348,
     "comparisons": 14,
-    "relationships": 4800,
-    "tags_unique": 4687,
+    "relationships": 4805,
+    "tags_unique": 4689,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 132,
-      "1": 239,
+      "1": 240,
       "4": 90,
       "0": 4,
       "spine": 86
     },
     "maturity": {
-      "seed": 472,
+      "seed": 473,
       "growing": 348,
       "mature": 23
     }
@@ -13905,7 +13905,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -13968,8 +13968,12 @@
           "target": "Local LLM Quantization"
         },
         {
-          "verb": "RELATES TO",
+          "verb": "RELATED TO",
           "target": "HRM/TRM Tiny Recursion Models"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 M083 DFlash Contract Materialized on sovereign-os (2026-12-25)"
         }
       ]
     },
@@ -43504,6 +43508,29 @@
       ]
     },
     {
+      "path": "log/ops/ALERT.md",
+      "slug": "log/ops/ALERT",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-25T17:52:06-0500",
+      "updated": "2026-12-25T17:52:06-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/BACKLOG.md",
       "slug": "log/ops/BACKLOG",
       "title": "sovereign-os backlog analyst \u2014 2026-12-25",
@@ -43559,8 +43586,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T16:57:56-0500",
-      "updated": "2026-12-25T16:57:56-0500",
+      "created": "2026-12-25T17:43:36-0500",
+      "updated": "2026-12-25T17:43:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45673,8 +45700,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T16:57:56-0500",
-      "updated": "2026-12-25T16:57:56-0500",
+      "created": "2026-12-25T17:43:36-0500",
+      "updated": "2026-12-25T17:43:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59167,6 +59194,98 @@
         {
           "verb": "RELATES TO",
           "target": "Anthropic Managed Agents"
+        }
+      ]
+    },
+    {
+      "path": "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25.md",
+      "slug": "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
+      "title": "Synthesis \u2014 M083 DFlash Speculative-Decoding Contract Materialized on sovereign-os (gated wrapper + task-type gating + operator overrides), serving plane still OFF on ai-workstation (verified 2026-12-25)",
+      "type": "source-synthesis",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "last_reviewed": "",
+      "tags": [
+        "ai-models",
+        "speculative-decoding",
+        "dflash",
+        "block-diffusion",
+        "sovereign-os",
+        "m083",
+        "deployment-state",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "sovereign-os-m083-milestone",
+          "type": "file",
+          "file": "/home/jfortin/sovereign-os/backlog/milestones/M083-dflash-speculative-decoding-fast-path.md",
+          "description": "Milestone file (read-only inspection 2026-12-25): M083 'DFlash speculative decoding fast-path (task-type-gated 3\u00d7 decode acceleration)', epics E0798-E0807, modules M01395-M01411; closes 2026-06 catalog audit gap #2; codified in docs/sdd/026-dflash-speculative-decoding.md."
+        },
+        {
+          "id": "sovereign-os-m083-contract-yaml",
+          "type": "file",
+          "file": "/home/jfortin/sovereign-os/config/inference/m083-dflash-speculative-decoding.yaml",
+          "description": "Materialized contract (read-only 2026-12-25): verbatim operator text (dump 1119), gated-wrapper shape, override knobs, per-backend bindings (vllm/llama_cpp/transformers), paper cross-ref arXiv:2602.06036."
+        },
+        {
+          "id": "sovereign-os-dflash-wrap-script",
+          "type": "file",
+          "file": "/home/jfortin/sovereign-os/scripts/inference/dflash-wrap.sh",
+          "description": "Gated argv-prefix wrapper (read-only 2026-12-25): DFLASH_ENABLE_OVERRIDE / DFLASH_DISABLE_OVERRIDE (DISABLE wins), DFLASH_PATH default /opt/dflash, graceful degradation when the z-lab/dflash clone is absent (warn + vanilla decoding, never a hard failure), vLLM binding --speculative-config '{\"method\":\"dflash\",...}'."
+        },
+        {
+          "id": "sovereign-os-start-oracle-core-dflash-hook",
+          "type": "file",
+          "file": "/home/jfortin/sovereign-os/scripts/inference/start-oracle-core.sh",
+          "description": "Read-only 2026-12-25: ORACLE_DFLASH_DRAFT env knob (default empty, e.g. 'z-lab/Nemotron-3-Nano-Omni-DFlash when published') threaded into VllmBackend.for_oracle_core(dflash_draft_model=...); the systemd unit description itself reads 'vLLM + DFlash on Blackwell (host-resident)'."
+        },
+        {
+          "id": "sovereign-os-m083-contract-test",
+          "type": "file",
+          "file": "/home/jfortin/sovereign-os/tests/lint/test_m083_dflash_speculative_decoding.py",
+          "description": "Contract test locking the YAML to spec (present on disk 2026-12-25)."
+        },
+        {
+          "id": "hub-backlog-analyst-2026-12-25",
+          "type": "wiki",
+          "file": "wiki/log/ops/backlog-2026-12-25.md",
+          "description": "Hub-side analyst report: M083 likely-delivered on disk (wrapper + config + contract test) but zero '## M083' headings in SHIPPED.md \u2014 runtime delivery recorded only under M009; confirm-and-record question pending operator."
+        },
+        {
+          "id": "hub-host-probe-2026-12-25",
+          "type": "observation",
+          "file": "/etc/sovereign-os/inference-oracle-core.env",
+          "description": "Live read-only probes 2026-12-25 ~22:5x UTC: /opt/dflash absent; live oracle process (pid 5713, vLLM, Qwen4-35B-A3B-NVFP4 :8083, ctx 524288) shows no --speculative-config in argv; ORACLE_DFLASH_DRAFT unset \u2014 serving plane has no speculative decoding active."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 M083 DFlash Contract (2026-12)",
+        "M083 DFlash Speculative-Decoding Contract",
+        "dflash-wrap.sh \u2014 Task-Type-Gated Speculative Decoding Wrapper"
+      ],
+      "relationships": [
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Speculative Decoding via Block Diffusion"
+        },
+        {
+          "verb": "GROUNDS",
+          "target": "SAIN-01 Sovereign Node Spec"
+        },
+        {
+          "verb": "RELATED TO",
+          "target": "Sovereign-OS Current Models & Active Profile"
+        },
+        {
+          "verb": "RELATED TO",
+          "target": "Google TPU DFlash synthesis"
         }
       ]
     },
@@ -85566,8 +85685,8 @@
       "relationship_count": 558
     },
     "ai-models": {
-      "page_count": 53,
-      "relationship_count": 169
+      "page_count": 54,
+      "relationship_count": 174
     },
     "devops": {
       "page_count": 25,
@@ -85613,12 +85732,12 @@
       "page_count": 1,
       "relationship_count": 3
     },
-    "ops": {
-      "page_count": 16,
+    "operations": {
+      "page_count": 98,
       "relationship_count": 0
     },
-    "operations": {
-      "page_count": 97,
+    "ops": {
+      "page_count": 16,
       "relationship_count": 0
     },
     "agent-config": {
@@ -86155,6 +86274,7 @@
       "log/ops/backlog-2026-12-23",
       "log/ops/backlog-2026-12-24",
       "log/ops/backlog-2026-12-25",
+      "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
       "sources/src-sain-01-sovereign-node-spec",
       "sources/tools-integration/src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04"
     ],
@@ -86163,12 +86283,14 @@
       "comparisons/cmp-dflash-vs-eagle3-vs-medusa",
       "domains/ai-models/concept-speculative-decoding-block-diffusion",
       "log/ops/backlog-2026-12-21",
+      "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
       "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
     ],
     "block-diffusion": [
       "backlog/epics/milestone-sain01/e109-dflash-integration",
       "comparisons/cmp-dflash-vs-eagle3-vs-medusa",
       "domains/ai-models/concept-speculative-decoding-block-diffusion",
+      "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
       "sources/tools-integration/src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04"
     ],
     "code-math-acceleration": [
@@ -88376,6 +88498,7 @@
       "log/ops/upkeep-2026-12-25",
       "runbooks/m060-mirror-export-publish-anomalies",
       "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
+      "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
       "sources/src-2026-05-18-ultimate-exploitation-avx-deterministic-cortex-runtime",
@@ -89945,6 +90068,7 @@
       "domains/ai-models/reference-scientific-models-dna-protein-particle",
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
       "sources/ai-models/src-hrm-trm-tiny-recursion-models",
+      "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
       "sources/src-bitnet-b158-ternary-llm",
       "sources/tools-integration/src-qwen3-6-27b-dense-beats-397b-moe-agentic-coding",
       "spine/domain-overviews/ai-models-domain-overview",
@@ -92081,6 +92205,7 @@
       "sources/ai-models/src-gpt-5-5-openai-frontier-2026-04-23",
       "sources/ai-models/src-gpt-rosalind-openai-life-sciences-2026-04-17",
       "sources/ai-models/src-hrm-trm-tiny-recursion-models",
+      "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
       "sources/ai-models/src-sebastianraschka-llm-architecture-gallery",
       "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives",
       "sources/claude-code/src-research-claude-code-upgrade-2-1-94-to-2-1-111-and-opus-4-7",
@@ -98877,18 +99002,8 @@
     "resolution": [
       "log/obsidian-links-failing"
     ],
-    "analyst": [
-      "log/ops/BACKLOG",
-      "log/ops/backlog-2026-12-13",
-      "log/ops/backlog-2026-12-17",
-      "log/ops/backlog-2026-12-18",
-      "log/ops/backlog-2026-12-19",
-      "log/ops/backlog-2026-12-21",
-      "log/ops/backlog-2026-12-23",
-      "log/ops/backlog-2026-12-24",
-      "log/ops/backlog-2026-12-25"
-    ],
     "ops": [
+      "log/ops/ALERT",
       "log/ops/DASHBOARD",
       "log/ops/DIGEST",
       "log/ops/health-2026-12-03",
@@ -98987,33 +99102,27 @@
       "log/ops/upkeep-2026-12-24",
       "log/ops/upkeep-2026-12-25"
     ],
-    "dashboard": [
-      "log/ops/DASHBOARD",
-      "log/ops/reports/dashboard-2026-12-03",
-      "log/ops/reports/dashboard-2026-12-04",
-      "log/ops/reports/dashboard-2026-12-05",
-      "log/ops/reports/dashboard-2026-12-06",
-      "log/ops/reports/dashboard-2026-12-07",
-      "log/ops/reports/dashboard-2026-12-08",
-      "log/ops/reports/dashboard-2026-12-09",
-      "log/ops/reports/dashboard-2026-12-10",
-      "log/ops/reports/dashboard-2026-12-11",
-      "log/ops/reports/dashboard-2026-12-12",
-      "log/ops/reports/dashboard-2026-12-13",
-      "log/ops/reports/dashboard-2026-12-14",
-      "log/ops/reports/dashboard-2026-12-15",
-      "log/ops/reports/dashboard-2026-12-16",
-      "log/ops/reports/dashboard-2026-12-17",
-      "log/ops/reports/dashboard-2026-12-18",
-      "log/ops/reports/dashboard-2026-12-19",
-      "log/ops/reports/dashboard-2026-12-20",
-      "log/ops/reports/dashboard-2026-12-21",
-      "log/ops/reports/dashboard-2026-12-22",
-      "log/ops/reports/dashboard-2026-12-23",
-      "log/ops/reports/dashboard-2026-12-24",
-      "log/ops/reports/dashboard-2026-12-25"
+    "alert": [
+      "log/ops/ALERT",
+      "log/ops/reports/ALERT-cleared-2026-12-03T150242",
+      "log/ops/reports/ALERT-cleared-2026-12-09T112816",
+      "log/ops/reports/ALERT-cleared-2026-12-09T125701",
+      "log/ops/reports/ALERT-cleared-2026-12-17T153432",
+      "log/ops/reports/ALERT-cleared-2026-12-18T131508",
+      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
+      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
+      "log/ops/reports/ALERT-cleared-2026-12-24T090801",
+      "log/ops/reports/ALERT-cleared-2026-12-24T104453",
+      "log/ops/reports/ALERT-cleared-2026-12-25T083633",
+      "log/ops/reports/ALERT-cleared-2026-12-25T101141",
+      "log/ops/reports/ALERT-cleared-2026-12-25T120147",
+      "log/ops/reports/ALERT-cleared-2026-12-25T123246",
+      "log/ops/reports/ALERT-cleared-2026-12-25T160751",
+      "log/ops/reports/ALERT-cleared-2026-12-25T162253",
+      "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "sovereign": [
+      "log/ops/ALERT",
       "log/ops/DASHBOARD",
       "log/ops/DIGEST",
       "log/ops/health-2026-12-03",
@@ -99095,6 +99204,43 @@
       "log/ops/reports/digest-2026-12-24",
       "log/ops/reports/digest-2026-12-25"
     ],
+    "analyst": [
+      "log/ops/BACKLOG",
+      "log/ops/backlog-2026-12-13",
+      "log/ops/backlog-2026-12-17",
+      "log/ops/backlog-2026-12-18",
+      "log/ops/backlog-2026-12-19",
+      "log/ops/backlog-2026-12-21",
+      "log/ops/backlog-2026-12-23",
+      "log/ops/backlog-2026-12-24",
+      "log/ops/backlog-2026-12-25"
+    ],
+    "dashboard": [
+      "log/ops/DASHBOARD",
+      "log/ops/reports/dashboard-2026-12-03",
+      "log/ops/reports/dashboard-2026-12-04",
+      "log/ops/reports/dashboard-2026-12-05",
+      "log/ops/reports/dashboard-2026-12-06",
+      "log/ops/reports/dashboard-2026-12-07",
+      "log/ops/reports/dashboard-2026-12-08",
+      "log/ops/reports/dashboard-2026-12-09",
+      "log/ops/reports/dashboard-2026-12-10",
+      "log/ops/reports/dashboard-2026-12-11",
+      "log/ops/reports/dashboard-2026-12-12",
+      "log/ops/reports/dashboard-2026-12-13",
+      "log/ops/reports/dashboard-2026-12-14",
+      "log/ops/reports/dashboard-2026-12-15",
+      "log/ops/reports/dashboard-2026-12-16",
+      "log/ops/reports/dashboard-2026-12-17",
+      "log/ops/reports/dashboard-2026-12-18",
+      "log/ops/reports/dashboard-2026-12-19",
+      "log/ops/reports/dashboard-2026-12-20",
+      "log/ops/reports/dashboard-2026-12-21",
+      "log/ops/reports/dashboard-2026-12-22",
+      "log/ops/reports/dashboard-2026-12-23",
+      "log/ops/reports/dashboard-2026-12-24",
+      "log/ops/reports/dashboard-2026-12-25"
+    ],
     "digest": [
       "log/ops/DIGEST",
       "log/ops/reports/digest-2026-12-09",
@@ -99175,24 +99321,6 @@
       "log/ops/health-2026-12-23",
       "log/ops/health-2026-12-24",
       "log/ops/health-2026-12-25"
-    ],
-    "alert": [
-      "log/ops/reports/ALERT-cleared-2026-12-03T150242",
-      "log/ops/reports/ALERT-cleared-2026-12-09T112816",
-      "log/ops/reports/ALERT-cleared-2026-12-09T125701",
-      "log/ops/reports/ALERT-cleared-2026-12-17T153432",
-      "log/ops/reports/ALERT-cleared-2026-12-18T131508",
-      "log/ops/reports/ALERT-cleared-2026-12-21T115047",
-      "log/ops/reports/ALERT-cleared-2026-12-23T164228",
-      "log/ops/reports/ALERT-cleared-2026-12-24T090801",
-      "log/ops/reports/ALERT-cleared-2026-12-24T104453",
-      "log/ops/reports/ALERT-cleared-2026-12-25T083633",
-      "log/ops/reports/ALERT-cleared-2026-12-25T101141",
-      "log/ops/reports/ALERT-cleared-2026-12-25T120147",
-      "log/ops/reports/ALERT-cleared-2026-12-25T123246",
-      "log/ops/reports/ALERT-cleared-2026-12-25T160751",
-      "log/ops/reports/ALERT-cleared-2026-12-25T162253",
-      "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
       "log/ops/upkeep-2026-12-03",
@@ -101680,6 +101808,12 @@
     ],
     "model-comparison": [
       "sources/ai-models/src-kimi-k2-6-claude-code-ollama-cloud-joe-njenga-medium"
+    ],
+    "m083": [
+      "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25"
+    ],
+    "deployment-state": [
+      "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25"
     ],
     "llm-architecture": [
       "sources/ai-models/src-sebastianraschka-llm-architecture-gallery"
@@ -108625,6 +108759,12 @@
       ]
     },
     {
+      "target": "Google TPU DFlash synthesis",
+      "referenced_by": [
+        "Synthesis \u2014 M083 DFlash Speculative-Decoding Contract Materialized on sovereign-os (gated wrapper + task-type gating + operator overrides), serving plane still OFF on ai-workstation (verified 2026-12-25)"
+      ]
+    },
+    {
       "target": "HF Discussion \u2014 Unsloth/Qwen3.6-27B-GGUF #15",
       "referenced_by": [
         "Synthesis \u2014 Unsloth GGUF: 2-bit Qwen3.6-27B Made 26 Tool Calls"
@@ -110209,7 +110349,8 @@
         "Speculative Decoding via Block Diffusion",
         "Dual-CCD Cache Partitioning (Zen 5 9900X)",
         "VFIO GPU Isolation with AMD IOMMU",
-        "ZFS Tiered Storage for LLM Inference"
+        "ZFS Tiered Storage for LLM Inference",
+        "Synthesis \u2014 M083 DFlash Speculative-Decoding Contract Materialized on sovereign-os (gated wrapper + task-type gating + operator overrides), serving plane still OFF on ai-workstation (verified 2026-12-25)"
       ]
     },
     {
@@ -110359,6 +110500,12 @@
       "target": "Skyscraper / Pyramid / Mountain Pattern",
       "referenced_by": [
         "Synthesis \u2014 Cavekit v4: Compressed Spec-Driven Development for Claude Code (Julius Brussee, MIT-Licensed, SPEC.md + 3 Commands + Caveman Encoding + Backprop Reflex)"
+      ]
+    },
+    {
+      "target": "Sovereign-OS Current Models & Active Profile",
+      "referenced_by": [
+        "Synthesis \u2014 M083 DFlash Speculative-Decoding Contract Materialized on sovereign-os (gated wrapper + task-type gating + operator overrides), serving plane still OFF on ai-workstation (verified 2026-12-25)"
       ]
     },
     {
@@ -110940,6 +111087,12 @@
       "target": "Synthesis \u2014 Loop/Cron Auto-Management Policy + Blocker Tools + Bulletproof MVP",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-05-05): Second-Brain Co-Evolution + Never-Finished Doctrine + Strictness Graduation + Remediation-and-Explanation Discipline + Self-Arming Loop Permission"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 M083 DFlash Contract Materialized on sovereign-os",
+      "referenced_by": [
+        "Speculative Decoding via Block Diffusion"
       ]
     },
     {
