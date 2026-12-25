@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T19:07:39.250454+00:00",
+  "generated": "2026-12-25T20:35:08.172151+00:00",
   "stats": {
     "pages": 1346,
     "domains": 27,
@@ -9060,7 +9060,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "llm-wiki",
@@ -43545,8 +43545,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T13:57:48-0500",
-      "updated": "2026-12-25T13:57:48-0500",
+      "created": "2026-12-25T15:27:52-0500",
+      "updated": "2026-12-25T15:27:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45613,8 +45613,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T13:57:48-0500",
-      "updated": "2026-12-25T13:57:48-0500",
+      "created": "2026-12-25T15:27:52-0500",
+      "updated": "2026-12-25T15:27:52-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -73546,7 +73546,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-23",
-      "updated": "2026-04-23",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "kimi",
@@ -73560,6 +73560,20 @@
         "1-trillion-parameters"
       ],
       "sources": [
+        {
+          "id": "hf-api-moonshotai-2026-12-25",
+          "type": "documentation",
+          "url": "https://huggingface.co/api/models?author=moonshotai",
+          "title": "Hugging Face API \u2014 moonshotai model list (Kimi-K3.1-Pro / K3 / K2.7-Code / K2.6, fetched 2026-12-25)",
+          "ingested": "2026-12-25"
+        },
+        {
+          "id": "kimi-k3-1-pro-model-card-2026-12-25",
+          "type": "documentation",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md",
+          "title": "Kimi K3.1 Pro model card (open-weight 2.8T MoE, 104B active, 1M context; Kimi K3.1 Pro License \u2014 custom, not standard OSS)",
+          "ingested": "2026-12-25"
+        },
         {
           "id": "kimi-k2-6-claude-code-ollama-cloud-joe-njenga-medium",
           "type": "article",

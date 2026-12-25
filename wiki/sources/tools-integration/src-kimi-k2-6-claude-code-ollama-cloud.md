@@ -10,8 +10,19 @@ domain: tools-and-platforms
 status: synthesized
 confidence: high
 created: 2026-04-23
-updated: 2026-04-23
+updated: 2026-12-25
+authorship_note: "2026-12-25 hub-evolve layered refresh — dated supersession banner added; original 2026-04-23 synthesis text retained verbatim per adding≠discarding."
 sources:
+  - id: hf-api-moonshotai-2026-12-25
+    type: documentation
+    url: https://huggingface.co/api/models?author=moonshotai
+    title: "Hugging Face API — moonshotai model list (Kimi-K3.1-Pro / K3 / K2.7-Code / K2.6, fetched 2026-12-25)"
+    ingested: 2026-12-25
+  - id: kimi-k3-1-pro-model-card-2026-12-25
+    type: documentation
+    url: https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md
+    title: "Kimi K3.1 Pro model card (open-weight 2.8T MoE, 104B active, 1M context; Kimi K3.1 Pro License — custom, not standard OSS)"
+    ingested: 2026-12-25
   - id: kimi-k2-6-claude-code-ollama-cloud-joe-njenga-medium
     type: article
     url: https://medium.com/@joe.njenga/i-tried-kimi-k2-6-on-claude-code-and-forgot-opus-4-6-exists-5d9ba4c01911
@@ -24,6 +35,33 @@ tags: [kimi, moonshot, ollama-cloud, claude-code, agent-swarm, open-router, cost
 ---
 
 # Synthesis — Kimi K2.6: Agentic Coding on Ollama Cloud
+
+> [!warning] Dated supersession banner — 2026-12-25 (hub-evolve, HF-API verified)
+> **Kimi K2.6 is no longer Moonshot's frontier model.** Verified against the
+> live HF API (`huggingface.co/api/models?author=moonshotai`, fetched 2026-12-25):
+> the moonshotai org now publishes **Kimi-K2.6** (created 2026-04-14, ~119K
+> downloads), **Kimi-K2.7-Code** (created 2026-06-11), **Kimi-K3** (created
+> 2026-06-13, ~326K downloads), and **Kimi-K3.1-Pro** (created 2026-11-02,
+> ~185K downloads). K3.1 Pro is an open-weight 3T-class natively multimodal
+> agentic MoE — **2.8T total / 104B activated parameters, 93 layers, 1M-token
+> context window** — post-trained from K3 with large-scale joint RL, with
+> Terminal-Bench 4.0 at 65.7 and HLE-Full at 70.0 on the vendor card (model
+> card fetched 2026-12-25).
+> Two corrections to this page's original framing: (1) the page's own Risk
+> section anticipated "K2.7, K3 may change capabilities/cost" — that has
+> happened; K2.6 is now a mid-tier option, not the frontier pick. (2) The
+> page says K2.6 is "open-source (weights available, not just API)" — true for
+> K2.6, but the K3/K3.1 series ships under a **custom "Kimi K3.1 Pro License"
+> (`license: other`, license_name `kimi-k3.1-pro`)**, which is *not* standard
+> open source; sovereignty/fine-tuning claims must be re-checked per release
+> before carrying K2.6-era conclusions forward. Everything below (Ollama Cloud
+> access path, benchmark table, cost comparison) is retained verbatim as
+> 2026-04-23 history; the Ollama Cloud Pro access mechanic and the routing
+> doctrine remain valid, but any "best Kimi" claims should now start from
+> K3/K3.1-Pro and be re-verified. The hub's sovereign-os serving plane does
+> **not** serve any Kimi model as of 2026-12-25 (see
+> [[reference-sovereign-os-current-model-profile-2026-12]]) — K2.6-era cloud
+> routing knowledge here is ecosystem knowledge, not live-routing knowledge.
 
 ## Summary
 
