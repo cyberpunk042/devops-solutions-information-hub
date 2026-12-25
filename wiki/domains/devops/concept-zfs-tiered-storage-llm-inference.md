@@ -11,7 +11,7 @@ domain: devops
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-12-24
+updated: 2026-12-25
 sources:
   - id: live-ground-truth-ai-workstation-2026-12-24
     type: observation
@@ -183,6 +183,8 @@ The stratification is a system-level design choice, not just a storage tuning. C
 - USED BY: [[concept-1bit-ternary-weights|1-bit Ternary Weights]] (model weights stored on `tank/models`)
 - USED BY: [[concept-vfio-gpu-isolation-amd-iommu|VFIO GPU Isolation]] (sandboxed agents' runtime cache on `tank/agents`)
 - RELATES TO: [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]] (ZFS dataset properties as declarative state)
+- RELATES TO: [[operator-workstation-storage-tiering|Operator Workstation — Storage Tiering (authoritative disk map)]] (the physical-disk map this pattern sits on; current-host disk map verified live 2026-12-24 — `tank` is single-vdev on `nvme1n1p1`, not the RAID-0 array the SAIN-01 spec assumed)
+- RELATES TO: [[src-aicp-hardware-build-scenarios-2026-04-24|AICP Hardware Build Scenarios — Local K2.6 Inference Platforms]] (the storage-tier economics: where weights belong on each hardware tier, and why the operator-volume verdict is "capability insurance, not payback")
 
 ## Backlinks
 
@@ -192,4 +194,6 @@ The stratification is a system-level design choice, not just a storage tuning. C
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[VFIO GPU Isolation]]
 [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
+[[operator-workstation-storage-tiering|Operator Workstation — Storage Tiering (authoritative disk map)]]
+[[AICP Hardware Build Scenarios — Local K2.6 Inference Platforms]]
 [[concept-srp-trinity-pulse-weaver-auditor|SRP Trinity — Pulse, Weaver, Auditor]]

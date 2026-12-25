@@ -213,6 +213,8 @@ Update it. Treat every measured number as authoritative; treat every estimate as
 
 - PART OF: [[E010-storage-and-hardware-enablement|E010 — Storage and Hardware Enablement]]
 - BUILDS ON: [[2026-consumer-hardware-ai-stack|2026 Consumer-Hardware AI Stack]]
+- RELATES TO: [[concept-zfs-tiered-storage-llm-inference|ZFS Tiered Storage for LLM Inference]] (the dataset-stratification pattern layered on this disk map — `tank/models` / `tank/context` / `tank/agents` tuning verified live 2026-12-24)
+- RELATES TO: [[src-aicp-hardware-build-scenarios-2026-04-24|AICP Hardware Build Scenarios]] (storage-tier economics: where weights belong per hardware tier)
 - REFERENCED BY: [[e008-m002-k2-6-q2-gguf-download-and-verify|E008 M002 — K2.6 Q2 download]]
 - REFERENCED BY: [[e010-m002-dev-sdd-mount-procedure|E010 M002 — /dev/sdd mount]]
 - REFERENCED BY: [[model-local-ai|Model — Local AI]]
@@ -221,6 +223,8 @@ Update it. Treat every measured number as authoritative; treat every estimate as
 
 [[E010 — Storage and Hardware Enablement]]
 [[2026 Consumer-Hardware AI Stack]]
+[[concept-zfs-tiered-storage-llm-inference|ZFS Tiered Storage for LLM Inference]]
+[[AICP Hardware Build Scenarios]]
 [[E008 M002 — K2.6 Q2 download]]
 [[E010 M002 — /dev/sdd mount]]
 [[Model — Local AI]]

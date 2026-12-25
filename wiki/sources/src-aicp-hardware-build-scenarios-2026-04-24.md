@@ -9,7 +9,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-25
 sources:
   - id: aicp-hardware-build-scenarios-2026-04-24
     type: documentation
@@ -224,6 +224,8 @@ Out of scope (covered elsewhere):
 - **SOURCE_OF**: [[POSTMORTEM-2026-04-24-k26-local-wrong-path.md]]
 - **EVIDENCE_FOR**: operator directives around hardware investment decisions
 - **EVIDENCE_FOR**: [[E013 Track A tasks A2-A8]] (if hardware procurement is required)
+- **RELATES_TO**: [[concept-zfs-tiered-storage-llm-inference|ZFS Tiered Storage for LLM Inference]] (the dataset-stratification pattern these tier economics price out — weights on big-recordsize sequential storage, state on sync-tuned datasets)
+- **RELATES_TO**: [[operator-workstation-storage-tiering|Operator Workstation — Storage Tiering (authoritative disk map)]] (the physical disk map behind the Tier 0 baseline; superseded for ai-workstation by the page's 2026-12-21/24 ground-truth banners)
 
 ---
 

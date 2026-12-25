@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-25T15:19:59.362180+00:00",
+  "generated": "2026-12-25T16:51:32.960509+00:00",
   "stats": {
     "pages": 1344,
     "domains": 27,
     "sources": 347,
     "comparisons": 14,
-    "relationships": 4796,
+    "relationships": 4800,
     "tags_unique": 4687,
     "layers": {
       "3": 8,
@@ -18881,7 +18881,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -18953,6 +18953,14 @@
         {
           "verb": "RELATES TO",
           "target": "Infrastructure as Code Patterns"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Operator Workstation \u2014 Storage Tiering (authoritative disk map)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "AICP Hardware Build Scenarios \u2014 Local K2.6 Inference Platforms"
         }
       ]
     },
@@ -43516,8 +43524,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T10:11:14-0500",
-      "updated": "2026-12-25T10:11:14-0500",
+      "created": "2026-12-25T11:41:14-0500",
+      "updated": "2026-12-25T11:41:14-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45538,8 +45546,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T10:11:14-0500",
-      "updated": "2026-12-25T10:11:14-0500",
+      "created": "2026-12-25T11:41:14-0500",
+      "updated": "2026-12-25T11:41:14-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -67247,7 +67255,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "hardware",
@@ -82730,6 +82738,14 @@
           "target": "2026 Consumer-Hardware AI Stack"
         },
         {
+          "verb": "RELATES TO",
+          "target": "ZFS Tiered Storage for LLM Inference"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "AICP Hardware Build Scenarios"
+        },
+        {
           "verb": "REFERENCED BY",
           "target": "E008 M002 \u2014 K2.6 Q2 download"
         },
@@ -82896,7 +82912,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-18",
-      "updated": "2026-04-28",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "strategy",
@@ -82910,6 +82926,19 @@
         "cost-optimization"
       ],
       "sources": [
+        {
+          "id": "host-probe-2026-12-25-hardware",
+          "type": "observation",
+          "file": "nvidia-smi",
+          "description": "Live read-only probe 2026-12-25 ~16:0x UTC on ai-workstation: three-card fleet = RTX PRO 6000 Blackwell Max-Q 97887 MiB + RTX 5090 32607 MiB + RTX 4090 24564 MiB; 245 GiB system RAM; active profile qwen4-nvfp4-dual-candidate. Supersedes the 19 GB VRAM premise throughout the body below (added per adding\u2260discarding \u2014 body retained verbatim)."
+        },
+        {
+          "id": "sovereign-os-model-profile-2026-12",
+          "type": "wiki",
+          "file": "wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md",
+          "title": "Sovereign-OS current models & active profile (2026-12)",
+          "description": "Live serving-plane ground truth 2026-12-25: Qwen4 both GPU tiers; Bonsai 2.5 operator-verified GOOD (benchmark-only); gpt-oss-120b + Nemotron-3-Nano-Omni-30B operator-verified BAD."
+        },
         {
           "id": "src-unsloth-fast-lora-consumer-hardware",
           "type": "wiki",
@@ -85389,7 +85418,7 @@
     },
     "cross-domain": {
       "page_count": 407,
-      "relationship_count": 2122
+      "relationship_count": 2124
     },
     "ai-agents": {
       "page_count": 155,
@@ -85401,7 +85430,7 @@
     },
     "devops": {
       "page_count": 25,
-      "relationship_count": 142
+      "relationship_count": 144
     },
     "tools-integration": {
       "page_count": 49,
@@ -106980,6 +107009,18 @@
       ]
     },
     {
+      "target": "AICP Hardware Build Scenarios",
+      "referenced_by": [
+        "Operator Workstation \u2014 Storage Tiering (authoritative disk map)"
+      ]
+    },
+    {
+      "target": "AICP Hardware Build Scenarios \u2014 Local K2.6 Inference Platforms",
+      "referenced_by": [
+        "ZFS Tiered Storage for LLM Inference"
+      ]
+    },
+    {
       "target": "AICP's $0 target on consumer hardware",
       "referenced_by": [
         "Single-Active Backend with LRU Eviction"
@@ -109380,6 +109421,12 @@
       "target": "Operator Workstation Storage Tiering",
       "referenced_by": [
         "Synthesis \u2014 AICP 2026-04-24 Session Handoff \u2014 Local K2.6 Milestone, Wrong-Path Recovery, and Cloud-Tier Economics"
+      ]
+    },
+    {
+      "target": "Operator Workstation \u2014 Storage Tiering",
+      "referenced_by": [
+        "ZFS Tiered Storage for LLM Inference"
       ]
     },
     {
