@@ -9,8 +9,13 @@ domain: devops
 status: synthesized
 confidence: medium
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-25
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms/OpenFleet deprecated (verbatim)
+    ingested: 2026-12-21
   - id: src-devops-control-plane-local
     type: documentation
     project: devops-control-plane
@@ -33,6 +38,24 @@ tags: [devops, iac, infrastructure-as-code, claude-md, design-md, schema-yaml, s
 ---
 
 # Infrastructure as Code Patterns
+
+> [!warning] Ecosystem-membership update — 2026-12-25
+> The example projects cited throughout this page (**OpenFleet**, and by lineage
+> **OpenArms** / **devops-control-plane**) are **deprecated** per operator directive
+> 2026-12-21 (verbatim: "it still talk about openarms but that is deprecated, an old
+> idea no longer needed" —
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+> Host probe 2026-12-25: `~/OpenFleet`, `~/OpenArms`, `~/devops-control-plane` all
+> absent. The **patterns** on this page (CLAUDE.md as agent IaC, markdown as the
+> universal IaC format, schema.yaml validation IaC, setup scripts as environment IaC,
+> service templates, .env.example contracts) remain valid and are carried forward by
+> the live ecosystem — **sovereign-os** (`~/sovereign-os`: Makefile targets, crates,
+> `sovereign-osctl` verb dispatch, webapp panels) and **OpenClaw** (workspace
+> AGENTS.md/TOOLS.md, skills, cron). Every OpenFleet/devops-control-plane citation
+> below is retained verbatim as historical pattern evidence per adding≠discarding;
+> read the executor names as "the 2026-04-era fleet tooling", not live components.
+> See [[openarms|OpenArms (deprecated)]] and
+> [[src-openarms-openfleet-scan-2026-04-12|OpenArms/OpenFleet Scan — 2026-04-12]].
 
 ## Summary
 
