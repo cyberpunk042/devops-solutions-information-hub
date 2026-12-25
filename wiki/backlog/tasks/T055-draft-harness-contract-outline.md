@@ -2,7 +2,7 @@
 title: "T055 — Draft the Harness Contract Outline (skeleton + section headings)"
 type: task
 domain: backlog
-status: done
+status: draft
 priority: P1
 task_type: task
 current_stage: test
@@ -17,7 +17,7 @@ module: "E009-m004"
 depends_on: []
 confidence: high
 created: 2026-04-22
-updated: 2026-04-22
+updated: 2026-12-24
 sources:
   - id: e009-m004-harness-contract-document
     type: wiki
@@ -26,6 +26,17 @@ tags: [task, p1, e009, harness-contract, standard, skeleton, outline, drafting]
 ---
 
 # T055 — Draft Harness Contract Outline
+
+> [!info] Reconciliation banner — 2026-12-24 (evolution-agent, lane 3)
+> Frontmatter `status` corrected `done` → `draft`: the task's own Done-When
+> checkboxes below are all unticked and the parent module
+> ([[e009-m004-harness-contract-document|E009 M004]]) still lists T055 as
+> `draft`. Per the standing pattern ([[T026-document-aicp-fallback-chain-standard|T026]],
+> [[T029-author-routing-review-ritual-standard|T029]]), Done-When flips and
+> status closure stay with operator review — the checkbox flips are annotated
+> here, not silently ticked. The artifact itself exists and has since been
+> filled (T056 doc-pass 2026-12-23); the substantive work of this task is
+> done, closure is not.
 
 ## Summary
 
@@ -76,4 +87,4 @@ python3 -m tools.pipeline post
 
 [[e009-m004-harness-contract-document|e009-m004-harness-contract-document]]
 [[E009-harness-neutrality-and-opencode-parity|E009-harness-neutrality-and-opencode-parity]]
-[[T056-fill-harness-contract-sections]]
+[[T056-fill-harness-contract-sections|T056-fill-harness-contract-sections]]

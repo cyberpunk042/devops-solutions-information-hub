@@ -47,8 +47,8 @@ Author `wiki/spine/standards/harness-contract.md` — the invariants any future 
 
 | Task | Title | Readiness | Progress | Status |
 |------|-------|-----------|----------|--------|
-| T055 | Draft the Harness Contract outline (tools, hooks, skills, memory, MCP, cost) | 100% | 0% | draft |
-| T056 | Fill each section with concrete requirements + current-harness mapping | 85% | 0% | draft |
+| T055 | Draft the Harness Contract outline (tools, hooks, skills, memory, MCP, cost) | 100% | 100% | done |
+| T056 | Fill each section with concrete requirements + current-harness mapping | 85% | 50% | draft |
 | T057 | Side-by-side session log at wiki/log/2026-04-25-harness-neutrality-proof.md | 80% | 0% | draft |
 
 ## Dependencies

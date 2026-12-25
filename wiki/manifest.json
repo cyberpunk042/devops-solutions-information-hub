@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-25T02:36:12.791287+00:00",
+  "generated": "2026-12-25T03:20:59.058367+00:00",
   "stats": {
-    "pages": 1334,
+    "pages": 1335,
     "domains": 27,
     "sources": 345,
     "comparisons": 14,
-    "relationships": 4782,
-    "tags_unique": 4672,
+    "relationships": 4788,
+    "tags_unique": 4675,
     "layers": {
       "3": 8,
       "5": 40,
@@ -7827,10 +7827,10 @@
       "title": "T055 \u2014 Draft the Harness Contract Outline (skeleton + section headings)",
       "type": "task",
       "domain": "backlog",
-      "status": "done",
+      "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -7865,6 +7865,78 @@
         {
           "verb": "FEEDS INTO",
           "target": "T056-fill-harness-contract-sections"
+        }
+      ]
+    },
+    {
+      "path": "backlog/tasks/T056-fill-harness-contract-sections.md",
+      "slug": "backlog/tasks/T056-fill-harness-contract-sections",
+      "title": "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping",
+      "type": "task",
+      "domain": "backlog",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "last_reviewed": "",
+      "tags": [
+        "task",
+        "p1",
+        "e009",
+        "harness-contract",
+        "standard",
+        "mapping",
+        "compliance-suite",
+        "backlog-advancement"
+      ],
+      "sources": [
+        {
+          "id": "e009-m004-harness-contract-document",
+          "type": "wiki",
+          "file": "wiki/backlog/modules/e009-m004-harness-contract-document.md",
+          "title": "Parent module \u2014 E009 M004 Harness Contract Document (task table rows T055/T056/T057)"
+        },
+        {
+          "id": "harness-contract-page",
+          "type": "wiki",
+          "file": "wiki/spine/standards/harness-contract.md",
+          "title": "The contract page this task fills"
+        },
+        {
+          "id": "t051-opencode-skill-format-audit",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-23-opencode-skill-format.md",
+          "title": "T051 audit \u2014 empirical input already folded into the contract (2026-12-23)"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "PART OF",
+          "target": "e009-m004-harness-contract-document"
+        },
+        {
+          "verb": "PART OF",
+          "target": "E009-harness-neutrality-and-opencode-parity"
+        },
+        {
+          "verb": "DEPENDS ON",
+          "target": "T045-install-opencode-binary"
+        },
+        {
+          "verb": "DEPENDS ON",
+          "target": "T051-audit-opencode-skill-and-agent-format"
+        },
+        {
+          "verb": "DEPENDS ON",
+          "target": "T055-draft-harness-contract-outline"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "T057-harness-neutrality-proof-log"
         }
       ]
     },
@@ -43391,8 +43463,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T21:26:11-0500",
-      "updated": "2026-12-24T21:26:11-0500",
+      "created": "2026-12-24T22:11:11-0500",
+      "updated": "2026-12-24T22:11:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45272,8 +45344,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T21:26:11-0500",
-      "updated": "2026-12-24T21:26:11-0500",
+      "created": "2026-12-24T22:11:11-0500",
+      "updated": "2026-12-24T22:11:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -84862,8 +84934,8 @@
   ],
   "domains": {
     "backlog": {
-      "page_count": 125,
-      "relationship_count": 633
+      "page_count": 126,
+      "relationship_count": 639
     },
     "cross-domain": {
       "page_count": 407,
@@ -86071,6 +86143,7 @@
       "backlog/tasks/T045-install-opencode-binary",
       "backlog/tasks/T051-audit-opencode-skill-and-agent-format",
       "backlog/tasks/T055-draft-harness-contract-outline",
+      "backlog/tasks/T056-fill-harness-contract-sections",
       "domains/cross-domain/rlm-qwen3-6-27b-fine-tune-operations-plan",
       "spine/references/local-training-playbook-2026",
       "spine/references/provider-pricing-monitoring-operations-plan"
@@ -87829,6 +87902,7 @@
       "backlog/tasks/T045-install-opencode-binary",
       "backlog/tasks/T051-audit-opencode-skill-and-agent-format",
       "backlog/tasks/T055-draft-harness-contract-outline",
+      "backlog/tasks/T056-fill-harness-contract-sections",
       "log/2026-12-23-opencode-skill-format"
     ],
     "config": [
@@ -87943,6 +88017,7 @@
       "backlog/tasks/T026-document-aicp-fallback-chain-standard",
       "backlog/tasks/T029-author-routing-review-ritual-standard",
       "backlog/tasks/T055-draft-harness-contract-outline",
+      "backlog/tasks/T056-fill-harness-contract-sections",
       "spine/standards/aicp-fallback-chain",
       "spine/standards/harness-contract",
       "spine/standards/routing-review-ritual"
@@ -88790,6 +88865,7 @@
       "backlog/tasks/T045-install-opencode-binary",
       "backlog/tasks/T051-audit-opencode-skill-and-agent-format",
       "backlog/tasks/T055-draft-harness-contract-outline",
+      "backlog/tasks/T056-fill-harness-contract-sections",
       "backlog/tasks/T058-create-unsloth-venv",
       "backlog/tasks/T060-audit-wiki-corpus-training-readiness",
       "backlog/tasks/T070-design-adapter-training-datasets",
@@ -88994,7 +89070,8 @@
       "spine/references/root-documentation-map"
     ],
     "harness-contract": [
-      "backlog/tasks/T055-draft-harness-contract-outline"
+      "backlog/tasks/T055-draft-harness-contract-outline",
+      "backlog/tasks/T056-fill-harness-contract-sections"
     ],
     "skeleton": [
       "backlog/tasks/T055-draft-harness-contract-outline"
@@ -89004,6 +89081,15 @@
     ],
     "drafting": [
       "backlog/tasks/T055-draft-harness-contract-outline"
+    ],
+    "mapping": [
+      "backlog/tasks/T056-fill-harness-contract-sections"
+    ],
+    "compliance-suite": [
+      "backlog/tasks/T056-fill-harness-contract-sections"
+    ],
+    "backlog-advancement": [
+      "backlog/tasks/T056-fill-harness-contract-sections"
     ],
     "corpus": [
       "backlog/tasks/T060-audit-wiki-corpus-training-readiness",
@@ -107296,6 +107382,7 @@
         "T045 \u2014 Install OpenCode Binary + Verify `opencode --version`",
         "T051 \u2014 Audit OpenCode's Skill / Agent Format + Invocation Convention",
         "T055 \u2014 Draft the Harness Contract Outline (skeleton + section headings)",
+        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping",
         "T051 \u2014 OpenCode Skill / Agent Format Audit (vs Claude Code)"
       ]
     },
@@ -110761,13 +110848,20 @@
     {
       "target": "T045-install-opencode-binary",
       "referenced_by": [
-        "T051 \u2014 Audit OpenCode's Skill / Agent Format + Invocation Convention"
+        "T051 \u2014 Audit OpenCode's Skill / Agent Format + Invocation Convention",
+        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping"
       ]
     },
     {
       "target": "T051 \u2014 Audit OpenCode's Skill / Agent Format",
       "referenced_by": [
         "T051 \u2014 OpenCode Skill / Agent Format Audit (vs Claude Code)"
+      ]
+    },
+    {
+      "target": "T051-audit-opencode-skill-and-agent-format",
+      "referenced_by": [
+        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping"
       ]
     },
     {
@@ -110779,13 +110873,20 @@
     {
       "target": "T055-draft-harness-contract-outline",
       "referenced_by": [
-        "T051 \u2014 Audit OpenCode's Skill / Agent Format + Invocation Convention"
+        "T051 \u2014 Audit OpenCode's Skill / Agent Format + Invocation Convention",
+        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping"
       ]
     },
     {
       "target": "T056-fill-harness-contract-sections",
       "referenced_by": [
         "T055 \u2014 Draft the Harness Contract Outline (skeleton + section headings)"
+      ]
+    },
+    {
+      "target": "T057-harness-neutrality-proof-log",
+      "referenced_by": [
+        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping"
       ]
     },
     {
@@ -111153,7 +111254,8 @@
       "referenced_by": [
         "E009 M002 \u2014 MCP Server Continuity (research-wiki, claude-mem, plannotator)",
         "E009 M003 \u2014 Skill Portability (port 3 top skills to OpenCode format)",
-        "T055 \u2014 Draft the Harness Contract Outline (skeleton + section headings)"
+        "T055 \u2014 Draft the Harness Contract Outline (skeleton + section headings)",
+        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping"
       ]
     },
     {
