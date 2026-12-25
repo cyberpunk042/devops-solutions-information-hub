@@ -450,3 +450,43 @@ Fleet now: 76 models · **37 real · 27 aspirational · 12 unverified**.
 `model-catalog.generated.json` re-exported. No groups/profiles touched
 (both additions are standalone; profile bindings stay empty — routing
 selection is operator territory).
+
+## 2026-12-25 (second pass, ~14:40 UTC) — hub-evolve: base-backed unverified sweep (HF-API, live)
+
+Rule-5/6 verification of the base-backed `unverified` bucket using live HF-API
+probes (`https://huggingface.co/api/models/...` + `?search=`), system python3,
+no venv. Every base behind a `-ternary`/`-1.58` quantization target was
+re-confirmed live today (shas recorded in the entry notes; adding ≠ discarding —
+prior dated notes preserved). Key findings:
+
+**Real ternary artifacts found for two targets (status unchanged — promotion
+stays with human review per lane rules; recorded as dated evidence in notes):**
+
+| target | real HF artifact found | evidence |
+|---|---|---|
+| `qwen-coder-ternary` | `dark-harold/qwen2.5-coder-14b-bitnet-1.58b` | sha 1bc062b4, apache-2.0, base_model:quantized:Qwen/Qwen2.5-Coder-14B-Instruct, ~1.3K dl, created 2026-01-29. Siblings: `dark-harold/qwen2.5-coder-32b-bitnet-1.58b` (sha 9ac46529, ~1.6K dl), `Ooriginador/Qwen2.5-Coder-1.5B-ArkCompact-1.58bit` (sha f22a7d31, apache-2.0, 2026-08-31) |
+| `llama-3-tiny-3b` | `Ooriginador/LLaMA-3.2-3B-ArkCompact-1.58bit` | sha 33445b75, apache-2.0, base_model:finetune:meta-llama/Llama-3.2-3B-Instruct, created 2026-08-31, 0 dl (fresh/experimental) |
+
+**Searched → no artifact → quant stays a target (notes updated with the search
+evidence):** `phi-3-mini-ternary` + `security-phi-3-mini` (bases live:
+microsoft/Phi-3-mini-4k-instruct sha f39ac1d2; nearest ternary is a different
+base — dark-harold/phi-4-bitnet-1.58b), `llama3-8b-ternary` (base live sha
+d04e592b; only LoRA/experiment artifacts — ApexCaleb Ternary-LoRA, HF1BitLLM
+10B-token run, liminerity own-base gguf), `deepseek-v3-ternary` (base live sha
+e815299b; ternary hits are DeepSeek-V4.1-Flash derivatives, different base),
+`deepseek-r1-ternary-8b` (base live sha 6a6f4aa4; only kemon unofficial
+experiment), `mistral-tiny-3b` (only 7B-era/toy ternaries), `qwen25-32b-
+trit-uniform` (base live sha 1818d358; no 32B ternary), `codellama-ternary-34b`
+(base live sha d4c1c474; nearest is 70B andreclaudino bitnet),
+`mistral-large-ternary-80b` (base live sha d1490ce9; no Mistral-Large ternary
+of any size), `qwen-coder-1.5B` base re-confirmed (sha 2e1fd397).
+
+Also re-confirmed: `meta-llama/Llama-3.2-3B-Instruct` sha 0cb88a4f (gated),
+`mistralai/Ministral-8B-Instruct-2410` sha 2f494a19,
+`Qwen/Qwen2.5-Coder-14B-Instruct` sha aedcc2d4, `Qwen/Qwen2.5-32B` sha
+1818d358.
+
+No `status:` flips (no entry was refuted into `aspirational` — every base is
+live and two targets gained real-artifact evidence). Fleet counts unchanged:
+76 models · 37 real · 27 aspirational · 12 unverified.
+`validate_model_catalog`: PASS, referential integrity clean.

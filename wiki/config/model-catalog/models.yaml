@@ -17,7 +17,7 @@ models:
     source: null
     base_model: "Qwen/Qwen2.5-Coder-14B-Instruct"
     confidence: medium
-    notes: "bases verified real on HF 2026-07-02: Qwen2.5-Coder-1.5B-Instruct (inline) + Qwen2.5-Coder-14B-Instruct (chat/refactor); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (Qwen/Qwen2.5-Coder-14B-Instruct); ternary variant itself unconfirmed"
+    notes: "bases verified real on HF 2026-07-02: Qwen2.5-Coder-1.5B-Instruct (inline) + Qwen2.5-Coder-14B-Instruct (chat/refactor); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (Qwen/Qwen2.5-Coder-14B-Instruct); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] a real 1.58-bit variant now exists on HF: dark-harold/qwen2.5-coder-14b-bitnet-1.58b (sha 1bc062b4, apache-2.0, base_model:quantized:Qwen/Qwen2.5-Coder-14B-Instruct, ~1.3K downloads, created 2026-01-29) + a 32B sibling dark-harold/qwen2.5-coder-32b-bitnet-1.58b (sha 9ac46529, ~1.6K dl) and Ooriginador/Qwen2.5-Coder-1.5B-ArkCompact-1.58bit (sha f22a7d31, apache-2.0, created 2026-08-31) for the 1.5B inline slot. Base repos re-confirmed live (Qwen2.5-Coder-14B-Instruct sha aedcc2d4, -1.5B sha 2e1fd397). Status stays unverified — the entry describes the routing target; promotion stays with human review per lane rules; see VERIFICATION-LOG 2026-12-25 pass."
   - id: rlm-code-reasoner-8b
     name: "RLM-Code-Reasoner-8B"
     family: other
@@ -88,7 +88,7 @@ models:
     source: null
     base_model: "microsoft/Phi-3-mini-4k-instruct"
     confidence: medium
-    notes: "base verified real on HF 2026-07-02 (3821M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (microsoft/Phi-3-mini-4k-instruct); ternary variant itself unconfirmed"
+    notes: "base verified real on HF 2026-07-02 (3821M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (microsoft/Phi-3-mini-4k-instruct); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] base microsoft/Phi-3-mini-4k-instruct re-confirmed live (sha f39ac1d2, mit, ~269K downloads); HF searches 'phi-3 ternary'/'phi3 1.58'/'arkcompact phi' returned no Phi-3-mini ternary artifact — closest real ternary in the family is dark-harold/phi-4-bitnet-1.58b (sha ef2c6a87, mit, base microsoft/Phi-4, 2026-01-29), a different base. Quant remains a target; status unchanged."
 
   # ---- RTX Pro coding (Image 1) ----
   - id: bitnet-70b
@@ -124,7 +124,7 @@ models:
     source: null
     base_model: "meta-llama/Llama-3.1-8B"
     confidence: medium
-    notes: "base verified real on HF 2026-07-02 (8030M, gated); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (meta-llama/Llama-3.1-8B, gated=manual); ternary variant itself unconfirmed"
+    notes: "base verified real on HF 2026-07-02 (8030M, gated); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (meta-llama/Llama-3.1-8B, gated=manual); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] base meta-llama/Llama-3.1-8B re-confirmed live (sha d04e592b, gated=manual, ~356K downloads). No Llama-3.1-8B full-ternary repo found; closest real artifacts: liminerity/llama3-8b-1.58bit-gguf (sha 85d47934, ~176 dl, own mm4.more.star base), HF1BitLLM/Llama3-8B-1.58-Linear-10B-tokens (sha 7767977c, 10B-token training run on Meta-Llama-3-8B-Instruct), ApexCaleb/Llama-3.1-8B-Instruct-Ternary-LoRA (sha bcc0aa1c, LoRA not weights). Quant remains a target; status unchanged."
   - id: mistral-2b-ternary
     name: "Mistral-2B-Ternary"
     family: mistral
@@ -171,7 +171,7 @@ models:
     source: null
     base_model: "deepseek-ai/DeepSeek-V3"
     confidence: medium
-    notes: "PT²-LLM; base verified real on HF 2026-07-02 (685B MoE); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (deepseek-ai/DeepSeek-V3); ternary variant itself unconfirmed"
+    notes: "PT²-LLM; base verified real on HF 2026-07-02 (685B MoE); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (deepseek-ai/DeepSeek-V3); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] base deepseek-ai/DeepSeek-V3 re-confirmed live (sha e815299b, ~1.07M downloads). No DeepSeek-V3 ternary quant found; 'ternary deepseek' search hits only DeepSeek-V4.1-Flash derivatives (meshapplied/DeepSeek-V4.1-Flash-Ternary-Latest sha e010d7d3 — different base). Quant remains a target; status unchanged."
 
   # ---- Orchestrator CPU (Image 1) ----
   - id: gemma-4-litert-2b
@@ -185,7 +185,7 @@ models:
     source: "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm"
     base_model: "litert-community/gemma-4-E2B-it-litert-lm"
     confidence: medium
-    notes: "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) — base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming. [HF-API re-verified 2026-12-23] source filled with the live repo (sha c6a1202a, apache-2.0, ~2.12M downloads); status stays unverified — the entry describes an orchestration target, and promotion stays with human review per lane rules."
+    notes: "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) — base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming. [HF-API re-verified 2026-12-23] source filled with the live repo (sha c6a1202a, apache-2.0, ~2.12M downloads); status stays unverified — the entry describes an orchestration target, and promotion stays with human review per lane rules. [HF-API re-verified 2026-12-25] no change to prior evidence; entry describes an orchestration target, promotion stays with human review."
   - id: spectra-trilm-3.9b
     name: "Spectra-TriLM-3.9B"
     family: other
@@ -246,7 +246,7 @@ models:
     source: null
     base_model: "deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
     confidence: medium
-    notes: "a size was scribbled out before 8B in source; base verified real on HF 2026-07-02 (8030M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (deepseek-ai/DeepSeek-R1-Distill-Llama-8B); ternary variant itself unconfirmed"
+    notes: "a size was scribbled out before 8B in source; base verified real on HF 2026-07-02 (8030M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (deepseek-ai/DeepSeek-R1-Distill-Llama-8B); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] base deepseek-ai/DeepSeek-R1-Distill-Llama-8B re-confirmed live (sha 6a6f4aa4, mit, ~67K downloads). No R1-distill ternary artifact found ('deepseek r1 ternary'/'1.58 distill' searches empty; only kemon/deepseek-r1-bitnet-gguf-experiment1, an unofficial experiment sha bf56cc10, 2026-02-26). Quant remains a target; status unchanged."
   - id: llama-3-tiny-3b
     name: "Llama-3-Tiny-3B"
     family: llama
@@ -258,7 +258,7 @@ models:
     source: null
     base_model: "meta-llama/Llama-3.2-3B-Instruct"
     confidence: medium
-    notes: "base verified real on HF 2026-07-02 (3213M, gated); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (meta-llama/Llama-3.2-3B-Instruct, gated=manual); ternary variant itself unconfirmed"
+    notes: "base verified real on HF 2026-07-02 (3213M, gated); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (meta-llama/Llama-3.2-3B-Instruct, gated=manual); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] base meta-llama/Llama-3.2-3B-Instruct re-confirmed live (sha 0cb88a4f, gated=manual, ~516K downloads). A real 1.58-bit variant exists: Ooriginador/LLaMA-3.2-3B-ArkCompact-1.58bit (sha 33445b75, apache-2.0, base_model:finetune:Llama-3.2-3B-Instruct, created 2026-08-31, 0 downloads — fresh/experimental). Status stays unverified pending human review; see VERIFICATION-LOG 2026-12-25 pass."
   - id: mistral-tiny-3b
     name: "Mistral-Tiny-3B"
     family: mistral
@@ -270,7 +270,7 @@ models:
     source: null
     base_model: "mistralai/Ministral-8B-Instruct-2410"
     confidence: low
-    notes: "Ministral-3B is Mistral's ~3B but API-only (not openly downloadable); Ministral-8B-Instruct-2410 is the open small Mistral (verified real on HF 2026-07-02, 8020M). ternary quant is a target [live check 2026-12-21] Ministral-3B is API-only; base mistralai/Ministral-8B-Instruct-2410 re-confirmed live on HF 2026-12-21. [superseded 2026-12-23] the 'Ministral-3B is API-only' claim is STALE: mistralai/Ministral-3-3B-Instruct-2512 is openly downloadable on HF (apache-2.0, ungated, ~85.5K downloads, created 2025-10-31) plus -GGUF/-BF16/-ONNX siblings (~93.4K/~43.9K/~1.4K downloads); the 2512 line supersedes the old 2410-era Ministral-3B the note referred to. The 8B base is still live but is no longer needed as a stand-in — see catalog notes."
+    notes: "Ministral-3B is Mistral's ~3B but API-only (not openly downloadable); Ministral-8B-Instruct-2410 is the open small Mistral (verified real on HF 2026-07-02, 8020M). ternary quant is a target [live check 2026-12-21] Ministral-3B is API-only; base mistralai/Ministral-8B-Instruct-2410 re-confirmed live on HF 2026-12-21. [superseded 2026-12-23] the 'Ministral-3B is API-only' claim is STALE: mistralai/Ministral-3-3B-Instruct-2512 is openly downloadable on HF (apache-2.0, ungated, ~85.5K downloads, created 2025-10-31) plus -GGUF/-BF16/-ONNX siblings (~93.4K/~43.9K/~1.4K downloads); the 2512 line supersedes the old 2410-era Ministral-3B the note referred to. The 8B base is still live but is no longer needed as a stand-in — see catalog notes. [HF-API re-verified 2026-12-25] no Ministral-3B ternary found; family ternary artifacts are 7B-era (lachiewyoung/mistral-7b-instruct-1.58bit sha dfc6f964, apache-2.0, 2024) and toy-scale (liminerity Bitnet-Mistral* repos). Quant remains a target; status unchanged. 2512-line base note above stands."
   - id: prism-ml-ternary-bonsai-2-2b
     name: "Prism-ML-Ternary-Bonsai-2-2B"
     family: qwen
@@ -483,7 +483,7 @@ models:
     source: null
     base_model: "Qwen/Qwen2.5-32B"
     confidence: low
-    notes: "leading token uncertain (Ent/it?); base Qwen2.5-32B verified real on HF 2026-07-02 (32764M); trit-uniform quant is a target [live check 2026-12-21] base Qwen/Qwen2.5-32B re-confirmed live on HF 2026-12-21; leading token of handwriting reading still uncertain"
+    notes: "leading token uncertain (Ent/it?); base Qwen2.5-32B verified real on HF 2026-07-02 (32764M); trit-uniform quant is a target [live check 2026-12-21] base Qwen/Qwen2.5-32B re-confirmed live on HF 2026-12-21; leading token of handwriting reading still uncertain [HF-API re-verified 2026-12-25] base Qwen/Qwen2.5-32B re-confirmed live (sha 1818d358, apache-2.0). No Qwen2.5-32B ternary/trit-uniform artifact found; 'ternary qwen2.5' hits only ahrazzle/Qwen2.5-1.5B-Instruct-Ternary-MXFP8-KVCache-Hadamard-mlabs (1.5B, different size). Quant remains a target; status unchanged."
   - id: 1bitllm-bitnet-b158-large
     name: "1bitLLM/bitnet-b1.58-large"
     family: bitnet
@@ -584,7 +584,7 @@ models:
     source: null
     base_model: "microsoft/Phi-3-mini-4k-instruct"
     confidence: medium
-    notes: "security-tuned Phi-3-mini; base verified real on HF 2026-07-02; the ternary + security-tune is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (microsoft/Phi-3-mini-4k-instruct); security-tuned variant itself unconfirmed"
+    notes: "security-tuned Phi-3-mini; base verified real on HF 2026-07-02; the ternary + security-tune is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (microsoft/Phi-3-mini-4k-instruct); security-tuned variant itself unconfirmed [HF-API re-verified 2026-12-25] base microsoft/Phi-3-mini-4k-instruct re-confirmed live (sha f39ac1d2). No security-tuned Phi-3-mini ternary exists; nearest security-tuned Phi artifacts are different bases/sizes (iprotect6cydef/RaiseGuard_Phi35_Security, AnamayaVyas/phi3-mini-nvd-security-qlora). Quant+tune remains a target; status unchanged."
   - id: starcoder2-3b
     name: "StarCoder2-3B"
     family: other
@@ -708,7 +708,7 @@ models:
     source: null
     base_model: "codellama/CodeLlama-34b-Instruct-hf"
     confidence: medium
-    notes: "base verified real on HF 2026-07-02 (33744M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (codellama/CodeLlama-34b-Instruct-hf); ternary variant itself unconfirmed"
+    notes: "base verified real on HF 2026-07-02 (33744M); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (codellama/CodeLlama-34b-Instruct-hf); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] base codellama/CodeLlama-34b-Instruct-hf re-confirmed live (sha d4c1c474, license:llama2). No 34B ternary; closest real artifact is andreclaudino/CodeLlama-70b-Instruct-bitnet (sha ab896bf6, 2024-11-14, ~142 dl) — different size. Quant remains a target; status unchanged."
   - id: mistral-large-ternary-80b
     name: "Mistral-Large-Ternary-80B"
     family: mistral
@@ -720,7 +720,7 @@ models:
     source: null
     base_model: "mistralai/Mistral-Large-Instruct-2411"
     confidence: low
-    notes: "base verified real on HF 2026-07-02 but is 123B (122610M), not 80B — the '80B' is a misremembered size; ternary quant is a target [live check 2026-12-21] base mistralai/Mistral-Large-Instruct-2411 re-confirmed live on HF 2026-12-21 but is 123B (not 80B); ternary variant itself unconfirmed"
+    notes: "base verified real on HF 2026-07-02 but is 123B (122610M), not 80B — the '80B' is a misremembered size; ternary quant is a target [live check 2026-12-21] base mistralai/Mistral-Large-Instruct-2411 re-confirmed live on HF 2026-12-21 but is 123B (not 80B); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] base mistralai/Mistral-Large-Instruct-2411 re-confirmed live (sha d1490ce9, license:other, 123B not 80B). '1.58bit mistral large' search empty; no Mistral-Large ternary of any size. Quant remains a target; status unchanged."
 
   # ---- frontier tier (2026-12-21 refresh — operator: "its the qwen flash next and qwen4 and bonsai 2.5 that are good") ----
   - id: qwen4-35b-a3b-nvfp4
