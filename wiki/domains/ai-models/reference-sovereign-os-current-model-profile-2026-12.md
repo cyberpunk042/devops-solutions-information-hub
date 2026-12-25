@@ -9,7 +9,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-12-21
-updated: 2026-12-24
+updated: 2026-12-25
 sources:
   - id: sovereign-os-repo-live-2026-12-21
     type: observation
@@ -25,6 +25,10 @@ sources:
     type: directive
     file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
     title: "Operator directive 2026-12-21 — refresh latest models / best profile for sovereign-os"
+  - id: hub-host-probe-2026-12-25
+    type: observation
+    file: "/etc/sovereign-os/active-runtime-profile"
+    description: "Read-only re-probe 2026-12-25 04:4x UTC: active profile, gateway /v1/models :8081-:8085, ps identities, vault Bonsai/dspark dirs, production gateway :8787 binary + route-limit probes."
 tags: [ai-models, sovereign-os, sain-01, model-routing, qwen4, gpt-oss, nemotron, bitnet, bge, runtime-profile, live-ground-truth]
 ---
 
@@ -116,6 +120,22 @@ serving (zero bonsai processes); `bonsai-27b-test` remains benchmark-only. Old
 `profiles/orchestration/` still 30 profiles with no commits since 2026-12-21;
 ~/sovereign-os HEAD is now d9872b29 (sudoers converge.sh allowlist draft, not
 profile-affecting).
+
+**Re-verification 2026-12-25 (evolution-agent, on the box):** serving plane
+unchanged from the 2026-12-24 row — all five tiers still the same processes
+(pids 5658/5659/5662/5701/5702, started 2026-12-24 09:02), `/v1/models` on
+:8081-:8085 answers BitNet / gpu-logic / gpu-oracle Qwen4 NVFP4 (524288 ctx) /
+BGE-M3 / bge-reranker; `/etc/sovereign-os/active-runtime-profile` still
+`qwen4-nvfp4-dual-candidate`; Bonsai 2.5 vault files unchanged and still NOT
+serving; old `Ternary-Bonsai-27B-dspark` 59 GB dir still on disk (retirement
+still queued); `profiles/orchestration/` still 30 YAMLs; ~/sovereign-os HEAD
+still d9872b29. **New transport-plane fact (verified live):** the production
+gateway on :8787 now runs the 2026-12-24 large-context rebuild — a 1.5 MB POST
+to `/v1/chat/completions` returns 200 (32 MiB cap on generation routes) while
+`/v1/embeddings` still refuses >1 MiB with 413; `/usr/local/bin/sovereign-gatewayd`
+is byte-identical to the repo's release build. See
+[[src-gateway-large-context-transport-correction-2026-12-24|Gateway large-context
+transport correction (2026-12-24)]] for the full evidence card.
 
 **Standing rule: "what is serving" ≠ "what is good."** As of the late
 2026-12-21 re-verification the serving plane has already converged toward the
@@ -245,3 +265,4 @@ profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
 [[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]
 [[routing-review-ritual|AICP Routing Review Ritual — Weekly Routing-Split Review Standard]]
 [[local-llm-quantization|Local LLM Quantization]]
+[[src-gateway-large-context-transport-correction-2026-12-24|Synthesis — Gateway Large-Context Transport Correction (sovereign-gatewayd, 2026-12-24): 1 MiB → 32 MiB on generation routes; HTTP 413 as a long-context failure mode]]

@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-25T04:06:44.935426+00:00",
+  "generated": "2026-12-25T04:52:32.475059+00:00",
   "stats": {
-    "pages": 1335,
+    "pages": 1336,
     "domains": 27,
-    "sources": 345,
+    "sources": 346,
     "comparisons": 14,
-    "relationships": 4788,
-    "tags_unique": 4675,
+    "relationships": 4789,
+    "tags_unique": 4679,
     "layers": {
       "3": 8,
       "5": 40,
       "6": 28,
       "2": 132,
-      "1": 237,
+      "1": 238,
       "4": 90,
       "0": 4,
       "spine": 86
     },
     "maturity": {
-      "seed": 470,
+      "seed": 471,
       "growing": 348,
       "mature": 23
     }
@@ -14128,7 +14128,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -14163,6 +14163,12 @@
           "type": "directive",
           "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
           "title": "Operator directive 2026-12-21 \u2014 refresh latest models / best profile for sovereign-os"
+        },
+        {
+          "id": "hub-host-probe-2026-12-25",
+          "type": "observation",
+          "file": "/etc/sovereign-os/active-runtime-profile",
+          "description": "Read-only re-probe 2026-12-25 04:4x UTC: active profile, gateway /v1/models :8081-:8085, ps identities, vault Bonsai/dspark dirs, production gateway :8787 binary + route-limit probes."
         }
       ],
       "layer": 2,
@@ -43470,8 +43476,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T22:56:11-0500",
-      "updated": "2026-12-24T22:56:11-0500",
+      "created": "2026-12-24T23:41:11-0500",
+      "updated": "2026-12-24T23:41:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45351,8 +45357,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T22:56:11-0500",
-      "updated": "2026-12-24T22:56:11-0500",
+      "created": "2026-12-24T23:41:11-0500",
+      "updated": "2026-12-24T23:41:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -58203,6 +58209,62 @@
       "derived_from": [],
       "aliases": [],
       "relationships": []
+    },
+    {
+      "path": "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24.md",
+      "slug": "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
+      "title": "Synthesis \u2014 Gateway Large-Context Transport Correction (sovereign-gatewayd, 2026-12-24): 1 MiB \u2192 32 MiB on generation routes; HTTP 413 as a long-context failure mode",
+      "type": "source-synthesis",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "last_reviewed": "",
+      "tags": [
+        "gateway",
+        "sovereign-os",
+        "http-413",
+        "long-context",
+        "transport",
+        "body-limit",
+        "deployment-verification",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "sovereign-os-eval-gateway-large-context-2026-12-24",
+          "type": "file",
+          "file": "/home/jfortin/sovereign-os/docs/evaluations/gateway-large-context-2026-12-24.md",
+          "description": "Repo evaluation doc (untracked WIP as of 2026-12-25): the 413 incident, the route-specific body-limit change, validation matrix, and the live-vs-patch deployment evidence."
+        },
+        {
+          "id": "sovereign-os-gatewayd-source-wip",
+          "type": "file",
+          "file": "/home/jfortin/sovereign-os/crates/sovereign-gatewayd/src/http.rs",
+          "description": "Read-only source inspection 2026-12-25: MAX_BODY_BYTES (1 MiB) retained for Cortex/NDJSON; new request_body_limit() grants 32 MiB to POST /v1/chat/completions and /v1/messages only; payload_too_large(limit) reports the applicable limit."
+        },
+        {
+          "id": "hub-host-probe-2026-12-25",
+          "type": "observation",
+          "file": "/etc/sovereign-os/active-runtime-profile",
+          "description": "Live probes 2026-12-25 04:4x UTC (read-only): production gateway on 127.0.0.1:8787 answered a 1,500,070-byte POST /v1/chat/completions with HTTP 200; the same oversized POST to /v1/embeddings was refused with 413 'request body exceeds the 1048576-byte limit'; /usr/local/bin/sovereign-gatewayd is byte-identical (cmp) to the repo's target/release build (rebuilt 2026-12-24 08:52) \u2014 deployment verified on the production port."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Gateway Large-Context Transport Correction (2026-12-24)",
+        "Gateway 32 MiB Generation-Body Limit",
+        "HTTP 413 as a long-context failure mode"
+      ],
+      "relationships": [
+        {
+          "verb": "GROUNDS",
+          "target": "Sovereign-OS current models & active profile (2026-12)"
+        }
+      ]
     },
     {
       "path": "sources/ai-models/src-gemini-spark-intelligence-google-agent-tier-2026-05-12-14.md",
@@ -84953,8 +85015,8 @@
       "relationship_count": 558
     },
     "ai-models": {
-      "page_count": 51,
-      "relationship_count": 161
+      "page_count": 52,
+      "relationship_count": 162
     },
     "devops": {
       "page_count": 25,
@@ -85932,6 +85994,7 @@
       "patterns/03_validated/architecture/gateway-centric-routing",
       "sources/ai-agents/src-openarms-lesson-knowledge-tooling-gap",
       "sources/ai-agents/src-openarms-readme",
+      "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "sources/cross-domain/src-2026-04-15-directive-knowledge-project-methodology-rework",
       "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
@@ -87758,6 +87821,7 @@
       "log/ops/upkeep-2026-12-23",
       "log/ops/upkeep-2026-12-24",
       "runbooks/m060-mirror-export-publish-anomalies",
+      "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated",
       "sources/src-2026-05-18-ultimate-exploitation-avx-deterministic-cortex-runtime",
@@ -89852,6 +89916,7 @@
       "longbench-v2-towards-deeper-understanding-and-reasoning-on-realistic-long-contex",
       "sources/ai-models/src-251224601-recursive-language-models",
       "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
+      "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
       "sources/src-a-new-ai-model-just-dropped-with-a-crazy-claim",
       "sources/src-alexzhang13rlm",
       "sources/src-arxiv-recursive-language-models",
@@ -91450,6 +91515,7 @@
       "sources/ai-models/src-anthropic-spacex-colossus-claude-code-limits-doubled-2026-05-06",
       "sources/ai-models/src-arxiv-abstract-captures-longbench-v2-browsecomp-plus-oolong",
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
+      "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
       "sources/ai-models/src-gemini-spark-intelligence-google-agent-tier-2026-05-12-14",
       "sources/ai-models/src-gpt-5-5-instant-chatgpt-default-2026-05-05",
       "sources/ai-models/src-gpt-5-5-openai-frontier-2026-04-23",
@@ -100735,6 +100801,18 @@
     "rigor": [
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16"
     ],
+    "http-413": [
+      "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24"
+    ],
+    "transport": [
+      "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24"
+    ],
+    "body-limit": [
+      "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24"
+    ],
+    "deployment-verification": [
+      "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24"
+    ],
     "gemini": [
       "sources/ai-models/src-gemini-spark-intelligence-google-agent-tier-2026-05-12-14",
       "sources/tools-integration/src-alphaevolve-deepmind-evolutionary-coding-agent-2026-05-07",
@@ -109649,6 +109727,7 @@
       "target": "Sovereign-OS current models & active profile",
       "referenced_by": [
         "Local LLM Quantization",
+        "Synthesis \u2014 Gateway Large-Context Transport Correction (sovereign-gatewayd, 2026-12-24): 1 MiB \u2192 32 MiB on generation routes; HTTP 413 as a long-context failure mode",
         "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard",
         "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
       ]
