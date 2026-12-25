@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24T22:50:10.762435+00:00",
+  "generated": "2026-12-25T00:20:48.485091+00:00",
   "stats": {
-    "pages": 1332,
+    "pages": 1333,
     "domains": 27,
     "sources": 344,
     "comparisons": 14,
@@ -11,14 +11,14 @@
       "3": 8,
       "5": 40,
       "6": 28,
-      "2": 131,
+      "2": 132,
       "1": 237,
       "4": 90,
       "0": 4,
       "spine": 86
     },
     "maturity": {
-      "seed": 469,
+      "seed": 470,
       "growing": 348,
       "mature": 23
     }
@@ -14049,7 +14049,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -14071,6 +14071,13 @@
           "project": "sovereign-os",
           "path": "profiles/orchestration/",
           "description": "Live read of ~/sovereign-os (main @ 9a0e64e8) + /etc/sovereign-os on ai-workstation, 2026-12-21: active-runtime-profile, inference env files, gateway /v1/models on :8081-:8085."
+        },
+        {
+          "id": "sovereign-os-repo-live-2026-12-24",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "profiles/orchestration/",
+          "description": "Live re-probe 2026-12-24 ~23:4x UTC (post-boot): /etc/sovereign-os/active-runtime-profile, gateway /v1/models on :8081-:8085, ps process identities/PIDs, vault Bonsai dirs, nvidia-smi, ~/sovereign-os HEAD d9872b29."
         },
         {
           "id": "operator-directive-info-hub-outdated",
@@ -19609,6 +19616,87 @@
           "target": "Wiki Ingestion Pipeline"
         }
       ]
+    },
+    {
+      "path": "domains/infrastructure/reference-suricata-ids-ips-deployment.md",
+      "slug": "domains/infrastructure/reference-suricata-ids-ips-deployment",
+      "title": "Suricata IDS/IPS Deployment Reference (install \u2192 configure \u2192 IPS inline \u2192 operate)",
+      "type": "reference",
+      "domain": "infrastructure",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "last_reviewed": "",
+      "tags": [
+        "infrastructure",
+        "network-security",
+        "suricata",
+        "ids",
+        "ips",
+        "nsm",
+        "deployment",
+        "reference"
+      ],
+      "sources": [
+        {
+          "id": "src-oisfsuricata",
+          "type": "wiki",
+          "file": "wiki/sources/src-oisfsuricata.md",
+          "title": "Synthesis \u2014 OISF/suricata GitHub repository capture (project, QA, security policy, libsuricata)",
+          "ingested": "2026-12-18"
+        },
+        {
+          "id": "src-3-installation",
+          "type": "wiki",
+          "file": "wiki/sources/src-3-installation-mdash-suricata-900-dev-documentation.md",
+          "title": "Synthesis \u2014 Suricata 9.0.0-dev documentation ch.3 (Installation)",
+          "ingested": "2026-12-18"
+        },
+        {
+          "id": "src-2-quickstart",
+          "type": "wiki",
+          "file": "wiki/sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation.md",
+          "title": "Synthesis \u2014 Suricata 9.0.0-dev documentation ch.2 (Quickstart guide)",
+          "ingested": "2026-12-18"
+        },
+        {
+          "id": "src-121-suricatayaml",
+          "type": "wiki",
+          "file": "wiki/sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation.md",
+          "title": "Synthesis \u2014 Suricata.yaml Configuration Reference (\u00a712.1.1\u201312.1.15.2)",
+          "ingested": "2026-12-18"
+        },
+        {
+          "id": "src-121-part2",
+          "type": "wiki",
+          "file": "wiki/sources/src-121-suricatayaml-part2-engine-logging-to-hardening.md",
+          "title": "Synthesis \u2014 Suricata.yaml \u00a712.1.15.3\u201312.1.22 (parsers, logging, hardening)",
+          "ingested": "2026-12-22"
+        },
+        {
+          "id": "src-121-part3",
+          "type": "wiki",
+          "file": "wiki/sources/src-121-suricatayaml-part3-flow-stream-internals.md",
+          "title": "Synthesis \u2014 Suricata.yaml \u00a712.1.11.1\u201312.1.14 (memory, flow, stream internals)",
+          "ingested": "2026-12-22"
+        },
+        {
+          "id": "src-232-ipsinline",
+          "type": "wiki",
+          "file": "wiki/sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation.md",
+          "title": "Synthesis \u2014 Suricata 9.0.0-dev documentation ch.23.2 (IPS/inline setup for Linux)",
+          "ingested": "2026-12-18"
+        }
+      ],
+      "layer": 2,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Suricata IDS/IPS Deployment Reference",
+        "Suricata Reference"
+      ],
+      "relationships": []
     },
     {
       "path": "domains/knowledge-systems/pkm-theory/knowledge-evolution-pipeline.md",
@@ -43303,8 +43391,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T17:41:11-0500",
-      "updated": "2026-12-24T17:41:11-0500",
+      "created": "2026-12-24T19:11:11-0500",
+      "updated": "2026-12-24T19:11:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45184,8 +45272,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-24T17:41:11-0500",
-      "updated": "2026-12-24T17:41:11-0500",
+      "created": "2026-12-24T19:11:11-0500",
+      "updated": "2026-12-24T19:11:11-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -84760,6 +84848,10 @@
       "page_count": 8,
       "relationship_count": 60
     },
+    "infrastructure": {
+      "page_count": 7,
+      "relationship_count": 8
+    },
     "knowledge-systems": {
       "page_count": 38,
       "relationship_count": 211
@@ -84799,10 +84891,6 @@
     "claude-code": {
       "page_count": 3,
       "relationship_count": 0
-    },
-    "infrastructure": {
-      "page_count": 6,
-      "relationship_count": 8
     },
     "tools": {
       "page_count": 2,
@@ -87858,6 +87946,7 @@
       "domains/cross-domain/mcp-runtime-signaling",
       "domains/cross-domain/methodology-artifacts/categories/methodology-artifact-taxonomy",
       "domains/cross-domain/methodology-artifacts/chains/artifact-chains-by-model",
+      "domains/infrastructure/reference-suricata-ids-ips-deployment",
       "sources/tools-and-platforms/src-markdownguide-basic-syntax",
       "sources/tools-and-platforms/src-markdownguide-extended-syntax",
       "spine/goldilocks-flow",
@@ -88459,6 +88548,7 @@
     ],
     "suricata": [
       "backlog/modules/root-ghostproxy-m005-first-specialized-feature-module",
+      "domains/infrastructure/reference-suricata-ids-ips-deployment",
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
       "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
       "sources/src-121-suricatayaml-part3-flow-stream-internals",
@@ -90082,6 +90172,7 @@
       "decisions/02_validated/knowledge/wiki-first-with-lightrag-upgrade-path",
       "domains/cross-domain/methodology-artifacts/chains/domain-chain-infrastructure",
       "domains/devops/devops-control-plane",
+      "domains/infrastructure/reference-suricata-ids-ips-deployment",
       "lessons/01_drafts/contributed/mandatory-without-verification-is-not-enforced",
       "lessons/03_validated/enforcement-compliance/infrastructure-enforcement-proves-instructions-fail",
       "lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them",
@@ -90303,7 +90394,8 @@
     ],
     "deployment": [
       "decisions/02_validated/methodology/methodology-stage-extension-decisions",
-      "domains/cross-domain/methodology-artifacts/categories/deployment-closure-monitoring-artifacts"
+      "domains/cross-domain/methodology-artifacts/categories/deployment-closure-monitoring-artifacts",
+      "domains/infrastructure/reference-suricata-ids-ips-deployment"
     ],
     "drift": [
       "decisions/02_validated/methodology/methodology-stage-extension-decisions"
@@ -92495,6 +92587,72 @@
       "domains/devops/wsl2-development-patterns",
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug"
     ],
+    "network-security": [
+      "domains/infrastructure/reference-suricata-ids-ips-deployment",
+      "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "sources/src-121-suricatayaml-part3-flow-stream-internals",
+      "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
+      "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
+      "sources/src-3-installation-mdash-suricata-900-dev-documentation",
+      "sources/src-nirusuhow-to-setup-a-honeypot",
+      "sources/src-oisfsuricata"
+    ],
+    "ids": [
+      "domains/infrastructure/reference-suricata-ids-ips-deployment",
+      "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "sources/src-121-suricatayaml-part3-flow-stream-internals",
+      "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
+      "sources/src-3-installation-mdash-suricata-900-dev-documentation",
+      "sources/src-oisfsuricata",
+      "sources/src-polarproxy-tls-proxy"
+    ],
+    "ips": [
+      "domains/infrastructure/reference-suricata-ids-ips-deployment",
+      "ecosystem/project_profiles/selfdef/identity-profile",
+      "log/2026-05-20-four-watchdog-end-to-end-production-landing",
+      "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
+      "runbooks/federated-destructive-action-refused",
+      "runbooks/friction-audit-immutability",
+      "runbooks/friction-audit-memory",
+      "runbooks/friction-audit-pcie",
+      "runbooks/friction-audit-signature",
+      "runbooks/friction-audit-zfs",
+      "runbooks/guardian-audit-log-corruption",
+      "runbooks/guardian-console-alert-investigation",
+      "runbooks/guardian-false-positive-rollback",
+      "runbooks/guardian-not-running",
+      "runbooks/guardian-socket-unreachable",
+      "runbooks/metrics-correlator-lag",
+      "runbooks/metrics-ingest-lag",
+      "runbooks/metrics-responder-lag",
+      "runbooks/network-degraded",
+      "runbooks/perimeter-audit-log-corruption",
+      "runbooks/perimeter-extension-create",
+      "runbooks/perimeter-policy-load-failure",
+      "runbooks/perimeter-sigkill-investigation",
+      "runbooks/perimeter-tetragon-not-running",
+      "runbooks/responder-circuit-breaker-tripped",
+      "runbooks/scheduler-audit-log-corruption",
+      "runbooks/scheduler-backpressure-stuck-open",
+      "runbooks/scheduler-not-running",
+      "runbooks/selfdef-watchdog-alert-finding",
+      "runbooks/storage-degraded",
+      "runbooks/tetragon-map-errors",
+      "runbooks/ux-coherence-failures",
+      "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
+      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
+      "sources/src-121-suricatayaml-part3-flow-stream-internals",
+      "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
+      "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
+      "sources/src-3-installation-mdash-suricata-900-dev-documentation",
+      "sources/src-oisfsuricata"
+    ],
+    "nsm": [
+      "domains/infrastructure/reference-suricata-ids-ips-deployment",
+      "sources/src-oisfsuricata"
+    ],
     "maturity": [
       "domains/knowledge-systems/pkm-theory/knowledge-evolution-pipeline",
       "patterns/03_validated/architecture/progressive-distillation",
@@ -92907,46 +93065,6 @@
     ],
     "sfif-pre-infrastructure": [
       "ecosystem/project_profiles/root-modules/identity-profile"
-    ],
-    "ips": [
-      "ecosystem/project_profiles/selfdef/identity-profile",
-      "log/2026-05-20-four-watchdog-end-to-end-production-landing",
-      "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
-      "runbooks/federated-destructive-action-refused",
-      "runbooks/friction-audit-immutability",
-      "runbooks/friction-audit-memory",
-      "runbooks/friction-audit-pcie",
-      "runbooks/friction-audit-signature",
-      "runbooks/friction-audit-zfs",
-      "runbooks/guardian-audit-log-corruption",
-      "runbooks/guardian-console-alert-investigation",
-      "runbooks/guardian-false-positive-rollback",
-      "runbooks/guardian-not-running",
-      "runbooks/guardian-socket-unreachable",
-      "runbooks/metrics-correlator-lag",
-      "runbooks/metrics-ingest-lag",
-      "runbooks/metrics-responder-lag",
-      "runbooks/network-degraded",
-      "runbooks/perimeter-audit-log-corruption",
-      "runbooks/perimeter-extension-create",
-      "runbooks/perimeter-policy-load-failure",
-      "runbooks/perimeter-sigkill-investigation",
-      "runbooks/perimeter-tetragon-not-running",
-      "runbooks/responder-circuit-breaker-tripped",
-      "runbooks/scheduler-audit-log-corruption",
-      "runbooks/scheduler-backpressure-stuck-open",
-      "runbooks/scheduler-not-running",
-      "runbooks/selfdef-watchdog-alert-finding",
-      "runbooks/storage-degraded",
-      "runbooks/tetragon-map-errors",
-      "runbooks/ux-coherence-failures",
-      "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
-      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
-      "sources/src-121-suricatayaml-part3-flow-stream-internals",
-      "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
-      "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
-      "sources/src-3-installation-mdash-suricata-900-dev-documentation",
-      "sources/src-oisfsuricata"
     ],
     "two-ultimate-solutions": [
       "ecosystem/project_profiles/selfdef/identity-profile",
@@ -102232,25 +102350,6 @@
     "mcp-alternative": [
       "sources/obsidian-notebooklm/src-pleaseprompto-notebooklm-skill"
     ],
-    "ids": [
-      "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
-      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
-      "sources/src-121-suricatayaml-part3-flow-stream-internals",
-      "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
-      "sources/src-3-installation-mdash-suricata-900-dev-documentation",
-      "sources/src-oisfsuricata",
-      "sources/src-polarproxy-tls-proxy"
-    ],
-    "network-security": [
-      "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
-      "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
-      "sources/src-121-suricatayaml-part3-flow-stream-internals",
-      "sources/src-2-quickstart-guide-mdash-suricata-900-dev-documentation",
-      "sources/src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation",
-      "sources/src-3-installation-mdash-suricata-900-dev-documentation",
-      "sources/src-nirusuhow-to-setup-a-honeypot",
-      "sources/src-oisfsuricata"
-    ],
     "intrusion-detection": [
       "sources/src-121-suricatayaml-mdash-suricata-900-dev-documentation",
       "sources/src-121-suricatayaml-part2-engine-logging-to-hardening",
@@ -102920,9 +103019,6 @@
     ],
     "threat-research": [
       "sources/src-nirusuhow-to-setup-a-honeypot"
-    ],
-    "nsm": [
-      "sources/src-oisfsuricata"
     ],
     "qa-process": [
       "sources/src-oisfsuricata"
