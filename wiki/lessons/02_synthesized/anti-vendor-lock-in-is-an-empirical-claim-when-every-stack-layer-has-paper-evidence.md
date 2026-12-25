@@ -11,7 +11,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-27
-updated: "2026-05-09"
+updated: "2026-12-24"
 last_reviewed: "2026-05-09"
 derived_from:
   - "RLM Paper Deep Dive (Table 1, Training Recipe)"
@@ -127,6 +127,8 @@ The wiki's mission ([feedback_mission_framing.md](file:///home/jfortin/.claude/p
 > Per AICP's authoritative state (`~/devops-expert-local-ai/docs/SESSION-2026-04-24-HANDOFF.md`): **smart cloud-tier routing alone drops cloud spend ~$540 → ~$100 CAD/mo (80% reduction) without hardware investment**. This is empirical at the deployment layer — operator's actual workload, actual prior bill, actual measured savings. The mission's cost-claim is not theoretical; it is operationally measured. Combined with Evidence 8 (post-trained 8B reaches frontier-class quality), the cost story compounds: the 80% routing reduction PLUS the recursive-paradigm capability gain.
 
 > [!success]- **Evidence 10 — Orchestrator layer: Multica (Apache 2.0, self-host, 10 harnesses) closes the 3-layer composability gap (2026-04-28)**
+>
+> [!warning] Dated annotation — 2026-12-24 (evolution-agent, unattended). Upstream re-verification (GitHub README/LICENSE/API, cited on [[src-multica-managed-agents-platform|Multica Synthesis]]) partially supersedes this Evidence item's license claim: Multica now ships the **"Multica License"** — Apache 2.0 base text plus additional conditions (third-party hosted/embedded service requires a commercial license; GitHub `spdx_id: NOASSERTION`). Internal self-host use remains free. The 10-harness list has grown to 31 (Gemini CLI removed); the operator's `/home/jfortin/.multica` install is absent from this box as of 2026-12-24 (live orchestration plane: sovereign-os + OpenClaw). The substitution *structure* (orchestrator × harness × provider, each independently swappable) still holds as design evidence; the "Apache 2.0" label and the deployed-on-this-host claim are historical. Maturity promotion is human review's call — this annotation adds currency without changing tier.
 >
 > Per [Multica synthesis](../../sources/tools-integration/src-multica-managed-agents-platform.md) and operator-validated 2026-04-28: **Multica is the empirical orchestrator-layer substitute** above the harness layer. Apache 2.0 license · self-host capable (operator's own install at `/home/jfortin/.multica/server/` confirmed) · auto-detects 10 harness CLIs (Claude Code · Codex · OpenClaw · OpenCode · Hermes · Gemini · Pi · Cursor Agent · Kimi · Kiro CLI). Per-agent provider routing via the `custom_env` field — operator confirmed *"Injected into the agent process at launch (e.g. ANTHROPIC_API_KEY, ANTHROPIC_BASE_URL)"* — letting different agents target different providers (AICP / Ollama Cloud / OpenRouter / direct) without changing harness or orchestrator. **Three independent substitution layers**: orchestrator (Multica) × harness (10 supported) × provider (10+ via AICP routing). **No single vendor controls more than one of the three layers.** This Evidence item closes the orchestrator-layer documentation gap that Evidence 1-9 had treated implicitly.
 >

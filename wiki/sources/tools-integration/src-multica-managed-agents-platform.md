@@ -12,7 +12,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-04-28
-updated: 2026-04-28
+updated: 2026-12-24
 last_reviewed: 2026-04-28
 operator_validated: 2026-04-28
 sources:
@@ -46,10 +46,52 @@ sources:
     type: wiki
     file: wiki/lessons/01_drafts/anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence.md
     description: "Mission lesson. Multica's explicit 'No vendor lock-in / Bring your own LLM provider, swap agent backends' framing is empirical anti-vendor-lock-in at the orchestrator layer — a layer the lesson's evidence chain hadn't yet documented."
+  - id: multica-upstream-reverification-2026-12-24
+    type: online-docs
+    url: https://github.com/multica-ai/multica
+    title: "multica-ai/multica README + LICENSE + GitHub API — re-verified 2026-12-24 (evolution-agent)"
+    description: "Upstream drift re-verification 2026-12-24: README (31 supported CLIs; Gemini CLI removed), LICENSE (Multica License = Apache 2.0 base + extra conditions; spdx NOASSERTION; commercial-license requirement for third-party hosted services), GitHub API (61,669 stars / 8,102 forks / pushed_at 2026-12-25). Host probe: ~/.multica absent — operator self-host no longer present on this box."
+    ingested: 2026-12-24
 tags: [multica, orchestrator, managed-agents-platform, meta-harness, claude-code, codex, openclaw, opencode, hermes, gemini, pi, cursor-agent, kimi, kiro-cli, apache-2-0, go, postgresql, pgvector, websocket, self-hosted, cloud-optional, vendor-neutral, anti-vendor-lock-in, mission-2026-04-28, paper-pdf-layer-1, post-anthropic-stack]
 ---
 
 # Synthesis — Multica: Open-Source Managed-Agents Platform
+
+> [!warning] Ground-truth refresh — 2026-12-24 (evolution-agent, unattended stale-knowledge lane)
+> This synthesis was frozen at 2026-04-28. Upstream was re-verified live on
+> 2026-12-24 (GitHub README + LICENSE + API, cited in frontmatter as
+> `multica-upstream-reverification-2026-12-24`); the host was probed the same day.
+> Three load-bearing deltas vs the text below — the April claims are retained
+> verbatim (adding ≠ discarding), with this banner as the currency annotation:
+>
+> 1. **License is no longer plain Apache 2.0.** Upstream LICENSE is now the
+>    *"Multica License"* — complete Apache 2.0 text **plus additional
+>    conditions** (GitHub reports `spdx_id: NOASSERTION`): operating Multica as a
+>    hosted/embedded service for third parties requires a commercial license from
+>    the producer (Index Labs (Hong Kong) Limited); internal single-organization
+>    use and public fork-source publishing remain free. Self-hosting inside the
+>    operator's own organization is explicitly free under the license. The
+>    wiki's anti-vendor-lock-in Evidence-10 claim ("Apache 2.0") is therefore
+>    **partially superseded** — see the dated annotation on
+>    [[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]] Evidence 10 and
+>    [[adopt-multica-as-orchestrator-layer-post-anthropic-stack-2026-04|Adopt-Multica Decision]].
+> 2. **Supported-CLI list grew from 10 to 31** (README section "Supported agent
+>    CLIs (31)"): adds Antigravity (`agy`), Cursor, Copilot, Grok, Qwen Code,
+>    Qoder, MiniMax Code, Devin CLI, Amp, Factory Droid, and others. **Gemini
+>    CLI is no longer supported** ("removed from the built-in tools") — the
+>    2026-04-28 list below still names it; that entry is historical. T081's
+>    Hermes premise is unaffected (Hermes remains supported and steer-capable).
+> 3. **The operator's self-host is no longer on this box.** `/home/jfortin/.multica`
+>    is absent (filesystem probe 2026-12-24, same method as the OpenArms absence
+>    probes of that day), and the referenced operator-memory file
+>    `project_multica_self_hosted_2026_04_28.md` no longer exists under
+>    `~/.claude/projects/`. The hub's live orchestration/runtime plane is
+>    **sovereign-os + OpenClaw**, not Multica. Upstream itself is alive and
+>    growing: 61,669 stars / 8,102 forks, pushed_at 2026-12-25 (GitHub API).
+>
+> The 2026-04-28 operator-validated `custom_env` mechanism and the architectural
+> description remain valid design evidence; the deployment-status claims below
+> are historical.
 
 ## Summary
 

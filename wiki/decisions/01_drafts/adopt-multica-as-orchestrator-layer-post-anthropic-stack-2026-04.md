@@ -15,7 +15,7 @@ derived_from:
   - "Post-Anthropic Stack 3-Layer Composability Epic"
 reversibility: moderate
 created: 2026-04-28
-updated: 2026-04-28
+updated: 2026-12-24
 sources:
   - id: multica-synth
     type: wiki
@@ -41,6 +41,32 @@ tags: [decision, p0, orchestrator, multica, post-anthropic, anti-vendor-lock-in,
 ---
 
 # Decision: Adopt Multica as Orchestrator Layer in the Post-Anthropic Stack (2026-04-28)
+
+> [!warning] Ground-truth banner — 2026-12-24 (evolution-agent, unattended stale-knowledge lane)
+> This decision was frozen at 2026-04-28 and is **not reversed by this banner** —
+> the reasoning stands as historical record — but two of its factual premises
+> changed by 2026-12-24 (verified live; see the refresh banner on
+> [[src-multica-managed-agents-platform|Multica Synthesis]] for sources):
+>
+> 1. **License premise partially superseded.** Rationale item 1 cited "Apache 2.0
+>    license — verified from `.goreleaser.yml`". Upstream now ships the
+>    *"Multica License"*: Apache 2.0 base text **plus** additional conditions
+>    (hosted/embedded service for third parties requires a commercial license;
+>    GitHub `spdx_id: NOASSERTION`). Internal self-host use — exactly this
+>    decision's deployment model — remains free under the license, so the
+>    decision's core scenario table still holds, but the "plain Apache 2.0"
+>    framing and any redistribution/SaaS plans built on it need re-checking.
+> 2. **Deployment premise gone from this box.** `/home/jfortin/.multica` is absent
+>    (probe 2026-12-24) and the cited operator-memory file no longer exists.
+>    The hub's live orchestration plane is sovereign-os + OpenClaw. The
+>    decision's Reversibility section anticipated exactly this class of event
+>    ("Multica becomes unsuitable / daemon proves too brittle"); what the record
+>    shows is the install ceasing to exist on this host rather than a documented
+>    reversal — surfaced for operator review, not auto-promoted.
+>
+> Also note the supported-CLI list grew 10 → 31 and Gemini CLI was removed
+> upstream (2026-12-24 README); the April-era CLI enumeration below is
+> historical. April text retained verbatim per adding ≠ discarding.
 
 ## Summary
 
