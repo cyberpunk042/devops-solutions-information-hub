@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-09
-updated: 2026-12-24
+updated: 2026-12-25
 sources:
   - id: note-operator-directive-2026-12-21-openarms-deprecated
     type: note
@@ -266,6 +266,7 @@ On context management, AI-DLC takes the opposite tack from this vault's compacti
 - FEEDS INTO: [[wiki-backlog-pattern|Wiki Backlog Pattern]] (when wiki pages are spec artifacts, the wiki IS the spec system)
 - BUILDS ON: [[src-openspec-spec-driven-development-framework|Synthesis: OpenSpec — Spec-Driven Development Framework]] (primary new source: delta specs, OPSX fluid actions, dependency graph model)
 - RELATES TO: [[src-aidlc-aws-driven-development-lifecycle|Synthesis — AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)]] (methodology-as-markdown SDD variant; Never Vibe Code; file-based question artifacts)
+- COMPARES TO: [[cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec|Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]] (2026-12-25 layered addition — the four primary source syntheses cross-compared on the enforcement spectrum; refines this page's convergence finding)
 
 ## Backlinks
 
@@ -279,6 +280,8 @@ On context management, AI-DLC takes the opposite tack from this vault's compacti
 [[wiki-backlog-pattern|Wiki Backlog Pattern]]
 [[Synthesis: OpenSpec — Spec-Driven Development Framework]]
 [[src-aidlc-aws-driven-development-lifecycle|Synthesis — AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)]]
+[[Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]]
+[[cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec|AI-DLC vs BMAD-METHOD vs Spec Kit vs OpenSpec — The Spec-Driven Development Framework Family]]
 [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 [[stage-gate-operational-decisions|Decision — Stage-Gate Operational Decisions]]
 [[methodology-framework|Methodology Framework]]

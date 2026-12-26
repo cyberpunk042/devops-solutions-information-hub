@@ -12,7 +12,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-25
 last_reviewed: 2026-12-18
 sources:
   - id: src-fission-ai-openspec
@@ -89,6 +89,7 @@ tags: [synthesis, openspec, opsx, spec-driven-development, sdd, delta-specs, bro
 
 ## Relationships
 
+- COMPARES TO: [[cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec|Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]] (2026-12-25 four-framework enforcement-spectrum comparison)
 - RELATES TO: [[spec-driven-development|Spec-Driven Development]]
 - COMPARES TO: [[src-github-spec-kit|Synthesis — GitHub Spec Kit]]
 - COMPARES TO: [[src-aidlc-aws-driven-development-lifecycle|Synthesis — AWS AI-DLC]]
@@ -98,6 +99,7 @@ tags: [synthesis, openspec, opsx, spec-driven-development, sdd, delta-specs, bro
 
 ## Backlinks
 
+[[Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]]
 [[spec-driven-development|Spec-Driven Development]]
 [[src-github-spec-kit|Synthesis — GitHub Spec Kit]]
 [[Synthesis — AWS AI-DLC]]

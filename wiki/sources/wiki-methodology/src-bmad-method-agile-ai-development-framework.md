@@ -12,7 +12,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-25
 last_reviewed: 2026-12-18
 sources:
   - id: src-bmad-code-orgbmad-method
@@ -134,6 +134,7 @@ The raw capture's explanatory docs are Czech translations (en originals exist up
 
 ## Relationships
 
+- COMPARES TO: [[cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec|Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]] (2026-12-25 four-framework enforcement-spectrum comparison; BMAD = governance-heavyweight)
 - COMPARES TO: [[src-github-spec-kit|Synthesis — GitHub Spec Kit]] (tooling peer; constitution vs persona-guided process)
 - COMPARES TO: [[src-aidlc-aws-driven-development-lifecycle|Synthesis — AWS AI-DLC]] (methodology-only opposite; ADRs ≈ "Never Vibe Code")
 - COMPARES TO: [[src-fission-ai-openspec|Synthesis — Fission-AI OpenSpec]] (delta specs vs correct-course for spec evolution)
@@ -143,6 +144,7 @@ The raw capture's explanatory docs are Czech translations (en originals exist up
 
 ## Backlinks
 
+[[Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]]
 [[src-github-spec-kit|Synthesis — GitHub Spec Kit]]
 [[Synthesis — AWS AI-DLC]]
 [[src-fission-ai-openspec|Synthesis — Fission-AI OpenSpec]]

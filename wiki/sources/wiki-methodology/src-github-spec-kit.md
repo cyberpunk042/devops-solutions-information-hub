@@ -13,7 +13,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-25
 last_reviewed: 2026-12-18
 sources:
   - id: src-github-spec-kit
@@ -124,6 +124,7 @@ The extension catalog is effectively a map of SDD's unresolved problems: ~10 ext
 
 ## Relationships
 
+- COMPARES TO: [[cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec|Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]] (2026-12-25 four-framework enforcement-spectrum comparison; Spec Kit = spec-as-generator pole)
 - RELATES TO: [[spec-driven-development|Spec-Driven Development]]
 - COMPARES TO: [[src-aidlc-aws-driven-development-lifecycle|Synthesis — AWS AI-DLC]]
 - RELATES TO: [[src-fowler-structured-prompt-driven-development-spdd|Synthesis — Thoughtworks SPDD]]
@@ -133,6 +134,7 @@ The extension catalog is effectively a map of SDD's unresolved problems: ~10 ext
 
 ## Backlinks
 
+[[Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]]
 [[spec-driven-development|Spec-Driven Development]]
 [[Synthesis — AWS AI-DLC]]
 [[Synthesis — Thoughtworks SPDD]]

@@ -9,7 +9,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-25
 layer: 1
 sources:
   - id: src-awslabs-aidlc-workflows
@@ -312,6 +312,7 @@ AIDLC's "minimum viable input" before kicking off:
 ## Relationships
 
 - DERIVED FROM: [[src-awslabs-aidlc-workflows|awslabs/aidlc-workflows GitHub Repository]]
+- COMPARES TO: [[cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec|Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]] (2026-12-25 four-framework enforcement-spectrum comparison; AI-DLC = zero-install pole)
 - COMPARES TO: [[model-methodology|Model — Methodology]] (the wiki's own methodology framework — the central comparison axis)
 - COMPARES TO: [[model-sfif-architecture|Model — SFIF and Architecture]] (AIDLC's three phases parallel SFIF's project-lifecycle stages)
 - COMPARES TO: [[src-bmad-method-agile-ai-development-framework|Synthesis: BMAD-METHOD]] (another multi-agent methodology — converging structural patterns)
@@ -327,6 +328,7 @@ AIDLC's "minimum viable input" before kicking off:
 ## Backlinks
 
 [[awslabs/aidlc-workflows GitHub Repository]]
+[[Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]]
 [[model-methodology|Model — Methodology]]
 [[model-sfif-architecture|Model — SFIF and Architecture]]
 [[src-bmad-method-agile-ai-development-framework|Synthesis: BMAD-METHOD]]

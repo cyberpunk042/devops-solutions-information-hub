@@ -9,7 +9,7 @@ status: synthesized
 confidence: low
 maturity: seed
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-25
 layer: 1
 sources:
   - id: src-ijin-aidlc-cc-plugin
@@ -179,6 +179,7 @@ The author skipped upstream v0.1.3 (bug fix reverted, net zero rule changes) and
 ## Relationships
 
 - DERIVED FROM: [[src-ijin-aidlc-cc-plugin|ijin/aidlc-cc-plugin GitHub Repository]]
+- COMPARES TO: [[cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec|Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]] (2026-12-25; the plugin-port Q&A divergence is the fidelity natural experiment in it)
 - BUILDS ON: [[src-aidlc-aws-driven-development-lifecycle|Synthesis — AWS AI-DLC: AI-Driven Development Lifecycle]] (upstream — this is the canonical reference)
 - COMPARES TO: [[src-aidlc-aws-driven-development-lifecycle|AWS AI-DLC]] (the central comparison axis — divergence on Q&A model is the headline)
 - COMPARES TO: [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]] (the plugin uses Claude Code skills as the implementation substrate)
@@ -188,6 +189,7 @@ The author skipped upstream v0.1.3 (bug fix reverted, net zero rule changes) and
 ## Backlinks
 
 [[ijin/aidlc-cc-plugin GitHub Repository]]
+[[Comparison — SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec]]
 [[Synthesis — AWS AI-DLC: AI-Driven Development Lifecycle]]
 [[AWS AI-DLC]]
 [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
