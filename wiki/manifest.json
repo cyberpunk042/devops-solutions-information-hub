@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-26T21:27:11.358346+00:00",
+  "generated": "2026-12-26T22:11:48.609130+00:00",
   "stats": {
-    "pages": 1370,
+    "pages": 1371,
     "domains": 27,
     "sources": 351,
     "comparisons": 15,
-    "relationships": 4855,
-    "tags_unique": 4716,
+    "relationships": 4858,
+    "tags_unique": 4718,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
       "2": 133,
-      "1": 244,
+      "1": 245,
       "4": 90,
       "0": 4,
       "spine": 87
     },
     "maturity": {
-      "seed": 479,
+      "seed": 480,
       "growing": 348,
       "mature": 23
     }
@@ -43979,6 +43979,62 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-26-three-lines-defense-live-carrier-probe.md",
+      "slug": "log/2026-12-26-three-lines-defense-live-carrier-probe",
+      "title": "Three Lines of Defense \u2014 live enforcement carrier probe (2026-12-26)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "log",
+        "evidence",
+        "three-lines-of-defense",
+        "immune-system",
+        "enforcement",
+        "live-carrier",
+        "evolution-agent",
+        "registry-hygiene"
+      ],
+      "sources": [
+        {
+          "id": "read-only-host-probe-2026-12-26",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "ls ~ project dirs + systemctl + crates grep + curl localhost:8081/8083 (read-only)",
+          "description": "Read-only probes 2026-12-26 ~22:2x UTC on ai-workstation: ~/OpenFleet ~/openfleet ~/OpenArms ~/openarms ~/AICP ~/devops-control-plane ~/devops-expert-local-ai ALL absent; sovereign-gatewayd active with SOVEREIGN_GATEWAY_AGENTIC=1 + SOVEREIGN_GATEWAY_MODEL=/mnt/vault/models/smollm2-1.7b-instruct; :8081 ollama BitNet ggml-model-i2_s.gguf; :8083 vLLM gpu-oracle Qwen4-35B-A3B-NVFP4 (524288 ctx); three-card fleet (RTX PRO 6000 Blackwell + 5090 + 4090), 245 GB RAM; sovereign-os HEAD d9872b29."
+        },
+        {
+          "id": "sovereign-os-crates-grep-2026-12-26",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "crates/*/Cargo.toml descriptions + crates/sovereign-gatewayd/src/lib.rs",
+          "description": "Live Line-1/2/3 carriers found by crates grep at HEAD d9872b29: sovereign-zfs-commit-gate (M040, 'Every agent write goes through this gate'), sovereign-trust-boundaries (M014, 4 trust zones + A/B/C/D sandbox ladder), sovereign-fs-boundary (E0123), sovereign-network-boundary (E0124, 5-rung ladder), sovereign-agent-loop + gatewayd agentic.rs (SDD-712), safety spine inside gatewayd lib.rs (SDD-206, prompt screening + secret/PII redaction, GuardConfig runtime policy, process-lifetime tallies on /metrics), sovereign-eval-plane (M048, eval-gate >= 80 for LoRA promotion), sovereign-skill-library (M016 Voyager-style), sovereign-anti-min-api + sovereign-auditor-api running services. No 'doctor' or 'immune' crate exists \u2014 the 30s doctor cycle has no live crate counterpart."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "Three Lines of Defense \u2014 Immune System for Agent Quality"
+        },
+        {
+          "verb": "CONTEXT",
+          "target": "Deterministic Shell \u2014 live instance probe"
+        },
+        {
+          "verb": "CONTEXT",
+          "target": "Ecosystem Feedback Loop \u2014 live carrier probe"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-26-tier-context-depth-live-instance-probe.md",
       "slug": "log/2026-12-26-tier-context-depth-live-instance-probe",
       "title": "Evidence log \u2014 2026-12-26 tier-based-context-depth live-instance probe (sovereign-os ground truth)",
@@ -44354,8 +44410,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T16:13:37-0500",
-      "updated": "2026-12-26T16:13:37-0500",
+      "created": "2026-12-26T16:58:37-0500",
+      "updated": "2026-12-26T16:58:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46538,8 +46594,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T16:13:37-0500",
-      "updated": "2026-12-26T16:13:37-0500",
+      "created": "2026-12-26T16:58:37-0500",
+      "updated": "2026-12-26T16:58:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -54950,8 +55006,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-15",
-      "last_reviewed": "",
+      "updated": "2026-12-26",
+      "last_reviewed": "2026-12-26",
       "tags": [
         "immune-system",
         "three-lines-defense",
@@ -54963,6 +55019,12 @@
         "pattern"
       ],
       "sources": [
+        {
+          "id": "three-lines-live-carrier-probe-2026-12-26",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-26-three-lines-defense-live-carrier-probe.md",
+          "description": "Read-only 2026-12-26 probe: OpenFleet/OpenArms/AICP/devops-control-plane dirs absent; live Line-1/2/3 carriers located in sovereign-os (zfs-commit-gate, trust-boundaries, fs/network boundaries, gateway safety spine SDD-206, eval-plane, agent-loop step cap) + serving plane re-confirmed; honest negative \u2014 no live doctor-cycle crate."
+        },
         {
           "id": "openfleet-immune",
           "type": "observation",
@@ -87159,8 +87221,8 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 205,
-      "relationship_count": 76
+      "page_count": 206,
+      "relationship_count": 79
     },
     "hardware": {
       "page_count": 1,
@@ -88854,6 +88916,7 @@
       "lessons/03_validated/enforcement-compliance/enforcement-must-be-mindful-hard-blocks-need-justified-bypass",
       "lessons/03_validated/enforcement-compliance/infrastructure-enforcement-proves-instructions-fail",
       "lessons/04_principles/hypothesis/infrastructure-over-instructions-for-process-enforcement",
+      "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/01_drafts/block-with-reason-and-justified-escalation",
@@ -90219,6 +90282,7 @@
       "log/2026-12-23-opencode-skill-format",
       "log/2026-12-23-routing-integration-first-week-STUB",
       "log/2026-12-26-harness-contract-compliance-suite",
+      "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "spine/standards/note-page-standards"
     ],
     "contract": [
@@ -92159,6 +92223,7 @@
     "immune-system": [
       "comparisons/openarms-vs-openfleet-enforcement",
       "domains/devops/immune-system-rules",
+      "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "patterns/03_validated/enforcement/three-lines-of-defense-immune-system-for-agent-quality",
       "sources/ecosystem-projects/src-openarms-openfleet-scan-2026-04-12",
       "sources/ecosystem-projects/src-openfleet-fleet-architecture",
@@ -96317,7 +96382,8 @@
       "patterns/03_validated/knowledge/tier-based-context-depth-trust-earned-through-approval-rates"
     ],
     "three-lines-of-defense": [
-      "lessons/01_drafts/contributed/defense-layer-progression-is-expensive"
+      "lessons/01_drafts/contributed/defense-layer-progression-is-expensive",
+      "log/2026-12-26-three-lines-defense-live-carrier-probe"
     ],
     "adoption": [
       "lessons/01_drafts/contributed/defense-layer-progression-is-expensive",
@@ -100532,6 +100598,7 @@
       "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
       "log/2026-12-26-model-weights-manifest-first-inventory",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
+      "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -100569,7 +100636,8 @@
       "log/2026-12-26-harness-contract-compliance-suite"
     ],
     "registry-hygiene": [
-      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe"
+      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
+      "log/2026-12-26-three-lines-defense-live-carrier-probe"
     ],
     "hf-verified": [
       "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe"
@@ -100585,6 +100653,12 @@
     ],
     "symbolic-plan": [
       "log/2026-12-26-plan-execute-review-live-instance-probe"
+    ],
+    "evidence": [
+      "log/2026-12-26-three-lines-defense-live-carrier-probe"
+    ],
+    "live-carrier": [
+      "log/2026-12-26-three-lines-defense-live-carrier-probe"
     ],
     "tier-based-context-depth": [
       "log/2026-12-26-tier-context-depth-live-instance-probe"
@@ -109664,6 +109738,12 @@
       ]
     },
     {
+      "target": "Deterministic Shell \u2014 live instance probe",
+      "referenced_by": [
+        "Three Lines of Defense \u2014 live enforcement carrier probe (2026-12-26)"
+      ]
+    },
+    {
       "target": "Directive Cluster",
       "referenced_by": [
         "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table",
@@ -109935,6 +110015,12 @@
         "T078 \u2014 Author spawn-protocol-generic-agent-sdk (the first runtime spawn protocol; foundation for OpenClaw/OpenArms/Hermes variants)",
         "Pattern \u2014 Spawn protocol for the generic Claude Agent SDK runtime: bridge a Per-Project Assistant Profile to a running assistant on `claude-agent-sdk` / `claude -p` (tool-agnostic Profile \u2192 concrete SDK consumption points)",
         "Pattern \u2014 Spawn protocol for Multica: bridge a Per-Project Assistant Profile to a running Assistant instance on Multica's 10-CLI daemon (operator-adopted runtime)"
+      ]
+    },
+    {
+      "target": "Ecosystem Feedback Loop \u2014 live carrier probe",
+      "referenced_by": [
+        "Three Lines of Defense \u2014 live enforcement carrier probe (2026-12-26)"
       ]
     },
     {

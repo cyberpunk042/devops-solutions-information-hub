@@ -16,8 +16,13 @@ instances:
   - {'page': 'Infrastructure Enforcement Proves Instructions Fail', 'context': 'Structural prevention (Line 1) proven by OpenArms hooks — 75% → 0% stage violations'}
   - {'page': 'Agent Failure Taxonomy — Seven Classes of Behavioral Failure', 'context': '6 behavioral failure classes that Line 2 (detection) and Line 3 (correction) address'}
 created: 2026-04-12
-updated: 2026-04-15
+updated: 2026-12-26
+last_reviewed: 2026-12-26
 sources:
+  - id: three-lines-live-carrier-probe-2026-12-26
+    type: wiki
+    file: wiki/log/2026-12-26-three-lines-defense-live-carrier-probe.md
+    description: "Read-only 2026-12-26 probe: OpenFleet/OpenArms/AICP/devops-control-plane dirs absent; live Line-1/2/3 carriers located in sovereign-os (zfs-commit-gate, trust-boundaries, fs/network boundaries, gateway safety spine SDD-206, eval-plane, agent-loop step cap) + serving plane re-confirmed; honest negative — no live doctor-cycle crate."
   - id: openfleet-immune
     type: observation
     file: raw/articles/openfleet-immune-system.md
@@ -45,6 +50,29 @@ tags: [immune-system, three-lines-defense, enforcement, detection, correction, q
 ---
 
 # Three Lines of Defense — Immune System for Agent Quality
+
+> [!warning] Ecosystem-membership + live-carrier banner — 2026-12-26 (evolution-agent, unattended)
+> All three named Instances below (OpenFleet, OpenArms, AICP) are **historical**:
+> `~/OpenFleet`, `~/OpenArms`, `~/AICP`, `~/devops-control-plane` are confirmed
+> absent from ai-workstation (read-only probe 2026-12-26, evidence log
+> [[2026-12-26-three-lines-defense-live-carrier-probe|Three Lines of Defense — live enforcement carrier probe]]),
+> per operator directive 2026-12-21 (verbatim, sacrosanct): *"it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*
+> (`raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`).
+> The pattern itself is **executor-agnostic and affirmed** — its live carriers on
+> this host (sovereign-os HEAD d9872b29): **Line 1 (prevention)** is dense —
+> `sovereign-zfs-commit-gate` ("Every agent write goes through this gate"),
+> `sovereign-trust-boundaries` (4 trust zones + A/B/C/D sandbox ladder),
+> `sovereign-fs-boundary` / `sovereign-network-boundary` (E0123/E0124), and the
+> gateway safety spine (SDD-206: input screening + secret/PII redaction, runtime
+> GuardConfig). **Line 2 (detection)** is partial — safety-spine tallies on
+> `/metrics`, `sovereign-eval-plane` (eval-gate ≥ 80 for LoRA promotion), running
+> anti-min/auditor API services, and this hub's 0-error post-chain — but **no
+> doctor-cycle crate exists**: the 30s in-loop doctor is history, not ported.
+> **Line 3 (correction)** survives as tier demotion + agent-loop step cap /
+> repeat-guard (`sovereign-agent-loop`, gatewayd `agentic.rs` SDD-712), not as the
+> TEACH/COMPACT/PRUNE ladder. All historical Instance text below is retained
+> verbatim as design evidence (adding≠discarding).
 
 ## Summary
 
@@ -169,6 +197,7 @@ Key design principle: "seeing the pattern does not break the pattern — it's fo
 - RELATES TO: [[claude-md-structural-patterns|CLAUDE.md Structural Patterns for Agent Compliance]]
 - RELATES TO: [[ecosystem-feedback-loop-wiki-as-source-of-truth|Ecosystem Feedback Loop — Wiki as Source of Truth]]
 - FEEDS INTO: [[methodology-adoption-guide|Methodology Adoption Guide]]
+- INSTANTIATED BY (live carrier, 2026-12-26): [[2026-12-26-three-lines-defense-live-carrier-probe|Three Lines of Defense — live enforcement carrier probe]] — sovereign-os Line-1 density (zfs-commit-gate, trust-boundaries, safety spine) + honest partial Lines 2-3
 
 ## Backlinks
 
@@ -195,6 +224,7 @@ Key design principle: "seeing the pattern does not break the pattern — it's fo
 [[structured-context-is-proto-programming-for-ai-agents|Structured Context Is Proto-Programming for AI Agents]]
 [[src-openfleet-fleet-architecture|Synthesis — OpenFleet Fleet Architecture — Immune System, Dispatch, and Tiers]]
 [[src-openarms-lesson-hook-protects-operator-during-runs|The Pre-Write Hook Prevents Operator-Claude from Racing the Running Agent on Backlog Files]]
+[[2026-12-26-three-lines-defense-live-carrier-probe|Three Lines of Defense — live enforcement carrier probe (2026-12-26)]]
 [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]]
 [[tier-based-context-depth-trust-earned-through-approval-rates|Tier-Based Context Depth — Trust Earned Through Approval Rates]]
 [[validation-matrix-test-suite-for-context-injection|Validation Matrix — Test Suite for Context Injection]]
