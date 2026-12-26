@@ -100,6 +100,18 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > (Nanbeige4.3-3B base)), microsoft BitNet 2B,
 > Spectra TriLM, OpenThinker, HyenaDNA/Evo/ESMFold.
 > See `wiki/config/model-catalog/VERIFICATION-LOG.md`.
+>
+> **2026-12-26 (sixth same-day pass): Gemma-4 upstream family re-verified live.**
+> The July-2026 "'Gemma 4' does not exist — name misremembered" verdict is now
+> definitively stale: HF-API probes 2026-12-26 show the full `google/` Gemma-4
+> family live — gemma-4-E2B-it (sha 4adf1574, ~2.25M dl), gemma-4-E4B-it
+> (sha 4ecc2ba6, ~3.12M dl), gemma-4-12B-it (sha 43c9d014, ~1.37M dl),
+> gemma-4-31B-it (sha 842da379, ~4.39M dl) — and the `gemma-4-litert-2b` source
+> repo (litert-community/gemma-4-E2B-it-litert-lm) remains live (sha c6a1202a,
+> ~2.22M dl, base google/gemma-4-E2B-it, quantized). The registry entry keeps
+> `unverified` (orchestration-target promotion guard — promotion stays with human
+> review); evidence card:
+> `wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md`.
 
 ## Summary
 

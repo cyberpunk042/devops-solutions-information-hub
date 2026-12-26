@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T18:25:57.995779+00:00",
+  "generated": "2026-12-26T19:12:17.592027+00:00",
   "stats": {
-    "pages": 1367,
+    "pages": 1368,
     "domains": 27,
     "sources": 351,
     "comparisons": 15,
     "relationships": 4850,
-    "tags_unique": 4712,
+    "tags_unique": 4713,
     "layers": {
       "3": 9,
       "5": 40,
@@ -14350,7 +14350,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -14391,6 +14391,12 @@
           "type": "observation",
           "file": "/etc/sovereign-os/active-runtime-profile",
           "description": "Read-only re-probe 2026-12-25 04:4x UTC: active profile, gateway /v1/models :8081-:8085, ps identities, vault Bonsai/dspark dirs, production gateway :8787 binary + route-limit probes."
+        },
+        {
+          "id": "probe-gemma4-family-2026-12-26",
+          "type": "observation",
+          "file": "wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md",
+          "description": "Read-only probe 2026-12-26 ~19:2x UTC: HF-API live Gemma-4 family verification (google/gemma-4-{E2B,E4B,12B,31B}-it + litert-community E2B LiteRT artifact), gemma4-dual-agent-candidate profile staging state, serving-plane re-verification, vault absence of Gemma4 weights."
         }
       ],
       "layer": 2,
@@ -43579,6 +43585,47 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md",
+      "slug": "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
+      "title": "Ground-truth probe \u2014 Gemma-4 family upstream verification + gemma4-dual-agent-candidate staging state (2026-12-26)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "ground-truth",
+        "sovereign-os",
+        "gemma4",
+        "model-catalog",
+        "evolution-agent",
+        "probe",
+        "hf-api"
+      ],
+      "sources": [
+        {
+          "id": "hf-api-gemma4-2026-12-26",
+          "type": "observation",
+          "url": "https://huggingface.co/api/models/google/gemma-4-31B-it",
+          "description": "HF-API live probes (https://huggingface.co/api/models/...) 2026-12-26 ~19:2x UTC for google/gemma-4-{E2B,E4B,12B,31B}-it, litert-community/gemma-4-E2B-it-litert-lm; system python3, no venv."
+        },
+        {
+          "id": "sovereign-os-readonly-2026-12-26",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "profiles/orchestration/",
+          "description": "Read-only probe of ai-workstation 2026-12-26: /etc/sovereign-os/active-runtime-profile, profiles/orchestration/ listing, docs/evaluations/gemma4-dual-candidate-2026-12-25.md, models/catalog.yaml Gemma4 entries, gateway /v1/models :8081-:8085, ps, nvidia-smi, /mnt/vault/models listing. Nothing mutated."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-26-harness-contract-compliance-suite.md",
       "slug": "log/2026-12-26-harness-contract-compliance-suite",
       "title": "T056 fill pass \u2014 Harness Contract compliance suite enumerated (12 tests) + \u00a72/\u00a73/\u00a76 doc refresh",
@@ -44191,8 +44238,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T13:13:37-0500",
-      "updated": "2026-12-26T13:13:37-0500",
+      "created": "2026-12-26T13:58:37-0500",
+      "updated": "2026-12-26T13:58:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46375,8 +46422,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T13:13:37-0500",
-      "updated": "2026-12-26T13:13:37-0500",
+      "created": "2026-12-26T13:58:37-0500",
+      "updated": "2026-12-26T13:58:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -86969,7 +87016,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 203,
+      "page_count": 204,
       "relationship_count": 76
     },
     "hardware": {
@@ -87564,6 +87611,7 @@
       "backlog/epics/milestone-sain01/e110-model-catalog",
       "backlog/milestones/sain-01-sovereign-node",
       "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni",
+      "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "sources/src-openaigpt-oss"
     ],
     "ling-2-6-flash": [
@@ -89734,6 +89782,7 @@
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
+      "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/ops/BACKLOG",
@@ -93792,6 +93841,7 @@
     ],
     "gemma4": [
       "domains/ai-models/local-llm-quantization",
+      "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "sources/tools-integration/src-gemma4-searxng-openclaw"
     ],
     "consumer-hardware": [
@@ -93883,6 +93933,7 @@
       "domains/ai-models/src-sovereign-complexity-routing-family",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
+      "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
@@ -100323,6 +100374,7 @@
       "log/2026-12-23-inventory-models-script-verification",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
+      "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "log/2026-12-26-model-weights-manifest-first-inventory",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "spine/references/model-weights-manifest"
@@ -100343,11 +100395,15 @@
     "probe": [
       "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
+      "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe"
     ],
     "wikiops": [
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe"
+    ],
+    "hf-api": [
+      "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe"
     ],
     "t056": [
       "log/2026-12-26-harness-contract-compliance-suite"

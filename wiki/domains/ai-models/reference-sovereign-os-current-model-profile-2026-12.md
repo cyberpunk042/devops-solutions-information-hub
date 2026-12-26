@@ -9,7 +9,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-26
 sources:
   - id: sovereign-os-repo-live-2026-12-21
     type: observation
@@ -29,6 +29,10 @@ sources:
     type: observation
     file: "/etc/sovereign-os/active-runtime-profile"
     description: "Read-only re-probe 2026-12-25 04:4x UTC: active profile, gateway /v1/models :8081-:8085, ps identities, vault Bonsai/dspark dirs, production gateway :8787 binary + route-limit probes."
+  - id: probe-gemma4-family-2026-12-26
+    type: observation
+    file: wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md
+    description: "Read-only probe 2026-12-26 ~19:2x UTC: HF-API live Gemma-4 family verification (google/gemma-4-{E2B,E4B,12B,31B}-it + litert-community E2B LiteRT artifact), gemma4-dual-agent-candidate profile staging state, serving-plane re-verification, vault absence of Gemma4 weights."
 tags: [ai-models, sovereign-os, sain-01, model-routing, qwen4, gpt-oss, nemotron, bitnet, bge, runtime-profile, live-ground-truth]
 ---
 
@@ -46,7 +50,8 @@ vLLM oracle :8083 + GGUF llama.cpp logic :8082 — i.e. the box is live on the
 candidate profile; the gpt-oss/Nemotron names came from stale static IaC env
 files, not from running processes.** Also serving: BitNet b1.58 (pulse/CPU),
 and BGE-M3 + reranker (embed/rerank on the 4090 eGPU). The profile catalog has
-grown to 30 orchestration profiles across the qwen4/qwen38/qwythos/deepseek/GLM
+grown to 31 orchestration profiles (2026-12-26: +gemma4-dual-agent-candidate,
+staged-not-activated) across the qwen4/qwen38/qwythos/deepseek/GLM/gemma4
 families — all post-dating the hub's 2026-07-02 handwritten routing catalog,
 whose doctrine (task × hardware tier) stands but whose concrete entries are
 superseded for live routing. **Operator quality verdict (2026-12-21): gpt-oss-120b
@@ -136,6 +141,27 @@ to `/v1/chat/completions` returns 200 (32 MiB cap on generation routes) while
 is byte-identical to the repo's release build. See
 [[src-gateway-large-context-transport-correction-2026-12-24|Gateway large-context
 transport correction (2026-12-24)]] for the full evidence card.
+
+**Re-verification 2026-12-26 (evolution-agent, on the box + HF-API):** serving
+plane unchanged from the 2026-12-24/25 rows — all five tiers still the same
+processes (pids 5656/5658/5660/5711/5713, started 2026-12-24 09:02), `/v1/models`
+answers BitNet / gpu-logic / gpu-oracle Qwen4 NVFP4 / BGE-M3 / bge-reranker;
+`/etc/sovereign-os/active-runtime-profile` still `qwen4-nvfp4-dual-candidate`;
+three-card fleet unchanged (nvidia-smi); ~/sovereign-os HEAD still d9872b29.
+**One new fact:** `profiles/orchestration/` now holds **31 YAMLs** — the new
+`gemma4-dual-agent-candidate` (untracked on disk, operator directive 2026-12-25
+"Gemma4 profile") stages Gemma-4 31B BF16 oracle @ 256K target + 26B-A4B QAT Q4_0
+logic @ 256K target, and its eval doc
+(`docs/evaluations/gemma4-dual-candidate-2026-12-25.md`) states explicitly:
+**"Not activated or hardware-qualified"** and "Existing profile stays active."
+Gemma4 weights are **not yet on the vault** (`/mnt/vault/models` carries no
+Gemma4 dir — the profile's `model_path`s point at not-yet-downloaded artifacts).
+Same-day HF-API probes also confirm the live Gemma-4 upstream family
+(`google/gemma-4-{E2B,E4B,12B,31B}-it` all live, 1.2M–4.4M downloads) — see the
+evidence card
+[[2026-12-26-gemma4-family-upstream-and-candidate-staging-probe|Gemma-4 family
+upstream + candidate staging probe (2026-12-26)]]. Evidence:
+wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md.
 
 **Standing rule: "what is serving" ≠ "what is good."** As of the late
 2026-12-21 re-verification the serving plane has already converged toward the
@@ -227,7 +253,7 @@ in what answers requests. **Lesson: for serving state, probe processes and
 Gateway exposes tiers by ROLE, never by card. The `as-deployed` orchestration
 profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
 
-## The current profile family (30 orchestration profiles, 2026-12)
+## The current profile family (31 orchestration profiles, 2026-12)
 
 `profiles/orchestration/` in sovereign-os now spans these families (the hub's
 2026-07 catalog predates all of them):
@@ -241,6 +267,10 @@ profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
 - **glm** — oracle-glm.
 - **focus variants** — coding-focus, thinking-focus, hybrid-coding-thinking,
   full-orchestration, full-hybrid, frontier-multifile-specialist.
+- **gemma4** — dual-agent-candidate (31B BF16 oracle + 26B-A4B QAT Q4_0 logic,
+  both @ 256K targets; on disk since 2026-12-25, **not activated or
+  hardware-qualified**, weights not yet on the vault; operator directive
+  2026-12-25 "Gemma4 profile").
 - **baseline** — as-deployed (live tiers), dense-4090 (2-per-card embed+rerank seed).
 
 ## What this supersedes in the hub
