@@ -9,13 +9,37 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-11
-updated: 2026-04-13
+updated: 2026-12-25
 sources:
   - id: pipeline-post
     type: file
     file: tools/pipeline.py
+  - id: note-hub-evolve-ground-truth-post-chain-2026-12-25
+    type: note
+    file: tools/pipeline.py
+    title: Ground-truth probe 2026-12-25 — pipeline post-chain source (6 steps) + host has no .venv
+    ingested: 2026-12-25
 tags: [operations-plan, post-ingestion, validation, pipeline]
 ---
+
+> [!warning] Executor refresh — 2026-12-25 (hub-evolve, layered; history retained verbatim)
+> Two executor facts drifted between this April-2026 plan and today's host:
+> 1. **No `.venv` on this host.** The plan's Prerequisites and completion criteria
+>    assume a venv interpreter; the live convention (hub evolution-agent contract,
+>    rule 3) is **system `python3`** — every step and validation line below should
+>    be read as `python3 -m tools.pipeline …`, never `.venv/bin/python`. Verified
+>    2026-12-25: `.venv/` absent from the hub root.
+> 2. **Post-chain step 6 is not in the current code.** `run_post` in `tools/pipeline.py`
+>    executes five steps (indexes → manifest → validate → relationships-fix +
+>    wikilinks → lint); the plan's "Step 6: Rebuild Layer Indexes" is already folded
+>    into Step 1 (layer indexes are rebuilt alongside domain indexes in the same
+>    `rebuild_all_indexes` / `rebuild_layer_index` pass, now also covering
+>    `comparisons/`, `sources/`, `spine/`, `backlog/`, and `log/`). The 6-step
+>    procedure below remains the operator-facing description; treat Step 6 as part
+>    of Step 1 when executing mechanically.
+> The chain's contract is unchanged: run `python3 -m tools.pipeline post` after ANY
+> wiki change, require 0 validation errors, all steps idempotent, pipeline never
+> mutates page content.
 
 # Operations Plan — Wiki Post-Ingestion Validation
 ## Summary

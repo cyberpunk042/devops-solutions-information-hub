@@ -429,6 +429,7 @@ When adding a new model: create the page via the model-builder skill (`/build-mo
 [[artifact-chains-by-model|Artifact Chains by Methodology Model]]
 [[claude-md-structural-patterns|CLAUDE.md Structural Patterns for Agent Compliance]]
 [[enforcement-hook-patterns|Enforcement Hook Patterns]]
+[[cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec|AI-DLC vs BMAD-METHOD vs Spec Kit vs OpenSpec — The Spec-Driven Development Framework Family]]
 [[adoption-guide|Adoption Guide — How to Use This Wiki's Standards]]
 [[E003-artifact-type-system|Artifact Type System]]
 [[concept-page-standards|Concept Page Standards]]

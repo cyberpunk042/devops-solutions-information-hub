@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-26T00:25:28.886564+00:00",
+  "generated": "2026-12-26T03:25:18.818380+00:00",
   "stats": {
-    "pages": 1350,
+    "pages": 1351,
     "domains": 27,
     "sources": 348,
-    "comparisons": 14,
-    "relationships": 4805,
-    "tags_unique": 4689,
+    "comparisons": 15,
+    "relationships": 4818,
+    "tags_unique": 4692,
     "layers": {
-      "3": 8,
+      "3": 9,
       "5": 40,
       "6": 28,
       "2": 132,
@@ -8767,6 +8767,115 @@
       ]
     },
     {
+      "path": "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec.md",
+      "slug": "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "title": "AI-DLC vs BMAD-METHOD vs Spec Kit vs OpenSpec \u2014 The Spec-Driven Development Framework Family",
+      "type": "comparison",
+      "domain": "wiki-methodology",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "last_reviewed": "",
+      "tags": [
+        "comparison",
+        "sdd",
+        "spec-driven-development",
+        "aidlc",
+        "aws",
+        "bmad",
+        "bmad-method",
+        "spec-kit",
+        "openspec",
+        "opsx",
+        "framework-family",
+        "enforcement-spectrum",
+        "brownfield",
+        "delta-specs",
+        "methodology",
+        "never-vibe-code",
+        "party-mode",
+        "constitution",
+        "progressive-rigor"
+      ],
+      "sources": [
+        {
+          "id": "src-aidlc-aws-driven-development-lifecycle",
+          "type": "wiki",
+          "file": "wiki/sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle.md",
+          "title": "Synthesis \u2014 AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)"
+        },
+        {
+          "id": "src-aidlc-cc-plugin-claude-code-port",
+          "type": "wiki",
+          "file": "wiki/sources/wiki-methodology/src-aidlc-cc-plugin-claude-code-port.md",
+          "title": "Synthesis \u2014 ijin/aidlc-cc-plugin: Community Claude Code Port of AWS AI-DLC (Grain of Salt)"
+        },
+        {
+          "id": "src-bmad-method-agile-ai-development-framework",
+          "type": "wiki",
+          "file": "wiki/sources/wiki-methodology/src-bmad-method-agile-ai-development-framework.md",
+          "title": "Synthesis \u2014 BMAD-METHOD: Build More Architect Dreams"
+        },
+        {
+          "id": "src-github-spec-kit",
+          "type": "wiki",
+          "file": "wiki/sources/wiki-methodology/src-github-spec-kit.md",
+          "title": "Synthesis \u2014 GitHub Spec Kit: The Reference Implementation of Spec-Driven Development"
+        },
+        {
+          "id": "src-fission-ai-openspec",
+          "type": "wiki",
+          "file": "wiki/sources/wiki-methodology/src-fission-ai-openspec.md",
+          "title": "Synthesis \u2014 Fission-AI OpenSpec: Fluid Action-Based SDD with Delta Specs and the OPSX Rebuild"
+        },
+        {
+          "id": "spec-driven-development",
+          "type": "wiki",
+          "file": "wiki/domains/ai-agents/patterns/spec-driven-development.md",
+          "title": "Concept \u2014 Spec-Driven Development (the convergence page this comparison refines)"
+        }
+      ],
+      "layer": 3,
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "SDD Framework Family Comparison",
+        "AI-DLC vs BMAD vs Spec Kit vs OpenSpec",
+        "Comparison \u2014 SDD Frameworks"
+      ],
+      "relationships": [
+        {
+          "verb": "COMPARES TO",
+          "target": "Synthesis \u2014 AWS AI-DLC"
+        },
+        {
+          "verb": "COMPARES TO",
+          "target": "Synthesis \u2014 BMAD-METHOD"
+        },
+        {
+          "verb": "COMPARES TO",
+          "target": "Synthesis \u2014 GitHub Spec Kit"
+        },
+        {
+          "verb": "COMPARES TO",
+          "target": "Synthesis \u2014 Fission-AI OpenSpec"
+        },
+        {
+          "verb": "COMPARES TO",
+          "target": "Synthesis \u2014 AI-DLC Claude Code Port"
+        },
+        {
+          "verb": "REFINES",
+          "target": "Spec-Driven Development"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Methodology Framework"
+        }
+      ]
+    },
+    {
       "path": "comparisons/cmp-wall-vs-write-vs-tetragon-for-perimeter.md",
       "slug": "comparisons/cmp-wall-vs-write-vs-tetragon-for-perimeter",
       "title": "wall(1) vs write(1) vs Tetragon eBPF \u2014 Operator-Perimeter Mechanisms",
@@ -12804,7 +12913,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-08",
-      "updated": "2026-12-21",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "openfleet",
@@ -12826,6 +12935,14 @@
           "path": "CLAUDE.md",
           "title": "OpenFleet \u2014 Local Project Documentation",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "note-ground-truth-openfleet-absent-2026-12-25",
+          "type": "observation",
+          "project": "openfleet",
+          "path": "~/openfleet",
+          "description": "Read-only filesystem probe 2026-12-25: ~/openfleet (and case variants) absent from ai-workstation; live ecosystem anchors are sovereign-os + selfdef.",
+          "ingested": "2026-12-25"
         }
       ],
       "layer": 2,
@@ -13399,7 +13516,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "spec-driven-development",
@@ -13532,6 +13649,10 @@
         {
           "verb": "RELATES TO",
           "target": "Synthesis \u2014 AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)"
+        },
+        {
+          "verb": "COMPARES TO",
+          "target": "Comparison \u2014 SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec"
         }
       ]
     },
@@ -18612,7 +18733,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-11",
-      "updated": "2026-04-13",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "operations-plan",
@@ -18625,6 +18746,13 @@
           "id": "pipeline-post",
           "type": "file",
           "file": "tools/pipeline.py"
+        },
+        {
+          "id": "note-hub-evolve-ground-truth-post-chain-2026-12-25",
+          "type": "note",
+          "file": "tools/pipeline.py",
+          "title": "Ground-truth probe 2026-12-25 \u2014 pipeline post-chain source (6 steps) + host has no .venv",
+          "ingested": "2026-12-25"
         }
       ],
       "layer": "",
@@ -20657,7 +20785,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "ingestion",
@@ -20671,6 +20799,13 @@
         "event-driven"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-ground-truth-watcher-sync-probe-2026-12-25",
+          "type": "note",
+          "file": "wiki/log/ops/reports/",
+          "title": "Hub-evolve 2026-12-25 read-only ground-truth probe (watcher daemon + sync config on ai-workstation)",
+          "ingested": "2026-12-25"
+        },
         {
           "id": "src-karpathy-claude-code-10x",
           "type": "youtube-transcript",
@@ -43577,8 +43712,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T19:13:36-0500",
-      "updated": "2026-12-25T19:13:36-0500",
+      "created": "2026-12-25T22:13:36-0500",
+      "updated": "2026-12-25T22:13:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45714,8 +45849,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T19:13:36-0500",
-      "updated": "2026-12-25T19:13:36-0500",
+      "created": "2026-12-25T22:13:36-0500",
+      "updated": "2026-12-25T22:13:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -77393,7 +77528,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-25",
-      "updated": "2026-04-25",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "synthesis",
@@ -77450,6 +77585,10 @@
         },
         {
           "verb": "COMPARES TO",
+          "target": "Comparison \u2014 SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec"
+        },
+        {
+          "verb": "COMPARES TO",
           "target": "Model \u2014 Methodology"
         },
         {
@@ -77503,7 +77642,7 @@
       "status": "synthesized",
       "confidence": "low",
       "created": "2026-04-25",
-      "updated": "2026-04-25",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "synthesis",
@@ -77539,6 +77678,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "ijin/aidlc-cc-plugin GitHub Repository"
+        },
+        {
+          "verb": "COMPARES TO",
+          "target": "Comparison \u2014 SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec"
         },
         {
           "verb": "BUILDS ON",
@@ -77645,7 +77788,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-25",
       "last_reviewed": "2026-12-18",
       "tags": [
         "synthesis",
@@ -77702,6 +77845,10 @@
         "bmad-code-org/BMAD-METHOD"
       ],
       "relationships": [
+        {
+          "verb": "COMPARES TO",
+          "target": "Comparison \u2014 SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec"
+        },
         {
           "verb": "COMPARES TO",
           "target": "Synthesis \u2014 GitHub Spec Kit"
@@ -77822,7 +77969,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-25",
       "last_reviewed": "2026-12-18",
       "tags": [
         "synthesis",
@@ -77868,6 +78015,10 @@
         "OPSX Workflow"
       ],
       "relationships": [
+        {
+          "verb": "COMPARES TO",
+          "target": "Comparison \u2014 SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec"
+        },
         {
           "verb": "RELATES TO",
           "target": "Spec-Driven Development"
@@ -78040,7 +78191,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-25",
       "last_reviewed": "2026-12-18",
       "tags": [
         "synthesis",
@@ -78082,6 +78233,10 @@
         "Spec-Driven Development toolkit"
       ],
       "relationships": [
+        {
+          "verb": "COMPARES TO",
+          "target": "Comparison \u2014 SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec"
+        },
         {
           "verb": "RELATES TO",
           "target": "Spec-Driven Development"
@@ -85696,11 +85851,15 @@
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 558
+      "relationship_count": 559
     },
     "ai-models": {
       "page_count": 54,
       "relationship_count": 174
+    },
+    "wiki-methodology": {
+      "page_count": 9,
+      "relationship_count": 75
     },
     "devops": {
       "page_count": 25,
@@ -85789,10 +85948,6 @@
     "llm": {
       "page_count": 1,
       "relationship_count": 0
-    },
-    "wiki-methodology": {
-      "page_count": 8,
-      "relationship_count": 63
     }
   },
   "tags": {
@@ -87274,6 +87429,7 @@
       "backlog/modules/e012-m002-wiki-assistant-candidate-a",
       "backlog/modules/root-ghostproxy-m002-methodology-layer-decision",
       "backlog/tasks/T070-design-adapter-training-datasets",
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
       "decisions/02_validated/methodology/artifact-system-design-decisions",
       "decisions/02_validated/methodology/methodology-framework-design-decisions",
       "decisions/02_validated/methodology/methodology-stage-extension-decisions",
@@ -89972,6 +90128,7 @@
       "comparisons/cmp-bitnet-vs-fp16-execution-cost",
       "comparisons/cmp-dflash-vs-eagle3-vs-medusa",
       "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni",
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
       "comparisons/cmp-wall-vs-write-vs-tetragon-for-perimeter",
       "comparisons/kimi-k2-6-access-paths-openrouter-ollama-cloud-local",
       "comparisons/llm-wiki-vs-rag",
@@ -90160,6 +90317,106 @@
     ],
     "rtx-pro-6000": [
       "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni"
+    ],
+    "sdd": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "domains/ai-agents/declarative-agent-programming-spectrum-five-layers-spec-skill-context-hook-harness-unified-and-integration-matrix-across-tools",
+      "lessons/01_drafts/build-pipeline-via-sdd-tdd-real-bugs-caught-only-when-tests-execute-actual-renderers",
+      "lessons/01_drafts/layer-up-over-crate-already-shipped-promotion-pattern",
+      "lessons/01_drafts/specs-as-code-source-inverts-hierarchy",
+      "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
+      "runbooks/ux-coherence-failures",
+      "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
+      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
+      "sources/cross-domain/src-2026-05-16-operator-directive-rgp-worker-quality-bar-sdd-tdd-sfif-augment-not-rewrite",
+      "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
+      "sources/tools-integration/src-cavekit-spec-driven-development-claude-code-julius-brussee",
+      "sources/wiki-methodology/src-fission-ai-openspec",
+      "sources/wiki-methodology/src-github-spec-kit"
+    ],
+    "spec-driven-development": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "domains/ai-agents/patterns/spec-driven-development",
+      "lessons/01_drafts/specs-as-code-source-inverts-hierarchy",
+      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
+      "sources/claude-code/src-superpowers-end-of-vibe-coding",
+      "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
+      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure",
+      "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
+      "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
+      "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework",
+      "sources/wiki-methodology/src-fission-ai-openspec",
+      "sources/wiki-methodology/src-github-spec-kit"
+    ],
+    "aidlc": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "domains/ai-agents/patterns/spec-driven-development",
+      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
+      "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle",
+      "sources/wiki-methodology/src-aidlc-cc-plugin-claude-code-port"
+    ],
+    "aws": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "domains/ai-agents/patterns/spec-driven-development",
+      "sources/tools-integration/src-strands-agents-aws-intent-based-tool-design-96-percent-token-reduction"
+    ],
+    "bmad": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "domains/ai-agents/patterns/spec-driven-development",
+      "lessons/02_synthesized/spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts",
+      "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework"
+    ],
+    "bmad-method": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework"
+    ],
+    "spec-kit": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "domains/ai-agents/patterns/spec-driven-development",
+      "lessons/02_synthesized/spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts",
+      "sources/wiki-methodology/src-github-spec-kit"
+    ],
+    "openspec": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "domains/ai-agents/patterns/spec-driven-development",
+      "lessons/02_synthesized/spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts",
+      "sources/wiki-methodology/src-fission-ai-openspec"
+    ],
+    "opsx": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "sources/wiki-methodology/src-fission-ai-openspec"
+    ],
+    "framework-family": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec"
+    ],
+    "enforcement-spectrum": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec"
+    ],
+    "brownfield": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "domains/ai-agents/patterns/spec-driven-development",
+      "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework",
+      "sources/wiki-methodology/src-fission-ai-openspec"
+    ],
+    "delta-specs": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "domains/ai-agents/patterns/spec-driven-development",
+      "sources/wiki-methodology/src-fission-ai-openspec"
+    ],
+    "never-vibe-code": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle"
+    ],
+    "party-mode": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework"
+    ],
+    "constitution": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec",
+      "sources/wiki-methodology/src-github-spec-kit"
+    ],
+    "progressive-rigor": [
+      "comparisons/cmp-sdd-framework-family-aidlc-bmad-spec-kit-openspec"
     ],
     "devops": [
       "comparisons/cmp-wall-vs-write-vs-tetragon-for-perimeter",
@@ -91720,21 +91977,6 @@
     "spectrum-of-abstractions": [
       "domains/ai-agents/declarative-agent-programming-spectrum-five-layers-spec-skill-context-hook-harness-unified-and-integration-matrix-across-tools"
     ],
-    "sdd": [
-      "domains/ai-agents/declarative-agent-programming-spectrum-five-layers-spec-skill-context-hook-harness-unified-and-integration-matrix-across-tools",
-      "lessons/01_drafts/build-pipeline-via-sdd-tdd-real-bugs-caught-only-when-tests-execute-actual-renderers",
-      "lessons/01_drafts/layer-up-over-crate-already-shipped-promotion-pattern",
-      "lessons/01_drafts/specs-as-code-source-inverts-hierarchy",
-      "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
-      "runbooks/ux-coherence-failures",
-      "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
-      "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
-      "sources/cross-domain/src-2026-05-16-operator-directive-rgp-worker-quality-bar-sdd-tdd-sfif-augment-not-rewrite",
-      "sources/cross-domain/src-2026-05-16-rgp-governance-directives-focus-profile-and-cadence-doctrine",
-      "sources/tools-integration/src-cavekit-spec-driven-development-claude-code-julius-brussee",
-      "sources/wiki-methodology/src-fission-ai-openspec",
-      "sources/wiki-methodology/src-github-spec-kit"
-    ],
     "context-injection": [
       "domains/ai-agents/declarative-agent-programming-spectrum-five-layers-spec-skill-context-hook-harness-unified-and-integration-matrix-across-tools",
       "domains/ai-agents/patterns/hooks-lifecycle-architecture",
@@ -92065,29 +92307,6 @@
     "cost-of-rework": [
       "domains/ai-agents/patterns/rework-prevention"
     ],
-    "spec-driven-development": [
-      "domains/ai-agents/patterns/spec-driven-development",
-      "lessons/01_drafts/specs-as-code-source-inverts-hierarchy",
-      "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
-      "sources/claude-code/src-superpowers-end-of-vibe-coding",
-      "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
-      "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure",
-      "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
-      "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
-      "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework",
-      "sources/wiki-methodology/src-fission-ai-openspec",
-      "sources/wiki-methodology/src-github-spec-kit"
-    ],
-    "bmad": [
-      "domains/ai-agents/patterns/spec-driven-development",
-      "lessons/02_synthesized/spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts",
-      "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework"
-    ],
-    "spec-kit": [
-      "domains/ai-agents/patterns/spec-driven-development",
-      "lessons/02_synthesized/spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts",
-      "sources/wiki-methodology/src-github-spec-kit"
-    ],
     "superpowers": [
       "domains/ai-agents/patterns/spec-driven-development",
       "sources/claude-code/src-claude-code-accuracy-tips",
@@ -92105,30 +92324,6 @@
     ],
     "phase-gating": [
       "domains/ai-agents/patterns/spec-driven-development"
-    ],
-    "brownfield": [
-      "domains/ai-agents/patterns/spec-driven-development",
-      "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework",
-      "sources/wiki-methodology/src-fission-ai-openspec"
-    ],
-    "delta-specs": [
-      "domains/ai-agents/patterns/spec-driven-development",
-      "sources/wiki-methodology/src-fission-ai-openspec"
-    ],
-    "openspec": [
-      "domains/ai-agents/patterns/spec-driven-development",
-      "lessons/02_synthesized/spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts",
-      "sources/wiki-methodology/src-fission-ai-openspec"
-    ],
-    "aidlc": [
-      "domains/ai-agents/patterns/spec-driven-development",
-      "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
-      "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle",
-      "sources/wiki-methodology/src-aidlc-cc-plugin-claude-code-port"
-    ],
-    "aws": [
-      "domains/ai-agents/patterns/spec-driven-development",
-      "sources/tools-integration/src-strands-agents-aws-intent-based-tool-design-96-percent-token-reduction"
     ],
     "task-lifecycle": [
       "domains/ai-agents/patterns/task-lifecycle-stage-gating"
@@ -106237,9 +106432,6 @@
     "technical-environment-document": [
       "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle"
     ],
-    "never-vibe-code": [
-      "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle"
-    ],
     "question-answer-flow": [
       "sources/wiki-methodology/src-aidlc-aws-driven-development-lifecycle"
     ],
@@ -106274,9 +106466,6 @@
     "machine-specification": [
       "sources/wiki-methodology/src-awesome-design-md"
     ],
-    "bmad-method": [
-      "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework"
-    ],
     "agile-ai-development": [
       "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework"
     ],
@@ -106284,9 +106473,6 @@
       "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework"
     ],
     "agent-personas": [
-      "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework"
-    ],
-    "party-mode": [
       "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework"
     ],
     "four-phase-workflow": [
@@ -106358,9 +106544,6 @@
     "12-platform": [
       "sources/wiki-methodology/src-context-mode"
     ],
-    "opsx": [
-      "sources/wiki-methodology/src-fission-ai-openspec"
-    ],
     "artifact-graph": [
       "sources/wiki-methodology/src-fission-ai-openspec"
     ],
@@ -106408,9 +106591,6 @@
       "sources/wiki-methodology/src-fowler-structured-prompt-driven-development-spdd"
     ],
     "specify-cli": [
-      "sources/wiki-methodology/src-github-spec-kit"
-    ],
-    "constitution": [
       "sources/wiki-methodology/src-github-spec-kit"
     ],
     "extensions": [
@@ -107775,6 +107955,17 @@
       "target": "Comparison \u2014 OpenArms vs OpenFleet Enforcement",
       "referenced_by": [
         "Synthesis \u2014 OpenArms + OpenFleet Scan Results (2026-04-12): Side-by-Side Sister-Project Snapshot"
+      ]
+    },
+    {
+      "target": "Comparison \u2014 SDD Framework Family: AI-DLC vs BMAD vs Spec Kit vs OpenSpec",
+      "referenced_by": [
+        "Spec-Driven Development",
+        "Synthesis \u2014 AWS AI-DLC: AI-Driven Development Lifecycle (Methodology, Not a Tool)",
+        "Synthesis \u2014 ijin/aidlc-cc-plugin: Community Claude Code Port of AWS AI-DLC (Grain of Salt)",
+        "Synthesis \u2014 BMAD-METHOD: Build More Architect Dreams \u2014 The Scale-Adaptive Agile AI-Driven Development Framework (v6 skills architecture, 4-phase workflow, 12+ agent personas, Party Mode, module ecosystem)",
+        "Synthesis \u2014 Fission-AI OpenSpec: Fluid Action-Based SDD with Delta Specs and the OPSX Rebuild (spec/changes split, schema DAG, semantic spec syncing)",
+        "Synthesis \u2014 GitHub Spec Kit: The Reference Implementation of Spec-Driven Development (specify CLI, constitution, 9-command workflow, 60+ extensions)"
       ]
     },
     {
@@ -110662,6 +110853,7 @@
     {
       "target": "Synthesis \u2014 AI-DLC Claude Code Port",
       "referenced_by": [
+        "AI-DLC vs BMAD-METHOD vs Spec Kit vs OpenSpec \u2014 The Spec-Driven Development Framework Family",
         "Synthesis \u2014 Fission-AI OpenSpec: Fluid Action-Based SDD with Delta Specs and the OPSX Rebuild (spec/changes split, schema DAG, semantic spec syncing)",
         "Synthesis \u2014 GitHub Spec Kit: The Reference Implementation of Spec-Driven Development (specify CLI, constitution, 9-command workflow, 60+ extensions)"
       ]
@@ -110773,6 +110965,7 @@
     {
       "target": "Synthesis \u2014 AWS AI-DLC",
       "referenced_by": [
+        "AI-DLC vs BMAD-METHOD vs Spec Kit vs OpenSpec \u2014 The Spec-Driven Development Framework Family",
         "Synthesis \u2014 BMAD-METHOD: Build More Architect Dreams \u2014 The Scale-Adaptive Agile AI-Driven Development Framework (v6 skills architecture, 4-phase workflow, 12+ agent personas, Party Mode, module ecosystem)",
         "Synthesis \u2014 Fission-AI OpenSpec: Fluid Action-Based SDD with Delta Specs and the OPSX Rebuild (spec/changes split, schema DAG, semantic spec syncing)",
         "Synthesis \u2014 GitHub Spec Kit: The Reference Implementation of Spec-Driven Development (specify CLI, constitution, 9-command workflow, 60+ extensions)"
@@ -110862,6 +111055,7 @@
     {
       "target": "Synthesis \u2014 BMAD-METHOD",
       "referenced_by": [
+        "AI-DLC vs BMAD-METHOD vs Spec Kit vs OpenSpec \u2014 The Spec-Driven Development Framework Family",
         "Synthesis \u2014 Claude Cheat Sheet: A Complete Guide to Anthropic's AI (eWeek, Aminu Abdullahi, Apr 7 2026): consumer-facing state-of-the-product snapshot \u2014 Opus 4.6/Sonnet 4.6/Haiku 4.5 tier line, $0\u2013$200 pricing ladder, Cowork plugin marketplaces, Code Review agents (16%\u219254% substantive-review stat), default-training privacy flip, Pentagon-contract legal standoff, and threat-intel misuse cases"
       ]
     },
