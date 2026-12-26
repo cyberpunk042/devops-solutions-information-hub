@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T04:55:54.397967+00:00",
+  "generated": "2026-12-26T05:42:17.091650+00:00",
   "stats": {
-    "pages": 1353,
+    "pages": 1357,
     "domains": 27,
     "sources": 350,
     "comparisons": 15,
-    "relationships": 4824,
-    "tags_unique": 4694,
+    "relationships": 4835,
+    "tags_unique": 4697,
     "layers": {
       "3": 9,
       "5": 40,
@@ -15,10 +15,10 @@
       "1": 242,
       "4": 90,
       "0": 4,
-      "spine": 86
+      "spine": 87
     },
     "maturity": {
-      "seed": 475,
+      "seed": 476,
       "growing": 348,
       "mature": 23
     }
@@ -4514,7 +4514,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-22",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "module",
@@ -7718,6 +7718,10 @@
         {
           "verb": "VERIFIED BY",
           "target": "T043 verification run log"
+        },
+        {
+          "verb": "REAL-DATA RUN",
+          "target": "2026-12-26 first real inventory \u2192 model-weights-manifest page"
         },
         {
           "verb": "PART OF",
@@ -43370,6 +43374,72 @@
       ]
     },
     {
+      "path": "log/2026-12-26-model-weights-manifest-first-inventory.md",
+      "slug": "log/2026-12-26-model-weights-manifest-first-inventory",
+      "title": "First Real Model-Weights Inventory + model-weights-manifest Page (T044)",
+      "type": "note",
+      "domain": "knowledge-systems",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "note",
+        "completion",
+        "t044",
+        "t043",
+        "e010",
+        "inventory",
+        "manifest",
+        "tank-models",
+        "zfs",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "live-inventory-probe-2026-12-26",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "/mnt/vault/models + zfs list tank/models + du -sb sweep (read-only)",
+          "description": "First real-data run of the E010-M004 inventory logic against the live vault: 23 model dirs, 992.9 GiB enumerated; tank/models 968G used / 830G avail; no .source.url/.sha256-verified companions anywhere; vault root root-owned 755."
+        },
+        {
+          "id": "e010-m004-model-weights-inventory",
+          "type": "wiki",
+          "file": "wiki/backlog/modules/e010-m004-model-weights-inventory.md"
+        },
+        {
+          "id": "t043-author-inventory-models-script",
+          "type": "wiki",
+          "file": "wiki/backlog/tasks/T043-author-inventory-models-script.md"
+        },
+        {
+          "id": "k2-6-q2-download-complete-2026-04-23",
+          "type": "wiki",
+          "file": "wiki/log/2026-04-23-k2-6-q2-download-complete.md"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "RECORDS",
+          "target": "Model Weights Manifest (/mnt/vault/models)"
+        },
+        {
+          "verb": "VERIFIES-AGAINST",
+          "target": "Operator Workstation \u2014 Storage Tiering"
+        },
+        {
+          "verb": "PRIOR LOG",
+          "target": "T043 verification run log (2026-12-23)"
+        }
+      ]
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -43712,8 +43782,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T23:43:36-0500",
-      "updated": "2026-12-25T23:43:36-0500",
+      "created": "2026-12-26T00:28:36-0500",
+      "updated": "2026-12-26T00:28:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -44946,6 +45016,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/health-2026-12-26.md",
+      "slug": "log/ops/health-2026-12-26",
+      "title": "Health log 2026-12-26",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-26T00:02:19-0500",
+      "updated": "2026-12-26T00:02:19-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "healthwatch",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/ALERT-cleared-2026-12-03T150242.md",
       "slug": "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "title": "ACTIVE ALERT",
@@ -45849,8 +45942,32 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T23:43:36-0500",
-      "updated": "2026-12-25T23:43:36-0500",
+      "created": "2026-12-25T23:58:36-0500",
+      "updated": "2026-12-25T23:58:36-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "dashboard",
+        "sovereign",
+        "backlog"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/dashboard-2026-12-26.md",
+      "slug": "log/ops/reports/dashboard-2026-12-26",
+      "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-26T00:28:36-0500",
+      "updated": "2026-12-26T00:28:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -83150,6 +83267,100 @@
       ]
     },
     {
+      "path": "spine/references/model-weights-manifest.md",
+      "slug": "spine/references/model-weights-manifest",
+      "title": "Model Weights Manifest (/mnt/vault/models)",
+      "type": "reference",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "models",
+        "weights",
+        "inventory",
+        "manifest",
+        "storage",
+        "tank-models",
+        "zfs",
+        "recovery-plan",
+        "e010-m004",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "live-inventory-probe-2026-12-26",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "/mnt/vault/models + zfs list tank/models + du -sb sweep",
+          "description": "Read-only ground-truth inventory of the live model vault 2026-12-26: 23 model directories, 992.9 GiB enumerated by the E010-M004 inventory logic (tools/inventory_models.sh python block) against /mnt/vault/models; tank/models zfs reports 968G used / 830G avail; no .source.url or .sha256-verified companion files exist on any entry; /mnt/models (WSL-era path) absent."
+        },
+        {
+          "id": "e010-m004-model-weights-inventory",
+          "type": "wiki",
+          "file": "wiki/backlog/modules/e010-m004-model-weights-inventory.md",
+          "title": "E010 M004 \u2014 Model Weights Inventory Tool and Manifest (module spec, Step 2 outline)"
+        },
+        {
+          "id": "k2-6-q2-download-complete-2026-04-23",
+          "type": "wiki",
+          "file": "wiki/log/2026-04-23-k2-6-q2-download-complete.md",
+          "title": "K2.6 Q2 Download + SHA256 Verify Complete (E008 M002 closed, WSL era)"
+        },
+        {
+          "id": "operator-workstation-storage-tiering",
+          "type": "wiki",
+          "file": "wiki/spine/references/operator-workstation-storage-tiering.md",
+          "title": "Operator Workstation \u2014 Storage Tiering (authoritative disk map; /mnt/models \u2192 /mnt/vault/models supersession)"
+        },
+        {
+          "id": "reference-sovereign-os-current-model-profile-2026-12",
+          "type": "wiki",
+          "file": "wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md",
+          "title": "Sovereign-OS current models & active profile (2026-12) \u2014 live serving plane"
+        }
+      ],
+      "layer": "spine",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Model Weights Manifest",
+        "Model Weights Manifest (/mnt/models)"
+      ],
+      "relationships": [
+        {
+          "verb": "PART OF",
+          "target": "E010-M004 \u2014 Model Weights Inventory Tool and Manifest"
+        },
+        {
+          "verb": "PRODUCED BY",
+          "target": "`tools/inventory_models.sh` (T043, [[T043-author-inventory-models-script|task page]])"
+        },
+        {
+          "verb": "REFERENCED BY",
+          "target": "E008-M002 \u2014 K2.6 Q2 GGUF Download and Verify"
+        },
+        {
+          "verb": "REFERENCED BY",
+          "target": "Operator Workstation \u2014 Storage Tiering"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Sovereign-OS current models & active profile (2026-12)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "1-bit Ternary Weights"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Model Registry"
+        }
+      ]
+    },
+    {
       "path": "spine/references/open-model-evaluation-framework.md",
       "slug": "spine/references/open-model-evaluation-framework",
       "title": "Open-Model Evaluation Framework \u2014 How to Look at a New Model Announcement",
@@ -85983,11 +86194,11 @@
   "domains": {
     "backlog": {
       "page_count": 126,
-      "relationship_count": 639
+      "relationship_count": 640
     },
     "cross-domain": {
-      "page_count": 407,
-      "relationship_count": 2124
+      "page_count": 408,
+      "relationship_count": 2131
     },
     "ai-agents": {
       "page_count": 155,
@@ -86030,8 +86241,8 @@
       "relationship_count": 8
     },
     "knowledge-systems": {
-      "page_count": 38,
-      "relationship_count": 211
+      "page_count": 39,
+      "relationship_count": 214
     },
     "build-pipeline": {
       "page_count": 1,
@@ -86050,7 +86261,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 98,
+      "page_count": 100,
       "relationship_count": 0
     },
     "agent-config": {
@@ -86235,12 +86446,14 @@
       "backlog/milestones/sain-01-sovereign-node",
       "domains/ai-agents/concept-srp-trinity-pulse-weaver-auditor",
       "domains/devops/concept-zfs-tiered-storage-llm-inference",
+      "log/2026-12-26-model-weights-manifest-first-inventory",
       "runbooks/friction-audit-zfs",
       "runbooks/guardian-audit-log-corruption",
       "runbooks/guardian-not-running",
       "runbooks/perimeter-audit-log-corruption",
       "runbooks/scheduler-audit-log-corruption",
-      "sources/src-sain-01-sovereign-node-spec"
+      "sources/src-sain-01-sovereign-node-spec",
+      "spine/references/model-weights-manifest"
     ],
     "storage": [
       "backlog/epics/milestone-sain01/e102-zfs-storage-layout",
@@ -86251,6 +86464,7 @@
       "backlog/tasks/T041-author-operator-workstation-storage-tiering-reference",
       "domains/devops/concept-zfs-tiered-storage-llm-inference",
       "runbooks/storage-degraded",
+      "spine/references/model-weights-manifest",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "nvme": [
@@ -86691,6 +86905,7 @@
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
       "log/2026-12-23-inventory-models-script-verification",
       "spine/references/model-registry",
+      "spine/references/model-weights-manifest",
       "spine/super-model/super-model"
     ],
     "update": [
@@ -89101,7 +89316,8 @@
       "log/2026-04-23-e010-m002-mount-complete",
       "log/2026-04-23-ram-upgrade-48gb-wsl",
       "log/2026-04-23-vhdx-attach-procedure-and-hcs-fix",
-      "log/2026-12-23-inventory-models-script-verification"
+      "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-26-model-weights-manifest-first-inventory"
     ],
     "memory": [
       "backlog/modules/e010-m001-64gb-ram-install-and-verify",
@@ -89157,10 +89373,13 @@
     "inventory": [
       "backlog/modules/e010-m004-model-weights-inventory",
       "backlog/tasks/T043-author-inventory-models-script",
-      "log/2026-12-23-inventory-models-script-verification"
+      "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-26-model-weights-manifest-first-inventory",
+      "spine/references/model-weights-manifest"
     ],
     "weights": [
-      "backlog/modules/e010-m004-model-weights-inventory"
+      "backlog/modules/e010-m004-model-weights-inventory",
+      "spine/references/model-weights-manifest"
     ],
     "script": [
       "backlog/modules/e010-m004-model-weights-inventory",
@@ -89168,7 +89387,9 @@
       "backlog/tasks/T043-author-inventory-models-script"
     ],
     "manifest": [
-      "backlog/modules/e010-m004-model-weights-inventory"
+      "backlog/modules/e010-m004-model-weights-inventory",
+      "log/2026-12-26-model-weights-manifest-first-inventory",
+      "spine/references/model-weights-manifest"
     ],
     "backup-strategy": [
       "backlog/modules/e010-m004-model-weights-inventory"
@@ -89846,6 +90067,7 @@
       "log/ops/reports/dashboard-2026-12-23",
       "log/ops/reports/dashboard-2026-12-24",
       "log/ops/reports/dashboard-2026-12-25",
+      "log/ops/reports/dashboard-2026-12-26",
       "sources/src-openarms-lesson-hook-protects-operator-during-runs",
       "spine/models/foundation/model-methodology",
       "spine/standards/epic-page-standards",
@@ -93699,7 +93921,9 @@
       "domains/devops/concept-zfs-tiered-storage-llm-inference"
     ],
     "tank-models": [
-      "domains/devops/concept-zfs-tiered-storage-llm-inference"
+      "domains/devops/concept-zfs-tiered-storage-llm-inference",
+      "log/2026-12-26-model-weights-manifest-first-inventory",
+      "spine/references/model-weights-manifest"
     ],
     "tank-context": [
       "domains/devops/concept-zfs-tiered-storage-llm-inference"
@@ -96628,7 +96852,8 @@
       "log/2026-05-15-research-watch-opus-4-7-source-synthesis-shipped-end-to-end",
       "log/2026-05-16-ck-bootstrap-execution-batch-1",
       "log/2026-05-16-ck-bootstrap-execution-batch-2",
-      "log/2026-12-23-inventory-models-script-verification"
+      "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-26-model-weights-manifest-first-inventory"
     ],
     "poc": [
       "log/2026-04-22-openrouter-k2-6-day-1-setup-procedure",
@@ -96647,6 +96872,7 @@
       "log/2026-05-05-blockers-channel-progress-tracker-decisions-logbook-tools-mcp-discipl",
       "log/2026-12-23-inventory-models-script-verification",
       "log/2026-12-24-ktransformers-install",
+      "log/2026-12-26-model-weights-manifest-first-inventory",
       "spine/standards/note-page-standards"
     ],
     "ubuntu-20-04": [
@@ -99313,13 +99539,16 @@
       "log/2026-12-23-adapter-dataset-design"
     ],
     "t043": [
-      "log/2026-12-23-inventory-models-script-verification"
+      "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-26-model-weights-manifest-first-inventory"
     ],
     "shellcheck": [
       "log/2026-12-23-inventory-models-script-verification"
     ],
     "evolution-agent": [
-      "log/2026-12-23-inventory-models-script-verification"
+      "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-26-model-weights-manifest-first-inventory",
+      "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
       "log/2026-12-23-opencode-skill-format",
@@ -99330,6 +99559,9 @@
     ],
     "wsl2-superseded": [
       "log/2026-12-24-ktransformers-install"
+    ],
+    "t044": [
+      "log/2026-12-26-model-weights-manifest-first-inventory"
     ],
     "correction": [
       "log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p",
@@ -99392,6 +99624,7 @@
       "log/ops/health-2026-12-23",
       "log/ops/health-2026-12-24",
       "log/ops/health-2026-12-25",
+      "log/ops/health-2026-12-26",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -99431,6 +99664,7 @@
       "log/ops/reports/dashboard-2026-12-23",
       "log/ops/reports/dashboard-2026-12-24",
       "log/ops/reports/dashboard-2026-12-25",
+      "log/ops/reports/dashboard-2026-12-26",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -99490,7 +99724,8 @@
       "log/ops/reports/dashboard-2026-12-22",
       "log/ops/reports/dashboard-2026-12-23",
       "log/ops/reports/dashboard-2026-12-24",
-      "log/ops/reports/dashboard-2026-12-25"
+      "log/ops/reports/dashboard-2026-12-25",
+      "log/ops/reports/dashboard-2026-12-26"
     ],
     "sovereign": [
       "log/ops/DASHBOARD",
@@ -99518,6 +99753,7 @@
       "log/ops/health-2026-12-23",
       "log/ops/health-2026-12-24",
       "log/ops/health-2026-12-25",
+      "log/ops/health-2026-12-26",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -99557,6 +99793,7 @@
       "log/ops/reports/dashboard-2026-12-23",
       "log/ops/reports/dashboard-2026-12-24",
       "log/ops/reports/dashboard-2026-12-25",
+      "log/ops/reports/dashboard-2026-12-26",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -99654,7 +99891,8 @@
       "log/ops/health-2026-12-22",
       "log/ops/health-2026-12-23",
       "log/ops/health-2026-12-24",
-      "log/ops/health-2026-12-25"
+      "log/ops/health-2026-12-25",
+      "log/ops/health-2026-12-26"
     ],
     "alert": [
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
@@ -107063,6 +107301,12 @@
     "registry": [
       "spine/references/model-registry"
     ],
+    "recovery-plan": [
+      "spine/references/model-weights-manifest"
+    ],
+    "e010-m004": [
+      "spine/references/model-weights-manifest"
+    ],
     "disks": [
       "spine/references/operator-workstation-storage-tiering"
     ],
@@ -107568,6 +107812,12 @@
       "target": "2026-05-16-strong-handoff-ck-v3-live-cr-ps-still-broken",
       "referenced_by": [
         "2026-05-16 \u2014 RGP profile v5-evening SFIF-overcorrection revert + comprehensive augmentation (17 surgical edits + 3 planning artifacts)"
+      ]
+    },
+    {
+      "target": "2026-12-26 first real inventory \u2192 model-weights-manifest page",
+      "referenced_by": [
+        "T043 \u2014 Author tools/inventory_models.sh (idempotent, markdown + JSON)"
       ]
     },
     {
@@ -108534,6 +108784,12 @@
       ]
     },
     {
+      "target": "E008-M002 \u2014 K2.6 Q2 GGUF Download and Verify",
+      "referenced_by": [
+        "Model Weights Manifest (/mnt/vault/models)"
+      ]
+    },
+    {
       "target": "E008-local-k2-6-offline-frontier-tier",
       "referenced_by": [
         "E011 \u2014 Routing Integration (AICP Tiers Updated for K2.6 + Local Stack)",
@@ -108617,7 +108873,8 @@
     {
       "target": "E010-M004 \u2014 Model Weights Inventory Tool and Manifest",
       "referenced_by": [
-        "T043 Verification Run Log \u2014 tools/inventory_models.sh"
+        "T043 Verification Run Log \u2014 tools/inventory_models.sh",
+        "Model Weights Manifest (/mnt/vault/models)"
       ]
     },
     {
@@ -110084,7 +110341,9 @@
     {
       "target": "Operator Workstation \u2014 Storage Tiering",
       "referenced_by": [
-        "ZFS Tiered Storage for LLM Inference"
+        "ZFS Tiered Storage for LLM Inference",
+        "First Real Model-Weights Inventory + model-weights-manifest Page (T044)",
+        "Model Weights Manifest (/mnt/vault/models)"
       ]
     },
     {
@@ -110878,6 +111137,7 @@
       "referenced_by": [
         "Local LLM Quantization",
         "Synthesis \u2014 Gateway Large-Context Transport Correction (sovereign-gatewayd, 2026-12-24): 1 MiB \u2192 32 MiB on generation routes; HTTP 413 as a long-context failure mode",
+        "Model Weights Manifest (/mnt/vault/models)",
         "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard",
         "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
       ]
@@ -112130,7 +112390,8 @@
     {
       "target": "T043 verification run log",
       "referenced_by": [
-        "T043 \u2014 Author tools/inventory_models.sh (idempotent, markdown + JSON)"
+        "T043 \u2014 Author tools/inventory_models.sh (idempotent, markdown + JSON)",
+        "First Real Model-Weights Inventory + model-weights-manifest Page (T044)"
       ]
     },
     {
@@ -112419,7 +112680,8 @@
     {
       "target": "`tools/inventory_models.sh`",
       "referenced_by": [
-        "E010 M004 \u2014 Model Weights Inventory Tool and Manifest"
+        "E010 M004 \u2014 Model Weights Inventory Tool and Manifest",
+        "Model Weights Manifest (/mnt/vault/models)"
       ]
     },
     {

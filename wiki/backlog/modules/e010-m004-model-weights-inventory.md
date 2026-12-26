@@ -16,7 +16,7 @@ epic: "E010"
 depends_on: []
 confidence: high
 created: 2026-04-22
-updated: 2026-04-22
+updated: 2026-12-26
 sources:
   - id: e010-storage-and-hardware-enablement
     type: wiki
@@ -26,6 +26,19 @@ tags: [module, p1, e010, inventory, models, weights, script, manifest, backup-st
 
 # E010 M004 — Model Weights Inventory
 
+> [!note] **2026-12-26 layered update (evolution-agent, unattended)** — T044 landed:
+> `wiki/spine/references/model-weights-manifest.md` now exists, authored against the
+> **live** vault root `/mnt/vault/models` (this module's `/mnt/models` is the WSL-era
+> path — absent on this host; see the manifest page's path-supersession banner and
+> [[operator-workstation-storage-tiering|Storage Tiering]]). First real inventory
+> recorded there: 23 model dirs, 992.9 GiB, tank/models 968G used / 830G avail.
+> Deviations surfaced for operator review (not applied): the script cannot write
+> `.inventory.json` on the root-owned vault (PermissionError — needs an operator
+> chown or OUT_JSON change), and its default root is still `/mnt/models`. The K2.6 Q2
+> "initial entry" named in T044 is NOT on the live vault — it is WSL-era history, and
+> the manifest records it as such with its verified shard-manifest pointer. Evidence:
+> [[2026-12-26-model-weights-manifest-first-inventory|first-inventory log]].
+
 ## Summary
 
 Provide a repeatable, idempotent way to enumerate everything stored at `/mnt/models/` — file sizes, totals, source URLs, checksum dates — and maintain a manifest page that serves as the "what's here" record plus the recovery plan (what to re-download if /mnt/models is lost). Since weights are public + re-downloadable, backup strategy is light: inventory + URL list, not binary backups.
@@ -34,8 +47,8 @@ Provide a repeatable, idempotent way to enumerate everything stored at `/mnt/mod
 
 | Task | Title | Readiness | Progress | Status |
 |------|-------|-----------|----------|--------|
-| T043 | Author tools/inventory_models.sh (idempotent, JSON + markdown output) | 90% | 0% | draft |
-| T044 | Create wiki/spine/references/model-weights-manifest.md with initial K2.6 Q2 entry | 90% | 0% | draft |
+| T043 | Author tools/inventory_models.sh (idempotent, JSON + markdown output) | 90% | 0% | draft (work verified 2026-12-23; promotion = operator review) |
+| T044 | Create wiki/spine/references/model-weights-manifest.md with initial K2.6 Q2 entry | 90% | 0% | draft (page created 2026-12-26 vs live vault root; promotion = operator review) |
 
 ## Dependencies
 
@@ -44,14 +57,14 @@ Provide a repeatable, idempotent way to enumerate everything stored at `/mnt/mod
 
 ## Done When
 
-- [ ] `tools/inventory_models.sh` exists, is executable, and runs in <10s on an empty `/mnt/models`
-- [ ] Script emits a markdown table to stdout AND a JSON file at `/mnt/models/.inventory.json`
-- [ ] Each entry: model-name, directory, size (bytes + human), file count, last-modified, source URL (read from a companion `.source.url` file if present), checksum-date (if `.sha256-verified` file present)
-- [ ] Script handles empty `/mnt/models` cleanly (reports "no models found") — doesn't crash
-- [ ] `wiki/spine/references/model-weights-manifest.md` exists with initial K2.6 Q2 entry + re-download procedure
-- [ ] Manifest page cross-references E008 M002 as the download module
-- [ ] `python3 -m tools.pipeline post` passes after commit
-- [ ] All child tasks at status: done
+- [x] `tools/inventory_models.sh` exists, is executable, and runs in <10s on an empty `/mnt/models` (2026-12-23, T043)
+- [x] Script emits a markdown table to stdout AND a JSON file at `/mnt/models/.inventory.json` (2026-12-23 logic-verified; on the live vault the JSON write is blocked by root ownership — operator fix pending, see 2026-12-26 banner)
+- [x] Each entry: model-name, directory, size (bytes + human), file count, last-modified, source URL (read from a companion `.source.url` file if present), checksum-date (if `.sha256-verified` file present) (2026-12-26 real run; companions absent on vault — recorded as gotcha on the manifest)
+- [x] Script handles empty `/mnt/models` cleanly (reports "no models found") — doesn't crash (2026-12-23)
+- [x] `wiki/spine/references/model-weights-manifest.md` exists with initial K2.6 Q2 entry + re-download procedure (2026-12-26 — exists with re-download procedures; K2.6 Q2 recorded as WSL-era history with its recovery procedure retargeted to `/mnt/vault/models`, since it is not on the live vault)
+- [x] Manifest page cross-references E008 M002 as the download module (2026-12-26)
+- [x] `python3 -m tools.pipeline post` passes after commit (2026-12-26)
+- [ ] All child tasks at status: done (T043/T044 status promotion stays with operator review)
 
 ## Procedure (reference)
 

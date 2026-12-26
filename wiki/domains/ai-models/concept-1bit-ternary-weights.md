@@ -221,6 +221,7 @@ The technique is not universal:
 [[SAIN-01 Sovereign Node Spec]]
 [[src-hrm-trm-tiny-recursion-models|HRM/TRM Tiny Recursion Models]]
 [[concept-dual-ccd-cache-partitioning-9900x|Dual-CCD Cache Partitioning (Zen 5 9900X)]]
+[[model-weights-manifest|Model Weights Manifest (/mnt/vault/models)]]
 [[concept-srp-trinity-pulse-weaver-auditor|SRP Trinity — Pulse, Weaver, Auditor]]
 [[src-zen5-avx512-single-cycle|Synthesis — AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 §§ 15–16, 19–20; directive hallucination map)]]
 [[src-hrm-trm-tiny-recursion-models|Synthesis — HRM/TRM: Tiny Recursive Models (27M/7M parameters) Beat Frontier LLMs on ARC-AGI — Latent-Space Recursion, Two-Timescale Networks, and the Anti-Scaling Data Point (transcript-derived)]]

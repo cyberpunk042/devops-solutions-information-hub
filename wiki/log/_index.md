@@ -5,7 +5,7 @@ domain: log
 status: active
 confidence: high
 created: 2026-04-09
-updated: 2026-12-25
+updated: 2026-12-26
 sources: []
 tags: [log, directives, sessions]
 ---
@@ -56,7 +56,8 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-25T23:43:36-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-25.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-26T00:28:36-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-26.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-25T23:58:36-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-25.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-24T23:56:11-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-24.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-23T23:55:52-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-23.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-22T23:55:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-22.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -95,6 +96,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-09T12:52:43-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-09T125701.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-09T11:28:16-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-09T112816.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-03T15:02:25-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-03T150242.md) | note | `ops`, `alert`, `sovereign` |
+| 2026-12-26T00:02:19-0500 | [Health log 2026-12-26](ops/health-2026-12-26.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-25T00:01:21-0500 | [Health log 2026-12-25](ops/health-2026-12-25.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-24T00:02:32-0500 | [Health log 2026-12-24](ops/health-2026-12-24.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-23T00:02:01-0500 | [Health log 2026-12-23](ops/health-2026-12-23.md) | note | `ops`, `healthwatch`, `sovereign` |
@@ -134,7 +136,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-25T08:00:00-0500 | [Ops daily digest 2026-12-25](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-25T23:43:36-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-26T00:28:36-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-25T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-25](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os`, `dflash` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
@@ -146,6 +148,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-04-17 | [AICP Stage 3 hardware unlocked 2026-04-17 — 19GB VRAM dual-GPU](aicp-stage-3-hardware-unlocked-2026-04-17-19gb-vram-dual-g.md) | session | `contributed`, `remark` |
 | 2026-04-17 | [AICP identity-profile.md needs reconciliation per consumer-property doctrine + outdated facts](aicp-identity-profile.md-needs-reconciliation-per-consumer-p.md) | session | `contributed`, `correction` |
 | 2026-04-18 | [5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)](5-candidate-behavioral-failure-detection-rules-from-openflee.md) | session | `contributed`, `remark` |
+| 2026-12-26 | [First Real Model-Weights Inventory + model-weights-manifest Page (T044)](2026-12-26-model-weights-manifest-first-inventory.md) | completion | `note`, `completion`, `t044`, `t043`, `e010`, `inventory`, `manifest`, `tank-models`, `zfs`, `evolution-agent` |
 | 2026-12-24 | [T030 — CUDA Toolchain Verification (KTransformers prerequisite) — executed 2026-12-24](2026-12-24-ktransformers-install.md) | completion | `note`, `cuda`, `ktransformers`, `e008`, `verification`, `gpu`, `wsl2-superseded` |
 | 2026-12-23 | [Routing Integration First-Week Review Log — STUB (fill on first weekly ritual run)](2026-12-23-routing-integration-first-week-STUB.md) | session | `log`, `stub`, `aicp`, `routing`, `weekly-review`, `e011` |
 | 2026-12-23 | [T051 — OpenCode Skill / Agent Format Audit (vs Claude Code)](2026-12-23-opencode-skill-format.md) | completion | `log`, `opencode`, `claude-code`, `skills`, `agents`, `hooks`, `harness-neutrality`, `e009`, `audit`, `t051` |

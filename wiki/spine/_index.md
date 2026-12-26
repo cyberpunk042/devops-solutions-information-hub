@@ -103,6 +103,7 @@ Every page type has its own standards doc with: section-by-section quality bar, 
 - [Methodology Adoption Guide](references/methodology-adoption-guide.md) — Step-by-step guide for any project to adopt the research wiki's methodology
 - [Methodology System Map](references/methodology-system-map.md) — Complete map of the methodology system — every component, where it lives, what it does, and how they connect
 - [Model Registry](references/model-registry.md) — This is the entry point for all named models in the wiki
+- [Model Weights Manifest (/mnt/vault/models)](references/model-weights-manifest.md) — Running inventory of the model weights on the live model vault — **`/mnt/vault/models/`** (ZFS `tank/models` dataset ...
 - [Open-Model Evaluation Framework — How to Look at a New Model Announcement](references/open-model-evaluation-framework.md) — Between late 2024 and early 2026, the open-weight reasoning-model landscape went from "years behind closed frontier" ...
 - [Operator Workstation — Storage Tiering (authoritative disk map)](references/operator-workstation-storage-tiering.md) — Authoritative disk and filesystem map for the operator's workstation as of **2026-04-22**
 - [Provider Pricing Monitoring — Operations Plan](references/provider-pricing-monitoring-operations-plan.md) — Turns the framework's declaration "monitor for 20% price changes" into infrastructure

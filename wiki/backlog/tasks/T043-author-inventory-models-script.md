@@ -41,7 +41,7 @@ Write the `tools/inventory_models.sh` script per the canonical body in `e010-m00
 - [x] Running the script against `/tmp/fake-models-empty/` (empty dir) prints the "_No models found_" stub and exits 0 (2026-12-23, 0.016s)
 - [x] Running against a test directory with 2 fake subdirs (each containing a dummy file + a `.source.url` file) prints a valid markdown table with both entries (2026-12-23)
 - [x] `.inventory.json` written with valid JSON (parsed by `jq .`) (2026-12-23)
-- [ ] Script accepts optional first arg for root dir (default `/mnt/models`)
+- [x] Script accepts optional first arg for root dir (default `/mnt/models`) (2026-12-23; first real-data run 2026-12-26 against `/mnt/vault/models` — see [[2026-12-26-model-weights-manifest-first-inventory|first-inventory log]])
 - [ ] Committed with message: `feat(tools): inventory_models.sh for model weights tracking`
 
 ## Procedure
@@ -77,6 +77,7 @@ rm tools/inventory_models.sh
 ## Relationships
 
 - VERIFIED BY: [[2026-12-23-inventory-models-script-verification|T043 verification run log]]
+- REAL-DATA RUN: [[2026-12-26-model-weights-manifest-first-inventory|2026-12-26 first real inventory → model-weights-manifest page]]
 - BLOCKED ON (for real-data run only): E010-M002 (`/mnt/models` mount) — script is runnable today per its design
 
 - PART OF: [[e010-m004-model-weights-inventory|e010-m004-model-weights-inventory]]
@@ -85,5 +86,6 @@ rm tools/inventory_models.sh
 ## Backlinks
 
 [[T043 verification run log]]
+[[2026-12-26 first real inventory → model-weights-manifest page]]
 [[e010-m004-model-weights-inventory|e010-m004-model-weights-inventory]]
 [[E010-storage-and-hardware-enablement|E010-storage-and-hardware-enablement]]
