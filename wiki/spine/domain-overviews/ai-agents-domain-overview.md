@@ -9,12 +9,39 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
-sources: []
+updated: 2026-12-26
+sources:
+  - id: ground-truth-probe-2026-12-26-ai-agents
+    type: observation
+    project: sovereign-os
+    path: /etc/sovereign-os/active-runtime-profile
+    description: "Read-only host probe 2026-12-26 on ai-workstation: ~/OpenFleet, ~/OpenArms, ~/AICP, ~/devops-control-plane absent; live serving plane is sovereign-os — gateway /v1/models :8081-:8085 live (pulse BitNet b1.58 i2_s GGUF, gpu-rerank bge-reranker-v2-m3); sovereign-pulse.service + sovereign-guardian-core active"
+  - id: operator-directive-2026-12-21
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    description: "Operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed'"
 tags: [domain-overview, ai-agents]
 ---
 
 # AI Agents — Domain Overview
+
+> [!warning] Ecosystem-membership refresh — 2026-12-26 (evolution-agent sweep)
+> The body below (written 2026-04-13) presents the **Four-Project Ecosystem**
+> as live context, with OpenFleet as the fleet-governance model. Ground-truth
+> probe 2026-12-26 on ai-workstation: `~/OpenFleet`, `~/OpenArms`, `~/AICP`,
+> `~/devops-control-plane` are all **absent**, and OpenArms is deprecated per
+> operator directive 2026-12-21 (verbatim, sacrosanct): *"it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*. The
+> ecosystem's live anchors are **sovereign-os + selfdef** (the operator's
+> "two ultimate solutions"); the live serving plane is sovereign-os (gateway
+> /v1/models :8081-:8085 verified live today; sovereign-pulse +
+> sovereign-guardian-core active). The OpenFleet/OpenArms pages in this domain
+> remain valid as **design records** — their patterns (7-layer orchestration,
+> stage-gate enforcement, deterministic cycles) are executor-agnostic and still
+> inform sovereign-os work — but they no longer describe machine state. The
+> devops + knowledge-systems overviews carry the same 2026-12-26 banner; this
+> overview lagged. Historical text below is retained verbatim (adding ≠
+> discarding).
 
 ## Summary
 

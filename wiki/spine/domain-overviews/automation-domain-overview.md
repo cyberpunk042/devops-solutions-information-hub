@@ -9,12 +9,42 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
-sources: []
+updated: 2026-12-26
+sources:
+  - id: ground-truth-probe-2026-12-26-automation
+    type: observation
+    project: sovereign-os
+    path: /etc/sovereign-os/active-runtime-profile
+    description: "Read-only host probe 2026-12-26 on ai-workstation: ~/OpenFleet, ~/OpenArms, ~/AICP, ~/devops-control-plane absent; live serving plane is sovereign-os — gateway /v1/models :8081-:8085 live; sovereign-pulse.service + sovereign-guardian-core active"
+  - id: operator-directive-2026-12-21
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    description: "Operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed'"
+  - id: ingestion-executor-banner-2026-12-25
+    type: wiki
+    file: wiki/spine/references/root-documentation-map.md
+    description: "Related 2026-12-25 refresh: wiki-ingestion-pipeline.md banner — watcher.py daemon dormant, sync step dormant; pipeline CLI run by scheduled OpenClaw agents + operator commands is the live executor"
 tags: [domain-overview, automation]
 ---
 
 # Automation — Domain Overview
+
+> [!warning] Ecosystem-membership refresh — 2026-12-26 (evolution-agent sweep)
+> The body below (written 2026-04-13) frames the target state around the
+> **Four-Project Ecosystem**: an OpenFleet orchestrator model and MCP servers
+> for "(wiki, OpenFleet, AICP)", with watcher + sync daemons as the always-on
+> reactive layer. Ground-truth probe 2026-12-26 on ai-workstation:
+> `~/OpenFleet`, `~/OpenArms`, `~/AICP`, `~/devops-control-plane` are all
+> **absent**, and OpenArms is deprecated per operator directive 2026-12-21
+> (verbatim, sacrosanct): *"it still talk about openarms but that is
+> deprecated, an old idea no longer needed"*. The ecosystem's live anchors are
+> **sovereign-os + selfdef** (the operator's "two ultimate solutions"). The
+> executor story also moved (see wiki-ingestion-pipeline.md 2026-12-25 banner):
+> watcher.py/sync are dormant; the live execution surface is the pipeline CLI
+> run by scheduled OpenClaw agents + operator commands. The OpenFleet 30s
+> orchestrator remains a valid transferable **pattern** (deterministic shell +
+> LLM-for-reasoning) even though the project itself is not live machine state
+> here. Historical text below is retained verbatim (adding ≠ discarding).
 
 ## Summary
 
