@@ -17,8 +17,13 @@ derived_from:
   - "Adapters Never Raise — Failure As Data at Integration Boundaries"
 contribution_status: accepted
 created: 2026-04-15
-updated: 2026-04-22
+updated: 2026-12-26
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: operator-directive-consumer-property
     type: directive
     file: raw/notes/2026-04-15-directive-execution-mode-is-consumer-property-not-project.md
@@ -35,6 +40,19 @@ tags: [decision, mcp, runtime, consumer-property, harness-signaling, fleet-signa
 ---
 
 # Decision — Consumer Runtime Signaling via MCP Config
+
+> [!warning] Membership note — 2026-12-26 (layered annotation, adding ≠ discarding)
+> This decision's reference examples use `harness-openarms-v10` as the consumer
+> runtime value. OpenArms is **deprecated** per operator directive 2026-12-21
+> (verbatim, raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-
+> deprecated.md): *"it still talk about openarms but that is deprecated, an old
+> idea no longer needed"*. The DECISION MECHANISM (consumer declares identity via
+> `MCP_CLIENT_RUNTIME` in the `.mcp.json` `env:` block) is unchanged and current —
+> it is consumer-agnostic by design. The `harness-openarms-*` values remain
+> registered for historical consumers but new consumers must not adopt them; see
+> [[mcp-runtime-signaling|MCP Runtime Signaling]] (which already carries a
+> 2026-12-21 banner) and [[ecosystem/_index|Ecosystem index]]. Live anchors:
+> sovereign-os + selfdef.
 
 ## Summary
 

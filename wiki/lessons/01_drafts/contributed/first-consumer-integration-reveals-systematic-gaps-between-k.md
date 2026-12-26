@@ -10,8 +10,13 @@ derived_from:
   - "Infrastructure Over Instructions for Process Enforcement"
   - "Systemic Incompleteness Is Invisible to Validation"
 created: 2026-04-16
-updated: 2026-04-22
+updated: 2026-12-26
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: openarms-integration-feedback
     type: wiki
     file: raw/notes/2026-04-16-openarms-first-consumer-integration-feedback.md
@@ -24,6 +29,15 @@ contribution_status: accepted
 ---
 
 # First consumer integration reveals systematic gaps between knowledge and tooling
+
+> [!warning] Membership note — 2026-12-26 (layered annotation, adding ≠ discarding)
+> The consumer in this lesson's evidence is OpenArms, **deprecated** per operator
+> directive 2026-12-21 (verbatim, raw/notes/2026-12-21-operator-directive-info-hub-
+> outdated-openarms-deprecated.md): *"it still talk about openarms but that is
+> deprecated, an old idea no longer needed"*. The contributed evidence stands as
+> the historical record (contributed lessons are never rewritten); the LESSON —
+> test queryability from an external consumer — is project-independent and current.
+> Live anchors: sovereign-os + selfdef ([[ecosystem/_index|Ecosystem index]]).
 
 ## Summary
 

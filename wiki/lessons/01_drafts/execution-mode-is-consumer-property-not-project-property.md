@@ -17,8 +17,13 @@ derived_from:
   - "Agent Failure Taxonomy — Seven Classes of Behavioral Failure"
 contribution_status: accepted
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-12-26
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: operator-directive-2026-04-15
     type: directive
     file: raw/notes/2026-04-15-directive-execution-mode-is-consumer-property-not-project.md
@@ -31,6 +36,16 @@ tags: [lesson, execution-mode, consumer-property, project-property, conflation, 
 ---
 
 # Execution Mode Is a Consumer Property, Not a Project Property — Guard Against Conflation Drift
+
+> [!warning] Membership note — 2026-12-26 (layered annotation, adding ≠ discarding)
+> This lesson's worked examples name OpenArms v10 as a harness consumer. OpenArms
+> is **deprecated** per operator directive 2026-12-21 (verbatim, raw/notes/
+> 2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. The examples below are retained as the historical record; the RULE
+> itself is project-independent and fully current — it applies to any consumer
+> runtime (live anchors: sovereign-os + selfdef; see [[ecosystem/_index|Ecosystem
+> index]]). Do not treat OpenArms as a live consumer when applying this lesson.
 
 ## Summary
 

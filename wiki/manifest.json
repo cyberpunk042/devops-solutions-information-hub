@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T07:10:53.088973+00:00",
+  "generated": "2026-12-26T07:56:39.560097+00:00",
   "stats": {
     "pages": 1357,
     "domains": 27,
@@ -10278,7 +10278,7 @@
       "status": "draft",
       "confidence": "medium",
       "created": "2026-04-15",
-      "updated": "2026-04-22",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "decision",
@@ -10292,6 +10292,13 @@
         "cross-project"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "operator-directive-consumer-property",
           "type": "directive",
@@ -23695,7 +23702,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-16",
-      "updated": "2026-04-22",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "contributed",
@@ -23706,6 +23713,13 @@
         "meta-lesson"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "openarms-integration-feedback",
           "type": "wiki",
@@ -24307,7 +24321,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-15",
-      "updated": "2026-04-15",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "lesson",
@@ -24322,6 +24336,13 @@
         "declared-over-detected"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "operator-directive-2026-04-15",
           "type": "directive",
@@ -43782,8 +43803,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T01:58:36-0500",
-      "updated": "2026-12-26T01:58:36-0500",
+      "created": "2026-12-26T02:43:36-0500",
+      "updated": "2026-12-26T02:43:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45966,8 +45987,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T01:58:36-0500",
-      "updated": "2026-12-26T01:58:36-0500",
+      "created": "2026-12-26T02:43:36-0500",
+      "updated": "2026-12-26T02:43:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50354,7 +50375,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-15",
-      "updated": "2026-04-22",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "pattern",
@@ -50367,6 +50388,13 @@
         "correction-cycle"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "openarms-live-ofv-pattern",
           "type": "observation",

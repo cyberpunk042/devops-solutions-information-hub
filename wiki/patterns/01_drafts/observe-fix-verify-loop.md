@@ -25,8 +25,13 @@ instances:
     context: "30-second production OFV at runtime scale. Observe (detection functions per agent-task pair) → Fix (TEACH/COMPACT/PRUNE correction actions) → Verify (agent-health profile persists across cycles, repeat offenders escalate). The pattern productionized as a always-on loop."
 contribution_status: accepted
 created: 2026-04-15
-updated: 2026-04-22
+updated: 2026-12-26
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — OpenArms deprecated (verbatim)
+    ingested: 2026-12-21
   - id: openarms-live-ofv-pattern
     type: observation
     project: openarms
@@ -46,6 +51,14 @@ tags: [pattern, methodology-process, battle-testing, iteration, ofv, autonomous-
 ---
 
 # Observe-Fix-Verify Loop — The Battle-Testing Cycle for Autonomous Agent Infrastructure
+
+> [!warning] Membership note — 2026-12-26 (layered annotation, adding ≠ discarding)
+> The OpenArms sources and examples cited on this page predate the operator
+> directive 2026-12-21 (verbatim, raw/notes/2026-12-21-operator-directive-info-hub-
+> outdated-openarms-deprecated.md): *"it still talk about openarms but that is
+> deprecated, an old idea no longer needed"*. OpenArms is retired — retained here
+> as historical evidence only. The OFV pattern itself is project-independent and
+> current; live anchors: sovereign-os + selfdef ([[ecosystem/_index|Ecosystem index]]).
 
 ## Summary
 
