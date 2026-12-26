@@ -4,6 +4,9 @@ aliases:
   - "ZFS Tiered Storage for LLM Inference"
   - "ZFS Dataset Stratification"
   - "Tiered NVMe Storage for AI Workloads"
+  - "ZFS Tiered Storage"
+  - "Concept — ZFS Tiered Storage"
+  - "Concept — ZFS Tiered Storage for LLM Inference"
 type: concept
 layer: 2
 maturity: growing
@@ -11,7 +14,7 @@ domain: devops
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-12-25
+updated: 2026-12-26
 sources:
   - id: live-ground-truth-ai-workstation-2026-12-24
     type: observation
@@ -188,11 +191,11 @@ The stratification is a system-level design choice, not just a storage tuning. C
 
 ## Backlinks
 
-[[SAIN-01 Sovereign Node Spec]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
 [[ZFS dataset stratification by workload access pattern]]
-[[SRP Trinity]]
+[[concept-srp-trinity-pulse-weaver-auditor|SRP Trinity]]
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
-[[VFIO GPU Isolation]]
+[[concept-vfio-gpu-isolation-amd-iommu|VFIO GPU Isolation]]
 [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
 [[operator-workstation-storage-tiering|Operator Workstation — Storage Tiering (authoritative disk map)]]
 [[AICP Hardware Build Scenarios — Local K2.6 Inference Platforms]]

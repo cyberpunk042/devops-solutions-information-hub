@@ -280,9 +280,9 @@ The choice between resident-deployment patterns is workload-conditioned. Both mo
 
 ## Backlinks
 
-[[SAIN-01 Sovereign Node Spec]]
-[[BitNet vs FP16]]
-[[DFlash vs EAGLE-3 vs MEDUSA]]
-[[VFIO GPU Isolation]]
-[[ZFS Tiered Storage]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
+[[cmp-bitnet-vs-fp16-execution-cost|BitNet vs FP16]]
+[[cmp-dflash-vs-eagle3-vs-medusa|DFlash vs EAGLE-3 vs MEDUSA]]
+[[concept-vfio-gpu-isolation-amd-iommu|VFIO GPU Isolation]]
+[[concept-zfs-tiered-storage-llm-inference|ZFS Tiered Storage]]
 [[local-llm-quantization|Local LLM Quantization]]

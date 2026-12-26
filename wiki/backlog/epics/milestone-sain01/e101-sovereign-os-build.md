@@ -118,5 +118,5 @@ See Done When criteria — each is a verifiable build-pipeline checkpoint.
 [[e105-network-segregation|E105 — Network Segregation]]
 [[e106-pulse-vector-runtime|E106 — Pulse Vector Runtime]]
 [[e107-weaver-state-fabric|E107 — Weaver State Fabric]]
-[[SAIN-01 Sovereign Node Spec]]
-[[Synthesis — Zen 5 AVX-512 single-cycle]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
+[[src-zen5-avx512-single-cycle|Synthesis — Zen 5 AVX-512 single-cycle]]

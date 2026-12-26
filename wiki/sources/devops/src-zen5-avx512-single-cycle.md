@@ -4,6 +4,14 @@ aliases:
   - "Synthesis — AMD Zen 5 Single-Cycle 512-bit AVX-512 and Dual-CCD Topology"
   - "Zen 5 AVX-512 Single-Cycle"
   - "src-zen5-avx512-single-cycle"
+  - "Zen 5 AVX-512 synthesis"
+  - "Synthesis — Zen 5 AVX-512 single-cycle"
+  - "Synthesis — Zen 5 AVX-512"
+  - "Zen 5 AVX-512 single-cycle"
+  - "Zen 5 AVX-512 single-cycle datapath"
+  - "Zen 5 AVX-512 single-cycle 512-bit datapath"
+  - "Zen 5 microarchitecture and AVX-512 single-cycle path"
+  - "Synthesis — Zen 5 Single-Cycle 512-bit AVX-512"
 type: source-synthesis
 domain: devops
 status: synthesized
@@ -11,7 +19,7 @@ confidence: high
 maturity: seed
 layer: 1
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 sources:
   - id: sain01-l0-dump-zen5
     type: file
@@ -112,7 +120,7 @@ The three load-balancing profiles in the SAIN-01 spec are all downstream of this
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[e100-hardware-foundation|E100 — Hardware Foundation]]
 [[e106-pulse-vector-runtime|E106 — Pulse Vector Runtime]]
-[[SAIN-01 Sovereign AI Node Master Specification]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign AI Node Master Specification]]
 [[Deterministic Cortex Runtime Synthesis]]
-[[BitNet b1.58 vs FP16 Execution Cost]]
+[[cmp-bitnet-vs-fp16-execution-cost|BitNet b1.58 vs FP16 Execution Cost]]
 [[SAIN-01 ingestion directive hallucination map]]

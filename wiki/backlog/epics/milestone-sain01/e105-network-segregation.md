@@ -97,5 +97,5 @@ See Done When — verifiable network-isolation checkpoints.
 [[e101-sovereign-os-build|E101 — Sovereign OS Build]]
 [[e110-model-catalog|E110 — Model Catalog]]
 [[e108-load-balancing-profiles|E108 — Load-Balancing Profiles]]
-[[SAIN-01 Sovereign Node Spec]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
 [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]

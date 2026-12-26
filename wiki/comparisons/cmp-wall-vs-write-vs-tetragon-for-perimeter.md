@@ -4,6 +4,7 @@ aliases:
   - "wall(1) vs write(1) vs Tetragon eBPF — Operator-Perimeter Mechanisms"
   - "Operator Perimeter Comparison"
   - "Notification vs Enforcement"
+  - "Comparison — wall vs write vs Tetragon"
 type: comparison
 layer: 3
 maturity: growing
@@ -11,7 +12,7 @@ domain: devops
 status: synthesized
 confidence: high
 created: 2026-05-16
-updated: 2026-05-16
+updated: 2026-12-26
 sources:
   - id: src-sain-01-sovereign-node-spec
     type: wiki
@@ -275,7 +276,7 @@ Tetragon is fundamentally faster than the userspace mechanisms because it operat
 ## Backlinks
 
 [[Tetragon eBPF kernel enforcement framework]]
-[[SRP Trinity concept]]
-[[VFIO GPU Isolation]]
-[[BitNet vs FP16]]
-[[SAIN-01 Sovereign Node Spec]]
+[[concept-srp-trinity-pulse-weaver-auditor|SRP Trinity concept]]
+[[concept-vfio-gpu-isolation-amd-iommu|VFIO GPU Isolation]]
+[[cmp-bitnet-vs-fp16-execution-cost|BitNet vs FP16]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]

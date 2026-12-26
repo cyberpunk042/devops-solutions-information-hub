@@ -4,6 +4,9 @@ aliases:
   - "DFlash vs EAGLE-3 vs MEDUSA — Speculative Decoding Family"
   - "DFlash vs EAGLE-3"
   - "Speculative Decoding Comparison"
+  - "DFlash vs EAGLE-3 vs MEDUSA comparison"
+  - "DFlash vs EAGLE-3 vs MEDUSA"
+  - "Comparison — DFlash vs EAGLE-3 vs MEDUSA"
 type: comparison
 layer: 3
 maturity: growing
@@ -11,7 +14,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-05-15
+updated: 2026-12-26
 sources:
   - id: src-dflash-block-diffusion-spec-dec
     type: wiki
@@ -227,8 +230,8 @@ The map matters: speculative decoding is not a universal acceleration — it's a
 
 ## Backlinks
 
-[[DFlash synthesis]]
-[[Concept — Speculative Decoding via Block Diffusion]]
-[[BitNet vs FP16 comparison]]
-[[SAIN-01 Sovereign Node Spec]]
-[[VFIO GPU Isolation]]
+[[src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04|DFlash synthesis]]
+[[concept-speculative-decoding-block-diffusion|Concept — Speculative Decoding via Block Diffusion]]
+[[cmp-bitnet-vs-fp16-execution-cost|BitNet vs FP16 comparison]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
+[[concept-vfio-gpu-isolation-amd-iommu|VFIO GPU Isolation]]

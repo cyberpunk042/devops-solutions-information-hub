@@ -4,6 +4,8 @@ aliases:
   - "VFIO GPU Isolation with AMD IOMMU"
   - "VFIO Passthrough"
   - "GPU Sandboxing via vfio-pci"
+  - "VFIO GPU Isolation"
+  - "Concept — VFIO GPU Isolation with AMD IOMMU"
 type: concept
 layer: 2
 maturity: growing
@@ -11,7 +13,7 @@ domain: devops
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-12-23
+updated: 2026-12-26
 sources:
   - id: src-sain-01-sovereign-node-spec
     type: wiki
@@ -247,8 +249,8 @@ The two GPUs are **architecturally different tiers**, not just "more GPUs." The 
 
 ## Backlinks
 
-[[SAIN-01 Sovereign Node Spec]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
 [[Hardware-level GPU isolation via Linux VFIO + AMD IOMMU]]
-[[SRP Trinity (Weaver)]]
-[[ZFS Tiered Storage]]
+[[concept-srp-trinity-pulse-weaver-auditor|SRP Trinity (Weaver)]]
+[[concept-zfs-tiered-storage-llm-inference|ZFS Tiered Storage]]
 [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]

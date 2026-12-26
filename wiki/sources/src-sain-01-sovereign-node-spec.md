@@ -5,13 +5,17 @@ aliases:
   - "SAIN-01"
   - "Sovereign AI Node"
   - "Sovereign OS"
+  - "SAIN-01 Sovereign Node Spec"
+  - "SAIN-01 Sovereign AI Node Master Specification"
+  - "Synthesis — SAIN-01 Sovereign Node Master Spec"
+  - "SAIN-01 Sovereign Node Master Specification"
 type: source-synthesis
 domain: ai-models
 status: synthesized
 confidence: high
 maturity: seed
 created: 2026-05-15
-updated: 2026-12-20
+updated: 2026-12-26
 last_reviewed: 2026-12-20
 sources:
   - id: sain01-l0-dump
@@ -197,8 +201,8 @@ The conversation's structural shape — escalating depth across seven blocks, wi
 
 [[L0 verbatim dump]]
 [[Operator-directive log]]
-[[BitNet b1.58 ternary LLM family]]
-[[DFlash block-diffusion speculative decoding]]
-[[Zen 5 microarchitecture and AVX-512 single-cycle path]]
+[[src-bitnet-b158-ternary-llm|BitNet b1.58 ternary LLM family]]
+[[src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04|DFlash block-diffusion speculative decoding]]
+[[src-zen5-avx512-single-cycle|Zen 5 microarchitecture and AVX-512 single-cycle path]]
 [[src-hrm-trm-tiny-recursion-models|HRM/TRM Tiny Recursion Models]]
 [[LLM Architecture Gallery]]

@@ -4,6 +4,9 @@ aliases:
   - "BitNet b1.58 Ternary vs FP16 Baseline — Execution Cost Comparison"
   - "Ternary vs FP16"
   - "BitNet b1.58 vs FP16"
+  - "BitNet vs FP16"
+  - "BitNet vs FP16 comparison"
+  - "BitNet b1.58 vs FP16 Execution Cost"
 type: comparison
 layer: 3
 maturity: growing
@@ -11,7 +14,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-05-15
+updated: 2026-12-26
 sources:
   - id: src-bitnet-b158-ternary-llm
     type: wiki
@@ -226,10 +229,10 @@ Both paths cost roughly the same to train when amortized across model size. Tern
 
 ## Backlinks
 
-[[BitNet b1.58 synthesis]]
-[[1-bit Ternary Weights concept]]
-[[Zen 5 AVX-512 synthesis]]
-[[SAIN-01 Sovereign Node Spec]]
-[[DFlash vs EAGLE-3 vs MEDUSA comparison]]
+[[src-bitnet-b158-ternary-llm|BitNet b1.58 synthesis]]
+[[concept-1bit-ternary-weights|1-bit Ternary Weights concept]]
+[[src-zen5-avx512-single-cycle|Zen 5 AVX-512 synthesis]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
+[[cmp-dflash-vs-eagle3-vs-medusa|DFlash vs EAGLE-3 vs MEDUSA comparison]]
 [[local-llm-quantization|Local LLM Quantization]]
-[[Dual-CCD Cache Partitioning]]
+[[concept-dual-ccd-cache-partitioning-9900x|Dual-CCD Cache Partitioning]]

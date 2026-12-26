@@ -96,6 +96,6 @@ See Done When — verifiable per-profile resource allocation + runtime switching
 [[e107-weaver-state-fabric|E107 — Weaver State Fabric]]
 [[e109-dflash-integration|E109 — DFlash Integration]]
 [[e110-model-catalog|E110 — Model Catalog]]
-[[SAIN-01 Sovereign Node Spec]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
 [[e102-zfs-storage-layout|E102 — ZFS Storage Layout]]
 [[e105-network-segregation|E105 — Network Segregation]]

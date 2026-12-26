@@ -4,6 +4,7 @@ aliases:
   - "Synthesis — M083 DFlash Contract (2026-12)"
   - "M083 DFlash Speculative-Decoding Contract"
   - "dflash-wrap.sh — Task-Type-Gated Speculative Decoding Wrapper"
+  - "Synthesis — M083 DFlash Contract Materialized on sovereign-os"
 type: source-synthesis
 layer: 1
 domain: ai-models
@@ -11,7 +12,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources:
   - id: sovereign-os-m083-milestone
     type: file
@@ -163,6 +164,6 @@ the live targets).
 ## Backlinks
 
 [[concept-speculative-decoding-block-diffusion|Speculative Decoding via Block Diffusion]]
-[[SAIN-01 Sovereign Node Spec]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
 [[Sovereign-OS Current Models & Active Profile]]
-[[Google TPU DFlash synthesis]]
+[[src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04|Google TPU DFlash synthesis]]

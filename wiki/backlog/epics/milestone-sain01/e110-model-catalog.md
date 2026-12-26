@@ -3,6 +3,7 @@ title: E110 — Model Catalog
 aliases:
   - "E110 — Model Catalog"
   - "E110 — Model Catalog: Ling + Nemotron + Resident Selection"
+  - "E110 — Model Catalog (Ling / Nemotron / etc.)"
 type: epic
 domain: backlog
 status: draft
@@ -15,7 +16,7 @@ stages_completed: []
 artifacts: []
 confidence: high
 created: 2026-05-16
-updated: 2026-05-16
+updated: 2026-12-26
 sources:
   - id: milestone
     type: file

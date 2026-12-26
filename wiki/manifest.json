@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T10:10:13.029299+00:00",
+  "generated": "2026-12-26T10:58:21.837207+00:00",
   "stats": {
     "pages": 1357,
     "domains": 27,
@@ -945,7 +945,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-16",
-      "updated": "2026-05-16",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "epic",
@@ -991,7 +991,8 @@
       "derived_from": [],
       "aliases": [
         "E110 \u2014 Model Catalog",
-        "E110 \u2014 Model Catalog: Ling + Nemotron + Resident Selection"
+        "E110 \u2014 Model Catalog: Ling + Nemotron + Resident Selection",
+        "E110 \u2014 Model Catalog (Ling / Nemotron / etc.)"
       ],
       "relationships": [
         {
@@ -8495,7 +8496,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-05-15",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "comparison",
@@ -8537,7 +8538,10 @@
       "aliases": [
         "BitNet b1.58 Ternary vs FP16 Baseline \u2014 Execution Cost Comparison",
         "Ternary vs FP16",
-        "BitNet b1.58 vs FP16"
+        "BitNet b1.58 vs FP16",
+        "BitNet vs FP16",
+        "BitNet vs FP16 comparison",
+        "BitNet b1.58 vs FP16 Execution Cost"
       ],
       "relationships": [
         {
@@ -8579,7 +8583,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-05-15",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "comparison",
@@ -8627,7 +8631,10 @@
       "aliases": [
         "DFlash vs EAGLE-3 vs MEDUSA \u2014 Speculative Decoding Family",
         "DFlash vs EAGLE-3",
-        "Speculative Decoding Comparison"
+        "Speculative Decoding Comparison",
+        "DFlash vs EAGLE-3 vs MEDUSA comparison",
+        "DFlash vs EAGLE-3 vs MEDUSA",
+        "Comparison \u2014 DFlash vs EAGLE-3 vs MEDUSA"
       ],
       "relationships": [
         {
@@ -8888,7 +8895,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-16",
-      "updated": "2026-05-16",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "comparison",
@@ -8944,7 +8951,8 @@
       "aliases": [
         "wall(1) vs write(1) vs Tetragon eBPF \u2014 Operator-Perimeter Mechanisms",
         "Operator Perimeter Comparison",
-        "Notification vs Enforcement"
+        "Notification vs Enforcement",
+        "Comparison \u2014 wall vs write vs Tetragon"
       ],
       "relationships": [
         {
@@ -12375,7 +12383,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "ai-agents",
@@ -12431,7 +12439,15 @@
         "The Sovereign Trinity",
         "Pulse Weaver Auditor",
         "SAIN-01 Trinity",
-        "SRP Hardware Mapping"
+        "SRP Hardware Mapping",
+        "SRP Trinity",
+        "SRP Trinity concept",
+        "Concept \u2014 SRP Trinity",
+        "Concept \u2014 SRP Trinity (Pulse, Weaver, Auditor)",
+        "Concept \u2014 SRP Trinity (Pulse module)",
+        "Concept \u2014 SRP Trinity (Weaver module)",
+        "Concept \u2014 SRP Trinity (Auditor)",
+        "SRP Trinity (Weaver)"
       ],
       "relationships": [
         {
@@ -13859,7 +13875,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -13912,7 +13928,9 @@
         "1-bit Ternary Weights",
         "1.58-bit Weights",
         "BitLinear",
-        "Ternary Quantization"
+        "Ternary Quantization",
+        "1-bit Ternary Weights concept",
+        "Concept \u2014 1-bit Ternary Weights"
       ],
       "relationships": [
         {
@@ -14058,7 +14076,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -14101,7 +14119,8 @@
         "Speculative Decoding via Block Diffusion",
         "Block-Diffusion Speculative Decoding",
         "Flash Speculative Decoding",
-        "Parallel Drafting"
+        "Parallel Drafting",
+        "Concept \u2014 Speculative Decoding via Block Diffusion"
       ],
       "relationships": [
         {
@@ -18897,7 +18916,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -18945,7 +18964,9 @@
         "Dual-CCD Cache Partitioning (Zen 5 9900X)",
         "Dual-CCD Topology",
         "Infinity Fabric Crossing",
-        "CCD-Aware Scheduling"
+        "CCD-Aware Scheduling",
+        "Dual-CCD Cache Partitioning",
+        "Concept \u2014 Dual-CCD Cache Partitioning"
       ],
       "relationships": [
         {
@@ -18987,7 +19008,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -19032,7 +19053,9 @@
       "aliases": [
         "VFIO GPU Isolation with AMD IOMMU",
         "VFIO Passthrough",
-        "GPU Sandboxing via vfio-pci"
+        "GPU Sandboxing via vfio-pci",
+        "VFIO GPU Isolation",
+        "Concept \u2014 VFIO GPU Isolation with AMD IOMMU"
       ],
       "relationships": [
         {
@@ -19066,7 +19089,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "devops",
@@ -19112,7 +19135,10 @@
       "aliases": [
         "ZFS Tiered Storage for LLM Inference",
         "ZFS Dataset Stratification",
-        "Tiered NVMe Storage for AI Workloads"
+        "Tiered NVMe Storage for AI Workloads",
+        "ZFS Tiered Storage",
+        "Concept \u2014 ZFS Tiered Storage",
+        "Concept \u2014 ZFS Tiered Storage for LLM Inference"
       ],
       "relationships": [
         {
@@ -43831,8 +43857,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T04:58:36-0500",
-      "updated": "2026-12-26T04:58:36-0500",
+      "created": "2026-12-26T05:43:36-0500",
+      "updated": "2026-12-26T05:43:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46015,8 +46041,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T04:58:36-0500",
-      "updated": "2026-12-26T04:58:36-0500",
+      "created": "2026-12-26T05:43:36-0500",
+      "updated": "2026-12-26T05:43:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59528,7 +59554,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-25",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -59590,7 +59616,8 @@
       "aliases": [
         "Synthesis \u2014 M083 DFlash Contract (2026-12)",
         "M083 DFlash Speculative-Decoding Contract",
-        "dflash-wrap.sh \u2014 Task-Type-Gated Speculative Decoding Wrapper"
+        "dflash-wrap.sh \u2014 Task-Type-Gated Speculative Decoding Wrapper",
+        "Synthesis \u2014 M083 DFlash Contract Materialized on sovereign-os"
       ],
       "relationships": [
         {
@@ -65334,7 +65361,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "zen5",
@@ -65376,7 +65403,15 @@
       "aliases": [
         "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 and Dual-CCD Topology",
         "Zen 5 AVX-512 Single-Cycle",
-        "src-zen5-avx512-single-cycle"
+        "src-zen5-avx512-single-cycle",
+        "Zen 5 AVX-512 synthesis",
+        "Synthesis \u2014 Zen 5 AVX-512 single-cycle",
+        "Synthesis \u2014 Zen 5 AVX-512",
+        "Zen 5 AVX-512 single-cycle",
+        "Zen 5 AVX-512 single-cycle datapath",
+        "Zen 5 AVX-512 single-cycle 512-bit datapath",
+        "Zen 5 microarchitecture and AVX-512 single-cycle path",
+        "Synthesis \u2014 Zen 5 Single-Cycle 512-bit AVX-512"
       ],
       "relationships": [
         {
@@ -68477,7 +68512,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-12-22",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -68536,7 +68571,10 @@
         "1-bit LLM",
         "1.58-bit LLM",
         "bitnet.cpp",
-        "ternary LLM"
+        "ternary LLM",
+        "BitNet b1.58 synthesis",
+        "BitNet b1.58 ternary LLM family",
+        "Synthesis \u2014 BitNet b1.58 family"
       ],
       "relationships": [
         {
@@ -70048,7 +70086,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-12-20",
+      "updated": "2026-12-26",
       "last_reviewed": "2026-12-20",
       "tags": [
         "sain-01",
@@ -70087,7 +70125,11 @@
         "Synthesis \u2014 SAIN-01 Sovereign AI Node Master Specification",
         "SAIN-01",
         "Sovereign AI Node",
-        "Sovereign OS"
+        "Sovereign OS",
+        "SAIN-01 Sovereign Node Spec",
+        "SAIN-01 Sovereign AI Node Master Specification",
+        "Synthesis \u2014 SAIN-01 Sovereign Node Master Spec",
+        "SAIN-01 Sovereign Node Master Specification"
       ],
       "relationships": [
         {
@@ -73716,7 +73758,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-08",
-      "updated": "2026-05-08",
+      "updated": "2026-12-26",
       "last_reviewed": "2026-05-08",
       "tags": [
         "synthesis",
@@ -73803,7 +73845,14 @@
         "Diffusion-Style Speculative Decoding",
         "Block-Diffusion Drafting",
         "K-Flat Verification",
-        "Quality-Over-Quantity Speculation Theory"
+        "Quality-Over-Quantity Speculation Theory",
+        "Google TPU DFlash synthesis",
+        "DFlash synthesis",
+        "Synthesis \u2014 DFlash",
+        "Synthesis \u2014 DFlash block-diffusion",
+        "Synthesis \u2014 DFlash: Block-Diffusion Flash Speculative Decoding",
+        "DFlash speculative decoding",
+        "DFlash block-diffusion speculative decoding"
       ],
       "relationships": [
         {
@@ -107548,12 +107597,6 @@
   },
   "orphaned_refs": [
     {
-      "target": "1-bit Ternary Weights concept",
-      "referenced_by": [
-        "BitNet b1.58 Ternary vs FP16 Baseline \u2014 Execution Cost Comparison"
-      ]
-    },
-    {
       "target": "10",
       "referenced_by": [
         "E104 \u2014 Tetragon + Guardian Perimeter"
@@ -108203,37 +108246,6 @@
       ]
     },
     {
-      "target": "BitNet b1.58 synthesis",
-      "referenced_by": [
-        "BitNet b1.58 Ternary vs FP16 Baseline \u2014 Execution Cost Comparison"
-      ]
-    },
-    {
-      "target": "BitNet b1.58 ternary LLM family",
-      "referenced_by": [
-        "Synthesis \u2014 SAIN-01 Sovereign AI Node Master Specification"
-      ]
-    },
-    {
-      "target": "BitNet b1.58 vs FP16 Execution Cost",
-      "referenced_by": [
-        "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 \u00a7\u00a7 15\u201316, 19\u201320; directive hallucination map)"
-      ]
-    },
-    {
-      "target": "BitNet vs FP16",
-      "referenced_by": [
-        "Ling-2.6-flash vs Nemotron-3-Nano-Omni \u2014 Blackwell 96GB Resident Model Comparison",
-        "wall(1) vs write(1) vs Tetragon eBPF \u2014 Operator-Perimeter Mechanisms"
-      ]
-    },
-    {
-      "target": "BitNet vs FP16 comparison",
-      "referenced_by": [
-        "DFlash vs EAGLE-3 vs MEDUSA \u2014 Speculative Decoding Family"
-      ]
-    },
-    {
       "target": "Block with Reason",
       "referenced_by": [
         "The pre-write hook prevents operator-Claude from racing the running agent on backlog files"
@@ -108447,12 +108459,6 @@
       ]
     },
     {
-      "target": "Comparison \u2014 DFlash vs EAGLE-3 vs MEDUSA",
-      "referenced_by": [
-        "E109 \u2014 DFlash Integration"
-      ]
-    },
-    {
       "target": "Comparison \u2014 Ling vs Nemotron",
       "referenced_by": [
         "E110 \u2014 Model Catalog"
@@ -108476,21 +108482,9 @@
       ]
     },
     {
-      "target": "Comparison \u2014 wall vs write vs Tetragon",
-      "referenced_by": [
-        "E104 \u2014 Tetragon + Guardian Perimeter"
-      ]
-    },
-    {
       "target": "Component-driven development",
       "referenced_by": [
         "VoltAgent/awesome-design-md"
-      ]
-    },
-    {
-      "target": "Concept \u2014 1-bit Ternary Weights",
-      "referenced_by": [
-        "E106 \u2014 Pulse Vector Runtime"
       ]
     },
     {
@@ -108508,13 +108502,6 @@
         "Pattern \u2014 Spawn protocol for the generic Claude Agent SDK runtime: bridge a Per-Project Assistant Profile to a running assistant on `claude-agent-sdk` / `claude -p` (tool-agnostic Profile \u2192 concrete SDK consumption points)",
         "Model \u2014 Per-Project Assistant Profile",
         "Per-Project Assistant Profile Standards"
-      ]
-    },
-    {
-      "target": "Concept \u2014 Dual-CCD Cache Partitioning",
-      "referenced_by": [
-        "E100 \u2014 Hardware Foundation",
-        "E106 \u2014 Pulse Vector Runtime"
       ]
     },
     {
@@ -108549,15 +108536,6 @@
       ]
     },
     {
-      "target": "Concept \u2014 SRP Trinity",
-      "referenced_by": [
-        "E104 \u2014 Tetragon + Guardian Perimeter",
-        "E106 \u2014 Pulse Vector Runtime",
-        "E107 \u2014 Weaver State Fabric",
-        "Milestone \u2014 SAIN-01 Sovereign AI Node"
-      ]
-    },
-    {
       "target": "Concept \u2014 Second-Brain vs Per-Project Brain Terminology",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-16): Brain \u2260 Second Brain \u2014 The Terminology Rule and the No-Slop Output Mandate"
@@ -108570,31 +108548,6 @@
         "2026-04-30 Session Log \u2014 Trust-Layer Arc: Tamper-Proof Inference Pipeline (Cypher + Decypher + Compression for 80\u201390% Space Saved on Large Context)",
         "Synthesis \u2014 Caveman: Prompt + Output Token Compressor (Julius Brussee, MIT-Licensed, ~65\u201375% Output Reduction \u00b7 ~46% Memory-File Compression \u00b7 80\u201390% Character Reduction in Wenyan Mode)",
         "Learning Path \u2014 Trust Layer: Tamper-Proof Inference Pipeline (Cypher + Decypher + Compression for 80\u201390% Space Saved on Large Context, Session Arc 2026-04-30)"
-      ]
-    },
-    {
-      "target": "Concept \u2014 Speculative Decoding via Block Diffusion",
-      "referenced_by": [
-        "E109 \u2014 DFlash Integration",
-        "DFlash vs EAGLE-3 vs MEDUSA \u2014 Speculative Decoding Family"
-      ]
-    },
-    {
-      "target": "Concept \u2014 VFIO GPU Isolation with AMD IOMMU",
-      "referenced_by": [
-        "E103 \u2014 VFIO Isolation"
-      ]
-    },
-    {
-      "target": "Concept \u2014 ZFS Tiered Storage",
-      "referenced_by": [
-        "E107 \u2014 Weaver State Fabric"
-      ]
-    },
-    {
-      "target": "Concept \u2014 ZFS Tiered Storage for LLM Inference",
-      "referenced_by": [
-        "E102 \u2014 ZFS Storage Layout"
       ]
     },
     {
@@ -108676,36 +108629,6 @@
       "target": "DESIGN.md",
       "referenced_by": [
         "VoltAgent/awesome-design-md"
-      ]
-    },
-    {
-      "target": "DFlash block-diffusion speculative decoding",
-      "referenced_by": [
-        "Synthesis \u2014 SAIN-01 Sovereign AI Node Master Specification"
-      ]
-    },
-    {
-      "target": "DFlash speculative decoding",
-      "referenced_by": [
-        "Synthesis \u2014 BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference"
-      ]
-    },
-    {
-      "target": "DFlash synthesis",
-      "referenced_by": [
-        "DFlash vs EAGLE-3 vs MEDUSA \u2014 Speculative Decoding Family"
-      ]
-    },
-    {
-      "target": "DFlash vs EAGLE-3 vs MEDUSA",
-      "referenced_by": [
-        "Ling-2.6-flash vs Nemotron-3-Nano-Omni \u2014 Blackwell 96GB Resident Model Comparison"
-      ]
-    },
-    {
-      "target": "DFlash vs EAGLE-3 vs MEDUSA comparison",
-      "referenced_by": [
-        "BitNet b1.58 Ternary vs FP16 Baseline \u2014 Execution Cost Comparison"
       ]
     },
     {
@@ -108846,14 +108769,6 @@
         "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table",
         "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table",
         "Synthesis \u2014 Methodology Standards Founding Note (2026-04-11): Standards + Exemplar per Artifact Type, Agent-Compliance Diagnosis, Operations-vs-Design Plans, and the Approved Four-Epic Structure"
-      ]
-    },
-    {
-      "target": "Dual-CCD Cache Partitioning",
-      "referenced_by": [
-        "BitNet b1.58 Ternary vs FP16 Baseline \u2014 Execution Cost Comparison",
-        "SRP Trinity \u2014 Pulse, Weaver, Auditor",
-        "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 \u00a7\u00a7 15\u201316, 19\u201320; directive hallucination map)"
       ]
     },
     {
@@ -109475,12 +109390,6 @@
       "target": "Google Stitch",
       "referenced_by": [
         "VoltAgent/awesome-design-md"
-      ]
-    },
-    {
-      "target": "Google TPU DFlash synthesis",
-      "referenced_by": [
-        "Synthesis \u2014 M083 DFlash Speculative-Decoding Contract Materialized on sovereign-os (gated wrapper + task-type gating + operator overrides), serving plane still OFF on ai-workstation (verified 2026-12-25)"
       ]
     },
     {
@@ -111038,40 +110947,9 @@
       ]
     },
     {
-      "target": "SAIN-01 Sovereign AI Node Master Specification",
-      "referenced_by": [
-        "Synthesis \u2014 AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 \u00a7\u00a7 15\u201316, 19\u201320; directive hallucination map)"
-      ]
-    },
-    {
       "target": "SAIN-01 Sovereign Node Master Spec",
       "referenced_by": [
         "Synthesis \u2014 BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference"
-      ]
-    },
-    {
-      "target": "SAIN-01 Sovereign Node Spec",
-      "referenced_by": [
-        "E100 \u2014 Hardware Foundation",
-        "E101 \u2014 Sovereign OS Build",
-        "E102 \u2014 ZFS Storage Layout",
-        "E103 \u2014 VFIO Isolation",
-        "E104 \u2014 Tetragon + Guardian Perimeter",
-        "E105 \u2014 Network Segregation",
-        "E106 \u2014 Pulse Vector Runtime",
-        "E107 \u2014 Weaver State Fabric",
-        "E108 \u2014 Load-Balancing Profiles",
-        "BitNet b1.58 Ternary vs FP16 Baseline \u2014 Execution Cost Comparison",
-        "DFlash vs EAGLE-3 vs MEDUSA \u2014 Speculative Decoding Family",
-        "Ling-2.6-flash vs Nemotron-3-Nano-Omni \u2014 Blackwell 96GB Resident Model Comparison",
-        "wall(1) vs write(1) vs Tetragon eBPF \u2014 Operator-Perimeter Mechanisms",
-        "SRP Trinity \u2014 Pulse, Weaver, Auditor",
-        "1-bit Ternary Weights",
-        "Speculative Decoding via Block Diffusion",
-        "Dual-CCD Cache Partitioning (Zen 5 9900X)",
-        "VFIO GPU Isolation with AMD IOMMU",
-        "ZFS Tiered Storage for LLM Inference",
-        "Synthesis \u2014 M083 DFlash Speculative-Decoding Contract Materialized on sovereign-os (gated wrapper + task-type gating + operator overrides), serving plane still OFF on ai-workstation (verified 2026-12-25)"
       ]
     },
     {
@@ -111102,20 +110980,6 @@
       "target": "SMT policy",
       "referenced_by": [
         "Dual-CCD Cache Partitioning (Zen 5 9900X)"
-      ]
-    },
-    {
-      "target": "SRP Trinity",
-      "referenced_by": [
-        "Dual-CCD Cache Partitioning (Zen 5 9900X)",
-        "VFIO GPU Isolation with AMD IOMMU",
-        "ZFS Tiered Storage for LLM Inference"
-      ]
-    },
-    {
-      "target": "SRP Trinity concept",
-      "referenced_by": [
-        "wall(1) vs write(1) vs Tetragon eBPF \u2014 Operator-Perimeter Mechanisms"
       ]
     },
     {
@@ -111577,12 +111441,6 @@
       ]
     },
     {
-      "target": "Synthesis \u2014 BitNet b1.58 family",
-      "referenced_by": [
-        "Milestone \u2014 SAIN-01 Sovereign AI Node"
-      ]
-    },
-    {
       "target": "Synthesis \u2014 Building Effective AI Agents",
       "referenced_by": [
         "Synthesis \u2014 Effective Context Engineering for AI Agents: A Developer's Guide (MLMastery, Bala Priya C)"
@@ -111695,24 +111553,6 @@
       ]
     },
     {
-      "target": "Synthesis \u2014 DFlash",
-      "referenced_by": [
-        "Milestone \u2014 SAIN-01 Sovereign AI Node"
-      ]
-    },
-    {
-      "target": "Synthesis \u2014 DFlash block-diffusion",
-      "referenced_by": [
-        "E109 \u2014 DFlash Integration"
-      ]
-    },
-    {
-      "target": "Synthesis \u2014 DFlash: Block-Diffusion Flash Speculative Decoding",
-      "referenced_by": [
-        "Speculative Decoding via Block Diffusion"
-      ]
-    },
-    {
       "target": "Synthesis \u2014 Design.md Pattern Research Notes",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-08): MCP Cost Analysis (12x Costlier, Less Accurate Than Skills+CLI) + Design.md Exploration + Sub-Agent/Skill Operability"
@@ -111812,12 +111652,6 @@
       "target": "Synthesis \u2014 Loop/Cron Auto-Management Policy + Blocker Tools + Bulletproof MVP",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-05-05): Second-Brain Co-Evolution + Never-Finished Doctrine + Strictness Graduation + Remediation-and-Explanation Discipline + Self-Arming Loop Permission"
-      ]
-    },
-    {
-      "target": "Synthesis \u2014 M083 DFlash Contract Materialized on sovereign-os",
-      "referenced_by": [
-        "Speculative Decoding via Block Diffusion"
       ]
     },
     {
@@ -112214,12 +112048,6 @@
       ]
     },
     {
-      "target": "Synthesis \u2014 SAIN-01 Sovereign Node Master Spec",
-      "referenced_by": [
-        "Milestone \u2014 SAIN-01 Sovereign AI Node"
-      ]
-    },
-    {
       "target": "Synthesis \u2014 SDLC Frameworks Research",
       "referenced_by": [
         "Synthesis \u2014 BMAD-METHOD: Build More Architect Dreams \u2014 The Scale-Adaptive Agile AI-Driven Development Framework (v6 skills architecture, 4-phase workflow, 12+ agent personas, Party Mode, module ecosystem)",
@@ -112295,25 +112123,6 @@
       "target": "Synthesis \u2014 Wiki Quality Sweep and Reorganization Directives",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive Cluster (2026-04-12): Restart From Scratch, Full Chain Proof, Readiness vs Progress, Three PM Levels, Goldilocks, Iterate-Everything, Dual Perspective, and Milestone Planning"
-      ]
-    },
-    {
-      "target": "Synthesis \u2014 Zen 5 AVX-512",
-      "referenced_by": [
-        "Milestone \u2014 SAIN-01 Sovereign AI Node"
-      ]
-    },
-    {
-      "target": "Synthesis \u2014 Zen 5 AVX-512 single-cycle",
-      "referenced_by": [
-        "E100 \u2014 Hardware Foundation",
-        "E101 \u2014 Sovereign OS Build"
-      ]
-    },
-    {
-      "target": "Synthesis \u2014 Zen 5 Single-Cycle 512-bit AVX-512",
-      "referenced_by": [
-        "1-bit Ternary Weights"
       ]
     },
     {
@@ -112689,16 +112498,6 @@
       ]
     },
     {
-      "target": "VFIO GPU Isolation",
-      "referenced_by": [
-        "DFlash vs EAGLE-3 vs MEDUSA \u2014 Speculative Decoding Family",
-        "Ling-2.6-flash vs Nemotron-3-Nano-Omni \u2014 Blackwell 96GB Resident Model Comparison",
-        "wall(1) vs write(1) vs Tetragon eBPF \u2014 Operator-Perimeter Mechanisms",
-        "SRP Trinity \u2014 Pulse, Weaver, Auditor",
-        "ZFS Tiered Storage for LLM Inference"
-      ]
-    },
-    {
       "target": "Validation Matrix Test Suite for Context Injection",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-12): Mega Vision \u2014 Wiki LLM Gateway, Scale-Aware SDLC Chains, and Structured Context as Proto-Programming"
@@ -112737,41 +112536,9 @@
       ]
     },
     {
-      "target": "ZFS Tiered Storage",
-      "referenced_by": [
-        "Ling-2.6-flash vs Nemotron-3-Nano-Omni \u2014 Blackwell 96GB Resident Model Comparison",
-        "Dual-CCD Cache Partitioning (Zen 5 9900X)",
-        "VFIO GPU Isolation with AMD IOMMU"
-      ]
-    },
-    {
       "target": "ZFS dataset stratification by workload access pattern",
       "referenced_by": [
         "ZFS Tiered Storage for LLM Inference"
-      ]
-    },
-    {
-      "target": "Zen 5 AVX-512 single-cycle 512-bit datapath",
-      "referenced_by": [
-        "Synthesis \u2014 BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference"
-      ]
-    },
-    {
-      "target": "Zen 5 AVX-512 single-cycle datapath",
-      "referenced_by": [
-        "Dual-CCD Cache Partitioning (Zen 5 9900X)"
-      ]
-    },
-    {
-      "target": "Zen 5 AVX-512 synthesis",
-      "referenced_by": [
-        "BitNet b1.58 Ternary vs FP16 Baseline \u2014 Execution Cost Comparison"
-      ]
-    },
-    {
-      "target": "Zen 5 microarchitecture and AVX-512 single-cycle path",
-      "referenced_by": [
-        "Synthesis \u2014 SAIN-01 Sovereign AI Node Master Specification"
       ]
     },
     {

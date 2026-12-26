@@ -5,6 +5,8 @@ aliases:
   - "Dual-CCD Topology"
   - "Infinity Fabric Crossing"
   - "CCD-Aware Scheduling"
+  - "Dual-CCD Cache Partitioning"
+  - "Concept — Dual-CCD Cache Partitioning"
 type: concept
 layer: 2
 maturity: growing
@@ -12,7 +14,7 @@ domain: devops
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-12-24
+updated: 2026-12-26
 sources:
   - id: note-ground-truth-dual-ccd-2026-12-24
     type: observation
@@ -241,11 +243,11 @@ The `friction-audit` script in the SAIN-01 spec is the equivalent boot-time chec
 
 ## Backlinks
 
-[[Zen 5 AVX-512 single-cycle datapath]]
-[[SAIN-01 Sovereign Node Spec]]
+[[src-zen5-avx512-single-cycle|Zen 5 AVX-512 single-cycle datapath]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
 [[CCD-aware thread pinning for cache-locality preservation]]
-[[SRP Trinity]]
+[[concept-srp-trinity-pulse-weaver-auditor|SRP Trinity]]
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[SMT policy (thread masks change if SMT is disabled)]]
-[[ZFS Tiered Storage]]
+[[concept-zfs-tiered-storage-llm-inference|ZFS Tiered Storage]]
 [[src-zen5-avx512-single-cycle|Synthesis — AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology (SAIN-01 L0 §§ 15–16, 19–20; directive hallucination map)]]

@@ -6,6 +6,14 @@ aliases:
   - "Pulse Weaver Auditor"
   - "SAIN-01 Trinity"
   - "SRP Hardware Mapping"
+  - "SRP Trinity"
+  - "SRP Trinity concept"
+  - "Concept — SRP Trinity"
+  - "Concept — SRP Trinity (Pulse, Weaver, Auditor)"
+  - "Concept — SRP Trinity (Pulse module)"
+  - "Concept — SRP Trinity (Weaver module)"
+  - "Concept — SRP Trinity (Auditor)"
+  - "SRP Trinity (Weaver)"
 type: concept
 layer: 2
 maturity: growing
@@ -13,7 +21,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-12-25
+updated: 2026-12-26
 authorship_note: "agent-authored; 2026-12-25 ground-truth banner added by unattended evolution agent (historical text retained verbatim — adding≠discarding)"
 sources:
   - id: note-hub-evolve-trinity-live-probe-2026-12-25
@@ -224,9 +232,9 @@ This is the lens through which any SAIN-01 hardware or OS variant is reviewed.
 
 ## Backlinks
 
-[[SAIN-01 Sovereign Node Spec]]
-[[Dual-CCD Cache Partitioning]]
-[[VFIO GPU Isolation]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
+[[concept-dual-ccd-cache-partitioning-9900x|Dual-CCD Cache Partitioning]]
+[[concept-vfio-gpu-isolation-amd-iommu|VFIO GPU Isolation]]
 [[concept-zfs-tiered-storage-llm-inference|ZFS Tiered Storage for LLM Inference]]
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[concept-speculative-decoding-block-diffusion|Speculative Decoding via Block Diffusion]]

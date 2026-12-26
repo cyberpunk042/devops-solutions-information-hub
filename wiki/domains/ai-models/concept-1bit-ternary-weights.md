@@ -5,6 +5,8 @@ aliases:
   - "1.58-bit Weights"
   - "BitLinear"
   - "Ternary Quantization"
+  - "1-bit Ternary Weights concept"
+  - "Concept — 1-bit Ternary Weights"
 type: concept
 layer: 2
 maturity: growing
@@ -12,7 +14,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-12-24
+updated: 2026-12-26
 sources:
   - id: src-bitnet-b158-ternary-llm
     type: wiki
@@ -215,10 +217,10 @@ The technique is not universal:
 ## Backlinks
 
 [[src-bitnet-b158-ternary-llm|Synthesis — BitNet b1.58 Ternary LLM Family and bitnet.cpp Inference]]
-[[Synthesis — Zen 5 Single-Cycle 512-bit AVX-512]]
+[[src-zen5-avx512-single-cycle|Synthesis — Zen 5 Single-Cycle 512-bit AVX-512]]
 [[local-llm-quantization|Local LLM Quantization]]
 [[concept-speculative-decoding-block-diffusion|Speculative Decoding via Block Diffusion]]
-[[SAIN-01 Sovereign Node Spec]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
 [[src-hrm-trm-tiny-recursion-models|HRM/TRM Tiny Recursion Models]]
 [[concept-dual-ccd-cache-partitioning-9900x|Dual-CCD Cache Partitioning (Zen 5 9900X)]]
 [[model-weights-manifest|Model Weights Manifest (/mnt/vault/models)]]

@@ -5,6 +5,7 @@ aliases:
   - "Block-Diffusion Speculative Decoding"
   - "Flash Speculative Decoding"
   - "Parallel Drafting"
+  - "Concept — Speculative Decoding via Block Diffusion"
 type: concept
 layer: 2
 maturity: growing
@@ -12,7 +13,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-12-25
+updated: 2026-12-26
 sources:
   - id: src-dflash-block-diffusion-spec-dec
     type: wiki
@@ -181,8 +182,8 @@ The three can stack: deploy a Q4-quantized target with fp8 KV cache and a block-
 
 ## Backlinks
 
-[[Synthesis — DFlash: Block-Diffusion Flash Speculative Decoding]]
-[[SAIN-01 Sovereign Node Spec]]
+[[src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04|Synthesis — DFlash: Block-Diffusion Flash Speculative Decoding]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]
 [[local-llm-quantization|Local LLM Quantization]]
 [[src-hrm-trm-tiny-recursion-models|HRM/TRM Tiny Recursion Models]]

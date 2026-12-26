@@ -7,13 +7,16 @@ aliases:
   - "1.58-bit LLM"
   - "bitnet.cpp"
   - "ternary LLM"
+  - "BitNet b1.58 synthesis"
+  - "BitNet b1.58 ternary LLM family"
+  - "Synthesis — BitNet b1.58 family"
 type: source-synthesis
 domain: ai-models
 status: synthesized
 confidence: high
 maturity: seed
 created: 2026-05-15
-updated: 2026-12-22
+updated: 2026-12-26
 sources:
   - id: bitnet-b158-arxiv-2402-17764
     type: paper
@@ -195,9 +198,9 @@ The five-paper progression also tracks the technique's maturity arc: the origina
 
 ## Backlinks
 
-[[Zen 5 AVX-512 single-cycle 512-bit datapath]]
+[[src-zen5-avx512-single-cycle|Zen 5 AVX-512 single-cycle 512-bit datapath]]
 [[SAIN-01 Sovereign Node Master Spec]]
-[[DFlash speculative decoding]]
+[[src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04|DFlash speculative decoding]]
 [[LLM Architecture Gallery]]
 [[src-hrm-trm-tiny-recursion-models|HRM/TRM Tiny Recursion Models]]
 [[concept-1bit-ternary-weights|1-bit Ternary Weights]]

@@ -6,6 +6,13 @@ aliases:
   - "Block-Diffusion Drafting"
   - "K-Flat Verification"
   - "Quality-Over-Quantity Speculation Theory"
+  - "Google TPU DFlash synthesis"
+  - "DFlash synthesis"
+  - "Synthesis — DFlash"
+  - "Synthesis — DFlash block-diffusion"
+  - "Synthesis — DFlash: Block-Diffusion Flash Speculative Decoding"
+  - "DFlash speculative decoding"
+  - "DFlash block-diffusion speculative decoding"
 type: source-synthesis
 domain: tools-integration
 status: synthesized
@@ -13,7 +20,7 @@ confidence: high
 maturity: seed
 layer: 1
 created: 2026-05-08
-updated: 2026-05-08
+updated: 2026-12-26
 last_reviewed: 2026-05-08
 sources:
   - id: google-developers-blog-2026-05-04
@@ -57,6 +64,15 @@ tags: [synthesis, dflash, diffusion-style-speculative-decoding, tpu, google-tpu,
 ---
 
 # Synthesis — Google TPU + UCSD DFlash: Diffusion-Style Speculative Decoding (May 4 2026)
+
+> [!info] Cross-link repair — 2026-12-26 (hub-evolve, lane 4)
+> Added frontmatter aliases for the display phrases other pages already used when
+> linking to this synthesis ("DFlash synthesis", "Synthesis — DFlash", "DFlash
+> speculative decoding", and variants). The links were real navigation intent, but
+> the phrases were not in title/aliases, so the manifest flagged them as orphaned
+> targets. Per [[src-zen5-avx512-single-cycle|Zen 5 AVX-512 synthesis]] this page
+> supersedes the never-written planned `src-dflash-block-diffusion-spec-dec` slug.
+> Alias-only change — no content touched (adding ≠ discarding).
 
 ## Summary
 

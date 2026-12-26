@@ -108,5 +108,5 @@ See Done When criteria — verifiable kernel-isolation checkpoints.
 [[e108-load-balancing-profiles|E108 — Load-Balancing Profiles]]
 [[e109-dflash-integration|E109 — DFlash Integration]]
 [[e110-model-catalog|E110 — Model Catalog]]
-[[Concept — VFIO GPU Isolation with AMD IOMMU]]
-[[SAIN-01 Sovereign Node Spec]]
+[[concept-vfio-gpu-isolation-amd-iommu|Concept — VFIO GPU Isolation with AMD IOMMU]]
+[[src-sain-01-sovereign-node-spec|SAIN-01 Sovereign Node Spec]]
