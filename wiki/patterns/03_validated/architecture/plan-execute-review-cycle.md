@@ -20,8 +20,14 @@ instances:
   - {'page': 'Research Pipeline Orchestration', 'context': 'Wiki-agent 5-stage pipeline: EXTRACT → ANALYZE → SYNTHESIZE → WRITE → INTEGRATE, with 6-step post-chain that enforces validation and review after every write.'}
   - {'page': 'Synthesis: OpenArms v10 — Infrastructure Enforcement and Agent Behavior', 'context': 'Observe-Fix-Verify (OFV) loop ran 10 times in first session: 7 methodology bugs + 3 compliance/observability. 20 min/iteration average. Cost dropped from $3.50 to $1.32/task. The loop IS the development methodology for methodology itself.'}
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-26
+last_reviewed: 2026-12-26
 sources:
+  - id: per-probe-2026-12-26
+    type: observation
+    file: wiki/log/2026-12-26-plan-execute-review-live-instance-probe.md
+    title: Ground-truth probe 2026-12-26 — sovereign-os Plan Mode standing directive + symbolic-plan verify gate (read-only)
+    ingested: 2026-12-26
   - id: src-openfleet-local
     type: documentation
     project: openfleet
@@ -43,6 +49,40 @@ tags: [plan-execute-review, orchestration, agent-workflow, feedback-loop, guardr
 ---
 
 # Plan Execute Review Cycle
+
+> [!warning] Ecosystem-membership + live-instance refresh — 2026-12-26 (evolution-agent sweep)
+> **The OpenFleet and OpenArms instances below are historical.** Ground-truth probe
+> 2026-12-26 (read-only, evidence log
+> [[2026-12-26-plan-execute-review-live-instance-probe|probe log]]): `~/OpenFleet`,
+> `~/openfleet`, `~/OpenArms`, `~/openarms`, and `~/AICP` are all absent from this
+> host. OpenArms is **deprecated** per operator directive 2026-12-21 (verbatim,
+> sacrosanct, `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"the second-brain / devops-information-hub is outdated, it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*.
+> **Live carriers of the pattern on this host** (verified read-only, HEAD
+> `d9872b29`):
+> 1. **Plan Mode + User Approval** — standing directive 2026-07-11
+>    (`sovereign-os/docs/standing-directives/2026-07-11-plan-mode-user-approval.md`):
+>    the AI proposes a plan touching nothing, PAUSES, and presents it for
+>    approval — Approve / Reject-make-changes / Approve-with-changes / Approve-and-remember;
+>    permission modes manual (default) / auto / bypass, with auto mode
+>    auto-blocking destructive operations via a safety classifier (the real
+>    boundary being the allowlisted execute daemon). This is the pattern's plan
+>    phase + human review gate codified as standing law — *"never act unreviewed"*.
+> 2. **Symbolic verify-before-act gate** — `crates/sovereign-symbolic-plan`
+>    (M031): STRIPS/PDDL-style forward planner whose `verify_plan()`
+>    independently re-executes a plan and whose `plan_is_sound()` is the single
+>    boolean gate — *"the 'prove before acting' gate"* — consumed by
+>    sovereign-cortex and sovereign-world-model. The review phase in mechanical,
+>    formally-checkable form.
+> 3. **This hub's own post-chain** — the 5-step 0-error post_chain in
+>    `tools/pipeline.py` remains the live review gate for wiki writes (the
+>    watcher-driven automation described elsewhere in this vault is historical;
+>    see [[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]).
+>
+> The pattern doctrine (three phases, enforcement strength as the key
+> differentiator, nesting) is affirmed executor-agnostic; all historical text
+> below is retained verbatim (adding≠discarding).
 
 ## Summary
 
@@ -143,6 +183,7 @@ Avoid or simplify this pattern when:
 - RELATES TO: [[mcp-integration-architecture|MCP Integration Architecture]]
 - ENABLES: [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
 - BUILDS ON: [[agent-orchestration-patterns|Agent Orchestration Patterns]]
+- INSTANTIATED BY: [[deterministic-shell-llm-core|Deterministic Shell, LLM Core]] — the same enforcement doctrine's live sovereign-os carrier (2026-12-26 refresh)
 
 ## Backlinks
 
@@ -156,12 +197,12 @@ Avoid or simplify this pattern when:
 [[mcp-integration-architecture|MCP Integration Architecture]]
 [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
 [[agent-orchestration-patterns|Agent Orchestration Patterns]]
+[[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]
 [[E005-agent-compliance-framework|Agent Compliance Framework]]
 [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 [[claude-md-structural-patterns|CLAUDE.md Structural Patterns for Agent Compliance]]
 [[context-management-is-primary-productivity-lever|Context Management Is the Primary LLM Productivity Lever]]
 [[cross-domain-patterns|Cross-Domain Patterns]]
-[[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]
 [[execution-modes-and-end-conditions|Execution Modes and End Conditions]]
 [[immune-system-rules|Immune System Rules]]
 [[agent-orchestration-is-highest-connected-concept|Lesson — Agent Orchestration Is the Highest-Connected Concept in the Wiki]]

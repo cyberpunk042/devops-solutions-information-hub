@@ -640,7 +640,7 @@ The four principles held across a day of intensive ingestion with no gaps or exc
 ## Backlinks
 
 [[Synthesis — Unsloth]]
-[[Synthesis — gpt-oss]]
+[[src-openaigpt-oss|Synthesis — gpt-oss]]
 [[Synthesis — AirLLM]]
 [[Synthesis — Qwopus]]
 [[Synthesis — Kimi K2.6]]

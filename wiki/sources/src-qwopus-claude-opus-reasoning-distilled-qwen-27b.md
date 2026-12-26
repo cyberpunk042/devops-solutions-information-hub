@@ -235,7 +235,7 @@ The Decrypt article is qualitative and the HF model card is marketing-adjacent. 
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[src-hrm-trm-tiny-recursion-models|Synthesis — HRM/TRM — Tiny Recursion Models]]
 [[Synthesis — AutoBE — Compiler-Verified Backend Generation]]
-[[Synthesis — gpt-oss]]
+[[src-openaigpt-oss|Synthesis — gpt-oss]]
 [[if-you-can-verify-you-converge|Lesson — If You Can Verify, You Converge]]
 [[open-model-evaluation-framework|Open-Model Evaluation Framework]]
 [[four-project-ecosystem|Four-Project Ecosystem]]

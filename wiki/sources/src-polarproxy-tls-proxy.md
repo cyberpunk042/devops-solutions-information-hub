@@ -140,4 +140,4 @@ Among the remaining unsynthesized captures, this is the one with genuine operati
 [[Synthesis — Building a TLS-Compatible Honeypot (Nirusu)]]
 [[src-oisfsuricata|Suricata — Project, QA Process, Security Policy and Library Embedding]]
 [[src-232-setting-up-ipsinline-for-linux-mdash-suricata-900-dev-documentation|Suricata IPS/inline Setup for Linux]]
-[[Synthesis — gpt-oss]]
+[[src-openaigpt-oss|Synthesis — gpt-oss]]

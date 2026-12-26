@@ -344,7 +344,7 @@ This produces a defensible decision in ~1 hour for any new model. It does NOT pr
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle — Declarations Aspirational Until Verified]]
 [[Decision — Local vs Cloud Routing]]
-[[Synthesis — gpt-oss]]
+[[src-openaigpt-oss|Synthesis — gpt-oss]]
 [[Synthesis — AirLLM]]
 [[Synthesis — Qwopus]]
 [[local-llm-quantization|Local LLM Quantization]]

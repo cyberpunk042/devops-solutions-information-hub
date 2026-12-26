@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-26T16:56:15.537318+00:00",
+  "generated": "2026-12-26T17:40:19.044448+00:00",
   "stats": {
-    "pages": 1364,
+    "pages": 1366,
     "domains": 27,
-    "sources": 350,
+    "sources": 351,
     "comparisons": 15,
-    "relationships": 4843,
-    "tags_unique": 4705,
+    "relationships": 4848,
+    "tags_unique": 4711,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
       "2": 133,
-      "1": 242,
+      "1": 243,
       "4": 90,
       "0": 4,
       "spine": 87
     },
     "maturity": {
-      "seed": 477,
+      "seed": 478,
       "growing": 348,
       "mature": 23
     }
@@ -43746,6 +43746,41 @@
       ]
     },
     {
+      "path": "log/2026-12-26-plan-execute-review-live-instance-probe.md",
+      "slug": "log/2026-12-26-plan-execute-review-live-instance-probe",
+      "title": "Ground-truth probe \u2014 Plan Execute Review Cycle live instance (sovereign-os Plan Mode directive + symbolic-plan verify gate)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "ground-truth",
+        "sovereign-os",
+        "plan-execute-review",
+        "plan-mode",
+        "symbolic-plan",
+        "evolution-agent",
+        "probe"
+      ],
+      "sources": [
+        {
+          "id": "probe-2026-12-26-read-only",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "docs/standing-directives/2026-07-11-plan-mode-user-approval.md, crates/sovereign-symbolic-plan/src/lib.rs, crates/sovereign-cortex, crates/sovereign-world-model",
+          "description": "Read-only probe of ai-workstation 2026-12-26: repo files at HEAD d9872b29; no sovereign-os file was mutated."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-26-tier-context-depth-live-instance-probe.md",
       "slug": "log/2026-12-26-tier-context-depth-live-instance-probe",
       "title": "Evidence log \u2014 2026-12-26 tier-based-context-depth live-instance probe (sovereign-os ground truth)",
@@ -44121,8 +44156,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T11:43:37-0500",
-      "updated": "2026-12-26T11:43:37-0500",
+      "created": "2026-12-26T12:28:37-0500",
+      "updated": "2026-12-26T12:28:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46305,8 +46340,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T11:43:37-0500",
-      "updated": "2026-12-26T11:43:37-0500",
+      "created": "2026-12-26T12:28:37-0500",
+      "updated": "2026-12-26T12:28:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -54073,8 +54108,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
-      "last_reviewed": "",
+      "updated": "2026-12-26",
+      "last_reviewed": "2026-12-26",
       "tags": [
         "plan-execute-review",
         "orchestration",
@@ -54088,6 +54123,13 @@
         "openfleet"
       ],
       "sources": [
+        {
+          "id": "per-probe-2026-12-26",
+          "type": "observation",
+          "file": "wiki/log/2026-12-26-plan-execute-review-live-instance-probe.md",
+          "title": "Ground-truth probe 2026-12-26 \u2014 sovereign-os Plan Mode standing directive + symbolic-plan verify gate (read-only)",
+          "ingested": "2026-12-26"
+        },
         {
           "id": "src-openfleet-local",
           "type": "documentation",
@@ -54165,6 +54207,10 @@
         {
           "verb": "BUILDS ON",
           "target": "Agent Orchestration Patterns"
+        },
+        {
+          "verb": "INSTANTIATED BY",
+          "target": "Deterministic Shell, LLM Core"
         }
       ]
     },
@@ -69917,6 +69963,82 @@
       "derived_from": [],
       "aliases": [],
       "relationships": []
+    },
+    {
+      "path": "sources/src-openaigpt-oss.md",
+      "slug": "sources/src-openaigpt-oss",
+      "title": "Synthesis \u2014 openai/gpt-oss (OpenAI open-weight models): Apache-2.0 reasoning MoEs, native MXFP4, harmony format, trained-in browser/python tools",
+      "type": "source-synthesis",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "gpt-oss",
+        "openai",
+        "open-weights",
+        "mxfp4",
+        "quantization",
+        "moe",
+        "reasoning",
+        "chain-of-thought",
+        "harmony-format",
+        "agentic",
+        "function-calling",
+        "tool-use",
+        "apache-2.0",
+        "fine-tuning",
+        "vllm",
+        "ollama",
+        "local-inference",
+        "h100",
+        "model-catalog"
+      ],
+      "sources": [
+        {
+          "id": "github-openai-gpt-oss",
+          "type": "documentation",
+          "url": "https://github.com/openai/gpt-oss",
+          "file": "raw/articles/openaigpt-oss.md",
+          "title": "openai/gpt-oss \u2014 GitHub README + awesome-gpt-oss.md (deep fetch: 1 key file beyond README)",
+          "ingested": "2026-04-17",
+          "description": "OpenAI's open-weight model series repo: gpt-oss-120b (117B total / 5.1B active) and gpt-oss-20b (21B total / 3.6B active), Apache 2.0, trained with MXFP4 MoE quantization, harmony chat format, configurable reasoning effort, full chain-of-thought access, reference PyTorch/Triton/Metal implementations, browser + python + apply_patch tools, and an ecosystem list of local/server/cloud inference partners."
+        },
+        {
+          "id": "gpt-oss-model-card",
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2508.10925",
+          "description": "gpt-oss-120b & gpt-oss-20b Model Card (OpenAI, 2025) \u2014 cited in the repo's BibTeX block; not fetched this run."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 gpt-oss",
+        "gpt-oss-120b & gpt-oss-20b",
+        "gpt-oss README synthesis"
+      ],
+      "relationships": [
+        {
+          "verb": "RELATES TO",
+          "target": "Local LLM quantization"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Local Model Routing Catalog (task \u00d7 hardware tier)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Sovereign-OS current models & active profile (2026-12)"
+        },
+        {
+          "verb": "BUILDS ON",
+          "target": "Synthesis \u2014 Quantization: outliers as central villain \u00b7 5 algorithms"
+        }
+      ]
     },
     {
       "path": "sources/src-openarms-lesson-clean-win-scope-expansion.md",
@@ -86740,15 +86862,15 @@
     },
     "cross-domain": {
       "page_count": 410,
-      "relationship_count": 2136
+      "relationship_count": 2137
     },
     "ai-agents": {
       "page_count": 155,
       "relationship_count": 560
     },
     "ai-models": {
-      "page_count": 55,
-      "relationship_count": 176
+      "page_count": 56,
+      "relationship_count": 180
     },
     "wiki-methodology": {
       "page_count": 9,
@@ -86791,7 +86913,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 201,
+      "page_count": 202,
       "relationship_count": 76
     },
     "hardware": {
@@ -87366,6 +87488,7 @@
       "backlog/epics/milestone-sain01/e110-model-catalog",
       "decisions/01_drafts/localai-over-ollama-vllm-for-multi-model-orchestration",
       "sources/src-alexzhang13rlm",
+      "sources/src-openaigpt-oss",
       "sources/tools-integration/src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04",
       "sources/tools-integration/src-prime-intellect-prime-rl-async-rl-training-at-scale"
     ],
@@ -87384,7 +87507,8 @@
     "model-catalog": [
       "backlog/epics/milestone-sain01/e110-model-catalog",
       "backlog/milestones/sain-01-sovereign-node",
-      "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni"
+      "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni",
+      "sources/src-openaigpt-oss"
     ],
     "ling-2-6-flash": [
       "backlog/epics/milestone-sain01/e110-model-catalog"
@@ -87412,6 +87536,7 @@
       "sources/src-aicp-postmortem-2026-04-24-k26-local-wrong-path",
       "sources/src-aicp-session-2026-04-24-conversation-log",
       "sources/src-aicp-session-2026-04-24-handoff",
+      "sources/src-openaigpt-oss",
       "sources/src-turboquant-122b-macbook",
       "sources/tools-integration/src-gpt-oss-openai-open-weight-moe",
       "sources/tools-integration/src-kimi-k2-6-claude-code-ollama-cloud",
@@ -87427,6 +87552,7 @@
       "domains/ai-models/local-llm-quantization",
       "sources/ai-infrastructure/src-aicp-asymmetric-kv-cache-quantization-2026-04-19",
       "sources/src-bitnet-b158-ternary-llm",
+      "sources/src-openaigpt-oss",
       "sources/src-turboquant-122b-macbook",
       "sources/tools-integration/src-airllm-layer-wise-inference-nvme-ssd-offload",
       "sources/tools-integration/src-quantization-280gb-model-on-laptop-outliers-as-central-villain-and-five-algorithms",
@@ -88142,6 +88268,7 @@
       "sources/src-aicp-postmortem-2026-04-24-k26-local-wrong-path",
       "sources/src-aicp-session-2026-04-24-conversation-log",
       "sources/src-aicp-session-2026-04-24-handoff",
+      "sources/src-openaigpt-oss",
       "spine/standards/aicp-fallback-chain"
     ],
     "aicp": [
@@ -88927,6 +89054,7 @@
       "backlog/epics/pre-milestone/E012-custom-model-library-unsloth-loras",
       "backlog/modules/e012-m002-wiki-assistant-candidate-a",
       "sources/cross-domain/src-2026-04-17-directive-unsloth-lora-feasibility",
+      "sources/src-openaigpt-oss",
       "sources/tools-integration/src-rlm-paper-deep-dive-table-1-training-recipe-six-observations",
       "sources/tools-integration/src-unsloth-fast-lora-consumer-hardware",
       "spine/references/second-brain-custom-model-strategy"
@@ -89549,6 +89677,7 @@
       "log/2026-05-29-selfdef-enforcement-layer-pivot-sdd-065-sdd-066",
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
@@ -89654,7 +89783,8 @@
     ],
     "tool-use": [
       "backlog/modules/e007-m002-harness-interactive-validation",
-      "backlog/tasks/T003-harness-test-1-sanity"
+      "backlog/tasks/T003-harness-test-1-sanity",
+      "sources/src-openaigpt-oss"
     ],
     "e008": [
       "backlog/modules/e008-m001-ktransformers-install-and-config",
@@ -91465,6 +91595,7 @@
     "plan-execute-review": [
       "comparisons/cross-domain-patterns",
       "domains/ai-agents/orchestration/agent-orchestration-patterns",
+      "log/2026-12-26-plan-execute-review-live-instance-probe",
       "patterns/03_validated/architecture/plan-execute-review-cycle"
     ],
     "progressive-distillation": [
@@ -92252,6 +92383,7 @@
     "ollama": [
       "decisions/01_drafts/localai-over-ollama-vllm-for-multi-model-orchestration",
       "domains/ai-models/local-llm-quantization",
+      "sources/src-openaigpt-oss",
       "sources/tools-integration/src-gemma4-searxng-openclaw"
     ],
     "infrastructure": [
@@ -92280,6 +92412,7 @@
       "sources/ai-infrastructure/src-aicp-qwen3-8b-as-main-reasoning-model-2026-04-18",
       "sources/src-browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-deep-researc",
       "sources/src-longbench-v2-towards-deeper-understanding-and-reasoning-on-realistic-long-contex",
+      "sources/src-openaigpt-oss",
       "sources/src-qwopus-claude-opus-reasoning-distilled-qwen-27b",
       "sources/tools-integration/src-gpt-oss-openai-open-weight-moe"
     ],
@@ -92656,7 +92789,8 @@
       "spine/standards/model-standards/model-llm-wiki-standards"
     ],
     "plan-mode": [
-      "domains/ai-agents/claude-code/claude-code-best-practices"
+      "domains/ai-agents/claude-code/claude-code-best-practices",
+      "log/2026-12-26-plan-execute-review-live-instance-probe"
     ],
     "subagents": [
       "domains/ai-agents/claude-code/claude-code-best-practices",
@@ -93666,6 +93800,7 @@
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards",
       "sources/cross-domain/src-2026-04-17-directive-open-model-ingestion-triad",
+      "sources/src-openaigpt-oss",
       "sources/tools-integration/src-browsecomp-plus-paper-deep-dive-fixed-corpus-table-1-oracle-citation-quality",
       "sources/tools-integration/src-gpt-oss-openai-open-weight-moe",
       "sources/tools-integration/src-prime-intellect-prime-rl-async-rl-training-at-scale"
@@ -93690,6 +93825,7 @@
       "domains/ai-models/src-sovereign-complexity-routing-family",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
+      "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
@@ -96263,6 +96399,7 @@
       "sources/ai-models/src-gpt-5-5-openai-frontier-2026-04-23",
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards",
       "sources/ai-models/src-gpt-rosalind-openai-life-sciences-2026-04-17",
+      "sources/src-openaigpt-oss",
       "sources/src-rethinking-ai-agents-the-rise-of-harness-engineering",
       "sources/tools-integration/src-codex-cli-and-claude-code-plugin",
       "sources/tools-integration/src-gpt-oss-openai-open-weight-moe"
@@ -100126,6 +100263,7 @@
       "log/2026-12-23-inventory-models-script-verification",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/2026-12-26-model-weights-manifest-first-inventory",
+      "log/2026-12-26-plan-execute-review-live-instance-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -100143,6 +100281,7 @@
     ],
     "probe": [
       "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe"
     ],
     "t056": [
@@ -100157,6 +100296,9 @@
     ],
     "t044": [
       "log/2026-12-26-model-weights-manifest-first-inventory"
+    ],
+    "symbolic-plan": [
+      "log/2026-12-26-plan-execute-review-live-instance-probe"
     ],
     "tier-based-context-depth": [
       "log/2026-12-26-tier-context-depth-live-instance-probe"
@@ -102894,6 +103036,7 @@
     ],
     "mxfp4": [
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards",
+      "sources/src-openaigpt-oss",
       "sources/tools-integration/src-gpt-oss-openai-open-weight-moe"
     ],
     "hugging-face": [
@@ -105267,6 +105410,30 @@
     "d-and-d": [
       "sources/src-oolong-evaluating-long-context-reasoning-and-aggregation-capabilities"
     ],
+    "open-weights": [
+      "sources/src-openaigpt-oss"
+    ],
+    "chain-of-thought": [
+      "sources/src-openaigpt-oss"
+    ],
+    "harmony-format": [
+      "sources/src-openaigpt-oss",
+      "sources/tools-integration/src-gpt-oss-openai-open-weight-moe"
+    ],
+    "agentic": [
+      "sources/src-openaigpt-oss",
+      "sources/tools-integration/src-gpt-oss-openai-open-weight-moe",
+      "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm"
+    ],
+    "function-calling": [
+      "sources/src-openaigpt-oss"
+    ],
+    "apache-2.0": [
+      "sources/src-openaigpt-oss"
+    ],
+    "h100": [
+      "sources/src-openaigpt-oss"
+    ],
     "scope-creep": [
       "sources/src-openarms-lesson-clean-win-scope-expansion"
     ],
@@ -106382,13 +106549,6 @@
     ],
     "paper-grade-evidence": [
       "sources/tools-integration/src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04"
-    ],
-    "agentic": [
-      "sources/tools-integration/src-gpt-oss-openai-open-weight-moe",
-      "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm"
-    ],
-    "harmony-format": [
-      "sources/tools-integration/src-gpt-oss-openai-open-weight-moe"
     ],
     "nous-research": [
       "sources/tools-integration/src-hermes-agent-nousresearch-self-improving-personal-agent"
@@ -110317,6 +110477,12 @@
       ]
     },
     {
+      "target": "Local LLM quantization",
+      "referenced_by": [
+        "Synthesis \u2014 openai/gpt-oss (OpenAI open-weight models): Apache-2.0 reasoning MoEs, native MXFP4, harmony format, trained-in browser/python tools"
+      ]
+    },
+    {
       "target": "M-C02 task completion",
       "referenced_by": [
         "C02 Decision-Territory Hook Python Draft (Agent-Authored) \u2014 PreToolUse Pattern-Match Detection"
@@ -111559,6 +111725,7 @@
         "Local LLM Quantization",
         "Deterministic Shell, LLM Core",
         "Synthesis \u2014 Gateway Large-Context Transport Correction (sovereign-gatewayd, 2026-12-24): 1 MiB \u2192 32 MiB on generation routes; HTTP 413 as a long-context failure mode",
+        "Synthesis \u2014 openai/gpt-oss (OpenAI open-weight models): Apache-2.0 reasoning MoEs, native MXFP4, harmony format, trained-in browser/python tools",
         "Model Weights Manifest (/mnt/vault/models)",
         "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard",
         "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
@@ -112405,6 +112572,12 @@
       ]
     },
     {
+      "target": "Synthesis \u2014 Quantization: outliers as central villain \u00b7 5 algorithms",
+      "referenced_by": [
+        "Synthesis \u2014 openai/gpt-oss (OpenAI open-weight models): Apache-2.0 reasoning MoEs, native MXFP4, harmony format, trained-in browser/python tools"
+      ]
+    },
+    {
       "target": "Synthesis \u2014 Quantization: outliers as central villain \u00b7 5 algorithms \u00b7 NF4 \u00b7 Q4_K_M",
       "referenced_by": [
         "Local LLM Quantization"
@@ -112584,19 +112757,6 @@
       "target": "Synthesis \u2014 Wiki Quality Sweep and Reorganization Directives",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive Cluster (2026-04-12): Restart From Scratch, Full Chain Proof, Readiness vs Progress, Three PM Levels, Goldilocks, Iterate-Everything, Dual Perspective, and Milestone Planning"
-      ]
-    },
-    {
-      "target": "Synthesis \u2014 gpt-oss",
-      "referenced_by": [
-        "Synthesis \u2014 PolarProxy: Netresec's Transparent TLS Inspection Proxy (Nine Modes of Operation, PCAP-Output Design, and the TLS-Firewall Rule Engine)",
-        "Synthesis \u2014 Qwopus \u2014 Claude Opus 4.6 Reasoning Distilled into Local Qwen 27B",
-        "Synthesis \u2014 AirLLM: Layer-Wise Inference with NVMe SSD Offload",
-        "Synthesis \u2014 Kimi K2.6: Moonshot's 1T/32B-Active Open-Weight Agentic Frontier Model",
-        "Synthesis \u2014 Unsloth: Fast LoRA Fine-Tuning on Consumer Hardware",
-        "The 2026 Consumer-Hardware AI Stack \u2014 Strategic Synthesis",
-        "Open-Model Evaluation Framework \u2014 How to Look at a New Model Announcement",
-        "Second-Brain Custom Model \u2014 Training Strategy and Roadmap"
       ]
     },
     {

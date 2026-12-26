@@ -239,7 +239,7 @@ The operator's 19 GB VRAM is comfortably above the AirLLM floor. The binding con
 
 [[src-qwopus-claude-opus-reasoning-distilled-qwen-27b|Synthesis — Qwopus — Claude Opus 4.6 Reasoning Distilled into Local Qwen 27B]]
 [[src-turboquant-122b-macbook|Synthesis — TurboQuant 122B LLM on MacBook]]
-[[Synthesis — gpt-oss]]
+[[src-openaigpt-oss|Synthesis — gpt-oss]]
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[aicp|AICP]]
 [[local-llm-quantization|Local LLM Quantization]]

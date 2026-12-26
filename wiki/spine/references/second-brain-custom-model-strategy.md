@@ -444,7 +444,7 @@ Every candidate pays back within the first few dozen real queries. **Fine-tuning
 
 [[Synthesis — Unsloth]]
 [[Synthesis — Qwopus]]
-[[Synthesis — gpt-oss]]
+[[src-openaigpt-oss|Synthesis — gpt-oss]]
 [[2026 Consumer-Hardware AI Stack]]
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[aicp|AICP]]

@@ -259,7 +259,7 @@ Tier 4 (premium, rare)            : Direct Anthropic/OpenAI/Moonshot APIs
 ## Backlinks
 
 [[Synthesis — AirLLM]]
-[[Synthesis — gpt-oss]]
+[[src-openaigpt-oss|Synthesis — gpt-oss]]
 [[open-model-evaluation-framework|Open-Model Evaluation Framework]]
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[2026 Consumer-Hardware AI Stack]]
