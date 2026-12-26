@@ -148,6 +148,18 @@ models:
     confidence: high
     status: real
     notes: "[eleventh-pass drift repair 2026-12-23] This entry was previously 'prism-ml-ternary-bonsai-70b' (status: aspirational, base pointed at the real 8B): the 27B Bonsai 2 line is REAL and HF-API-verified 2026-12-23 (repo prism-ml/Ternary-Bonsai-2-27B-gguf, sha 839bd570, apache-2.0, base_model:quantized:Qwen/Qwen3.8-27B, ~1.10M downloads, created 2026-09-16). The old 70B entry was superseded by reality — no 70B (or any >27B) Bonsai exists on HF (all 44 prism-ml Bonsai repos searched 2026-12-23). Id renamed to match the real size; members/references updated in the same change (groups.yaml merge pool, profiles.yaml default-coding). Related real siblings: Bonsai-27B-gguf (Qwen3.6-27B base, 2026-07-04) and the agentic Ternary-Bonsai-2.5-27B-GGUF (2026-11-24, sha 28a7093c — operator-verified GOOD; sovereign-os vault copy resident, benchmark-only)."
+  - id: prism-ml-ternary-bonsai-27b-dspark
+    name: "Prism-ML-Ternary-Bonsai-27B (Bonsai 1 · dspark)"
+    family: qwen
+    params: "27B"
+    quantization: ternary
+    roles: [general, coding, agents]
+    tiers: [rtx-4090, rtx-pro]
+    source: "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf"
+    base_model: "Qwen/Qwen3.6-27B"
+    confidence: high
+    status: real
+    notes: "[hub-evolve 2026-12-26 fifth pass — registry hygiene] The FIRST-generation ternary 27B Bonsai, superseded in sovereign-os by Bonsai 2.5 per operator directive 2026-12-21 verbatim: 'you can replace the old bonsai, cleanup and all'. HF-API re-verified live 2026-12-26: repo prism-ml/Ternary-Bonsai-27B-gguf (sha 86e89f34, apache-2.0, likes 1441, ~28.3K dl, created 2026-07-04, lastModified 2026-08-31), cardData base_model Qwen/Qwen3.6-27B — the same repo whose files match the vault dir Ternary-Bonsai-27B-dspark file-for-file (F16 / PQ2_0 / Q2_0 / Q2_g64 / dspark-Q4_1 / dspark-bf16 / mmproj-BF16 / mmproj-Q8_0 + assets), i.e. the '-dspark' vault dir is a download of this HF repo. The 59 GB vault dir (86522564879 bytes per du -sb 2026-12-26) is still on disk with sovereign-os retirement QUEUED but NOT executed (profile page rows 2026-12-22/23/24/25). status: real = upstream existence + local residency only — this is a DELETION CANDIDATE per the manifest's when-the-vault-fills-up procedure, not a serving recommendation; Bonsai 2.5 (prism-ml-ternary-bonsai-2.5-27b) replaces it. Sibling non-ternary line prism-ml/Bonsai-27B-gguf (sha f10afb35, ~130K dl) is the same-generation FP baseline, not separately cataloged."
   - id: prism-ml-ternary-bonsai-2.5-27b
     name: "Prism-ML-Ternary-Bonsai-2.5-27B"
     family: qwen

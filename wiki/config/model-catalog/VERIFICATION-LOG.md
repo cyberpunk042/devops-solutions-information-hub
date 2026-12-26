@@ -572,3 +572,42 @@ venv, 2026-12-26.
 
 `validate_model_catalog`: PASS, referential integrity clean (92 models · 53
 real · 27 aspirational · 12 unverified · 32 base-backed).
+
+## 2026-12-26 (hub-evolve fifth pass) — registry hygiene: dspark Bonsai 1 registered against real upstream + live vault residency
+
+Gap found during the 2026-12-26 inventory cross-check: the live vault carries
+`/mnt/vault/models/Ternary-Bonsai-27B-dspark/` (86,522,564,879 bytes per
+`du -sb`, ~59 GB — 8 GGUFs + LICENSE/NOTICE/README + assets, matching the
+2026-12-26 model-weights-manifest inventory), but **no models.yaml entry**
+covered it. The retirement decision (operator 2026-12-21, verbatim, sacrosanct:
+*"you can replace the old bonsai, cleanup and all"*) lives on the profile page
+and the manifest, but the registry itself had no record — so any registry-driven
+tooling could not resolve the vault dir.
+
+**1 new `real` entry added** (fleet 92 → 93; real 53 → 54; ternary 44 → 45):
+
+- `prism-ml-ternary-bonsai-27b-dspark` — `prism-ml/Ternary-Bonsai-27B-gguf`
+  (HF-API live 2026-12-26: sha `86e89f34`, license apache-2.0, likes 1441,
+  ~28.3K dl, created 2026-07-04, lastModified 2026-08-31; cardData
+  `base_model: Qwen/Qwen3.6-27B`, tags ternary/2-bit/gguf). The repo's file
+  list matches the vault dir file-for-file (F16, PQ2_0, Q2_0, Q2_g64,
+  dspark-Q4_1, dspark-bf16, mmproj-BF16, mmproj-Q8_0, assets/bonsai-logo.svg)
+  — the vault dir is a download of this repo; "-dspark" is the vault's local
+  name. First-generation ternary 27B line, superseded by Bonsai 2.5
+  (`prism-ml-ternary-bonsai-2.5-27b`). Entry records `status: real` = upstream
+  existence + local residency only, explicitly a **deletion candidate** per the
+  manifest's when-the-vault-fills-up procedure — sovereign-os retirement is
+  queued-not-executed and stays operator-owned (host mutation is outside this
+  lane). Sibling non-ternary `prism-ml/Bonsai-27B-gguf` (sha `f10afb35`,
+  ~130K dl, created 2026-07-04) noted in-entry; not separately cataloged.
+
+Not routed: the entry carries **no** groups.yaml/profiles.yaml binding — Bonsai 1
+is superseded; Bonsai 2.5 is the endorsed successor. Adding it to a routing
+selection would be a serving recommendation this lane does not make.
+
+Method: HF API direct (`https://huggingface.co/api/models/prism-ml/*` search +
+repo detail), `ls` + `du -sb` on the vault dir (read-only), system python3, no
+venv, 2026-12-26.
+
+`validate_model_catalog`: PASS, referential integrity clean (93 models · 54
+real · 27 aspirational · 12 unverified · 33 base-backed).

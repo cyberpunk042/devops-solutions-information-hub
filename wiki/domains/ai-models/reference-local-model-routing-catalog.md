@@ -57,8 +57,11 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > and **routing profiles** — lives as config in
 > [`wiki/config/model-catalog/`](../../config/model-catalog/README.md). Adding a
 > model is a one-line data edit there; `tools/validate_model_catalog.py` checks
-> every group member and profile selection resolves. Current fleet: **92 models
-> (44 ternary/BitNet-1.58), 3 group models, 11 profiles** (2026-12-26: the
+> every group member and profile selection resolves. Current fleet: **93 models
+> (45 ternary/BitNet-1.58), 3 group models, 11 profiles** (2026-12-26: the
+> dspark Bonsai 1 registered — `prism-ml/Ternary-Bonsai-27B-gguf` HF-API
+> verified against the live 59 GB vault dir, deletion-candidate status recorded,
+> no routing binding; see VERIFICATION-LOG 2026-12-26 fifth pass. 2026-12-26: the
 > deferred sovereign-os catalog-diff pair closed — GLM-4.7 + MiniMax-M3 added
 > as HF-API-verified `real` entries, both oracle-tier operator-must-confirm
 > candidates with three recorded adoption blockers for M3; see
