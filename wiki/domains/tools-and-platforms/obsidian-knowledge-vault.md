@@ -137,6 +137,7 @@ Cross-referencing `Obsidian Skills Ecosystem`: yes, and the ecosystem is documen
 [[obsidian-cli|Obsidian CLI]]
 [[obsidian-as-knowledge-infrastructure|Obsidian as Knowledge Infrastructure Not Just Note-Taking]]
 [[second-brain-architecture|Second Brain Architecture]]
+[[src-markdown-guide-basic-syntax|Synthesis — Markdown Guide: Basic Syntax]]
 [[src-obsidian-advanced-formatting-syntax|Synthesis — Obsidian Advanced Formatting Syntax]]
 [[src-obsidian-basic-formatting-syntax|Synthesis — Obsidian Basic Formatting Syntax]]
 [[src-obsidian-cli-official-docs|Synthesis — Obsidian CLI Official Documentation]]

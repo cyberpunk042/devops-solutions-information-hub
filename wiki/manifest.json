@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-26T03:25:18.818380+00:00",
+  "generated": "2026-12-26T04:55:54.397967+00:00",
   "stats": {
-    "pages": 1351,
+    "pages": 1353,
     "domains": 27,
-    "sources": 348,
+    "sources": 350,
     "comparisons": 15,
-    "relationships": 4818,
-    "tags_unique": 4692,
+    "relationships": 4824,
+    "tags_unique": 4694,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
       "2": 132,
-      "1": 240,
+      "1": 242,
       "4": 90,
       "0": 4,
       "spine": 86
     },
     "maturity": {
-      "seed": 473,
+      "seed": 475,
       "growing": 348,
       "mature": 23
     }
@@ -43712,8 +43712,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T22:13:36-0500",
-      "updated": "2026-12-25T22:13:36-0500",
+      "created": "2026-12-25T23:43:36-0500",
+      "updated": "2026-12-25T23:43:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45849,8 +45849,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T22:13:36-0500",
-      "updated": "2026-12-25T22:13:36-0500",
+      "created": "2026-12-25T23:43:36-0500",
+      "updated": "2026-12-25T23:43:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -69040,6 +69040,112 @@
       "relationships": []
     },
     {
+      "path": "sources/src-markdown-guide-basic-syntax.md",
+      "slug": "sources/src-markdown-guide-basic-syntax",
+      "title": "Synthesis \u2014 Markdown Guide: Basic Syntax",
+      "type": "source-synthesis",
+      "domain": "tools-and-platforms",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "last_reviewed": "",
+      "tags": [
+        "markdown",
+        "syntax-reference",
+        "formatting",
+        "portability",
+        "markdown-guide",
+        "lightweight-markup",
+        "documentation"
+      ],
+      "sources": [
+        {
+          "id": "markdownguide-basic-syntax",
+          "type": "documentation",
+          "url": "https://www.markdownguide.org/basic-syntax/",
+          "file": "raw/articles/basic-syntax-markdown-guide.md",
+          "title": "Basic Syntax | Markdown Guide",
+          "ingested": "2026-04-09"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 markdown-guide-basic-syntax",
+        "Markdown Basic Syntax Reference"
+      ],
+      "relationships": [
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Synthesis \u2014 Markdown Guide Extended Syntax"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Obsidian Basic Formatting Syntax"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Obsidian Knowledge Vault"
+        }
+      ]
+    },
+    {
+      "path": "sources/src-markdown-guide-extended-syntax.md",
+      "slug": "sources/src-markdown-guide-extended-syntax",
+      "title": "Synthesis \u2014 Markdown Guide: Extended Syntax",
+      "type": "source-synthesis",
+      "domain": "tools-and-platforms",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "last_reviewed": "",
+      "tags": [
+        "markdown",
+        "syntax-reference",
+        "formatting",
+        "tables",
+        "footnotes",
+        "syntax-highlighting",
+        "gfm",
+        "commonmark",
+        "markdown-guide"
+      ],
+      "sources": [
+        {
+          "id": "markdownguide-extended-syntax",
+          "type": "documentation",
+          "url": "https://www.markdownguide.org/extended-syntax/",
+          "file": "raw/articles/extended-syntax-markdown-guide.md",
+          "title": "Extended Syntax | Markdown Guide",
+          "ingested": "2026-04-09"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 markdown-guide-extended-syntax",
+        "Markdown Extended Syntax Reference"
+      ],
+      "relationships": [
+        {
+          "verb": "BUILDS ON",
+          "target": "Synthesis \u2014 Markdown Guide Basic Syntax"
+        },
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Synthesis \u2014 Obsidian Advanced Formatting Syntax"
+        },
+        {
+          "verb": "COMPLEMENTS",
+          "target": "Synthesis \u2014 Obsidian Callouts Reference"
+        }
+      ]
+    },
+    {
       "path": "sources/src-meta-harness-end-to-end-optimization-of-model-harnesses.md",
       "slug": "sources/src-meta-harness-end-to-end-optimization-of-model-harnesses",
       "title": "Synthesis \u2014 Meta-Harness: End-to-End Optimization of Model Harnesses",
@@ -79355,13 +79461,27 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "domain-overview",
         "devops"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "ground-truth-probe-2026-12-26",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os/active-runtime-profile",
+          "description": "Read-only host probe 2026-12-26 on ai-workstation: ~/OpenFleet, ~/OpenArms, ~/AICP, ~/devops-control-plane absent; live serving plane is sovereign-os \u2014 gateway /v1/models :8081-:8085 (pulse BitNet b1.58 i2_s GGUF, gpu-logic, gpu-oracle vLLM Qwen4-35B-A3B-NVFP4 512K ctx, gpu-embed bge-m3, gpu-rerank bge-reranker-v2-m3); sovereign-pulse.service + sovereign-guardian-core active"
+        },
+        {
+          "id": "operator-directive-2026-12-21",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "description": "Operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed'"
+        }
+      ],
       "layer": "spine",
       "maturity": "growing",
       "derived_from": [],
@@ -79400,13 +79520,27 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "domain-overview",
         "knowledge-systems"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "ground-truth-probe-2026-12-26",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os/active-runtime-profile",
+          "description": "Read-only host probe 2026-12-26 on ai-workstation: ~/OpenFleet, ~/OpenArms, ~/AICP, ~/devops-control-plane absent; ~/sovereign-os + ~/selfdef present; gateway /v1/models :8081-:8085 live (pulse BitNet i2_s, gpu-logic, gpu-oracle vLLM Qwen4-35B-A3B-NVFP4 512K ctx, gpu-embed bge-m3, gpu-rerank); sovereign-pulse.service + sovereign-guardian-core active"
+        },
+        {
+          "id": "operator-directive-2026-12-21",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "description": "Operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed'"
+        }
+      ],
       "layer": "spine",
       "maturity": "growing",
       "derived_from": [],
@@ -82706,7 +82840,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-23",
-      "updated": "2026-04-28",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "operations-plan",
@@ -82723,6 +82857,12 @@
         "p1"
       ],
       "sources": [
+        {
+          "id": "host-probe-2026-12-26-training-preconditions",
+          "type": "observation",
+          "file": "nvidia-smi",
+          "description": "Live read-only probe 2026-12-26 ~04:2x UTC on ai-workstation: three-card fleet = RTX PRO 6000 Blackwell Max-Q 97887 MiB + RTX 5090 32607 MiB + RTX 4090 24564 MiB; 245 GiB system RAM; active profile qwen4-nvfp4-dual-candidate; ~/AICP absent; ollama binary present at /usr/local/bin/ollama; hub corpus 1351 pages (pipeline status 2026-12-25). Supersedes the 19 GB VRAM / RTX 2080-era premise throughout the body (adding\u2260discarding \u2014 body retained verbatim)."
+        },
         {
           "id": "second-brain-custom-model-strategy",
           "type": "wiki",
@@ -85874,8 +86014,8 @@
       "relationship_count": 7
     },
     "tools-and-platforms": {
-      "page_count": 47,
-      "relationship_count": 216
+      "page_count": 49,
+      "relationship_count": 222
     },
     "ai-infrastructure": {
       "page_count": 23,
@@ -88281,6 +88421,7 @@
       "lessons/03_validated/methodology-process/three-classes-of-methodology-output",
       "log/2026-04-09/methodology/2026-04-09-directive-docs-layers-old-models",
       "sources/cross-domain/src-2026-07-02-selfdef-bulletproof-dashboards-directive-verbatim",
+      "sources/src-markdown-guide-basic-syntax",
       "sources/tools-and-platforms/src-voltagent-awesome-design-md",
       "spine/references/frontmatter-field-reference",
       "spine/references/gateway-tools-reference",
@@ -88856,6 +88997,7 @@
       "lessons/03_validated/tools-architecture/skill-specification-is-key-to-interoperability",
       "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
       "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
+      "sources/src-markdown-guide-basic-syntax",
       "sources/tools-and-platforms/src-markdownguide-basic-syntax",
       "sources/tools-and-platforms/src-markdownguide-extended-syntax"
     ],
@@ -91839,6 +91981,8 @@
       "sources/obsidian-notebooklm/src-kepano-obsidian-skills",
       "sources/obsidian-notebooklm/src-obsidian-advanced-formatting-syntax",
       "sources/obsidian-notebooklm/src-obsidian-basic-formatting-syntax",
+      "sources/src-markdown-guide-basic-syntax",
+      "sources/src-markdown-guide-extended-syntax",
       "sources/src-stepankropachevobsidian-pm",
       "sources/src-wiki-design-syntax-research",
       "sources/tools-and-platforms/src-markdownguide-basic-syntax",
@@ -100612,6 +100756,8 @@
       "patterns/03_validated/knowledge/claude-md-structural-patterns",
       "sources/obsidian-notebooklm/src-obsidian-basic-formatting-syntax",
       "sources/obsidian-notebooklm/src-obsidian-callouts-reference",
+      "sources/src-markdown-guide-basic-syntax",
+      "sources/src-markdown-guide-extended-syntax",
       "spine/models/foundation/model-wiki-design"
     ],
     "tool-design": [
@@ -103468,6 +103614,7 @@
     ],
     "tables": [
       "sources/obsidian-notebooklm/src-obsidian-advanced-formatting-syntax",
+      "sources/src-markdown-guide-extended-syntax",
       "sources/tools-and-platforms/src-markdownguide-extended-syntax"
     ],
     "mathjax": [
@@ -103479,6 +103626,8 @@
     "syntax-reference": [
       "sources/obsidian-notebooklm/src-obsidian-advanced-formatting-syntax",
       "sources/obsidian-notebooklm/src-obsidian-basic-formatting-syntax",
+      "sources/src-markdown-guide-basic-syntax",
+      "sources/src-markdown-guide-extended-syntax",
       "sources/src-wiki-design-syntax-research"
     ],
     "obsidian-flavored-markdown": [
@@ -104159,6 +104308,30 @@
     "anima": [
       "sources/src-lyogavinairllm"
     ],
+    "markdown-guide": [
+      "sources/src-markdown-guide-basic-syntax",
+      "sources/src-markdown-guide-extended-syntax",
+      "sources/tools-and-platforms/src-markdownguide-basic-syntax",
+      "sources/tools-and-platforms/src-markdownguide-extended-syntax"
+    ],
+    "lightweight-markup": [
+      "sources/src-markdown-guide-basic-syntax"
+    ],
+    "footnotes": [
+      "sources/src-markdown-guide-extended-syntax",
+      "sources/tools-and-platforms/src-markdownguide-extended-syntax"
+    ],
+    "syntax-highlighting": [
+      "sources/src-markdown-guide-extended-syntax"
+    ],
+    "gfm": [
+      "sources/src-markdown-guide-extended-syntax",
+      "sources/tools-integration/src-remarkjs-remark"
+    ],
+    "commonmark": [
+      "sources/src-markdown-guide-extended-syntax",
+      "sources/tools-integration/src-remarkjs-remark"
+    ],
     "agent-optimization": [
       "sources/src-meta-harness-end-to-end-optimization-of-model-harnesses"
     ],
@@ -104499,10 +104672,6 @@
     "awesome-design-md": [
       "sources/tools-and-platforms/src-design-md-pattern-research"
     ],
-    "markdown-guide": [
-      "sources/tools-and-platforms/src-markdownguide-basic-syntax",
-      "sources/tools-and-platforms/src-markdownguide-extended-syntax"
-    ],
     "basic-syntax": [
       "sources/tools-and-platforms/src-markdownguide-basic-syntax"
     ],
@@ -104514,9 +104683,6 @@
       "sources/tools-and-platforms/src-markdownguide-extended-syntax"
     ],
     "fenced-code-blocks": [
-      "sources/tools-and-platforms/src-markdownguide-extended-syntax"
-    ],
-    "footnotes": [
       "sources/tools-and-platforms/src-markdownguide-extended-syntax"
     ],
     "heading-ids": [
@@ -106184,12 +106350,6 @@
       "sources/tools-integration/src-remarkjs-remark"
     ],
     "ast": [
-      "sources/tools-integration/src-remarkjs-remark"
-    ],
-    "commonmark": [
-      "sources/tools-integration/src-remarkjs-remark"
-    ],
-    "gfm": [
       "sources/tools-integration/src-remarkjs-remark"
     ],
     "micromark": [
@@ -111301,6 +111461,18 @@
       "target": "Synthesis \u2014 M083 DFlash Contract Materialized on sovereign-os",
       "referenced_by": [
         "Speculative Decoding via Block Diffusion"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Markdown Guide Basic Syntax",
+      "referenced_by": [
+        "Synthesis \u2014 Markdown Guide: Extended Syntax"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Markdown Guide Extended Syntax",
+      "referenced_by": [
+        "Synthesis \u2014 Markdown Guide: Basic Syntax"
       ]
     },
     {

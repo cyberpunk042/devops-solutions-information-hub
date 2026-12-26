@@ -107,3 +107,4 @@ Official Obsidian help documentation for advanced formatting — the three Obsid
 [[model-wiki-design|Model — Wiki Design]]
 [[src-obsidian-basic-formatting-syntax|Synthesis — Obsidian Basic Formatting Syntax]]
 [[src-obsidian-callouts-reference|Synthesis — Obsidian Callouts Reference]]
+[[src-markdown-guide-extended-syntax|Synthesis — Markdown Guide: Extended Syntax]]

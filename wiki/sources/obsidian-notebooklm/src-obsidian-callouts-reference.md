@@ -112,3 +112,4 @@ Official Obsidian help documentation for **callouts** — blockquote-based conte
 [[model-wiki-design|Model — Wiki Design]]
 [[src-obsidian-basic-formatting-syntax|Synthesis — Obsidian Basic Formatting Syntax]]
 [[src-obsidian-advanced-formatting-syntax|Synthesis — Obsidian Advanced Formatting Syntax]]
+[[src-markdown-guide-extended-syntax|Synthesis — Markdown Guide: Extended Syntax]]

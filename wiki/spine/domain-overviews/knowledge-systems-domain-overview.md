@@ -9,12 +9,42 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
-sources: []
+updated: 2026-12-26
+sources:
+  - id: ground-truth-probe-2026-12-26
+    type: observation
+    project: sovereign-os
+    path: /etc/sovereign-os/active-runtime-profile
+    description: "Read-only host probe 2026-12-26 on ai-workstation: ~/OpenFleet, ~/OpenArms, ~/AICP, ~/devops-control-plane absent; ~/sovereign-os + ~/selfdef present; gateway /v1/models :8081-:8085 live (pulse BitNet i2_s, gpu-logic, gpu-oracle vLLM Qwen4-35B-A3B-NVFP4 512K ctx, gpu-embed bge-m3, gpu-rerank); sovereign-pulse.service + sovereign-guardian-core active"
+  - id: operator-directive-2026-12-21
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    description: "Operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed'"
 tags: [domain-overview, knowledge-systems]
 ---
 
 # Knowledge Systems — Domain Overview
+
+> [!warning] Ecosystem-membership refresh — 2026-12-26 (evolution-agent sweep)
+> The body below (written 2026-04-13) still frames **OpenFleet** as the live
+> production consumer of LightRAG ("Production-deployed in OpenFleet with
+> 1,545 entities / 2,295 relationships", the kb_sync/LightRAG priority, and
+> the AICP-embeds-bge-m3 gap note). Ground-truth probe 2026-12-26 on
+> ai-workstation: `~/OpenFleet`, `~/AICP`, `~/OpenArms`, and
+> `~/devops-control-plane` are all **absent**; OpenArms is deprecated per
+> operator directive 2026-12-21 (verbatim, sacrosanct): *"it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*. The
+> ecosystem's live anchors are **sovereign-os + selfdef** (the operator's
+> "two ultimate solutions"); sovereign-os's serving plane was verified live
+> today (:8081 pulse BitNet i2_s, :8082 gpu-logic, :8083 gpu-oracle
+> Qwen4-35B-A3B-NVFP4 vLLM 512K ctx, :8084 bge-m3 + :8085 reranker — the
+> embedding model this domain's Gaps section wanted compared is running on
+> this box). This hub **is** the live wiki implementation: 1351+ pages,
+> `python3 -m tools.pipeline post` chain clean, run by the scheduled
+> research/evolution agents — see [[wiki-ingestion-pipeline|Wiki Ingestion
+> Pipeline]] (2026-12-25 banner) and [[llm-wiki-pattern|LLM Wiki Pattern]]
+> (2026-12-25 banner) for the current executor story. Historical text below
+> is retained verbatim (adding ≠ discarding).
 
 ## Summary
 

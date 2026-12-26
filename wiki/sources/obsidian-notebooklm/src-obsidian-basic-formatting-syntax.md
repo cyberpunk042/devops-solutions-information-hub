@@ -111,3 +111,4 @@ Official Obsidian help documentation for basic formatting — the Markdown basel
 [[src-obsidian-advanced-formatting-syntax|Synthesis — Obsidian Advanced Formatting Syntax]]
 [[src-obsidian-callouts-reference|Synthesis — Obsidian Callouts Reference]]
 [[src-obsidian-cli-official-docs|Synthesis — Obsidian CLI Official Documentation]]
+[[src-markdown-guide-basic-syntax|Synthesis — Markdown Guide: Basic Syntax]]
