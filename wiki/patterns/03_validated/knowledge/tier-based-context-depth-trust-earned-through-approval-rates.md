@@ -15,17 +15,55 @@ instances:
   - {'page': 'Three Lines of Defense — Immune System for Agent Quality', 'context': 'Tier profiles control what the doctor shows vs hides from agents at different trust levels'}
   - {'page': 'Harness-Owned Loop — Deterministic Agent Execution', 'context': 'Orchestrator uses tier to determine context depth for dispatch — lightweight agents get minimal context'}
 created: 2026-04-12
-updated: 2026-04-13
-last_reviewed: 2026-04-22
+updated: 2026-12-26
+last_reviewed: 2026-12-26
 sources:
   - id: openfleet-tiers
     type: observation
     file: raw/articles/openfleet-methodology-scan.md
     description: OpenFleet tier-profiles.yaml (56 lines) + tier_progression.py (352 lines) — data-driven trust progression
+  - id: tier-probe-2026-12-26
+    type: observation
+    file: wiki/log/2026-12-26-tier-context-depth-live-instance-probe.md
+    description: Ground-truth probe 2026-12-26 — sovereign-os complexity-routing/context-budget crate family (live cost-side lineage) + absent OpenFleet/OpenArms repos + active-runtime-profile
 tags: [tier-progression, context-depth, trust, approval-rates, agent-quality, cost-optimization, openfleet]
 ---
 
 # Tier-Based Context Depth — Trust Earned Through Approval Rates
+
+> [!info] Ecosystem-membership + live-instance banner — 2026-12-26 (evolution-agent, unattended, lane 1 stale-knowledge refresh)
+> The two named instances below (OpenFleet, OpenArms) are **historical** —
+> both repos are absent from ai-workstation (probe 2026-12-26, evidence log
+> [[2026-12-26-tier-context-depth-live-instance-probe|tier-based-context-depth live-instance probe]]),
+> per the sacrosanct operator directive 2026-12-21 (verbatim, quoted on the
+> evidence log): *"the second-brain / devops-information-hub is outdated, it
+> still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. All historical text is retained (adding ≠ discarding).
+>
+> **The pattern's lineage lives on — cost side — in sovereign-os's
+> complexity-routing family (verified crate surfaces, HEAD `d9872b29`):**
+> - [[src-sovereign-complexity-routing-family|`sovereign-complexity`]] — deterministic
+>   `[0,1]` score → `Tier {Trivial, Simple, Moderate, Complex}`; the live
+>   analogue of the Lightweight tier, keyed to **per-request difficulty**
+>   rather than per-model accumulated trust. Doctrine verbatim on the router
+>   crate: *"many prompts do not deserve the expensive model"*.
+> - `sovereign-context-budget` (head/tail token trimming),
+>   `sovereign-context-pack` (0/1-knapsack chunk packing to budget),
+>   `sovereign-prompt-compress` (surprisal-based token selection) — the
+>   *mechanics* of rendering less context for less-demanding work.
+> - `sovereign-router-7axis` + `sovereign-srp-scheduler` (M075 Conductor /
+>   Logic Engine / Oracle Core) + `sovereign-routing-preference`
+>   (per-bundle weights) + `sovereign-routing-decision-log` — task-to-model
+>   routing with an append-only decision record (the raw material a
+>   trust-progression mechanism would consume).
+>
+> **What does NOT have a live instance (honestly named, not fabricated):**
+> the trust-earned-through-approval-rates progression (rolling windows, per-
+> task-type tiers, PO-confirmed promotion) has no crate on this host —
+> `sovereign-trust-boundaries` is a containment ladder, a different concept.
+> The pattern's data-driven-progression half remains design knowledge from
+> the retired fleet projects; the live successor implements the cost/depth
+> half per-request instead of per-trust-tier.
 
 ## Summary
 
@@ -135,6 +173,7 @@ The mechanism: an AI model's approval rate is tracked per task type across rolli
 - DERIVED FROM: [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 - RELATES TO: [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop — Deterministic Agent Execution]]
 - RELATES TO: [[structured-context-is-proto-programming-for-ai-agents|Structured Context Is Proto-Programming for AI Agents]]
+- LINEAGE (cost side, live): [[src-sovereign-complexity-routing-family|Sovereign-Os Complexity-Routing Family — Tier Estimator, Context Budget, 7-Axis Router]] — per-request difficulty replaces per-trust-tier depth selection on this host
 - RELATES TO: [[infrastructure-enforcement-proves-instructions-fail|Infrastructure Enforcement Proves Instructions Fail]]
 - FEEDS INTO: [[methodology-adoption-guide|Methodology Adoption Guide]]
 

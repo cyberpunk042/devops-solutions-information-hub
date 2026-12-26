@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-26T16:11:55.753909+00:00",
+  "generated": "2026-12-26T16:56:15.537318+00:00",
   "stats": {
-    "pages": 1362,
+    "pages": 1364,
     "domains": 27,
     "sources": 350,
     "comparisons": 15,
-    "relationships": 4841,
-    "tags_unique": 4703,
+    "relationships": 4843,
+    "tags_unique": 4705,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
-      "2": 132,
+      "2": 133,
       "1": 242,
       "4": 90,
       "0": 4,
       "spine": 87
     },
     "maturity": {
-      "seed": 476,
+      "seed": 477,
       "growing": 348,
       "mature": 23
     }
@@ -14400,6 +14400,60 @@
         "Sovereign-OS current models & active profile (2026-12)"
       ],
       "relationships": []
+    },
+    {
+      "path": "domains/ai-models/src-sovereign-complexity-routing-family.md",
+      "slug": "domains/ai-models/src-sovereign-complexity-routing-family",
+      "title": "Sovereign-Os Complexity-Routing Family \u2014 Tier Estimator, Context Budget, 7-Axis Router (live cost-side lineage of tier-based context depth)",
+      "type": "reference",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "sovereign-os",
+        "routing",
+        "complexity",
+        "context-budget",
+        "tiers",
+        "cost-optimization",
+        "ai-models",
+        "ground-truth",
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "sovereign-os-crates-read-only-2026-12-26",
+          "type": "observation",
+          "file": "~/sovereign-os/crates/sovereign-{complexity,context-budget,context-pack,prompt-compress,router-7axis,srp-scheduler,routing-preference,routing-decision-log,profile-bundles}/src/lib.rs",
+          "description": "Direct crate-source reads on ai-workstation, repo HEAD d9872b29 (read-only; evidence in wiki/log/2026-12-26-tier-context-depth-live-instance-probe.md)"
+        },
+        {
+          "id": "tier-pattern-page",
+          "type": "wiki",
+          "file": "wiki/patterns/03_validated/knowledge/tier-based-context-depth-trust-earned-through-approval-rates.md",
+          "description": "The April pattern whose cost dimension this family continues per-request"
+        }
+      ],
+      "layer": 2,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Sovereign-Os Complexity-Routing Family",
+        "sovereign-complexity routing family"
+      ],
+      "relationships": [
+        {
+          "verb": "CONTINUES",
+          "target": "Pattern \u2014 Tier-Based Context Depth"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Local Model Routing Catalog"
+        }
+      ]
     },
     {
       "path": "domains/automation/ai-driven-content-pipeline.md",
@@ -43692,6 +43746,39 @@
       ]
     },
     {
+      "path": "log/2026-12-26-tier-context-depth-live-instance-probe.md",
+      "slug": "log/2026-12-26-tier-context-depth-live-instance-probe",
+      "title": "Evidence log \u2014 2026-12-26 tier-based-context-depth live-instance probe (sovereign-os ground truth)",
+      "type": "note",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "tier-based-context-depth",
+        "openfleet",
+        "sovereign-os",
+        "ground-truth",
+        "probe"
+      ],
+      "sources": [
+        {
+          "id": "sovereign-os-crates-probe",
+          "type": "observation",
+          "file": "~/sovereign-os/crates/ (read-only, 2026-12-26)",
+          "description": "Direct crate-source reads on ai-workstation"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -44034,8 +44121,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T10:58:37-0500",
-      "updated": "2026-12-26T10:58:37-0500",
+      "created": "2026-12-26T11:43:37-0500",
+      "updated": "2026-12-26T11:43:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46218,8 +46305,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T10:58:37-0500",
-      "updated": "2026-12-26T10:58:37-0500",
+      "created": "2026-12-26T11:43:37-0500",
+      "updated": "2026-12-26T11:43:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -54979,8 +55066,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-26",
+      "last_reviewed": "2026-12-26",
       "tags": [
         "tier-progression",
         "context-depth",
@@ -54996,6 +55083,12 @@
           "type": "observation",
           "file": "raw/articles/openfleet-methodology-scan.md",
           "description": "OpenFleet tier-profiles.yaml (56 lines) + tier_progression.py (352 lines) \u2014 data-driven trust progression"
+        },
+        {
+          "id": "tier-probe-2026-12-26",
+          "type": "observation",
+          "file": "wiki/log/2026-12-26-tier-context-depth-live-instance-probe.md",
+          "description": "Ground-truth probe 2026-12-26 \u2014 sovereign-os complexity-routing/context-budget crate family (live cost-side lineage) + absent OpenFleet/OpenArms repos + active-runtime-profile"
         }
       ],
       "layer": 5,
@@ -86646,7 +86739,7 @@
       "relationship_count": 640
     },
     "cross-domain": {
-      "page_count": 409,
+      "page_count": 410,
       "relationship_count": 2136
     },
     "ai-agents": {
@@ -86654,8 +86747,8 @@
       "relationship_count": 560
     },
     "ai-models": {
-      "page_count": 54,
-      "relationship_count": 174
+      "page_count": 55,
+      "relationship_count": 176
     },
     "wiki-methodology": {
       "page_count": 9,
@@ -87615,6 +87708,7 @@
       "decisions/02_validated/tools/local-model-vs-cloud-api-for-routine-operations",
       "domains/ai-agents/patterns/anthropic-building-effective-agents",
       "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
+      "domains/ai-models/src-sovereign-complexity-routing-family",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-12-23-routing-integration-first-week-STUB",
       "patterns/03_validated/architecture/gateway-centric-routing",
@@ -88208,6 +88302,7 @@
       "ecosystem/project_profiles/openfleet/identity-profile",
       "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept",
       "lessons/03_validated/tools-architecture/always-plan-before-executing",
+      "log/2026-12-26-tier-context-depth-live-instance-probe",
       "patterns/03_validated/architecture/deterministic-shell-llm-core",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "patterns/03_validated/architecture/plan-execute-review-cycle",
@@ -88762,6 +88857,7 @@
     ],
     "tiers": [
       "backlog/epics/pre-milestone/E011-routing-integration-aicp-tiers",
+      "domains/ai-models/src-sovereign-complexity-routing-family",
       "sources/ecosystem-projects/src-openfleet-fleet-architecture",
       "spine/models/depth/model-context-engineering"
     ],
@@ -89446,12 +89542,14 @@
     "sovereign-os": [
       "backlog/milestones/sain-01-sovereign-node",
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
+      "domains/ai-models/src-sovereign-complexity-routing-family",
       "ecosystem/project_profiles/sovereign-os/identity-profile",
       "ecosystem/two-ultimate-solutions-canonical-index",
       "log/2026-05-20-avx-plus-plus-dump-tail-backward-sweep-review",
       "log/2026-05-29-selfdef-enforcement-layer-pivot-sdd-065-sdd-066",
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-21",
@@ -91061,6 +91159,7 @@
       "domains/ai-models/reference-local-model-routing-catalog",
       "domains/ai-models/reference-scientific-models-dna-protein-particle",
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
+      "domains/ai-models/src-sovereign-complexity-routing-family",
       "sources/ai-models/src-hrm-trm-tiny-recursion-models",
       "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
       "sources/src-bitnet-b158-ternary-llm",
@@ -91411,6 +91510,7 @@
       "comparisons/kimi-k2-6-access-paths-openrouter-ollama-cloud-local",
       "decisions/02_validated/tools/local-model-vs-cloud-api-for-routine-operations",
       "domains/ai-agents/claude-code/claude-code-context-management",
+      "domains/ai-models/src-sovereign-complexity-routing-family",
       "patterns/03_validated/knowledge/tier-based-context-depth-trust-earned-through-approval-rates",
       "sources/ai-agents/src-openarms-lesson-multi-task-cost-growth",
       "sources/claude-code/src-token-hacks-claude-code",
@@ -93578,6 +93678,24 @@
     ],
     "live-ground-truth": [
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12"
+    ],
+    "complexity": [
+      "domains/ai-models/src-sovereign-complexity-routing-family"
+    ],
+    "context-budget": [
+      "domains/ai-models/src-sovereign-complexity-routing-family",
+      "lessons/01_drafts/mcp-discipline-register-only-what-is-referenced-and-actually-used-not-pre-emptive"
+    ],
+    "ground-truth": [
+      "domains/ai-models/src-sovereign-complexity-routing-family",
+      "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
+      "log/2026-12-26-tier-context-depth-live-instance-probe",
+      "spine/references/operator-workstation-storage-tiering"
+    ],
+    "2026-12-26": [
+      "domains/ai-models/src-sovereign-complexity-routing-family",
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
     ],
     "content-pipeline": [
       "domains/automation/ai-driven-content-pipeline",
@@ -96049,9 +96167,6 @@
       "lessons/01_drafts/mcp-discipline-register-only-what-is-referenced-and-actually-used-not-pre-emptive"
     ],
     "referenced-and-used-rule": [
-      "lessons/01_drafts/mcp-discipline-register-only-what-is-referenced-and-actually-used-not-pre-emptive"
-    ],
-    "context-budget": [
       "lessons/01_drafts/mcp-discipline-register-only-what-is-referenced-and-actually-used-not-pre-emptive"
     ],
     "signal-to-noise": [
@@ -100023,31 +100138,28 @@
     "wsl2-superseded": [
       "log/2026-12-24-ktransformers-install"
     ],
-    "ground-truth": [
-      "log/2026-12-26-deterministic-shell-live-instance-probe",
-      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
-      "spine/references/operator-workstation-storage-tiering"
-    ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
     ],
     "probe": [
-      "log/2026-12-26-deterministic-shell-live-instance-probe"
+      "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "log/2026-12-26-tier-context-depth-live-instance-probe"
     ],
     "t056": [
       "log/2026-12-26-harness-contract-compliance-suite"
     ],
     "evidence-log": [
-      "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
+      "log/2026-12-26-tier-context-depth-live-instance-probe"
     ],
     "companion-files": [
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
     ],
-    "2026-12-26": [
-      "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
-    ],
     "t044": [
       "log/2026-12-26-model-weights-manifest-first-inventory"
+    ],
+    "tier-based-context-depth": [
+      "log/2026-12-26-tier-context-depth-live-instance-probe"
     ],
     "correction": [
       "log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p",
@@ -110912,6 +111024,12 @@
       "target": "Pattern \u2014 Skill Systems: orchestrator + modular child skills",
       "referenced_by": [
         "Synthesis \u2014 Skill Chaining in Claude OS: orchestrator skills + modular child skills as the architecture that compounds (YouTube transcript-derived)"
+      ]
+    },
+    {
+      "target": "Pattern \u2014 Tier-Based Context Depth",
+      "referenced_by": [
+        "Sovereign-Os Complexity-Routing Family \u2014 Tier Estimator, Context Budget, 7-Axis Router (live cost-side lineage of tier-based context depth)"
       ]
     },
     {
