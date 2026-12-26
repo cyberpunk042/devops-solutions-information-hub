@@ -9,7 +9,8 @@ domain: ai-agents
 status: synthesized
 confidence: authoritative
 created: 2026-04-08
-updated: 2026-12-21
+updated: 2026-12-25
+authorship_note: "2026-12-25 ground-truth banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
   - id: src-openfleet-local
     type: documentation
@@ -17,10 +18,28 @@ sources:
     path: CLAUDE.md
     title: OpenFleet — Local Project Documentation
     ingested: 2026-04-08
+  - id: note-ground-truth-openfleet-absent-2026-12-25
+    type: observation
+    project: openfleet
+    path: ~/openfleet
+    description: "Read-only filesystem probe 2026-12-25: ~/openfleet (and case variants) absent from ai-workstation; live ecosystem anchors are sovereign-os + selfdef."
+    ingested: 2026-12-25
 tags: [openfleet, ai-agents, fleet-management, orchestration, deterministic-brain, vibe-managing, mission-control, openclaw, lightrag, multi-agent]
 ---
 
 # OpenFleet
+
+> [!warning] Ground-truth membership refresh — 2026-12-25
+> OpenFleet is **not present on this box**: the 2026-12-25 read-only probe found
+> `~/openfleet` (and case variants) absent from ai-workstation, matching the
+> 2026-12-22 identity-profile banner. This concept page describes OpenFleet's
+> architecture as a **historical/design record**, not current machine state;
+> the "Four-Project Ecosystem" table, heartbeat/immune-system analyses, and
+> integration claims below are frozen 2026-04/05 snapshots. Live ecosystem
+> anchors remain **sovereign-os + selfdef** (the operator's "two ultimate
+> solutions") — see [[ecosystem/_index|Ecosystem index]] and
+> [[two-ultimate-solutions-canonical-index|Two Ultimate Solutions canonical
+> index]]. All content below is retained verbatim (adding ≠ discarding).
 
 > [!warning] Membership note — 2026-12-21
 > The relationship links and integration analyses on this page reference
