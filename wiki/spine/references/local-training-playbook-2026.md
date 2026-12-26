@@ -11,8 +11,12 @@ confidence: high
 maturity: growing
 priority: P1
 created: 2026-04-23
-updated: 2026-04-28
+updated: 2026-12-25
 sources:
+  - id: host-probe-2026-12-26-training-preconditions
+    type: observation
+    file: nvidia-smi
+    description: "Live read-only probe 2026-12-26 ~04:2x UTC on ai-workstation: three-card fleet = RTX PRO 6000 Blackwell Max-Q 97887 MiB + RTX 5090 32607 MiB + RTX 4090 24564 MiB; 245 GiB system RAM; active profile qwen4-nvfp4-dual-candidate; ~/AICP absent; ollama binary present at /usr/local/bin/ollama; hub corpus 1351 pages (pipeline status 2026-12-25). Supersedes the 19 GB VRAM / RTX 2080-era premise throughout the body (adding≠discarding — body retained verbatim)."
   - id: second-brain-custom-model-strategy
     type: wiki
     file: wiki/spine/references/second-brain-custom-model-strategy.md
@@ -29,6 +33,40 @@ tags: [operations-plan, training, lora, unsloth, wiki-alignment, tool-calls, sem
 ---
 
 # Local Training Playbook 2026
+
+> [!warning] Hardware + ecosystem supersession — 2026-12-26 (evolution-agent, layered update)
+> The body below (2026-04-23 → 2026-04-28) is retained verbatim per
+> adding≠discarding, but four premises it states are stale against 2026-12-26
+> ground truth (read-only probes on ai-workstation):
+> 1. **Training hardware.** The "19 GB VRAM Tier-0 = RTX 2080 Ti + RTX 2080"
+>    premise is superseded: live `nvidia-smi` shows RTX PRO 6000 Blackwell
+>    Max-Q 96 GB + RTX 5090 32 GB + RTX 4090 24 GB, 245 GiB RAM. Every runtime
+>    estimate computed against 11 GB ("2-3 hours on RTX 2080 Ti") and every
+>    "Full fine-tune ≥7B → Cloud, gradient state exceeds 19 GB VRAM" gate is
+>    now conservative: a 27B-class Q4 LoRA fits the PRO 6000 alone, and the
+>    "escalate to cloud" trigger "base climbs to 27B+" no longer binds for the
+>    parent strategy's Candidate C. The strategy shape stands; the budgets and
+>    gates get cheaper, not more expensive.
+> 2. **Integration target.** The body's deploy/rollback paths run through
+>    **AICP** (`tier_map`, tool-heavy routing) — but `~/AICP` is absent from
+>    this host (census 2026-12-24/26); the live serving plane is
+>    sovereign-os, active profile `qwen4-nvfp4-dual-candidate` (Qwen4 NVFP4
+>    oracle :8083 + GGUF logic :8082, BitNet b1.58 pulse :8081, BGE-M3 embed
+>    :8084 / reranker :8085 — gateway `/v1/models` verified 2026-12-26). Any
+>    re-execution should target the sovereign-os profile/orchestration layer
+>    and see [[reference-sovereign-os-current-model-profile-2026-12|sovereign-os current model profile]] first.
+> 3. **Corpus size.** "Wiki corpus 525 pages" is stale — the hub manifest now
+>    reports **1351 pages** (pipeline status 2026-12-25). Larger training
+>    substrate than the playbook assumed; Track 1 data-recipe sizing should be
+>    re-derived from the current corpus, not the April snapshot.
+> 4. **Unsloth environment note.** "Install via pip in AICP venv" — no AICP
+>    venv exists here; if training is ever re-run, follow the hub's system-
+>    python3 convention and evaluate Unsloth's Blackwell support for the PRO
+>    6000 first (search-before-hedging: verify upstream rather than assume).
+> What survives unchanged: the three-track structure, the eval-gate discipline
+> (no success declaration without measurement — Principle 4), the local-vs-cloud
+> decision logic (now even more local-favoring), and the BGE-M3
+> start-off-the-shelf recommendation.
 
 ## Summary
 
