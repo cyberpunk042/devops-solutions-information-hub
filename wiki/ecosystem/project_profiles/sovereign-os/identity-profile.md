@@ -116,3 +116,7 @@ Three-GPU layout (SDD-993 supersession of the original dual-GPU plan):
 OpenArms (previously listed as an ecosystem member) is deprecated as of
 2026-12-21 — see [[openarms — Identity Profile|OpenArms Identity Profile]] banner.
 Sovereign-os + selfdef are the live anchors.
+
+## Backlinks
+
+[[ecosystem-feedback-loop-wiki-as-source-of-truth|Ecosystem Feedback Loop — Wiki as Source of Truth]]

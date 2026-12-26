@@ -18,8 +18,18 @@ instances:
   - {'page': 'Methodology Adoption Guide', 'context': '4-tier adoption enables any project to consume from the wiki at appropriate depth'}
   - {'page': 'Model: Claude Code', 'context': 'Claude Code best practices synthesized from multiple projects, fed back as a single model consumed by all'}
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-26
+last_reviewed: 2026-12-26
 sources:
+  - id: probe-2026-12-26-feedback-loop-carriers
+    type: observation
+    file: wiki/log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe.md
+    title: "Ground-truth probe 2026-12-26 — live carriers of the feedback loop (sovereign-os wikiops + selfdef runbook feedback, read-only)"
+    ingested: 2026-12-26
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
   - id: operator-vision
     type: directive
     file: raw/notes/2026-04-12-context-regather-directive.md
@@ -36,6 +46,40 @@ tags: [ecosystem, feedback-loop, source-of-truth, second-brain, constant-evoluti
 ---
 
 # Ecosystem Feedback Loop — Wiki as Source of Truth
+
+> [!warning] Ecosystem-membership + live-carrier refresh — 2026-12-26 (evolution-agent sweep)
+> **The OpenArms / OpenFleet / AICP / devops-control-plane consumers in the
+> diagram and Instances below are historical.** Ground-truth probe 2026-12-26
+> (read-only, evidence log
+> [[2026-12-26-ecosystem-feedback-loop-live-carrier-probe|probe log]]):
+> `~/OpenFleet`, `~/openfleet`, `~/OpenArms`, `~/openarms`, `~/AICP`, and
+> `~/devops-control-plane` are all absent from this host. OpenArms is
+> **deprecated** per operator directive 2026-12-21 (verbatim, sacrosanct,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"the second-brain / devops-information-hub is outdated, it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*. The live
+> ecosystem anchors are **sovereign-os + selfdef** (the "two ultimate
+> solutions"), and the pattern's two legs are mechanized on this host:
+> 1. **Consume leg (live channel):** `sovereign-os/tools/wikiops.py` +
+>    `config/wikis.toml` registry (`default = "info-hub"`) dispatch ops
+>    (`scaffold post crossref contribute archive move search status`) into this
+>    wiki's OWN validated tool chain — dry-run default, `--apply` to execute,
+>    methodology stage gates respected, notifykit outcome events. Codified in
+>    sovereign-os AGENTS.md rule 4 (standing directive 2026-07-19) and
+>    `context.md` (info-hub = "third piece", READ-ONLY from runtime+IPS
+>    sessions). The hub's MCP server (`wiki_gateway_query` /
+>    `wiki_gateway_contribute` / `wiki_gateway_orient` / `wiki_gateway_flow`)
+>    exposes the same surface. Domain-profile exports are superseded by this
+>    governed channel — the wiki still filters what each consumer may touch.
+> 2. **Feed-back leg (verified live instance):** selfdef's 2026-07-02 CI-green
+>    arc produced **2 new info-hub runbooks authored, `pipeline post` PASS,
+>    merged as info-hub PR #22** — operational learnings from a production
+>    sister project flowing back through the wiki's own quality gate
+>    (`selfdef/context.md`).
+>
+> The pattern doctrine (bidirectional flow, framework over instance, constant
+> evolution) is affirmed executor-agnostic; all historical text below is
+> retained verbatim (adding≠discarding).
 
 ## Summary
 
@@ -150,6 +194,8 @@ The pattern has three properties that distinguish it from simple documentation:
 - RELATES TO: [[model-llm-wiki|Model — LLM Wiki]]
 - RELATES TO: [[hardcoded-instances-fail-build-frameworks-not-solutions|Hardcoded Instances Fail — Build Frameworks Not Solutions]]
 - FEEDS INTO: [[ai-methodology-consumption-guide|How AI Agents Consume the Methodology Wiki]]
+- INSTANTIATED BY: [[[[ecosystem/project_profiles/sovereign-os/identity-profile|sovereign-os — Identity Profile]] (consume leg — wikiops.py registry + MCP gateway tools, standing-directive-governed, 2026-12-26 probe)]]
+- INSTANTIATED BY: [[[[ecosystem/project_profiles/selfdef/identity-profile|selfdef — Identity Profile]] (feed-back leg — 2 runbooks authored into this wiki, `pipeline post` PASS, PR #22, per selfdef/context.md)]]
 
 ## Backlinks
 
@@ -161,6 +207,8 @@ The pattern has three properties that distinguish it from simple documentation:
 [[model-llm-wiki|Model — LLM Wiki]]
 [[hardcoded-instances-fail-build-frameworks-not-solutions|Hardcoded Instances Fail — Build Frameworks Not Solutions]]
 [[ai-methodology-consumption-guide|How AI Agents Consume the Methodology Wiki]]
+[[identity-profile|sovereign-os — Identity Profile]]
+[[identity-profile|selfdef — Identity Profile]]
 [[agent-failure-taxonomy-seven-classes-of-behavioral-failure|Agent Failure Taxonomy — Seven Classes of Behavioral Failure]]
 [[contribution-gating-cross-agent-inputs-before-work|Contribution Gating — Cross-Agent Inputs Before Work]]
 [[root-ghostproxy-sfif-rollout-and-second-brain-integration-2026-05|Epic — root-ghostproxy SFIF Rollout + Second-Brain Integration (2026-05)]]

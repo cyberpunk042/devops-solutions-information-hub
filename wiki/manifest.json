@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T17:40:19.044448+00:00",
+  "generated": "2026-12-26T18:25:57.995779+00:00",
   "stats": {
-    "pages": 1366,
+    "pages": 1367,
     "domains": 27,
     "sources": 351,
     "comparisons": 15,
-    "relationships": 4848,
-    "tags_unique": 4711,
+    "relationships": 4850,
+    "tags_unique": 4712,
     "layers": {
       "3": 9,
       "5": 40,
@@ -43544,6 +43544,41 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe.md",
+      "slug": "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
+      "title": "Ground-truth probe \u2014 Ecosystem Feedback Loop live carriers (sovereign-os wikiops + selfdef runbook feedback)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "ground-truth",
+        "sovereign-os",
+        "selfdef",
+        "feedback-loop",
+        "wikiops",
+        "evolution-agent",
+        "probe"
+      ],
+      "sources": [
+        {
+          "id": "probe-2026-12-26-read-only",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "tools/wikiops.py, config/wikis.toml.example, AGENTS.md, context.md, docs/standing-directives/2026-07-19-notification-wiki-operability-mode.md",
+          "description": "Read-only probe of ai-workstation 2026-12-26: repo files, hub tools; no sovereign-os or hub file was mutated by the probe."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-26-harness-contract-compliance-suite.md",
       "slug": "log/2026-12-26-harness-contract-compliance-suite",
       "title": "T056 fill pass \u2014 Harness Contract compliance suite enumerated (12 tests) + \u00a72/\u00a73/\u00a76 doc refresh",
@@ -44156,8 +44191,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T12:28:37-0500",
-      "updated": "2026-12-26T12:28:37-0500",
+      "created": "2026-12-26T13:13:37-0500",
+      "updated": "2026-12-26T13:13:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46340,8 +46375,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T12:28:37-0500",
-      "updated": "2026-12-26T12:28:37-0500",
+      "created": "2026-12-26T13:13:37-0500",
+      "updated": "2026-12-26T13:13:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -55028,8 +55063,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-26",
+      "last_reviewed": "2026-12-26",
       "tags": [
         "ecosystem",
         "feedback-loop",
@@ -55039,6 +55074,19 @@
         "architecture-pattern"
       ],
       "sources": [
+        {
+          "id": "probe-2026-12-26-feedback-loop-carriers",
+          "type": "observation",
+          "file": "wiki/log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-26 \u2014 live carriers of the feedback loop (sovereign-os wikiops + selfdef runbook feedback, read-only)",
+          "ingested": "2026-12-26"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim)"
+        },
         {
           "id": "operator-vision",
           "type": "directive",
@@ -55100,6 +55148,14 @@
         {
           "verb": "FEEDS INTO",
           "target": "How AI Agents Consume the Methodology Wiki"
+        },
+        {
+          "verb": "INSTANTIATED BY",
+          "target": "sovereign-os \u2014 Identity Profile"
+        },
+        {
+          "verb": "INSTANTIATED BY",
+          "target": "selfdef \u2014 Identity Profile"
         }
       ]
     },
@@ -86862,7 +86918,7 @@
     },
     "cross-domain": {
       "page_count": 410,
-      "relationship_count": 2137
+      "relationship_count": 2139
     },
     "ai-agents": {
       "page_count": 155,
@@ -86913,7 +86969,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 202,
+      "page_count": 203,
       "relationship_count": 76
     },
     "hardware": {
@@ -89677,6 +89733,7 @@
       "log/2026-05-29-selfdef-enforcement-layer-pivot-sdd-065-sdd-066",
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/ops/BACKLOG",
@@ -91519,6 +91576,7 @@
       "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
       "log/2026-05-29-selfdef-enforcement-layer-pivot-sdd-065-sdd-066",
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
+      "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "patterns/01_drafts/ms5a-state-journal-vs-enforcement-layer-separation",
       "patterns/01_drafts/paired-enforcement-primitive-five-milestone-architecture",
       "runbooks/federated-destructive-action-refused",
@@ -93824,6 +93882,7 @@
     "ground-truth": [
       "domains/ai-models/src-sovereign-complexity-routing-family",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
@@ -94206,6 +94265,7 @@
     ],
     "feedback-loop": [
       "domains/cross-domain/methodology-evolution-protocol",
+      "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "patterns/03_validated/architecture/plan-execute-review-cycle",
       "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth"
     ],
@@ -100262,6 +100322,7 @@
     "evolution-agent": [
       "log/2026-12-23-inventory-models-script-verification",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "log/2026-12-26-model-weights-manifest-first-inventory",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "spine/references/model-weights-manifest"
@@ -100281,8 +100342,12 @@
     ],
     "probe": [
       "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe"
+    ],
+    "wikiops": [
+      "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe"
     ],
     "t056": [
       "log/2026-12-26-harness-contract-compliance-suite"

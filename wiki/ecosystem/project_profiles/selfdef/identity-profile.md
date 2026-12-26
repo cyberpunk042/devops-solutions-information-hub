@@ -119,3 +119,7 @@ profile is unaffected — it was never an OpenArms-side project.
 > Profile drafted 2026-12-21 by the evolution agent from live repo reads
 > (`~/selfdef` README/ARCHITECTURE/backlog/docs) + the canonical two-ultimate-
 > solutions index. Maturity promotion stays with human review per hub doctrine.
+
+## Backlinks
+
+[[ecosystem-feedback-loop-wiki-as-source-of-truth|Ecosystem Feedback Loop — Wiki as Source of Truth]]
