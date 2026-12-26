@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-26T13:56:18.836228+00:00",
+  "generated": "2026-12-26T15:25:17.530453+00:00",
   "stats": {
-    "pages": 1361,
+    "pages": 1362,
     "domains": 27,
     "sources": 350,
     "comparisons": 15,
@@ -27976,8 +27976,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-26",
+      "last_reviewed": "2026-12-26",
       "tags": [
         "linting",
         "validation",
@@ -44034,8 +44034,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T08:43:37-0500",
-      "updated": "2026-12-26T08:43:37-0500",
+      "created": "2026-12-26T10:13:37-0500",
+      "updated": "2026-12-26T10:13:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46218,8 +46218,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T08:43:37-0500",
-      "updated": "2026-12-26T08:43:37-0500",
+      "created": "2026-12-26T10:13:37-0500",
+      "updated": "2026-12-26T10:13:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -47026,6 +47026,29 @@
       "confidence": "high",
       "created": "2026-12-25T09:00:02-0500",
       "updated": "2026-12-25T09:00:02-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "upkeep",
+        "sovereign-os"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/upkeep-2026-12-26.md",
+      "slug": "log/ops/upkeep-2026-12-26",
+      "title": "sovereign-os upkeep 2026-12-26",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-26T09:00:04-0500",
+      "updated": "2026-12-26T09:00:04-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -66035,7 +66058,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "openfleet",
@@ -66084,6 +66107,21 @@
           "type": "documentation",
           "file": "raw/articles/openfleet-standing-orders.yaml",
           "description": "Per-role autonomous authority levels (161 lines)"
+        },
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 \u2014 hub outdated; OpenArms deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
+        {
+          "id": "note-ground-truth-openfleet-absent-2026-12-26",
+          "type": "observation",
+          "project": "openfleet",
+          "path": "~/openfleet",
+          "description": "Read-only filesystem probe 2026-12-26 (evolution agent): ~/OpenFleet ~/openfleet ~/OpenArms ~/openarms ~/AICP ~/devops-control-plane all absent from ai-workstation; live ecosystem anchors are sovereign-os + selfdef.",
+          "ingested": "2026-12-26"
         }
       ],
       "layer": "",
@@ -86672,7 +86710,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 101,
+      "page_count": 102,
       "relationship_count": 0
     },
     "agent-config": {
@@ -89437,6 +89475,7 @@
       "log/ops/upkeep-2026-12-23",
       "log/ops/upkeep-2026-12-24",
       "log/ops/upkeep-2026-12-25",
+      "log/ops/upkeep-2026-12-26",
       "runbooks/m060-mirror-export-publish-anomalies",
       "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
       "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
@@ -100146,7 +100185,8 @@
       "log/ops/upkeep-2026-12-22",
       "log/ops/upkeep-2026-12-23",
       "log/ops/upkeep-2026-12-24",
-      "log/ops/upkeep-2026-12-25"
+      "log/ops/upkeep-2026-12-25",
+      "log/ops/upkeep-2026-12-26"
     ],
     "dashboard": [
       "log/ops/DASHBOARD",
@@ -100380,7 +100420,8 @@
       "log/ops/upkeep-2026-12-22",
       "log/ops/upkeep-2026-12-23",
       "log/ops/upkeep-2026-12-24",
-      "log/ops/upkeep-2026-12-25"
+      "log/ops/upkeep-2026-12-25",
+      "log/ops/upkeep-2026-12-26"
     ],
     "modes": [
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",

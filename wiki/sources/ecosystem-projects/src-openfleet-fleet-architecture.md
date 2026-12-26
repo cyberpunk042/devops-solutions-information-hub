@@ -9,7 +9,8 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-26
+authorship_note: "2026-12-26 dated ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
   - id: openfleet-immune-system
     type: documentation
@@ -35,10 +36,51 @@ sources:
     type: documentation
     file: raw/articles/openfleet-standing-orders.yaml
     description: Per-role autonomous authority levels (161 lines)
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-21
+  - id: note-ground-truth-openfleet-absent-2026-12-26
+    type: observation
+    project: openfleet
+    path: ~/openfleet
+    description: "Read-only filesystem probe 2026-12-26 (evolution agent): ~/OpenFleet ~/openfleet ~/OpenArms ~/openarms ~/AICP ~/devops-control-plane all absent from ai-workstation; live ecosystem anchors are sovereign-os + selfdef."
+    ingested: 2026-12-26
 tags: [openfleet, fleet, immune-system, orchestrator, tiers, contributions, dispatch, standing-orders, source-synthesis]
 ---
 
 # Synthesis — OpenFleet Fleet Architecture — Immune System, Dispatch, and Tiers
+
+> [!warning] Ecosystem-membership update — 2026-12-26
+> **OpenFleet is deprecated as an ecosystem member and no longer present on
+> this box.** Ground truth probed 2026-12-26 (read-only filesystem):
+> `~/OpenFleet`, `~/openfleet`, `~/OpenArms`, `~/openarms`, `~/AICP`,
+> `~/devops-control-plane` are all absent. OpenArms was retired per operator
+> directive 2026-12-21 (verbatim, sacrosanct,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*; the same 2026-12-21/22 ecosystem refresh (quoted on
+> [[ecosystem/_index|Ecosystem index]] and the
+> [[OpenFleet — Identity Profile|OpenFleet Identity Profile]] banner) names
+> OpenFleet **historical**, with the live ecosystem anchored on the operator's
+> two ultimate solutions — **sovereign-os + selfdef**. Everything below is
+> retained verbatim per adding≠discarding: it is **historical design evidence
+> from a 2026-04-12/13 live-project scan, not current machine state**. The
+> architecture itself (immune system, deterministic dispatch, tier-based
+> context depth, contribution gating, standing orders) is affirmed as
+> executor-agnostic design record — the pattern lineage it feeds
+> ([[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of
+> Defense]], [[contribution-gating-cross-agent-inputs-before-work|Contribution
+> Gating]], [[tier-based-context-depth-trust-earned-through-approval-rates|Tier-Based
+> Context Depth]]) remains valid. This completes the OpenFleet source-page
+> deprecation sweep after
+> [[src-openarms-v10-enforcement|OpenArms v10 enforcement (2026-12-24 banner)]]
+> and [[src-openarms-openfleet-scan-2026-04-12|the side-by-side scan
+> (2026-12-25 banner)]]; the concept page
+> [[openfleet|OpenFleet — orchestration concept]] carries the 2026-12-25
+> banner.
+
 ## Summary
 
 OpenFleet implements five novel systems for multi-agent orchestration: a 3-line immune system (prevention→detection→correction) with 5 named diseases and a 30-second doctor cycle, deterministic dispatch via a 6-step orchestrator with storm graduation, tier-based context depth earned through measured approval rates, contribution gating requiring cross-agent inputs before work, and standing orders defining autonomous authority per role. The fleet has 10 specialized agents with role-specific hooks, producing the most evolved multi-agent enforcement architecture in the ecosystem.
