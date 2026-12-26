@@ -87,10 +87,26 @@ projects:
       learning: "agent-behavior-.*\\.md|lesson-.*\\.md|pattern-.*\\.md"
 
   openfleet:
+    # DEPRECATED (ecosystem membership) 2026-12-26 — layered annotation, entry
+    # retained verbatim per adding≠discarding. OpenFleet is retired as an
+    # ecosystem member (the 2026-12-21/22 ecosystem refresh names OpenFleet
+    # historical with live anchors sovereign-os + selfdef; OpenArms directive
+    # 2026-12-21 quoted verbatim in
+    # raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+    # Ground truth 2026-12-26: ~/openfleet is ABSENT from ai-workstation
+    # (verified by direct ls) — the local backend can never resolve.
+    # auto_connect flipped true→false 2026-12-26 by the unattended evolution
+    # agent so full setup no longer attempts to connect a retired project
+    # (same operator-authorized precedent as the openarms flip, 2026-12-23).
+    # Remote entry kept for provenance only; private repos 404 without auth.
+    # Historical record below is NOT to be treated as live state. See
+    # wiki/ecosystem/_index (Ecosystem index) for the live anchors.
+    status: deprecated                   # retired as ecosystem member; historical record only (annotation 2026-12-26)
+    deprecated: 2026-12-26               # ecosystem refresh date; registry annotation 2026-12-26
     description: "Agent workforce + deterministic orchestrator (10 agents, 30s cycle)"
     path: ~/openfleet
     wiki_dir: wiki
-    auto_connect: true                   # operator-authorized
+    auto_connect: false                  # FLIPPED 2026-12-26 (was true, operator-authorized pre-deprecation): do NOT auto-connect — project retired per ecosystem refresh 2026-12-21/22 + directive 2026-12-21
     remote:
       type: github
       owner: cyberpunk042
@@ -122,10 +138,25 @@ projects:
       - tags
 
   aicp:
+    # DEPRECATED (ecosystem membership) 2026-12-26 — layered annotation, entry
+    # retained verbatim per adding≠discarding. AICP is retired as an ecosystem
+    # member (the 2026-12-21/22 ecosystem refresh names AICP historical with
+    # live anchors sovereign-os + selfdef; OpenArms directive 2026-12-21
+    # quoted verbatim in
+    # raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md).
+    # Ground truth 2026-12-26: ~/devops-expert-local-ai is ABSENT from
+    # ai-workstation (verified by direct ls) — the local backend can never
+    # resolve. auto_connect flipped true→false 2026-12-26 by the unattended
+    # evolution agent (same precedent as the openarms flip, 2026-12-23). The
+    # routing/fallback-chain STANDARD pages remain valid design records; the
+    # live serving plane is sovereign-os (see
+    # wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md).
+    status: deprecated                   # retired as ecosystem member; historical record only (annotation 2026-12-26)
+    deprecated: 2026-12-26               # ecosystem refresh date; registry annotation 2026-12-26
     description: "AI Control Platform — local inference routing, 9 loaded models, 80% Claude token reduction target"
     path: ~/devops-expert-local-ai
     wiki_dir: docs/kb                    # AICP uses docs/kb/ not wiki/
-    auto_connect: true                   # operator-authorized
+    auto_connect: false                  # FLIPPED 2026-12-26 (was true, operator-authorized pre-deprecation): do NOT auto-connect — project retired per ecosystem refresh 2026-12-21/22 + directive 2026-12-21
     remote:
       type: github
       owner: cyberpunk042
