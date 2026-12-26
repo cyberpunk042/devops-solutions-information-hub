@@ -20,7 +20,7 @@ depends_on:
   - "T055"
 confidence: high
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 sources:
   - id: e009-m004-harness-contract-document
     type: wiki
@@ -34,6 +34,10 @@ sources:
     type: wiki
     file: wiki/log/2026-12-23-opencode-skill-format.md
     title: "T051 audit — empirical input already folded into the contract (2026-12-23)"
+  - id: t056-fill-pass-log
+    type: wiki
+    file: wiki/log/2026-12-26-harness-contract-compliance-suite.md
+    title: "T056 fill pass — 12-test compliance suite enumerated + §2/§3/§6 doc refresh (2026-12-26)"
 tags: [task, p1, e009, harness-contract, standard, mapping, compliance-suite, backlog-advancement]
 ---
 
@@ -54,6 +58,16 @@ concrete requirements + current-harness mapping rows, and finish the 12-test
 compliance suite so a candidate harness can be scored.
 
 ## Progress state (layered, not silent)
+
+- **Compliance-suite enumeration + doc refresh executed 2026-12-26** (lane 3,
+  evolution-agent): the contract's 12-test suite is enumerated (2 per section,
+  each naming its artifact); §6's rollup gap narrowed against the V2 API
+  reference (per-session `Money.USD`+tokens docs-verified; experimental stats
+  route named); §3 gains the commands surface; §2's SessionStart hedge
+  superseded by the plugin `setup` lifecycle. Evidence log:
+  `wiki/log/2026-12-26-harness-contract-compliance-suite.md`. Still no
+  run-verification (T045 binary absent) and no checkbox ticked — closure stays
+  operator-owned (rule 4).
 
 - **Doc-pass executed 2026-12-23** (commit `01912e3`): OpenCode mapping rows for
   §1/§2/§3/§5 fully mapped and §4/§6 partially mapped, all docs-verified from the

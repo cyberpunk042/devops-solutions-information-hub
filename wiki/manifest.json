@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T11:40:09.282198+00:00",
+  "generated": "2026-12-26T12:26:16.095556+00:00",
   "stats": {
-    "pages": 1357,
+    "pages": 1358,
     "domains": 27,
     "sources": 350,
     "comparisons": 15,
-    "relationships": 4835,
-    "tags_unique": 4697,
+    "relationships": 4840,
+    "tags_unique": 4698,
     "layers": {
       "3": 9,
       "5": 40,
@@ -7889,7 +7889,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-12-24",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -7919,6 +7919,12 @@
           "type": "wiki",
           "file": "wiki/log/2026-12-23-opencode-skill-format.md",
           "title": "T051 audit \u2014 empirical input already folded into the contract (2026-12-23)"
+        },
+        {
+          "id": "t056-fill-pass-log",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-26-harness-contract-compliance-suite.md",
+          "title": "T056 fill pass \u2014 12-test compliance suite enumerated + \u00a72/\u00a73/\u00a76 doc refresh (2026-12-26)"
         }
       ],
       "layer": "",
@@ -43449,6 +43455,102 @@
       ]
     },
     {
+      "path": "log/2026-12-26-harness-contract-compliance-suite.md",
+      "slug": "log/2026-12-26-harness-contract-compliance-suite",
+      "title": "T056 fill pass \u2014 Harness Contract compliance suite enumerated (12 tests) + \u00a72/\u00a73/\u00a76 doc refresh",
+      "type": "note",
+      "domain": "cross-domain",
+      "status": "processing",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "log",
+        "e009",
+        "harness-contract",
+        "t056",
+        "compliance-suite",
+        "opencode",
+        "backlog-advancement"
+      ],
+      "sources": [
+        {
+          "id": "harness-contract-page",
+          "type": "wiki",
+          "file": "wiki/spine/standards/harness-contract.md",
+          "title": "The contract page this pass fills (updated \u2192 2026-12-26)"
+        },
+        {
+          "id": "opencode-docs-skills",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/skills/",
+          "title": "OpenCode docs \u2014 Skills (V2)",
+          "ingested": "2026-12-26"
+        },
+        {
+          "id": "opencode-docs-commands",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/commands/",
+          "title": "OpenCode docs \u2014 Commands (V2)",
+          "ingested": "2026-12-26"
+        },
+        {
+          "id": "opencode-docs-plugins-server",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/build/plugins/server/",
+          "title": "OpenCode docs \u2014 Building plugins / Server hooks (V2)",
+          "ingested": "2026-12-26"
+        },
+        {
+          "id": "opencode-docs-build-api",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/build/api",
+          "title": "OpenCode API reference (V2) \u2014 session stats/export, Money.USD, Generate.Usage",
+          "ingested": "2026-12-26"
+        },
+        {
+          "id": "opencode-docs-cli",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/cli/",
+          "title": "OpenCode docs \u2014 CLI (V2) \u2014 debug paths db, background service",
+          "ingested": "2026-12-26"
+        },
+        {
+          "id": "t051-audit",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-23-opencode-skill-format.md",
+          "title": "T051 \u2014 OpenCode Skill / Agent Format Audit (2026-12-23)"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "FILLS",
+          "target": "T056-fill-harness-contract-sections"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "T057-harness-neutrality-proof-log"
+        },
+        {
+          "verb": "PART OF",
+          "target": "e009-m004-harness-contract-document"
+        },
+        {
+          "verb": "RELATED",
+          "target": "harness-contract"
+        },
+        {
+          "verb": "RELATED",
+          "target": "T051-audit-opencode-skill-and-agent-format"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-26-model-weights-manifest-first-inventory.md",
       "slug": "log/2026-12-26-model-weights-manifest-first-inventory",
       "title": "First Real Model-Weights Inventory + model-weights-manifest Page (T044)",
@@ -43857,8 +43959,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T06:28:37-0500",
-      "updated": "2026-12-26T06:28:37-0500",
+      "created": "2026-12-26T07:13:37-0500",
+      "updated": "2026-12-26T07:13:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46041,8 +46143,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T06:28:37-0500",
-      "updated": "2026-12-26T06:28:37-0500",
+      "created": "2026-12-26T07:13:37-0500",
+      "updated": "2026-12-26T07:13:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -84713,7 +84815,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "concept",
@@ -84791,6 +84893,40 @@
           "type": "wiki",
           "file": "wiki/log/2026-12-23-opencode-skill-format.md",
           "title": "T051 \u2014 OpenCode Skill / Agent Format Audit (2026-12-23)"
+        },
+        {
+          "id": "opencode-docs-skills",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/skills/",
+          "title": "OpenCode docs \u2014 Skills (V2)",
+          "ingested": "2026-12-26"
+        },
+        {
+          "id": "opencode-docs-commands",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/commands/",
+          "title": "OpenCode docs \u2014 Commands (V2)",
+          "ingested": "2026-12-26"
+        },
+        {
+          "id": "opencode-docs-plugins-server",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/build/plugins/server/",
+          "title": "OpenCode docs \u2014 Building plugins / Server hooks (V2)",
+          "ingested": "2026-12-26"
+        },
+        {
+          "id": "opencode-docs-build-api",
+          "type": "online-docs",
+          "url": "https://opencode.ai/docs/build/api",
+          "title": "OpenCode API reference \u2014 experimental session stats/export + Money.USD (V2)",
+          "ingested": "2026-12-26"
+        },
+        {
+          "id": "t056-compliance-suite-log",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-26-harness-contract-compliance-suite.md",
+          "title": "T056 fill pass \u2014 12-test compliance suite + \u00a73/\u00a76 doc refresh (2026-12-26)"
         }
       ],
       "layer": "spine",
@@ -86350,8 +86486,8 @@
       "relationship_count": 640
     },
     "cross-domain": {
-      "page_count": 408,
-      "relationship_count": 2131
+      "page_count": 409,
+      "relationship_count": 2136
     },
     "ai-agents": {
       "page_count": 155,
@@ -88397,6 +88533,7 @@
       "backlog/tasks/T051-audit-opencode-skill-and-agent-format",
       "domains/ai-agents/declarative-agent-programming-spectrum-five-layers-spec-skill-context-hook-harness-unified-and-integration-matrix-across-tools",
       "log/2026-12-23-opencode-skill-format",
+      "log/2026-12-26-harness-contract-compliance-suite",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/tools-integration/src-agentic-coding-harness-landscape-2026",
       "sources/tools-integration/src-cavemem-cross-agent-persistent-memory-julius-brussee",
@@ -89330,7 +89467,8 @@
       "backlog/tasks/T051-audit-opencode-skill-and-agent-format",
       "backlog/tasks/T055-draft-harness-contract-outline",
       "backlog/tasks/T056-fill-harness-contract-sections",
-      "log/2026-12-23-opencode-skill-format"
+      "log/2026-12-23-opencode-skill-format",
+      "log/2026-12-26-harness-contract-compliance-suite"
     ],
     "config": [
       "backlog/modules/e009-m001-opencode-install-and-base-config",
@@ -89433,6 +89571,7 @@
       "log/2026-12-23-adapter-dataset-design",
       "log/2026-12-23-opencode-skill-format",
       "log/2026-12-23-routing-integration-first-week-STUB",
+      "log/2026-12-26-harness-contract-compliance-suite",
       "spine/standards/note-page-standards"
     ],
     "contract": [
@@ -90509,7 +90648,8 @@
     ],
     "harness-contract": [
       "backlog/tasks/T055-draft-harness-contract-outline",
-      "backlog/tasks/T056-fill-harness-contract-sections"
+      "backlog/tasks/T056-fill-harness-contract-sections",
+      "log/2026-12-26-harness-contract-compliance-suite"
     ],
     "skeleton": [
       "backlog/tasks/T055-draft-harness-contract-outline"
@@ -90524,10 +90664,12 @@
       "backlog/tasks/T056-fill-harness-contract-sections"
     ],
     "compliance-suite": [
-      "backlog/tasks/T056-fill-harness-contract-sections"
+      "backlog/tasks/T056-fill-harness-contract-sections",
+      "log/2026-12-26-harness-contract-compliance-suite"
     ],
     "backlog-advancement": [
-      "backlog/tasks/T056-fill-harness-contract-sections"
+      "backlog/tasks/T056-fill-harness-contract-sections",
+      "log/2026-12-26-harness-contract-compliance-suite"
     ],
     "corpus": [
       "backlog/tasks/T060-audit-wiki-corpus-training-readiness",
@@ -99712,6 +99854,9 @@
     ],
     "wsl2-superseded": [
       "log/2026-12-24-ktransformers-install"
+    ],
+    "t056": [
+      "log/2026-12-26-harness-contract-compliance-suite"
     ],
     "t044": [
       "log/2026-12-26-model-weights-manifest-first-inventory"
@@ -112329,7 +112474,8 @@
     {
       "target": "T051-audit-opencode-skill-and-agent-format",
       "referenced_by": [
-        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping"
+        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping",
+        "T056 fill pass \u2014 Harness Contract compliance suite enumerated (12 tests) + \u00a72/\u00a73/\u00a76 doc refresh"
       ]
     },
     {
@@ -112348,13 +112494,15 @@
     {
       "target": "T056-fill-harness-contract-sections",
       "referenced_by": [
-        "T055 \u2014 Draft the Harness Contract Outline (skeleton + section headings)"
+        "T055 \u2014 Draft the Harness Contract Outline (skeleton + section headings)",
+        "T056 fill pass \u2014 Harness Contract compliance suite enumerated (12 tests) + \u00a72/\u00a73/\u00a76 doc refresh"
       ]
     },
     {
       "target": "T057-harness-neutrality-proof-log",
       "referenced_by": [
-        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping"
+        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping",
+        "T056 fill pass \u2014 Harness Contract compliance suite enumerated (12 tests) + \u00a72/\u00a73/\u00a76 doc refresh"
       ]
     },
     {
@@ -112681,7 +112829,8 @@
         "E009 M002 \u2014 MCP Server Continuity (research-wiki, claude-mem, plannotator)",
         "E009 M003 \u2014 Skill Portability (port 3 top skills to OpenCode format)",
         "T055 \u2014 Draft the Harness Contract Outline (skeleton + section headings)",
-        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping"
+        "T056 \u2014 Fill Harness Contract Sections with Concrete Requirements + Current-Harness Mapping",
+        "T056 fill pass \u2014 Harness Contract compliance suite enumerated (12 tests) + \u00a72/\u00a73/\u00a76 doc refresh"
       ]
     },
     {
@@ -112825,6 +112974,12 @@
       "target": "gpt-oss GitHub/README synthesis",
       "referenced_by": [
         "Synthesis \u2014 gpt-oss-20b & gpt-oss-120b Hugging Face model cards: adoption data, per-provider serving economics, and reasoning-effort benchmarks"
+      ]
+    },
+    {
+      "target": "harness-contract",
+      "referenced_by": [
+        "T056 fill pass \u2014 Harness Contract compliance suite enumerated (12 tests) + \u00a72/\u00a73/\u00a76 doc refresh"
       ]
     },
     {
