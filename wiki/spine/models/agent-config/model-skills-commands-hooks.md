@@ -10,8 +10,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-28
+updated: 2026-12-26
 sources:
+  - id: probe-openarms-deprecation-ground-truth-2026-12-26
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: OpenArms deprecation ground-truth re-probe (host paths absent) + hook reference-implementation liveness check
+    ingested: 2026-12-26
   - id: src-claude-agent-sdk-and-managed-agents
     type: wiki
     file: wiki/sources/tools-integration/src-claude-agent-sdk-and-managed-agents.md
@@ -32,6 +37,20 @@ tags: [skills, commands, hooks, model-definition, ai-agent-extension, per-role, 
 ---
 
 # Model — Skills, Commands, and Hooks
+
+> [!warning] Membership + liveness note — 2026-12-26 (evolution-agent, unattended)
+> OpenArms references on this page are **historical record only** — OpenArms is
+> **deprecated** per operator directive 2026-12-21 (verbatim, sacrosanct, in
+> raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground-truth re-probe 2026-12-26 on ai-workstation: `~/openarms`,
+> `~/OpenFleet`, `~/AICP`, `~/devops-control-plane` all confirmed absent. One
+> concrete liveness correction: the reference implementation `~/openarms/scripts/methodology/hooks/pre-bash.sh`
+> cited below is **no longer on this host** — the four hub-local hooks
+> (`.claude/hooks/`) remain present and verified 2026-12-26. The quantified
+> enforcement evidence (25%→60%→100% compliance ladder) is retained as design
+> record; the patterns are executor-agnostic. See [[openarms|OpenArms (deprecated)]].
+
 ## Summary
 
 The AI agent extension ecosystem is a four-level hierarchy: CLAUDE.md (always loaded, static instructions) at the base, Skills (on-demand, dynamic instruction sets) as the primary extension mechanism, Hooks (lifecycle event handlers, structural enforcement) as the control plane, and Commands (lightweight slash-command triggers) as the user-facing entry point. These levels are not independent features — they compose into a coordinated system where commands invoke skills, hooks enforce invariants that skills alone cannot guarantee, and configuration files provide the static context governing everything. ==The central design principle is context-aware loading: static context enters at startup, dynamic context enters on invocation, and the cost difference between eager and deferred loading is up to 12x.==

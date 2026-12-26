@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T09:25:28.604610+00:00",
+  "generated": "2026-12-26T10:10:13.029299+00:00",
   "stats": {
     "pages": 1357,
     "domains": 27,
@@ -43831,8 +43831,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T04:13:36-0500",
-      "updated": "2026-12-26T04:13:36-0500",
+      "created": "2026-12-26T04:58:36-0500",
+      "updated": "2026-12-26T04:58:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46015,8 +46015,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T04:13:36-0500",
-      "updated": "2026-12-26T04:13:36-0500",
+      "created": "2026-12-26T04:58:36-0500",
+      "updated": "2026-12-26T04:58:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -80942,7 +80942,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-28",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "skills",
@@ -80959,6 +80959,13 @@
         "spine"
       ],
       "sources": [
+        {
+          "id": "probe-openarms-deprecation-ground-truth-2026-12-26",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "OpenArms deprecation ground-truth re-probe (host paths absent) + hook reference-implementation liveness check",
+          "ingested": "2026-12-26"
+        },
         {
           "id": "src-claude-agent-sdk-and-managed-agents",
           "type": "wiki",
