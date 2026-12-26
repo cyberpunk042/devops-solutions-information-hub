@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-26T22:54:57.460666+00:00",
+  "generated": "2026-12-26T23:41:42.484978+00:00",
   "stats": {
-    "pages": 1371,
+    "pages": 1372,
     "domains": 27,
-    "sources": 351,
+    "sources": 352,
     "comparisons": 15,
     "relationships": 4858,
-    "tags_unique": 4718,
+    "tags_unique": 4721,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
       "2": 133,
-      "1": 245,
+      "1": 246,
       "4": 90,
       "0": 4,
       "spine": 87
     },
     "maturity": {
-      "seed": 480,
+      "seed": 481,
       "growing": 348,
       "mature": 23
     }
@@ -44424,8 +44424,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T17:43:37-0500",
-      "updated": "2026-12-26T17:43:37-0500",
+      "created": "2026-12-26T18:28:37-0500",
+      "updated": "2026-12-26T18:28:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46608,8 +46608,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T17:43:37-0500",
-      "updated": "2026-12-26T17:43:37-0500",
+      "created": "2026-12-26T18:28:37-0500",
+      "updated": "2026-12-26T18:28:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -58785,6 +58785,57 @@
           "target": "Synthesis \u2014 Kimi K2.6 Moonshot Agent Swarm"
         }
       ]
+    },
+    {
+      "path": "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18.md",
+      "slug": "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18",
+      "title": "Synthesis \u2014 AICP Pattern: Single-Active Backend with LRU Eviction (2026-04-18)",
+      "type": "source-synthesis",
+      "domain": "ai-infrastructure",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "aicp",
+        "single-active-backend",
+        "lru-eviction",
+        "vram",
+        "gpu",
+        "resource-class",
+        "watchdog",
+        "local-inference",
+        "runtime-pattern",
+        "ai-infrastructure",
+        "source-synthesis"
+      ],
+      "sources": [
+        {
+          "id": "aicp-single-active-backend-pattern-draft",
+          "type": "article",
+          "file": "raw/articles/from-aicp/patterns/01_drafts/single-active-backend-with-lru-eviction.md",
+          "title": "Pattern: Single-Active Backend with LRU Eviction (AICP contribution draft, 2026-04-18)",
+          "description": "AICP's 159-line contribution pattern spec for the runtime constraint that makes a 9-model library viable on one 8GB GPU: at most ONE backend per (resource-class, capability) tuple loaded at a time; a needed slot evicts the least-recently-used backend in that class; classes partition (one GPU chat model + one CPU embedder + one CPU reranker coexist under LOCALAI_MAX_ACTIVE_BACKENDS=3). Four correctness properties (atomic switch, predictable warm-vs-cold timing 10-80s cold / ms warm, configurable concurrency per class, watchdog complement \u2014 LRU evicts by usage, watchdog by health), five instances (8GB baseline, LocalAI v4.x watchdog idle-15m/busy-10m, default profile LLAMACPP_PARALLEL=2, dual-gpu profile keeping MAX=3 for coherence while loading the 18GB MoE across 8+11GB), when-to-apply/when-NOT (vLLM one-model-per-instance is the CONTRAST pattern; pipelined multi-model requests need always-loaded), and the single-active cost table with mitigations (warmup at deploy, routing hysteresis against thrash). The pattern's correctness is independent of resource size \u2014 the 19GB dual-GPU upgrade still runs MAX=3.",
+          "author": "AICP (contributed_by aicp, from ~/devops-expert-local-ai)",
+          "ingested": "2026-04-18"
+        },
+        {
+          "id": "live-carrier-probe-2026-12-26",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "ps aux (vllm/llama-server args) + nvidia-smi + /etc/sovereign-os/active-runtime-profile (read-only)",
+          "description": "Read-only probe 2026-12-26 ~23:4x UTC on ai-workstation confirming the pattern's live carrier under sovereign-os: qwen4-nvfp4-dual-candidate profile serves :8081 BitNet llama-server (CPU-tier micro model) + :8082 gpu-logic Qwen4-35B-A3B GGUF (--ctx-size 131072 --parallel 1 --load-mode mmap --lazy-mode on --split-mode none) + :8083 gpu-oracle vLLM Qwen4-35B-A3B-NVFP4 (--max-model-len 524288 --gpu-memory-utilization 0.92 --max-num-seqs 1) + :8084 gpu-embed BAAI-bge-m3 vLLM (--gpu-memory-utilization 0.15) + :8085 gpu-rerank BAAI-bge-reranker-v2-m3 vLLM (--gpu-memory-utilization 0.15); three-card fleet (RTX PRO 6000 Blackwell 96GB + RTX 5090 32GB + RTX 4090 24GB), 245 GB RAM. Note: sovereign-os runs one-model-per-port (the vLLM-style contrast pattern at the serving layer) \u2014 see Live-carrier note below."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 AICP Single-Active Backend LRU Eviction",
+        "Single Active Backend with LRU Eviction \u2014 Vault Synthesis"
+      ],
+      "relationships": []
     },
     {
       "path": "sources/ai-infrastructure/src-aicp-skills-as-primary-extension-pattern-2026-04-18.md",
@@ -87215,7 +87266,7 @@
       "relationship_count": 222
     },
     "ai-infrastructure": {
-      "page_count": 23,
+      "page_count": 24,
       "relationship_count": 63
     },
     "automation": {
@@ -88589,6 +88640,7 @@
       "sources/ai-infrastructure/src-aicp-qwen3-8b-as-main-reasoning-model-2026-04-18",
       "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
       "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff",
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18",
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
       "sources/ai-models/src-gpt-oss-hugging-face-model-cards",
       "sources/src-aicp-postmortem-2026-04-24-k26-local-wrong-path",
@@ -88657,6 +88709,7 @@
       "sources/ai-infrastructure/src-aicp-qwen3-8b-as-main-reasoning-model-2026-04-18",
       "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
       "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff",
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18",
       "sources/ai-infrastructure/src-aicp-skills-as-primary-extension-pattern-2026-04-18",
       "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
       "sources/ai-infrastructure/src-devops-expert-local-ai-readme",
@@ -89878,7 +89931,8 @@
       "log/2026-04-30-session-log-trust-layer-arc-tamper-proof-inference-cypher-decypher-compression",
       "log/2026-12-24-ktransformers-install",
       "patterns/00_inbox/single-active-backend-with-lru-eviction",
-      "patterns/01_drafts/single-active-backend-with-lru-eviction"
+      "patterns/01_drafts/single-active-backend-with-lru-eviction",
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18"
     ],
     "nvidia-cc": [
       "backlog/epics/pre-milestone/secure-tamper-proof-inference-pipeline-cypher-decypher-compression-2026-04"
@@ -92511,6 +92565,7 @@
       "patterns/00_inbox/single-active-backend-with-lru-eviction",
       "patterns/01_drafts/single-active-backend-with-lru-eviction",
       "sources/ai-infrastructure/src-aicp-asymmetric-kv-cache-quantization-2026-04-19",
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18",
       "spine/models/depth/model-local-ai"
     ],
     "dual-gpu": [
@@ -93770,6 +93825,7 @@
     "ai-infrastructure": [
       "domains/ai-infrastructure/concept-authority-partition-permission-modes-and-active-state",
       "log/2026-04-23-session-handoff-ai-infrastructure-vision-and-tooling",
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18",
       "sources/src-aicp-cloud-spend-scenarios-2026-04-24",
       "sources/src-aicp-model-ecosystem-full-map-2026-04-24",
       "sources/src-aicp-perspective-ai-infrastructure-decision-2026-04-24",
@@ -93792,6 +93848,7 @@
       "sources/ai-infrastructure/src-aicp-qwen3-8b-as-main-reasoning-model-2026-04-18",
       "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
       "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff",
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18",
       "sources/ai-infrastructure/src-aicp-skills-as-primary-extension-pattern-2026-04-18",
       "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
       "sources/ai-infrastructure/src-devops-expert-local-ai-readme",
@@ -102851,10 +102908,12 @@
       "sources/src-aicp-session-2026-04-24-handoff"
     ],
     "single-active-backend": [
-      "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18"
+      "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18"
     ],
     "lru-eviction": [
-      "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18"
+      "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18"
     ],
     "profile-tunable": [
       "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19"
@@ -102879,6 +102938,15 @@
       "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff",
       "sources/src-aicp-session-2026-04-24-handoff",
       "spine/standards/session-handoff-standards"
+    ],
+    "resource-class": [
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18"
+    ],
+    "watchdog": [
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18"
+    ],
+    "runtime-pattern": [
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18"
     ],
     "extension-patterns": [
       "sources/ai-infrastructure/src-aicp-skills-as-primary-extension-pattern-2026-04-18"
