@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T13:10:47.288929+00:00",
+  "generated": "2026-12-26T13:56:18.836228+00:00",
   "stats": {
-    "pages": 1360,
+    "pages": 1361,
     "domains": 27,
     "sources": 350,
     "comparisons": 15,
-    "relationships": 4840,
-    "tags_unique": 4701,
+    "relationships": 4841,
+    "tags_unique": 4703,
     "layers": {
       "3": 9,
       "5": 40,
@@ -43455,6 +43455,41 @@
       ]
     },
     {
+      "path": "log/2026-12-26-deterministic-shell-live-instance-probe.md",
+      "slug": "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "title": "Ground-truth probe \u2014 Deterministic Shell, LLM Core live instance (sovereign-os agent loop)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "ground-truth",
+        "sovereign-os",
+        "agent-loop",
+        "gatewayd",
+        "deterministic-shell",
+        "evolution-agent",
+        "probe"
+      ],
+      "sources": [
+        {
+          "id": "probe-2026-12-26-read-only",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "docs/sdd/712-server-side-agentic-tool-use.md",
+          "description": "Read-only probe of ai-workstation 2026-12-26: repo files, docs/sdd, systemd unit env, running processes."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-26-harness-contract-compliance-suite.md",
       "slug": "log/2026-12-26-harness-contract-compliance-suite",
       "title": "T056 fill pass \u2014 Harness Contract compliance suite enumerated (12 tests) + \u00a72/\u00a73/\u00a76 doc refresh",
@@ -43999,8 +44034,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T07:58:37-0500",
-      "updated": "2026-12-26T07:58:37-0500",
+      "created": "2026-12-26T08:43:37-0500",
+      "updated": "2026-12-26T08:43:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46183,8 +46218,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T07:58:37-0500",
-      "updated": "2026-12-26T07:58:37-0500",
+      "created": "2026-12-26T08:43:37-0500",
+      "updated": "2026-12-26T08:43:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -53725,8 +53760,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-26",
+      "last_reviewed": "2026-12-26",
       "tags": [
         "deterministic",
         "orchestration",
@@ -53747,6 +53782,14 @@
           "project": "openfleet",
           "path": "CLAUDE.md",
           "title": "OpenFleet \u2014 Local Project Documentation"
+        },
+        {
+          "id": "sdd-712-713-sovereign-agent-loop-ground-truth-2026-12-26",
+          "type": "documentation",
+          "project": "sovereign-os",
+          "path": "docs/sdd/712-server-side-agentic-tool-use.md, docs/sdd/713-production-agent-tool-catalog.md, crates/sovereign-agent-loop/src/lib.rs, crates/sovereign-gatewayd/src/agentic.rs",
+          "title": "sovereign-os agent-loop SDDs + live gatewayd agentic path (read-only ground-truth probe 2026-12-26)",
+          "ingested": "2026-12-26"
         }
       ],
       "layer": 5,
@@ -53783,6 +53826,10 @@
         {
           "verb": "RELATES TO",
           "target": "Research Pipeline Orchestration"
+        },
+        {
+          "verb": "INSTANTIATED BY",
+          "target": "Sovereign-OS current models & active profile (2026-12)"
         },
         {
           "verb": "ENABLES",
@@ -86566,7 +86613,7 @@
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 559
+      "relationship_count": 560
     },
     "ai-models": {
       "page_count": 54,
@@ -86613,7 +86660,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 200,
+      "page_count": 201,
       "relationship_count": 76
     },
     "hardware": {
@@ -89366,6 +89413,7 @@
       "log/2026-05-20-avx-plus-plus-dump-tail-backward-sweep-review",
       "log/2026-05-29-selfdef-enforcement-layer-pivot-sdd-065-sdd-066",
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
+      "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-21",
@@ -95611,7 +95659,8 @@
     "agent-loop": [
       "lessons/01_drafts/claude-code-env-runner-restages-stop-hook-script-from-baked-template-at-every-session-start",
       "lessons/01_drafts/claude-code-stop-hook-block-cap-default-8-causes-perpetual-goal-glitch",
-      "lessons/01_drafts/claude-code-synthetic-resume-pair-swallows-perpetual-goal"
+      "lessons/01_drafts/claude-code-synthetic-resume-pair-swallows-perpetual-goal",
+      "log/2026-12-26-deterministic-shell-live-instance-probe"
     ],
     "bootstrap-mirror": [
       "lessons/01_drafts/claude-code-env-runner-restages-stop-hook-script-from-baked-template-at-every-session-start"
@@ -95898,7 +95947,8 @@
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives"
     ],
     "deterministic-shell": [
-      "lessons/01_drafts/if-you-can-verify-you-converge"
+      "lessons/01_drafts/if-you-can-verify-you-converge",
+      "log/2026-12-26-deterministic-shell-live-instance-probe"
     ],
     "llm-core": [
       "lessons/01_drafts/if-you-can-verify-you-converge",
@@ -99920,6 +99970,7 @@
     ],
     "evolution-agent": [
       "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/2026-12-26-model-weights-manifest-first-inventory",
       "spine/references/model-weights-manifest"
     ],
@@ -99933,6 +99984,17 @@
     "wsl2-superseded": [
       "log/2026-12-24-ktransformers-install"
     ],
+    "ground-truth": [
+      "log/2026-12-26-deterministic-shell-live-instance-probe",
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
+      "spine/references/operator-workstation-storage-tiering"
+    ],
+    "gatewayd": [
+      "log/2026-12-26-deterministic-shell-live-instance-probe"
+    ],
+    "probe": [
+      "log/2026-12-26-deterministic-shell-live-instance-probe"
+    ],
     "t056": [
       "log/2026-12-26-harness-contract-compliance-suite"
     ],
@@ -99941,10 +100003,6 @@
     ],
     "companion-files": [
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
-    ],
-    "ground-truth": [
-      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
-      "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
@@ -111340,6 +111398,7 @@
       "target": "Sovereign-OS current models & active profile",
       "referenced_by": [
         "Local LLM Quantization",
+        "Deterministic Shell, LLM Core",
         "Synthesis \u2014 Gateway Large-Context Transport Correction (sovereign-gatewayd, 2026-12-24): 1 MiB \u2192 32 MiB on generation routes; HTTP 413 as a long-context failure mode",
         "Model Weights Manifest (/mnt/vault/models)",
         "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard",

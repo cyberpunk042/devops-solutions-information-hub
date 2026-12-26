@@ -265,6 +265,7 @@ profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
 
 [[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]
 [[routing-review-ritual|AICP Routing Review Ritual — Weekly Routing-Split Review Standard]]
+[[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]
 [[local-llm-quantization|Local LLM Quantization]]
 [[model-weights-manifest|Model Weights Manifest (/mnt/vault/models)]]
 [[src-gateway-large-context-transport-correction-2026-12-24|Synthesis — Gateway Large-Context Transport Correction (sovereign-gatewayd, 2026-12-24): 1 MiB → 32 MiB on generation routes; HTTP 413 as a long-context failure mode]]

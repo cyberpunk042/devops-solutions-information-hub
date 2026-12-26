@@ -18,18 +18,72 @@ instances:
   - {'page': 'Research Pipeline Orchestration', 'context': 'Python pipeline tools (tools/pipeline.py, tools/validate.py, tools/manifest.py) form the deterministic shell: they orchestrate, validate, and route. Claude Code generates page content and performs synthesis — the creative and reasoning core.'}
   - {'page': 'Harness Engineering', 'context': '13 TypeScript guardrail rules (R01-R13) form the deterministic enforcement shell: they block dangerous operations, query out-of-scope writes, and enforce the Plan→Work→Review cycle at execution time. The LLM (Claude) executes within the guardrail boundaries.'}
 created: 2026-04-08
-updated: 2026-04-10
-last_reviewed: 2026-04-22
+updated: 2026-12-26
+last_reviewed: 2026-12-26
 sources:
   - id: src-openfleet-local
     type: documentation
     project: openfleet
     path: CLAUDE.md
     title: OpenFleet — Local Project Documentation
+  - id: sdd-712-713-sovereign-agent-loop-ground-truth-2026-12-26
+    type: documentation
+    project: sovereign-os
+    path: docs/sdd/712-server-side-agentic-tool-use.md, docs/sdd/713-production-agent-tool-catalog.md, crates/sovereign-agent-loop/src/lib.rs, crates/sovereign-gatewayd/src/agentic.rs
+    title: sovereign-os agent-loop SDDs + live gatewayd agentic path (read-only ground-truth probe 2026-12-26)
+    ingested: 2026-12-26
 tags: [deterministic, orchestration, llm-core, shell-pattern, guardrails, harness, openfleet, aicp, reliability, separation-of-concerns, agent-architecture]
 ---
 
 # Deterministic Shell, LLM Core
+
+> [!warning] Ecosystem-membership + live-instance refresh — 2026-12-26 (evolution-agent sweep)
+> **The OpenFleet and AICP instances below are historical.** Ground-truth probe
+> 2026-12-26 (read-only): `~/OpenFleet`, `~/openfleet`, `~/OpenArms`, `~/openarms`,
+> `~/AICP`, and `~/devops-expert-local-ai` are all absent from this host. OpenArms is
+> **deprecated** per operator directive 2026-12-21 (verbatim, sacrosanct,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"the second-brain / devops-information-hub is outdated, it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*. The ecosystem's
+> live anchors are **sovereign-os + selfdef** — see
+> [[ecosystem/_index|Ecosystem index]]. All historical text is retained verbatim
+> (adding ≠ discarding); the pattern itself is executor-agnostic and **affirmed**.
+>
+> **The live instance of this pattern today is sovereign-os `sovereign-gatewayd`**
+> (verified read-only 2026-12-26, evidence log
+> [[2026-12-26-deterministic-shell-live-instance-probe|ground-truth probe log]]):
+> - `crates/sovereign-agent-loop` — a ReAct control loop: `AgentLoop` asks a
+>   `Responder` for a reply, dispatches any `[[tool:NAME|ARGS]]` call through a
+>   `ToolRegistry`, feeds the observation back, repeats until a final answer or the
+>   step cap / repeat-guard fires. Zero LLM calls in the loop mechanics themselves;
+>   generic over `Responder` so the control flow is fully testable independent of
+>   model quality (`ScriptedResponder` in tests).
+> - `crates/sovereign-gatewayd/src/agentic.rs` (SDD-712, operator-chosen Option A —
+>   *"go with A"* 2026-07-14) — the daemon runs the ReAct loop itself via
+>   `GatewayResponder`, sharing the one `Arc<Mutex<Generator>>` every request uses
+>   (no per-step model clone). Every step re-enters `generate_chat`, so the SDD-206
+>   safety spine screens each step. The wiki pipeline's own post-chain (deterministic
+>   Python validation after every LLM write) remains a second live instance on this
+>   host.
+> - Tool catalog (SDD-713): pure `upper`/`lower`/`reverse`/`wordcount`/`charcount` +
+>   `calc`/`time`, plus `recall` over the daemon's Cortex memory and `search` over
+>   the corpus when handles are supplied — all deterministic, side-effect-free.
+>   Slice-1 tools are deliberately pure so a root-adjacent daemon needs no sandbox.
+> - **Live on ai-workstation right now**: `systemctl show sovereign-gatewayd` carries
+>   `SOVEREIGN_GATEWAY_AGENTIC=1` (default OFF; the env kill-switch is consciously
+>   enabled on this box) with model `smollm2-1.7b-instruct`.
+> - Sovereignty posture = two gates: per-request opt-in (`"sovereign_agentic": true`,
+>   off by omission) AND the daemon env kill-switch — the "installed-off" doctrine.
+>   Step cap (clamped 1–16) + repeat-guard bound a runaway loop.
+> - Design frontier (SDD-718, scoping): autonomy is a **harness** build, not a model
+>   build — a both-tiered harness (in-daemon self-loop vs. OpenClaw full harness with
+>   sub-agents) off the same gateway endpoint, permission modes, and `/goal` state
+>   (SDD-719/720 tracks).
+>
+> The pattern's boundary doctrine — deterministic mechanics in the shell, reasoning in
+> the core — is unchanged and now has a third documented instantiation on this host.
+> See [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> models & active profile (2026-12)]] for live model state.
 
 ## Summary
 
@@ -120,6 +174,7 @@ Avoid or over-engineering Deterministic Shell, LLM Core when:
 - RELATES TO: [[plan-execute-review-cycle|Plan Execute Review Cycle]]
 - RELATES TO: [[immune-system-rules|Immune System Rules]]
 - RELATES TO: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
+- INSTANTIATED BY: [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
 - ENABLES: [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
 - RELATES TO: [[agent-orchestration-patterns|Agent Orchestration Patterns]]
 - BUILDS ON: [[claude-code-best-practices|Claude Code Best Practices]]
@@ -133,6 +188,7 @@ Avoid or over-engineering Deterministic Shell, LLM Core when:
 [[plan-execute-review-cycle|Plan Execute Review Cycle]]
 [[immune-system-rules|Immune System Rules]]
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
+[[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
 [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
 [[agent-orchestration-patterns|Agent Orchestration Patterns]]
 [[claude-code-best-practices|Claude Code Best Practices]]
