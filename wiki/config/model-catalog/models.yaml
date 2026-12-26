@@ -1152,4 +1152,16 @@ models:
     confidence: high
     context_window: 1000000
     notes: "HF-API verified 2026-12-26 (hub-evolve fourth pass): repo MiniMaxAI/MiniMax-M3 live, sha 8f110167, license:other (custom minimax-community license), ~112K downloads / 1336 likes, lastModified 2026-11-19; config minimax_m3_vl (image-text-to-text, natively multimodal MoE, arxiv 2606.13392), June 2026. Sovereign-os catalog id MiniMax-M3 (oracle tier, llama.cpp, gguf-q4_k_m, status: operator-must-confirm — evaluation 2026-07-19; 427B total / ~23B active, 1M ctx; the only model in GLM-5.2's Intelligence-Index band that fits the SAIN-01 envelope). GGUF line live: unsloth/MiniMax-M3-GGUF (sha abdce34b, license:other, ~13K dl; UD-IQ3_XXS ~159 GB is the catalog's practical quant, Q4 ~214 GB — both inside the RAM+VRAM hybrid envelope). THREE adoption blockers recorded in the catalog: (1) llama.cpp support preliminary (PR #24523, not in a released build); (2) MiniMax Sparse Attention unsupported — dense fallback hurts long context; (3) custom license needs operator review. Re-evaluate when the llama.cpp PR merges. status: real records upstream existence only — no vault copy resident (checked /mnt/vault/models 2026-12-26), no runtime_profile_bindings."
-
+  - id: kimi-k2-6
+    name: "Kimi K2.6"
+    family: other
+    params: "1T/32B-active"
+    quantization: unknown
+    roles: [reasoning, code, chat, agent, multimodal]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/moonshotai/Kimi-K2.6"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 262144
+    notes: "HF-API verified 2026-12-26 (hub-evolve seventh pass): base repo moonshotai/Kimi-K2.6 live, sha 7eb5002f, license:other (modified-MIT family per release coverage), ~119.6K downloads / 1630 likes, lastModified 2026-05-19; config model_type kimi_k25; 96 files incl. .eval_results. 1T-total/32B-active MoE, 256K ctx, native MoonViT multimodal, QAT INT4 (synthesis: [[src-kimi-k2-6-moonshot-agent-swarm]]). GGUF lines live: unsloth/Kimi-K2.6-GGUF (sha 47c7cab1, ~4.7K dl; BF16/UD-Q2_K_XL/UD-Q4_K_XL/UD-Q8_K_XL + mmproj files; UD-Q2_K_XL measured 8 files / 340.5 GB via HF tree API) + bartowski (~6.1K dl), ubergarm, baa-ai RAM-344GB and others. OpenRouter still lists moonshotai/kimi-k2.6 (2026-12-26 /api/v1/models probe) alongside newer K2.5/K2.7-code/K3/K3.1-pro/K3.2-flash — K2.6 remains the page's subject but the OpenRouter line has moved on. LOCAL HISTORY (adding≠discarding): WSL-era Q2 UD-Q2_K_XL 318 GB downloaded + 8/8 SHA256-verified 2026-04-22/23 to /mnt/models/kimi-k2-6-q2/ (log wiki/log/2026-04-23-k2-6-q2-download-complete.md); that WSL host is gone — /mnt/models absent on ai-workstation, no kimi dir under /mnt/vault/models (23-entry manifest 2026-12-26), KTransformers prerequisite still unmet (nvcc absent, log 2026-12-24), /dev/sdd absent — so the E008 local-offline-tier premise is historical, and sovereign-os catalog.yaml carries no kimi entry (m017 portfolio strategy names 'Kimi ... large MoE quantized' only as a fleet-vision line). status: real records upstream existence only — no vault copy resident, no runtime_profile_bindings; E008 recovery (retarget to /mnt/vault/models) stays operator-owned."

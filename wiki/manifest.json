@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-26T20:40:39.873672+00:00",
+  "generated": "2026-12-26T21:27:11.358346+00:00",
   "stats": {
-    "pages": 1369,
+    "pages": 1370,
     "domains": 27,
     "sources": 351,
     "comparisons": 15,
-    "relationships": 4851,
-    "tags_unique": 4713,
+    "relationships": 4855,
+    "tags_unique": 4716,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
       "2": 133,
-      "1": 243,
+      "1": 244,
       "4": 90,
       "0": 4,
       "spine": 87
     },
     "maturity": {
-      "seed": 478,
+      "seed": 479,
       "growing": 348,
       "mature": 23
     }
@@ -43769,6 +43769,75 @@
       ]
     },
     {
+      "path": "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe.md",
+      "slug": "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
+      "title": "Hub-evolve 2026-12-26 seventh pass \u2014 Kimi K2.6 HF-API verification + local-tier ground-truth probe",
+      "type": "note",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "ai-models",
+        "kimi",
+        "k2-6",
+        "registry-hygiene",
+        "hf-verified",
+        "model-catalog",
+        "evolution-agent",
+        "e008",
+        "wsl-history"
+      ],
+      "sources": [
+        {
+          "id": "hf-api-k2-6-2026-12-26",
+          "type": "online-docs",
+          "url": "https://huggingface.co/api/models/moonshotai/Kimi-K2.6",
+          "description": "HF-API direct probes 2026-12-26 ~21:3x UTC: moonshotai/Kimi-K2.6 detail (sha 7eb5002f6aadc958aed6a9177b7ed26bb94011bb, 119,571 downloads, 1630 likes, lastModified 2026-05-19, license:other, 96 files incl .eval_results, config model_type kimi_k25); unsloth/Kimi-K2.6-GGUF (sha 47c7cab1e440dd9fcfc57c469e4737983408a6f2, 4,743 dl, lastModified 2026-04-22, dirs BF16/UD-Q2_K_XL/UD-Q4_K_XL/UD-Q8_K_XL + mmproj); GGUF tree API for UD-Q2_K_XL: 8 files, 340.5 GB total; HF search sweep (bartowski 6,124 dl, baa-ai RAM-344GB 983 dl, ubergarm 582 dl, DevQuasar 2,230 dl, ai-safety-institute eval forks)."
+        },
+        {
+          "id": "openrouter-api-k2-6-2026-12-26",
+          "type": "online-docs",
+          "url": "https://openrouter.ai/api/v1/models",
+          "description": "OpenRouter /api/v1/models live probe 2026-12-26: moonshotai/kimi-k2.6 STILL listed, alongside moonshotai/kimi-k2.5, kimi-k2.7-code, kimi-k3, kimi-k3.1-pro, kimi-k3.2-flash, kimi-latest, kimi-pro-latest \u2014 the K-line has moved past K2.6 on the cloud side."
+        },
+        {
+          "id": "live-host-probe-2026-12-26",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "/mnt/vault/models + lsblk + zpool list + nvidia-smi + free (read-only)",
+          "description": "Read-only host probes 2026-12-26: lsblk (only sda 0B, sr0, nvme0n1 1.8T root, nvme1n1 1.8T tank \u2014 /dev/sdd ABSENT), zpool list (tank 1.81T ONLINE, 830G free), ls /mnt/vault/models (23 entries, NO kimi/k2-6 dir), nvidia-smi -L (RTX PRO 6000 Blackwell + RTX 5090 + RTX 4090 \u2014 three-card fleet), free -g (245 GB RAM), ollama :11434 /api/tags (qwen2.5:14b only), gateway :8081-:8085 unchanged (active-runtime-profile qwen4-nvfp4-dual-candidate)."
+        },
+        {
+          "id": "sovereign-os-catalog-kimi-check-2026-12-26",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "models/catalog.yaml + config/inference/m017-model-portfolio-strategy.yaml",
+          "description": "Read-only grep 2026-12-26 (HEAD d9872b29): models/catalog.yaml carries NO kimi/K2.6 entry; only config/inference/m017-model-portfolio-strategy.yaml line 27 names 'Kimi/Qwen/DeepSeek large MoE quantized' as a fleet-vision line. profiles/orchestration = 31 profiles, none kimi-bound."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "VERIFIES",
+          "target": "Synthesis \u2014 Kimi K2.6"
+        },
+        {
+          "verb": "CONTEXT",
+          "target": "First Real Model-Weights Inventory (T044)"
+        },
+        {
+          "verb": "CONTEXT",
+          "target": "T030 CUDA verification"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-26-markdown-as-iac-live-companion-file-probe.md",
       "slug": "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "title": "Ground-truth probe 2026-12-26 \u2014 Markdown-as-IaC live companion-file evidence (DESIGN.md at repo root; OpenClaw workspace SOUL/IDENTITY/AGENTS)",
@@ -44285,8 +44354,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T15:28:37-0500",
-      "updated": "2026-12-26T15:28:37-0500",
+      "created": "2026-12-26T16:13:37-0500",
+      "updated": "2026-12-26T16:13:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46469,8 +46538,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T15:28:37-0500",
-      "updated": "2026-12-26T15:28:37-0500",
+      "created": "2026-12-26T16:13:37-0500",
+      "updated": "2026-12-26T16:13:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -74907,7 +74976,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-22",
-      "updated": "2026-04-23",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "kimi",
@@ -74931,6 +75000,13 @@
         "access-paths"
       ],
       "sources": [
+        {
+          "id": "hub-evolve-k2-6-hf-verification-2026-12-26",
+          "type": "observation",
+          "file": "wiki/log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe.md",
+          "title": "HF-API + OpenRouter + live-host verification of K2.6 (upstream, GGUF lines, E008 local-tier premise)",
+          "ingested": "2026-12-26"
+        },
         {
           "id": "src-kimi-k2-6-blog",
           "type": "blog-post",
@@ -75046,6 +75122,10 @@
         {
           "verb": "DEMONSTRATES",
           "target": "Principle 4 \u2014 Declarations Aspirational Until Verified"
+        },
+        {
+          "verb": "VERIFIED-AGAINST",
+          "target": "Hub-evolve 2026-12-26 seventh pass"
         }
       ]
     },
@@ -87035,8 +87115,8 @@
       "relationship_count": 560
     },
     "ai-models": {
-      "page_count": 56,
-      "relationship_count": 181
+      "page_count": 57,
+      "relationship_count": 185
     },
     "wiki-methodology": {
       "page_count": 9,
@@ -87677,6 +87757,7 @@
       "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni",
       "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
+      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
       "sources/src-openaigpt-oss"
     ],
     "ling-2-6-flash": [
@@ -89176,6 +89257,7 @@
       "backlog/tasks/T021-register-k2-6-local-instance-in-cli-main",
       "comparisons/kimi-k2-6-access-paths-openrouter-ollama-cloud-local",
       "log/2026-04-23-k2-6-q2-download-complete",
+      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
       "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm",
       "spine/references/ai-infrastructure-decision-framework-2026",
       "spine/references/ai-model-provider-harness-decision-matrix-2026",
@@ -89969,7 +90051,8 @@
       "backlog/tasks/T033-author-kt-smoke-script",
       "log/2026-04-22-wsl-migration-to-ubuntu-24-04",
       "log/2026-04-23-k2-6-q2-download-complete",
-      "log/2026-12-24-ktransformers-install"
+      "log/2026-12-24-ktransformers-install",
+      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe"
     ],
     "install": [
       "backlog/modules/e008-m001-ktransformers-install-and-config",
@@ -91462,6 +91545,7 @@
       "domains/ai-models/reference-scientific-models-dna-protein-particle",
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
       "domains/ai-models/src-sovereign-complexity-routing-family",
+      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
       "sources/ai-models/src-hrm-trm-tiny-recursion-models",
       "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
       "sources/src-bitnet-b158-ternary-llm",
@@ -91800,6 +91884,7 @@
     ],
     "kimi": [
       "comparisons/kimi-k2-6-access-paths-openrouter-ollama-cloud-local",
+      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
       "sources/ai-models/src-kimi-k2-6-claude-code-ollama-cloud-joe-njenga-medium",
       "sources/tools-integration/src-kimi-k2-6-claude-code-ollama-cloud",
       "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm",
@@ -100444,6 +100529,7 @@
       "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
+      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
       "log/2026-12-26-model-weights-manifest-first-inventory",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "spine/references/model-weights-manifest"
@@ -100481,6 +100567,15 @@
     ],
     "t056": [
       "log/2026-12-26-harness-contract-compliance-suite"
+    ],
+    "registry-hygiene": [
+      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe"
+    ],
+    "hf-verified": [
+      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe"
+    ],
+    "wsl-history": [
+      "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe"
     ],
     "companion-files": [
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
@@ -110111,6 +110206,12 @@
       ]
     },
     {
+      "target": "First Real Model-Weights Inventory",
+      "referenced_by": [
+        "Hub-evolve 2026-12-26 seventh pass \u2014 Kimi K2.6 HF-API verification + local-tier ground-truth probe"
+      ]
+    },
+    {
       "target": "Founding Note",
       "referenced_by": [
         "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table"
@@ -110297,6 +110398,12 @@
       "target": "How To Train Your GPT Synthesis",
       "referenced_by": [
         "2026-05-04 Session Log \u2014 Multi-Source Ingestion Arc (7 Layer-1 Syntheses) + Internal-Cypher-Langue Extension + 3-Tier Programming Hyperstructure (proto/proto-proto/literal)"
+      ]
+    },
+    {
+      "target": "Hub-evolve 2026-12-26 seventh pass",
+      "referenced_by": [
+        "Synthesis \u2014 Kimi K2.6: Moonshot's 1T/32B-Active Open-Weight Agentic Frontier Model"
       ]
     },
     {
@@ -112455,6 +112562,7 @@
         "E007 \u2014 OpenRouter Deadline De-Risk (Claude Code CLI \u2192 K2.6)",
         "E008 \u2014 Local K2.6 Offline Frontier Tier (KTransformers on /dev/sdd)",
         "Milestone: Post-Anthropic Self-Autonomous AI Stack",
+        "Hub-evolve 2026-12-26 seventh pass \u2014 Kimi K2.6 HF-API verification + local-tier ground-truth probe",
         "Synthesis \u2014 Agentic Coding Harness Landscape 2026 (Claude Code, Codex, OpenCode, Aider, Cline, Cursor, Gemini CLI, Continue, Crush, Goose)",
         "Synthesis \u2014 OpenAI Codex CLI and the Codex Plugin for Claude Code",
         "Synthesis \u2014 Inference Provider Landscape 2026 (OpenRouter, Together, Groq, Cerebras, DeepInfra, Ollama Cloud, Direct APIs)",
@@ -113086,6 +113194,12 @@
       "target": "T028-add-routing-report-cli-command",
       "referenced_by": [
         "T029 \u2014 Author Routing Review Ritual Standard"
+      ]
+    },
+    {
+      "target": "T030 CUDA verification",
+      "referenced_by": [
+        "Hub-evolve 2026-12-26 seventh pass \u2014 Kimi K2.6 HF-API verification + local-tier ground-truth probe"
       ]
     },
     {

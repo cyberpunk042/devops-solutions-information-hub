@@ -612,6 +612,34 @@ venv, 2026-12-26.
 `validate_model_catalog`: PASS, referential integrity clean (93 models · 54
 real · 27 aspirational · 12 unverified · 33 base-backed).
 
+## 2026-12-26 (hub-evolve seventh pass) — registry hygiene: Kimi K2.6 verified + registered
+
+Closes a referential gap: the hub held the April-2026 K2.6 source-synthesis and
+the E008 local-offline-tier epic but no `models.yaml` entry for the model.
+
+- `kimi-k2-6` appended — `status: real` = HF-verified **upstream existence
+  only**; no vault copy resident, no group/profile bindings (a serving
+  recommendation is not this lane's to make).
+- HF-API direct 2026-12-26: base `moonshotai/Kimi-K2.6` live (sha `7eb5002f`,
+  119,571 dl, 1,630 likes, lastModified 2026-05-19, `license:other`, config
+  `model_type kimi_k25`); GGUF lines live — `unsloth/Kimi-K2.6-GGUF` (sha
+  `47c7cab1`, UD-Q2_K_XL tree-measured 8 files / **340.5 GB**), bartowski
+  (~6.1K dl), baa-ai RAM-344GB, ubergarm. OpenRouter `/api/v1/models` still
+  lists `moonshotai/kimi-k2.6` (2026-12-26) alongside the newer
+  K2.5/K2.7-code/K3/K3.1-pro/K3.2-flash line — not delisted, no longer newest.
+- E008 local-tier premise probed read-only and found historical: /dev/sdd
+  absent, /mnt/models absent, no kimi dir under /mnt/vault/models (23-entry
+  manifest), nvcc still absent, sovereign-os catalog.yaml carries no kimi
+  entry (HEAD d9872b29). Hardware premise overtaken favorably (245 GB RAM,
+  three-card fleet); recovery retarget stays operator-owned.
+
+Evidence log: `wiki/log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe.md`
+(new page). Method: HF-API + OpenRouter API direct, read-only host probes
+(lsblk, zpool, ls, nvidia-smi, free, curl), system python3, no venv, 2026-12-26.
+
+`validate_model_catalog`: PASS, referential integrity clean (**94 models · 55
+real · 27 aspirational · 12 unverified · 33 base-backed**).
+
 ## 2026-12-26 (hub-evolve sixth pass) — registry hygiene: BitNet GGUF flavor re-verified + pulse serving-plane confirmation
 
 Small, targeted pass on the fleet's CPU-conductor entry, closing the loop left

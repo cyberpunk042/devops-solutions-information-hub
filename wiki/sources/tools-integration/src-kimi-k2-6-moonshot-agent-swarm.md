@@ -12,8 +12,13 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-04-22
-updated: 2026-04-23
+updated: 2026-12-26
 sources:
+  - id: hub-evolve-k2-6-hf-verification-2026-12-26
+    type: observation
+    file: wiki/log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe.md
+    title: "HF-API + OpenRouter + live-host verification of K2.6 (upstream, GGUF lines, E008 local-tier premise)"
+    ingested: 2026-12-26
   - id: src-kimi-k2-6-blog
     type: blog-post
     url: https://www.kimi.com/blog/kimi-k2-6
@@ -65,6 +70,24 @@ tags: [kimi, k2-6, moonshot, open-weight, mit-license, moe, mla, agentic, agent-
 ---
 
 # Synthesis — Kimi K2.6: Moonshot's 1T/32B-Active Open-Weight Agentic Frontier Model
+
+> [!note] Live-state banner — 2026-12-26 (hub-evolve seventh pass)
+> Upstream re-verified live this date: base `moonshotai/Kimi-K2.6` and the
+> `unsloth/Kimi-K2.6-GGUF` line (UD-Q2_K_XL = 340.5 GB, tree-measured) are
+> real; OpenRouter still lists `moonshotai/kimi-k2.6`, though the cloud
+> K-line has moved on (K2.5 / K2.7-code / K3 / K3.1-pro / K3.2-flash).
+> The **local tier described below is WSL-era history**: /dev/sdd and
+> /mnt/models are absent on the live host, no K2.6 weights are resident on
+> /mnt/vault/models, the KTransformers prerequisite (nvcc) is still unmet,
+> and sovereign-os's catalog carries no kimi entry. The hardware premise has
+> been overtaken favorably (245 GB RAM, three-card fleet: RTX PRO 6000 +
+> 5090 + 4090). Registry entry `kimi-k2-6` now exists in
+> [`wiki/config/model-catalog/models.yaml`](../../config/model-catalog/models.yaml)
+> (status real = upstream existence only). Evidence:
+> [[2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe|verification + probe log]].
+> Also historical: the AICP/OpenArms/OpenFleet ecosystem names below
+> (operator directive 2026-12-21, quoted verbatim in the model-catalog
+> verification log; live anchors are sovereign-os + selfdef).
 
 ## Summary
 
@@ -256,6 +279,8 @@ Tier 4 (premium, rare)            : Direct Anthropic/OpenAI/Moonshot APIs
 - RELATES TO: [[src-turboquant-122b-macbook|Synthesis — TurboQuant]] — Apple Silicon parallel deployment strategy
 - DEMONSTRATES: [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]] — benchmark claims verified via primary sources; operator-workload validation flagged as pending
 
+- VERIFIED-AGAINST: [[2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe|Hub-evolve 2026-12-26 seventh pass]] — HF-API + OpenRouter + live-host probe; registry entry `kimi-k2-6` added; E008 local-tier premise marked historical
+
 ## Backlinks
 
 [[Synthesis — AirLLM]]
@@ -268,4 +293,5 @@ Tier 4 (premium, rare)            : Direct Anthropic/OpenAI/Moonshot APIs
 [[Synthesis — Unsloth]]
 [[Synthesis — TurboQuant]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]
+[[Hub-evolve 2026-12-26 seventh pass]]
 [[kimi-k2-6-access-paths-openrouter-ollama-cloud-local|Kimi K2.6 Access Paths — OpenRouter vs Ollama Cloud vs Local KTransformers]]

@@ -58,7 +58,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-26T15:28:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-26.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-26T16:13:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-26.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-25T23:58:36-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-25.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-24T23:56:11-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-24.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-23T23:55:52-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-23.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -138,7 +138,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-26T08:00:00-0500 | [Ops daily digest 2026-12-26](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-26T15:28:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-26T16:13:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-25T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-25](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os`, `dflash` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
@@ -154,6 +154,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-26 | [Ground-truth probe — Plan Execute Review Cycle live instance (sovereign-os Plan Mode directive + symbolic-plan verify gate)](2026-12-26-plan-execute-review-live-instance-probe.md) | note | `ground-truth`, `sovereign-os`, `plan-execute-review`, `plan-mode`, `symbolic-plan`, `evolution-agent`, `probe` |
 | 2026-12-26 | [First Real Model-Weights Inventory + model-weights-manifest Page (T044)](2026-12-26-model-weights-manifest-first-inventory.md) | completion | `note`, `completion`, `t044`, `t043`, `e010`, `inventory`, `manifest`, `tank-models`, `zfs`, `evolution-agent` |
 | 2026-12-26 | [Ground-truth probe 2026-12-26 — Markdown-as-IaC live companion-file evidence (DESIGN.md at repo root; OpenClaw workspace SOUL/IDENTITY/AGENTS)](2026-12-26-markdown-as-iac-live-companion-file-probe.md) | note | `evidence-log`, `markdown-as-iac`, `companion-files`, `design-md`, `openclaw`, `ground-truth`, `2026-12-26` |
+| 2026-12-26 | [Hub-evolve 2026-12-26 seventh pass — Kimi K2.6 HF-API verification + local-tier ground-truth probe](2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe.md) | completion | `ai-models`, `kimi`, `k2-6`, `registry-hygiene`, `hf-verified`, `model-catalog`, `evolution-agent`, `e008`, `wsl-history` |
 | 2026-12-26 | [T056 fill pass — Harness Contract compliance suite enumerated (12 tests) + §2/§3/§6 doc refresh](2026-12-26-harness-contract-compliance-suite.md) | note | `log`, `e009`, `harness-contract`, `t056`, `compliance-suite`, `opencode`, `backlog-advancement` |
 | 2026-12-26 | [Ground-truth probe — Gemma-4 family upstream verification + gemma4-dual-agent-candidate staging state (2026-12-26)](2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md) | note | `ground-truth`, `sovereign-os`, `gemma4`, `model-catalog`, `evolution-agent`, `probe`, `hf-api` |
 | 2026-12-26 | [Ground-truth probe — Ecosystem Feedback Loop live carriers (sovereign-os wikiops + selfdef runbook feedback)](2026-12-26-ecosystem-feedback-loop-live-carrier-probe.md) | note | `ground-truth`, `sovereign-os`, `selfdef`, `feedback-loop`, `wikiops`, `evolution-agent`, `probe` |
