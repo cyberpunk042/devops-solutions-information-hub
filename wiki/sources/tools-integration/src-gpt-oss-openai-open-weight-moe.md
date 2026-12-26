@@ -11,8 +11,16 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-04-17
-updated: 2026-04-17
+updated: 2026-12-26
 sources:
+  - id: operator-verdict-gpt-oss-bad-2026-12-21
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator quality verdict 2026-12-21 (verbatim, sacrosanct): gpt-oss-120b is bad — qwen flash next, qwen4, bonsai 2.5 are good"
+  - id: sovereign-os-profile-reference-2026-12
+    type: wiki
+    file: wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md
+    title: "Sovereign-OS current models & active profile (2026-12) — live serving plane (Qwen4 NVFP4 oracle + Qwen4 GGUF logic; gpt-oss NOT serving)"
   - id: src-gpt-oss-github
     type: repository
     url: https://github.com/openai/gpt-oss
@@ -28,6 +36,42 @@ tags: [gpt-oss, openai, open-weight, apache-2-0, moe, mxfp4, agentic, local-llm,
 ---
 
 # Synthesis — gpt-oss: OpenAI's Apache-2.0 Open-Weight MoE Models (20b + 120b)
+
+> [!warning] Live-state banner — 2026-12-26 (evolution-agent, layered not destructive)
+> This synthesis was authored 2026-04-17 against the then-current hardware
+> ("the operator's 19 GB VRAM machine") and the then-live ecosystem
+> (second brain + OpenArms + OpenFleet + AICP + devops-control-plane). Since
+> then, on this host, the strategic framing below has been **superseded for
+> live routing** while the architecture analysis remains valid history:
+>
+> 1. **Operator quality verdict (2026-12-21, verbatim, sacrosanct):** *"gpt-oss-120b
+>    (oracle :8083), Nemotron-3-Nano-Omni-30B are bad. its the qwen flash next
+>    and qwen4 and bonsai 2.5 that are good."* gpt-oss-120b is cataloged
+>    `status: real` (upstream existence + local residency in
+>    `/mnt/vault/models/gpt-oss-120b/`, ~60 GB MXFP4, verified 2026-12-26)
+>    but is **not endorsed for serving** on this box.
+> 2. **Serving plane (re-verified 2026-12-26):** zero gpt-oss processes; the
+>    gateway :8081-:8085 runs Qwen4-35B-A3B-NVFP4 oracle @ 524288 ctx (vLLM,
+>    :8083) + Qwen4-35B-A3B GGUF logic @ 128K (llama-server, :8082) + BitNet
+>    b1.58 pulse (:8081) + BAAI bge-m3/reranker — i.e. the
+>    `qwen4-nvfp4-dual-candidate` active profile. The gpt-oss/Nemotron names
+>    survive only in stale static IaC env files (drift, not reality) and in
+>    the `as-deployed` / `oracle-deepseek` / `oracle-glm` orchestration
+>    profiles, which are alternates, not the live allocation. Ground truth:
+>    [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS
+>    current models & active profile (2026-12)]].
+> 3. **Hardware framing is historical:** the 19 GB VRAM machine era is over —
+>    the box is the three-card fleet (RTX PRO 6000 Blackwell 96 GB + RTX 5090
+>    32 GB + RTX 4090 24 GB). The MoE-aware offload latency math below stays
+>    sound as engineering analysis, but the "fit it on the operator's 19 GB
+>    card" deployment narrative does not describe this host.
+> 4. **Ecosystem membership is historical:** OpenArms/OpenFleet/AICP/
+>    devops-control-plane are retired (operator directive 2026-12-21, quoted
+>    verbatim on [[src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated|the
+>    directive page]]); live anchors are sovereign-os + selfdef. The Apache-2.0
+>    sovereignty argument stands executor-agnostic.
+>
+> All original text is retained verbatim below (adding ≠ discarding).
 
 ## Summary
 
@@ -218,6 +262,7 @@ The pattern: **multiple credible open-weight reasoning models at every capabilit
 
 ## Relationships
 
+- SUPERSEDED-FOR-LIVE-ROUTING BY: [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]] (2026-12-21 operator verdict; Qwen4 both GPU tiers serving, gpt-oss not serving)
 - BUILDS ON: [[src-airllm-layer-wise-inference-nvme-ssd-offload|Synthesis — AirLLM]]
 - FEEDS INTO: [[model-local-ai|Model — Local AI ($0 Target)]]
 - FEEDS INTO: [[aicp|AICP]]
@@ -229,6 +274,7 @@ The pattern: **multiple credible open-weight reasoning models at every capabilit
 
 ## Backlinks
 
+[[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
 [[Synthesis — AirLLM]]
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[aicp|AICP]]

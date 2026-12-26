@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T19:55:45.572774+00:00",
+  "generated": "2026-12-26T20:40:39.873672+00:00",
   "stats": {
     "pages": 1369,
     "domains": 27,
     "sources": 351,
     "comparisons": 15,
-    "relationships": 4850,
+    "relationships": 4851,
     "tags_unique": 4713,
     "layers": {
       "3": 9,
@@ -44285,8 +44285,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T14:43:37-0500",
-      "updated": "2026-12-26T14:43:37-0500",
+      "created": "2026-12-26T15:28:37-0500",
+      "updated": "2026-12-26T15:28:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46469,8 +46469,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T14:43:37-0500",
-      "updated": "2026-12-26T14:43:37-0500",
+      "created": "2026-12-26T15:28:37-0500",
+      "updated": "2026-12-26T15:28:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -74517,7 +74517,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-17",
-      "updated": "2026-04-17",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "gpt-oss",
@@ -74534,6 +74534,18 @@
         "aicp"
       ],
       "sources": [
+        {
+          "id": "operator-verdict-gpt-oss-bad-2026-12-21",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator quality verdict 2026-12-21 (verbatim, sacrosanct): gpt-oss-120b is bad \u2014 qwen flash next, qwen4, bonsai 2.5 are good"
+        },
+        {
+          "id": "sovereign-os-profile-reference-2026-12",
+          "type": "wiki",
+          "file": "wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md",
+          "title": "Sovereign-OS current models & active profile (2026-12) \u2014 live serving plane (Qwen4 NVFP4 oracle + Qwen4 GGUF logic; gpt-oss NOT serving)"
+        },
         {
           "id": "src-gpt-oss-github",
           "type": "repository",
@@ -74559,6 +74571,10 @@
         "gpt-oss Source Synthesis"
       ],
       "relationships": [
+        {
+          "verb": "SUPERSEDED-FOR-LIVE-ROUTING BY",
+          "target": "Sovereign-OS current models & active profile (2026-12)"
+        },
         {
           "verb": "BUILDS ON",
           "target": "Synthesis \u2014 AirLLM"
@@ -87020,7 +87036,7 @@
     },
     "ai-models": {
       "page_count": 56,
-      "relationship_count": 180
+      "relationship_count": 181
     },
     "wiki-methodology": {
       "page_count": 9,
@@ -111901,6 +111917,7 @@
         "Deterministic Shell, LLM Core",
         "Synthesis \u2014 Gateway Large-Context Transport Correction (sovereign-gatewayd, 2026-12-24): 1 MiB \u2192 32 MiB on generation routes; HTTP 413 as a long-context failure mode",
         "Synthesis \u2014 openai/gpt-oss (OpenAI open-weight models): Apache-2.0 reasoning MoEs, native MXFP4, harmony format, trained-in browser/python tools",
+        "Synthesis \u2014 gpt-oss: OpenAI's Apache-2.0 Open-Weight MoE Models (20b + 120b)",
         "Model Weights Manifest (/mnt/vault/models)",
         "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard",
         "AICP Routing Review Ritual \u2014 Weekly Routing-Split Review Standard"
