@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T05:42:17.091650+00:00",
+  "generated": "2026-12-26T07:10:53.088973+00:00",
   "stats": {
     "pages": 1357,
     "domains": 27,
@@ -14222,7 +14222,7 @@
       "status": "processing",
       "confidence": "medium",
       "created": "2026-07-02",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -43782,8 +43782,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T00:28:36-0500",
-      "updated": "2026-12-26T00:28:36-0500",
+      "created": "2026-12-26T01:58:36-0500",
+      "updated": "2026-12-26T01:58:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45966,8 +45966,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T00:28:36-0500",
-      "updated": "2026-12-26T00:28:36-0500",
+      "created": "2026-12-26T01:58:36-0500",
+      "updated": "2026-12-26T01:58:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -79378,13 +79378,27 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "domain-overview",
         "ai-agents"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "ground-truth-probe-2026-12-26-ai-agents",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os/active-runtime-profile",
+          "description": "Read-only host probe 2026-12-26 on ai-workstation: ~/OpenFleet, ~/OpenArms, ~/AICP, ~/devops-control-plane absent; live serving plane is sovereign-os \u2014 gateway /v1/models :8081-:8085 live (pulse BitNet b1.58 i2_s GGUF, gpu-rerank bge-reranker-v2-m3); sovereign-pulse.service + sovereign-guardian-core active"
+        },
+        {
+          "id": "operator-directive-2026-12-21",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "description": "Operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed'"
+        }
+      ],
       "layer": "spine",
       "maturity": "growing",
       "derived_from": [],
@@ -79480,13 +79494,33 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "domain-overview",
         "automation"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "ground-truth-probe-2026-12-26-automation",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os/active-runtime-profile",
+          "description": "Read-only host probe 2026-12-26 on ai-workstation: ~/OpenFleet, ~/OpenArms, ~/AICP, ~/devops-control-plane absent; live serving plane is sovereign-os \u2014 gateway /v1/models :8081-:8085 live; sovereign-pulse.service + sovereign-guardian-core active"
+        },
+        {
+          "id": "operator-directive-2026-12-21",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "description": "Operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed'"
+        },
+        {
+          "id": "ingestion-executor-banner-2026-12-25",
+          "type": "wiki",
+          "file": "wiki/spine/references/root-documentation-map.md",
+          "description": "Related 2026-12-25 refresh: wiki-ingestion-pipeline.md banner \u2014 watcher.py daemon dormant, sync step dormant; pipeline CLI run by scheduled OpenClaw agents + operator commands is the live executor"
+        }
+      ],
       "layer": "spine",
       "maturity": "growing",
       "derived_from": [],
@@ -83336,7 +83370,7 @@
         },
         {
           "verb": "PRODUCED BY",
-          "target": "`tools/inventory_models.sh` (T043, [[T043-author-inventory-models-script|task page]])"
+          "target": "task page"
         },
         {
           "verb": "REFERENCED BY",
@@ -112680,8 +112714,7 @@
     {
       "target": "`tools/inventory_models.sh`",
       "referenced_by": [
-        "E010 M004 \u2014 Model Weights Inventory Tool and Manifest",
-        "Model Weights Manifest (/mnt/vault/models)"
+        "E010 M004 \u2014 Model Weights Inventory Tool and Manifest"
       ]
     },
     {
@@ -113053,6 +113086,12 @@
       "target": "src-4-tier-router-with-profiles-over-hardcoded-routing",
       "referenced_by": [
         "Decision: 4-tier router with configurable profiles over hardcoded routing"
+      ]
+    },
+    {
+      "target": "task page",
+      "referenced_by": [
+        "Model Weights Manifest (/mnt/vault/models)"
       ]
     },
     {

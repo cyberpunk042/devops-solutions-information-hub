@@ -533,3 +533,42 @@ existing microsoft-bitnet-b158-2b entry (no new entry; noted here).
 real · 27 aspirational · 12 unverified · 32 base-backed). reference-local-
 model-routing-catalog.md banner counts re-synced + new frontmatter source;
 generated.json re-exported by post-chain.
+
+## 2026-12-26 (hub-evolve fourth pass) — registry hygiene: closes the deferred GLM-4.7 + MiniMax-M3 pair
+
+The 2026-12-25 third pass deliberately deferred `GLM-4.7` / `GLM-4.7-Flash` /
+`MiniMax-M3` ("operator-must-confirm with no hub-side use yet — left for a
+future pass"). This pass closes the two the sovereign-os catalog actually
+carries (both oracle tier, llama.cpp, `status: operator-must-confirm`,
+evaluated 2026-07-19 per `docs/evaluations/oracle-alternatives-glm47-m3-gptoss-2026-07-19.md`):
+**2 new `real` entries added** (fleet 90 → 92; real 51 → 53):
+
+- `glm-4.7` — `zai-org/GLM-4.7` (sha `602d01ef`, license:mit, ~32.6K dl /
+  1958 likes, lastModified 2026-01-29; `glm4_moe` config, 92-shard
+  safetensors + mtp). GGUF lines verified live: `unsloth/GLM-4.7-GGUF`
+  (sha `70deda3f`, license:mit, ~49K dl — 132 .gguf files; Q4_K_M 5-shard
+  ~200 GB, UD-Q2_K_XL ~135 GB, UD-TQ1_0 84.5 GB) + FP8 sibling
+  `zai-org/GLM-4.7-FP8` (sha `7b3b5f81`, license:mit). Hybrid RAM+VRAM
+  (--n-cpu-moe) deployment shape recorded; ~8-15 tok/s is the catalog's
+  AGENT ESTIMATE with a physical bench gate before promotion.
+- `minimax-m3` — `MiniMaxAI/MiniMax-M3` (sha `8f110167`, license:other
+  custom minimax-community, ~112K dl / 1336 likes, lastModified 2026-11-19;
+  `minimax_m3_vl` multimodal MoE, 1M ctx, arxiv 2606.13392). GGUF line
+  verified live: `unsloth/MiniMax-M3-GGUF` (sha `abdce34b`, license:other —
+  UD-IQ3_XXS ~159 GB practical quant per catalog). Three adoption blockers
+  carried in the entry: llama.cpp PR #24523 not in a released build, Sparse
+  Attention unsupported (dense fallback), custom license needs operator
+  review.
+
+Not added: `GLM-4.7-Flash` — no such catalog entry or hub-side use; nothing
+to anchor. Neither model has a vault copy (`/mnt/vault/models` listed
+2026-12-26, no GLM/MiniMax dirs) and neither carries
+`runtime_profile_bindings`; `status: real` records upstream existence only,
+never a serving recommendation (operator-must-confirm trials never made).
+
+Method: HF API direct (`https://huggingface.co/api/models/<repo>` +
+`/tree/main?recursive=true` for GGUF file inventories), system python3, no
+venv, 2026-12-26.
+
+`validate_model_catalog`: PASS, referential integrity clean (92 models · 53
+real · 27 aspirational · 12 unverified · 32 base-backed).

@@ -1107,3 +1107,37 @@ models:
     status: real
     confidence: medium
     notes: "HF-API verified 2026-12-25 (hub-evolve third pass): repo mit-oasys/rlm-qwen3-8b-v0.1 live per the sovereign-os catalog (verified-real, logic tier, vllm, operator handwritten catalog addition 2026-07-02 — 'RLM code reasoner. Coined; RLM substrate is the closest real base'). Registry note: the hub already carries rlm-code-reasoner-8b (the coined RLM entry); this entry anchors the concrete upstream substrate repo it resolves against. Confidence medium — the repo's own HF metadata was not independently re-pulled this run beyond the catalog cross-check + liveness probe."
+
+  # ---- hub-evolve 2026-12-26 (fourth pass): closes the sovereign-os catalog-diff
+  # ---- deferred pair — GLM-4.7 + MiniMax-M3 (oracle tier, llama.cpp,
+  # ---- operator-must-confirm, evaluated 2026-07-19 per
+  # ---- docs/evaluations/oracle-alternatives-glm47-m3-gptoss-2026-07-19.md).
+  # ---- All repos HF-API verified 2026-12-26 (system python3, live lookups;
+  # ---- shas/licenses/counts captured this run).
+  - id: glm-4.7
+    name: "GLM-4.7"
+    family: other
+    params: "358B-A32B"
+    quantization: unknown
+    roles: [code, reasoning, chat, agent]
+    tiers: [rtx-pro, rtx-4090]
+    source: "https://huggingface.co/zai-org/GLM-4.7"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 200000
+    notes: "HF-API verified 2026-12-26 (hub-evolve fourth pass): repo zai-org/GLM-4.7 live, sha 602d01ef, license:mit, ~32.6K downloads / 1958 likes, lastModified 2026-01-29; config glm4_moe (Glm4MoeForCausalLM, 8 experts/tok), 92-shard safetensors + mtp.safetensors. Sovereign-os catalog id GLM-4.7 (oracle tier, llama.cpp, gguf-q4_k_m, status: operator-must-confirm — evaluation 2026-07-19 'GLM on the SAIN done right'; 358B total / ~32B active MoE, 200K ctx, Dec 2025; reported 73.8% SWE-bench). GGUF lines live: unsloth/GLM-4.7-GGUF (sha 70deda3f, license:mit, ~49K downloads / 219 likes; 132 .gguf files incl. Q4_K_M 5-shard ~200 GB, UD-Q2_K_XL ~135 GB, UD-TQ1_0 84.5 GB) + FP8 sibling zai-org/GLM-4.7-FP8 (sha 7b3b5f81, license:mit, ~9.8K dl). Deployment shape per catalog: NOT pure-VRAM — Q4 GGUF ~180-200 GB runs via llama.cpp --n-cpu-moe RAM+VRAM hybrid; ~8-15 tok/s decode is an AGENT ESTIMATE, physical bench gate before promotion. status: real records upstream existence only — operator-must-confirm trial never made, no vault copy resident (checked /mnt/vault/models 2026-12-26), no runtime_profile_bindings. quantization: unknown (registry coarse vocab; catalog quant is a gguf-q4_k_m target, not a resident artifact)."
+  - id: minimax-m3
+    name: "MiniMax-M3"
+    family: other
+    params: "427B-A23B"
+    quantization: unknown
+    roles: [reasoning, code, chat, multimodal, agent]
+    tiers: [rtx-pro]
+    source: "https://huggingface.co/MiniMaxAI/MiniMax-M3"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 1000000
+    notes: "HF-API verified 2026-12-26 (hub-evolve fourth pass): repo MiniMaxAI/MiniMax-M3 live, sha 8f110167, license:other (custom minimax-community license), ~112K downloads / 1336 likes, lastModified 2026-11-19; config minimax_m3_vl (image-text-to-text, natively multimodal MoE, arxiv 2606.13392), June 2026. Sovereign-os catalog id MiniMax-M3 (oracle tier, llama.cpp, gguf-q4_k_m, status: operator-must-confirm — evaluation 2026-07-19; 427B total / ~23B active, 1M ctx; the only model in GLM-5.2's Intelligence-Index band that fits the SAIN-01 envelope). GGUF line live: unsloth/MiniMax-M3-GGUF (sha abdce34b, license:other, ~13K dl; UD-IQ3_XXS ~159 GB is the catalog's practical quant, Q4 ~214 GB — both inside the RAM+VRAM hybrid envelope). THREE adoption blockers recorded in the catalog: (1) llama.cpp support preliminary (PR #24523, not in a released build); (2) MiniMax Sparse Attention unsupported — dense fallback hurts long context; (3) custom license needs operator review. Re-evaluate when the llama.cpp PR merges. status: real records upstream existence only — no vault copy resident (checked /mnt/vault/models 2026-12-26), no runtime_profile_bindings."
+

@@ -10,7 +10,13 @@ domain: ai-models
 status: processing
 confidence: medium
 created: 2026-07-02
-updated: 2026-12-25
+updated: 2026-12-26
+sources:
+  - id: note-hub-evolve-glm47-minimaxm3-2026-12-26
+    type: note
+    file: wiki/config/model-catalog/VERIFICATION-LOG.md
+    title: Hub-evolve 2026-12-26 fourth-pass GLM-4.7 + MiniMax-M3 HF-API verification
+    ingested: 2026-12-26
 sources:
   - id: note-hub-evolve-sovereign-os-catalog-diff-2026-12-25
     type: note
@@ -51,8 +57,12 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > and **routing profiles** — lives as config in
 > [`wiki/config/model-catalog/`](../../config/model-catalog/README.md). Adding a
 > model is a one-line data edit there; `tools/validate_model_catalog.py` checks
-> every group member and profile selection resolves. Current fleet: **90 models
-> (44 ternary/BitNet-1.58), 3 group models, 11 profiles** (2026-12-25: two
+> every group member and profile selection resolves. Current fleet: **92 models
+> (44 ternary/BitNet-1.58), 3 group models, 11 profiles** (2026-12-26: the
+> deferred sovereign-os catalog-diff pair closed — GLM-4.7 + MiniMax-M3 added
+> as HF-API-verified `real` entries, both oracle-tier operator-must-confirm
+> candidates with three recorded adoption blockers for M3; see
+> VERIFICATION-LOG 2026-12-26 fourth pass. 2026-12-25: two
 > HF-API-verified `real` entries added — SmolLM2-1.7B-Instruct, the model the
 > sovereign-os catalog calls "THE MODEL THIS BOX IS ACTUALLY SERVING", and
 > Nemotron-3-Nano-Omni-30B NVFP4, carried with its 2026-12-21 operator-BAD
