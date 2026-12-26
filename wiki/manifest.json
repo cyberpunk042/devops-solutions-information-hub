@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T23:40:41.980759+00:00",
+  "generated": "2026-12-26T00:25:28.886564+00:00",
   "stats": {
     "pages": 1350,
     "domains": 27,
@@ -12255,7 +12255,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-05-15",
-      "updated": "2026-05-15",
+      "updated": "2026-12-25",
       "last_reviewed": "",
       "tags": [
         "ai-agents",
@@ -12277,6 +12277,13 @@
         "vfio"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-trinity-live-probe-2026-12-25",
+          "type": "note",
+          "file": "wiki/domains/ai-agents/concept-srp-trinity-pulse-weaver-auditor.md",
+          "title": "Live ground-truth probes on ai-workstation, 2026-12-25 (systemd/ps/zfs/tetragon/llama-server argv)",
+          "ingested": "2026-12-25"
+        },
         {
           "id": "src-sain-01-sovereign-node-spec",
           "type": "wiki",
@@ -43570,8 +43577,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T18:28:36-0500",
-      "updated": "2026-12-25T18:28:36-0500",
+      "created": "2026-12-25T19:13:36-0500",
+      "updated": "2026-12-25T19:13:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45707,8 +45714,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T18:28:36-0500",
-      "updated": "2026-12-25T18:28:36-0500",
+      "created": "2026-12-25T19:13:36-0500",
+      "updated": "2026-12-25T19:13:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",

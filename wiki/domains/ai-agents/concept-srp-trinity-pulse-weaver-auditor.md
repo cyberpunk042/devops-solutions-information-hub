@@ -13,8 +13,14 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-05-15
-updated: 2026-05-15
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 ground-truth banner added by unattended evolution agent (historical text retained verbatim — adding≠discarding)"
 sources:
+  - id: note-hub-evolve-trinity-live-probe-2026-12-25
+    type: note
+    file: "wiki/domains/ai-agents/concept-srp-trinity-pulse-weaver-auditor.md"
+    title: "Live ground-truth probes on ai-workstation, 2026-12-25 (systemd/ps/zfs/tetragon/llama-server argv)"
+    ingested: 2026-12-25
   - id: src-sain-01-sovereign-node-spec
     type: wiki
     file: "wiki/sources/src-sain-01-sovereign-node-spec.md"
@@ -48,6 +54,13 @@ tags:
 ---
 
 # SRP Trinity — Pulse, Weaver, Auditor
+
+> [!info] Ground-truth update — 2026-12-25 (evolution-agent): the Trinity is LIVE infrastructure on sovereign-os, not only a design concept
+> The May-2026 analysis below described the Trinity as the SAIN-01 design's founding architecture. Probed 2026-12-25 on ai-workstation (read-only): **all three modules are running**.
+> 1. **Pulse — active, serving.** `sovereign-pulse.service` is enabled + `active (running)`; ExecStart `start-pulse.sh` runs **llama.cpp's llama-server** (not the `bitnet.cpp` binary the design text names) on `/mnt/vault/models/microsoft__bitnet-b1.58-2B-4T-gguf/ggml-model-i2_s.gguf` at `127.0.0.1:8081`, `-t 12`, affinity mask `0x3f` (cores 0-5 — the design's CCD 0 pinning, verified via `taskset`). A live `/v1/chat/completions` round-trip succeeds. The start script itself documents the deviation: `bitnet-cli` is CLI-only and rejects `--host/--port`, so the Pulse HTTP endpoint is llama-server (build-bitnet.sh installs it).
+> 2. **Weaver — substrate live.** `tank/context` is mounted with the design's exact knobs (recordsize 16K, compression zstd-9, `sync=always` — verified via `zfs get`); `scripts/weaver/atomic-state.py` implements master-spec § 21.1 (O_DIRECT + O_SYNC + atomic rename over all 4 state-fabric files); `sovereign-weaver-api.service` runs. **Caveat:** `/mnt/vault/context/` is currently EMPTY (the 4 state files are not populated on this box), and the Weaver's gRPC sub-agent routing is not visible as a dedicated runtime process — the state-fabric *substrate* is live, the orchestration fabric is partially materialized.
+> 3. **Auditor — active, kernel-space.** `sovereign-guardian-core.service` runs (`/usr/local/bin/guardian-core`, master spec § 10.2 ExecStart, waits on `/var/run/tetragon/tetragon.events` which is present); Tetragon is `active`; `sovereign-auditor-api` + `sovereign-perimeter-api` dashboards run. `scripts/auditor/guardian-core.py` in the repo carries the supervisor.
+> Net: the "software responsibilities seeking substrate" story resolved — Pulse and Auditor are fully live on their designed hardware boundaries; Weaver's ZFS contract is live but its state fabric is unpopulated and its orchestration layer is not yet a visible process. Historical text below is retained verbatim (adding≠discarding); see [[reference-sovereign-os-current-model-profile-2026-12]] for the serving-tier ground truth.
 
 ## Summary
 
