@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T22:11:48.609130+00:00",
+  "generated": "2026-12-26T22:54:57.460666+00:00",
   "stats": {
     "pages": 1371,
     "domains": 27,
@@ -16425,7 +16425,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "methodology",
@@ -16437,6 +16437,20 @@
         "flexible"
       ],
       "sources": [
+        {
+          "id": "note-operator-directive-2026-12-21-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms/ecosystem projects deprecated (verbatim)",
+          "ingested": "2026-12-21"
+        },
+        {
+          "id": "log-ecosystem-absence-probe-2026-12-26",
+          "type": "log",
+          "file": "wiki/log/2026-12-26-plan-execute-review-live-instance-probe.md",
+          "title": "Read-only probe \u2014 ~/devops-control-plane, ~/OpenFleet, ~/OpenArms, ~/AICP all absent on ai-workstation",
+          "ingested": "2026-12-26"
+        },
         {
           "id": "taxonomy",
           "type": "wiki",
@@ -44410,8 +44424,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T16:58:37-0500",
-      "updated": "2026-12-26T16:58:37-0500",
+      "created": "2026-12-26T17:43:37-0500",
+      "updated": "2026-12-26T17:43:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46594,8 +46608,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T16:58:37-0500",
-      "updated": "2026-12-26T16:58:37-0500",
+      "created": "2026-12-26T17:43:37-0500",
+      "updated": "2026-12-26T17:43:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",

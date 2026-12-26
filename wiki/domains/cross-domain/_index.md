@@ -34,7 +34,8 @@ Meta-level concepts that span multiple domains. The methodology framework govern
 - [Methodology Artifact Taxonomy](methodology-artifacts/categories/methodology-artifact-taxonomy.md) — The complete classification of every artifact, document, and documentation type produced during software development ...
 - [Requirements and Design Artifacts — Standards and Guide](methodology-artifacts/categories/requirements-and-design-artifacts.md) — Complete guide to the artifacts produced during the Document and Design stages — the specifications that CONSTRAIN al...
 - [Artifact Chains by Methodology Model](methodology-artifacts/chains/artifact-chains-by-model.md) — Complete artifact chain documentation for all 9 methodology models
-- [Artifact Chain — Infrastructure-IaC Domain](methodology-artifacts/chains/domain-chain-infrastructure.md) — Artifact chain resolution for Infrastructure as Code projects (devops-control-plane, Terraform, Docker, CI/CD)
+- [Artifact Chain — Infrastructure-IaC Domain](methodology-artifacts/chains/domain-chain-infrastructure.md) — > [!warning] Provenance note — 2026-12-26
+> The ecosystem example below, **devops-control-plane**, is **historical** ...
 - [Artifact Chain — Knowledge-Evolution Domain](methodology-artifacts/chains/domain-chain-knowledge.md) — Artifact chain resolution for knowledge work — source ingestion, synthesis, evolution, and domain curation
 - [Artifact Chain — Python-Wiki Domain](methodology-artifacts/chains/domain-chain-python-wiki.md) — Artifact chain framework for Python-based tool projects and knowledge wikis
 - [Artifact Chain — TypeScript-Node Domain](methodology-artifacts/chains/domain-chain-typescript.md) — Artifact chain framework for TypeScript/Node

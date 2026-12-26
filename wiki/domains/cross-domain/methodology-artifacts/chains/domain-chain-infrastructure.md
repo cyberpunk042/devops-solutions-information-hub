@@ -11,8 +11,18 @@ status: synthesized
 confidence: medium
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-26
 sources:
+  - id: note-operator-directive-2026-12-21-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: Operator directive — hub outdated; OpenArms/ecosystem projects deprecated (verbatim)
+    ingested: 2026-12-21
+  - id: log-ecosystem-absence-probe-2026-12-26
+    type: log
+    file: wiki/log/2026-12-26-plan-execute-review-live-instance-probe.md
+    title: Read-only probe — ~/devops-control-plane, ~/OpenFleet, ~/OpenArms, ~/AICP all absent on ai-workstation
+    ingested: 2026-12-26
   - id: taxonomy
     type: wiki
     file: wiki/domains/cross-domain/methodology-artifact-taxonomy.md
@@ -32,6 +42,21 @@ tags: [methodology, artifact-chain, infrastructure, terraform, iac, domain-speci
 > 5. **Unique to infra:** Optional deploy stage (production apply), drift detection, state management, cost estimation.
 
 ## Summary
+
+> [!warning] Provenance note — 2026-12-26
+> The ecosystem example below, **devops-control-plane**, is **historical** — the
+> directory `~/devops-control-plane` was confirmed absent on ai-workstation
+> 2026-12-26 (read-only probe,
+> [[2026-12-26-plan-execute-review-live-instance-probe|evidence log]]), alongside
+> `~/OpenFleet`, `~/OpenArms`, and `~/AICP`. Ecosystem deprecation stems from
+> operator directive 2026-12-21 (verbatim, sacrosanct,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"the second-brain / devops-information-hub is outdated, it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*. The chain
+> doctrine below is executor-agnostic and fully retained; only the named
+> reference project is historical record (adding ≠ discarding). See
+> [[devops-control-plane|devops-control-plane identity profile (historical)]] and
+> the [[identity-profile|live-ecosystem context]] for current carriers.
 
 Artifact chain resolution for Infrastructure as Code projects (devops-control-plane, Terraform, Docker, CI/CD). Maps methodology stages to IaC-specific artifacts. The unique characteristic of this domain: the "scaffold" stage defines infrastructure STRUCTURE (variables, outputs, module interfaces), the "implement" stage creates RESOURCES (actual infrastructure), and the "test" stage verifies via `terraform plan` and `terraform apply` against a staging environment. State management and drift detection add artifact types not found in code domains.
 
@@ -181,11 +206,11 @@ Artifact chain resolution for Infrastructure as Code projects (devops-control-pl
 
 ### Ecosystem Examples
 
-> [!example] Validated Implementations
+> [!example] Validated Implementations (historical record — see provenance note above)
 >
 > | Project | SDLC Level | Focus | Details |
 > |---------|-----------|-------|---------|
-> | **devops-control-plane** | Simplified → Default | TUI/CLI/Web + Terraform | [[identity-profile|devops-control-plane — Identity Profile]] — 24 immune system rules, vault security |
+> | **devops-control-plane** (historical; directory absent 2026-12-26) | Simplified → Default | TUI/CLI/Web + Terraform | [[identity-profile|devops-control-plane — Identity Profile]] — 24 immune system rules, vault security |
 
 ## Open Questions
 
