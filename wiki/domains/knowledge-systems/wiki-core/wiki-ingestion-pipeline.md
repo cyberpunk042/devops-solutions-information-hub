@@ -9,8 +9,14 @@ domain: knowledge-systems
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-25
+authorship_note: "agent-authored; 2026-12-25 executor-infrastructure banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-ground-truth-watcher-sync-probe-2026-12-25
+    type: note
+    file: wiki/log/ops/reports/
+    title: Hub-evolve 2026-12-25 read-only ground-truth probe (watcher daemon + sync config on ai-workstation)
+    ingested: 2026-12-25
   - id: src-karpathy-claude-code-10x
     type: youtube-transcript
     file: raw/transcripts/karpathy-claude-code-10x.txt
@@ -32,6 +38,29 @@ tags: [ingestion, pipeline, claude-code, wiki, markdown, data-processing, workfl
 ---
 
 # Wiki Ingestion Pipeline
+
+> [!warning] Executor-infrastructure note — 2026-12-25 (evolution-agent probe)
+> This page froze 2026-04-13 and its Answered sections describe the WSL2-era
+> execution stack as live. Ground truth re-probed 2026-12-25 on ai-workstation
+> (read-only): `tools/watcher.py` exists in this repo but **nothing runs it** —
+> no system or user systemd watcher unit, no watcher process, and
+> `.watcher-state.json` is frozen at `2026-04-08T10:45` (last run was the WSL2
+> era). The "sync to Windows" pipeline step is dormant here: `get_sync_config`
+> on Linux resolves `target: null` unless `WIKI_SYNC_TARGET` is set (the auto
+> target only exists under WSL2, per `tools/sync.py`). What **is** live today:
+> the same `pipeline` CLI (`fetch`/`run`/`post`/`gaps`/`evolve`), executed by
+> scheduled OpenClaw agents (research + evolution runs) plus operator-invoked
+> commands — e.g. tonight's `pipeline post` baseline: 1,351 pages, 0 validation
+> errors. The three ingestion modes and the comprehend-not-chunks doctrine are
+> unchanged; only the executor changed (Claude Code interactive / watcher daemon
+> → OpenClaw scheduled agents). Per operator directive 2026-12-21 (verbatim,
+> sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"the second-brain / devops-information-hub is outdated"*. All historical text
+> is retained verbatim (adding ≠ discarding). Cross-refs: the 2026-12-25 banners
+> on [[llm-wiki-pattern|LLM Wiki Pattern]],
+> [[wiki-event-driven-automation|Wiki Event-Driven Automation]], and
+> [[wsl2-development-patterns|WSL2 Development Patterns]].
 
 ## Summary
 
