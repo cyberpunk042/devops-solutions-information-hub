@@ -9,7 +9,8 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-26
+last_reviewed: 2026-12-26
 derived_from:
   - "LLM Knowledge Linting"
   - "Knowledge Evolution Pipeline"
@@ -22,6 +23,34 @@ tags: [linting, validation, wiki-decay, knowledge-quality, post-chain, automatio
 ---
 
 # Automated Knowledge Validation Prevents Silent Wiki Decay
+
+> [!warning] Live-executor refresh — 2026-12-26 (evolution-agent, stale-knowledge sweep)
+> The lesson's mechanism (post-chain validation gates decay) is affirmed and is in
+> daily use on this host; two concrete-state details below were frozen at 2026-04-13
+> and are superseded by read-only ground-truth probes taken 2026-12-26 (evidence:
+> [[model-automation-pipelines|Model — Automation and Pipelines]] 2026-12-26 banner
+> and `tools/pipeline.py` source inspection this run).
+>
+> 1. **The chain is 5 numbered steps, not 6** — and the step order differs from the
+>    list under ## Evidence below. `tools/pipeline.py` `post_chain()` today executes:
+>    [1] rebuild indexes (domain + layer + backlog + log — the old step 6 is folded
+>    in), [2] regenerate `manifest.json`, [3] validate (blocking gate — the lesson's
+>    load-bearing claim, unchanged), [4] fix relationship targets + regenerate
+>    wikilinks, [5] lint (advisory). Step 3 remains the blocking gate and step 5 the
+>    advisory layer exactly as this lesson states; the numbering drift is annotated,
+>    not silently corrected (adding ≠ discarding — the 6-step list above stays
+>    verbatim as the historical record).
+> 2. **The watcher daemon is no longer the automatic trigger.** `tools/watcher.py`
+>    exists but is not running on ai-workstation (no process, no unit; state file
+>    frozen 2026-04-08 internal timestamps) — verified 2026-12-26. The live
+>    executor of this lesson's "chain must be automatic" requirement is scheduled
+>    OpenClaw agents (evolution/research/ops-dashboard lanes) plus operator commands
+>    running the same CLI; the unattended contract still holds — every wiki write
+>    is followed by `python3 -m tools.pipeline post` with a 0-error requirement.
+> 3. **Scale check (2026-12-26):** manifest 1,362 pages / 4,841 relationships — the
+>    decay-prevention machinery is running against a corpus ~30x the size it was
+>    written for. Same post-chain, same gate; the lesson's threshold argument has
+>    only been reinforced.
 
 ## Summary
 
@@ -64,7 +93,7 @@ The LLM Knowledge Linting page also documents the self-healing extension from LL
 This lesson applies to:
 
 - **Any automated ingestion pipeline**: The moment content enters a wiki without human review of every change, automated validation is mandatory. This is not optional infrastructure — it is the maintenance mechanism that makes automation safe.
-- **The four-project ecosystem** (openfleet, AICP, DSPD, devops-control-plane): Each project that syncs knowledge from this wiki benefits from the guarantee that only validated content is exported. The `tools/export.py` path only reaches content that has passed the post-chain.
+- **The four-project ecosystem** (openfleet, AICP, DSPD, devops-control-plane) *(membership note 2026-12-26: OpenFleet/AICP retired per the operator's 2026-12-21 deprecation directive; the export-guarantee this bullet describes is unchanged for whatever consumes the wiki now)*: Each project that syncs knowledge from this wiki benefits from the guarantee that only validated content is exported. The `tools/export.py` path only reaches content that has passed the post-chain.
 - **LightRAG integration**: When the wiki is synced to LightRAG via `kb_sync.py`, entity and relationship consistency depends on wiki structural validity. A wiki with broken wikilinks produces a knowledge graph with dangling edges.
 - **Team wikis at any scale**: The post-chain pattern scales from single-author to multi-author wikis because validation is deterministic and machine-enforced — not dependent on reviewer discipline.
 
