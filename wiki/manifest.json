@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-26T19:12:17.592027+00:00",
+  "generated": "2026-12-26T19:55:45.572774+00:00",
   "stats": {
-    "pages": 1368,
+    "pages": 1369,
     "domains": 27,
     "sources": 351,
     "comparisons": 15,
@@ -14397,6 +14397,12 @@
           "type": "observation",
           "file": "wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md",
           "description": "Read-only probe 2026-12-26 ~19:2x UTC: HF-API live Gemma-4 family verification (google/gemma-4-{E2B,E4B,12B,31B}-it + litert-community E2B LiteRT artifact), gemma4-dual-agent-candidate profile staging state, serving-plane re-verification, vault absence of Gemma4 weights."
+        },
+        {
+          "id": "probe-bitnet-gguf-2026-12-26",
+          "type": "observation",
+          "file": "wiki/log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe.md",
+          "description": "Read-only probe 2026-12-26 ~19:5x UTC: HF-API re-verification of microsoft/bitnet-b1.58-2B-4T{,-gguf}, pulse serving-artifact confirmation, serving plane + fleet unchanged."
         }
       ],
       "layer": 2,
@@ -43515,6 +43521,47 @@
       ]
     },
     {
+      "path": "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe.md",
+      "slug": "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
+      "title": "Ground-truth probe 2026-12-26 (sixth hub-evolve pass) \u2014 microsoft/bitnet-b1.58-2B-4T-gguf GGUF repo + HF metadata re-verified; pulse serving plane re-confirmed",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "bitnet",
+        "gguf",
+        "model-catalog",
+        "2026-12-26",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "hf-api-bitnet-gguf-2026-12-26",
+          "type": "observation",
+          "file": "https://huggingface.co/api/models/microsoft/bitnet-b1.58-2B-4T-gguf",
+          "description": "HF-API direct pulls 2026-12-26: -gguf repo sha a1f2f1c7, lastModified 2025-12-17, downloads 18831, likes 306, created 2025-04-15; siblings = .gitattributes, README.md, data_summary_card.md, ggml-model-i2_s.gguf. Base repo microsoft/bitnet-b1.58-2B-4T sha 04c3b9ad, downloads 9523, likes 1530."
+        },
+        {
+          "id": "live-probe-ai-workstation-2026-12-26",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os + ps + gateway /v1/models :8081-:8085 + /mnt/vault/models (read-only)",
+          "description": "Read-only host probe 2026-12-26 ~19:5x UTC: active-runtime-profile qwen4-nvfp4-dual-candidate; five serving processes all started Fri Dec 25 17:51:5x; vault carries microsoft__bitnet-b1.58-2B-4T + -gguf dirs."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-26-deterministic-shell-live-instance-probe.md",
       "slug": "log/2026-12-26-deterministic-shell-live-instance-probe",
       "title": "Ground-truth probe \u2014 Deterministic Shell, LLM Core live instance (sovereign-os agent loop)",
@@ -44238,8 +44285,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T13:58:37-0500",
-      "updated": "2026-12-26T13:58:37-0500",
+      "created": "2026-12-26T14:43:37-0500",
+      "updated": "2026-12-26T14:43:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46422,8 +46469,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T13:58:37-0500",
-      "updated": "2026-12-26T13:58:37-0500",
+      "created": "2026-12-26T14:43:37-0500",
+      "updated": "2026-12-26T14:43:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -87016,7 +87063,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 204,
+      "page_count": 205,
       "relationship_count": 76
     },
     "hardware": {
@@ -87406,6 +87453,7 @@
       "domains/ai-models/concept-1bit-ternary-weights",
       "domains/ai-models/reference-local-model-routing-catalog",
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
+      "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
       "sources/src-bitnet-b158-ternary-llm",
       "sources/src-sain-01-sovereign-node-spec"
@@ -87611,6 +87659,7 @@
       "backlog/epics/milestone-sain01/e110-model-catalog",
       "backlog/milestones/sain-01-sovereign-node",
       "comparisons/cmp-ling-26-flash-vs-nemotron-3-nano-omni",
+      "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "sources/src-openaigpt-oss"
     ],
@@ -88999,6 +89048,7 @@
       "backlog/epics/pre-milestone/E008-local-k2-6-offline-frontier-tier",
       "backlog/modules/e008-m002-k2-6-q2-gguf-download-and-verify",
       "log/2026-04-23-k2-6-q2-download-complete",
+      "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
       "sources/src-qwopus-claude-opus-reasoning-distilled-qwen-27b",
       "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm",
       "sources/tools-integration/src-quantization-280gb-model-on-laptop-outliers-as-central-villain-and-five-algorithms",
@@ -93931,6 +93981,7 @@
     ],
     "ground-truth": [
       "domains/ai-models/src-sovereign-complexity-routing-family",
+      "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
@@ -93941,6 +93992,7 @@
     ],
     "2026-12-26": [
       "domains/ai-models/src-sovereign-complexity-routing-family",
+      "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
     ],
     "content-pipeline": [
@@ -100372,6 +100424,7 @@
     ],
     "evolution-agent": [
       "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
       "log/2026-12-26-deterministic-shell-live-instance-probe",
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
@@ -100388,6 +100441,11 @@
     ],
     "wsl2-superseded": [
       "log/2026-12-24-ktransformers-install"
+    ],
+    "evidence-log": [
+      "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
+      "log/2026-12-26-tier-context-depth-live-instance-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -100407,10 +100465,6 @@
     ],
     "t056": [
       "log/2026-12-26-harness-contract-compliance-suite"
-    ],
-    "evidence-log": [
-      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
-      "log/2026-12-26-tier-context-depth-live-instance-probe"
     ],
     "companion-files": [
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe"

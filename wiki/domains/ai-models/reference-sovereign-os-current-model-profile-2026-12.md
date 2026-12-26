@@ -33,6 +33,10 @@ sources:
     type: observation
     file: wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md
     description: "Read-only probe 2026-12-26 ~19:2x UTC: HF-API live Gemma-4 family verification (google/gemma-4-{E2B,E4B,12B,31B}-it + litert-community E2B LiteRT artifact), gemma4-dual-agent-candidate profile staging state, serving-plane re-verification, vault absence of Gemma4 weights."
+  - id: probe-bitnet-gguf-2026-12-26
+    type: observation
+    file: wiki/log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe.md
+    description: "Read-only probe 2026-12-26 ~19:5x UTC: HF-API re-verification of microsoft/bitnet-b1.58-2B-4T{,-gguf}, pulse serving-artifact confirmation, serving plane + fleet unchanged."
 tags: [ai-models, sovereign-os, sain-01, model-routing, qwen4, gpt-oss, nemotron, bitnet, bge, runtime-profile, live-ground-truth]
 ---
 
@@ -162,6 +166,12 @@ evidence card
 [[2026-12-26-gemma4-family-upstream-and-candidate-staging-probe|Gemma-4 family
 upstream + candidate staging probe (2026-12-26)]]. Evidence:
 wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md.
+A later same-day pass (~19:5x UTC) re-confirmed the serving plane identical and
+re-verified the BitNet GGUF upstream (`microsoft/bitnet-b1.58-2B-4T-gguf`,
+sha `a1f2f1c7`, 18,831 dl — the vault pulse artifact matches the repo
+file-for-file); evidence
+[[2026-12-26-bitnet-gguf-repo-and-serving-plane-probe|BitNet GGUF repo +
+serving-plane probe (2026-12-26)]].
 
 **Standing rule: "what is serving" ≠ "what is good."** As of the late
 2026-12-21 re-verification the serving plane has already converged toward the

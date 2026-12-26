@@ -611,3 +611,34 @@ venv, 2026-12-26.
 
 `validate_model_catalog`: PASS, referential integrity clean (93 models · 54
 real · 27 aspirational · 12 unverified · 33 base-backed).
+
+## 2026-12-26 (hub-evolve sixth pass) — registry hygiene: BitNet GGUF flavor re-verified + pulse serving-plane confirmation
+
+Small, targeted pass on the fleet's CPU-conductor entry, closing the loop left
+open by the 2026-12-23 pass's deliberate "no new entry" decision.
+
+`microsoft-bitnet-b158-2b` entry annotated (adding≠discarding — prior note text
+retained verbatim, dated re-verification layered on top):
+- HF-API direct 2026-12-26: base `microsoft/bitnet-b1.58-2B-4T` live (sha
+  `04c3b9ad`, 9,523 dl, 1,530 likes); GGUF flavor
+  `microsoft/bitnet-b1.58-2B-4T-gguf` live (sha `a1f2f1c7`, **18,831 dl**,
+  306 likes, lastModified 2025-12-17; siblings README.md,
+  data_summary_card.md, ggml-model-i2_s.gguf).
+- The GGUF flavor **is the serving artifact**: pulse `:8081` has run
+  `/mnt/vault/models/microsoft__bitnet-b1.58-2B-4T-gguf/ggml-model-i2_s.gguf`
+  via llama-server (pid 5656, `--chat-template-file
+  /opt/sovereign-os/config/inference/bitnet-chat-template.jinja`) since the
+  2026-12-25 boot; the vault dir matches the repo file-for-file. Still folded
+  into one entry per the 2026-12-23 decision — no split, no status change
+  (already `real`).
+- Serving plane re-confirmed unchanged for the whole gateway (:8081-:8085 all
+  the 2026-12-25-boot processes; active profile still
+  `qwen4-nvfp4-dual-candidate`), corroborating the ~19:2x UTC check in
+  `wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md`.
+
+Evidence log: `wiki/log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe.md`
+(new page). Method: HF-API direct + read-only host probes (ps, /v1/models,
+nvidia-smi, ls), system python3, no venv, 2026-12-26.
+
+`validate_model_catalog`: PASS, referential integrity clean (fleet unchanged at
+93 models · 54 real · 27 aspirational · 12 unverified · 33 base-backed).

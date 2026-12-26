@@ -58,7 +58,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-26T13:58:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-26.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-26T14:43:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-26.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-25T23:58:36-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-25.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-24T23:56:11-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-24.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-23T23:55:52-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-23.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -138,7 +138,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-26T08:00:00-0500 | [Ops daily digest 2026-12-26](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-26T13:58:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-26T14:43:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-25T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-25](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os`, `dflash` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
@@ -158,6 +158,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-26 | [Ground-truth probe — Gemma-4 family upstream verification + gemma4-dual-agent-candidate staging state (2026-12-26)](2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md) | note | `ground-truth`, `sovereign-os`, `gemma4`, `model-catalog`, `evolution-agent`, `probe`, `hf-api` |
 | 2026-12-26 | [Ground-truth probe — Ecosystem Feedback Loop live carriers (sovereign-os wikiops + selfdef runbook feedback)](2026-12-26-ecosystem-feedback-loop-live-carrier-probe.md) | note | `ground-truth`, `sovereign-os`, `selfdef`, `feedback-loop`, `wikiops`, `evolution-agent`, `probe` |
 | 2026-12-26 | [Ground-truth probe — Deterministic Shell, LLM Core live instance (sovereign-os agent loop)](2026-12-26-deterministic-shell-live-instance-probe.md) | note | `ground-truth`, `sovereign-os`, `agent-loop`, `gatewayd`, `deterministic-shell`, `evolution-agent`, `probe` |
+| 2026-12-26 | [Ground-truth probe 2026-12-26 (sixth hub-evolve pass) — microsoft/bitnet-b1.58-2B-4T-gguf GGUF repo + HF metadata re-verified; pulse serving plane re-confirmed](2026-12-26-bitnet-gguf-repo-and-serving-plane-probe.md) | note | `evidence-log`, `ground-truth`, `bitnet`, `gguf`, `model-catalog`, `2026-12-26`, `evolution-agent` |
 | 2026-12-24 | [T030 — CUDA Toolchain Verification (KTransformers prerequisite) — executed 2026-12-24](2026-12-24-ktransformers-install.md) | completion | `note`, `cuda`, `ktransformers`, `e008`, `verification`, `gpu`, `wsl2-superseded` |
 | 2026-12-23 | [Routing Integration First-Week Review Log — STUB (fill on first weekly ritual run)](2026-12-23-routing-integration-first-week-STUB.md) | session | `log`, `stub`, `aicp`, `routing`, `weekly-review`, `e011` |
 | 2026-12-23 | [T051 — OpenCode Skill / Agent Format Audit (vs Claude Code)](2026-12-23-opencode-skill-format.md) | completion | `log`, `opencode`, `claude-code`, `skills`, `agents`, `hooks`, `harness-neutrality`, `e009`, `audit`, `t051` |

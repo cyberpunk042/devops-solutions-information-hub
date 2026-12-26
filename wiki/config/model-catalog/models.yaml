@@ -112,7 +112,7 @@ models:
     source: "microsoft/bitnet-b1.58-2B-4T"
     confidence: high
     status: real
-    notes: "the canonical released BitNet (verified on HF 2026-07-02, 850M params, arxiv 2504.12285). The real, shippable substitute for the aspirational bitnet-70b."
+    notes: "the canonical released BitNet (verified on HF 2026-07-02, 850M params, arxiv 2504.12285). The real, shippable substitute for the aspirational bitnet-70b. [HF-API re-verified 2026-12-26 sixth pass] base repo microsoft/bitnet-b1.58-2B-4T live (sha 04c3b9ad, 9523 dl, 1530 likes); the GGUF flavor microsoft/bitnet-b1.58-2B-4T-gguf (sha a1f2f1c7, 18831 dl, 306 likes, lastModified 2025-12-17) deliberately stays folded into THIS entry per the 2026-12-23 pass decision — and the GGUF flavor is what actually serves: pulse :8081 has run /mnt/vault/models/microsoft__bitnet-b1.58-2B-4T-gguf/ggml-model-i2_s.gguf via llama-server since the 2026-12-25 boot (vault dir matches the repo file-for-file; evidence wiki/log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe.md). Status real unchanged — promotion guard moot, this is a shipped-and-serving artifact."
   - id: llama3-8b-ternary
     name: "Llama3-8B-Ternary"
     family: llama
