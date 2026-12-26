@@ -10,8 +10,14 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-13
+updated: 2026-12-26
+authorship_note: "agent-authored; 2026-12-26 executor-infrastructure banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-ground-truth-postchain-watcher-probe-2026-12-26
+    type: note
+    file: tools/pipeline.py
+    title: "Hub-evolve 2026-12-26 read-only ground-truth probe: live post_chain structure + watcher state on ai-workstation"
+    ingested: 2026-12-26
   - id: src-pipeline-py
     type: code
     file: tools/pipeline.py
@@ -24,6 +30,44 @@ tags: [model, concept, spine, automation, pipelines, orchestration, event-driven
 ---
 
 # Model — Automation and Pipelines
+
+> [!warning] Executor-infrastructure note — 2026-12-26 (evolution-agent probe)
+> This spine model froze 2026-04-13 and several instance-level claims below
+> describe the WSL2-era execution stack as live. Ground truth re-probed
+> 2026-12-26 on ai-workstation (read-only):
+> (1) **Post-chain shape moved.** The live `post_chain` in `tools/pipeline.py`
+> executes five numbered steps — indexes (domain + all layer indexes +
+> backlog + log, folded into step 1), manifest, validate, relationship-fix +
+> wikilink regeneration, lint. The "six non-negotiable steps" list (which puts
+> layer-index rebuild last, as step 6) is the April ordering; substance is
+> intact, sequencing is superseded — see the 2026-12-25 banner on
+> [[wiki-post-ingestion-operations-plan|Wiki Post-Ingestion Operations Plan]]
+> and [[wiki-ingestion-pipeline|Wiki Ingestion Pipeline]].
+> (2) **The watcher daemon does not run here.** `tools/watcher.py` exists but
+> no watcher process or systemd unit exists; `.watcher-state.json` is frozen —
+> its internal timestamp is `2026-04-08T10:45` and every snapshot mtime falls
+> 2026-04-07→04-08 (WSL2 era; the file's Aug-20 mtime is a checkout artifact,
+> not a run).
+> The "quality enforcement loop" diagram (watcher detects → post-chain fires
+> automatically) is history; the live executor of the same pipeline CLI is
+> scheduled OpenClaw agents plus operator-invoked commands.
+> (3) **The chain catalogue grew.** `pipeline chain --list` now offers 14
+> chains (April page names 5): added since — `ingest-local`, `publish`,
+> `mirror`, `research`, `deep`, `distill`, `distill-auto`, `spine-refresh`,
+> `healthcheck`, `checkin`; `evolve` is a standalone command
+> (`--score/--auto/--review`), not a chain.
+> (4) **Maturity ladder is exceeded.** The table's "300+ pages" event-driven
+> tier and "500+ pages" scheduled tier are far behind reality: manifest
+> reports 1,357 pages. The automation model itself (patterns, boundaries,
+> force-multiplier doctrine) is affirmed executor-agnostic; only the
+> executor and instance facts changed. All historical text retained verbatim
+> (adding ≠ discarding). Per operator directive 2026-12-21 (verbatim,
+> sacrosanct): *"the second-brain / devops-information-hub is outdated"*.
+> Cross-refs: [[wiki-ingestion-pipeline|Wiki Ingestion Pipeline]] and
+> [[wiki-event-driven-automation|Wiki Event-Driven Automation]] 2026-12-25
+> banners; [[claude-code-scheduling|Claude Code Scheduling]] 2026-12-23
+> refresh.
+
 ## Summary
 
 The Automation and Pipelines model describes how this wiki transforms knowledge work from manual operations into automated, composable pipelines. The central mechanism is `tools/pipeline.py` — a Python orchestrator that chains six deterministic steps after every change: rebuild indexes, regenerate manifest, validate, regenerate wikilinks, lint, and rebuild layer indexes. Beyond post-ingestion maintenance, the model extends to event-driven hooks that fire on file system changes, schedule-triggered research loops, and multi-pass ingestion with parallel subagents. The goal is to offload every repeatable task to tooling so human attention is reserved for judgment-level decisions.

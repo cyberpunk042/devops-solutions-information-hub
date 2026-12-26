@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T10:58:21.837207+00:00",
+  "generated": "2026-12-26T11:40:09.282198+00:00",
   "stats": {
     "pages": 1357,
     "domains": 27,
@@ -43857,8 +43857,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T05:43:36-0500",
-      "updated": "2026-12-26T05:43:36-0500",
+      "created": "2026-12-26T06:28:37-0500",
+      "updated": "2026-12-26T06:28:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46041,8 +46041,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T05:43:36-0500",
-      "updated": "2026-12-26T05:43:36-0500",
+      "created": "2026-12-26T06:28:37-0500",
+      "updated": "2026-12-26T06:28:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -81571,7 +81571,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-13",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "model",
@@ -81584,6 +81584,13 @@
         "post-chain"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-ground-truth-postchain-watcher-probe-2026-12-26",
+          "type": "note",
+          "file": "tools/pipeline.py",
+          "title": "Hub-evolve 2026-12-26 read-only ground-truth probe: live post_chain structure + watcher state on ai-workstation",
+          "ingested": "2026-12-26"
+        },
         {
           "id": "src-pipeline-py",
           "type": "code",
