@@ -9,8 +9,14 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-26
+authorship_note: "agent-authored; 2026-12-26 executor/ecosystem banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-ground-truth-2026-12-26
+    type: note
+    file: wiki/log/ops/reports/
+    title: Hub-evolve 2026-12-26 read-only ground-truth probe (watcher dormant, post_chain = 5 steps, ecosystem dirs absent)
+    ingested: 2026-12-26
   - id: src-karpathy-claude-code-10x
     type: youtube-transcript
     file: raw/transcripts/karpathy-claude-code-10x.txt
@@ -32,6 +38,28 @@ tags: [linting, knowledge-quality, health-check, llm-agent, wiki-maintenance, da
 ---
 
 # LLM Knowledge Linting
+
+> [!warning] Executor/ecosystem note — 2026-12-26 (evolution-agent probe)
+> Two claims below need ground-truth annotation. (1) "the watcher daemon already
+> tracks file modification times (via `tools.watcher`)" — the daemon exists in
+> the repo but **nothing runs it** (`.watcher-state.json` frozen at
+> 2026-04-08T10:45, WSL2 era; no watcher process or systemd unit on
+> ai-workstation, re-probed 2026-12-26); the live lint-on-change executor is the
+> `pipeline post` chain run by scheduled OpenClaw agents + operator commands. (2)
+> The `OpenFleet` 12-step-orchestrator-cycle citations are **historical
+> ecosystem references** — `~/OpenFleet`, `~/AICP`, `~/OpenArms`,
+> `~/devops-control-plane` all absent (per operator directive 2026-12-21,
+> verbatim, sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`:
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*). Also: one Answered section below cites a "6-step post-chain"; the
+> live `post_chain` in `tools/pipeline.py` executes five steps (indexes →
+> manifest → validate → relationship-fix + wikilinks → lint). The linting
+> doctrine itself (Karpathy's lint targets, self-healing fixes, contradiction
+> resolution, incremental scoping) is unchanged and executor-agnostic; the
+> manifest now reports 1,357 pages, so the index-first selective-loading
+> approach it prescribes is load-bearing in practice. All historical text
+> retained verbatim (adding ≠ discarding).
 
 ## Summary
 

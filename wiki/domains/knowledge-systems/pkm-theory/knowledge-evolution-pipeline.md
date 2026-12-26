@@ -9,8 +9,14 @@ domain: knowledge-systems
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-26
+authorship_note: "agent-authored; 2026-12-26 executor/ecosystem banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-ground-truth-2026-12-26
+    type: note
+    file: wiki/log/ops/reports/
+    title: Hub-evolve 2026-12-26 read-only ground-truth probe (ecosystem dirs absent, post_chain source, manifest pages) — pkm-theory knowledge-systems pages
+    ingested: 2026-12-26
   - id: src-pipeline-tooling
     type: documentation
     file: tools/pipeline.py
@@ -25,6 +31,29 @@ tags: [evolution, knowledge-systems, pipeline, maturity, scoring, second-brain, 
 ---
 
 # Knowledge Evolution Pipeline
+
+> [!warning] Executor/ecosystem note — 2026-12-26 (evolution-agent probe)
+> This page froze 2026-04-10 and its backend table and Answered sections describe
+> the WSL2-era execution stack as live. Ground truth re-probed 2026-12-26 on
+> ai-workstation (read-only): (1) the `AICP` backend row is a **historical
+> ecosystem reference** — `~/AICP` (and `~/OpenFleet`, `~/OpenArms`,
+> `~/devops-control-plane`) are absent from the host; per operator directive
+> 2026-12-21 (verbatim, sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. The live executors of this very loop are the scheduled OpenClaw
+> research/evolution agents running the same `pipeline` CLI (`evolve`, `gaps`,
+> `crossref`, `post`) plus operator-invoked commands — see the 2026-12-25 banner
+> on [[wiki-ingestion-pipeline|Wiki Ingestion Pipeline]]. (2) The watcher daemon
+> is dormant (`.watcher-state.json` frozen at 2026-04-08T10:45, WSL2 era; no
+> watcher process or systemd unit), so change-triggered post-chains no longer
+> happen automatically. (3) The wiki is far past the ~200-page emergence scale
+> those sections discuss: the manifest reports **1,357 pages** at the
+> 2026-12-26 post-chain baseline. The scoring engine, maturity ladder, prompt
+> assembly, and the human promotion gate (`--review`) are unchanged and
+> executor-agnostic; the "loop compounds" property is now exercised daily by the
+> unattended evolution-agent runs. All historical text retained verbatim
+> (adding ≠ discarding).
 
 ## Summary
 

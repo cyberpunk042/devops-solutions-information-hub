@@ -9,8 +9,14 @@ domain: knowledge-systems
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-26
+authorship_note: "agent-authored; 2026-12-26 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-ground-truth-2026-12-26
+    type: note
+    file: wiki/log/ops/reports/
+    title: Hub-evolve 2026-12-26 read-only ground-truth probe (ecosystem dirs absent, kb_sync/LightRAG consumers historical)
+    ingested: 2026-12-26
   - id: src-second-brain-research
     type: article
     file: raw/articles/second-brain-pkm-research.md
@@ -25,6 +31,25 @@ tags: [zettelkasten, pkm, luhmann, atomic-notes, permanent-notes, heterarchical,
 ---
 
 # Zettelkasten Methodology
+
+> [!warning] Ecosystem-membership note — 2026-12-26 (evolution-agent probe)
+> The `kb_sync.py` in OpenFleet parsing `## Relationships` sections, the
+> "1,545 entities and 2,295 relationships" LightRAG instance, and the
+> `AICP` "memory relevance scoring" citations below are **historical ecosystem
+> references**, not live systems. Ground truth re-probed 2026-12-26 on
+> ai-workstation (read-only): `~/OpenFleet`, `~/openfleet`, `~/OpenArms`,
+> `~/openarms`, `~/AICP`, `~/devops-control-plane` all absent. Per operator
+> directive 2026-12-21 (verbatim, sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. The architecture reasoning stands and is executor-agnostic: this wiki
+> IS a typed knowledge graph at the page level (every `## Relationships` entry is
+> a typed edge), and LightRAG remains the documented upgrade path at scale (see
+> [[lightrag|LightRAG]] and its 2026-12-23 banner) — but the graph backend that
+> consumed these sections no longer runs here. The density/emergence thresholds
+> discussed below are now far exceeded: the manifest reports **1,357 pages** at
+> the 2026-12-26 post-chain baseline. All historical text retained verbatim
+> (adding ≠ discarding).
 
 ## Summary
 

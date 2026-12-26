@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T08:41:56.003556+00:00",
+  "generated": "2026-12-26T09:25:28.604610+00:00",
   "stats": {
     "pages": 1357,
     "domains": 27,
@@ -13245,7 +13245,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "linting",
@@ -13258,6 +13258,13 @@
         "contradiction-resolution"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-ground-truth-2026-12-26",
+          "type": "note",
+          "file": "wiki/log/ops/reports/",
+          "title": "Hub-evolve 2026-12-26 read-only ground-truth probe (watcher dormant, post_chain = 5 steps, ecosystem dirs absent)",
+          "ingested": "2026-12-26"
+        },
         {
           "id": "src-karpathy-claude-code-10x",
           "type": "youtube-transcript",
@@ -20018,7 +20025,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "evolution",
@@ -20035,6 +20042,13 @@
         "wiki-evolution"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-ground-truth-2026-12-26",
+          "type": "note",
+          "file": "wiki/log/ops/reports/",
+          "title": "Hub-evolve 2026-12-26 read-only ground-truth probe (ecosystem dirs absent, post_chain source, manifest pages) \u2014 pkm-theory knowledge-systems pages",
+          "ingested": "2026-12-26"
+        },
         {
           "id": "src-pipeline-tooling",
           "type": "documentation",
@@ -20175,7 +20189,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "para",
@@ -20192,6 +20206,13 @@
         "action-oriented"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-ground-truth-2026-12-26",
+          "type": "note",
+          "file": "wiki/log/ops/reports/",
+          "title": "Hub-evolve 2026-12-26 read-only ground-truth probe (ecosystem dirs absent; expression consumers historical)",
+          "ingested": "2026-12-26"
+        },
         {
           "id": "src-second-brain-research",
           "type": "article",
@@ -20401,7 +20422,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "zettelkasten",
@@ -20417,6 +20438,13 @@
         "emergence"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-ground-truth-2026-12-26",
+          "type": "note",
+          "file": "wiki/log/ops/reports/",
+          "title": "Hub-evolve 2026-12-26 read-only ground-truth probe (ecosystem dirs absent, kb_sync/LightRAG consumers historical)",
+          "ingested": "2026-12-26"
+        },
         {
           "id": "src-second-brain-research",
           "type": "article",
@@ -43803,8 +43831,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T03:28:36-0500",
-      "updated": "2026-12-26T03:28:36-0500",
+      "created": "2026-12-26T04:13:36-0500",
+      "updated": "2026-12-26T04:13:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45987,8 +46015,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T03:28:36-0500",
-      "updated": "2026-12-26T03:28:36-0500",
+      "created": "2026-12-26T04:13:36-0500",
+      "updated": "2026-12-26T04:13:36-0500",
       "last_reviewed": "",
       "tags": [
         "ops",

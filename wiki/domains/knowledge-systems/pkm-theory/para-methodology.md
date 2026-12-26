@@ -9,8 +9,14 @@ domain: knowledge-systems
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-26
+authorship_note: "agent-authored; 2026-12-26 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-ground-truth-2026-12-26
+    type: note
+    file: wiki/log/ops/reports/
+    title: Hub-evolve 2026-12-26 read-only ground-truth probe (ecosystem dirs absent; expression consumers historical)
+    ingested: 2026-12-26
   - id: src-second-brain-research
     type: article
     file: raw/articles/second-brain-pkm-research.md
@@ -25,6 +31,20 @@ tags: [para, pkm, second-brain, tiago-forte, projects, areas, resources, archive
 ---
 
 # PARA Methodology
+
+> [!warning] Ecosystem-membership note — 2026-12-26 (evolution-agent probe)
+> The "LightRAG → OpenFleet, docs/kb/ → AICP" export targets cited in the
+> Answered sections below are **historical ecosystem references**, not live
+> consumers. Ground truth re-probed 2026-12-26 on ai-workstation (read-only):
+> `~/OpenFleet`, `~/AICP`, `~/OpenArms`, `~/devops-control-plane` all absent.
+> Per operator directive 2026-12-21 (verbatim, sacrosanct —
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. The Express-layer principle itself is executor-agnostic and unchanged:
+> expression happens through the live anchors — the `decisions/` layer, the
+> wiki-first knowledge base consumed by the operator and OpenClaw agents,
+> sovereign-os documentation, and gap-driven ingestion. All historical text
+> retained verbatim (adding ≠ discarding).
 
 ## Summary
 
