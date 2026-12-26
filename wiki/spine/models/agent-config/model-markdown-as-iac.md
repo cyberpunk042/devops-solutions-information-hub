@@ -10,17 +10,54 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-12
+updated: 2026-12-26
+authorship_note: "agent-authored; 2026-12-26 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
   - id: src-awesome-design-md
     type: documentation
     url: https://github.com/VoltAgent/awesome-design-md
     file: raw/articles/voltagentawesome-design-md.md
     title: VoltAgent/awesome-design-md — 58 Design Systems
+  - id: operator-directive-openarms-deprecated
+    type: note
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive 2026-12-21 (verbatim, sacrosanct) — hub outdated; OpenArms deprecated"
+  - id: live-ground-truth-companion-file-probe-2026-12-26
+    type: note
+    file: wiki/log/2026-12-26-markdown-as-iac-live-companion-file-probe.md
+    title: "Ground-truth probe 2026-12-26 — live companion-file evidence (DESIGN.md at repo root; OpenClaw workspace SOUL/IDENTITY/AGENTS)"
 tags: [model, spine, design-md, iac, markdown-config, claude-md, agents-md, soul-md, ai-configuration, infrastructure-as-code]
 ---
 
 # Model — Markdown as IaC — Design.md and Agent Configuration
+
+> [!warning] Ecosystem-membership note — 2026-12-26 (evolution-agent sweep; completes the spine-model refresh after model-skills-commands-hooks 2026-12-26 + model-automation-pipelines 2026-12-26)
+> The ecosystem citations below (SOUL.md/IDENTITY.md attributed to **OpenArms**
+> personas, `SOUL.md → OpenFleet` in the IaC-spectrum table) are **historical
+> evidence**, not live state. Per operator directive 2026-12-21 (verbatim,
+> sacrosanct — `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"the second-brain / devops-information-hub is outdated, it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*. Ground truth
+> re-probed 2026-12-26: `~/OpenFleet`, `~/openfleet`, `~/OpenArms`, `~/openarms`,
+> `~/AICP`, `~/devops-control-plane` all absent from ai-workstation. The **pattern
+> itself stands and is now in live internal practice** — evidence gathered
+> read-only 2026-12-26 (evidence log
+> [[2026-12-26-markdown-as-iac-live-companion-file-probe|Ground-truth probe]]):
+> - **DESIGN.md exists in this ecosystem** — 355 lines at the hub repo root, read
+>   by agents as binding page-structure constraints (the page's own
+>   "no DESIGN.md exists in this ecosystem yet" thin-coverage item is superseded).
+> - **The OpenClaw workspace is a live companion-file executor**:
+>   `~/.openclaw/workspace/` carries SOUL.md, IDENTITY.md, AGENTS.md, USER.md,
+>   MEMORY.md, HEARTBEAT.md — identity/behavior/memory split across markdown
+>   files, the same four-dimension pattern, injected as project context every
+>   session (the live successor to the OpenArms-personas row).
+> - **Both sister repos ship the convention**: sovereign-os root has CLAUDE.md
+>   (50 lines) + AGENTS.md (62); hub root has CLAUDE.md (119) + AGENTS.md (178)
+>   + DESIGN.md (355) + CONTEXT.md.
+> All project-specific text below is retained verbatim per adding≠discarding;
+> read the OpenArms/OpenFleet rows as architecture evidence, not current
+> deployment state. The live plane is sovereign-os + OpenClaw.
+
 ## Summary
 
 The Design.md and IaC model describes the convergence of Infrastructure as Code with AI agent configuration: markdown files at the project root serve as binding specifications that AI agents read and execute. ==This pattern generalizes from traditional IaC (Terraform, Ansible) into the AI domain== — producing a companion file ecosystem: CLAUDE.md (behavioral constraints), DESIGN.md (visual design system), AGENTS.md (architecture), and SOUL.md (agent identity). The 9-section DESIGN.md standard, documented in 58+ production implementations including Claude (Anthropic)'s 312-line specification, is the most complete instance. While DESIGN.md is the deepest example, the IaC principle applies to every markdown file an agent reads — CLAUDE.md, .cursorrules, README.md, and more.
@@ -184,7 +221,9 @@ Maps to [[context-aware-tool-loading|Context-Aware Tool Loading]]:
 > - Two-tier configuration model (static vs dynamic context)
 
 > [!warning] **Thin or unverified**
-> - AGENTS.md and SOUL.md are newer conventions — less ecosystem evidence than CLAUDE.md/DESIGN.md
+> - ~~No DESIGN.md exists in this ecosystem yet — the model is based on external research, not internal practice~~ — **SUPERSEDED 2026-12-26**: the hub repo root carries a 355-line DESIGN.md (`DESIGN.md`, "Wiki Visual Design System") that agents read as binding page-structure constraints; see the evidence log [[2026-12-26-markdown-as-iac-live-companion-file-probe|Ground-truth probe 2026-12-26]]
+> - ~~SOUL.md / IDENTITY.md attributed to OpenArms personas~~ — **SUPERSEDED 2026-12-26**: OpenArms is deprecated (operator directive 2026-12-21); the live SOUL.md/IDENTITY.md instance is the OpenClaw workspace (`~/.openclaw/workspace/`)
+> - AGENTS.md and SOUL.md are newer conventions — less ecosystem evidence than CLAUDE.md/DESIGN.md (still true as of 2026-12-26, though both sister repos now ship AGENTS.md)
 > - Interaction behavior spec (animations, state transitions) — not captured in current 9-section structure
 > - Context overhead measurement — the "4,000 tokens = 3%" math is estimated, not measured
 > - DESIGN.md value as LLMs improve — does constraint engineering remain valuable when models get better at visual design?

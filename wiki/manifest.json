@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T12:26:16.095556+00:00",
+  "generated": "2026-12-26T13:10:47.288929+00:00",
   "stats": {
-    "pages": 1358,
+    "pages": 1360,
     "domains": 27,
     "sources": 350,
     "comparisons": 15,
     "relationships": 4840,
-    "tags_unique": 4698,
+    "tags_unique": 4701,
     "layers": {
       "3": 9,
       "5": 40,
@@ -43551,6 +43551,46 @@
       ]
     },
     {
+      "path": "log/2026-12-26-markdown-as-iac-live-companion-file-probe.md",
+      "slug": "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
+      "title": "Ground-truth probe 2026-12-26 \u2014 Markdown-as-IaC live companion-file evidence (DESIGN.md at repo root; OpenClaw workspace SOUL/IDENTITY/AGENTS)",
+      "type": "note",
+      "domain": "log",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "markdown-as-iac",
+        "companion-files",
+        "design-md",
+        "openclaw",
+        "ground-truth",
+        "2026-12-26"
+      ],
+      "sources": [
+        {
+          "id": "operator-directive-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 (verbatim, sacrosanct)"
+        },
+        {
+          "id": "live-probe-filesystem-2026-12-26",
+          "type": "note",
+          "file": "wiki/spine/models/agent-config/model-markdown-as-iac.md",
+          "title": "Refresh target \u2014 spine model page carrying the banner"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-26-model-weights-manifest-first-inventory.md",
       "slug": "log/2026-12-26-model-weights-manifest-first-inventory",
       "title": "First Real Model-Weights Inventory + model-weights-manifest Page (T044)",
@@ -43959,8 +43999,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T07:13:37-0500",
-      "updated": "2026-12-26T07:13:37-0500",
+      "created": "2026-12-26T07:58:37-0500",
+      "updated": "2026-12-26T07:58:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -43978,13 +44018,13 @@
     {
       "path": "log/ops/DIGEST.md",
       "slug": "log/ops/DIGEST",
-      "title": "Ops daily digest 2026-12-25",
+      "title": "Ops daily digest 2026-12-26",
       "type": "note",
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-25T08:00:00-0500",
-      "updated": "2026-12-25T08:00:00-0500",
+      "created": "2026-12-26T08:00:00-0500",
+      "updated": "2026-12-26T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46143,8 +46183,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T07:13:37-0500",
-      "updated": "2026-12-26T07:13:37-0500",
+      "created": "2026-12-26T07:58:37-0500",
+      "updated": "2026-12-26T07:58:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46537,6 +46577,29 @@
       "confidence": "high",
       "created": "2026-12-25T08:00:00-0500",
       "updated": "2026-12-25T08:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "digest",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/digest-2026-12-26.md",
+      "slug": "log/ops/reports/digest-2026-12-26",
+      "title": "Ops daily digest 2026-12-26",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-26T08:00:00-0500",
+      "updated": "2026-12-26T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -80880,7 +80943,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-12",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "model",
@@ -80901,6 +80964,18 @@
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "file": "raw/articles/voltagentawesome-design-md.md",
           "title": "VoltAgent/awesome-design-md \u2014 58 Design Systems"
+        },
+        {
+          "id": "operator-directive-openarms-deprecated",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 (verbatim, sacrosanct) \u2014 hub outdated; OpenArms deprecated"
+        },
+        {
+          "id": "live-ground-truth-companion-file-probe-2026-12-26",
+          "type": "note",
+          "file": "wiki/log/2026-12-26-markdown-as-iac-live-companion-file-probe.md",
+          "title": "Ground-truth probe 2026-12-26 \u2014 live companion-file evidence (DESIGN.md at repo root; OpenClaw workspace SOUL/IDENTITY/AGENTS)"
         }
       ],
       "layer": "spine",
@@ -86538,7 +86613,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 199,
+      "page_count": 200,
       "relationship_count": 76
     },
     "hardware": {
@@ -86550,7 +86625,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 100,
+      "page_count": 101,
       "relationship_count": 0
     },
     "agent-config": {
@@ -87778,6 +87853,7 @@
       "domains/cross-domain/agt-cascade-trio-adopt-as-substrate-unless-load-bearing-differentiator-cross-project-consolidation",
       "lessons/01_drafts/metered-programmatic-agentic-economics-is-the-2026-convergent-direction",
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "openclaw-command-center",
       "openclaw-subscription-billing-proxy-source-raw-articles-zacdcookopenclaw-billing",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
@@ -88766,6 +88842,7 @@
       "domains/cross-domain/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis",
       "domains/cross-domain/secure-tamper-proof-model-on-shared-gpu-research-synthesis",
       "lessons/03_validated/methodology-process/self-reference-drift-wiki-must-practice-its-own-teachings",
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "sources/ai-models/src-2026-05-04-custom-tailored-model-group-moe-intelligence-layer",
       "sources/cross-domain/src-2026-04-30-directive-secure-tamper-proof-model-cypher-decypher"
     ],
@@ -92809,6 +92886,7 @@
       "domains/ai-agents/patterns/design-md-pattern",
       "domains/devops/infrastructure-as-code-patterns",
       "log/2026-04-09/system/2026-04-09-ingest-awesome-design-md",
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
       "sources/tools-and-platforms/src-claude-design-md-example",
       "sources/tools-and-platforms/src-design-md-pattern-research",
@@ -99858,6 +99936,19 @@
     "t056": [
       "log/2026-12-26-harness-contract-compliance-suite"
     ],
+    "evidence-log": [
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
+    ],
+    "companion-files": [
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
+    ],
+    "ground-truth": [
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
+      "spine/references/operator-workstation-storage-tiering"
+    ],
+    "2026-12-26": [
+      "log/2026-12-26-markdown-as-iac-live-companion-file-probe"
+    ],
     "t044": [
       "log/2026-12-26-model-weights-manifest-first-inventory"
     ],
@@ -99980,6 +100071,7 @@
       "log/ops/reports/digest-2026-12-23",
       "log/ops/reports/digest-2026-12-24",
       "log/ops/reports/digest-2026-12-25",
+      "log/ops/reports/digest-2026-12-26",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -100108,7 +100200,8 @@
       "log/ops/reports/digest-2026-12-22",
       "log/ops/reports/digest-2026-12-23",
       "log/ops/reports/digest-2026-12-24",
-      "log/ops/reports/digest-2026-12-25"
+      "log/ops/reports/digest-2026-12-25",
+      "log/ops/reports/digest-2026-12-26"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -100128,7 +100221,8 @@
       "log/ops/reports/digest-2026-12-22",
       "log/ops/reports/digest-2026-12-23",
       "log/ops/reports/digest-2026-12-24",
-      "log/ops/reports/digest-2026-12-25"
+      "log/ops/reports/digest-2026-12-25",
+      "log/ops/reports/digest-2026-12-26"
     ],
     "shipped-tracker": [
       "log/ops/backlog-2026-12-09",
@@ -107615,9 +107709,6 @@
       "spine/references/operator-workstation-storage-tiering"
     ],
     "9p": [
-      "spine/references/operator-workstation-storage-tiering"
-    ],
-    "ground-truth": [
       "spine/references/operator-workstation-storage-tiering"
     ],
     "operator-workstation": [
