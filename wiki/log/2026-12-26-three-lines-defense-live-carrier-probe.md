@@ -79,3 +79,4 @@ partial), not as a faithful port.
 [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
 [[Deterministic Shell — live instance probe]]
 [[Ecosystem Feedback Loop — live carrier probe]]
+[[2026-12-27-defense-layer-progression-carrier-probe|Ground-truth probe 2026-12-27 (hub-evolve) — Lesson: Defense Layer Progression Is Expensive — carrier re-verification: sovereign-os HEAD unchanged, Line-1 carriers intact, honest negative (no doctor cycle, no correction vocabulary) holds; OpenFleet reference absent; hub partial-Line-1 claim now stale (evolution cron carrier live)]]

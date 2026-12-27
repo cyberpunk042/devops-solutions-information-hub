@@ -214,6 +214,7 @@ Key design principle: "seeing the pattern does not break the pattern — it's fo
 [[contribution-gating-cross-agent-inputs-before-work|Contribution Gating — Cross-Agent Inputs Before Work]]
 [[defense-layer-progression-is-expensive|Defense Layer Progression Is Expensive — Prevention Is Cheap, Detection and Correction Are Milestones]]
 [[enforcement-must-be-mindful-hard-blocks-need-justified-bypass|Enforcement Must Be Mindful — Hard Blocks Need Justified Bypass]]
+[[2026-12-27-defense-layer-progression-carrier-probe|Ground-truth probe 2026-12-27 (hub-evolve) — Lesson: Defense Layer Progression Is Expensive — carrier re-verification: sovereign-os HEAD unchanged, Line-1 carriers intact, honest negative (no doctor cycle, no correction vocabulary) holds; OpenFleet reference absent; hub partial-Line-1 claim now stale (evolution cron carrier live)]]
 [[harness-ownership-converges-independently-across-projects|Harness Ownership Converges Independently Across Projects]]
 [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop — Deterministic Agent Execution]]
 [[observe-fix-verify-loop|Observe-Fix-Verify Loop — The Battle-Testing Cycle for Autonomous Agent Infrastructure]]

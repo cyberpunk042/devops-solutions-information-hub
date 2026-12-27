@@ -14,8 +14,13 @@ derived_from:
   - "Model: Quality and Failure Prevention"
   - "Infrastructure Over Instructions for Process Enforcement"
 created: 2026-04-16
-updated: 2026-04-22
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
+  - id: defense-layer-progression-carrier-probe-2026-12-27
+    type: observation
+    file: wiki/log/2026-12-27-defense-layer-progression-carrier-probe.md
+    description: "Read-only 2026-12-27 carrier re-verification: sovereign-os HEAD unchanged (d9872b29); Line-1 carriers intact (zfs-commit-gate, trust-boundaries, eval-plane); honest negatives re-confirmed (no doctor-cycle crate, no TEACH/COMPACT/PRUNE/ESCALATE vocabulary); OpenFleet/OpenArms evidence base fully historical; hub partial-Line-1 claim (Evidence 3) stale — evolution-cron post-chain gate is a live detection carrier."
   - id: openarms-integration-notes
     type: file
     project: openarms
@@ -38,6 +43,17 @@ tags: [lesson, enforcement, three-lines-of-defense, adoption, cost-curve, contri
 ---
 
 # Defense Layer Progression Is Expensive
+
+> [!warning] Staleness banner — 2026-12-27 (evolution-agent, unattended)
+> This lesson froze at 2026-04-22 while its source page moved 2026-12-26 and the
+> host kept moving. Ground-truth re-verification (evidence log
+> [[2026-12-27-defense-layer-progression-carrier-probe|Defense Layer Progression — carrier re-verification probe]]):
+>
+> - **Cost-curve thesis holds.** sovereign-os HEAD is still d9872b29 (2026-12-21); the 2026-12-26 carrier map applies: Line 1 dense and live (zfs-commit-gate, trust-boundaries, gateway safety spine), Lines 2-3 structural only — no doctor cycle, no correction vocabulary (both negatives re-confirmed by direct grep 2026-12-27).
+> - **Evidence base is historical.** The OpenArms (Evidence 1) and OpenFleet (Evidence 2) figures describe projects absent from ai-workstation; OpenArms is additionally operator-deprecated 2026-12-21 (verbatim, sacrosanct): *"it still talk about openarms but that is deprecated, an old idea no longer needed"*. The measured numbers are April history; the methodology (progressive adoption, label your line) survives as transferable knowledge.
+> - **Evidence 3 is stale, in the optimistic direction.** The April claim that the hosting hub runs "LESS than Line 1" predates the unattended evolution-cron carrier: `pipeline post` as a 0-error post-chain gate + ops upkeep logs is a live detection surface. The hub today fits the lesson's own Tier-3 row (Line 1 + partial Line 2). Page text left as-is for operator review.
+>
+> All April text below is retained verbatim (adding ≠ discarding); no maturity promotion.
 
 ## Summary
 
@@ -160,6 +176,7 @@ Each requirement is individually solvable. Together they are a separate system. 
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-27-defense-layer-progression-carrier-probe|Defense Layer Progression — carrier re-verification probe (2026-12-27)]]
 - DERIVED FROM: [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
 - DERIVED FROM: [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 - BUILDS ON: [[infrastructure-over-instructions-for-process-enforcement|Principle — Infrastructure Over Instructions]]
@@ -171,6 +188,7 @@ Each requirement is individually solvable. Together they are a separate system. 
 
 ## Backlinks
 
+[[Defense Layer Progression — carrier re-verification probe (2026-12-27)]]
 [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 [[Principle — Infrastructure Over Instructions]]

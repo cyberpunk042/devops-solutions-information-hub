@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T21:26:13.710525+00:00",
+  "generated": "2026-12-27T22:10:20.982090+00:00",
   "stats": {
-    "pages": 1402,
+    "pages": 1403,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4879,
-    "tags_unique": 4744,
+    "relationships": 4883,
+    "tags_unique": 4745,
     "layers": {
       "3": 9,
       "5": 40,
@@ -24036,8 +24036,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-16",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "lesson",
         "enforcement",
@@ -24048,6 +24048,12 @@
         "openarms"
       ],
       "sources": [
+        {
+          "id": "defense-layer-progression-carrier-probe-2026-12-27",
+          "type": "observation",
+          "file": "wiki/log/2026-12-27-defense-layer-progression-carrier-probe.md",
+          "description": "Read-only 2026-12-27 carrier re-verification: sovereign-os HEAD unchanged (d9872b29); Line-1 carriers intact (zfs-commit-gate, trust-boundaries, eval-plane); honest negatives re-confirmed (no doctor-cycle crate, no TEACH/COMPACT/PRUNE/ESCALATE vocabulary); OpenFleet/OpenArms evidence base fully historical; hub partial-Line-1 claim (Evidence 3) stale \u2014 evolution-cron post-chain gate is a live detection carrier."
+        },
         {
           "id": "openarms-integration-notes",
           "type": "file",
@@ -24080,6 +24086,10 @@
         "Prevention \u2192 Detection \u2192 Correction Is a Cost Curve"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Defense Layer Progression \u2014 carrier re-verification probe (2026-12-27)"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Three Lines of Defense \u2014 Immune System for Agent Quality"
@@ -44895,6 +44905,66 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-defense-layer-progression-carrier-probe.md",
+      "slug": "log/2026-12-27-defense-layer-progression-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Lesson: Defense Layer Progression Is Expensive \u2014 carrier re-verification: sovereign-os HEAD unchanged, Line-1 carriers intact, honest negative (no doctor cycle, no correction vocabulary) holds; OpenFleet reference absent; hub partial-Line-1 claim now stale (evolution cron carrier live)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "three-lines-of-defense",
+        "defense-layer-progression",
+        "cost-curve",
+        "live-carrier",
+        "2026-12-27",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-three-lines-lesson-recarrier-2026-12-27",
+          "type": "observation",
+          "file": "crates/*/Cargo.toml + crates/sovereign-gatewayd/src/ (read-only, ~/sovereign-os)",
+          "description": "Live re-verification 2026-12-27 ~22:1x UTC: sovereign-os HEAD still d9872b29 (2026-12-21) \u2014 unchanged since the 2026-12-26 live-carrier probe, so its carrier map stands. Re-confirmed by direct grep: sovereign-zfs-commit-gate (M040, 'Every agent write goes through this gate'), sovereign-trust-boundaries (M014, 4 trust zones + A/B/C/D ladder), sovereign-eval-plane (M048, eval-gate >= 80) all present with the same descriptions. HONEST NEGATIVES re-confirmed: grep 'doctor' across crates/*/Cargo.toml returns 0 crate hits (only incidental main.rs/verify.rs source mentions) \u2014 the 30-second doctor-cycle Line-2 carrier from the lesson's OpenFleet reference still has no counterpart; grep TEACH/COMPACT/PRUNE/ESCALATE across crates/*.rs returns no correction-vocabulary carrier \u2014 Line 3 remains carried structurally (trust-boundaries sandbox demotion + sovereign-agent-loop step cap + sovereign-token-healing seam repair), not as a faithful port."
+        },
+        {
+          "id": "probe-openfleet-absent-2026-12-27",
+          "type": "observation",
+          "file": "ls ~ (read-only)",
+          "description": "2026-12-27 re-confirmation of the 2026-12-26 probe: ~/OpenFleet, ~/openfleet, ~/OpenArms, ~/openarms, ~/AICP, ~/devops-control-plane, ~/devops-expert-local-ai all absent from ai-workstation. The lesson's Evidence 2 ('OpenFleet operates at Line 3 \u2014 the reference implementation') and Evidence 1 (OpenArms at Line 1 after 5 months) are both historical records about projects no longer resident here; OpenArms additionally operator-deprecated 2026-12-21 (verbatim, sacrosanct: 'it still talk about openarms but that is deprecated, an old idea no longer needed')."
+        },
+        {
+          "id": "probe-serving-plane-2026-12-27",
+          "type": "observation",
+          "file": "/etc/sovereign-os/active-runtime-profile + curl localhost:8083/v1/models",
+          "description": "Serving plane unchanged 2026-12-27: active-runtime-profile = qwen4-nvfp4-dual-candidate; :8083 vLLM serving gpu-oracle Qwen4-35B-A3B-NVFP4, max_model_len 524288."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "Lesson \u2014 Defense Layer Progression Is Expensive"
+        },
+        {
+          "verb": "CONTEXT",
+          "target": "Three Lines of Defense \u2014 live enforcement carrier probe (2026-12-26)"
+        },
+        {
+          "verb": "CONTEXT",
+          "target": "Three Lines of Defense \u2014 Immune System for Agent Quality"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe.md",
       "slug": "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Execution Mode Edge Cases vs live wiki/config carrier: methodology.yaml carries 7 modes / 5 end-conditions; the decision page's four conventions (full-autonomous mode, skip_gates, bug-task-on-failed-gate, cost-limit-mid-stage) have NO live config carrier",
@@ -45917,8 +45987,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T16:13:38-0500",
-      "updated": "2026-12-27T16:13:38-0500",
+      "created": "2026-12-27T16:58:38-0500",
+      "updated": "2026-12-27T16:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48195,8 +48265,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T16:13:38-0500",
-      "updated": "2026-12-27T16:13:38-0500",
+      "created": "2026-12-27T16:58:38-0500",
+      "updated": "2026-12-27T16:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88909,7 +88979,7 @@
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 567
+      "relationship_count": 568
     },
     "ai-models": {
       "page_count": 58,
@@ -88956,8 +89026,8 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 226,
-      "relationship_count": 79
+      "page_count": 227,
+      "relationship_count": 82
     },
     "hardware": {
       "page_count": 1,
@@ -95979,6 +96049,7 @@
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
+      "log/2026-12-27-defense-layer-progression-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
@@ -98224,7 +98295,8 @@
     ],
     "three-lines-of-defense": [
       "lessons/01_drafts/contributed/defense-layer-progression-is-expensive",
-      "log/2026-12-26-three-lines-defense-live-carrier-probe"
+      "log/2026-12-26-three-lines-defense-live-carrier-probe",
+      "log/2026-12-27-defense-layer-progression-carrier-probe"
     ],
     "adoption": [
       "lessons/01_drafts/contributed/defense-layer-progression-is-expensive",
@@ -98237,7 +98309,8 @@
       "spine/super-model/super-model"
     ],
     "cost-curve": [
-      "lessons/01_drafts/contributed/defense-layer-progression-is-expensive"
+      "lessons/01_drafts/contributed/defense-layer-progression-is-expensive",
+      "log/2026-12-27-defense-layer-progression-carrier-probe"
     ],
     "knowledge-tooling-gap": [
       "lessons/01_drafts/contributed/first-consumer-integration-reveals-systematic-gaps-between-k"
@@ -102448,6 +102521,7 @@
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
+      "log/2026-12-27-defense-layer-progression-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-extension-system-carrier-probe",
       "log/2026-12-27-hooks-design-carrier-probe",
@@ -102485,6 +102559,7 @@
       "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe",
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
+      "log/2026-12-27-defense-layer-progression-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-hooks-design-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
@@ -102562,7 +102637,8 @@
       "log/2026-12-27-artifact-system-decisions-staleness-probe"
     ],
     "live-carrier": [
-      "log/2026-12-26-three-lines-defense-live-carrier-probe"
+      "log/2026-12-26-three-lines-defense-live-carrier-probe",
+      "log/2026-12-27-defense-layer-progression-carrier-probe"
     ],
     "tier-based-context-depth": [
       "log/2026-12-26-tier-context-depth-live-instance-probe"
@@ -102606,6 +102682,7 @@
     ],
     "2026-12-27": [
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
+      "log/2026-12-27-defense-layer-progression-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
@@ -102623,6 +102700,9 @@
       "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
       "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
       "sources/ecosystem-projects/src-openarms-openfleet-scan-2026-04-12"
+    ],
+    "defense-layer-progression": [
+      "log/2026-12-27-defense-layer-progression-carrier-probe"
     ],
     "methodology-yaml": [
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
@@ -111653,6 +111733,12 @@
       ]
     },
     {
+      "target": "Defense Layer Progression \u2014 carrier re-verification probe",
+      "referenced_by": [
+        "Defense Layer Progression Is Expensive \u2014 Prevention Is Cheap, Detection and Correction Are Milestones"
+      ]
+    },
+    {
       "target": "Design tokens",
       "referenced_by": [
         "VoltAgent/awesome-design-md"
@@ -112691,6 +112777,12 @@
       "target": "Lesson \u2014 Declarations Are Aspirational Until Infrastructure Verifies Them",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-16): Portability Audit and Fix Absolute Paths \u2014 Machine-Specific Config in VCS Is an Aspirational Portability Claim"
+      ]
+    },
+    {
+      "target": "Lesson \u2014 Defense Layer Progression Is Expensive",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Lesson: Defense Layer Progression Is Expensive \u2014 carrier re-verification: sovereign-os HEAD unchanged, Line-1 carriers intact, honest negative (no doctor cycle, no correction vocabulary) holds; OpenFleet reference absent; hub partial-Line-1 claim now stale (evolution cron carrier live)"
       ]
     },
     {
@@ -115350,6 +115442,12 @@
       "referenced_by": [
         "The pre-write hook prevents operator-Claude from racing the running agent on backlog files",
         "Agents take small unauthorized scope expansions when the change is a 'clean win'"
+      ]
+    },
+    {
+      "target": "Three Lines of Defense \u2014 live enforcement carrier probe",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Lesson: Defense Layer Progression Is Expensive \u2014 carrier re-verification: sovereign-os HEAD unchanged, Line-1 carriers intact, honest negative (no doctor cycle, no correction vocabulary) holds; OpenFleet reference absent; hub partial-Line-1 claim now stale (evolution cron carrier live)"
       ]
     },
     {
