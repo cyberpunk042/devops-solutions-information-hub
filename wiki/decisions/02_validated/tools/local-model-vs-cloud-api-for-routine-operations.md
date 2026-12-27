@@ -15,17 +15,58 @@ derived_from:
   - "Knowledge Evolution Pipeline"
 reversibility: easy
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-26
+last_reviewed: 2026-12-26
+authorship_note: "2026-12-26 ground-truth staleness banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
   - id: src-aicp-local
     type: documentation
     project: aicp
     path: CLAUDE.md
     title: AICP — Local Project Documentation
+  - id: probe-local-vs-cloud-staleness-2026-12-26
+    type: observation
+    file: wiki/log/2026-12-26-local-vs-cloud-decision-staleness-probe.md
+    title: "Evidence Log — Local-vs-Cloud Decision Page Staleness Probe (2026-12-26)"
 tags: [aicp, localai, claude, routing, local-first, cost-optimization, backend-selection, complexity-scoring, wiki-pipeline]
 ---
 
 # Decision — Local Model vs Cloud API for Routine Operations
+
+> [!warning] Ground-truth staleness banner — 2026-12-26
+> The **principle** of this decision survives; the **mechanism** it names no longer
+> exists on ai-workstation (read-only probe, evidence log:
+> [[2026-12-26-local-vs-cloud-decision-staleness-probe|Local-vs-Cloud Decision Page
+> Staleness Probe]]):
+> - **AICP + LocalAI are not on this box** — no `~/AICP` repo, no LocalAI process,
+>   and the `--backend aicp` default endpoint (`:8090`) now answers as the
+>   sovereign-os **master-dashboard read-only service**, which rejects
+>   `POST /v1/chat/completions`. The "AICP dual-backend setup" and
+>   thorough/fleet-light profile machinery described below are historical project
+>   record (consistent with the 2026-12-21 OpenArms/OpenFleet ecosystem banners).
+> - **The live carrier of the local/cloud split is the sovereign-os serving
+>   plane** (active profile `qwen4-nvfp4-dual-candidate`): `:8081` BitNet
+>   b1.58-2B GGUF (mechanical tier), `:8082` gpu-logic Qwen4-35B-A3B GGUF,
+>   `:8083` gpu-oracle Qwen4-35B-A3B-NVFP4 (vLLM, 524288 ctx), `:8084/:8085`
+>   BGE embed/rerank, aggregated by the `:8080` router-engine (chat/completions
+>   → 200). The hub's own `pipeline evolve --backend openai` targets that plane
+>   (`OpenAIBackend`, default `http://localhost:8080/v1`; pass a real served
+>   alias such as `gpu-oracle` via `WIKI_LLM_MODEL` rather than the default
+>   `gpt-4`). `--backend aicp` today only reaches the same plane *accidentally*,
+>   via AICPBackend's silent fallback — not the complexity router this decision
+>   describes.
+> - **April-era details retained verbatim below** (adding ≠ discarding): the
+>   Gemma4/hermes/LocalAI model rosters and the "8GB→19GB VRAM" hardware note are
+>   2026-04 project memory; `/mnt/vault/models` (23 entries, 2026-12-26) contains
+>   neither Gemma nor hermes.
+> - **What still holds**: route mechanical, validator-gated work to the cheap
+>   local tier; keep reasoning-heavy synthesis on a capable backend (cloud
+>   harness or gpu-oracle); never let silently-unvalidated generated content
+>   reach maturity without the human review gate. Reversibility remains easy —
+>   and now purely via the sovereign-os serving plane + hub backend flags, not
+>   AICP profiles. Activation of any new routing doctrine is left to operator
+>   review (this lane does not reverse or re-author decisions).
+
 ## Summary
 
 For routine wiki and devops operations, use local models (LocalAI/AICP) for mechanical, deterministic, and output-validatable tasks; use Claude (cloud API) for reasoning-heavy synthesis, evolution, and cross-referencing tasks. AICP's complexity-scoring router is the production mechanism that operationalizes this split — it routes automatically based on task signals rather than requiring manual backend selection per invocation.
@@ -100,6 +141,7 @@ The one risk: if local model quality issues produce a batch of subtly incorrect 
 - DERIVED FROM: [[aicp|AICP]]
 - DERIVED FROM: [[local-llm-quantization|Local LLM Quantization]]
 - DERIVED FROM: [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]
+- VERIFIED AGAINST (2026-12-26 probe): [[2026-12-26-local-vs-cloud-decision-staleness-probe|Evidence Log — Local-vs-Cloud Decision Page Staleness Probe (2026-12-26)]]
 - RELATES TO: [[openfleet|OpenFleet]]
 - RELATES TO: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 - ENABLES: [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]
