@@ -9,8 +9,12 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-12-21
-updated: 2026-12-26
+updated: 2026-12-27
 sources:
+  - id: probe-serving-plane-2026-12-27
+    type: observation
+    file: wiki/log/2026-12-27-serving-plane-reboot-probe.md
+    description: "Read-only probe 2026-12-27 13:0x UTC: serving plane unchanged; correction — current pids 5656/5658/5660/5711/5713 date from the 2026-12-25 17:51 boot, not the 2026-12-24 09:02 boot; repo/vault/profile state unchanged."
   - id: sovereign-os-repo-live-2026-12-21
     type: observation
     project: sovereign-os
@@ -172,6 +176,24 @@ sha `a1f2f1c7`, 18,831 dl — the vault pulse artifact matches the repo
 file-for-file); evidence
 [[2026-12-26-bitnet-gguf-repo-and-serving-plane-probe|BitNet GGUF repo +
 serving-plane probe (2026-12-26)]].
+
+**Re-verification 2026-12-27 (evolution-agent, on the box):** serving plane
+unchanged from the 2026-12-24/25/26 rows — all five tiers still the same
+processes, `/v1/models` answers BitNet / gpu-logic / gpu-oracle Qwen4 NVFP4
+(524288 ctx) / BGE-M3 / bge-reranker; `/etc/sovereign-os/active-runtime-profile`
+still `qwen4-nvfp4-dual-candidate`; three-card fleet unchanged (nvidia-smi);
+~/sovereign-os HEAD still d9872b29; `profiles/orchestration/` still 31 YAMLs
+(5 untracked, incl. the staged-not-activated `gemma4-dual-agent-candidate`);
+vault unchanged (23 entries, no Gemma4 dir, Bonsai 2.5 files untouched,
+`Ternary-Bonsai-27B-dspark` retirement still queued). **One correction:** the
+pids listed in the 2026-12-26 row above (5656/5658/5660/5711/5713) are still
+current, but they **started Fri 2026-12-25 17:51:5x with the host boot**
+(`who -b` / `uptime -s`: 2026-12-25 17:51), not 2026-12-24 09:02 — the
+"started 2026-12-24 09:02" label belongs to the previous boot generation
+(the 2026-12-25 17:51 boot was already noted in the BitNet GGUF probe's
+source line). Evidence:
+[[2026-12-27-serving-plane-reboot-probe|Serving-plane reboot probe
+(2026-12-27)]].
 
 **Standing rule: "what is serving" ≠ "what is good."** As of the late
 2026-12-21 re-verification the serving plane has already converged toward the

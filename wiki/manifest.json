@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T12:26:53.777221+00:00",
+  "generated": "2026-12-27T13:10:55.621356+00:00",
   "stats": {
-    "pages": 1392,
+    "pages": 1394,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
     "relationships": 4869,
-    "tags_unique": 4738,
+    "tags_unique": 4739,
     "layers": {
       "3": 9,
       "5": 40,
@@ -14498,7 +14498,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -14514,6 +14514,12 @@
         "live-ground-truth"
       ],
       "sources": [
+        {
+          "id": "probe-serving-plane-2026-12-27",
+          "type": "observation",
+          "file": "wiki/log/2026-12-27-serving-plane-reboot-probe.md",
+          "description": "Read-only probe 2026-12-27 13:0x UTC: serving plane unchanged; correction \u2014 current pids 5656/5658/5660/5711/5713 date from the 2026-12-25 17:51 boot, not the 2026-12-24 09:02 boot; repo/vault/profile state unchanged."
+        },
         {
           "id": "sovereign-os-repo-live-2026-12-21",
           "type": "observation",
@@ -45021,6 +45027,40 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-serving-plane-reboot-probe.md",
+      "slug": "log/2026-12-27-serving-plane-reboot-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 serving plane unchanged across 2026-12-25 17:51 boot; current-process start-date correction",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "sovereign-os",
+        "serving-plane",
+        "2026-12-27",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "live-probe-ai-workstation-2026-12-27",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os + ps + gateway /v1/models :8081-:8085 + /mnt/vault/models + nvidia-smi (read-only)",
+          "description": "Read-only host probe 2026-12-27 13:0x UTC: system boot 2026-12-25 17:51; five serving processes all started Fri Dec 25 17:51:5x (pids 5656/5658/5660/5711/5713); /v1/models answers BitNet / gpu-logic / gpu-oracle Qwen4 NVFP4 (524288 ctx) / BGE-M3 / bge-reranker; active-runtime-profile qwen4-nvfp4-dual-candidate; vault 23 entries (Bonsai 2.5 7.2G+7.4G+595M, dspark dir mtime 2026-09-11); three-card fleet unchanged; ~/sovereign-os HEAD d9872b29; profiles/orchestration 31 YAMLs (5 untracked incl. gemma4-dual-agent-candidate + 4 qwen4/codernext candidates)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-stage-gate-operational-carrier-probe.md",
       "slug": "log/2026-12-27-stage-gate-operational-carrier-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Stage-Gate Operational Decisions vs live carriers: the one-commit-per-stage + stage-vocabulary protocol carrier is LIVE in .claude/rules/methodology.md and matches methodology.yaml; max_stage_retries=2 + valid_promotions are live config; the decision's 'lint extension comparing artifacts paths against filesystem' was never built; no code enforces simple-average readiness propagation or epic review ceiling",
@@ -45470,8 +45510,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T07:13:38-0500",
-      "updated": "2026-12-27T07:13:38-0500",
+      "created": "2026-12-27T07:58:38-0500",
+      "updated": "2026-12-27T07:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -45489,13 +45529,13 @@
     {
       "path": "log/ops/DIGEST.md",
       "slug": "log/ops/DIGEST",
-      "title": "Ops daily digest 2026-12-26",
+      "title": "Ops daily digest 2026-12-27",
       "type": "note",
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T08:00:00-0500",
-      "updated": "2026-12-26T08:00:00-0500",
+      "created": "2026-12-27T08:00:00-0500",
+      "updated": "2026-12-27T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -47748,8 +47788,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T07:13:38-0500",
-      "updated": "2026-12-27T07:13:38-0500",
+      "created": "2026-12-27T07:58:38-0500",
+      "updated": "2026-12-27T07:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48165,6 +48205,29 @@
       "confidence": "high",
       "created": "2026-12-26T08:00:00-0500",
       "updated": "2026-12-26T08:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "digest",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/digest-2026-12-27.md",
+      "slug": "log/ops/reports/digest-2026-12-27",
+      "title": "Ops daily digest 2026-12-27",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-27T08:00:00-0500",
+      "updated": "2026-12-27T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88439,7 +88502,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 219,
+      "page_count": 220,
       "relationship_count": 79
     },
     "hardware": {
@@ -88451,7 +88514,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 104,
+      "page_count": 105,
       "relationship_count": 0
     },
     "agent-config": {
@@ -91232,6 +91295,7 @@
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
+      "log/2026-12-27-serving-plane-reboot-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-21",
@@ -95430,6 +95494,7 @@
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
@@ -101894,6 +101959,7 @@
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "spine/references/model-weights-manifest"
@@ -101924,6 +101990,7 @@
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe"
     ],
@@ -102013,6 +102080,7 @@
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe"
     ],
@@ -102075,6 +102143,9 @@
     ],
     "maintainence-automation": [
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
+    ],
+    "serving-plane": [
+      "log/2026-12-27-serving-plane-reboot-probe"
     ],
     "epic-review": [
       "log/2026-12-27-stage-gate-operational-carrier-probe"
@@ -102202,6 +102273,7 @@
       "log/ops/reports/digest-2026-12-24",
       "log/ops/reports/digest-2026-12-25",
       "log/ops/reports/digest-2026-12-26",
+      "log/ops/reports/digest-2026-12-27",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -102335,7 +102407,8 @@
       "log/ops/reports/digest-2026-12-23",
       "log/ops/reports/digest-2026-12-24",
       "log/ops/reports/digest-2026-12-25",
-      "log/ops/reports/digest-2026-12-26"
+      "log/ops/reports/digest-2026-12-26",
+      "log/ops/reports/digest-2026-12-27"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -102356,7 +102429,8 @@
       "log/ops/reports/digest-2026-12-23",
       "log/ops/reports/digest-2026-12-24",
       "log/ops/reports/digest-2026-12-25",
-      "log/ops/reports/digest-2026-12-26"
+      "log/ops/reports/digest-2026-12-26",
+      "log/ops/reports/digest-2026-12-27"
     ],
     "shipped-tracker": [
       "log/ops/backlog-2026-12-09",
