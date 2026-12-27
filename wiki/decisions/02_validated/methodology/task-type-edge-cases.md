@@ -15,12 +15,48 @@ derived_from:
   - "Methodology Framework"
 reversibility: easy
 created: 2026-04-10
-updated: 2026-04-13
-sources: []
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: probe-task-type-edge-cases-2026-12-27
+    type: wiki
+    file: wiki/log/2026-12-27-task-type-edge-cases-carrier-probe.md
+    title: "Ground-truth probe 2026-12-27 — spike separation LIVE via research model; semi-autonomous gating LIVE; parallel-board duality now one-sided (OpenFleet retired 2026-12-26)"
+    ingested: 2026-12-27
 tags: [task-types, spike, type-evolution, mid-execution, design-decisions]
 ---
 
 # Decision — Task Type Edge Cases
+
+> [!warning] Staleness review banner — 2026-12-27 (evolution-agent, layered not destructive)
+> All four decisions HOLD interpretively; probe evidence:
+> [[2026-12-27-task-type-edge-cases-carrier-probe|config-carrier probe]].
+> Carrier status today:
+> 1. **Spike separation — LIVE.** The live `research` model in
+>    `wiki/config/methodology.yaml` forbids `[code-file, test-file]` in both
+>    stages, caps readiness at 50, and `composition_rules` chains
+>    `research: [feature-development, refactor]` — the knowledge→implementation
+>    separation is config-encoded. The rejected spike+implement compound type
+>    was never built. The April word "spike" survives only as a
+>    `tools/gateway.py` help-text alias onto `research`.
+> 2. **Type mutation untested at scale.** All 36 live backlog tasks are
+>    `task_type: task`; no task has ever changed type mid-execution on this
+>    wiki, so decision 1's separation rule has faced zero real pressure.
+> 3. **Async gating — mechanism LIVE, convention half-carried.**
+>    `modes:` carries `semi-autonomous` (human_review: true) verbatim, but the
+>    wiki's only blocked task (T001, 2026-04-09) has `status: blocked` with no
+>    `blocked_by` note — the full convention has never been exercised
+>    end-to-end. T001's own premise ("19GB VRAM upgrade pending") is stale —
+>    the fleet has been 3-card with a resident RTX 4090 since the 2026-12-26
+>    hardware probe (operator-review staleness, not a lane action).
+> 4. **Parallel boards — now one-sided.** No Plane process/service/crontab and
+>    `~/openfleet` absent on ai-workstation; the 2026-12-26
+>    sister-projects.yaml annotation records OpenFleet retired as an ecosystem
+>    member. The wiki-backlog pole carries the whole system; the decision's
+>    "keep both" rationale describes an architecture whose second board is
+>    gone. Re-authorization is operator review — no text on this page is
+>    reversed. All April text below retained verbatim (adding ≠ discarding).
+
 ## Summary
 
 Four open questions from the Task Type Artifact Matrix and Wiki Backlog Pattern pages — what happens when tasks change type mid-execution, whether spike+implement should exist, how to migrate from external boards, and how to handle async human gating.
@@ -92,6 +128,7 @@ All easy. Adding a spike+implement type later is additive. Migrating from parall
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-27-task-type-edge-cases-carrier-probe|Ground-truth probe 2026-12-27 — config-carrier check]]
 - DERIVED FROM: [[task-type-artifact-matrix|Task Type Artifact Matrix]]
 - DERIVED FROM: [[wiki-backlog-pattern|Wiki Backlog Pattern]]
 - BUILDS ON: [[stage-gate-methodology|Stage-Gate Methodology]]
@@ -100,6 +137,7 @@ All easy. Adding a spike+implement type later is additive. Migrating from parall
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-27 — config-carrier check]]
 [[task-type-artifact-matrix|Task Type Artifact Matrix]]
 [[wiki-backlog-pattern|Wiki Backlog Pattern]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
