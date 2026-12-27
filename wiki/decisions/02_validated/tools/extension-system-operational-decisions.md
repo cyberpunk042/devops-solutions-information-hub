@@ -15,12 +15,48 @@ derived_from:
   - "Harness Engineering"
 reversibility: easy
 created: 2026-04-10
-updated: 2026-04-13
-sources: []
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: probe-extension-system-2026-12-27
+    type: wiki
+    file: wiki/log/2026-12-27-extension-system-carrier-probe.md
+    title: "Ground-truth probe 2026-12-27 — composition LIVE; R01/R04 pair never landed (rich hook machinery exists without them); Changelog convention declared-but-unexercised; agentskills.io spec confirmed live"
+    ingested: 2026-12-27
 tags: [skills, hooks, versioning, composition, harness, python-hooks, design-decisions]
 ---
 
 # Decision — Extension System Operational Decisions
+
+> [!warning] Staleness review banner — 2026-12-27 (evolution-agent, layered not destructive)
+> Probe evidence: [[2026-12-27-extension-system-carrier-probe|carrier probe 2026-12-27]].
+> 1. **Composition via shared CLIs — LIVE.** `skills/wiki-agent/skill.md` still
+>    composes by invoking `python3 -m tools.pipeline` — the decision's own cited
+>    pattern, verbatim-true eight months later.
+> 2. **R01/R04 Python hooks — machinery LIVE, named pair NEVER LANDED.** No
+>    `safety.py`/`review-gate.py` exist; `~/.claude/hooks/` is absent. But the hub
+>    carries 8 project-level hooks wired in `.claude/settings.json` (incl.
+>    `pre-bash.sh`, exit-2 block + REASON bypass) — the implementation *pattern* the
+>    decision named is proven; the two named safety rules are still Level-0
+>    convention (`.claude/rules/work-mode.md` lists dangerous git ops for operator
+>    confirmation), not Level-2 enforcement. Implementation intent unexecuted.
+> 3. **CHANGELOG versioning — declared but never exercised.** Zero `## Changelog`
+>    sections across the 5 hub skills; the 16 user-level synced skills carry
+>    `updatedAt` metadata via manifest.json — an external sync layer already does
+>    versioning, strengthening the "don't invent a wiki-specific solution" rationale.
+>    The "wait for agentskills.io" wait is partially resolved: the spec is confirmed
+>    live (https://agentskills.io/home, fetched 2026-12-27 — open SKILL.md folder
+>    format; no package-manager/semver layer observed). The 20+-skills revisit
+>    trigger has NOT fired on its shared-across-projects leg.
+> 4. **Compliance reframe stands**, with one real graduation example: `pre-bash.sh`
+>    cites "CLAUDE.md Hard Rule 1" and enforces it at hook level — the exact
+>    Level-0→Level-2 promotion the reframe predicts.
+> Ecosystem-scale premise drifted DOWN, not up: sister-projects.yaml's 7 entries now
+> carry 4 deprecated/historical (openarms 2026-12-21, openfleet + aicp 2026-12-26)
+> leaving 3 non-deprecated — the April "4 projects, grow to 10+" assumption missed
+> in the opposite direction. All April text below retained verbatim (adding ≠
+> discarding).
+
 ## Summary
 
 Four open questions about the Claude Code extension system — skill versioning, skill composition, and whether this ecosystem should implement harness-style Python hooks. Cross-referencing the Skills Architecture Patterns comparison, the Hooks Lifecycle Architecture, and the Harness Engineering guardrail rule catalog.
@@ -92,6 +128,7 @@ All easy. CHANGELOG sections are additive. CLI-based composition doesn't preclud
 - RELATES TO: [[claude-code-best-practices|Claude Code Best Practices]]
 - RELATES TO: [[skills-architecture-patterns|Skills Architecture Patterns]]
 - RELATES TO: [[hooks-design-decisions|Decision — Hooks Design Decisions]]
+- EVIDENCED BY: [[2026-12-27-extension-system-carrier-probe|Ground-truth probe 2026-12-27 — extension system decisions vs live carriers]]
 
 ## Backlinks
 
@@ -101,3 +138,4 @@ All easy. CHANGELOG sections are additive. CLI-based composition doesn't preclud
 [[claude-code-best-practices|Claude Code Best Practices]]
 [[skills-architecture-patterns|Skills Architecture Patterns]]
 [[hooks-design-decisions|Decision — Hooks Design Decisions]]
+[[Ground-truth probe 2026-12-27 — extension system decisions vs live carriers]]

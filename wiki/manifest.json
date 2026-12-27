@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T10:10:50.534511+00:00",
+  "generated": "2026-12-27T10:56:41.085217+00:00",
   "stats": {
-    "pages": 1388,
+    "pages": 1389,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4866,
-    "tags_unique": 4733,
+    "relationships": 4867,
+    "tags_unique": 4734,
     "layers": {
       "3": 9,
       "5": 40,
@@ -11643,8 +11643,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-10",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "skills",
         "hooks",
@@ -11654,7 +11654,15 @@
         "python-hooks",
         "design-decisions"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-extension-system-2026-12-27",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-27-extension-system-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-27 \u2014 composition LIVE; R01/R04 pair never landed (rich hook machinery exists without them); Changelog convention declared-but-unexercised; agentskills.io spec confirmed live",
+          "ingested": "2026-12-27"
+        }
+      ],
       "layer": 6,
       "maturity": "growing",
       "derived_from": [
@@ -11690,6 +11698,10 @@
         {
           "verb": "RELATES TO",
           "target": "Decision \u2014 Hooks Design Decisions"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 extension system decisions vs live carriers"
         }
       ]
     },
@@ -44599,6 +44611,46 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-extension-system-carrier-probe.md",
+      "slug": "log/2026-12-27-extension-system-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 \u2014 Extension System Operational Decisions vs live carriers",
+      "type": "note",
+      "domain": "knowledge-systems",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "decision-carrier",
+        "skills",
+        "hooks",
+        "versioning",
+        "composition",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-extension-system-2026-12-27",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "read-only sweep \u2014 ~/.claude (skills/synced, hooks, settings.json), hub .claude/ (hooks, rules, commands, settings.json), wiki/config/sister-projects.yaml, agentskills.io (web_fetch 2026-12-27)",
+          "description": "Read-only carrier probe for the April extension-system decision: skill versioning, skill composition, R01/R04 Python hooks, compliance reframing."
+        },
+        {
+          "id": "extension-system-operational-decisions",
+          "type": "wiki",
+          "file": "wiki/decisions/02_validated/tools/extension-system-operational-decisions.md"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-mcp-vs-cli-carrier-probe.md",
       "slug": "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: MCP vs CLI for Tool Integration vs live carriers: CLI+Skills default LIVE and strengthened (CLAUDE.md routes every routine op CLI-or-MCP, routing.md calls the 28-tool MCP catalog 'deferred'); MCP server code exists (28 @server.tool decorators) but research-wiki MCP was NEVER registered on ai-workstation (.mcp.json absent, template points at a .venv this host forbids); planned NotebookLM/Obsidian MCP wrappers never landed",
@@ -45310,8 +45362,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T04:58:38-0500",
-      "updated": "2026-12-27T04:58:38-0500",
+      "created": "2026-12-27T05:43:38-0500",
+      "updated": "2026-12-27T05:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -47541,8 +47593,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T04:58:38-0500",
-      "updated": "2026-12-27T04:58:38-0500",
+      "created": "2026-12-27T05:43:38-0500",
+      "updated": "2026-12-27T05:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88185,7 +88237,7 @@
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 560
+      "relationship_count": 561
     },
     "ai-models": {
       "page_count": 58,
@@ -88224,7 +88276,7 @@
       "relationship_count": 8
     },
     "knowledge-systems": {
-      "page_count": 40,
+      "page_count": 41,
       "relationship_count": 214
     },
     "build-pipeline": {
@@ -89982,6 +90034,7 @@
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-12-12-claude-code-hook-stamp-bug-cached-settings-local-hot-reload",
       "log/2026-12-23-opencode-skill-format",
+      "log/2026-12-27-extension-system-carrier-probe",
       "patterns/03_validated/enforcement/enforcement-hook-patterns",
       "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
       "sources/claude-code/src-claude-code-hook-stamp-bug-settings-cache-vs-local-hot-reload",
@@ -90026,6 +90079,7 @@
       "lessons/03_validated/tools-architecture/skills-architecture-is-dominant-extension-pattern",
       "log/2026-04-09/system/2026-04-09-directive-record-process-skills-supermodel",
       "log/2026-12-23-opencode-skill-format",
+      "log/2026-12-27-extension-system-carrier-probe",
       "log/user-directive-mcp-cost-analysis",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
@@ -93454,7 +93508,8 @@
       "decisions/02_validated/methodology/methodology-framework-design-decisions",
       "decisions/02_validated/tools/extension-system-operational-decisions",
       "domains/ai-agents/patterns/hooks-lifecycle-architecture",
-      "domains/cross-domain/model-composition-rules"
+      "domains/cross-domain/model-composition-rules",
+      "log/2026-12-27-extension-system-carrier-probe"
     ],
     "backend-ai-platform-python": [
       "decisions/00_inbox/4-tier-router-with-profiles",
@@ -93958,7 +94013,8 @@
       "decisions/02_validated/methodology/methodology-framework-design-decisions",
       "decisions/02_validated/tools/extension-system-operational-decisions",
       "decisions/02_validated/tools/per-role-command-design-decisions",
-      "domains/cross-domain/methodology-evolution-protocol"
+      "domains/cross-domain/methodology-evolution-protocol",
+      "log/2026-12-27-extension-system-carrier-probe"
     ],
     "meta-methodology": [
       "decisions/02_validated/methodology/methodology-framework-design-decisions",
@@ -101665,6 +101721,7 @@
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
+      "log/2026-12-27-extension-system-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
@@ -101722,7 +101779,8 @@
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
-      "log/2026-12-27-artifact-system-decisions-staleness-probe"
+      "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-27-extension-system-carrier-probe"
     ],
     "wikiops": [
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe"
@@ -101786,6 +101844,9 @@
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe"
+    ],
+    "decision-carrier": [
+      "log/2026-12-27-extension-system-carrier-probe"
     ],
     "carrier-probe": [
       "log/2026-12-27-mcp-vs-cli-carrier-probe"
@@ -111564,6 +111625,12 @@
         "Decision \u2014 Execution Mode Edge Cases",
         "Decision \u2014 Methodology Framework Design Decisions",
         "Decision \u2014 Task Type Edge Cases"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-27 \u2014 extension system decisions vs live carriers",
+      "referenced_by": [
+        "Decision \u2014 Extension System Operational Decisions"
       ]
     },
     {
