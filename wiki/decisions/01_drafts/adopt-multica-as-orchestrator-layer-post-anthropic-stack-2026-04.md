@@ -198,9 +198,9 @@ This decision affects:
 ## Backlinks
 
 [[src-multica-managed-agents-platform|Multica Synthesis]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[post-anthropic-stack-3-layer-assembly-multica-aicp-3090|Post-Anthropic 3-Layer Stack Epic]]
-[[Milestone — Post-Anthropic Self-Autonomous Stack]]
+[[post-anthropic-self-autonomous-stack|Milestone — Post-Anthropic Self-Autonomous Stack]]
 [[Trust-Layer Epic (2026-04-30)]]
 [[ai-model-provider-harness-decision-matrix-2026|AI Decision Matrix 2026]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]

@@ -208,9 +208,9 @@ The wiki side of the post-Anthropic 3-layer stack is now **substantially complet
 ## Backlinks
 
 [[2026-04-27 Post-FINAL-Handoff Session Log]]
-[[Epic — Post-Anthropic 3-Layer Stack Assembly]]
+[[post-anthropic-stack-3-layer-assembly-multica-aicp-3090|Epic — Post-Anthropic 3-Layer Stack Assembly]]
 [[Learning Path — 3-Layer Stack]]
-[[Saturation Lesson]]
+[[saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work|Saturation Lesson]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
-[[Milestone — Post-Anthropic Self-Autonomous Stack]]
+[[post-anthropic-self-autonomous-stack|Milestone — Post-Anthropic Self-Autonomous Stack]]

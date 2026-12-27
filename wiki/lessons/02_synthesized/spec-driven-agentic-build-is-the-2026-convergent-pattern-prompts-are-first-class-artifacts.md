@@ -6,6 +6,7 @@ aliases:
   - "2026 Convergent Build Pattern"
   - "Structured Specs Beat Ad-Hoc Chat"
   - "First-Class Prompt Artifacts Lesson"
+  - "Spec-Driven Convergence Lesson"
 type: lesson
 domain: cross-domain
 layer: 4
@@ -13,7 +14,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-05-04
-updated: "2026-05-09"
+updated: "2026-12-27"
 last_reviewed: "2026-05-09"
 derived_from:
   - "Synthesis — Structured Prompt-Driven Development (SPDD) — Thoughtworks (Fowler)"
@@ -291,7 +292,7 @@ The pattern is **scale-adaptive**: the same core mechanism works at solo/freelan
 [[Fowler SPDD Synthesis]]
 [[Model — Markdown as IaC]]
 [[Schema Is the Real Product]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]

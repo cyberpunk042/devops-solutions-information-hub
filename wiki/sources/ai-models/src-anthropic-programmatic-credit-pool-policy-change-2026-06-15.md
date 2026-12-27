@@ -196,5 +196,5 @@ The Per-Project Assistant strategy treats this as a **resource-capture opportuni
 [[2026-05-09 Operator Directive (verbatim)]]
 [[Lesson — Anti-Vendor-Lock-In as empirical claim]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]
-[[Milestone — Post-Anthropic Self-Autonomous Stack]]
+[[post-anthropic-self-autonomous-stack|Milestone — Post-Anthropic Self-Autonomous Stack]]
 [[Custom-Tailored Senior-Engineer-Tier Model Group Concept]]

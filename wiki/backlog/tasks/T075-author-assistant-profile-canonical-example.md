@@ -95,4 +95,4 @@ Author the tailored profile for this project (the research wiki) (this project) 
 
 [[E024-M003 — this project Profile]]
 [[T071 — Profile Schema]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]

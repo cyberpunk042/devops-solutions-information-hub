@@ -4,13 +4,14 @@ aliases:
   - "RLM-Qwen3-8B vs Qwen3.6-27B"
   - "Tier-0 Long-Context Candidate Comparison"
   - "Comparison — Tier-0 RLM vs Dense"
+  - "Tier-0 Candidate Comparison"
 type: comparison
 domain: tools-integration
 status: synthesized
 confidence: high
 maturity: seed
 created: 2026-04-27
-updated: 2026-12-26
+updated: 2026-12-27
 last_reviewed: 2026-12-26
 sources:
   - id: hardware-fleet-probe-2026-12-26
@@ -236,7 +237,7 @@ This is the [3-layer defense](../sources/tools-integration/src-prime-intellect-p
 
 ## Backlinks
 
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[Qwen3.6-27B Dense Beats 397B MoE]]
 [[Qwen3.6-27B at 2-bit, 26 Tool Calls]]

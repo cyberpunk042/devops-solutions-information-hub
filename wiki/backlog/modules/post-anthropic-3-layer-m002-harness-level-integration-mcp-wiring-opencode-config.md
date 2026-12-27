@@ -208,7 +208,7 @@ This module closes the **harness-level integration gap** that M001's `custom_env
 
 ## Backlinks
 
-[[Epic — Post-Anthropic 3-Layer Stack Assembly]]
+[[post-anthropic-stack-3-layer-assembly-multica-aicp-3090|Epic — Post-Anthropic 3-Layer Stack Assembly]]
 [[M001 — `custom_env` Mechanism]]
 [[src-multica-managed-agents-platform|Multica Synthesis]]
 [[src-opencode-harness-features|OpenCode Synthesis]]

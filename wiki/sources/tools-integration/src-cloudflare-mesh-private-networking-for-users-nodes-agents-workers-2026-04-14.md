@@ -186,7 +186,7 @@ Cloudflare announced **Cloudflare Mesh on 2026-04-14** during Agents Week 2026 â
 
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[VentureBeat Agent-Integration-Layer Synthesis]]
 [[src-multica-managed-agents-platform|Multica Synthesis]]
 [[src-cloudflare-markdown-for-agents-content-negotiation-80-percent-token-reduction-2026-02|Cloudflare Markdown for Agents Synthesis]]

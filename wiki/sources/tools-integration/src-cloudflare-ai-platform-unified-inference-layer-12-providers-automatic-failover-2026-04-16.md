@@ -231,7 +231,7 @@ Per the [SubQuadratic + AnythingLLM Synthesis](src-subquadratic-subq-12m-context
 
 ## Backlinks
 
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[src-cloudflare-mesh-private-networking-for-users-nodes-agents-workers-2026-04-14|Cloudflare Mesh Synthesis]]

@@ -6,6 +6,7 @@ aliases:
   - "Lesson — Saturation Declarations P4"
   - "Hard Rule 11 Lesson"
   - "Saturation Verification Lesson"
+  - "Saturation Lesson"
 type: lesson
 domain: cross-domain
 layer: 4
@@ -13,7 +14,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-04-27
-updated: 2026-04-27
+updated: 2026-12-27
 last_reviewed: 2026-04-27
 derived_from:
   - "Declarations Are Aspirational Until Infrastructure Verifies Them"
@@ -223,6 +224,6 @@ The lesson generalizes [Hard Rule #11](../../log/2026-04-27-final-session-end-ha
 [[Handoff #14 — S1 Close]]
 [[Handoff #15 — S2 Continuation Close]]
 [[FINAL Handoff]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]
 [[methodology-system-map|Methodology System Map]]

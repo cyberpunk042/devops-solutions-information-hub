@@ -14,7 +14,7 @@ readiness: 10
 stages_completed: []
 artifacts: []
 created: 2026-05-04
-updated: 2026-05-04
+updated: 2026-12-27
 sources:
   - id: operator-directive-2026-05-04-root-prep
     type: directive

@@ -221,7 +221,7 @@ Each layer reinforces the others. Standards says HOW; Model names + positions; I
 
 [[model-per-project-assistant-profile|Model — Per-Project Assistant Profile]]
 [[per-project-assistant-profile-standards|Per-Project Assistant Profile Standards]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[Concept — Declarative Agent Programming Spectrum]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle 2 — Structured Context Governs Agent Behavior]]

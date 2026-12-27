@@ -68,4 +68,4 @@ Foundational module of E024 that finalizes the Per-Project Assistant Profile pat
 ## Backlinks
 
 [[E024 — Per-Project Assistant Configurations]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]

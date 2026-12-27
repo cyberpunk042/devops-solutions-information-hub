@@ -10,7 +10,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-12-22
+updated: 2026-12-27
 sources:
   - id: src-aicp-identity-profile
     type: wiki

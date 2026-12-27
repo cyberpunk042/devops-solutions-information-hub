@@ -509,7 +509,7 @@ These would extend the frontier surveys per type:
 
 [[Operator directive 2026-05-09 turn 2]]
 [[E024 — Per-Project Assistant Configurations Epic]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[Lesson — Anti-Vendor-Lock-In as empirical claim]]
 [[Synthesis — Anthropic Programmatic Credit Pool]]
 [[Multica self-hosted memory]]

@@ -4,6 +4,7 @@ aliases:
   - "Post-Anthropic 3-Layer Stack Epic"
   - "Multica + AICP + 4090 Assembly"
   - "Three-Layer Anti-Vendor-Lock-In Stack"
+  - "Epic — Post-Anthropic 3-Layer Stack Assembly"
 type: epic
 domain: backlog
 status: in-progress
@@ -26,7 +27,7 @@ artifacts:
   - "wiki/sources/tools-integration/src-opencode-harness-features.md"
 confidence: high
 created: 2026-04-28
-updated: 2026-12-25
+updated: 2026-12-27
 last_reviewed: 2026-12-25
 sources:
   - id: post-anthropic-milestone
@@ -214,18 +215,18 @@ Per [Saturation Lesson Hard Rule #11](../../../lessons/01_drafts/saturation-decl
 
 ## Backlinks
 
-[[Milestone — Post-Anthropic Self-Autonomous Stack]]
+[[post-anthropic-self-autonomous-stack|Milestone — Post-Anthropic Self-Autonomous Stack]]
 [[src-multica-managed-agents-platform|Multica Synthesis]]
 [[Harness Landscape 2026]]
 [[src-inference-provider-landscape-2026|Inference Provider Landscape 2026]]
 [[ai-model-provider-harness-decision-matrix-2026|AI Model × Provider × Harness Decision Matrix 2026]]
 [[K2.6 Access Paths Comparison]]
-[[Tier-0 Candidate Comparison]]
+[[rlm-qwen3-8b-vs-qwen3-6-27b-tier-0-long-context-candidate|Tier-0 Candidate Comparison]]
 [[E007 — OpenRouter De-Risk]]
 [[E009 — Harness Neutrality]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[Trust-Layer Epic — Cypher + Decypher + Compression]]

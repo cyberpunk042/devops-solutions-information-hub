@@ -262,8 +262,8 @@ A `/cycle` running in `mode-curator` could orchestrate sub-skills using this pat
 ## Backlinks
 
 [[Phil Schmid Four Subagent Patterns]]
-[[Multi-Layer Compression Lesson]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers|Multi-Layer Compression Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[path-versatility-doctrine-metadata-driven-indirection-not-hardcoded-absolute-paths|Path-Versatility Doctrine]]
 [[src-strands-agents-aws-intent-based-tool-design-96-percent-token-reduction|Strands Agents Synthesis]]

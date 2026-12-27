@@ -295,7 +295,7 @@ Every layer has open-source-substitute paper or repo evidence. **The wiki's miss
 
 [[src-agentic-coding-harness-landscape-2026|Agentic Coding Harness Landscape 2026]]
 [[src-opencode-harness-features|OpenCode Synthesis]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[ai-model-provider-harness-decision-matrix-2026|AI Model × Provider × Harness Decision Matrix 2026]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[src-inference-provider-landscape-2026|Inference Provider Landscape 2026]]
@@ -304,4 +304,4 @@ Every layer has open-source-substitute paper or repo evidence. **The wiki's miss
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]
 [[model-ecosystem|Model — Ecosystem Architecture]]
 [[Model — Skills, Commands, Hooks]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]

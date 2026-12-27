@@ -3,6 +3,7 @@ title: "Synthesis — Unsloth: Fast LoRA Fine-Tuning on Consumer Hardware"
 aliases:
   - "Synthesis — Unsloth: Fast LoRA Fine-Tuning on Consumer Hardware"
   - "Synthesis: Unsloth"
+  - "Unsloth Synthesis"
 type: source-synthesis
 layer: 1
 maturity: growing
@@ -10,7 +11,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-04-17
-updated: 2026-04-17
+updated: 2026-12-27
 sources:
   - id: src-unsloth-github
     type: repository

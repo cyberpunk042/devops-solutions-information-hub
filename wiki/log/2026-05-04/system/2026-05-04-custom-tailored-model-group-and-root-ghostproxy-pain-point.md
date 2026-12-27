@@ -198,6 +198,6 @@ Per `feedback_do_not_undermine_operator_design_assertions.md` — when operator 
 ## Backlinks
 
 [[model-methodology|Model — Methodology]]
-[[Anti-Vendor-Lock-In Lesson]]
-[[RLM Synthesis]]
-[[2026 Consumer Hardware AI Stack]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
+[[src-rlm-paper-deep-dive-table-1-training-recipe-six-observations|RLM Synthesis]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]

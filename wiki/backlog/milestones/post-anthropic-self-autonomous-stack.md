@@ -1,5 +1,7 @@
 ---
 title: "Milestone: Post-Anthropic Self-Autonomous AI Stack"
+aliases:
+  - "Milestone — Post-Anthropic Self-Autonomous Stack"
 type: milestone
 domain: backlog
 status: draft
@@ -37,7 +39,7 @@ acceptance_criteria:
   - "EXTENDED 2026-05-04 — Anti-vendor-lock-in extends to model-customization stance: operator owns the training data, alignment data, behavioral constitution, base-model choice, fine-tune method, evaluation gate; mission claim is now empirical at a candidate 5th substitutable layer (model-customization / operator-authored-tier) OR a substitutable axis WITHIN the provider layer — operator-decision in the Custom-Tailored Model Group Epic M006"
 confidence: high
 created: 2026-04-22
-updated: 2026-12-24
+updated: 2026-12-27
 sources:
   - id: operator-directive
     type: file
@@ -196,8 +198,8 @@ This milestone delivers the *deadline-absorbed* state. The next natural phase ta
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[second-brain-custom-model-strategy|Second-Brain Custom Model Strategy]]
 [[Custom-Tailored Senior-Engineer-Tier Model Group Concept]]
-[[Anti-Vendor-Lock-In Lesson]]
-[[Multi-Layer Compression Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
+[[end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers|Multi-Layer Compression Lesson]]
 [[Quality-per-Position Lesson]]
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[root-ghostproxy — Identity Profile]]

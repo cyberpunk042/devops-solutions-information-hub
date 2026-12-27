@@ -122,8 +122,8 @@ The semantic-search gateway pattern is **vendor-neutral**: the same pattern work
 ## Backlinks
 
 [[Custom-Tailored Senior-Engineer-Tier Model Group Concept]]
-[[Spec-Driven Convergence Lesson]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts|Spec-Driven Convergence Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle 2 — Structured Context Governs Agent Behavior]]

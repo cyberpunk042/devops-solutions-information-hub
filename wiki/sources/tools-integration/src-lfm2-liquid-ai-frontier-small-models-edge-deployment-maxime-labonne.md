@@ -174,12 +174,12 @@ Then RL stage:
 ## Backlinks
 
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
-[[RLM Synthesis]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[src-rlm-paper-deep-dive-table-1-training-recipe-six-observations|RLM Synthesis]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[second-brain-custom-model-strategy|Second-Brain Custom Model Strategy]]
 [[src-recursivemas-recursive-multi-agent-systems-stanford-2026|RecursiveMAS Synthesis]]
 [[src-strands-agents-aws-intent-based-tool-design-96-percent-token-reduction|Strands Agents Synthesis]]
 [[prime-rl Synthesis]]
-[[Unsloth Synthesis]]
+[[src-unsloth-fast-lora-consumer-hardware|Unsloth Synthesis]]
 [[Goldilocks Protocol]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]

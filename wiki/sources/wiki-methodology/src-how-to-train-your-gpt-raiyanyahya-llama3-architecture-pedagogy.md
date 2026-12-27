@@ -150,10 +150,10 @@ The repo doesn't address compression or trust directly — that's outside its 12
 ## Backlinks
 
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
-[[Spec-Driven Convergence Lesson]]
+[[spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts|Spec-Driven Convergence Lesson]]
 [[src-tokenization-drift-and-automated-prompt-optimization-marktechpost|Tokenization Drift Synthesis]]
-[[Unsloth Synthesis]]
-[[RLM Synthesis]]
+[[src-unsloth-fast-lora-consumer-hardware|Unsloth Synthesis]]
+[[src-rlm-paper-deep-dive-table-1-training-recipe-six-observations|RLM Synthesis]]
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[prime-rl Synthesis]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle 2 — Structured Context Governs Agent Behavior]]

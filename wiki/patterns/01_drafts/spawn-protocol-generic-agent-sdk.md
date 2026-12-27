@@ -192,7 +192,7 @@ Faithfulness disclosure: field names are per the ingested official Python refere
 
 ## Backlinks
 
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[E024-M004 — Spawn Protocols per Runtime]]
 [[Pattern — spawn-protocol-multica]]
 [[Assistant Profile Schema (T071)]]

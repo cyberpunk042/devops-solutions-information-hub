@@ -384,13 +384,13 @@ The natural next forward work is **operator-driven** — execute the operations 
 ## Backlinks
 
 [[2026-04-27 Session-End Handoff (#14) — 13 Artifacts]]
-[[Tier-0 Candidate Comparison]]
+[[rlm-qwen3-8b-vs-qwen3-6-27b-tier-0-long-context-candidate|Tier-0 Candidate Comparison]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 [[Self-Reference Drift Lesson]]
 [[rlm-qwen3-6-27b-fine-tune-operations-plan|RLM-Qwen3.6-27B Operations Plan]]
 [[Learning Path — RLM Thread Evidence Chain]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]

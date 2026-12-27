@@ -391,7 +391,7 @@ Same Profile spec, multiple running instances: OpenClaw agent #1 monitors model-
 
 [[Operator correction 2026-05-09 turn 6]]
 [[per-project-assistant-profile-standards|Per-Project Assistant Profile Standards]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[Pipeline Synthesis Profile]]
 [[Lesson — Anti-Vendor-Lock-In]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational]]

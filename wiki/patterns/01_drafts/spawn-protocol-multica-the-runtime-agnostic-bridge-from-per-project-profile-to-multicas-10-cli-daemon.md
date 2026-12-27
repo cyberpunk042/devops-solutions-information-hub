@@ -285,7 +285,7 @@ This means: operator's information surfacing requirement can be addressed by lev
 
 ## Backlinks
 
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[E024-M004 — Spawn Protocols per Runtime]]
 [[Comparison — Assistant Platforms Frontier]]
 [[Pattern — Skill Systems]]

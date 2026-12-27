@@ -250,7 +250,7 @@ The MLMastery article distills Anthropic's [*Effective context engineering for A
 
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
-[[Spec-Driven Convergence Lesson]]
+[[spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts|Spec-Driven Convergence Lesson]]
 [[src-tokenization-drift-and-automated-prompt-optimization-marktechpost|Tokenization Drift Synthesis]]
 [[src-caveman-prompt-output-compressor-julius-brussee|Caveman Synthesis]]
 [[src-recursivemas-recursive-multi-agent-systems-stanford-2026|RecursiveMAS Synthesis]]

@@ -5,13 +5,14 @@ aliases:
   - "RLM Paper Table 1"
   - "RLM-Qwen3-8B Training Recipe"
   - "RLM Six Observations"
+  - "RLM Synthesis"
 type: source-synthesis
 domain: tools-integration
 status: synthesized
 confidence: high
 maturity: seed
 created: 2026-04-27
-updated: 2026-04-27
+updated: 2026-12-27
 last_reviewed: 2026-04-27
 sources:
   - id: rlm-paper-pdf
@@ -435,7 +436,7 @@ This formalization is the paper's most academically distinctive contribution —
 [[Synthesis — Anthropic Effective Harnesses for Long-Running Agents]]
 [[Synthesis — Claude Agent SDK and Managed Agents]]
 [[src-hrm-trm-tiny-recursion-models|Synthesis — HRM and TRM]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[AI Model Provider Harness Decision Matrix 2026]]
 [[model-llm-wiki|Model — LLM Wiki]]

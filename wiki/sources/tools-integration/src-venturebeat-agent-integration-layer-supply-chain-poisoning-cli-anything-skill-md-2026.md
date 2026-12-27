@@ -253,8 +253,8 @@ OpenClaw is in [sister-projects.yaml](../../config/sister-projects.yaml) as Open
 
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
-[[Spec-Driven Convergence Lesson]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts|Spec-Driven Convergence Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[Decision — Adopt Multica]]
 [[src-strands-agents-aws-intent-based-tool-design-96-percent-token-reduction|Strands Agents Synthesis]]
 [[Cavekit v4 Synthesis]]

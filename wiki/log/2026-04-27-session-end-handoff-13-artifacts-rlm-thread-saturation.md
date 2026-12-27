@@ -416,7 +416,7 @@ Context approached saturation as the arc reached natural saturation. Both ended 
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 [[self-reference-drift-wiki-must-practice-its-own-teachings|Self-Reference Drift]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[AI Model Provider Harness Decision Matrix 2026]]
 [[2026-04-27 Mid-Session Handoff]]

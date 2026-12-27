@@ -96,6 +96,6 @@ This shapes priority: Multica first (done) · generic + claude-code-cli-p second
 [[E024 — Per-Project Assistant Configurations]]
 [[E024-M002 — Profile Pattern + Schema]]
 [[Concept — Declarative Agent Programming Spectrum]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[E024-M003 this project Profile]]
 [[Pattern — spawn-protocol-multica]]

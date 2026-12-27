@@ -58,7 +58,7 @@ Formalize the 6-section Per-Project Assistant Profile schema (Identity · Knowle
 ## Backlinks
 
 [[E024-M002 — Profile Pattern + Schema]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[T072 (template)]]
 [[T073 (validator)]]
 [[T075 (canonical profile)]]

@@ -237,12 +237,12 @@ The K-Flat insight ("verification cost is constant; draft quality is the lever")
 
 ## Backlinks
 
-[[Multi-Layer Compression Lesson]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers|Multi-Layer Compression Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[DeepSeek V4 DSA Synthesis]]
-[[RLM Synthesis]]
+[[src-rlm-paper-deep-dive-table-1-training-recipe-six-observations|RLM Synthesis]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]
 [[Goldilocks Protocol]]

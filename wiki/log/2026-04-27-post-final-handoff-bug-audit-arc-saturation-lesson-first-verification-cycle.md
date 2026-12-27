@@ -214,7 +214,7 @@ Per the saturation lesson the session authored: **future "saturated" declaration
 ## Backlinks
 
 [[2026-04-27 FINAL Session-End Handoff]]
-[[Saturation Lesson]]
+[[saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work|Saturation Lesson]]
 [[Self-Reference Drift Lesson]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]

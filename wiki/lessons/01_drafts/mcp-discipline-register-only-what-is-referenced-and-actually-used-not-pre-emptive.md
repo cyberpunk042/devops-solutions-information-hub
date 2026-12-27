@@ -165,6 +165,6 @@ If any answer is "no" or "maybe," DON'T register. Defer until operator validates
 
 [[structured-context-governs-agent-behavior-more-than-content|Principle 2 — Structured Context Governs Agent Behavior]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]
-[[Multi-Layer Compression Lesson]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers|Multi-Layer Compression Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[Goldilocks Protocol]]

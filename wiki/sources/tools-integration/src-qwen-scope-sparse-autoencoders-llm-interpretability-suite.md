@@ -138,9 +138,9 @@ Per [`raw/notes/2026-05-04-anythingllm-subquadratic-multi-source-ingestion-and-i
 
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
-[[Anti-Vendor-Lock-In Lesson]]
-[[RLM Synthesis]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
+[[src-rlm-paper-deep-dive-table-1-training-recipe-six-observations|RLM Synthesis]]
 [[prime-rl Synthesis]]
-[[Unsloth Synthesis]]
+[[src-unsloth-fast-lora-consumer-hardware|Unsloth Synthesis]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]

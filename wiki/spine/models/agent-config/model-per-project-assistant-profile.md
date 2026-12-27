@@ -203,7 +203,7 @@ Operator-doctrinal 2026-05-09 turn 5 (sacrosanct): *"the difference in the secon
 
 ## Backlinks
 
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[per-project-assistant-profile-standards|Per-Project Assistant Profile Standards]]
 [[Concept — Declarative Agent Programming Spectrum]]
 [[Model — Skills, Commands, Hooks]]

@@ -69,4 +69,4 @@ Author the this project (the research wiki) Assistant Profile — the tailored p
 
 [[E024 — Per-Project Assistant Configurations]]
 [[E024-M002 — Profile Pattern + Schema]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]

@@ -245,7 +245,7 @@ This aligns with the operator-stated doctrine: *"Pull the level from the frontie
 
 [[Model — Skills, Commands, Hooks]]
 [[Comparison — Assistant Platforms Frontier]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[Lesson — Anti-Vendor-Lock-In]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle 2 — Structured Context Governs Agent Behavior]]

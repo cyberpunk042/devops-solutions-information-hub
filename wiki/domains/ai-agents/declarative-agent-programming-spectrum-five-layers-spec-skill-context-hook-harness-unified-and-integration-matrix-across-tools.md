@@ -401,7 +401,7 @@ So a Profile IS a 5-layer-unified spec. The spawn protocol (e.g., [[spawn-protoc
 [[Lesson — Hook output channel is event-specific]]
 [[Pattern — Skill Systems]]
 [[Comparison — Assistant Platforms Frontier]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[Pattern — spawn-protocol-multica]]
 [[Lesson — Anti-Vendor-Lock-In]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]

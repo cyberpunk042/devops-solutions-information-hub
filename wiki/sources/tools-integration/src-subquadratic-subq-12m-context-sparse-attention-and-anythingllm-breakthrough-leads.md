@@ -166,7 +166,7 @@ Within the [[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-ha
 
 ## Backlinks
 
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[src-multica-managed-agents-platform|Multica Synthesis]]
 [[src-lfm2-liquid-ai-frontier-small-models-edge-deployment-maxime-labonne|LFM 2 Synthesis]]

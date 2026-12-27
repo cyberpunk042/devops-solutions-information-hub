@@ -10,7 +10,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-12-26
+updated: 2026-12-27
 authorship_note: "agent-authored; 2026-12-26 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
   - id: src-awesome-design-md

@@ -98,7 +98,7 @@ The operator's conclusion — subscription tiers are practical for budget, per-t
 ## Backlinks
 
 [[src-cloudflare-ai-platform-unified-inference-layer-12-providers-automatic-failover-2026-04-16|Cloudflare AI Platform Synthesis]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[Goldilocks Protocol]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]

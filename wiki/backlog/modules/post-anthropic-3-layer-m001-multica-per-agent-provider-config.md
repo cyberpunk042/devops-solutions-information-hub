@@ -249,7 +249,7 @@ That's the unblocking step. The investigation is done; what remains is operator-
 
 ## Backlinks
 
-[[Epic — Post-Anthropic 3-Layer Stack Assembly]]
+[[post-anthropic-stack-3-layer-assembly-multica-aicp-3090|Epic — Post-Anthropic 3-Layer Stack Assembly]]
 [[src-multica-managed-agents-platform|Multica Synthesis]]
 [[K2.6 Access Paths]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]

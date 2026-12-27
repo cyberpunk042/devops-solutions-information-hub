@@ -235,7 +235,7 @@ Cavekit instantiates **multiple wiki concepts simultaneously**:
 
 [[src-caveman-prompt-output-compressor-julius-brussee|Caveman Synthesis]]
 [[src-cavemem-cross-agent-persistent-memory-julius-brussee|Cavemem Synthesis]]
-[[Spec-Driven Convergence Lesson]]
+[[spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts|Spec-Driven Convergence Lesson]]
 [[Model — Markdown as IaC]]
 [[Schema Is the Real Product]]
 [[JS Mastery Six-File Context System]]

@@ -246,9 +246,9 @@ The wiki's existing `wiki_search` MCP tool could be extended to this 5-channel p
 
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[MLMastery Context Engineering Synthesis]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[src-cavemem-cross-agent-persistent-memory-julius-brussee|Cavemem Synthesis]]
-[[Multi-Layer Compression Lesson]]
+[[end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers|Multi-Layer Compression Lesson]]
 [[src-cloudflare-mesh-private-networking-for-users-nodes-agents-workers-2026-04-14|Cloudflare Mesh Synthesis]]
 [[src-cloudflare-markdown-for-agents-content-negotiation-80-percent-token-reduction-2026-02|Cloudflare Markdown for Agents Synthesis]]
 [[src-lfm2-liquid-ai-frontier-small-models-edge-deployment-maxime-labonne|LFM 2 Synthesis]]

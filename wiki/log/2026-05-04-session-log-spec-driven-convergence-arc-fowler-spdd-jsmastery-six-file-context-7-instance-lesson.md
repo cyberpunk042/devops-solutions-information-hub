@@ -244,9 +244,9 @@ The 2026-05-04 ingestion arc closes cleanly. The convergent pattern is documente
 ## Backlinks
 
 [[2026-04-30 Session Log — Trust-Layer Arc]]
-[[Spec-Driven Convergence Lesson]]
+[[spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts|Spec-Driven Convergence Lesson]]
 [[Fowler SPDD Synthesis]]
-[[Saturation Lesson]]
+[[saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work|Saturation Lesson]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle 2]]

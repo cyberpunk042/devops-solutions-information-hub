@@ -1,5 +1,7 @@
 ---
 title: "Pattern — Per-Project Assistant Profile: tailored declarative configuration that spawns runtime-agnostic assistant instances on OpenClaw / OpenArms / Hermes / generic Agent SDK consumers"
+aliases:
+  - "Pattern — Per-Project Assistant Profile"
 type: pattern
 domain: ai-agents
 status: synthesized
@@ -7,7 +9,7 @@ confidence: high
 maturity: seed
 layer: 2
 created: 2026-05-09
-updated: "2026-05-09"
+updated: "2026-12-27"
 sources:
   - id: operator-directive-2026-05-09
     type: directive

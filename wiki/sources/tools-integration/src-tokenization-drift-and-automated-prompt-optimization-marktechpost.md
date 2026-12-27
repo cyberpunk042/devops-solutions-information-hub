@@ -155,7 +155,7 @@ Per [[spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first
 
 ## Backlinks
 
-[[Spec-Driven Convergence Lesson]]
+[[spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts|Spec-Driven Convergence Lesson]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[src-caveman-prompt-output-compressor-julius-brussee|Caveman Synthesis]]
 [[src-qwen-scope-sparse-autoencoders-llm-interpretability-suite|Qwen-Scope Synthesis]]

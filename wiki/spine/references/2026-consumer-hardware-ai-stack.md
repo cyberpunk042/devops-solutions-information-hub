@@ -4,6 +4,7 @@ aliases:
   - "The 2026 Consumer-Hardware AI Stack — Strategic Synthesis"
   - "2026 Consumer AI Stack"
   - "Four-Layer Consumer-Hardware AI Stack"
+  - "2026 Consumer Hardware AI Stack"
 type: reference
 domain: cross-domain
 layer: spine
@@ -11,7 +12,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-17
-updated: 2026-12-24
+updated: 2026-12-27
 sources:
   - id: src-unsloth-fast-lora-consumer-hardware
     type: wiki

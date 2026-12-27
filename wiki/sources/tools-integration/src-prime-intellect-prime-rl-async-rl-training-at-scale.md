@@ -334,6 +334,6 @@ The 48-H100-hour number, combined with prime-rl's `single_node` deployment suppo
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]
 [[right-process-for-right-context-the-goldilocks-imperative|Principle 3 — Goldilocks]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[AI Model Provider Harness Decision Matrix 2026]]
 [[model-local-ai|Model — Local AI ($0 Target)]]

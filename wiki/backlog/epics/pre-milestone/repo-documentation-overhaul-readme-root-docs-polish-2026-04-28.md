@@ -62,4 +62,4 @@ WE DO NOT BREAK THE PROJECT TO DO WHAT I ASK.
 
 ## Backlinks
 
-[[Milestone — Post-Anthropic Self-Autonomous Stack]]
+[[post-anthropic-self-autonomous-stack|Milestone — Post-Anthropic Self-Autonomous Stack]]

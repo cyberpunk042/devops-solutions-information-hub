@@ -20,7 +20,7 @@ derived_from:
   - "Context Compaction Is a Reset Event"
   - "Enforcement Must Be Mindful — Hard Blocks Need Justified Bypass"
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-27
 last_reviewed: 2026-04-22
 sources:
   - id: openarms-v10

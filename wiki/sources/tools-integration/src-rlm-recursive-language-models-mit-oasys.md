@@ -557,7 +557,7 @@ The roadmap is honest about what's prototype vs product. Anyone adopting RLM as 
 [[model-claude-code|Model — Claude Code]]
 [[model-llm-wiki|Model — LLM Wiki]]
 [[model-local-ai|Model — Local AI ($0 Target)]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[Synthesis — Anthropic — Effective Harnesses for Long-Running Agents]]
 [[Synthesis — Claude Agent SDK and Managed Agents]]
 [[mcp-vs-cli-for-tool-integration|Decision — MCP vs CLI for Tool Integration]]

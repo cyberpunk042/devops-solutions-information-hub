@@ -65,5 +65,5 @@ Author the first spawn protocol — for the generic Claude Agent SDK runtime (in
 
 [[E024-M004 — Spawn Protocols per Runtime]]
 [[T071 — Profile Schema]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[Anthropic Programmatic Credit Pool Policy Synthesis]]

@@ -385,7 +385,7 @@ Multiple instances of this Profile (e.g., one OpenClaw + one Multica) can proces
 
 [[Operator correction 2026-05-09 turn 6]]
 [[per-project-assistant-profile-standards|Per-Project Assistant Profile Standards]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[Continuous Research Profile]]
 [[Lesson — Never synthesize from descriptions alone]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]

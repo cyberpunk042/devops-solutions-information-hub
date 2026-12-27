@@ -210,7 +210,7 @@ These four together comprise this project's unique contribution to the Profile e
 ## Backlinks
 
 [[Operator correction 2026-05-09 turn 4]]
-[[Pattern — Per-Project Assistant Profile]]
+[[per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes|Pattern — Per-Project Assistant Profile]]
 [[Second-Brain Assistant Profile]]
 [[Concept — Declarative Agent Programming Spectrum]]
 [[lesson-page-standards|Lesson Page Standards]]

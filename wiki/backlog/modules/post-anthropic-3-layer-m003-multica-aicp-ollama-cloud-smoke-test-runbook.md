@@ -218,10 +218,10 @@ This module is **the empirical verification gate** for the parent epic's "3-laye
 
 ## Backlinks
 
-[[Epic — Post-Anthropic 3-Layer Stack Assembly]]
+[[post-anthropic-stack-3-layer-assembly-multica-aicp-3090|Epic — Post-Anthropic 3-Layer Stack Assembly]]
 [[M001 — Multica Per-Agent Provider Config]]
 [[src-multica-managed-agents-platform|Multica Synthesis]]
 [[K2.6 Access Paths Comparison]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]
-[[Saturation Lesson]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work|Saturation Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]

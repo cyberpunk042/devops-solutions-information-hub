@@ -227,8 +227,8 @@ Pattern 1 is no longer aspirational — it has a concrete implementation pathway
 ## Backlinks
 
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
-[[Anti-Vendor-Lock-In Lesson]]
-[[Multi-Layer Compression Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
+[[end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers|Multi-Layer Compression Lesson]]
 [[src-recursivemas-recursive-multi-agent-systems-stanford-2026|RecursiveMAS Synthesis]]
 [[Agent Modes Pattern]]
 [[src-claude-code-skill-chaining-fork-files-commands-85-percent-less-context|Claude Code Skill Chaining Synthesis]]

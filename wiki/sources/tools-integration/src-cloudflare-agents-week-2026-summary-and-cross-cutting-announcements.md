@@ -214,8 +214,8 @@ Artifacts · Sandboxes GA · Workflows v2 · Browser Run · cf CLI · Agent Lee 
 
 ## Backlinks
 
-[[Anti-Vendor-Lock-In Lesson]]
-[[Multi-Layer Compression Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
+[[end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers|Multi-Layer Compression Lesson]]
 [[src-cloudflare-mesh-private-networking-for-users-nodes-agents-workers-2026-04-14|Cloudflare Mesh Synthesis]]
 [[src-cloudflare-agent-memory-rrf-retrieval-context-rot-solution-2026-04-17|Cloudflare Agent Memory Synthesis]]
 [[src-cloudflare-markdown-for-agents-content-negotiation-80-percent-token-reduction-2026-02|Cloudflare Markdown for Agents Synthesis]]

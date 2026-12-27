@@ -241,10 +241,10 @@ Operator-stated *"fix it at the root instead.. its not hard"* (CLAUDE.md sacrosa
 
 ## Backlinks
 
-[[Multi-Layer Compression Lesson]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers|Multi-Layer Compression Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
-[[Unsloth Synthesis]]
+[[src-unsloth-fast-lora-consumer-hardware|Unsloth Synthesis]]
 [[src-google-tpu-dflash-diffusion-style-speculative-decoding-3x-speedup-2026-05-04|DFlash TPU Synthesis]]
 [[DeepSeek V4 DSA Synthesis]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]

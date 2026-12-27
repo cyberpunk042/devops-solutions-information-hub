@@ -176,6 +176,6 @@ Build per-project assistant configurations / profiles — one per repo, tailored
 [[Comparison — Assistant Platforms & Frameworks Frontier]]
 [[Concept — Declarative Agent Programming Spectrum]]
 [[Lesson — Anti-Vendor-Lock-In as empirical claim]]
-[[Milestone — Post-Anthropic Self-Autonomous Stack]]
+[[post-anthropic-self-autonomous-stack|Milestone — Post-Anthropic Self-Autonomous Stack]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[root-ghostproxy SFIF Rollout]]

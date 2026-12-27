@@ -291,6 +291,6 @@ The wiki's state is now **internally consistent on the 4-layer mission claim** A
 [[2026-05-04 Spec-Driven Convergence Arc Session Log]]
 [[secure-tamper-proof-inference-pipeline-cypher-decypher-compression-2026-04|Trust-Layer Epic]]
 [[Spec-Driven Convergence Lesson (8 instances)]]
-[[Saturation Lesson]]
+[[saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work|Saturation Lesson]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
-[[Milestone — Post-Anthropic Self-Autonomous Stack]]
+[[post-anthropic-self-autonomous-stack|Milestone — Post-Anthropic Self-Autonomous Stack]]

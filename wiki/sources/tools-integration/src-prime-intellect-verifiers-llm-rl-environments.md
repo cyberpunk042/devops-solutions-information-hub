@@ -274,4 +274,4 @@ Verifiers' distinctive position: **the only framework specifically designed as a
 [[Synthesis — Claude Code Harness Features]]
 [[Synthesis — OpenCode Harness Features]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]

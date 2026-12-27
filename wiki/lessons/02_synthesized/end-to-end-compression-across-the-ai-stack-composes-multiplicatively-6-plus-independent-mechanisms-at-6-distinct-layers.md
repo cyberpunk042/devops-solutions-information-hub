@@ -5,6 +5,7 @@ aliases:
   - "Stack-Wide Compression Composition"
   - "Compression Layer Substitutability"
   - "End-to-End AI-Stack Compression"
+  - "Multi-Layer Compression Lesson"
 type: lesson
 domain: cross-domain
 layer: 4
@@ -12,7 +13,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-05-06
-updated: "2026-05-09"
+updated: "2026-12-27"
 last_reviewed: "2026-05-09"
 derived_from:
   - "Synthesis — Caveman: Prompt + Output Token Compressor (Julius Brussee)"
@@ -280,10 +281,10 @@ By mid-2026, **at least six independent practitioners** — spanning open-source
 
 ## Backlinks
 
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[src-caveman-prompt-output-compressor-julius-brussee|Caveman Synthesis]]
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
-[[Spec-Driven Convergence Lesson]]
+[[spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts|Spec-Driven Convergence Lesson]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle 2 — Structured Context Governs Agent Behavior]]
 [[Goldilocks Protocol]]

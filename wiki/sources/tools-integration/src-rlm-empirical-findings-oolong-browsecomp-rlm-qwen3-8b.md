@@ -382,7 +382,7 @@ The author's prediction: "RLMs trained explicitly to recursively reason are like
 [[Synthesis — Anthropic Effective Harnesses for Long-Running Agents]]
 [[src-hrm-trm-tiny-recursion-models|Synthesis — HRM and TRM]]
 [[Synthesis — Claude Agent SDK and Managed Agents]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[AI Model Provider Harness Decision Matrix 2026]]
 [[model-llm-wiki|Model — LLM Wiki]]

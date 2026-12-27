@@ -214,11 +214,11 @@ Per [[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper
 
 ## Backlinks
 
-[[Multi-Layer Compression Lesson]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[end-to-end-compression-across-the-ai-stack-composes-multiplicatively-6-plus-independent-mechanisms-at-6-distinct-layers|Multi-Layer Compression Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Model Group Concept]]
 [[secure-tamper-proof-model-on-shared-gpu-research-synthesis|Trust-Layer Concept]]
-[[RLM Synthesis]]
+[[src-rlm-paper-deep-dive-table-1-training-recipe-six-observations|RLM Synthesis]]
 [[src-qwen-scope-sparse-autoencoders-llm-interpretability-suite|Qwen-Scope Synthesis]]
 [[SubQuadratic + AnythingLLM Synthesis]]
 [[Kimi K2.6 Synthesis]]

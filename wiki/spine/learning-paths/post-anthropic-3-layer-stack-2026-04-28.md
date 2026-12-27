@@ -160,12 +160,12 @@ For a reader auditing the wiki's anti-vendor-lock-in claim with the new orchestr
 
 ## Backlinks
 
-[[Epic — Post-Anthropic 3-Layer Stack Assembly]]
+[[post-anthropic-stack-3-layer-assembly-multica-aicp-3090|Epic — Post-Anthropic 3-Layer Stack Assembly]]
 [[src-multica-managed-agents-platform|Multica Synthesis]]
 [[Decision: Adopt Multica]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[ai-model-provider-harness-decision-matrix-2026|AI Decision Matrix 2026]]
 [[RLM Thread Learning Path (2026-04-27)]]
 [[Methodology Fundamentals Learning Path]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]

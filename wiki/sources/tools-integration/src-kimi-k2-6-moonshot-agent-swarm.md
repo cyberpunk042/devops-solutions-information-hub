@@ -12,7 +12,7 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-04-22
-updated: 2026-12-26
+updated: 2026-12-27
 sources:
   - id: hub-evolve-k2-6-hf-verification-2026-12-26
     type: observation

@@ -463,7 +463,7 @@ The cost math is operator-decision territory: a one-time ~$400 USD training run 
 
 ## Backlinks
 
-[[Tier-0 Candidate Comparison]]
+[[rlm-qwen3-8b-vs-qwen3-6-27b-tier-0-long-context-candidate|Tier-0 Candidate Comparison]]
 [[src-rlm-paper-deep-dive-table-1-training-recipe-six-observations|RLM Paper Deep Dive]]
 [[src-prime-intellect-prime-rl-async-rl-training-at-scale|Prime Intellect prime-rl]]
 [[src-prime-intellect-verifiers-llm-rl-environments|Prime Intellect Verifiers]]
@@ -472,10 +472,10 @@ The cost math is operator-decision territory: a one-time ~$400 USD training run 
 [[Qwen3.6-27B at 2-bit Unsloth]]
 [[OOLONG + LongBench Pro Benchmarks]]
 [[BrowseComp+ + LongBench v2 Benchmarks]]
-[[Anti-Vendor-Lock-In Lesson]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
 [[2026-04-27 Session-End Handoff]]
 [[Learning Path — RLM Thread Evidence Chain]]

@@ -1,5 +1,8 @@
 ---
 title: "Ecosystem"
+aliases:
+  - "Ecosystem Index"
+  - "Ecosystem — Index"
 type: index
 domain: cross-domain
 status: active

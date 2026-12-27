@@ -192,14 +192,14 @@ All have published documentation; all are individually substitutable. **No singl
 
 ## Backlinks
 
-[[Milestone — Post-Anthropic Self-Autonomous Stack]]
+[[post-anthropic-self-autonomous-stack|Milestone — Post-Anthropic Self-Autonomous Stack]]
 [[Concept — Secure Tamper-Proof Model on Shared GPU]]
 [[Synthesis — RLM (Recursive Language Models)]]
 [[Model — Markdown as IaC]]
-[[Anti-Vendor-Lock-In Lesson]]
-[[2026 Consumer Hardware AI Stack]]
-[[Unsloth Synthesis]]
-[[Epic — Post-Anthropic 3-Layer Stack Assembly]]
+[[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Lesson]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
+[[src-unsloth-fast-lora-consumer-hardware|Unsloth Synthesis]]
+[[post-anthropic-stack-3-layer-assembly-multica-aicp-3090|Epic — Post-Anthropic 3-Layer Stack Assembly]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]

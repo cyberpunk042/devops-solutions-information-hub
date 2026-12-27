@@ -267,5 +267,5 @@ The wiki contribution side of the post-Anthropic mission is in good shape at T-0
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
-[[2026 Consumer Hardware AI Stack]]
+[[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
