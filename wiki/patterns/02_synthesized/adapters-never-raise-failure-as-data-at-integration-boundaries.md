@@ -29,7 +29,14 @@ instances:
     context: "list_epics / list_tasks / read_doc / read_all all return Dict or List — errors become {'error': 'message'} entries inline, never raised. Recently-discovered bug (NotADirectoryError on file-sentinel layout entries) was a REGRESSION of this pattern — fix added is_dir() guard to restore the contract."
 contribution_status: accepted
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: adapters-never-raise-carrier-probe-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-adapters-never-raise-carrier-probe.md
+    title: "Ground-truth probe 2026-12-27 — hub carriers re-verified raise-free; sovereign-os Receipt crate + selfdef outcome enums add convergence evidence; devops-control-plane carrier absent from host"
+    ingested: 2026-12-27
 sources:
   - id: devops-control-plane-adapters
     type: observation
@@ -48,6 +55,27 @@ tags: [pattern, adapter, receipt, failure-as-data, fault-tolerance, integration-
 ---
 
 # Adapters Never Raise — Failure As Data at Integration Boundaries
+
+> [!warning] Carrier re-verification — 2026-12-27
+> Ground-truth probe (evidence log:
+> [[adapters-never-raise-carrier-probe|Ground-truth probe 2026-12-27 — Adapters
+> Never Raise]]) re-verified this page's carriers against the live host.
+> **Pattern verdict: HOLD — strengthened.** All four Research-Wiki carrier
+> instances (integrations.py, validate.py, mcp_server.py, sister_project.py)
+> re-verified LIVE and raise-free (0 `raise` occurrences; every boundary path
+> returns structured error dicts). **Convergence has grown:** both ultimate
+> solutions now independently carry the same structural shape — sovereign-os
+> ships a literal `Receipt{id, action, Outcome{Success/Failure(err)}, ts_ms}`
+> type (`sovereign-cockpit-operation-receipt`, wired into cockpit-wasm), and
+> selfdef uses failure-as-data outcome enums (`DispatchOutcome`,
+> `DeliveryReceipt`) plus explicit "never panic" crate contracts.
+> **Evidence-base caveat:** the canonical devops-control-plane carrier and
+> the OpenFleet immune-system instance are ABSENT from ai-workstation (April
+> history, unverifiable against a live carrier today; the ADAPTERS.md axiom
+> survives in this hub's source syntheses). Whether devops-control-plane is
+> formally retired (like openarms/openfleet/aicp, annotated 2026-12-23/26 in
+> `sister-projects.yaml`) is an open operator question — surfaced, not
+> decided. Historical text below retained verbatim (adding ≠ discarding).
 
 ## Summary
 
@@ -180,6 +208,7 @@ Five projects, five different drivers, one convergent structure. That convergenc
 - RELATES TO: [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop — Deterministic Agent Execution]]
 - RELATES TO: [[observe-fix-verify-loop|Observe-Fix-Verify Loop]]
 - FEEDS INTO: [[four-project-ecosystem|Four-Project Ecosystem]]
+- EVIDENCED BY: [[adapters-never-raise-carrier-probe|Ground-truth probe 2026-12-27 — Adapters Never Raise (carrier verification)]]
 
 ## Backlinks
 
@@ -190,6 +219,7 @@ Five projects, five different drivers, one convergent structure. That convergenc
 [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop — Deterministic Agent Execution]]
 [[observe-fix-verify-loop|Observe-Fix-Verify Loop]]
 [[four-project-ecosystem|Four-Project Ecosystem]]
+[[Ground-truth probe 2026-12-27 — Adapters Never Raise (carrier verification)]]
 [[consumer-runtime-signaling-via-mcp-config|Decision — Consumer Runtime Signaling via MCP Config]]
 [[src-devops-control-plane-readme|Synthesis — devops-control-plane README: Solution Control Plane — Three Interfaces, One Platform]]
 [[src-devops-control-plane-architecture|Synthesis — devops-control-plane docs/ARCHITECTURE.md: Layer Model, Three-Layer Touch Rule, Receipt Adapters, and Invariant Infrastructure]]

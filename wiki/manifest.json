@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T17:39:15.474808+00:00",
+  "generated": "2026-12-27T18:26:27.394222+00:00",
   "stats": {
-    "pages": 1398,
+    "pages": 1399,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4872,
-    "tags_unique": 4741,
+    "relationships": 4873,
+    "tags_unique": 4743,
     "layers": {
       "3": 9,
       "5": 40,
@@ -44569,6 +44569,60 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-adapters-never-raise-carrier-probe.md",
+      "slug": "log/2026-12-27-adapters-never-raise-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Pattern: Adapters Never Raise \u2014 canonical evidence-base project (devops-control-plane) absent from host; the four Research-Wiki carriers re-verified LIVE and raise-free; pattern now has a same-named structural echo in BOTH ultimate solutions (sovereign-os Receipt crate + selfdef DeliveryReceipt/DispatchOutcome)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "ground-truth",
+        "adapters-never-raise",
+        "failure-as-data",
+        "receipt-pattern",
+        "convergence",
+        "sovereign-os",
+        "selfdef",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-devops-control-plane-absent-2026-12-27",
+          "type": "observation",
+          "file": "wiki/config/sister-projects.yaml (devops-control-plane entry) + direct ls 2026-12-27",
+          "description": "The pattern's canonical source (devops-control-plane docs/ADAPTERS.md, 'Adapters never raise exceptions. All failures are captured in the Receipt.') names a project whose repo is ABSENT from ai-workstation (~/devops-control-plane does not exist \u2014 verified by direct ls 2026-12-27; sibling repos ~/openfleet, ~/devops-expert-local-ai, ~/openarms likewise absent). The registry entry for devops-control-plane still carries NO deprecation annotation, unlike openarms/openfleet/aicp (status: deprecated, annotated 2026-12-23/26) \u2014 retirement status is operator-unclear; the ADAPTERS.md quotation survives only in the hub's own source syntheses (wiki/sources/src-devops-control-plane-*). Historical claims attributed to control-plane are April history, unverifiable against a live carrier."
+        },
+        {
+          "id": "probe-wiki-carriers-raise-free-2026-12-27",
+          "type": "observation",
+          "file": "tools/integrations.py, tools/validate.py, tools/mcp_server.py, tools/sister_project.py (direct grep + read 2026-12-27)",
+          "description": "All four Research-Wiki carrier instances re-verified LIVE and raise-free on system python3: integrations.py has 0 'raise' occurrences \u2014 every boundary path returns {ok: False, error: ...} dicts (missing-binary line 77, timeout line 90, OSError line 92; NotebookLM wrapper identical shape lines 234-249); validate.py validate_page() returns {errors, warnings} with 0 raises; mcp_server.py 0 raises; sister_project.py 0 raises with inline error dicts (lines 464-468 path-escape/not-found/not-a-file, 499 directory-not-found, 508 per-file error entries). The pattern's hub-side instances are not merely preserved \u2014 they are actively load-bearing (every pipeline post run depends on validate.py's never-raise contract)."
+        },
+        {
+          "id": "probe-sovereign-os-receipt-crate-2026-12-27",
+          "type": "observation",
+          "file": "~/sovereign-os/crates/sovereign-cockpit-operation-receipt/src/lib.rs + cockpit-wasm/Cargo.toml + cockpit-wasm/src/bridges.rs (read 2026-12-27)",
+          "description": "Convergence evidence beyond the page's five-project list: sovereign-os (ultimate solution #1) ships sovereign-cockpit-operation-receipt \u2014 Receipt{id, action, Outcome{Success/Failure(err)}, ts_ms} with record_success/record_failure append semantics, bounded capacity, failures() filter \u2014 a same-named, same-shaped structured-result type at operation boundaries, wired into the cockpit UI via cockpit-wasm bridges.rs (operation_receipt_validate bridge). The 'Receipt' vocabulary the pattern took from devops-control-plane has re-emerged independently in the ecosystem's successor project."
+        },
+        {
+          "id": "probe-selfdef-outcome-enums-2026-12-27",
+          "type": "observation",
+          "file": "~/selfdef/crates/selfdef-notifier-engine/src/dispatcher.rs + selfdef-notifier-orchestrator/src/lib.rs + selfdef-hardware/src/lib.rs (read 2026-12-27)",
+          "description": "Second ultimate solution (selfdef) shows the same structural shape in Rust idiom: DispatchOutcome{Delivered{channel} | PersistedButAllChannelsFailed(ChannelError) | PersistFailed(EngineError)} \u2014 failures as matchable data variants with diagnostics, not exception spew; DeliveryReceipt{native_message_id} as the channel-boundary success payload; the hardware crate documents 'absent kernel surfaces produce None fields, never panic' as an explicit crate-level contract. Note the honest boundary case: selfdef-daemon's DispatcherAdapter::notify maps DispatchOutcome failures INTO Err(NotifierError::Http(...)) at the daemon boundary \u2014 the structured outcome is consumed as data internally and re-typed at the outermost process edge, which matches the pattern's own rule 3 (pattern applies at the boundary, not everywhere)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-artifact-system-decisions-staleness-probe.md",
       "slug": "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "title": "Evidence Log \u2014 Artifact-System Decisions Staleness Probe (2026-12-27)",
@@ -45687,8 +45741,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T12:28:38-0500",
-      "updated": "2026-12-27T12:28:38-0500",
+      "created": "2026-12-27T13:13:38-0500",
+      "updated": "2026-12-27T13:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -47965,8 +48019,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T12:28:38-0500",
-      "updated": "2026-12-27T12:28:38-0500",
+      "created": "2026-12-27T13:13:38-0500",
+      "updated": "2026-12-27T13:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -55411,8 +55465,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-15",
-      "updated": "2026-04-15",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "pattern",
         "adapter",
@@ -55485,6 +55539,10 @@
         {
           "verb": "FEEDS INTO",
           "target": "Four-Project Ecosystem"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 Adapters Never Raise (carrier verification)"
         }
       ]
     },
@@ -88671,7 +88729,7 @@
     },
     "cross-domain": {
       "page_count": 410,
-      "relationship_count": 2144
+      "relationship_count": 2145
     },
     "ai-agents": {
       "page_count": 155,
@@ -88722,7 +88780,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 223,
+      "page_count": 224,
       "relationship_count": 79
     },
     "hardware": {
@@ -91517,6 +91575,7 @@
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
+      "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
@@ -93375,6 +93434,7 @@
       "log/2026-05-29-selfdef-enforcement-layer-pivot-sdd-065-sdd-066",
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
+      "log/2026-12-27-adapters-never-raise-carrier-probe",
       "patterns/01_drafts/ms5a-state-journal-vs-enforcement-layer-separation",
       "patterns/01_drafts/paired-enforcement-primitive-five-milestone-architecture",
       "runbooks/federated-destructive-action-refused",
@@ -95723,6 +95783,7 @@
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
+      "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
@@ -98150,6 +98211,7 @@
       "lessons/03_validated/enforcement-compliance/harness-ownership-converges-independently-across-projects",
       "lessons/03_validated/ingestion-research/notebooklm-as-grounded-research-engine",
       "log/2026-05-04-session-log-spec-driven-convergence-arc-fowler-spdd-jsmastery-six-file-context-7-instance-lesson",
+      "log/2026-12-27-adapters-never-raise-carrier-probe",
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives"
     ],
     "deterministic-shell": [
@@ -102185,6 +102247,7 @@
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
+      "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
@@ -102258,6 +102321,7 @@
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
+      "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-extension-system-carrier-probe"
     ],
@@ -102301,6 +102365,16 @@
     ],
     "decision-staleness": [
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe"
+    ],
+    "adapters-never-raise": [
+      "log/2026-12-27-adapters-never-raise-carrier-probe"
+    ],
+    "failure-as-data": [
+      "log/2026-12-27-adapters-never-raise-carrier-probe",
+      "patterns/02_synthesized/adapters-never-raise-failure-as-data-at-integration-boundaries"
+    ],
+    "receipt-pattern": [
+      "log/2026-12-27-adapters-never-raise-carrier-probe"
     ],
     "staleness": [
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
@@ -103664,9 +103738,6 @@
       "patterns/01_drafts/tier-elevation-pathway-pattern-systematic-tier-1-to-tier-4-transitions-per-body-piece"
     ],
     "receipt": [
-      "patterns/02_synthesized/adapters-never-raise-failure-as-data-at-integration-boundaries"
-    ],
-    "failure-as-data": [
       "patterns/02_synthesized/adapters-never-raise-failure-as-data-at-integration-boundaries"
     ],
     "fault-tolerance": [
@@ -112029,6 +112100,12 @@
       "target": "Ground-truth probe 2026-12-26 \u2014 Obsidian/NotebookLM decision staleness",
       "referenced_by": [
         "Decision \u2014 Obsidian vs NotebookLM as Knowledge Interface"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-27 \u2014 Adapters Never Raise",
+      "referenced_by": [
+        "Adapters Never Raise \u2014 Failure As Data at Integration Boundaries"
       ]
     },
     {
