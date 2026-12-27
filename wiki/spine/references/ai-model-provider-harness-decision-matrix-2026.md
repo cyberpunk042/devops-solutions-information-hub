@@ -13,7 +13,7 @@ confidence: high
 maturity: growing
 priority: P0
 created: 2026-04-23
-updated: 2026-12-23
+updated: 2026-12-27
 sources:
   - id: ai-infra-framework-2026
     type: wiki
@@ -57,10 +57,43 @@ sources:
     url: https://openrouter.ai/api/v1/models
     title: "OpenRouter /api/v1/models — live pricing fetch 2026-12-23 (drift-check source)"
     ingested: 2026-12-23
+  - id: ollama-cloud-billing-structure-2026-12-27
+    type: api-documentation
+    url: https://ollama.com/pricing
+    title: "Ollama Cloud pricing page — billing-structure fetch 2026-12-27 (flat subscription superseded by pay-as-you-go credits; Max $100/mo tier exists)"
+    ingested: 2026-12-27
 tags: [reference, p0, decision-matrix, ai-models, providers, harnesses, k2-6, gpt-5, opus, glm-4-7, deepseek, gemini, resilience, routing, "2026"]
 ---
 
 # AI Model × Provider × Harness Decision Matrix 2026
+
+> [!warning] Ollama Cloud billing-structure change — 2026-12-27 (live pricing-page fetch)
+> The 2026-04-24 framing carried below — **"Ollama Cloud Pro $20 USD/mo (~$27
+> CAD) flat, includes unlimited K2.6 usage"** — **no longer exists.** Direct
+> fetch of https://ollama.com/pricing **2026-12-27** shows Ollama Cloud is now
+> **pay-as-you-go with monthly usage credits**:
+>
+> | Tier | Price | What it gives |
+> |---|---|---|
+> | Free | $0, no subscription | pay-as-you-go, 3 concurrent requests, no service fees |
+> | **Pro** | **$200/yr (~$16.67/mo)** | pay-as-you-go + **$60/mo usage credits** + larger pro models |
+> | **Max** | **$100/mo** | Pro + **$300/mo usage credits** + early access to newest models + 10 concurrent |
+>
+> Per-model pricing is per-million-tokens (e.g. kimi-k2.6 $0.95/$4.00, kimi-k3
+> $3.00/$15.00, deepseek-v4-pro $1.32/$3.96, glm-5.3 $1.40/$4.40) with
+> **off-peak discounts** (off-peak = outside 12:00–18:00 UTC weekdays, all-day
+> weekends). Consequences flagged on this page: (1) the Decision Recipes row
+> *"Wiki synthesis … Ollama Cloud Pro … ~$0.90/h amortized ($27/mo ÷ 30h)"*
+> and (2) the *"Ollama Cloud substitution … breakeven crosses back below 5.6M
+> tokens/mo"* math are both built on the dead flat-rate structure — do not quote
+> them as current. The operator's 2026-05-06 speculation *"maybe the higher tier
+> at 100 unlock a bit of speed"* now maps to the concrete **Max $100/mo tier**;
+> speed on the new tiers is **untested** — the standing track-and-watch
+> disposition is unchanged. OpenRouter baseline re-fetched the same day matches
+> the 2026-12-23 cache (`provider_check` exit 0, 21/21, no ≥20% drift), so the
+> 2026-12-23 banner below remains the current pricing reference for OpenRouter
+> rows. Historical text retained verbatim per adding-≠-discarding.
+> Evidence: [wiki/log/2026-12-27-ollama-cloud-pricing-structure-probe.md](../../log/2026-12-27-ollama-cloud-pricing-structure-probe.md).
 
 > [!warning] Pricing/model-line drift — 2026-12-23 (live OpenRouter fetch)
 > The Master Matrix below was verified against OpenRouter on **2026-04-23** and

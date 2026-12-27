@@ -11,7 +11,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-27
-updated: "2026-12-24"
+updated: "2026-12-27"
 last_reviewed: "2026-05-09"
 derived_from:
   - "RLM Paper Deep Dive (Table 1, Training Recipe)"
@@ -198,6 +198,18 @@ The wiki's mission ([feedback_mission_framing.md](file:///home/jfortin/.claude/p
 > [!success]- **Evidence 14 — Provider × billing-model substitutability: empirically validated 2026-05-06 across speed/cost dimensions**
 >
 > Per operator-tested 2026-05-06 (verbatim in [`raw/notes/2026-05-06-ollama-cloud-top-tier-slow-empirical-observation-and-subscription-vs-per-token-tradeoff.md`](../../../raw/notes/2026-05-06-ollama-cloud-top-tier-slow-empirical-observation-and-subscription-vs-per-token-tradeoff.md)): the **provider × billing-model layer** has multiple substitutable axes that operator empirically validated 2026-05-06:
+>
+> [!warning] Dated-structure annotation — 2026-12-27
+> The concrete billing cells below (Ollama Cloud **Pro flat $20/mo**) were
+> superseded upstream: https://ollama.com/pricing fetched **2026-12-27** shows
+> Ollama Cloud now runs **pay-as-you-go with monthly usage credits** (Free /
+> Pro $200/yr ~$16.67/mo + $60/mo credits / **Max $100/mo** + $300/mo credits)
+> with per-million-token model pricing and off-peak discounts. The operator's
+> verbatim quotes and the speed-vs-budget framing are unchanged (sacrosanct);
+> the substitutability claim is arguably **strengthened** — Ollama Cloud now
+> spans per-token, credit-subscription, and free paths. Speed on the new tiers
+> is untested; the track-and-watch disposition stands. Evidence:
+> [wiki/log/2026-12-27-ollama-cloud-pricing-structure-probe.md](../../../log/2026-12-27-ollama-cloud-pricing-structure-probe.md).
 >
 > | Provider × Billing | Speed (operator-validated 2026-05-06) | Cost predictability | Operator's framing |
 > |---|---|---|---|

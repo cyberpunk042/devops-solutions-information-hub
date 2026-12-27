@@ -11,17 +11,38 @@ confidence: high
 maturity: seed
 layer: 1
 created: 2026-12-20
-updated: 2026-12-20
-last_reviewed: 2026-12-20
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
   - id: operator-note-ollama-cloud-slow-2026-05-06
     type: notes
     file: raw/notes/2026-05-06-ollama-cloud-top-tier-slow-empirical-observation-and-subscription-vs-per-token-tradeoff.md
     description: "Operator-stated (sacrosanct verbatim) 2026-05-06 — top-tier models on Ollama Cloud tested empirically and found very slow; suspected overuse + low-priority request handling; higher tier ($100/mo) untested. Plus structural framing: subscription tiers are budget-practical, per-token (OpenRouter) faster but harder to budget; Claude Code subscription 'cannot separate myself from'; OpenCode now available as alternative."
+  - id: ollama-cloud-billing-structure-probe-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-ollama-cloud-pricing-structure-probe.md
+    description: "Ground-truth probe 2026-12-27: Ollama Cloud billing structure superseded upstream (flat Pro $20/mo → pay-as-you-go usage credits; Max $100/mo tier exists); operator verbatim quotes unchanged"
 tags: [synthesis, ollama-cloud, provider-economics, billing-model, subscription-vs-per-token, empirical-observation, openrouter, opencode, anti-vendor-lock-in, goldilocks-protocol, operator-stated, mission-2026-05-06]
 ---
 
 # Synthesis — Ollama Cloud Top-Tier Slow + Subscription vs Per-Token Billing Tradeoff (Operator 2026-05-06)
+
+> [!warning] Dated-structure annotation — 2026-12-27 (ground-truth fetch)
+> The billing-structure facts this note carries (Ollama Cloud **Pro $20/mo
+> flat**) were superseded upstream: a direct fetch of https://ollama.com/pricing
+> on **2026-12-27** shows Ollama Cloud is now **pay-as-you-go with monthly
+> usage credits** (Free / Pro $200/yr ~$16.67/mo + $60/mo credits / **Max
+> $100/mo** + $300/mo credits, early access) with per-million-token model
+> pricing and off-peak discounts — no flat "unlimited usage" tier remains. The
+> operator's 2026-05-06 speculation *"maybe the higher tier at 100 unlock a bit
+> of speed"* now maps to the concrete Max tier; **speed on the new tiers is
+> untested** — this note's track-and-watch disposition stands. The operator's
+> verbatim quotes and the speed/budget framing remain sacrosanct and are
+> unchanged; only the concrete $20/mo-flat structure they were measured against
+> is superseded. The substitutability claim (Evidence 14) is arguably
+> strengthened — Ollama Cloud now spans per-token, credit-subscription, and
+> free paths. Evidence: [wiki/log/2026-12-27-ollama-cloud-pricing-structure-probe.md](../../../log/2026-12-27-ollama-cloud-pricing-structure-probe.md);
+> banner also layered on [[ai-model-provider-harness-decision-matrix-2026|Decision Matrix 2026]].
 
 ## Summary
 
