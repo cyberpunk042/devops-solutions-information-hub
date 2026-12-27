@@ -12,9 +12,13 @@ status: synthesized
 confidence: medium
 maturity: seed
 created: 2026-04-30
-updated: 2026-12-24
-last_reviewed: 2026-04-30
+updated: 2026-12-26
+last_reviewed: 2026-12-26
 sources:
+  - id: hardware-fleet-probe-2026-12-26
+    type: wiki
+    file: wiki/log/2026-12-26-hardware-pending-vs-live-fleet-probe.md
+    description: "Read-only 2026-12-26 ground-truth probe: RTX 4090 resident (24564 MiB) in a three-card fleet (RTX PRO 6000 Blackwell 96 GB + RTX 5090 32 GB + RTX 4090 24 GB); resolves the 'incoming mid-May 2026' hardware-pending gate on this page"
   - id: operator-directive
     type: directive
     file: raw/notes/2026-04-30-secure-tamper-proof-model-on-shared-gpu-cypher-decypher-rlm-script.md
@@ -83,6 +87,25 @@ tags: [concept, security, confidential-computing, tee, gpu, nvidia-h100, rlm, ma
 ---
 
 # Secure Tamper-Proof Model on Shared GPU — Research Synthesis
+
+> [!info] Hardware-gate resolved — 2026-12-26 (ground-truth probe)
+> The "RTX 4090 (incoming mid-May 2026)" framing in the Path-on-Operator's-Stack
+> table and How-to-Apply steps below is **historical projection text, retained
+> verbatim (adding ≠ discarding)**. Live ground truth 2026-12-26 (read-only;
+> evidence log [[2026-12-26-hardware-pending-vs-live-fleet-probe|Hardware-Pending
+> vs Live Fleet Probe]]): the RTX 4090 (24564 MiB) is **resident and loaded** on
+> ai-workstation as part of a **three-card fleet** — RTX PRO 6000 Blackwell Max-Q
+> 96 GB (oracle) + RTX 5090 32 GB (logic) + RTX 4090 24 GB. Active profile
+> `qwen4-nvfp4-dual-candidate`; serving plane :8081-:8085 (BitNet GGUF, Qwen4
+> GGUF, Qwen4-35B-A3B-NVFP4 vLLM @524288 ctx, BGE-m3 embed, BGE reranker). The
+> L2-prototype next move is therefore **hardware-unblocked** — the gate that
+> blocked it was delivery, and delivery happened. Note the design itself (L0-L4
+> opt-ins, cypher/decypher pipeline) is NOT deployed on this host; no L2
+> artifact exists in the serving plane. Whether/when to prototype remains an
+> operator design call (see Open Questions below — this lane does not decide).
+> The 2026-05-09 sibling synthesis ([[Custom-Tailored Senior-Engineer-Tier Model
+> Group + Recreated Intelligence Layer — Research
+> Synthesis|custom-model-group concept]]) carries the same resolution.
 
 > [!info] Canonical name: "Trust-Layer Concept" — 2026-12-24
 > Across the hub (15+ source/lesson/epic pages) this page is referenced as
@@ -279,7 +302,7 @@ The operator's [Custom-Tailored Senior-Engineer-Tier Model Group Concept](custom
 
 | Hardware | Default opt-in | What lands |
 |---|---|---|
-| **RTX 4090 (incoming mid-May 2026)** | **L2** — compressed-and-encrypted weights + KV cache, on-GPU decypher kernels via Triton | The 80-90% space saved + blazing-fast + transparent properties land here. No cloud dependency. |
+| **RTX 4090 (incoming mid-May 2026)** *(historical — resident since before 2026-12-26 probe; see banner above)* | **L2** — compressed-and-encrypted weights + KV cache, on-GPU decypher kernels via Triton | The 80-90% space saved + blazing-fast + transparent properties land here. No cloud dependency. |
 | **H100 / H200 (cloud rental or purchase, optional)** | **L3** — adds NVIDIA CC mode HBM encryption + attestation on top of L2 | Full hardware-TEE chain when workloads need it. Operator opt-in per workload. |
 | **Any future hardware** | All opt-ins compose forward; the runtime contract is hardware-agnostic | Anti-vendor-lock-in extends to security stance |
 

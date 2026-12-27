@@ -10,9 +10,13 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-04-27
-updated: 2026-04-28
-last_reviewed: 2026-04-28
+updated: 2026-12-26
+last_reviewed: 2026-12-26
 sources:
+  - id: hardware-fleet-probe-2026-12-26
+    type: wiki
+    file: wiki/log/2026-12-26-hardware-pending-vs-live-fleet-probe.md
+    description: "Read-only 2026-12-26 probe: RTX 4090 resident (no longer 'incoming'); 2080 Ti gone; three-card fleet; no RLM-Qwen3-8B checkpoint on vault"
   - id: rlm-paper-deep-dive
     type: wiki
     file: wiki/sources/tools-integration/src-rlm-paper-deep-dive-table-1-training-recipe-six-observations.md
@@ -54,6 +58,23 @@ tags: [comparison, tier-0-candidate, rlm-qwen3-8b, qwen3-6-27b, long-context, de
 
 # Comparison — RLM-Qwen3-8B vs Qwen3.6-27B for Tier-0 Long-Context Role
 
+> [!info] Hardware rows refreshed — 2026-12-26 (ground-truth probe)
+> The matrix's hardware rows were authored 2026-04-27/28 against a host with an
+> **RTX 2080 Ti** and an **RTX 4090 "incoming, ETA 2-3 weeks"**. Live ground
+> truth 2026-12-26 (read-only; evidence log [[2026-12-26-hardware-pending-vs-live-fleet-probe|Hardware-Pending
+> vs Live Fleet Probe]]): the 4090 is **resident** (24564 MiB), the 2080 Ti is
+> **gone**, and the host is a **three-card fleet** — RTX PRO 6000 Blackwell Max-Q
+> 96 GB + RTX 5090 32 GB + RTX 4090 24 GB, serving Qwen4 NVFP4 (vLLM, 524288
+> ctx) + Qwen4 GGUF + BitNet + BGE on :8081-:8085 under profile
+> `qwen4-nvfp4-dual-candidate`. Original rows retained verbatim (adding ≠
+> discarding) with dated annotations inline. One observed fact relevant to this
+> comparison's actionability: **no RLM-Qwen3-8B / mit-oasys checkpoint is
+> resident in `/mnt/vault/models`** (23 entries) — the Phase-1 pull-and-run
+> candidate was never pulled on this box; the comparison's conclusions stand as
+> analysis, but its deployment premise has not been exercised. The sibling
+> ops-plan page ([[rlm-qwen3-6-27b-fine-tune-operations-plan|RLM-Qwen3.6-27B
+> Fine-Tune Operations Plan]]) already carries its 2026-12-23 fleet banner.
+
 ## Summary
 
 Two distinct paths to operator's mission goal of a sovereignty-tier, post-Anthropic AI stack with strong long-context capability. **Qwen3.6-27B** (Alibaba, released ~2026-04-22) is a dense 27B model with hybrid Gated-DeltaNet+Attention architecture (75/25) that beats some 397B-MoE models on agentic coding (53.5 vs 50.9 SWE-bench Pro), available immediately at full precision (54GB) or via Unsloth 2-bit quantization (~14-16GB VRAM, retains 26-tool-call capability). **RLM-Qwen3-8B** (MIT OASYS / Alex Zhang / Tim Kraska / Omar Khattab, arXiv 2512.24601 v2, January 2026) is an 8B Qwen3-8B fine-tune that operates as a Recursive Language Model — wrapping inference in a Python REPL with recursive sub-calls — and approaches the quality of vanilla GPT-5 on three of four long-context tasks at fraction of the parameter count. The two are not direct substitutes: Qwen3.6-27B is a *better-trained dense base model*; RLM-Qwen3-8B is a *paradigm shift toward recursive context decomposition*. They can compose: a future RLM-Qwen3.6-27B could combine the dense-27B coding gains with the RLM long-context paradigm. For T-0 (today, 2026-04-27): Qwen3.6-27B is **available now, ready to run**; RLM-Qwen3-8B requires either a released checkpoint (status unverified at synthesis time) or self-training (48 H100 hours, ~$48-100 USD cloud rental, recipe documented in arXiv paper).
@@ -74,8 +95,8 @@ Two distinct paths to operator's mission goal of a sovereignty-tier, post-Anthro
 > | **Headline empirical result** | Beats some 397B MoE on SWE-bench Pro: 53.5 vs 50.9 (agentic coding) | Approaches GPT-5 on 3/4 long-context tasks (CodeQA, BrowseComp+, OOLONG-Pairs) at 8B params |
 > | **Hardware: full precision** | ~54GB VRAM (BF16) | ~16GB VRAM (BF16) |
 > | **Hardware: quantized** | UD-IQ2 ~14-16GB (Unsloth, 2-bit, retains 26-tool-call capability) | LoRA + INT8 likely ≤8GB |
-> | **Operator's hardware (incoming RTX 4090, ETA 2-3 weeks from 2026-04-27)** | UD-IQ2 (~14-16GB): comfortable on 24GB with headroom; BF16 (~54GB): requires offload | BF16 (~16GB): comfortable fit on 24GB; full precision feasible |
-> | **Operator's hardware (current — RTX 2080 Ti 11GB until 4090 delivered)** | UD-IQ2 quantized: tight but possibly runnable; full FP fails | INT8 + LoRA: comfortable fit; BF16 also feasible |
+> | **Operator's hardware (incoming RTX 4090, ETA 2-3 weeks from 2026-04-27)** *(historical — 4090 RESIDENT 2026-12-26)* | UD-IQ2 (~14-16GB): comfortable on 24GB with headroom; BF16 (~54GB): requires offload | BF16 (~16GB): comfortable fit on 24GB; full precision feasible |
+> | **Operator's hardware (current — RTX 2080 Ti 11GB until 4090 delivered)** *(historical — 2080 Ti absent from fleet 2026-12-26; fleet now 3-card, see banner above)* | UD-IQ2 quantized: tight but possibly runnable; full FP fails | INT8 + LoRA: comfortable fit; BF16 also feasible |
 > | **Inference paradigm** | Direct call: `llm.completion(prompt)` | REPL-recursive: `rlm.completion(prompt)` with sub-LM calls |
 > | **Latency profile** | Standard LM call (seconds) | Iterative loop (seconds to minutes per query, blocking) |
 > | **Tool-call capability** | Native (best-in-class for tier-0 size) | Inherited from Qwen3-8B + REPL programmatic tools |
@@ -177,7 +198,7 @@ This is the [3-layer defense](../sources/tools-integration/src-prime-intellect-p
 > [!warning] What this comparison cannot answer
 >
 > 1. ~~**Has Hugging Face released the RLM-Qwen3-8B checkpoint?**~~ **RESOLVED 2026-04-27**: yes, live at [`mit-oasys/rlm-qwen3-8b-v0.1`](https://huggingface.co/mit-oasys/rlm-qwen3-8b-v0.1). Run with vLLM + the alexzhang13/rlm SDK out-of-box.
-> 2. **Does RTX 2080 Ti support flash-attn3 or BF16 efficiently?** Turing architecture predates Hopper; this question becomes moot once RTX 4090 is delivered (Ada Lovelace — full BF16 + flash-attn3 supported). Operator ordered RTX 4090 (renewed) on 2026-04-27, ETA 2-3 weeks. Until delivery, current 2080 Ti may need fallback paths (FP16, sm75 kernels).
+> 2. **Does RTX 2080 Ti support flash-attn3 or BF16 efficiently?** Turing architecture predates Hopper; this question becomes moot once RTX 4090 is delivered (Ada Lovelace — full BF16 + flash-attn3 supported). Operator ordered RTX 4090 (renewed) on 2026-04-27, ETA 2-3 weeks. Until delivery, current 2080 Ti may need fallback paths (FP16, sm75 kernels). **RESOLVED 2026-12-26**: moot — 4090 resident in a three-card fleet (Ada + Blackwell class); no 2080 Ti on the host.
 > 3. **What are the exact OOLONG queries?** Now answered for OOLONG-Pairs (Appendix D.1 has all 20). Original OOLONG `trec_coarse` requires anonymous-author-share per the blogpost — may not be public yet.
 > 4. **What's the failure rate on operator's actual workload?** Both candidates are validated on academic benchmarks, not operator's specific tasks. Empirical validation on actual workload is the load-bearing missing data.
 

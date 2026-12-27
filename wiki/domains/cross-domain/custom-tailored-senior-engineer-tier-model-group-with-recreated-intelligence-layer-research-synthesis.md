@@ -13,9 +13,13 @@ status: synthesized
 confidence: medium
 maturity: seed
 created: 2026-05-04
-updated: 2026-12-22
-last_reviewed: 2026-12-22
+updated: 2026-12-26
+last_reviewed: 2026-12-26
 sources:
+  - id: hardware-fleet-probe-2026-12-26
+    type: wiki
+    file: wiki/log/2026-12-26-hardware-pending-vs-live-fleet-probe.md
+    description: "Read-only 2026-12-26 ground-truth probe: RTX 4090 resident in a three-card fleet (RTX PRO 6000 Blackwell 96 GB + RTX 5090 32 GB + RTX 4090 24 GB); resolves the 2026-05-09 HARDWARE-PENDING gate on this page"
   - id: operator-directive
     type: file
     file: raw/notes/2026-05-04-custom-tailored-model-group-moe-intelligence-layer-and-root-ghostproxy-pain-point.md
@@ -356,6 +360,24 @@ Operator's *"like we teach"* names this directly: apply the wiki's methodology t
 
 ## Path on Operator's Stack
 
+> [!info] HARDWARE-PENDING gate resolved — 2026-12-26 (ground-truth probe)
+> The 2026-05-09 "HARDWARE-PENDING — RTX 4090 ordered, not yet delivered" banner
+> below is **historical state, retained verbatim (adding ≠ discarding)**. Live
+> ground truth 2026-12-26 (read-only; evidence log [[2026-12-26-hardware-pending-vs-live-fleet-probe|Hardware-Pending
+> vs Live Fleet Probe]]): the **RTX 4090 (24564 MiB) is resident** on
+> ai-workstation inside a **three-card fleet** — RTX PRO 6000 Blackwell Max-Q
+> 96 GB + RTX 5090 32 GB + RTX 4090 24 GB; active profile
+> `qwen4-nvfp4-dual-candidate` (Qwen4 NVFP4 oracle :8083 + Qwen4 GGUF logic
+> :8082 + BitNet :8081 + BGE embed/rerank :8084/:8085). The delivery gate on
+> M001-M006 execution is factually cleared: the 4090-class LoRA substrate the
+> plan projected exists. Two honest caveats: (1) **no custom-tier artifact is
+> deployed** — the serving plane runs stock Qwen4, so no phase decision has
+> actually been made; whether/when to begin Phase 0 remains operator-triggered
+> ("Operator will tell this project when ready" — that trigger has NOT fired);
+> (2) the 96 GB Blackwell card widens the substrate options beyond the
+> 2026-05-04 projection (larger-base Q4 LoRA + full-precision RLM-class 8B fits
+> without offload), but re-framing the tier table is an operator design call.
+
 > [!warning] **HARDWARE-PENDING — As of 2026-05-09 (operator-confirmed)**
 >
 > All M001-M006 phase execution is **hardware-pending**. The operator has confirmed:
@@ -368,7 +390,7 @@ Operator's *"like we teach"* names this directly: apply the wiki's methodology t
 
 | Hardware | Realistic capability | First deliverable |
 |---|---|---|
-| **RTX 4090 (ordered; not delivered as of 2026-05-09)** | LoRA fine-tune at rank 32–64 on bases up to ~30B at Q4 / UD-IQ2; DPO/IPO behavioral preference fine-tune; LoRA composition; on-device inference at L2 trust default | First `v0.1-seed` operator-tier specialist LoRA on Qwen3.6-27B at UD-IQ2 OR RLM-Qwen3-8B base |
+| **RTX 4090 (ordered; not delivered as of 2026-05-09 — RESIDENT 2026-12-26, see banner above)** | LoRA fine-tune at rank 32–64 on bases up to ~30B at Q4 / UD-IQ2; DPO/IPO behavioral preference fine-tune; LoRA composition; on-device inference at L2 trust default | First `v0.1-seed` operator-tier specialist LoRA on Qwen3.6-27B at UD-IQ2 OR RLM-Qwen3-8B base |
 | **AVX512 machine** *(NEW 2026-05-09 — operator's custom-strategy plan; details discussed later)* | TBD per operator's custom strategy; AVX512 instruction set unlocks specific quantization/inference paths (e.g., llama.cpp AVX512 kernels, INT8 SIMD acceleration, per-op CPU vectorization) | TBD per operator's strategy |
 | **Cloud H100 (rental, optional)** | Larger-base full fine-tunes (~30B–120B); larger preference-data RL training; per RLM-Qwen3-8B precedent: 48 H100 hours / ~$48–100 for a frontier-approaching post-train | When operator opts in for a larger-base experiment; not date-bound |
 | **Any future hardware** | All Phases compose forward; operator's *core* is the durable artifact, not the hardware | Anti-vendor-lock-in extends to model-customization stance |

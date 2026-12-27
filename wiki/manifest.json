@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T00:26:08.663005+00:00",
+  "generated": "2026-12-27T01:57:21.500076+00:00",
   "stats": {
-    "pages": 1373,
+    "pages": 1375,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
     "relationships": 4858,
-    "tags_unique": 4722,
+    "tags_unique": 4724,
     "layers": {
       "3": 9,
       "5": 40,
@@ -9499,8 +9499,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-27",
-      "updated": "2026-04-28",
-      "last_reviewed": "2026-04-28",
+      "updated": "2026-12-26",
+      "last_reviewed": "2026-12-26",
       "tags": [
         "comparison",
         "tier-0-candidate",
@@ -9523,6 +9523,12 @@
         "tools-integration"
       ],
       "sources": [
+        {
+          "id": "hardware-fleet-probe-2026-12-26",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-26-hardware-pending-vs-live-fleet-probe.md",
+          "description": "Read-only 2026-12-26 probe: RTX 4090 resident (no longer 'incoming'); 2080 Ti gone; three-card fleet; no RLM-Qwen3-8B checkpoint on vault"
+        },
         {
           "id": "rlm-paper-deep-dive",
           "type": "wiki",
@@ -15251,8 +15257,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-05-04",
-      "updated": "2026-12-22",
-      "last_reviewed": "2026-12-22",
+      "updated": "2026-12-26",
+      "last_reviewed": "2026-12-26",
       "tags": [
         "concept",
         "custom-model",
@@ -15278,6 +15284,12 @@
         "exploratory"
       ],
       "sources": [
+        {
+          "id": "hardware-fleet-probe-2026-12-26",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-26-hardware-pending-vs-live-fleet-probe.md",
+          "description": "Read-only 2026-12-26 ground-truth probe: RTX 4090 resident in a three-card fleet (RTX PRO 6000 Blackwell 96 GB + RTX 5090 32 GB + RTX 4090 24 GB); resolves the 2026-05-09 HARDWARE-PENDING gate on this page"
+        },
         {
           "id": "operator-directive",
           "type": "file",
@@ -16190,7 +16202,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-12-22",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "methodology",
@@ -16202,6 +16214,12 @@
         "framework"
       ],
       "sources": [
+        {
+          "id": "staleness-probe-2026-12-26",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe.md",
+          "title": "Evidence log \u2014 taxonomy/chains staleness probe (2026-12-26)"
+        },
         {
           "id": "note-operator-directive-2026-12-21-openarms-deprecated",
           "type": "note",
@@ -16522,7 +16540,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "methodology",
@@ -16534,6 +16552,12 @@
         "second-brain"
       ],
       "sources": [
+        {
+          "id": "staleness-probe-2026-12-26",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe.md",
+          "title": "Evidence log \u2014 taxonomy/chains staleness probe (2026-12-26)"
+        },
         {
           "id": "taxonomy",
           "type": "wiki",
@@ -16607,7 +16631,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "methodology",
@@ -16618,6 +16642,12 @@
         "flexible"
       ],
       "sources": [
+        {
+          "id": "staleness-probe-2026-12-26",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe.md",
+          "title": "Evidence log \u2014 taxonomy/chains staleness probe (2026-12-26)"
+        },
         {
           "id": "taxonomy",
           "type": "wiki",
@@ -18623,8 +18653,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-30",
-      "updated": "2026-12-24",
-      "last_reviewed": "2026-04-30",
+      "updated": "2026-12-26",
+      "last_reviewed": "2026-12-26",
       "tags": [
         "concept",
         "security",
@@ -18644,6 +18674,12 @@
         "exploratory"
       ],
       "sources": [
+        {
+          "id": "hardware-fleet-probe-2026-12-26",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-26-hardware-pending-vs-live-fleet-probe.md",
+          "description": "Read-only 2026-12-26 ground-truth probe: RTX 4090 resident (24564 MiB) in a three-card fleet (RTX PRO 6000 Blackwell 96 GB + RTX 5090 32 GB + RTX 4090 24 GB); resolves the 'incoming mid-May 2026' hardware-pending gate on this page"
+        },
         {
           "id": "operator-directive",
           "type": "directive",
@@ -43542,6 +43578,54 @@
       ]
     },
     {
+      "path": "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe.md",
+      "slug": "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
+      "title": "Evidence Log \u2014 Artifact Taxonomy & Domain-Chains Staleness Probe (2026-12-26)",
+      "type": "note",
+      "domain": "knowledge-systems",
+      "status": "verified",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "staleness-probe",
+        "methodology",
+        "taxonomy",
+        "read-only"
+      ],
+      "sources": [
+        {
+          "id": "taxonomy-page",
+          "type": "wiki",
+          "file": "wiki/domains/cross-domain/methodology-artifacts/categories/methodology-artifact-taxonomy.md"
+        },
+        {
+          "id": "artifact-types-yaml",
+          "type": "file",
+          "file": "wiki/config/artifact-types.yaml"
+        },
+        {
+          "id": "methodology-yaml",
+          "type": "file",
+          "file": "wiki/config/methodology.yaml"
+        },
+        {
+          "id": "chains-by-model",
+          "type": "wiki",
+          "file": "wiki/domains/cross-domain/methodology-artifacts/chains/artifact-chains-by-model.md"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "Evidence Log \u2014 Artifact Taxonomy & Domain-Chains Staleness Probe (2026-12-26)"
+      ],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe.md",
       "slug": "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
       "title": "Ground-truth probe 2026-12-26 (sixth hub-evolve pass) \u2014 microsoft/bitnet-b1.58-2B-4T-gguf GGUF repo + HF metadata re-verified; pulse serving plane re-confirmed",
@@ -43691,6 +43775,87 @@
       "maturity": "",
       "derived_from": [],
       "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-26-hardware-pending-vs-live-fleet-probe.md",
+      "slug": "log/2026-12-26-hardware-pending-vs-live-fleet-probe",
+      "title": "Evidence Log \u2014 Hardware-Pending Pages vs Live 3-Card Fleet Probe (2026-12-26)",
+      "type": "note",
+      "domain": "ai-infrastructure",
+      "status": "verified",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "staleness-probe",
+        "hardware",
+        "fleet",
+        "read-only"
+      ],
+      "sources": [
+        {
+          "id": "nvidia-smi-probe",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "nvidia-smi --query-gpu=name,memory.total (read-only, ai-workstation)",
+          "description": "Live nvidia-smi probe 2026-12-26 ~01:5x UTC: RTX PRO 6000 Blackwell Max-Q 97887 MiB + RTX 5090 32607 MiB + RTX 4090 24564 MiB (3 cards)"
+        },
+        {
+          "id": "vault-models-listing",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/mnt/vault/models (read-only, ai-workstation)",
+          "description": "ls /mnt/vault/models 2026-12-26: 23 entries; no RLM-Qwen3-8B / mit-oasys checkpoint; Qwen4-35B-A3B-{NVFP4,Q8_0,UD-Q4_K_XL}, Qwen3.6/3.8 family, Bonsai 2.5 ternary, BitNet 2B, gpt-oss-120b, BGE-m3/reranker present"
+        },
+        {
+          "id": "active-runtime-profile",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os/active-runtime-profile + ~/sovereign-os git log (read-only)",
+          "description": "/etc/sovereign-os/active-runtime-profile = qwen4-nvfp4-dual-candidate (read-only); sovereign-os HEAD d9872b29; 31 orchestration profiles"
+        },
+        {
+          "id": "gateway-models-probe",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "gateway /v1/models :8081-:8085 + ss -tlnp (read-only, ai-workstation)",
+          "description": "curl :8083/v1/models -> gpu-oracle = /mnt/vault/models/Qwen4-35B-A3B-NVFP4, max_model_len 524288, vLLM; curl :8082/v1/models -> gpu-logic GGUF llama.cpp; :8081 BitNet + :8084/:8085 BGE embed/rerank listening"
+        },
+        {
+          "id": "hardware-stack-page",
+          "type": "wiki",
+          "file": "wiki/spine/references/2026-consumer-hardware-ai-stack.md"
+        },
+        {
+          "id": "trust-layer-concept",
+          "type": "wiki",
+          "file": "wiki/domains/cross-domain/secure-tamper-proof-model-on-shared-gpu-research-synthesis.md"
+        },
+        {
+          "id": "custom-model-group-concept",
+          "type": "wiki",
+          "file": "wiki/domains/cross-domain/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis.md"
+        },
+        {
+          "id": "rlm-ops-plan",
+          "type": "wiki",
+          "file": "wiki/domains/cross-domain/rlm-qwen3-6-27b-fine-tune-operations-plan.md"
+        },
+        {
+          "id": "rlm-vs-qwen-comparison",
+          "type": "wiki",
+          "file": "wiki/comparisons/rlm-qwen3-8b-vs-qwen3-6-27b-tier-0-long-context-candidate.md"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "Evidence Log \u2014 Hardware-Pending Pages vs Live 3-Card Fleet Probe (2026-12-26)"
+      ],
       "relationships": []
     },
     {
@@ -44464,8 +44629,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T19:13:37-0500",
-      "updated": "2026-12-26T19:13:37-0500",
+      "created": "2026-12-26T20:43:37-0500",
+      "updated": "2026-12-26T20:43:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46648,8 +46813,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T19:13:37-0500",
-      "updated": "2026-12-26T19:13:37-0500",
+      "created": "2026-12-26T20:43:37-0500",
+      "updated": "2026-12-26T20:43:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -87306,7 +87471,7 @@
       "relationship_count": 222
     },
     "ai-infrastructure": {
-      "page_count": 24,
+      "page_count": 25,
       "relationship_count": 63
     },
     "automation": {
@@ -87318,7 +87483,7 @@
       "relationship_count": 8
     },
     "knowledge-systems": {
-      "page_count": 39,
+      "page_count": 40,
       "relationship_count": 214
     },
     "build-pipeline": {
@@ -87467,6 +87632,7 @@
       "backlog/milestones/sain-01-sovereign-node",
       "backlog/modules/e010-m001-64gb-ram-install-and-verify",
       "log/2026-04-23-ram-upgrade-48gb-wsl",
+      "log/2026-12-26-hardware-pending-vs-live-fleet-probe",
       "sources/src-aicp-hardware-build-scenarios-2026-04-24",
       "sources/src-aicp-perspective-ai-infrastructure-decision-2026-04-24",
       "sources/src-sain-01-sovereign-node-spec",
@@ -88928,6 +89094,7 @@
       "log/2026-04-10-directive-wiki-navigation-hygiene",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-05-08-standardize-extension-proposal-methodology-stage-class-enforcement-extension",
+      "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
       "patterns/01_drafts/agent-execution-cost-optimization-stack",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "sources/ai-agents/src-openarms-agent-behavior-failures",
@@ -94543,6 +94710,7 @@
     "fleet": [
       "domains/cross-domain/mcp-runtime-signaling",
       "domains/cross-domain/methodology-framework/three-pm-levels",
+      "log/2026-12-26-hardware-pending-vs-live-fleet-probe",
       "sources/ecosystem-projects/src-openfleet-fleet-architecture"
     ],
     "persona": [
@@ -94592,6 +94760,7 @@
       "lessons/03_validated/enforcement-compliance/agent-failure-taxonomy-seven-classes-of-behavioral-failure",
       "lessons/03_validated/methodology-process/coverage-blindness-modeling-only-what-you-know",
       "lessons/03_validated/methodology-process/three-classes-of-methodology-output",
+      "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
       "sources/wiki-methodology/methodology-artifact-taxonomy-research",
       "spine/references/context-file-taxonomy"
     ],
@@ -100727,9 +100896,19 @@
       "log/2026-12-24-ktransformers-install"
     ],
     "evidence-log": [
+      "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
       "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
+      "log/2026-12-26-hardware-pending-vs-live-fleet-probe",
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe"
+    ],
+    "staleness-probe": [
+      "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
+      "log/2026-12-26-hardware-pending-vs-live-fleet-probe"
+    ],
+    "read-only": [
+      "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
+      "log/2026-12-26-hardware-pending-vs-live-fleet-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
