@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T22:10:20.982090+00:00",
+  "generated": "2026-12-27T22:56:52.002328+00:00",
   "stats": {
-    "pages": 1403,
+    "pages": 1404,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4883,
-    "tags_unique": 4745,
+    "relationships": 4884,
+    "tags_unique": 4746,
     "layers": {
       "3": 9,
       "5": 40,
@@ -24197,8 +24197,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-16",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "lesson",
         "skills",
@@ -24210,6 +24210,13 @@
         "openarms"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-mandatory-verification-probe-2026-12-27",
+          "type": "note",
+          "file": "wiki/log/2026-12-27-mandatory-without-verification-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-27 ground-truth probe \u2014 OpenArms evidence retired; pattern re-instantiated on sovereign-os hook schemas (mandatory declared, zero code reads it)",
+          "ingested": "2026-12-27"
+        },
         {
           "id": "openarms-integration-notes",
           "type": "file",
@@ -24241,6 +24248,10 @@
         "Mandatory But Advisory \u2014 Skill Invocation Without Gate"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 mandatory carrier re-verification (OpenArms retired; sovereign-os hook schemas are the live carrier)"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Principle \u2014 Infrastructure Over Instructions for Process Enforcement"
@@ -45093,6 +45104,54 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-mandatory-without-verification-carrier-probe.md",
+      "slug": "log/2026-12-27-mandatory-without-verification-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Lesson: Mandatory Without Verification Is Not Enforced \u2014 carrier re-verification: OpenArms evidence base retired (deprecated 2026-12-21), pattern CONFIRMED LIVE on a different carrier \u2014 sovereign-os hook schemas declare mandatory: true but zero code reads it",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "mandatory-without-verification",
+        "enforcement",
+        "gate-verification",
+        "sovereign-os",
+        "openarms-deprecated",
+        "2026-12-27",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-openarms-evidence-base-retired-2026-12-27",
+          "type": "observation",
+          "file": "ls ~ + GitHub API (read-only)",
+          "description": "The lesson's entire evidence base is OpenArms (Part 22 integration notes, v8\u2192v10 quantified baseline, 5 methodology skills, skill-stage-mapping.yaml, .methodology/invoked-skills.log). Re-verified 2026-12-27: ~/openarms absent; github.com/cyberpunk042/openarms HTTP 404 via api.github.com. OpenArms was operator-deprecated 2026-12-21 (verbatim, sacrosanct: 'it still talk about openarms but that is deprecated, an old idea no longer needed' \u2014 captured in [[src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated]]). Every number in the lesson (75%\u21920% violations, ~60% vs 100% compliance, 5 ungated skills) is now historical record about a retired project."
+        },
+        {
+          "id": "probe-mandatory-schema-carrier-2026-12-27",
+          "type": "observation",
+          "file": "~/sovereign-os schemas/ + scripts/ (read-only, HEAD d9872b29 unchanged since 2026-12-21)",
+          "description": "Search-before-hedging applied (operator directive 2026-12-21: 'you need to have searched online first' \u2014 extended to local ground truth per rule 6): before writing any 'the pattern is now moot' hedge, searched for a LIVE carrier of the mandatory-declaration pattern. FOUND one, structurally isomorphic. sovereign-os schemas/mixin.schema.yaml (line ~130) and schemas/profile.schema.yaml (line ~531) define `mandatory: {type: boolean}` on hook entries \u2014 lifecycle stages pre_install / during_install / post_install_first_boot / post_install_recurrent / decommission. profiles/minimal.yaml declares 6 hooks with mandatory: true/false; profiles/sain-01.yaml declares mandatory: true hooks. sovereign-osctl `hooks add` writes the flag (MAND env \u2192 YAML); `hooks list` renders ' [mandatory]' as display; build-configurator-api.py line 213 surfaces it into panel JSON. BUT: zero code READS the flag to enforce anything \u2014 rg for mandatory across scripts/ (every file) and crates/ (every .rs) finds no conditional on the value; orchestrate.sh 'preflight' runs EVERY executable in scripts/hooks/pre-install/ regardless of mandatory (count/count all-ran semantics); provision-bake.sh installs recurrent timers by globbing systemd units, not by reading the flag."
+        },
+        {
+          "id": "probe-no-skill-gate-carrier-2026-12-27",
+          "type": "observation",
+          "file": "~/.claude/ + ~/.openclaw/skills + sovereign-os skills surface (read-only)",
+          "description": "The lesson's specific mechanism (skill-invocation gates, .methodology/invoked-skills.log, /stage-complete verification) has no live carrier on ai-workstation: ~/.claude/hooks in settings.json is empty {}; ~/.claude/commands absent; no invoked-skills.log or skill-stage-mapping anywhere in sovereign-os (rg 0 hits); ~/.claude/skills holds only a 'synced' dir with one opaque UUID subtree. So the April lesson's fix recipe is unexercised here \u2014 only its generalizable form lives on, in the sovereign-os hook schema layer."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-mcp-vs-cli-carrier-probe.md",
       "slug": "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: MCP vs CLI for Tool Integration vs live carriers: CLI+Skills default LIVE and strengthened (CLAUDE.md routes every routine op CLI-or-MCP, routing.md calls the 28-tool MCP catalog 'deferred'); MCP server code exists (28 @server.tool decorators) but research-wiki MCP was NEVER registered on ai-workstation (.mcp.json absent, template points at a .venv this host forbids); planned NotebookLM/Obsidian MCP wrappers never landed",
@@ -45987,8 +46046,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T16:58:38-0500",
-      "updated": "2026-12-27T16:58:38-0500",
+      "created": "2026-12-27T17:43:38-0500",
+      "updated": "2026-12-27T17:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48265,8 +48324,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T16:58:38-0500",
-      "updated": "2026-12-27T16:58:38-0500",
+      "created": "2026-12-27T17:43:38-0500",
+      "updated": "2026-12-27T17:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88979,7 +89038,7 @@
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 568
+      "relationship_count": 569
     },
     "ai-models": {
       "page_count": 58,
@@ -89026,7 +89085,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 227,
+      "page_count": 228,
       "relationship_count": 82
     },
     "hardware": {
@@ -90734,6 +90793,7 @@
       "lessons/03_validated/enforcement-compliance/infrastructure-enforcement-proves-instructions-fail",
       "lessons/04_principles/hypothesis/infrastructure-over-instructions-for-process-enforcement",
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
+      "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/01_drafts/block-with-reason-and-justified-escalation",
@@ -91824,6 +91884,7 @@
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
+      "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
@@ -96051,6 +96112,7 @@
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-defense-layer-progression-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
+      "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
@@ -96113,6 +96175,7 @@
     "openarms-deprecated": [
       "domains/automation/mcp-integration-architecture",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
+      "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
     ],
     "hub-currency": [
@@ -98327,7 +98390,8 @@
       "lessons/01_drafts/contributed/mandatory-without-verification-is-not-enforced"
     ],
     "gate-verification": [
-      "lessons/01_drafts/contributed/mandatory-without-verification-is-not-enforced"
+      "lessons/01_drafts/contributed/mandatory-without-verification-is-not-enforced",
+      "log/2026-12-27-mandatory-without-verification-carrier-probe"
     ],
     "aspirational": [
       "lessons/01_drafts/contributed/schema-aspirationalism-defining-required-sections-you-neve",
@@ -102525,6 +102589,7 @@
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-extension-system-carrier-probe",
       "log/2026-12-27-hooks-design-carrier-probe",
+      "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
@@ -102562,6 +102627,7 @@
       "log/2026-12-27-defense-layer-progression-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-hooks-design-carrier-probe",
+      "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
@@ -102684,6 +102750,7 @@
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-defense-layer-progression-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
+      "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
@@ -102725,6 +102792,9 @@
     ],
     "async": [
       "log/2026-12-27-hooks-design-carrier-probe"
+    ],
+    "mandatory-without-verification": [
+      "log/2026-12-27-mandatory-without-verification-carrier-probe"
     ],
     "methodology-framework": [
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
@@ -112454,6 +112524,12 @@
       "target": "Ground-truth probe 2026-12-27 \u2014 hierarchy live on board; Rule 4/5 drift measured",
       "referenced_by": [
         "Decision \u2014 When to Use Milestone vs Epic vs Module vs Task"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-27 \u2014 mandatory carrier re-verification",
+      "referenced_by": [
+        "Mandatory Without Verification Is Not Enforced \u2014 Skill-Layer Instance of Infrastructure > Instructions"
       ]
     },
     {

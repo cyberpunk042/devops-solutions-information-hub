@@ -14,8 +14,14 @@ derived_from:
   - "Model: Skills, Commands, and Hooks"
   - "Agent Failure Taxonomy — Seven Classes of Behavioral Failure"
 created: 2026-04-16
-updated: 2026-04-22
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
+  - id: note-hub-evolve-mandatory-verification-probe-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-mandatory-without-verification-carrier-probe.md
+    title: Hub-evolve 2026-12-27 ground-truth probe — OpenArms evidence retired; pattern re-instantiated on sovereign-os hook schemas (mandatory declared, zero code reads it)
+    ingested: 2026-12-27
   - id: openarms-integration-notes
     type: file
     project: openarms
@@ -37,6 +43,28 @@ tags: [lesson, skills, enforcement, mandatory, gate-verification, infrastructure
 ---
 
 # Mandatory Without Verification Is Not Enforced
+
+> [!warning] 2026-12-27 — Ground-truth re-verification (hub-evolve, layered banner)
+>
+> **Evidence base retired; thesis independently re-evidenced on a live carrier.**
+> Every OpenArms figure in this lesson (Part 22 notes, v8→v10 75%→0% baseline,
+> ~60%-vs-100% compliance, 5 ungated skills) is now historical record: OpenArms
+> was operator-deprecated 2026-12-21 (verbatim, sacrosanct: *"it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*); `~/openarms`
+> absent and the GitHub repo 404s, both re-verified 2026-12-27.
+>
+> The structural law **HOLDS**, re-instantiated one layer up on sovereign-os
+> (HEAD d9872b29): `schemas/mixin.schema.yaml` + `schemas/profile.schema.yaml`
+> declare `mandatory: {type: boolean}` on lifecycle hooks; `profiles/minimal.yaml`
+> and `profiles/sain-01.yaml` carry real `mandatory: true` values; `sovereign-osctl
+> hooks add` writes the flag — but **zero code in scripts/ or crates/ reads it to
+> enforce anything**. `orchestrate.sh preflight` runs every pre-install hook
+> unconditionally; recurrent hooks install by timer glob; `hooks list` and the
+> panel API only *display* the flag. Today `mandatory: true` in a sovereign-os
+> profile is a display annotation — exactly the aspirational-declaration pattern
+> this lesson instances at the skill layer. The April fix recipe (invoked-skills.log
+> gate) has no live carrier on ai-workstation. Full probe: [[2026-12-27-mandatory-without-verification-carrier-probe|Ground-truth probe 2026-12-27]].
+> All April text retained verbatim below (adding ≠ discarding); no maturity promotion.
 
 ## Summary
 
@@ -130,6 +158,7 @@ Class 4 of the [[agent-failure-taxonomy-seven-classes-of-behavioral-failure|Agen
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-27-mandatory-without-verification-carrier-probe|Ground-truth probe 2026-12-27 — mandatory carrier re-verification (OpenArms retired; sovereign-os hook schemas are the live carrier)]]
 - DERIVED FROM: [[infrastructure-over-instructions-for-process-enforcement|Principle — Infrastructure Over Instructions for Process Enforcement]]
 - BUILDS ON: [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
 - EXTENDED BY: [[aspirational-declaration-without-enforcement|Aspirational Declaration Produces False Confidence at Every Layer]] — the meta-pattern; this is the skill-attribute-layer instance
@@ -141,6 +170,7 @@ Class 4 of the [[agent-failure-taxonomy-seven-classes-of-behavioral-failure|Agen
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-27 — mandatory carrier re-verification (OpenArms retired; sovereign-os hook schemas are the live carrier)]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle — Infrastructure Over Instructions for Process Enforcement]]
 [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
 [[aspirational-declaration-without-enforcement|Aspirational Declaration Produces False Confidence at Every Layer]]
