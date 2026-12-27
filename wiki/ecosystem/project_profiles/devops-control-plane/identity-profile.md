@@ -8,7 +8,7 @@ status: synthesized
 confidence: medium
 maturity: growing
 created: 2026-04-13
-updated: 2026-12-22
+updated: 2026-12-27
 sources:
   - id: dcp-concept
     type: wiki
@@ -22,6 +22,11 @@ sources:
   - id: dcp-readme
     type: file
     file: raw/articles/devops-control-plane-readme.md
+  - id: probe-dcp-registry-hygiene-2026-12-27
+    type: observation
+    file: wiki/log/2026-12-27-dcp-registry-hygiene-probe.md
+    title: "Ground-truth probe 2026-12-27 — DCP repo public+active upstream, local clone absent; no operator deprecation exists"
+    ingested: 2026-12-27
   - id: note-operator-directive-2026-12-21-openarms-deprecated
     type: note
     file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
@@ -47,6 +52,16 @@ tags: [ecosystem, project-profile, devops-control-plane, identity, goldilocks]
 > and see [[ecosystem/_index|Ecosystem index]] +
 > [[research-wiki — Identity Profile|research-wiki Identity Profile]] (same
 > refresh, same day). Do not treat integration claims as current machine state.
+>
+> **Ground-truth update 2026-12-27 (registry hygiene):** the "absent from this
+> box" finding is now fully characterized — the GitHub repo
+> (cyberpunk042/devops-control-plane) is **public, not archived, and actively
+> pushed** (`pushed_at` 2026-12-27T19:08:17Z, ~1 min before probe; GitHub API),
+> while `~/devops-control-plane` remains absent locally. **No operator
+> deprecation exists for this project** (unlike openarms/openfleet/aicp), so no
+> `status: deprecated` was added to the registry — the asymmetry is grounded,
+> not drift. See [[2026-12-27-dcp-registry-hygiene-probe|ground-truth probe
+> 2026-12-27]] + the dated annotation in `wiki/config/sister-projects.yaml`.
 
 ## Summary
 

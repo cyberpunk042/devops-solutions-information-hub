@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27T18:26:27.394222+00:00",
+  "generated": "2026-12-27T19:10:41.018747+00:00",
   "stats": {
-    "pages": 1399,
+    "pages": 1400,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
@@ -22241,7 +22241,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-13",
-      "updated": "2026-12-22",
+      "updated": "2026-12-27",
       "last_reviewed": "",
       "tags": [
         "ecosystem",
@@ -22270,6 +22270,13 @@
           "id": "dcp-readme",
           "type": "file",
           "file": "raw/articles/devops-control-plane-readme.md"
+        },
+        {
+          "id": "probe-dcp-registry-hygiene-2026-12-27",
+          "type": "observation",
+          "file": "wiki/log/2026-12-27-dcp-registry-hygiene-probe.md",
+          "title": "Ground-truth probe 2026-12-27 \u2014 DCP repo public+active upstream, local clone absent; no operator deprecation exists",
+          "ingested": "2026-12-27"
         },
         {
           "id": "note-operator-directive-2026-12-21-openarms-deprecated",
@@ -44719,6 +44726,51 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-dcp-registry-hygiene-probe.md",
+      "slug": "log/2026-12-27-dcp-registry-hygiene-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 sister-projects.yaml devops-control-plane registry-hygiene resolution: remote is PUBLIC + ACTIVE on GitHub (pushed 2026-12-27T19:08Z), local clone absent from ai-workstation; annotation layered WITHOUT a deprecation status (retirement not operator-declared; deprecation remains operator-unclear, per the 2026-12-27 adapters probe)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "ground-truth",
+        "registry-hygiene",
+        "sister-projects",
+        "devops-control-plane",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-dcp-github-public-active-2026-12-27",
+          "type": "observation",
+          "file": "GitHub API \u2014 https://api.github.com/repos/cyberpunk042/devops-control-plane (fetched 2026-12-27 ~19:08-19:10 UTC)",
+          "description": "GitHub API direct: devops-control-plane is public (private: false), NOT archived (archived: false), default branch main, created 2026-02-10, repo size ~12.6 MB, pushed_at 2026-12-27T19:08:17Z \u2014 i.e. pushed to within ~1 minute of this probe (likely CI or automation on the remote side; recorded as observed, not interpreted). Root contents include .agent/, CLAUDE.md, Makefile, devops_control_plane/, docs/, k8s/, manage.sh, project.yml, pyproject.toml \u2014 consistent with the profile's TUI/CLI/vault description. Unlike OpenArms (private repo, 404 without auth) and OpenFleet/AICP (absent everywhere), this remote resolves WITHOUT auth and shows recent activity."
+        },
+        {
+          "id": "probe-dcp-local-absent-2026-12-27",
+          "type": "observation",
+          "file": "direct ls + find on ai-workstation, 2026-12-27",
+          "description": "~/devops-control-plane ABSENT (ls: No such file or directory); find /home/jfortin -maxdepth 2 -iname '*devops-control*' outside the hub returns nothing. Corroborates the 2026-12-26/27 probes (2026-12-26-three-lines-defense-live-carrier-probe.md, 2026-12-26-markdown-as-iac-live-companion-file-probe.md, 2026-12-27-adapters-never-raise-carrier-probe.md) that recorded the same absence. So: project alive upstream, no local checkout on this box \u2014 the registry's `auto_connect: false` (PENDING operator authorization) note is now the only live mechanism; local-backend tools can never resolve the path."
+        },
+        {
+          "id": "prior-question-adapters-probe-2026-12-27",
+          "type": "observation",
+          "file": "wiki/log/2026-12-27-adapters-never-raise-carrier-probe.md",
+          "description": "This run's sibling hub-evolve run surfaced the operator question verbatim: 'sister-projects.yaml devops-control-plane entry lacks the status: deprecated annotation its absent siblings carry.' This probe answers the ground-truth half: the question was raised because openarms/openfleet/aicp carry status: deprecated while this entry does not. The new evidence shows WHY the asymmetry may be correct \u2014 this is the only absent sister whose remote is public, active, and not operator-declared. Deprecation status itself remains an operator decision (rule: no auto-promotion / no operator-words invention); this run adds the verified facts as a dated annotation and leaves the decision open."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe.md",
       "slug": "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Execution Mode Edge Cases vs live wiki/config carrier: methodology.yaml carries 7 modes / 5 end-conditions; the decision page's four conventions (full-autonomous mode, skip_gates, bug-task-on-failed-gate, cost-limit-mid-stage) have NO live config carrier",
@@ -45741,8 +45793,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T13:13:38-0500",
-      "updated": "2026-12-27T13:13:38-0500",
+      "created": "2026-12-27T13:58:38-0500",
+      "updated": "2026-12-27T13:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48019,8 +48071,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T13:13:38-0500",
-      "updated": "2026-12-27T13:13:38-0500",
+      "created": "2026-12-27T13:58:38-0500",
+      "updated": "2026-12-27T13:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88780,7 +88832,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 224,
+      "page_count": 225,
       "relationship_count": 79
     },
     "hardware": {
@@ -93753,6 +93805,7 @@
       "comparisons/model-ecosystem-vs-four-project-ecosystem",
       "domains/devops/four-project-ecosystem",
       "ecosystem/project_profiles/devops-control-plane/identity-profile",
+      "log/2026-12-27-dcp-registry-hygiene-probe",
       "sources/src-devops-control-plane-architecture",
       "sources/src-devops-control-plane-claude",
       "sources/src-devops-control-plane-readme",
@@ -95785,6 +95838,7 @@
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
+      "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
@@ -102250,6 +102304,7 @@
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
+      "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-extension-system-carrier-probe",
       "log/2026-12-27-hooks-design-carrier-probe",
@@ -102323,6 +102378,7 @@
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-extension-system-carrier-probe"
     ],
     "wikiops": [
@@ -102336,7 +102392,8 @@
     ],
     "registry-hygiene": [
       "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
-      "log/2026-12-26-three-lines-defense-live-carrier-probe"
+      "log/2026-12-26-three-lines-defense-live-carrier-probe",
+      "log/2026-12-27-dcp-registry-hygiene-probe"
     ],
     "hf-verified": [
       "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe"
@@ -102397,6 +102454,15 @@
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe"
+    ],
+    "sister-projects": [
+      "log/2026-12-27-dcp-registry-hygiene-probe",
+      "sources/cross-domain/src-2026-04-15-directive-no-lowering-consumption-diff-tracking",
+      "sources/cross-domain/src-2026-04-15-directive-openarms-was-dumb-verify-independently",
+      "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
+      "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
+      "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
+      "sources/ecosystem-projects/src-openarms-openfleet-scan-2026-04-12"
     ],
     "methodology-yaml": [
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
@@ -105771,14 +105837,6 @@
     ],
     "higher-ground": [
       "sources/cross-domain/src-2026-04-15-directive-no-lowering-consumption-diff-tracking"
-    ],
-    "sister-projects": [
-      "sources/cross-domain/src-2026-04-15-directive-no-lowering-consumption-diff-tracking",
-      "sources/cross-domain/src-2026-04-15-directive-openarms-was-dumb-verify-independently",
-      "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
-      "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway",
-      "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
-      "sources/ecosystem-projects/src-openarms-openfleet-scan-2026-04-12"
     ],
     "consumption-tracking": [
       "sources/cross-domain/src-2026-04-15-directive-no-lowering-consumption-diff-tracking"

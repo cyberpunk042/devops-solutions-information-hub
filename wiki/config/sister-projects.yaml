@@ -175,6 +175,18 @@ projects:
       - tags
 
   devops-control-plane:
+    # GROUND-TRUTH ANNOTATION 2026-12-27 (hub-evolve registry hygiene) — entry
+    # retained verbatim; NO status: deprecated added. Evidence: GitHub repo is
+    # PUBLIC, NOT archived, and ACTIVE (pushed_at 2026-12-27T19:08:17Z, ~1 min
+    # before probe — api.github.com/repos/cyberpunk042/devops-control-plane);
+    # only the LOCAL clone is absent (~/devops-control-plane does not exist on
+    # ai-workstation, direct ls+find 2026-12-27). Unlike openarms/openfleet/aicp
+    # (deprecated per operator directive / ecosystem refresh 2026-12-21/22/23/26),
+    # no operator has declared this one retired — deprecation would fabricate a
+    # decision that was never made. The `auto_connect: false` PENDING-authorization
+    # state below is the correct live state. Evidence log:
+    # wiki/log/2026-12-27-dcp-registry-hygiene-probe.md (also answers the open
+    # question raised in wiki/log/2026-12-27-adapters-never-raise-carrier-probe.md).
     description: "Unified project management platform — operational rules, tech auto-detection engine, vault"
     path: ~/devops-control-plane
     wiki_dir: docs                       # repo-root docs/
