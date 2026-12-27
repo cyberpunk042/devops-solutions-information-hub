@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T22:56:52.002328+00:00",
+  "generated": "2026-12-27T23:40:18.295557+00:00",
   "stats": {
-    "pages": 1404,
+    "pages": 1405,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4884,
-    "tags_unique": 4746,
+    "relationships": 4885,
+    "tags_unique": 4748,
     "layers": {
       "3": 9,
       "5": 40,
@@ -27191,8 +27191,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "context-compaction",
         "reset",
@@ -27202,6 +27202,13 @@
         "openarms"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-compaction-reset-probe-2026-12-27",
+          "type": "note",
+          "file": "wiki/log/2026-12-27-context-compaction-reset-event-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-27 carrier probe \u2014 OpenArms evidence retired; sovereign-os re-inject template uninstalled; OpenClaw safeguard compaction live",
+          "ingested": "2026-12-27"
+        },
         {
           "id": "openarms-compaction",
           "type": "observation",
@@ -27232,6 +27239,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "Agent Failure Taxonomy \u2014 Seven Classes of Behavioral Failure"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 compaction-reset carrier verification"
         },
         {
           "verb": "RELATES TO",
@@ -44788,6 +44799,59 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-context-compaction-reset-event-carrier-probe.md",
+      "slug": "log/2026-12-27-context-compaction-reset-event-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Lesson: Context Compaction Is a Reset Event \u2014 OpenArms post-compact.sh carrier retired; the mechanism re-instantiated as an UNINSTALLED sovereign-os template (post-compact-reorient.sh); the live runtime (OpenClaw) defends differently \u2014 safeguard compaction + keepRecentTokens, no re-injection hook configured; sovereign-hibernation carries the PRUNE/regrow echo",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "ground-truth",
+        "context-compaction",
+        "reset-event",
+        "post-compact-hook",
+        "openclaw",
+        "sovereign-os",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-openarms-carrier-retired-2026-12-27",
+          "type": "observation",
+          "file": "wiki/config/sister-projects.yaml + prior 2026-12-21/26/27 probes (openarms GitHub 404 re-verified 2026-12-27)",
+          "description": "The lesson's primary evidence base \u2014 OpenArms post-compact.sh (29 lines) calling build-reinstruction.cjs \u2014 names a project operator-deprecated 2026-12-21 (sacrosanct verbatim directive; repo absent, GitHub HTTP 404). All quoted OpenArms evidence ('all old illnesses return', the 3-correction anecdote) is April history on a retired carrier."
+        },
+        {
+          "id": "probe-sovereign-os-template-carrier-2026-12-27",
+          "type": "observation",
+          "file": "~/sovereign-os/scripts/claude-code-env/templates/post-compact-reorient.sh + templates/CLAUDE.md + apply.sh (read 2026-12-27)",
+          "description": "The mechanism is NOT dead in the ecosystem \u2014 sovereign-os re-instantiates it as a template: post-compact-reorient.sh fires on the Claude Code PostCompact hook event and emits a systemMessage re-injecting standing directives, perpetual-mandate semantics, and pointers to canonical files (CLAUDE.md, operator-mandate, info-hub directives). The template's own header comment states the lesson's thesis verbatim in mechanism form: 'behavioral state lost during context compaction is restored rather than silently dropped'. apply.sh carries it in its install manifest (post-compact-reorient.sh:755) and templates/CLAUDE.md documents the hooks.PostCompact wiring. BUT it is NOT installed on this host: ~/.claude/settings.json hooks = {} (empty, verified 2026-12-27) and ~/.claude/post-compact-reorient.sh does not exist. Same UNINSTALLED-CARRIER pattern as the 2026-12-27 sibling probes (mandatory-without-verification, mode-aware-via-hooks)."
+        },
+        {
+          "id": "probe-openclaw-runtime-defense-2026-12-27",
+          "type": "observation",
+          "file": "~/.openclaw/openclaw.json + openclaw docs (automation/hooks.md, reference/session-management-compaction.md) (read 2026-12-27)",
+          "description": "The runtime that actually serves this agent (OpenClaw) defends against compaction reset DIFFERENTLY, not by re-injection: agents.defaults.compaction = {mode: safeguard, notifyUser: true, keepRecentTokens: 8000, recentTurnsPreserve: 0, midTurnPrecheck.enabled: true} \u2014 recent context is preserved verbatim through compaction rather than fully summarized away. Hook surface exists (session:compact:before/after events, compaction-notifier hook, session-memory hook) but these are notice/snapshot hooks \u2014 no state re-injection hook is configured on this host (no hooks key in openclaw.json). Continuity is instead carried by on-disk state by design: append-only SQLite transcripts, workspace memory files, session-row metadata \u2014 matching the lesson's 'files on disk survive' row."
+        },
+        {
+          "id": "probe-prune-regrow-echo-2026-12-27",
+          "type": "observation",
+          "file": "~/sovereign-os/crates/sovereign-hibernation/src/lib.rs + sovereign-pressure-reactions/src/lib.rs (read 2026-12-27)",
+          "description": "The OpenFleet PRUNE-and-regrow alternative (kill session, orchestrator files hold authoritative state) has a structural echo in the ultimate solution: sovereign-hibernation (E0453) saves a HibernationRecord{branch_summary, compact state vector, context/memory references to restore, next_wake_condition} and resumes on wake \u2014 aggressive state-shed with explicit restore references, AgentRM-style. sovereign-pressure-reactions additionally gates 'delay replay compaction' under IO pressure \u2014 compaction treated as a resource event, not a free operation."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-context-depth-task-type-ground-truth-probe.md",
       "slug": "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "title": "Evidence log \u2014 2026-12-27 context-depth-per-task-type lesson ground-truth probe",
@@ -46046,8 +46110,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T17:43:38-0500",
-      "updated": "2026-12-27T17:43:38-0500",
+      "created": "2026-12-27T18:28:38-0500",
+      "updated": "2026-12-27T18:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48324,8 +48388,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T17:43:38-0500",
-      "updated": "2026-12-27T17:43:38-0500",
+      "created": "2026-12-27T18:28:38-0500",
+      "updated": "2026-12-27T18:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -89038,7 +89102,7 @@
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 569
+      "relationship_count": 570
     },
     "ai-models": {
       "page_count": 58,
@@ -89085,7 +89149,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 228,
+      "page_count": 229,
       "relationship_count": 82
     },
     "hardware": {
@@ -90338,6 +90402,7 @@
       "lessons/01_drafts/metered-programmatic-agentic-economics-is-the-2026-convergent-direction",
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
+      "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "openclaw-command-center",
       "openclaw-subscription-billing-proxy-source-raw-articles-zacdcookopenclaw-billing",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
@@ -91883,6 +91948,7 @@
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
+      "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
@@ -96107,6 +96173,7 @@
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
+      "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
@@ -99026,6 +99093,7 @@
     ],
     "context-compaction": [
       "lessons/03_validated/context-engineering/context-compaction-is-a-reset-event",
+      "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "sources/tools-and-platforms/src-claude-help-center-release-notes-timeline"
     ],
     "reset": [
@@ -102583,6 +102651,7 @@
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-defense-layer-progression-carrier-probe",
@@ -102665,6 +102734,7 @@
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe",
+      "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-extension-system-carrier-probe"
@@ -102738,6 +102808,12 @@
       "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
       "sources/ai-infrastructure/src-devops-expert-local-ai-readme",
       "sources/src-devops-expert-local-ai-agents"
+    ],
+    "reset-event": [
+      "log/2026-12-27-context-compaction-reset-event-carrier-probe"
+    ],
+    "post-compact-hook": [
+      "log/2026-12-27-context-compaction-reset-event-carrier-probe"
     ],
     "task-type": [
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
@@ -112504,6 +112580,12 @@
       "target": "Ground-truth probe 2026-12-27 \u2014 Polling vs Event-Driven Change Detection vs live carriers",
       "referenced_by": [
         "Decision \u2014 Polling vs Event-Driven Change Detection"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-27 \u2014 compaction-reset carrier verification",
+      "referenced_by": [
+        "Context Compaction Is a Reset Event"
       ]
     },
     {

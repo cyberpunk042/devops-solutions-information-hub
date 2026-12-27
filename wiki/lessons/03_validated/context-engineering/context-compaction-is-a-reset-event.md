@@ -12,9 +12,14 @@ derived_from:
   - "Infrastructure Enforcement Proves Instructions Fail"
   - "Agent Failure Taxonomy — Seven Classes of Behavioral Failure"
 created: 2026-04-12
-updated: 2026-04-13
-last_reviewed: 2026-04-22
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
+  - id: note-hub-evolve-compaction-reset-probe-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-context-compaction-reset-event-carrier-probe.md
+    title: Hub-evolve 2026-12-27 carrier probe — OpenArms evidence retired; sovereign-os re-inject template uninstalled; OpenClaw safeguard compaction live
+    ingested: 2026-12-27
   - id: openarms-compaction
     type: observation
     file: raw/articles/openarms-agent-behavior-failures.md
@@ -27,6 +32,45 @@ tags: [context-compaction, reset, agent-behavior, enforcement, memory-loss, open
 ---
 
 # Context Compaction Is a Reset Event
+
+> [!note] 2026-12-27 ground-truth update (hub-evolve, evidence log
+> [[2026-12-27-context-compaction-reset-event-carrier-probe|carrier probe]])
+>
+> **Mechanism thesis HOLDS; the evidence base has rotated.** All April text
+> below is retained verbatim, with these dated corrections:
+>
+> 1. **OpenArms evidence is retired history.** The `post-compact.sh` /
+>    `build-reinstruction.cjs` carrier belongs to a project operator-deprecated
+>    2026-12-21 (repo absent, GitHub 404 re-verified 2026-12-27). Every
+>    OpenArms-sourced figure and anecdote describes April 2026, not live state.
+> 2. **The re-inject mechanism re-instantiated upstream — but is UNINSTALLED
+>    here.** sovereign-os ships
+>    `scripts/claude-code-env/templates/post-compact-reorient.sh`: a PostCompact
+>    hook emitting a `systemMessage` that re-injects standing directives and
+>    points at canonical files — the lesson's exact
+>    "ephemeral corrections → persistent state" conversion, with the thesis
+>    stated in the template header ("behavioral state lost during context
+>    compaction is restored rather than silently dropped"). On ai-workstation
+>    `~/.claude/settings.json` hooks is `{}` and the script is absent — the
+>    same uninstalled-carrier pattern as the 2026-12-27 sibling probes.
+> 3. **The live serving runtime defends differently.** OpenClaw runs
+>    `compaction.mode: safeguard` with `keepRecentTokens: 8000` (recent turns
+>    preserved verbatim rather than re-injected after summarization); its hook
+>    surface (`compaction-notifier` notices, `session-memory` snapshots) offers
+>    no state re-injection, and none is configured on this host. Continuity is
+>    carried by on-disk state (SQLite transcripts, memory files) — the
+>    lesson's "files on disk survive" row, with the reset itself deliberately
+>    softened.
+> 4. **The PRUNE-and-regrow alternative has a live echo.**
+>    `sovereign-hibernation` (E0453) sheds session context but saves a
+>    `HibernationRecord` with explicit "context references to restore" and a
+>    wake condition; `sovereign-pressure-reactions` gates "delay replay
+>    compaction" under IO pressure — compaction as a resource event, matching
+>    the page's "session pressure monitoring" row.
+>
+> Net: three distinct ecosystem implementations of this lesson now exist
+> (re-inject template, keep-recent safeguard, hibernate-with-restore-refs);
+> the April OpenArms instance is one retired member of the set.
 
 ## Summary
 
@@ -119,6 +163,7 @@ OpenFleet solves it differently — the immune system's PRUNE response kills the
 
 - DERIVED FROM: [[infrastructure-enforcement-proves-instructions-fail|Infrastructure Enforcement Proves Instructions Fail]]
 - DERIVED FROM: [[agent-failure-taxonomy-seven-classes-of-behavioral-failure|Agent Failure Taxonomy — Seven Classes of Behavioral Failure]]
+- EVIDENCED BY: [[2026-12-27-context-compaction-reset-event-carrier-probe|Ground-truth probe 2026-12-27 — compaction-reset carrier verification]]
 - RELATES TO: [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
 - RELATES TO: [[enforcement-hook-patterns|Enforcement Hook Patterns]]
 - FEEDS INTO: [[model-claude-code|Model — Claude Code]]
@@ -127,6 +172,7 @@ OpenFleet solves it differently — the immune system's PRUNE response kills the
 
 [[infrastructure-enforcement-proves-instructions-fail|Infrastructure Enforcement Proves Instructions Fail]]
 [[agent-failure-taxonomy-seven-classes-of-behavioral-failure|Agent Failure Taxonomy — Seven Classes of Behavioral Failure]]
+[[Ground-truth probe 2026-12-27 — compaction-reset carrier verification]]
 [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
 [[enforcement-hook-patterns|Enforcement Hook Patterns]]
 [[model-claude-code|Model — Claude Code]]
