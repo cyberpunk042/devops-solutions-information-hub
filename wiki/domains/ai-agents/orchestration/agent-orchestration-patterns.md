@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-12-23
+updated: 2026-12-27
 sources:
   - id: src-openfleet-local
     type: documentation
@@ -28,7 +28,25 @@ sources:
     path: profiles/orchestration/ + /etc/sovereign-os/active-runtime-profile + gateway /v1/models :8081-:8085
     title: Live ground-truth probe 2026-12-23 — sovereign-os orchestration profiles, active profile, gateway tiers
     ingested: 2026-12-23
-tags: [orchestration, ai-agents, multi-agent, deterministic-brain, sub-agent, delegation, plan-execute-review, fleet-management, harness-engineering, openfleet]
+  - id: src-philschmid-subagent-patterns-2026-05
+    type: article
+    url: https://www.philschmid.de/subagent-patterns-2026
+    file: wiki/sources/tools-integration/src-philschmid-four-subagents-patterns-2026-inline-fanout-pool-teams.md
+    title: Phil Schmid — Four Subagents Patterns in 2026 (Inline Tool · Fan-Out · Agent Pool · Teams)
+    ingested: 2026-05-08
+  - id: src-claude-managed-agents-dreaming-outcomes-2026-05
+    type: article
+    url: https://9to5mac.com/2026/05/07/anthropic-updates-claude-managed-agents-with-three-new-features/
+    file: wiki/sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05.md
+    title: Claude Managed Agents Update 2026-05-07 — Dreaming, Outcomes, Multiagent Orchestration
+    ingested: 2026-05-15
+  - id: src-cloudflare-agent-memory-2026-04
+    type: article
+    url: https://blog.cloudflare.com/introducing-agent-memory/
+    file: wiki/sources/src-agents-that-remember-introducing-agent-memory.md
+    title: Cloudflare Agent Memory — managed persistent-memory service (ingest/remember/recall/list/forget; 5-channel RRF retrieval)
+    ingested: 2026-05-06
+tags: [orchestration, ai-agents, multi-agent, deterministic-brain, sub-agent, delegation, plan-execute-review, fleet-management, harness-engineering, openfleet, subagent-patterns, agent-memory]
 ---
 
 # Agent Orchestration Patterns
@@ -136,6 +154,10 @@ Orchestration cycles can be nested: an outer sprint cycle (weekly) governs a mid
 
 Effective nesting requires clear promotion semantics: inner cycle outputs become inputs to the outer cycle's review gate. The wiki's ingestion pipeline nests similarly: individual page creation (inner: extract → write → validate) feeds into the full post-chain (outer: validate → manifest → lint → index).
 
+### The 2026 Subagent Pattern Quartet (added 2026-12-27)
+
+Phil Schmid's 2026-05-05 catalogue ([Four Subagents Patterns Synthesis](../../../sources/tools-integration/src-philschmid-four-subagents-patterns-2026-inline-fanout-pool-teams.md)) gives this page's bounded sub-agent dispatch model a practitioner vocabulary ordered by main-agent control over subagent lifecycle: **(1) Inline Tool** (`call_agent`; any tool-capable model), **(2) Fan-Out** (`spawn_agent` + `wait_agent`; model must reason about when-to-wait or gains nothing over P1), **(3) Agent Pool** (long-lived stateful specialists addressed by ID), **(4) Teams** (cross-agent messaging; frontier-class model required for EVERY agent). The quartet sharpens the page's own dispatch rules: "bounded parallelism" maps to P2/P3, "fresh context per task" is structural in all four, and the ladder's model-tier gate (P1 → any tool-capable; P4 → frontier for every agent) quantifies the capability cost Schmid's source documents. Anthropic's Managed Agents multiagent orchestration (2026-05-07; [Dreaming/Outcomes/Multiagent Synthesis](../../../sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05.md)) is the hosted instance of the same ladder — a lead agent delegating to specialists with their own models/prompts/tools on a shared filesystem — and adds two adjacent primitives this page did not yet carry: **Outcomes** (rubric evaluation by a separate grader in its own context window, which is the mechanical-enforcement idea applied to agent *evaluation* rather than tool calls) and **Dreaming** (scheduled between-session memory curation, the consolidation phase of the memory-lifecycle pattern). On the memory axis, Cloudflare's **Agent Memory** ([synthesis](../../../sources/src-agents-that-remember-introducing-agent-memory.md)) shows the retrieval-based alternative to raw-filesystem agent memory: a constrained API (ingest/remember/recall/list/forget) with 5-channel RRF retrieval — the managed-service instantiation of "the primary agent should never write storage strategy." All three sources predate this page's 2026-12-23 refresh but were not linked from it; the gap is closed here (adding ≠ discarding — all prior content retained verbatim).
+
 ## Open Questions
 
 - At what fleet size does a deterministic orchestrator require distributed coordination (e.g., task locks, partition-aware dispatch)? (Requires: external research on distributed orchestration; the OpenFleet page documents the current 10-agent ceiling and notes "20, 50" as open scale questions without documented answers in existing wiki pages)
@@ -173,6 +195,9 @@ Cross-referencing the `Harness Engineering` and `Plan Execute Review Cycle` page
 - RELATES TO: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 - FEEDS INTO: [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
 - RELATES TO: [[mcp-integration-architecture|MCP Integration Architecture]]
+- RELATES TO: [[src-philschmid-four-subagents-patterns-2026-inline-fanout-pool-teams|Phil Schmid — Four Subagents Patterns 2026]] — practitioner ladder (Inline Tool → Fan-Out → Agent Pool → Teams) quantifying the model-tier cost of this page's sub-agent dispatch model
+- RELATES TO: [[src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05|Claude Managed Agents — Dreaming, Outcomes, Multiagent Orchestration]] — hosted instance of the same delegation ladder plus rubric-grader evaluation and between-session memory curation
+- RELATES TO: [[src-agents-that-remember-introducing-agent-memory|Cloudflare Agent Memory]] — constrained-API retrieval-based memory; the managed-service form of "the primary agent should never write storage strategy"
 
 ## Backlinks
 
@@ -186,6 +211,9 @@ Cross-referencing the `Harness Engineering` and `Plan Execute Review Cycle` page
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
 [[mcp-integration-architecture|MCP Integration Architecture]]
+[[Phil Schmid — Four Subagents Patterns 2026]]
+[[Claude Managed Agents — Dreaming, Outcomes, Multiagent Orchestration]]
+[[Cloudflare Agent Memory]]
 [[cross-domain-patterns|Cross-Domain Patterns]]
 [[hooks-design-decisions|Decision — Hooks Design Decisions]]
 [[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]

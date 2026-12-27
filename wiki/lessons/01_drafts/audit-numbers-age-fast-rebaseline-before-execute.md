@@ -119,3 +119,4 @@ AICP Post-Anthropic mission retrospective (2026-04-27), `docs/retros/RETRO-post-
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4 — Declarations Aspirational Until Verified]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle 1 — Infrastructure Over Instructions]]
 [[Fake Blockers vs Real Blockers]]
+[[boilerplate-skill-anti-pattern-at-scale-47pct-aicps-78-ski|Boilerplate skill anti-pattern at scale: 47% of AICP's 78 skills are identical instruction dumps]]

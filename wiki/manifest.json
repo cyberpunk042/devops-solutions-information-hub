@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T19:10:41.018747+00:00",
+  "generated": "2026-12-27T21:26:13.710525+00:00",
   "stats": {
-    "pages": 1400,
+    "pages": 1402,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4873,
-    "tags_unique": 4743,
+    "relationships": 4879,
+    "tags_unique": 4744,
     "layers": {
       "3": 9,
       "5": 40,
@@ -12836,7 +12836,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-12-23",
+      "updated": "2026-12-27",
       "last_reviewed": "",
       "tags": [
         "orchestration",
@@ -12848,7 +12848,9 @@
         "plan-execute-review",
         "fleet-management",
         "harness-engineering",
-        "openfleet"
+        "openfleet",
+        "subagent-patterns",
+        "agent-memory"
       ],
       "sources": [
         {
@@ -12873,6 +12875,30 @@
           "path": "profiles/orchestration/ + /etc/sovereign-os/active-runtime-profile + gateway /v1/models :8081-:8085",
           "title": "Live ground-truth probe 2026-12-23 \u2014 sovereign-os orchestration profiles, active profile, gateway tiers",
           "ingested": "2026-12-23"
+        },
+        {
+          "id": "src-philschmid-subagent-patterns-2026-05",
+          "type": "article",
+          "url": "https://www.philschmid.de/subagent-patterns-2026",
+          "file": "wiki/sources/tools-integration/src-philschmid-four-subagents-patterns-2026-inline-fanout-pool-teams.md",
+          "title": "Phil Schmid \u2014 Four Subagents Patterns in 2026 (Inline Tool \u00b7 Fan-Out \u00b7 Agent Pool \u00b7 Teams)",
+          "ingested": "2026-05-08"
+        },
+        {
+          "id": "src-claude-managed-agents-dreaming-outcomes-2026-05",
+          "type": "article",
+          "url": "https://9to5mac.com/2026/05/07/anthropic-updates-claude-managed-agents-with-three-new-features/",
+          "file": "wiki/sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05.md",
+          "title": "Claude Managed Agents Update 2026-05-07 \u2014 Dreaming, Outcomes, Multiagent Orchestration",
+          "ingested": "2026-05-15"
+        },
+        {
+          "id": "src-cloudflare-agent-memory-2026-04",
+          "type": "article",
+          "url": "https://blog.cloudflare.com/introducing-agent-memory/",
+          "file": "wiki/sources/src-agents-that-remember-introducing-agent-memory.md",
+          "title": "Cloudflare Agent Memory \u2014 managed persistent-memory service (ingest/remember/recall/list/forget; 5-channel RRF retrieval)",
+          "ingested": "2026-05-06"
         }
       ],
       "layer": 2,
@@ -12921,6 +12947,18 @@
         {
           "verb": "RELATES TO",
           "target": "MCP Integration Architecture"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Phil Schmid \u2014 Four Subagents Patterns 2026"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Claude Managed Agents \u2014 Dreaming, Outcomes, Multiagent Orchestration"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Cloudflare Agent Memory"
         }
       ]
     },
@@ -23842,13 +23880,21 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-17",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "contributed",
         "inbox"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-boilerplate-skill-rebaseline-2026-12-27",
+          "type": "log",
+          "file": "wiki/log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe.md",
+          "title": "Evidence log \u2014 upstream AICP repo re-audit via GitHub API (2026-12-27)",
+          "ingested": "2026-12-27"
+        }
+      ],
       "layer": 4,
       "maturity": "growing",
       "derived_from": [
@@ -23877,6 +23923,14 @@
         {
           "verb": "RELATES TO",
           "target": "Model Registry"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Evidence log \u2014 boilerplate-skill rebaseline probe (2026-12-27)"
+        },
+        {
+          "verb": "REMEDIATED UPSTREAM BY",
+          "target": "Lesson \u2014 Audit numbers age fast: rebaseline before executing against an old audit"
         }
       ]
     },
@@ -23889,8 +23943,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-16",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "lesson",
         "context-engineering",
@@ -23919,6 +23973,12 @@
           "type": "wiki",
           "file": "wiki/patterns/03_validated/knowledge/tier-based-context-depth-trust-earned-through-approval-rates.md",
           "description": "The pattern this lesson extends \u2014 tier selection framed as trust-earned-per-task-type, not only per-agent"
+        },
+        {
+          "id": "probe-context-depth-task-type-2026-12-27",
+          "type": "observation",
+          "file": "wiki/log/2026-12-27-context-depth-task-type-ground-truth-probe.md",
+          "description": "Read-only probe 2026-12-27 (sovereign-os HEAD d9872b29): task-type routing axes live in sovereign-router-7axis (domain: coding/research/gui) + sovereign-complexity tier estimator, but tier-to-budget binding not yet wired \u2014 mechanism aspirational, building blocks present"
         }
       ],
       "layer": 4,
@@ -23952,6 +24012,10 @@
         {
           "verb": "RELATES TO",
           "target": "Principle \u2014 Goldilocks"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27"
         },
         {
           "verb": "FEEDS INTO",
@@ -44677,6 +44741,66 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe.md",
+      "slug": "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe",
+      "title": "Evidence log \u2014 Boilerplate-skill lesson rebaseline probe (GitHub API, 2026-12-27)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "evidence-log",
+        "skills-audit",
+        "rebaseline",
+        "aicp",
+        "devops-expert-local-ai"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-27-context-depth-task-type-ground-truth-probe.md",
+      "slug": "log/2026-12-27-context-depth-task-type-ground-truth-probe",
+      "title": "Evidence log \u2014 2026-12-27 context-depth-per-task-type lesson ground-truth probe",
+      "type": "note",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "context-depth",
+        "task-type",
+        "tier-selection",
+        "sovereign-os",
+        "ground-truth",
+        "probe"
+      ],
+      "sources": [
+        {
+          "id": "sovereign-os-crates-probe-2026-12-27",
+          "type": "observation",
+          "file": "~/sovereign-os/crates/ (read-only, HEAD d9872b29)",
+          "description": "Direct crate-source reads: sovereign-serve, sovereign-complexity, sovereign-context-budget, sovereign-context-pack, sovereign-prompt-compress, sovereign-router-7axis, sovereign-srp-scheduler, sovereign-cortex"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-cost-optimization-stack-carrier-probe.md",
       "slug": "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Pattern: Agent Execution Cost Optimization Stack \u2014 1st-order layer LIVE via hotfix-override config encoding; evidence base frozen on deprecated OpenArms; 3rd-order Claude model names two generations stale",
@@ -45793,8 +45917,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T13:58:38-0500",
-      "updated": "2026-12-27T13:58:38-0500",
+      "created": "2026-12-27T16:13:38-0500",
+      "updated": "2026-12-27T16:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48071,8 +48195,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T13:58:38-0500",
-      "updated": "2026-12-27T13:58:38-0500",
+      "created": "2026-12-27T16:13:38-0500",
+      "updated": "2026-12-27T16:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88780,12 +88904,12 @@
       "relationship_count": 640
     },
     "cross-domain": {
-      "page_count": 410,
-      "relationship_count": 2145
+      "page_count": 411,
+      "relationship_count": 2147
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 563
+      "relationship_count": 567
     },
     "ai-models": {
       "page_count": 58,
@@ -88832,7 +88956,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 225,
+      "page_count": 226,
       "relationship_count": 79
     },
     "hardware": {
@@ -90243,6 +90367,7 @@
       "ecosystem/project_profiles/aicp/identity-profile",
       "log/2026-12-23-routing-integration-first-week-STUB",
       "log/2026-12-26-local-vs-cloud-decision-staleness-probe",
+      "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe",
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
       "patterns/00_inbox/single-active-backend-with-lru-eviction",
       "patterns/00_inbox/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
@@ -91628,6 +91753,7 @@
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
+      "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
@@ -95126,6 +95252,19 @@
       "domains/ai-agents/orchestration/agent-orchestration-patterns",
       "domains/ai-agents/orchestration/openfleet"
     ],
+    "subagent-patterns": [
+      "domains/ai-agents/orchestration/agent-orchestration-patterns",
+      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
+    ],
+    "agent-memory": [
+      "domains/ai-agents/orchestration/agent-orchestration-patterns",
+      "sources/src-agents-that-remember-introducing-agent-memory",
+      "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen",
+      "sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05",
+      "sources/tools-integration/src-claude-os-persistent-memory-brobertsaz",
+      "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
+      "sources/tools-integration/src-cloudflare-agent-memory-rrf-retrieval-context-rot-solution-2026-04-17"
+    ],
     "plan-work-review": [
       "domains/ai-agents/orchestration/harness-engineering",
       "lessons/03_validated/tools-architecture/always-plan-before-executing",
@@ -95837,6 +95976,7 @@
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
+      "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
@@ -97880,7 +98020,8 @@
       "patterns/01_drafts/progressive-structural-enrichment-in-agent-config"
     ],
     "rebaseline": [
-      "lessons/01_drafts/audit-numbers-age-fast-rebaseline-before-execute"
+      "lessons/01_drafts/audit-numbers-age-fast-rebaseline-before-execute",
+      "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe"
     ],
     "stale-data": [
       "lessons/01_drafts/audit-numbers-age-fast-rebaseline-before-execute"
@@ -98070,13 +98211,15 @@
       "lessons/02_synthesized/contributed/right-size-the-methodology-model-to-the-actual-work-not-the"
     ],
     "tier-selection": [
-      "lessons/01_drafts/contributed/context-depth-must-vary-per-task-type-not-per-project"
+      "lessons/01_drafts/contributed/context-depth-must-vary-per-task-type-not-per-project",
+      "log/2026-12-27-context-depth-task-type-ground-truth-probe"
     ],
     "right-sizing": [
       "lessons/01_drafts/contributed/context-depth-must-vary-per-task-type-not-per-project"
     ],
     "context-depth": [
       "lessons/01_drafts/contributed/context-depth-must-vary-per-task-type-not-per-project",
+      "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "patterns/03_validated/knowledge/tier-based-context-depth-trust-earned-through-approval-rates"
     ],
     "three-lines-of-defense": [
@@ -102339,6 +102482,8 @@
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "log/2026-12-26-obsidian-notebooklm-decision-staleness-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
+      "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe",
+      "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-hooks-design-carrier-probe",
@@ -102378,6 +102523,8 @@
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe",
+      "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-extension-system-carrier-probe"
     ],
@@ -102440,6 +102587,19 @@
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/2026-12-27-per-role-command-design-carrier-probe",
       "log/2026-12-27-polling-vs-event-driven-carrier-probe"
+    ],
+    "skills-audit": [
+      "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe"
+    ],
+    "devops-expert-local-ai": [
+      "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe",
+      "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
+      "sources/ai-infrastructure/src-devops-expert-local-ai-readme",
+      "sources/src-devops-expert-local-ai-agents"
+    ],
+    "task-type": [
+      "log/2026-12-27-context-depth-task-type-ground-truth-probe",
+      "sources/src-openarms-lesson-methodology-model-right-sizing"
     ],
     "claude-lineup": [
       "log/2026-12-27-cost-optimization-stack-carrier-probe"
@@ -104762,11 +104922,6 @@
     "extension-patterns": [
       "sources/ai-infrastructure/src-aicp-skills-as-primary-extension-pattern-2026-04-18"
     ],
-    "devops-expert-local-ai": [
-      "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
-      "sources/ai-infrastructure/src-devops-expert-local-ai-readme",
-      "sources/src-devops-expert-local-ai-agents"
-    ],
     "layer-2-context": [
       "sources/ai-infrastructure/src-devops-expert-local-ai-claude"
     ],
@@ -106258,9 +106413,6 @@
     "url-routing": [
       "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
     ],
-    "subagent-patterns": [
-      "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
-    ],
     "forward-motion-cadence": [
       "sources/cross-domain/src-2026-05-08-ingest-5-urls-subagent-patterns-tpu-directive"
     ],
@@ -107122,14 +107274,6 @@
     "hook-events": [
       "sources/src-agent-sdk-reference-python-claude-code-docs"
     ],
-    "agent-memory": [
-      "sources/src-agents-that-remember-introducing-agent-memory",
-      "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen",
-      "sources/tools-integration/src-claude-managed-agents-dreaming-outcomes-multiagent-2026-05",
-      "sources/tools-integration/src-claude-os-persistent-memory-brobertsaz",
-      "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
-      "sources/tools-integration/src-cloudflare-agent-memory-rrf-retrieval-context-rot-solution-2026-04-17"
-    ],
     "retrieval-based": [
       "sources/src-agents-that-remember-introducing-agent-memory"
     ],
@@ -107696,9 +107840,6 @@
     ],
     "race-conditions": [
       "sources/src-openarms-lesson-hook-protects-operator-during-runs"
-    ],
-    "task-type": [
-      "sources/src-openarms-lesson-methodology-model-right-sizing"
     ],
     "feature-development": [
       "sources/src-openarms-lesson-methodology-model-right-sizing"
@@ -111123,6 +111264,12 @@
       ]
     },
     {
+      "target": "Claude Managed Agents \u2014 Dreaming, Outcomes, Multiagent Orchestration",
+      "referenced_by": [
+        "Agent Orchestration Patterns"
+      ]
+    },
+    {
       "target": "Claude Opus 4.7 release",
       "referenced_by": [
         "code-review-graph \u2014 Token-efficient code review with Tree-sitter AST graphs and MCP integration for Claude Code, Cursor, and 12+ platforms"
@@ -111162,6 +111309,7 @@
     {
       "target": "Cloudflare Agent Memory",
       "referenced_by": [
+        "Agent Orchestration Patterns",
         "Synthesis \u2014 Nous Research Hermes Agent: The Self-Improving Open-Source Personal Agent (MIT, Learning Loop + Curator + Honcho, 17 Messaging Platforms, Seven Terminal Backends, OS-Level-Only Trust Boundary)"
       ]
     },
@@ -111856,6 +112004,12 @@
       ]
     },
     {
+      "target": "Evidence log \u2014 boilerplate-skill rebaseline probe",
+      "referenced_by": [
+        "Boilerplate skill anti-pattern at scale: 47% of AICP's 78 skills are identical instruction dumps"
+      ]
+    },
+    {
       "target": "Extension Standards",
       "referenced_by": [
         "Boilerplate skill anti-pattern at scale: 47% of AICP's 78 skills are identical instruction dumps"
@@ -112158,6 +112312,12 @@
       "target": "Ground-truth probe 2026-12-26 \u2014 Obsidian/NotebookLM decision staleness",
       "referenced_by": [
         "Decision \u2014 Obsidian vs NotebookLM as Knowledge Interface"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-27",
+      "referenced_by": [
+        "Context Depth Must Vary Per Task Type, Not Per Project \u2014 Tier Selection Extends Beyond Identity"
       ]
     },
     {
@@ -113427,6 +113587,12 @@
       "target": "Phil Schmid Four Subagent Patterns Synthesis",
       "referenced_by": [
         "Custom-Tailored Senior-Engineer-Tier Model Group + Recreated Intelligence Layer \u2014 Research Synthesis (Operator-Authored 2026-05-04)"
+      ]
+    },
+    {
+      "target": "Phil Schmid \u2014 Four Subagents Patterns 2026",
+      "referenced_by": [
+        "Agent Orchestration Patterns"
       ]
     },
     {
