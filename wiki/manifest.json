@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T23:41:42.484978+00:00",
+  "generated": "2026-12-27T00:26:08.663005+00:00",
   "stats": {
-    "pages": 1372,
+    "pages": 1373,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
     "relationships": 4858,
-    "tags_unique": 4721,
+    "tags_unique": 4722,
     "layers": {
       "3": 9,
       "5": 40,
@@ -11048,7 +11048,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-26",
       "last_reviewed": "",
       "tags": [
         "decision",
@@ -11066,6 +11066,13 @@
           "type": "documentation",
           "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
           "title": "Karpathy LLM Wiki Idea File"
+        },
+        {
+          "id": "log-wiki-first-lightrag-decision-staleness-probe",
+          "type": "log",
+          "file": "wiki/log/2026-12-26-wiki-first-lightrag-decision-staleness-probe.md",
+          "title": "Ground-truth probe \u2014 decision-page staleness, hub at 1,372 pages, no LightRAG anywhere (2026-12-26)",
+          "ingested": "2026-12-26"
         }
       ],
       "layer": 6,
@@ -44082,6 +44089,39 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe.md",
+      "slug": "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
+      "title": "Ground-truth probe \u2014 wiki-first-with-lightrag-upgrade-path decision page staleness (2026-12-26)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "last_reviewed": "",
+      "tags": [
+        "ground-truth",
+        "lightrag",
+        "knowledge-systems",
+        "evolution-agent",
+        "probe",
+        "decision-staleness"
+      ],
+      "sources": [
+        {
+          "id": "hub-manifest-probe-2026-12-26",
+          "type": "observation",
+          "file": "wiki/manifest.json",
+          "description": "Read-only probe 2026-12-26/27: manifest stats (1,372 pages), pgrep lightrag (none), ss -ltn :9621 (nothing listening), ls ~/OpenFleet ~/openfleet (absent), tools/mcp_server.py tool listing, sovereign-os AGENTS.md rule 4 / config/wikis.toml consumer check. Nothing mutated."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -44424,8 +44464,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T18:28:37-0500",
-      "updated": "2026-12-26T18:28:37-0500",
+      "created": "2026-12-26T19:13:37-0500",
+      "updated": "2026-12-26T19:13:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46608,8 +46648,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T18:28:37-0500",
-      "updated": "2026-12-26T18:28:37-0500",
+      "created": "2026-12-26T19:13:37-0500",
+      "updated": "2026-12-26T19:13:37-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -87286,7 +87326,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 206,
+      "page_count": 207,
       "relationship_count": 79
     },
     "hardware": {
@@ -92007,6 +92047,7 @@
       "domains/knowledge-systems/pkm-theory/second-brain-vs-per-project-brain-terminology",
       "lessons/03_validated/knowledge-systems/knowledge-systems-is-foundational-domain",
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product",
+      "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "patterns/03_validated/architecture/progressive-distillation",
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug",
@@ -92909,6 +92950,7 @@
       "domains/ai-agents/orchestration/openfleet",
       "domains/knowledge-systems/wiki-core/lightrag",
       "lessons/03_validated/knowledge-systems/graph-enhanced-retrieval-bridges-wiki-and-vector-search",
+      "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "sources/src-7-levels-claude-code-rag"
     ],
     "artifacts": [
@@ -94225,6 +94267,7 @@
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
+      "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -100670,6 +100713,7 @@
       "log/2026-12-26-model-weights-manifest-first-inventory",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
+      "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -100695,7 +100739,8 @@
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
-      "log/2026-12-26-tier-context-depth-live-instance-probe"
+      "log/2026-12-26-tier-context-depth-live-instance-probe",
+      "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe"
     ],
     "wikiops": [
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe"
@@ -100733,6 +100778,9 @@
     ],
     "tier-based-context-depth": [
       "log/2026-12-26-tier-context-depth-live-instance-probe"
+    ],
+    "decision-staleness": [
+      "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe"
     ],
     "correction": [
       "log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p",

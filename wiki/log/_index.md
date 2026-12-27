@@ -58,7 +58,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-26T18:28:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-26.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-26T19:13:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-26.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-25T23:58:36-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-25.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-24T23:56:11-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-24.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-23T23:55:52-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-23.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -138,7 +138,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-26T08:00:00-0500 | [Ops daily digest 2026-12-26](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-26T18:28:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-26T19:13:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-25T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-25](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os`, `dflash` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
@@ -150,6 +150,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-04-17 | [AICP Stage 3 hardware unlocked 2026-04-17 — 19GB VRAM dual-GPU](aicp-stage-3-hardware-unlocked-2026-04-17-19gb-vram-dual-g.md) | session | `contributed`, `remark` |
 | 2026-04-17 | [AICP identity-profile.md needs reconciliation per consumer-property doctrine + outdated facts](aicp-identity-profile.md-needs-reconciliation-per-consumer-p.md) | session | `contributed`, `correction` |
 | 2026-04-18 | [5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)](5-candidate-behavioral-failure-detection-rules-from-openflee.md) | session | `contributed`, `remark` |
+| 2026-12-26 | [Ground-truth probe — wiki-first-with-lightrag-upgrade-path decision page staleness (2026-12-26)](2026-12-26-wiki-first-lightrag-decision-staleness-probe.md) | note | `ground-truth`, `lightrag`, `knowledge-systems`, `evolution-agent`, `probe`, `decision-staleness` |
 | 2026-12-26 | [Evidence log — 2026-12-26 tier-based-context-depth live-instance probe (sovereign-os ground truth)](2026-12-26-tier-context-depth-live-instance-probe.md) | note | `evidence-log`, `tier-based-context-depth`, `openfleet`, `sovereign-os`, `ground-truth`, `probe` |
 | 2026-12-26 | [Three Lines of Defense — live enforcement carrier probe (2026-12-26)](2026-12-26-three-lines-defense-live-carrier-probe.md) | completion | `log`, `evidence`, `three-lines-of-defense`, `immune-system`, `enforcement`, `live-carrier`, `evolution-agent`, `registry-hygiene` |
 | 2026-12-26 | [Ground-truth probe — Plan Execute Review Cycle live instance (sovereign-os Plan Mode directive + symbolic-plan verify gate)](2026-12-26-plan-execute-review-live-instance-probe.md) | note | `ground-truth`, `sovereign-os`, `plan-execute-review`, `plan-mode`, `symbolic-plan`, `evolution-agent`, `probe` |
