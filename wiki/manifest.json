@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T14:40:40.834349+00:00",
+  "generated": "2026-12-27T16:55:23.365960+00:00",
   "stats": {
-    "pages": 1396,
+    "pages": 1398,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4870,
-    "tags_unique": 4740,
+    "relationships": 4872,
+    "tags_unique": 4741,
     "layers": {
       "3": 9,
       "5": 40,
@@ -12037,8 +12037,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "polling",
         "inotify",
@@ -12058,6 +12058,13 @@
           "project": "devops-control-plane",
           "path": "README.md",
           "title": "devops-control-plane \u2014 Local Project Documentation"
+        },
+        {
+          "id": "note-hub-evolve-polling-carrier-probe-2026-12-27",
+          "type": "note",
+          "file": "wiki/log/2026-12-27-polling-vs-event-driven-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-27 read-only carrier probe (polling vs event-driven decision vs live carriers)",
+          "ingested": "2026-12-27"
         }
       ],
       "layer": 6,
@@ -12103,6 +12110,10 @@
         {
           "verb": "RELATES TO",
           "target": "Obsidian Knowledge Vault"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 Polling vs Event-Driven Change Detection vs live carriers"
         }
       ]
     },
@@ -44605,6 +44616,55 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-cost-optimization-stack-carrier-probe.md",
+      "slug": "log/2026-12-27-cost-optimization-stack-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Pattern: Agent Execution Cost Optimization Stack \u2014 1st-order layer LIVE via hotfix-override config encoding; evidence base frozen on deprecated OpenArms; 3rd-order Claude model names two generations stale",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "cost-optimization",
+        "pattern",
+        "methodology",
+        "openarms-deprecated",
+        "claude-lineup",
+        "read-only",
+        "2026-12-27",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-methodology-yaml-2026-12-27",
+          "type": "observation",
+          "file": "wiki/config/methodology.yaml (hotfix model, model_selection.overrides, by_task_type)",
+          "description": "Live read 2026-12-27: the pattern's 1st-order mechanism (right-size the methodology model) is config-encoded and LIVE in the hub \u2014 `hotfix` model = 'Emergency fix. Problem and solution already understood.', stages [implement, test], readiness_cap 100, 'No documentation required upfront' \u2014 and `model_selection.overrides` maps the exact decision the pattern teaches: `task_type == task AND scale == small AND solution_known == true \u2192 model: hotfix`. The integration model (stages without document/design \u2014 'No document/design needed \u2014 modules exist') remains selectable via by_task_type. But no live task exercises it: all 36 backlog tasks carry task_type: task with zero scale/solution_known frontmatter, so the override has never fired (declarations-aspirational pattern \u2014 same shape as the 2026-12-27 sibling probes)."
+        },
+        {
+          "id": "probe-openarms-retired-2026-12-27",
+          "type": "observation",
+          "file": "wiki/config/sister-projects.yaml + host probes (read-only)",
+          "description": "Read-only probes 2026-12-27: ~/openarms absent (direct ls); github.com/cyberpunk042/openarms HTTP 404 via GitHub API; sister-projects.yaml already carries the OpenArms DEPRECATED annotation (deprecated 2026-12-21). Every measured instance on the pattern page (T116 vs T117 86.8% saving, T118-T120 2.6x multi-task premium) is a frozen April measurement from a retired project \u2014 historically accurate, no live carrier. The pattern's structural claims (stage-count cost dominance, multi-task context accumulation) are transferable methodology knowledge, not stale facts."
+        },
+        {
+          "id": "probe-claude-lineup-2026-12-27",
+          "type": "observation",
+          "file": "https://platform.claude.com/docs/en/models/overview",
+          "description": "web_fetch 2026-12-27 ~16:54 UTC (HTTP 200): current Anthropic lineup is Claude Opus 5.6 ($4 in / $20 out MTok, 'long-running agentic coding and knowledge work', default effort medium), Claude Fable 5.2 ($8/$40, 'demanding reasoning and long-horizon agentic work', adaptive thinking, default effort high), Claude Sonnet 5.6 ($2/$10), Claude Haiku 5.5 (from $0.10/$0.50). Opus 4.6 and 4.7 (the pattern's 3rd-order names) are not in the current lineup. Local cross-check: ~/.claude/settings.json modelSettings carries claude-opus-5-5, claude-sonnet-5-5, claude-fable-5-2, claude-haiku-5-5 \u2014 4.6/4.7 generation fully superseded. The 3rd-order principle (right-size the model; effort level is a cost lever \u2014 still present today as default-effort per-model) survives interpretively; its named carriers do not. No local carrier for the pattern's 2nd-order 'effort' vocabulary either (no effort keys in methodology.yaml); OpenRouter live cross-check: anthropic/claude-opus-5.6 $4/$20 @1M ctx (per 2026-12-27-ollama-cloud-pricing-structure-probe, same day)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe.md",
       "slug": "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Execution Mode Edge Cases vs live wiki/config carrier: methodology.yaml carries 7 modes / 5 end-conditions; the decision page's four conventions (full-autonomous mode, skip_gates, bug-task-on-failed-gate, cost-limit-mid-stage) have NO live config carrier",
@@ -45025,6 +45085,56 @@
           "type": "observation",
           "file": "filesystem sweep; ~/.claude/plans/fuzzy-questing-fern.md (2026-12-03); github.com search (web_fetch 2026-12-27 14:39 UTC)",
           "description": "Plannotator (backnotprop/plannotator) exists upstream and is active \u2014 GitHub repository search 2026-12-27 returns a live ecosystem of Plannotator-family tools (terminal markdown/diff annotation, Herdr browser panes, DSH plan-annotation plugin, guided-review skill). It is NOT installed on ai-workstation (no plannotator binary, no project files; the 2026-12-27 hooks probe recorded the same absence). ~/.claude/plans/ holds one Claude-Code-native plan file (fuzzy-questing-fern.md, 2026-12-03 \u2014 '24/7 AI Powerhouse' plan), which is Claude Code's own plan mechanism, not Plannotator. The decision's 'Plannotator pattern validates this' rationale is upstream-valid but locally unexercised."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-27-polling-vs-event-driven-carrier-probe.md",
+      "slug": "log/2026-12-27-polling-vs-event-driven-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Polling vs Event-Driven Change Detection vs live carriers: WSL2 premise retired (bare-metal Ubuntu 26.04.1, no /mnt/c), polling implementation survives verbatim in tools/watcher.py but is undeployed (no wiki-watcher unit, no process, state file stale since 2026-08-20), inotify upgrade path unexercised (watchdog not installed, zero inotify references in watcher source), the decision's live role is now pattern-history carried by the hub's own git+post-chain workflow",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "polling",
+        "inotify",
+        "watchdog",
+        "watcher",
+        "change-detection",
+        "carrier-probe",
+        "staleness",
+        "evidence-log",
+        "evolution-agent",
+        "wsl2",
+        "systemd"
+      ],
+      "sources": [
+        {
+          "id": "probe-host-platform-2026-12-27",
+          "type": "observation",
+          "file": "systemd-detect-virt; /etc/os-release; uname -r",
+          "description": "Live read 2026-12-27: systemd-detect-virt = none, Ubuntu 26.04.1 LTS, kernel 7.0.0-28-generic \u2014 ai-workstation is bare-metal native Linux, no WSL2. The decision's entire /mnt-c-boundary premise (the constraint that made polling 'the correct strategy') describes a machine retired in the 2026-04/05 WSL\u2192Ubuntu migration arc; the WSL2 Development Patterns page carries the 2026-12-21 ground-truth supersession banner to the same effect."
+        },
+        {
+          "id": "probe-watcher-carrier-2026-12-27",
+          "type": "observation",
+          "file": "tools/watcher.py, .watcher-state.json, systemctl --user list-unit-files, pgrep -af watcher, tools/setup.py",
+          "description": "Live read 2026-12-27: the polling implementation the decision declares 'the deployed default' exists intact in tools/watcher.py (poll loop with time.sleep(interval), --interval flag defaulting to WIKI_WATCH_INTERVAL or 15s) but is NOT deployed on ai-workstation: no wiki-watcher systemd user unit (systemctl --user list-unit-files: zero watcher matches), no watcher process running, and .watcher-state.json (mtime 2026-08-20, last_events empty) has not been refreshed by a daemon run since late August \u2014 one-shot diffs by agents leave it dirty. Note also an internal drift the April page never had: the page states the deployed default is '--interval 5' while the live code defaults to 15 seconds. The decision's dependency claim 'wiki-watcher.service runs tools/watcher.py --watch as a daemon' is currently false on this host."
+        },
+        {
+          "id": "probe-inotify-upgrade-path-2026-12-27",
+          "type": "observation",
+          "file": "tools/watcher.py (grep), python3 -c 'import watchdog'",
+          "description": "Live read 2026-12-27: the decision's named upgrade path (Alternative 4: watchdog.observers.Observer with InotifyObserver) has zero carrier \u2014 grep finds no inotify/InotifyObserver/watchdog reference anywhere in tools/watcher.py (0 hits), and the system python3 cannot import watchdog (ModuleNotFoundError; no .venv bootstrap allowed on this host per the evolution-agent standing rule). On bare-metal ext4/ZFS the /mnt/c reliability constraint is genuinely gone, so the decision's own 'use event-driven on native Linux' guidance would now point away from polling \u2014 but no migration was ever made; the hub operates without any watcher daemon at all (agents invoke 'python3 -m tools.pipeline post' directly at end of run; hub-evolve/research agents are the scheduled substrate). The Simplified-chain SDLC profile the page itself predicted ('no daemon needed \u2014 the operator runs pipeline post manually') is the profile the live hub actually runs."
         }
       ],
       "layer": "",
@@ -45577,8 +45687,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T09:28:38-0500",
-      "updated": "2026-12-27T09:28:38-0500",
+      "created": "2026-12-27T11:43:38-0500",
+      "updated": "2026-12-27T11:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -47855,8 +47965,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T09:28:38-0500",
-      "updated": "2026-12-27T09:28:38-0500",
+      "created": "2026-12-27T11:43:38-0500",
+      "updated": "2026-12-27T11:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49337,8 +49447,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-16",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "pattern",
         "cost",
@@ -49359,6 +49469,11 @@
           "id": "openarms-cost-growth",
           "type": "wiki",
           "file": "wiki/lessons/01_drafts/contributed/per-task-cost-grows-monotonically-across-multi-task-runs.md"
+        },
+        {
+          "id": "cost-stack-carrier-probe-2026-12-27",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-27-cost-optimization-stack-carrier-probe.md"
         }
       ],
       "layer": 5,
@@ -49391,6 +49506,10 @@
         {
           "verb": "RELATES TO",
           "target": "Context Management Is the Primary LLM Productivity Lever"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Cost-Optimization-Stack Carrier Probe (2026-12-27)"
         }
       ]
     },
@@ -88546,7 +88665,7 @@
     },
     "cross-domain": {
       "page_count": 410,
-      "relationship_count": 2143
+      "relationship_count": 2144
     },
     "ai-agents": {
       "page_count": 155,
@@ -88562,7 +88681,7 @@
     },
     "devops": {
       "page_count": 25,
-      "relationship_count": 147
+      "relationship_count": 148
     },
     "tools-integration": {
       "page_count": 49,
@@ -88597,7 +88716,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 221,
+      "page_count": 223,
       "relationship_count": 79
     },
     "hardware": {
@@ -90206,6 +90325,7 @@
       "log/2026-05-08-standardize-extension-proposal-methodology-stage-class-enforcement-extension",
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "patterns/01_drafts/agent-execution-cost-optimization-stack",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
@@ -91562,6 +91682,7 @@
       "backlog/modules/e008-m004-local-backend-adapter",
       "domains/devops/wsl2-development-patterns",
       "lessons/03_validated/methodology-quality/infrastructure-must-be-reproducible-not-manual",
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe",
       "sources/tools-and-platforms/src-openclaw-billing-proxy-zacdcook"
     ],
     "endpoint": [
@@ -92024,6 +92145,7 @@
       "decisions/01_drafts/qwen3-8b-as-main-reasoning-model",
       "decisions/01_drafts/skills-as-primary-extension-pattern",
       "lessons/01_drafts/layer-up-over-crate-already-shipped-promotion-pattern",
+      "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
       "patterns/00_inbox/single-active-backend-with-lru-eviction",
       "patterns/00_inbox/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
@@ -92716,6 +92838,7 @@
       "backlog/tasks/T030-verify-cuda-toolchain",
       "decisions/02_validated/tools/polling-vs-event-driven-change-detection",
       "domains/devops/wsl2-development-patterns",
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe",
       "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff"
     ],
     "python": [
@@ -93371,6 +93494,7 @@
       "decisions/02_validated/tools/local-model-vs-cloud-api-for-routine-operations",
       "domains/ai-agents/claude-code/claude-code-context-management",
       "domains/ai-models/src-sovereign-complexity-routing-family",
+      "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "patterns/03_validated/knowledge/tier-based-context-depth-trust-earned-through-approval-rates",
       "sources/ai-agents/src-openarms-lesson-multi-task-cost-growth",
       "sources/claude-code/src-token-hacks-claude-code",
@@ -94498,21 +94622,25 @@
       "sources/cross-domain/src-2026-04-15-directive-timeline-computed-gateway"
     ],
     "polling": [
-      "decisions/02_validated/tools/polling-vs-event-driven-change-detection"
+      "decisions/02_validated/tools/polling-vs-event-driven-change-detection",
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe"
     ],
     "inotify": [
       "decisions/02_validated/tools/polling-vs-event-driven-change-detection",
-      "domains/devops/wsl2-development-patterns"
+      "domains/devops/wsl2-development-patterns",
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe"
     ],
     "fswatch": [
       "decisions/02_validated/tools/polling-vs-event-driven-change-detection"
     ],
     "change-detection": [
-      "decisions/02_validated/tools/polling-vs-event-driven-change-detection"
+      "decisions/02_validated/tools/polling-vs-event-driven-change-detection",
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe"
     ],
     "watcher": [
       "decisions/02_validated/tools/polling-vs-event-driven-change-detection",
       "domains/automation/mcp-integration-architecture",
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe",
       "sources/automation/src-2026-04-08-ecosystem-connections-integration-vision-directives"
     ],
     "daemon": [
@@ -95589,6 +95717,7 @@
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
+      "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
@@ -95651,6 +95780,7 @@
     ],
     "openarms-deprecated": [
       "domains/automation/mcp-integration-architecture",
+      "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "sources/cross-domain/src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated"
     ],
     "hub-currency": [
@@ -102050,6 +102180,7 @@
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-extension-system-carrier-probe",
       "log/2026-12-27-hooks-design-carrier-probe",
@@ -102059,6 +102190,7 @@
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-per-role-command-design-carrier-probe",
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
@@ -102083,6 +102215,7 @@
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "log/2026-12-26-obsidian-notebooklm-decision-staleness-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
+      "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-hooks-design-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
@@ -102091,6 +102224,7 @@
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-per-role-command-design-carrier-probe",
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
@@ -102105,6 +102239,7 @@
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
       "log/2026-12-26-hardware-pending-vs-live-fleet-probe",
       "log/2026-12-26-local-vs-cloud-decision-staleness-probe",
+      "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe"
     ],
     "gatewayd": [
@@ -102166,7 +102301,22 @@
       "log/2026-12-27-hooks-design-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
-      "log/2026-12-27-per-role-command-design-carrier-probe"
+      "log/2026-12-27-per-role-command-design-carrier-probe",
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe"
+    ],
+    "claude-lineup": [
+      "log/2026-12-27-cost-optimization-stack-carrier-probe"
+    ],
+    "2026-12-27": [
+      "log/2026-12-27-cost-optimization-stack-carrier-probe",
+      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
+      "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
+      "log/2026-12-27-methodology-stage-extension-carrier-probe",
+      "log/2026-12-27-ollama-cloud-pricing-structure-probe",
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "log/2026-12-27-serving-plane-reboot-probe",
+      "log/2026-12-27-stage-gate-operational-carrier-probe",
+      "log/2026-12-27-task-type-edge-cases-carrier-probe"
     ],
     "methodology-yaml": [
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
@@ -102177,16 +102327,6 @@
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe"
     ],
-    "2026-12-27": [
-      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
-      "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
-      "log/2026-12-27-methodology-stage-extension-carrier-probe",
-      "log/2026-12-27-ollama-cloud-pricing-structure-probe",
-      "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
-      "log/2026-12-27-serving-plane-reboot-probe",
-      "log/2026-12-27-stage-gate-operational-carrier-probe",
-      "log/2026-12-27-task-type-edge-cases-carrier-probe"
-    ],
     "decision-carrier": [
       "log/2026-12-27-extension-system-carrier-probe"
     ],
@@ -102194,7 +102334,8 @@
       "log/2026-12-27-hooks-design-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
-      "log/2026-12-27-per-role-command-design-carrier-probe"
+      "log/2026-12-27-per-role-command-design-carrier-probe",
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe"
     ],
     "async": [
       "log/2026-12-27-hooks-design-carrier-probe"
@@ -102238,6 +102379,10 @@
     ],
     "mode-enforcement": [
       "log/2026-12-27-per-role-command-design-carrier-probe"
+    ],
+    "watchdog": [
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe",
+      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18"
     ],
     "skyscraper-pyramid-mountain": [
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
@@ -104466,9 +104611,6 @@
       "spine/standards/session-handoff-standards"
     ],
     "resource-class": [
-      "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18"
-    ],
-    "watchdog": [
       "sources/ai-infrastructure/src-aicp-single-active-backend-lru-eviction-2026-04-18"
     ],
     "runtime-pattern": [
@@ -111072,6 +111214,12 @@
       ]
     },
     {
+      "target": "Cost-Optimization-Stack Carrier Probe",
+      "referenced_by": [
+        "Agent Execution Cost Optimization Stack"
+      ]
+    },
+    {
       "target": "Coverage Blindness",
       "referenced_by": [
         "Epic readiness math is wrong when an epic has implicit goals beyond its current children",
@@ -111893,6 +112041,12 @@
       "target": "Ground-truth probe 2026-12-27 \u2014 Per-Role Command Design decision vs live carriers",
       "referenced_by": [
         "Decision \u2014 Per-Role Command Design Decisions"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-27 \u2014 Polling vs Event-Driven Change Detection vs live carriers",
+      "referenced_by": [
+        "Decision \u2014 Polling vs Event-Driven Change Detection"
       ]
     },
     {

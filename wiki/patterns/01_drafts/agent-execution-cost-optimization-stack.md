@@ -18,7 +18,8 @@ derived_from:
   - "Right-size the methodology model to the actual work, not the structural category"
   - "Per-task cost grows monotonically across multi-task runs (context accumulation)"
 created: 2026-04-16
-updated: 2026-04-22
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
   - id: openarms-right-size
     type: wiki
@@ -26,10 +27,44 @@ sources:
   - id: openarms-cost-growth
     type: wiki
     file: wiki/lessons/01_drafts/contributed/per-task-cost-grows-monotonically-across-multi-task-runs.md
+  - id: cost-stack-carrier-probe-2026-12-27
+    type: wiki
+    file: wiki/log/2026-12-27-cost-optimization-stack-carrier-probe.md
 tags: [pattern, cost, optimization, methodology, agent-execution, multi-task, contributed, synthesized]
 ---
 
 # Agent Execution Cost Optimization Stack
+
+> [!note] Staleness banner — layered 2026-12-27 (hub-evolve, read-only probe; adding≠discarding — all April text below retained verbatim)
+>
+> **1st-order layer is LIVE and config-encoded.** The hub's own
+> `wiki/config/methodology.yaml` encodes the exact right-sizing decision this
+> pattern teaches: the override `task_type == task AND scale == small AND
+> solution_known == true → hotfix` (stages [implement, test], "No documentation
+> required upfront"), plus the `integration` model ("No document/design
+> needed — modules exist"). The override has never fired on a live task (all 36
+> backlog tasks carry `task_type: task` with no scale/solution_known
+> frontmatter) — declarations-aspirational, matching the 2026-12-27 sibling
+> probes. See evidence log
+> [[2026-12-27-cost-optimization-stack-carrier-probe|Cost-Optimization-Stack
+> Carrier Probe (2026-12-27)]].
+>
+> **Evidence base frozen on a retired project.** OpenArms is deprecated
+> (2026-12-21, repo absent + GitHub 404 re-verified 2026-12-27). Every measured
+> figure below ($9.07→$1.20, 2.6x multi-task premium) is an April measurement
+> from that project — accurate history, no live carrier. The structural claims
+> (stage-count cost dominance; multi-task context accumulation) remain sound
+> transferable methodology knowledge.
+>
+> **3rd-order model names are two generations stale.** Opus 4.6/4.7 (named
+> below) are absent from the live Anthropic lineup — current generation per
+> platform.claude.com/docs (fetched 2026-12-27) is Opus 5.6 ($4/$20 MTok),
+> Fable 5.2 ($8/$40), Sonnet 5.6 ($2/$10), Haiku 5.5; this host's
+> `~/.claude/settings.json` already carries claude-opus-5-5 / -sonnet-5-5 /
+> fable-5-2 / haiku-5-5. The interpretive principle (right-size the model per
+> task; effort level is a cost lever — today's per-model default-effort setting)
+> survives; the named carriers do not. Re-verification of the 35%-tokenizer
+> claim against current pricing is an open question for the research lane.
 
 ## Summary
 
@@ -93,6 +128,7 @@ The stack is ordered by ROI — highest-impact, lowest-effort optimizations firs
 - RELATES TO: [[model-methodology|Model — Methodology]] — model selection and stage economics
 - RELATES TO: [[model-local-ai|Model — Local AI ($0 Target)]] — the ultimate cost optimization: route to local inference
 - RELATES TO: [[context-management-is-primary-productivity-lever|Context Management Is the Primary LLM Productivity Lever]]
+- EVIDENCED BY: [[2026-12-27-cost-optimization-stack-carrier-probe|Cost-Optimization-Stack Carrier Probe (2026-12-27)]] — 1st-order layer live in methodology.yaml; OpenArms evidence base retired; 3rd-order model names superseded
 
 ## Backlinks
 
@@ -101,4 +137,5 @@ The stack is ordered by ROI — highest-impact, lowest-effort optimizations firs
 [[model-methodology|Model — Methodology]]
 [[model-local-ai|Model — Local AI ($0 Target)]]
 [[context-management-is-primary-productivity-lever|Context Management Is the Primary LLM Productivity Lever]]
+[[Cost-Optimization-Stack Carrier Probe (2026-12-27)]]
 [[context-depth-must-vary-per-task-type-not-per-project|Context Depth Must Vary Per Task Type, Not Per Project — Tier Selection Extends Beyond Identity]]
