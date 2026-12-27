@@ -15,17 +15,43 @@ derived_from:
   - "Research Pipeline Orchestration"
 reversibility: easy
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
   - id: src-devops-control-plane-local
     type: documentation
     project: devops-control-plane
     path: README.md
     title: devops-control-plane — Local Project Documentation
+  - id: note-hub-evolve-polling-carrier-probe-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-polling-vs-event-driven-carrier-probe.md
+    title: Hub-evolve 2026-12-27 read-only carrier probe (polling vs event-driven decision vs live carriers)
+    ingested: 2026-12-27
 tags: [polling, inotify, fswatch, wsl2, change-detection, watcher, daemon, event-driven, filesystem, devops]
 ---
 
 # Decision — Polling vs Event-Driven Change Detection
+
+> [!warning] Staleness review — 2026-12-27 (hub-evolve, lane 1)
+> Read-only carrier probe against ai-workstation ground truth (evidence log:
+> [[2026-12-27-polling-vs-event-driven-carrier-probe|Ground-truth probe]]):
+> the WSL2 premise is **retired** — this host is bare-metal Ubuntu 26.04.1
+> (`systemd-detect-virt` = none; see the 2026-12-21 supersession banner on
+> [[wsl2-development-patterns|WSL2 Development Patterns]]) — and the
+> implementation the decision calls "the deployed default" is **undeployed**:
+> `tools/watcher.py` survives intact (poll loop, `--interval` default 15s —
+> note the page says 5s) but no wiki-watcher unit or process exists and
+> `.watcher-state.json` has been untouched since 2026-08-20. The named
+> inotify upgrade path (Alternative 4) is unexercised (zero watchdog/inotify
+> references in watcher source; `watchdog` not importable on system python3).
+> Interpretive logic HOLDS as pattern knowledge — the page's own
+> Simplified-chain profile ("no daemon needed — the operator runs `pipeline
+> post` manually") is exactly the workflow the live hub runs via its scheduled
+> agents. April text retained verbatim; no decision reversed; re-scoping the
+> present-tense WSL2 framing is an operator-review item surfaced in the
+> evidence log.
+
 ## Summary
 
 On WSL2, polling is the correct change detection strategy for the wiki watcher daemon. The inotify kernel subsystem is unreliable across the /mnt/c boundary between WSL2's Linux filesystem and the Windows NTFS mount, making event-driven approaches fragile for the common case where source files originate on the Windows side. Polling the Linux-side wiki/ path at 5–10 second intervals is reliable, low-overhead, and sufficient for a personal wiki's edit-observe feedback loop. Event-driven (inotify or fswatch) becomes appropriate only when the wiki is deployed on native Linux or macOS where filesystem event delivery is reliable.
@@ -119,6 +145,7 @@ The current polling implementation can run indefinitely without degradation — 
 - ENABLES: [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
 - FEEDS INTO: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 - RELATES TO: [[obsidian-knowledge-vault|Obsidian Knowledge Vault]]
+- EVIDENCED BY: [[2026-12-27-polling-vs-event-driven-carrier-probe|Ground-truth probe 2026-12-27 — Polling vs Event-Driven Change Detection vs live carriers]]
 
 ## Backlinks
 
@@ -128,4 +155,5 @@ The current polling implementation can run indefinitely without degradation — 
 [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
 [[devops-control-plane|devops-control-plane]]
 [[obsidian-knowledge-vault|Obsidian Knowledge Vault]]
+[[Ground-truth probe 2026-12-27 — Polling vs Event-Driven Change Detection vs live carriers]]
 [[model-automation-pipelines|Model — Automation and Pipelines]]
