@@ -15,7 +15,14 @@ derived_from:
   - "SDLC Customization Framework — Phases, Scale, and Profile Selection"
 reversibility: easy
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: probe-milestone-epic-hierarchy-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-milestone-epic-hierarchy-carrier-probe.md
+    title: "Ground-truth probe 2026-12-27 — hierarchy levels fully live on the hub board (3 milestones/30 epics/28 modules/37 tasks); Rule 4 mean-propagation uncoded with measured epic-vs-children drift + duplicate E011 ids; 3 modules sit at status done past the review ceiling"
+    ingested: 2026-12-27
 sources:
   - id: operator-directive
     type: directive
@@ -33,6 +40,32 @@ tags: [decision, hierarchy, milestone, epic, module, task, work-management, deco
 ---
 
 # Decision — When to Use Milestone vs Epic vs Module vs Task
+
+> [!warning] Staleness review banner — 2026-12-27 (evolution-agent, layered not destructive)
+> Flagged by `pipeline evolve --stale` (derived_from sources moved
+> 2026-12-22). Read-only probe evidence:
+> [[2026-12-27-milestone-epic-hierarchy-carrier-probe|carrier probe]].
+> All interpretive decisions **HOLD**; the staleness was dates/provenance,
+> not content:
+> 1. **Hierarchy LIVE.** The 4 levels map 1:1 onto the live hub board —
+>    `wiki/backlog/` carries 3 milestones (each with an `epics:` list), 30
+>    epics, 28 `eXXX-mYYY` modules, 37 tasks. The rejected 7-level PMO
+>    alternative remains absent everywhere.
+> 2. **Alternative 3 now purely historical.** The single-`readiness` model it
+>    rejects belonged to OpenArms (deprecated 2026-12-21, operator directive
+>    verbatim sacrosanct); the live board uses the championed two-field
+>    `readiness` + `progress` model on every task/module.
+> 3. **Rules 4/5 propagation: advisory only, drift measured.** No code in this
+>    hub recomputes epic readiness as the mean of children — milestone-v2/E011
+>    epic reads 80/80 while its 16 children average 92/0; a duplicate "E011"
+>    epic id (milestone-v2 vs pre-milestone) makes task parentage ambiguous.
+>    Backlog-state corrections are operator-owned — surfaced, not fixed.
+> 4. **Review ceiling unexercised.** 3 modules carry `status: done` (Rule 2
+>    caps modules at `review`); same declarations-aspirational pattern as the
+>    2026-12-27 sibling probes. Operator-review item.
+> All April text below retained verbatim (adding ≠ discarding); no decision
+> text rewritten (lane does not reverse).
+
 ## Summary
 
 Use milestones for delivery coordination across epics, epics for strategic capabilities, modules for coherent subsystems, and tasks for atomic execution. The decision is based on three questions: how long will this take (duration), can it be independently reviewed (reviewability), and does it need its own design (design complexity). Wrong decomposition level causes either over-process (task treated as epic) or under-process (epic treated as task).
@@ -122,6 +155,7 @@ Easy to reverse. Promoting a task to a module or demoting an epic to a task is a
 - DERIVED FROM: [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 - DERIVED FROM: [[readiness-vs-progress|Readiness vs Progress — Two-Dimensional Work Tracking]]
 - DERIVED FROM: [[sdlc-customization-framework|SDLC Customization Framework — Phases, Scale, and Profile Selection]]
+- EVIDENCED BY: [[2026-12-27-milestone-epic-hierarchy-carrier-probe|Ground-truth probe 2026-12-27 — hierarchy live on board; Rule 4/5 drift measured]]
 - RELATES TO: [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]]
 - RELATES TO: [[methodology-adoption-guide|Methodology Adoption Guide]]
 - FEEDS INTO: [[model-methodology|Model — Methodology]]
@@ -131,6 +165,7 @@ Easy to reverse. Promoting a task to a module or demoting an epic to a task is a
 [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 [[readiness-vs-progress|Readiness vs Progress — Two-Dimensional Work Tracking]]
 [[sdlc-customization-framework|SDLC Customization Framework — Phases, Scale, and Profile Selection]]
+[[Ground-truth probe 2026-12-27 — hierarchy live on board; Rule 4/5 drift measured]]
 [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
 [[model-methodology|Model — Methodology]]

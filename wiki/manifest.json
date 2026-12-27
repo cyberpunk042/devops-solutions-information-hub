@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T12:24:19.651407+00:00",
+  "generated": "2026-12-27T12:26:53.777221+00:00",
   "stats": {
-    "pages": 1391,
+    "pages": 1392,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4868,
-    "tags_unique": 4735,
+    "relationships": 4869,
+    "tags_unique": 4738,
     "layers": {
       "3": 9,
       "5": 40,
@@ -11564,8 +11564,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "decision",
         "hierarchy",
@@ -11619,6 +11619,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "SDLC Customization Framework \u2014 Phases, Scale, and Profile Selection"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 hierarchy live on board; Rule 4/5 drift measured"
         },
         {
           "verb": "RELATES TO",
@@ -44848,6 +44852,58 @@
           "type": "observation",
           "file": "wiki/domains/cross-domain/methodology-artifacts/chains/domain-chain-infrastructure.md",
           "description": "Live read 2026-12-27 (updated 2026-12-26, banner-borne): the chain page carries the optional deploy-stage artifacts as TABLE ROWS (artifact #18 Production Apply 'terraform apply (production)', #19 Runbook, #20 Monitoring Config) and states 'Unique to infra: Optional deploy stage (production apply), drift detection, state management, cost estimation' \u2014 so decision 2's dependency ('updating the Infrastructure domain profile and chain page') was fulfilled at the chain-doc level, but methodology.yaml itself has no deploy stage (by design \u2014 the decision kept it out of the universal model). The chain page's sole ecosystem example (devops-control-plane) is historical: ~/devops-control-plane absent per the 2026-12-26 absence probe."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-27-milestone-epic-hierarchy-carrier-probe.md",
+      "slug": "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: When to Use Milestone vs Epic vs Module vs Task vs live hub backlog: all 4 decisions HOLD interpretively; the 4-level hierarchy is the live board structure (3 milestones / 30+ epics / 28 modules / 37 tasks); Rule 4 upward-average propagation has NO code carrier and epic numbers are hand-set (drift measured); Rule 1/2 review-ceiling convention unexercised \u2014 3 containers sit at status done (ceiling breach, operator review); OpenArms single-readiness model is historical (origin project deprecated 2026-12-21); tasks/ has no _index carrier",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "carrier-probe",
+        "staleness",
+        "evidence-log",
+        "evolution-agent",
+        "hierarchy",
+        "milestone",
+        "epic",
+        "module",
+        "task",
+        "readiness",
+        "rule-4",
+        "rule-5",
+        "review-ceiling"
+      ],
+      "sources": [
+        {
+          "id": "probe-milestone-epic-hierarchy-2026-12-27",
+          "type": "observation",
+          "file": "wiki/backlog/{milestones,epics,modules,tasks}/ frontmatter (system python3, read-only)",
+          "description": "Live read 2026-12-27: milestones/ = 3 files (sain-01, post-anthropic-self-autonomous-stack, second-brain-complete-system-v2-0), each with an epics: list; epics/ = 3 dirs (milestone-sain01 E100-E110, milestone-v2 E010-E024, pre-milestone E001-E012 + 5 named) = 30 epic files; modules/ = 28 eXXX-mYYY files (8 epics have modules: E007,E008,E009,E010,E011,E012,E022,E024) + 12 named-prefix modules; tasks/ = 37 TXXX files + _index.md. No 'program', 'feature', or 'subtask' level exists anywhere \u2014 Alternative 2 (7-level PMO) rejection holds."
+        },
+        {
+          "id": "probe-rule4-rule5-drift-2026-12-27",
+          "type": "observation",
+          "file": "wiki/backlog/ tasks+epics frontmatter mean-computation cross-check (system python3, read-only)",
+          "description": "Live read 2026-12-27: Rule 4's epic_readiness = mean(child readiness) is NOT implemented \u2014 measured epic-vs-children gaps: milestone-v2/E011 epic 80/80 vs children mean 92/0 (16 tasks, 0 done); pre-milestone/E009 epic 15/0 vs 96/38; E011-routing epic 10/0 vs 92/0. Two different E011 ids exist (milestone-v2 'Standards Exemplification' vs pre-milestone 'Routing Integration AICP tiers') and task parent ids are ambiguous across them. Rule 5 status propagation also uncoded: no parent auto-moves when children complete. tools/gateway.py --backlog prints readiness/progress per item verbatim (no recomputation). The 14 methodology CJS scripts named in the 2026-04-16 implementation table belong to the OpenArms repo, not this hub \u2014 the hub has no equivalent script layer."
+        },
+        {
+          "id": "probe-review-ceiling-2026-12-27",
+          "type": "observation",
+          "file": "wiki/backlog/modules/e008-m002, e010-m001, e010-m002 frontmatter",
+          "description": "Live read 2026-12-27: 3 MODULE-level containers carry status: done (e008-m002-k2-6-q2-gguf-download-and-verify, e010-m001-64gb-ram-install-and-verify, e010-m002-dev-sdd-mount-procedure) \u2014 Rule 2's ceiling says modules reach review only, with human confirmation for done. Either human review happened informally or the ceiling is unexercised convention; surfaced for operator review, NOT corrected by this lane (backlog state is operator-owned)."
         }
       ],
       "layer": "",
@@ -88332,7 +88388,7 @@
     },
     "cross-domain": {
       "page_count": 410,
-      "relationship_count": 2142
+      "relationship_count": 2143
     },
     "ai-agents": {
       "page_count": 155,
@@ -88383,7 +88439,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 218,
+      "page_count": 219,
       "relationship_count": 79
     },
     "hardware": {
@@ -88478,6 +88534,7 @@
       "domains/devops/backlog-hierarchy-rules",
       "domains/devops/task-type-artifact-matrix",
       "log/2026-04-10/2026-04-10-directive-quality-evolution-epic",
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "spine/standards/epic-page-standards"
     ],
     "sain-01": [
@@ -90951,6 +91008,7 @@
       "domains/devops/backlog-hierarchy-rules",
       "domains/devops/stage-gate-methodology",
       "log/2026-04-09/system/2026-04-09-directive-validate-second-brain-readiness",
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close"
     ],
@@ -91147,6 +91205,7 @@
       "backlog/milestones/sain-01-sovereign-node",
       "backlog/milestones/second-brain-complete-system-v2-0",
       "decisions/02_validated/methodology/when-to-use-milestone-vs-epic-vs-module-vs-task",
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/ops/backlog-2026-12-14",
       "log/ops/backlog-2026-12-15",
       "log/ops/backlog-2026-12-16"
@@ -91261,7 +91320,8 @@
       "backlog/modules/root-ghostproxy-m010-sister-projects-yaml-flip",
       "decisions/02_validated/methodology/when-to-use-milestone-vs-epic-vs-module-vs-task",
       "domains/devops/backlog-hierarchy-rules",
-      "domains/devops/task-type-artifact-matrix"
+      "domains/devops/task-type-artifact-matrix",
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe"
     ],
     "e007": [
       "backlog/modules/e007-m002-harness-interactive-validation",
@@ -92344,6 +92404,7 @@
       "decisions/02_validated/methodology/when-to-use-milestone-vs-epic-vs-module-vs-task",
       "domains/devops/backlog-hierarchy-rules",
       "domains/devops/task-type-artifact-matrix",
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "spine/standards/task-page-standards"
     ],
     "done": [
@@ -94178,6 +94239,7 @@
     "hierarchy": [
       "decisions/02_validated/methodology/when-to-use-milestone-vs-epic-vs-module-vs-task",
       "domains/devops/backlog-hierarchy-rules",
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "patterns/01_drafts/hierarchical-metrics-fail-on-sparse-coverage"
     ],
     "work-management": [
@@ -101829,6 +101891,7 @@
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
@@ -101858,6 +101921,7 @@
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
@@ -101931,7 +101995,8 @@
     "staleness": [
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-hooks-design-carrier-probe",
-      "log/2026-12-27-mcp-vs-cli-carrier-probe"
+      "log/2026-12-27-mcp-vs-cli-carrier-probe",
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe"
     ],
     "methodology-yaml": [
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
@@ -101956,7 +102021,8 @@
     ],
     "carrier-probe": [
       "log/2026-12-27-hooks-design-carrier-probe",
-      "log/2026-12-27-mcp-vs-cli-carrier-probe"
+      "log/2026-12-27-mcp-vs-cli-carrier-probe",
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe"
     ],
     "async": [
       "log/2026-12-27-hooks-design-carrier-probe"
@@ -101980,6 +102046,15 @@
       "patterns/01_drafts/active-task-anchor-and-drift-detection-gate-design",
       "patterns/01_drafts/drift-detection-gate-implementation-spec-active-task-anchor-and-scope-sentinel",
       "patterns/01_drafts/drift-detection-stress-test-scenario-spec-real-session-test-plan"
+    ],
+    "rule-4": [
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe"
+    ],
+    "rule-5": [
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe"
+    ],
+    "review-ceiling": [
+      "log/2026-12-27-milestone-epic-hierarchy-carrier-probe"
     ],
     "provider-economics": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
@@ -111748,6 +111823,12 @@
       "target": "Ground-truth probe 2026-12-27 \u2014 extension system decisions vs live carriers",
       "referenced_by": [
         "Decision \u2014 Extension System Operational Decisions"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-27 \u2014 hierarchy live on board; Rule 4/5 drift measured",
+      "referenced_by": [
+        "Decision \u2014 When to Use Milestone vs Epic vs Module vs Task"
       ]
     },
     {
