@@ -26,7 +26,7 @@ tags:
   - openrouter
   - self-autonomous-stack
   - source-synthesis
-  - 2026-04-22
+  - "2026-04-22"
 relationships:
   - verb: DRIVES
     targets:

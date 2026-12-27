@@ -76,8 +76,8 @@ tags:
   - ghost-files
   - atomic-reorganization
   - scope-standards
-  - 2026-04-12
-  - 2026-04-13
+  - "2026-04-12"
+  - "2026-04-13"
   - source-synthesis
 relationships:
   - verb: RELATES TO

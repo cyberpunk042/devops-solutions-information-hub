@@ -47,7 +47,7 @@ tags:
   - aot-compilation
   - sain-01
   - hallucination-map
-  - 2026-12-22
+  - "2026-12-22"
 ---
 
 # Synthesis — AMD Zen 5 Single-Cycle 512-bit AVX-512 Datapath and the Dual-CCD 9900X Topology

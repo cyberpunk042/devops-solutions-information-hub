@@ -36,7 +36,7 @@ tags:
   - bidirectional-sync
   - replaceability
   - founding-directives
-  - 2026-04-08
+  - "2026-04-08"
   - source-synthesis
 relationships:
   - verb: FEDS

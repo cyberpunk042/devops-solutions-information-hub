@@ -24,7 +24,7 @@ sources:
 tags:
   - methodology-standards
   - directive-log
-  - 2026-04-11
+  - "2026-04-11"
   - framework-vs-instances
   - artifact-chains
   - agent-compliance

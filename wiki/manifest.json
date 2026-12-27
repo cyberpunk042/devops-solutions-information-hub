@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T04:11:38.724553+00:00",
+  "generated": "2026-12-27T05:44:35.322191+00:00",
   "stats": {
-    "pages": 1378,
+    "pages": 1382,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4859,
-    "tags_unique": 4725,
+    "relationships": 4860,
+    "tags_unique": 4727,
     "layers": {
       "3": 9,
       "5": 40,
@@ -11014,8 +11014,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-10",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "quality-tiers",
         "skyscraper",
@@ -11026,7 +11026,15 @@
         "organizational",
         "design-decisions"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "log-quality-tier-indicators-probe-2026-12-27",
+          "type": "note",
+          "file": "wiki/log/2026-12-27-quality-tier-indicators-live-carrier-probe.md",
+          "title": "Ground-truth probe \u2014 Quality Tier indicator carriers re-measured on live tooling",
+          "ingested": "2026-12-27"
+        }
+      ],
       "layer": 6,
       "maturity": "growing",
       "derived_from": [
@@ -11053,6 +11061,10 @@
         {
           "verb": "RELATES TO",
           "target": "Decision \u2014 Methodology Framework Design Decisions"
+        },
+        {
+          "verb": "INSTANTIATED BY",
+          "target": "Ground-truth probe \u2014 Quality Tier indicator carriers (2026-12-27)"
         }
       ]
     },
@@ -11143,8 +11155,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "methodology",
         "decision",
@@ -11154,7 +11166,14 @@
         "compliance",
         "design"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "staleness-probe-2026-12-27",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-27-artifact-system-decisions-staleness-probe.md",
+          "title": "Evidence log \u2014 artifact-system decisions staleness probe (read-only, 2026-12-27)"
+        }
+      ],
       "layer": 6,
       "maturity": "growing",
       "derived_from": [
@@ -44415,6 +44434,53 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-artifact-system-decisions-staleness-probe.md",
+      "slug": "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "title": "Evidence Log \u2014 Artifact-System Decisions Staleness Probe (2026-12-27)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence",
+        "probe",
+        "methodology",
+        "decisions",
+        "staleness",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "pipeline-evolve-stale",
+          "type": "tool",
+          "file": "tools/pipeline.py",
+          "title": "pipeline evolve --stale (top of list: Artifact System Design Decisions, updated 2026-04-13)"
+        },
+        {
+          "id": "gateway-compliance",
+          "type": "tool",
+          "file": "tools/gateway.py",
+          "title": "python3 -m tools.gateway compliance \u2014 structural tiers + operational checks"
+        },
+        {
+          "id": "ops-log",
+          "type": "wiki",
+          "file": "wiki/log/ops",
+          "title": "This hub's ops log surface (DIGEST, upkeep, backlog, health, ALERT lifecycle)"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "Artifact-System Decisions Staleness Probe"
+      ],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-ollama-cloud-pricing-structure-probe.md",
       "slug": "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Ollama Cloud billing structure re-verified: flat subscription superseded by pay-as-you-go usage credits; Max $100/mo tier now exists",
@@ -44454,6 +44520,66 @@
           "project": "sovereign-os",
           "path": "/etc/sovereign-os + ps + grep profiles (read-only)",
           "description": "Read-only host probe 2026-12-27 ~04:1x UTC: local `ollama serve` running (pid 5649, started Dec 25) but zero references to Ollama Cloud in ~/sovereign-os/profiles/orchestration/*.yaml; active profile unchanged (qwen4-nvfp4-dual-candidate); gateway :8080 serving local vault GGUF models. No hub or sovereign-os state mutated by the probe."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-27-quality-tier-indicators-live-carrier-probe.md",
+      "slug": "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Quality Tier Operational Decisions: the four leading indicators re-measured on live tooling; three carriers live, lint-trend has no historical store",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "quality-tiers",
+        "skyscraper-pyramid-mountain",
+        "leading-indicators",
+        "lint",
+        "maintainence-automation",
+        "2026-12-27",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-lint-snapshot-2026-12-27",
+          "type": "observation",
+          "file": "tools/lint.py (LintConfig as used by tools/pipeline.py run_lint)",
+          "description": "Live lint run 2026-12-27 ~05:5x UTC on the 1381-page wiki: total_issues 791 pre-fix / 784 post-fix; stale_pages 754, orphan_pages 6, thin_pages 3, dead_relationships 0, unstyled_pages 77 (advisory), frontmatter_type_issues 8 pre-fix / 1 post-fix, filename_issues 1, domain_health 13. NOTE: lint.py computes a current snapshot only \u2014 it persists no per-run lint history, so the decision page's prescribed 'Lint count trending up across pipeline post runs' via 'tools/lint.py trend analysis' has NO historical store in the tool; trend can only be read from commit-message post-chain output (148 commits since 2026-12-20 carry post-chain PASS lines) or the ops upkeep/dashboard logs."
+        },
+        {
+          "id": "probe-evolve-snapshot-2026-12-27",
+          "type": "observation",
+          "file": "tools/pipeline.py evolve subcommands",
+          "description": "Live evolve runs 2026-12-27: 'evolve --stale' reports 60 stale evolved pages (top: Decision \u2014 Quality Tier Operational Decisions, updated 2026-04-13, sources moved 2026-12-22/24); 'evolve --review' lists 5 seed pages ready for promotion. Both commands execute and return current counts \u2014 signal #3 (stale accumulation) has a live carrier."
+        },
+        {
+          "id": "probe-gaps-snapshot-2026-12-27",
+          "type": "observation",
+          "file": "tools/pipeline.py gaps",
+          "description": "Live 'pipeline gaps' 2026-12-27: Orphaned targets 547, Thin pages 0, Weak domains 17, Open questions 269, Disconnected pages 478. Signal #2 (orphan growth) has a live carrier; 'pipeline gaps' orphan count is re-measurable any run."
+        },
+        {
+          "id": "probe-maintenance-automation-2026-12-27",
+          "type": "observation",
+          "file": "systemctl --user list-units + ps + git log",
+          "description": "Maintenance-automation carriers checked 2026-12-27: NO wiki-watcher daemon exists on ai-workstation (no systemd user unit, no matching process \u2014 the April-era 'watcher daemon, WSL\u2194Windows rsync daemon' service architecture is historical; single-OS workflow since 2026-06-10). Live automation instead: the hub-evolve cron agent (this lane), the sovereign-dashboards.service hub panel, the ops-dashboard automation regenerating wiki/log/ops/reports/dashboard-*.md, and the daily health-*.md/upkeep-*.md logs. Git evidence of continuous investment: 202 commits since 2026-12-01, 149 of them carrying post-chain results since 2026-12-20; 18 evidence/probe logs added 2026-12-26/27."
+        },
+        {
+          "id": "probe-post-chain-2026-12-27",
+          "type": "observation",
+          "file": "tools/pipeline.py post",
+          "description": "Live 'pipeline post' re-run 2026-12-27 during this refresh: PASS, 0 validation errors, 1381 pages (manifest 1378 \u2192 1381 after the two new 2026-12-27 evidence logs + index rebuild); stage gates unaffected \u2014 signal #4 (stage gates skipped) audited via git log: no commits without post-chain evidence found in the 2026-12-20+ window."
         }
       ],
       "layer": "",
@@ -44805,8 +44931,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T22:58:37-0500",
-      "updated": "2026-12-26T22:58:37-0500",
+      "created": "2026-12-27T00:43:38-0500",
+      "updated": "2026-12-27T00:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46062,6 +46188,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/health-2026-12-27.md",
+      "slug": "log/ops/health-2026-12-27",
+      "title": "Health log 2026-12-27",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-27T00:02:47-0500",
+      "updated": "2026-12-27T00:02:47-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "healthwatch",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/ALERT-cleared-2026-12-03T150242.md",
       "slug": "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "title": "ACTIVE ALERT",
@@ -46989,8 +47138,32 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-26T22:58:37-0500",
-      "updated": "2026-12-26T22:58:37-0500",
+      "created": "2026-12-26T23:58:37-0500",
+      "updated": "2026-12-26T23:58:37-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "dashboard",
+        "sovereign",
+        "backlog"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/dashboard-2026-12-27.md",
+      "slug": "log/ops/reports/dashboard-2026-12-27",
+      "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-27T00:43:38-0500",
+      "updated": "2026-12-27T00:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -87629,7 +87802,7 @@
     },
     "cross-domain": {
       "page_count": 410,
-      "relationship_count": 2139
+      "relationship_count": 2140
     },
     "ai-agents": {
       "page_count": 155,
@@ -87680,7 +87853,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 209,
+      "page_count": 211,
       "relationship_count": 79
     },
     "hardware": {
@@ -87692,7 +87865,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 102,
+      "page_count": 104,
       "relationship_count": 0
     },
     "agent-config": {
@@ -89287,6 +89460,7 @@
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-05-08-standardize-extension-proposal-methodology-stage-class-enforcement-extension",
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
+      "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "patterns/01_drafts/agent-execution-cost-optimization-stack",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "sources/ai-agents/src-openarms-agent-behavior-failures",
@@ -91539,13 +91713,15 @@
       "log/ops/reports/dashboard-2026-12-24",
       "log/ops/reports/dashboard-2026-12-25",
       "log/ops/reports/dashboard-2026-12-26",
+      "log/ops/reports/dashboard-2026-12-27",
       "sources/src-openarms-lesson-hook-protects-operator-during-runs",
       "spine/models/foundation/model-methodology",
       "spine/standards/epic-page-standards",
       "spine/standards/task-page-standards"
     ],
     "decisions": [
-      "backlog/operator-decision-queue"
+      "backlog/operator-decision-queue",
+      "log/2026-12-27-artifact-system-decisions-staleness-probe"
     ],
     "operator": [
       "backlog/operator-decision-queue"
@@ -93271,6 +93447,7 @@
     "quality-tiers": [
       "decisions/02_validated/knowledge/quality-tier-operational-decisions",
       "decisions/02_validated/methodology/methodology-framework-design-decisions",
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "spine/models/quality/model-sfif-architecture"
     ],
     "skyscraper": [
@@ -93290,7 +93467,8 @@
       "spine/models/quality/model-sfif-architecture"
     ],
     "leading-indicators": [
-      "decisions/02_validated/knowledge/quality-tier-operational-decisions"
+      "decisions/02_validated/knowledge/quality-tier-operational-decisions",
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
     ],
     "equilibrium": [
       "decisions/02_validated/knowledge/quality-tier-operational-decisions"
@@ -94633,6 +94811,7 @@
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -101085,7 +101264,9 @@
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
+      "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -101106,7 +101287,8 @@
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "log/2026-12-26-obsidian-notebooklm-decision-staleness-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
-      "log/2026-12-27-ollama-cloud-pricing-structure-probe"
+      "log/2026-12-27-ollama-cloud-pricing-structure-probe",
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -101127,7 +101309,8 @@
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
-      "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe"
+      "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
+      "log/2026-12-27-artifact-system-decisions-staleness-probe"
     ],
     "wikiops": [
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe"
@@ -101158,7 +101341,8 @@
       "log/2026-12-26-plan-execute-review-live-instance-probe"
     ],
     "evidence": [
-      "log/2026-12-26-three-lines-defense-live-carrier-probe"
+      "log/2026-12-26-three-lines-defense-live-carrier-probe",
+      "log/2026-12-27-artifact-system-decisions-staleness-probe"
     ],
     "live-carrier": [
       "log/2026-12-26-three-lines-defense-live-carrier-probe"
@@ -101169,6 +101353,9 @@
     "decision-staleness": [
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe"
     ],
+    "staleness": [
+      "log/2026-12-27-artifact-system-decisions-staleness-probe"
+    ],
     "provider-economics": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "sources/tools-integration/src-ollama-cloud-top-tier-slow-empirical-observation-and-subscription-vs-per-token-tradeoff-2026-05-06"
@@ -101178,7 +101365,20 @@
       "sources/tools-integration/src-ollama-cloud-top-tier-slow-empirical-observation-and-subscription-vs-per-token-tradeoff-2026-05-06"
     ],
     "2026-12-27": [
-      "log/2026-12-27-ollama-cloud-pricing-structure-probe"
+      "log/2026-12-27-ollama-cloud-pricing-structure-probe",
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
+    ],
+    "skyscraper-pyramid-mountain": [
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem"
+    ],
+    "lint": [
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "sources/ai-agents/src-openarms-lesson-schema-aspirationalism",
+      "sources/cross-domain/src-2026-04-16-openarms-corrections-lint-page-type-and-hook-count"
+    ],
+    "maintainence-automation": [
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
     ],
     "correction": [
       "log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p",
@@ -101242,6 +101442,7 @@
       "log/ops/health-2026-12-24",
       "log/ops/health-2026-12-25",
       "log/ops/health-2026-12-26",
+      "log/ops/health-2026-12-27",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -101282,6 +101483,7 @@
       "log/ops/reports/dashboard-2026-12-24",
       "log/ops/reports/dashboard-2026-12-25",
       "log/ops/reports/dashboard-2026-12-26",
+      "log/ops/reports/dashboard-2026-12-27",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -101344,7 +101546,8 @@
       "log/ops/reports/dashboard-2026-12-23",
       "log/ops/reports/dashboard-2026-12-24",
       "log/ops/reports/dashboard-2026-12-25",
-      "log/ops/reports/dashboard-2026-12-26"
+      "log/ops/reports/dashboard-2026-12-26",
+      "log/ops/reports/dashboard-2026-12-27"
     ],
     "sovereign": [
       "log/ops/DASHBOARD",
@@ -101373,6 +101576,7 @@
       "log/ops/health-2026-12-24",
       "log/ops/health-2026-12-25",
       "log/ops/health-2026-12-26",
+      "log/ops/health-2026-12-27",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -101413,6 +101617,7 @@
       "log/ops/reports/dashboard-2026-12-24",
       "log/ops/reports/dashboard-2026-12-25",
       "log/ops/reports/dashboard-2026-12-26",
+      "log/ops/reports/dashboard-2026-12-27",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -101513,7 +101718,8 @@
       "log/ops/health-2026-12-23",
       "log/ops/health-2026-12-24",
       "log/ops/health-2026-12-25",
-      "log/ops/health-2026-12-26"
+      "log/ops/health-2026-12-26",
+      "log/ops/health-2026-12-27"
     ],
     "alert": [
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
@@ -103226,10 +103432,6 @@
       "sources/src-aicp-perspective-ai-infrastructure-decision-2026-04-24",
       "sources/src-aicp-scaling-projection-5yr-2026-04-24"
     ],
-    "lint": [
-      "sources/ai-agents/src-openarms-lesson-schema-aspirationalism",
-      "sources/cross-domain/src-2026-04-16-openarms-corrections-lint-page-type-and-hook-count"
-    ],
     "git-workflow": [
       "sources/ai-agents/src-openarms-methodology-evolution-2026-04-09"
     ],
@@ -104238,9 +104440,6 @@
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md"
     ],
     "scaffold-foundation-infrastructure-features": [
-      "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem"
-    ],
-    "skyscraper-pyramid-mountain": [
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem"
     ],
     "structured-pm": [
@@ -110910,6 +111109,12 @@
       "target": "Ground-truth probe 2026-12-26 \u2014 Obsidian/NotebookLM decision staleness",
       "referenced_by": [
         "Decision \u2014 Obsidian vs NotebookLM as Knowledge Interface"
+      ]
+    },
+    {
+      "target": "Ground-truth probe \u2014 Quality Tier indicator carriers",
+      "referenced_by": [
+        "Decision \u2014 Quality Tier Operational Decisions"
       ]
     },
     {

@@ -30,7 +30,7 @@ tags:
   - sub-agents
   - self-operating-system
   - token-efficiency
-  - 2026-04-08
+  - "2026-04-08"
   - source-synthesis
 relationships:
   - verb: EVIDENCE FOR

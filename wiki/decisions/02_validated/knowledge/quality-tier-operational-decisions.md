@@ -14,12 +14,45 @@ derived_from:
   - "Methodology Framework"
 reversibility: easy
 created: 2026-04-10
-updated: 2026-04-13
-sources: []
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: log-quality-tier-indicators-probe-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-quality-tier-indicators-live-carrier-probe.md
+    title: Ground-truth probe — Quality Tier indicator carriers re-measured on live tooling
+    ingested: 2026-12-27
+authorship_note: "2026-12-27 hub-evolve layered staleness banner; April-2026 text retained verbatim (adding≠discarding)"
 tags: [quality-tiers, skyscraper, pyramid, mountain, leading-indicators, equilibrium, organizational, design-decisions]
 ---
 
 # Decision — Quality Tier Operational Decisions
+
+> [!warning] 2026-12-27 staleness banner (hub-evolve, layered — April text below retained verbatim)
+> This decision was written 2026-04-10/13; its three resolved questions are
+> interpretive and stand, but its central operational claim — "observable TODAY
+> using the wiki's own tooling" — was re-measured against 2026-12-27 ground
+> truth (evidence: [[log-quality-tier-indicators-probe-2026-12-27|Ground-truth
+> probe]]). **(1)** Lint trend: `tools/lint.py` computes a current snapshot
+> only and persists **no per-run history**, so the prescribed "trend analysis"
+> has no historical store in the tool — the measurable substitute is the
+> git-recorded post-chain output (149 commits since 2026-12-20 carry
+> post-chain PASS lines) plus the ops upkeep/dashboard logs. **(2)** Orphan
+> growth: live — `pipeline gaps` (547 orphaned targets, 478 disconnected) and
+> lint orphan_pages (6). **(3)** Stale accumulation: live — `evolve --stale`
+> (60 stale evolved pages) and `evolve --review` (5 promotion-ready seeds).
+> **(4)** Stage-gate skips: git-log audit live; no gate-skip pattern in the
+> 2026-12-20+ sample. **Carrier change:** the April text's "watcher daemon"
+> does not exist on ai-workstation (two-daemon WSL↔Windows architecture is
+> historical under the single-OS workflow since 2026-06-10); the maintenance
+> loop now runs on scheduled agents — the hub-evolve cron lane, ops-dashboard
+> automation, sovereign-dashboards.service, daily health/upkeep logs. The
+> stable-equilibrium claim survives (continuous investment is empirical: 202
+> commits since 2026-12-01), but the failure mode changed from "daemon dies"
+> to "cron stalls" — surfaced as an operator question, not reversed here.
+> Lint-history storage (build a lint log vs read trend from git/ops logs) is
+> left to operator review; this lane does not add tooling.
+
 ## Summary
 
 Three open questions from Skyscraper, Pyramid, Mountain resolved by cross-referencing the Methodology Framework, Immune System Rules, and operational experience from the ecosystem. The questions are about detecting Pyramid→Mountain regression, whether Pyramid is a stable equilibrium, and applying the analogy to organizational architecture.
@@ -93,6 +126,7 @@ All easy. These are interpretive frameworks, not infrastructure commitments.
 - RELATES TO: [[methodology-framework|Methodology Framework]]
 - RELATES TO: [[immune-system-rules|Immune System Rules]]
 - RELATES TO: [[methodology-framework-design-decisions|Decision — Methodology Framework Design Decisions]]
+- INSTANTIATED BY: [[log-quality-tier-indicators-probe-2026-12-27|Ground-truth probe — Quality Tier indicator carriers (2026-12-27)]]
 
 ## Backlinks
 
@@ -100,3 +134,4 @@ All easy. These are interpretive frameworks, not infrastructure commitments.
 [[methodology-framework|Methodology Framework]]
 [[immune-system-rules|Immune System Rules]]
 [[methodology-framework-design-decisions|Decision — Methodology Framework Design Decisions]]
+[[Ground-truth probe — Quality Tier indicator carriers (2026-12-27)]]
