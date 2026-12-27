@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T10:56:41.085217+00:00",
+  "generated": "2026-12-27T12:24:19.651407+00:00",
   "stats": {
-    "pages": 1389,
+    "pages": 1391,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4867,
-    "tags_unique": 4734,
+    "relationships": 4868,
+    "tags_unique": 4735,
     "layers": {
       "3": 9,
       "5": 40,
@@ -11714,8 +11714,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-10",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "hooks",
         "pretooluse",
@@ -11725,7 +11725,15 @@
         "plan-generation",
         "design-decisions"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-hooks-design-2026-12-27",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-27-hooks-design-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-27 \u2014 all 5 decisions HOLD; async mechanism confirmed shipped upstream; stage-gating/plan-generation carriers never landed on this host",
+          "ingested": "2026-12-27"
+        }
+      ],
       "layer": 6,
       "maturity": "growing",
       "derived_from": [
@@ -11757,6 +11765,10 @@
         {
           "verb": "RELATES TO",
           "target": "Plannotator \u2014 Interactive Plan & Code Review for AI Agents"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 Hooks Design Decisions vs live carriers"
         }
       ]
     },
@@ -44651,6 +44663,47 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-hooks-design-carrier-probe.md",
+      "slug": "log/2026-12-27-hooks-design-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Hooks Design Decisions vs live carriers + live Claude Code hook docs: all 5 April decisions HOLD; async mechanism confirmed shipped; dynamic stage-gating carrier NEVER LANDED (hub hooks are hygiene/enforcement, not stage-gated); UserPromptSubmit never wired; recursive-depth limit moot on this host; --dangerously-skip-permissions interaction remains undocumented upstream",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "hooks",
+        "carrier-probe",
+        "staleness",
+        "evidence-log",
+        "evolution-agent",
+        "async",
+        "stage-gating",
+        "pretooluse"
+      ],
+      "sources": [
+        {
+          "id": "probe-hooks-live-carriers-2026-12-27",
+          "type": "observation",
+          "file": ".claude/settings.json (hub), .claude/hooks/ (8 scripts), ~/.claude/settings.json (user-level), `claude --version`",
+          "description": "Live read 2026-12-27: hub settings.json wires 8 project hooks on 5 events \u2014 PreToolUse (Bash \u2192 pre-bash.sh exit-2 block + REASON bypass; Write|Edit|MultiEdit \u2192 pre-write-no-blockers.sh blocker-slop kill per operator directive 2026-05-19; WebFetch \u2192 pre-webfetch-corpus-check.sh), SessionStart (session-start.sh + session-orient.sh), PostCompact (post-compact.sh + post-orient.sh), Stop (end-of-cycle-stamp.sh). Zero UserPromptSubmit hooks; zero agent-type handlers; zero async:true usage; no recursion guard anywhere (no agent handlers exist to guard). User-level ~/.claude/settings.json has NO hooks key; ~/.claude/hooks absent. Claude Code on host: 2.1.337."
+        },
+        {
+          "id": "probe-hooks-docs-2026-12-27",
+          "type": "documentation",
+          "url": "https://code.claude.com/docs/en/hooks",
+          "description": "Official hooks reference fetched 2026-12-27 11:39 UTC (docs.anthropic.com/en/docs/claude-code/hooks \u2192 code.claude.com redirect): async field CONFIRMED shipped for command hooks ('runs in the background without blocking'); asyncRewake also shipped; async hooks cannot block (decision fields have no effect). No documented mechanism suspends hooks for agent-type handler tool calls \u2014 the depth-1 recursion limit remains a convention, not a runtime guarantee. No statement found that --dangerously-skip-permissions disables or preserves policy hooks (the April page's 'Medium confidence \u2014 not explicitly documented' stands)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-mcp-vs-cli-carrier-probe.md",
       "slug": "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: MCP vs CLI for Tool Integration vs live carriers: CLI+Skills default LIVE and strengthened (CLAUDE.md routes every routine op CLI-or-MCP, routing.md calls the 28-tool MCP catalog 'deferred'); MCP server code exists (28 @server.tool decorators) but research-wiki MCP was NEVER registered on ai-workstation (.mcp.json absent, template points at a .venv this host forbids); planned NotebookLM/Obsidian MCP wrappers never landed",
@@ -45309,19 +45362,18 @@
     {
       "path": "log/ops/BACKLOG.md",
       "slug": "log/ops/BACKLOG",
-      "title": "sovereign-os backlog analyst \u2014 2026-12-25",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-27",
       "type": "note",
       "domain": "ops",
       "status": "draft",
       "confidence": "high",
-      "created": "2026-12-25T07:00:00-0500",
-      "updated": "2026-12-25T07:00:00-0500",
+      "created": "2026-12-27T07:00:00-0500",
+      "updated": "2026-12-27T07:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "backlog",
         "analyst",
-        "sovereign-os",
-        "dflash"
+        "sovereign-os"
       ],
       "sources": [
         {
@@ -45362,8 +45414,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T05:43:38-0500",
-      "updated": "2026-12-27T05:43:38-0500",
+      "created": "2026-12-27T07:13:38-0500",
+      "updated": "2026-12-27T07:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46034,6 +46086,53 @@
         "analyst",
         "sovereign-os",
         "dflash"
+      ],
+      "sources": [
+        {
+          "id": "scan-output",
+          "type": "file",
+          "file": "/home/jfortin/.openclaw/workspace/ops/backlog_scan.py"
+        },
+        {
+          "id": "milestone-files",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "backlog/milestones/*.md"
+        },
+        {
+          "id": "git-log",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "backlog/SHIPPED.md"
+        },
+        {
+          "id": "contract-tests",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "tests/lint/test_m0*.py"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/backlog-2026-12-27.md",
+      "slug": "log/ops/backlog-2026-12-27",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-27",
+      "type": "note",
+      "domain": "ops",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-27T07:00:00-0500",
+      "updated": "2026-12-27T07:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "backlog",
+        "analyst",
+        "sovereign-os"
       ],
       "sources": [
         {
@@ -47593,8 +47692,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T05:43:38-0500",
-      "updated": "2026-12-27T05:43:38-0500",
+      "created": "2026-12-27T07:13:38-0500",
+      "updated": "2026-12-27T07:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88237,7 +88336,7 @@
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 561
+      "relationship_count": 562
     },
     "ai-models": {
       "page_count": 58,
@@ -88284,7 +88383,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 217,
+      "page_count": 218,
       "relationship_count": 79
     },
     "hardware": {
@@ -88292,7 +88391,7 @@
       "relationship_count": 3
     },
     "ops": {
-      "page_count": 16,
+      "page_count": 17,
       "relationship_count": 0
     },
     "operations": {
@@ -88829,7 +88928,6 @@
       "backlog/epics/milestone-sain01/e109-dflash-integration",
       "backlog/milestones/sain-01-sovereign-node",
       "comparisons/cmp-dflash-vs-eagle3-vs-medusa",
-      "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-23",
       "log/ops/backlog-2026-12-24",
@@ -90035,6 +90133,7 @@
       "log/2026-12-12-claude-code-hook-stamp-bug-cached-settings-local-hot-reload",
       "log/2026-12-23-opencode-skill-format",
       "log/2026-12-27-extension-system-carrier-probe",
+      "log/2026-12-27-hooks-design-carrier-probe",
       "patterns/03_validated/enforcement/enforcement-hook-patterns",
       "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
       "sources/claude-code/src-claude-code-hook-stamp-bug-settings-cache-vs-local-hot-reload",
@@ -91080,6 +91179,7 @@
       "log/ops/backlog-2026-12-23",
       "log/ops/backlog-2026-12-24",
       "log/ops/backlog-2026-12-25",
+      "log/ops/backlog-2026-12-27",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -92126,6 +92226,7 @@
       "log/ops/backlog-2026-12-23",
       "log/ops/backlog-2026-12-24",
       "log/ops/backlog-2026-12-25",
+      "log/ops/backlog-2026-12-27",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -94092,6 +94193,7 @@
     ],
     "pretooluse": [
       "decisions/02_validated/tools/hooks-design-decisions",
+      "log/2026-12-27-hooks-design-carrier-probe",
       "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18"
     ],
     "latency": [
@@ -94687,6 +94789,7 @@
     "stage-gating": [
       "domains/ai-agents/patterns/hooks-lifecycle-architecture",
       "domains/ai-agents/patterns/task-lifecycle-stage-gating",
+      "log/2026-12-27-hooks-design-carrier-probe",
       "sources/ai-agents/src-openarms-methodology-evolution-2026-04-09"
     ],
     "blocking-pattern": [
@@ -101722,6 +101825,7 @@
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-extension-system-carrier-probe",
+      "log/2026-12-27-hooks-design-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
@@ -101750,6 +101854,7 @@
       "log/2026-12-26-obsidian-notebooklm-decision-staleness-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
+      "log/2026-12-27-hooks-design-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
@@ -101825,6 +101930,7 @@
     ],
     "staleness": [
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-27-hooks-design-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe"
     ],
     "methodology-yaml": [
@@ -101849,7 +101955,11 @@
       "log/2026-12-27-extension-system-carrier-probe"
     ],
     "carrier-probe": [
+      "log/2026-12-27-hooks-design-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe"
+    ],
+    "async": [
+      "log/2026-12-27-hooks-design-carrier-probe"
     ],
     "methodology-framework": [
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
@@ -101927,7 +102037,8 @@
       "log/ops/backlog-2026-12-21",
       "log/ops/backlog-2026-12-23",
       "log/ops/backlog-2026-12-24",
-      "log/ops/backlog-2026-12-25"
+      "log/ops/backlog-2026-12-25",
+      "log/ops/backlog-2026-12-27"
     ],
     "ops": [
       "log/ops/DASHBOARD",
@@ -111611,6 +111722,12 @@
       "target": "Ground-truth probe 2026-12-26 \u2014 Obsidian/NotebookLM decision staleness",
       "referenced_by": [
         "Decision \u2014 Obsidian vs NotebookLM as Knowledge Interface"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-27 \u2014 Hooks Design Decisions vs live carriers",
+      "referenced_by": [
+        "Decision \u2014 Hooks Design Decisions"
       ]
     },
     {
