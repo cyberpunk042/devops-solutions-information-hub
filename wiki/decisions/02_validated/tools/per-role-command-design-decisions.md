@@ -15,16 +15,37 @@ derived_from:
   - "Hooks Lifecycle Architecture"
 reversibility: easy
 created: 2026-04-10
-updated: 2026-04-13
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
   - id: src-shanraisshan-claude-code-best-practice
     type: documentation
     url: https://github.com/shanraisshan/claude-code-best-practice
     title: shanraisshan/claude-code-best-practice
+  - id: note-hub-evolve-per-role-command-carrier-probe-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-per-role-command-design-carrier-probe.md
+    title: Hub-evolve 2026-12-27 read-only carrier probe (per-role command design vs live carriers)
+    ingested: 2026-12-27
 tags: [commands, roles, slash-commands, skills, hooks, versioning, scope, design-decisions]
 ---
 
 # Decision — Per-Role Command Design Decisions
+
+> [!warning] Staleness review — 2026-12-27 (hub-evolve, lane 1)
+> Read-only carrier probe against ai-workstation ground truth (evidence log:
+> [[2026-12-27-per-role-command-design-carrier-probe|Ground-truth probe]]):
+> all five April decisions HOLD interpretively, but four of five have **no live
+> carrier** — scope-precedence unexercised (no `~/.claude/commands` on this
+> host), the `requires:`/`version:`/`roles:` frontmatter conventions appear in
+> 0 of the hub's 21 live commands, and mode-aware-via-hooks is half-carried
+> (3 PreToolUse handlers enforce at the tool call, but none reads mode and
+> `.claude/active-mode` does not exist). Plannotator exists and is active
+> upstream (GitHub, fetched 2026-12-27) but is not installed here. The
+> "4 projects with 3-4 practitioner types" premise is superseded by the
+> 2026-12-24 membership note on the parent page (4 named ecosystem projects
+> absent from this box). April text retained verbatim; no decision reversed.
+
 ## Summary
 
 Five open questions from the Per-Role Command Architecture page resolved by cross-referencing Claude Code's scope mechanics, the skills architecture, and the hooks lifecycle. The answers establish: project scope overrides personal scope for same-named commands, commands should declare skill dependencies in frontmatter, role granularity should be flat with tags (not hierarchical), and mode-aware behavior is achieved via hooks reading session state — not separate command variants.
@@ -108,6 +129,7 @@ All decisions are easy to reverse:
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-27-per-role-command-design-carrier-probe|Ground-truth probe 2026-12-27 — Per-Role Command Design decision vs live carriers]]
 - DERIVED FROM: [[per-role-command-architecture|Per-Role Command Architecture]]
 - BUILDS ON: [[hooks-lifecycle-architecture|Hooks Lifecycle Architecture]]
 - BUILDS ON: [[claude-code-skills|Claude Code Skills]]
@@ -116,6 +138,7 @@ All decisions are easy to reverse:
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-27 — Per-Role Command Design decision vs live carriers]]
 [[per-role-command-architecture|Per-Role Command Architecture]]
 [[hooks-lifecycle-architecture|Hooks Lifecycle Architecture]]
 [[claude-code-skills|Claude Code Skills]]
