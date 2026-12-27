@@ -15,12 +15,42 @@ derived_from:
   - "Task Type Artifact Matrix"
 reversibility: easy
 created: 2026-04-10
-updated: 2026-04-13
-sources: []
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: probe-execution-mode-edge-cases-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-execution-mode-edge-cases-config-carrier-probe.md
+    title: "Ground-truth probe 2026-12-27 — live methodology.yaml carries 7 modes / 5 end conditions; the decision's mode names and three conventions have no live config carrier"
+    ingested: 2026-12-27
 tags: [execution-modes, quality-gates, cost-limit, stage-failure, completion-log, edge-cases, design-decisions]
 ---
 
 # Decision — Execution Mode Edge Cases
+
+> [!warning] Staleness review banner — 2026-12-27 (evolution-agent, layered not destructive)
+> Flagged by `pipeline evolve --stale` (sources moved 2026-12-22/22/22). Read-only
+> probe evidence: [[2026-12-27-execution-mode-edge-cases-config-carrier-probe|config-carrier probe]].
+> The five resolved decisions below are interpretive and **stand unchanged**, but
+> against live ground truth:
+> - **Mode names are historical.** Live `wiki/config/methodology.yaml` `modes:`
+>   defines 7 modes (autonomous, semi-autonomous, document-only, design-only,
+>   scaffold-only, plan-alias, custom). `full-autonomous` — named in decision 3
+>   below and in the source page's reference card — exists in **no** live config
+>   file; neither do `review-only` / `single-task` / `plan-only`. April-era
+>   OpenArms taxonomy (origin project deprecated 2026-12-21, verbatim sacrosanct
+>   on the source page's banner).
+> - **Decisions 1, 3, 4 have no enforcing carrier.** No config schema or tool in
+>   this vault reads `skip_gates: [...]` or auto-creates bug tasks on gate
+>   failure; they remain convention-level doctrine (the hub's own recurring
+>   "declarations are aspirational until infrastructure verifies them" pattern).
+> - **Decision 2 is anchored:** `cost-limit` is a real end_condition in
+>   methodology.yaml, and `defaults.max_stage_retries: 2` matches the retry
+>   budget cited here. No in-repo executor enforces finish-then-stop behavior.
+> Adoption of these conventions by any future harness would require adding the
+> missing names to methodology.yaml/wiki-schema.yaml — operator-review item, not
+> a lane reversal. All April text below retained verbatim (adding ≠ discarding).
+
 ## Summary
 
 Five open questions from the Execution Modes page resolved by cross-referencing the stage-gate methodology, task type artifact matrix, and rework prevention principles. These are operational edge cases that arise during autonomous execution — what happens when quality gates fail permanently, when cost limits hit mid-stage, when stages don't apply, and how completion should be logged.
@@ -100,6 +130,7 @@ All easy. Frontmatter conventions, mode behavior, and log format can all be chan
 - BUILDS ON: [[rework-prevention|Rework Prevention]]
 - RELATES TO: [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 - RELATES TO: [[task-type-artifact-matrix|Task Type Artifact Matrix]]
+- EVIDENCED BY: [[2026-12-27-execution-mode-edge-cases-config-carrier-probe|Ground-truth probe 2026-12-27 — config-carrier check]]
 
 ## Backlinks
 
@@ -108,4 +139,5 @@ All easy. Frontmatter conventions, mode behavior, and log format can all be chan
 [[rework-prevention|Rework Prevention]]
 [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 [[task-type-artifact-matrix|Task Type Artifact Matrix]]
+[[Ground-truth probe 2026-12-27 — config-carrier check]]
 [[stage-gate-operational-decisions|Decision — Stage-Gate Operational Decisions]]

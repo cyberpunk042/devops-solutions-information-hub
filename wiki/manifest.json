@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T06:25:29.322275+00:00",
+  "generated": "2026-12-27T06:27:07.095827+00:00",
   "stats": {
-    "pages": 1382,
+    "pages": 1383,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4860,
-    "tags_unique": 4727,
+    "relationships": 4861,
+    "tags_unique": 4729,
     "layers": {
       "3": 9,
       "5": 40,
@@ -11226,8 +11226,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-10",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "execution-modes",
         "quality-gates",
@@ -11237,7 +11237,15 @@
         "edge-cases",
         "design-decisions"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-execution-mode-edge-cases-2026-12-27",
+          "type": "note",
+          "file": "wiki/log/2026-12-27-execution-mode-edge-cases-config-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-27 \u2014 live methodology.yaml carries 7 modes / 5 end conditions; the decision's mode names and three conventions have no live config carrier",
+          "ingested": "2026-12-27"
+        }
+      ],
       "layer": 6,
       "maturity": "growing",
       "derived_from": [
@@ -11269,6 +11277,10 @@
         {
           "verb": "RELATES TO",
           "target": "Task Type Artifact Matrix"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 config-carrier check"
         }
       ]
     },
@@ -44478,6 +44490,53 @@
       "aliases": [
         "Artifact-System Decisions Staleness Probe"
       ],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe.md",
+      "slug": "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Execution Mode Edge Cases vs live wiki/config carrier: methodology.yaml carries 7 modes / 5 end-conditions; the decision page's four conventions (full-autonomous mode, skip_gates, bug-task-on-failed-gate, cost-limit-mid-stage) have NO live config carrier",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "execution-modes",
+        "edge-cases",
+        "methodology-yaml",
+        "config-carrier",
+        "2026-12-27",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-methodology-yaml-2026-12-27",
+          "type": "observation",
+          "file": "wiki/config/methodology.yaml (modes:, end_conditions:, defaults: blocks)",
+          "description": "Live read 2026-12-27: the modes: block defines exactly 7 named modes \u2014 autonomous, semi-autonomous, document-only, design-only, scaffold-only, plan (alias for design-only), custom. The end_conditions: block defines 5 \u2014 backlog-empty, stage-reached, task-count, time-limit, cost-limit. defaults: mode autonomous / end_condition backlog-empty / quality_tier skyscraper / max_stage_retries 2. A repo-wide grep for 'full-autonomous', 'review-only', 'single-task', 'plan-only', and 'skip_gates' across wiki/config/ (methodology.yaml, methodology-profiles/*.yaml, sdlc-profiles/*.yaml) returns ZERO hits \u2014 none of these names exists in any live config carrier."
+        },
+        {
+          "id": "probe-decision-page-2026-12-27",
+          "type": "observation",
+          "file": "wiki/decisions/02_validated/methodology/execution-mode-edge-cases.md",
+          "description": "The decision page (updated 2026-04-13, sources: [] in frontmatter) resolves 5 open questions: (1) failed quality gate \u2192 create bug task + parent blocked; (2) cost limit mid-stage \u2192 finish stage then stop; (3) document-skip stays type-based under 'full-autonomous' (named in the text as a mode); (4) N/A gates declared via frontmatter 'skip_gates: [types_compile]'; (5) completion logs = YAML frontmatter + prose body. Only #2 and #5 have any carrier in live config (cost-limit end condition exists in methodology.yaml; the page-schema convention is hub-wide practice). #1/#3/#4 are conventions with no enforcing carrier."
+        },
+        {
+          "id": "probe-execution-modes-page-2026-12-27",
+          "type": "observation",
+          "file": "wiki/domains/devops/execution-modes-and-end-conditions.md",
+          "description": "Source page (updated 2026-12-22, OpenArms-deprecation provenance banner already layered) presents an 8-mode reference card (autonomous, full-autonomous, semi-autonomous, document-only, plan-only, review-only, single-task, custom) + 5 end conditions. Four of the eight card modes (full-autonomous, plan-only, review-only, single-task) do not match the live methodology.yaml set (which has design-only + scaffold-only instead, and 'plan' as an alias rather than 'plan-only'). The card is April-era OpenArms taxonomy retained as historical record per the existing banner."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
       "relationships": []
     },
     {
@@ -87818,7 +87877,7 @@
     },
     "devops": {
       "page_count": 25,
-      "relationship_count": 144
+      "relationship_count": 145
     },
     "tools-integration": {
       "page_count": 49,
@@ -87853,7 +87912,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 211,
+      "page_count": 212,
       "relationship_count": 79
     },
     "hardware": {
@@ -93518,6 +93577,7 @@
       "decisions/02_validated/methodology/execution-mode-edge-cases",
       "domains/ai-agents/patterns/per-role-command-architecture",
       "domains/devops/execution-modes-and-end-conditions",
+      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
       "sources/devops/src-openarms-methodology-yaml-full-reference",
       "spine/models/foundation/model-methodology"
@@ -93543,7 +93603,8 @@
       "decisions/02_validated/methodology/execution-mode-edge-cases"
     ],
     "edge-cases": [
-      "decisions/02_validated/methodology/execution-mode-edge-cases"
+      "decisions/02_validated/methodology/execution-mode-edge-cases",
+      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe"
     ],
     "framework": [
       "decisions/02_validated/methodology/methodology-framework-design-decisions",
@@ -94810,6 +94871,7 @@
       "log/2026-12-26-plan-execute-review-live-instance-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
+      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
@@ -101265,6 +101327,7 @@
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "spine/references/model-weights-manifest"
@@ -101287,6 +101350,7 @@
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "log/2026-12-26-obsidian-notebooklm-decision-staleness-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
+      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
     ],
@@ -101356,6 +101420,17 @@
     "staleness": [
       "log/2026-12-27-artifact-system-decisions-staleness-probe"
     ],
+    "methodology-yaml": [
+      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe"
+    ],
+    "config-carrier": [
+      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe"
+    ],
+    "2026-12-27": [
+      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
+      "log/2026-12-27-ollama-cloud-pricing-structure-probe",
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
+    ],
     "provider-economics": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "sources/tools-integration/src-ollama-cloud-top-tier-slow-empirical-observation-and-subscription-vs-per-token-tradeoff-2026-05-06"
@@ -101363,10 +101438,6 @@
     "billing-model": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "sources/tools-integration/src-ollama-cloud-top-tier-slow-empirical-observation-and-subscription-vs-per-token-tradeoff-2026-05-06"
-    ],
-    "2026-12-27": [
-      "log/2026-12-27-ollama-cloud-pricing-structure-probe",
-      "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
     ],
     "skyscraper-pyramid-mountain": [
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
@@ -111109,6 +111180,12 @@
       "target": "Ground-truth probe 2026-12-26 \u2014 Obsidian/NotebookLM decision staleness",
       "referenced_by": [
         "Decision \u2014 Obsidian vs NotebookLM as Knowledge Interface"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-27 \u2014 config-carrier check",
+      "referenced_by": [
+        "Decision \u2014 Execution Mode Edge Cases"
       ]
     },
     {
