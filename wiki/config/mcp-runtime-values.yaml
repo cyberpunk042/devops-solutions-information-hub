@@ -11,7 +11,7 @@
 #         "args": ["-m", "tools.mcp_server"],
 #         "cwd": "${HOME}/devops-solutions-research-wiki",
 #         "env": {
-#           "MCP_CLIENT_RUNTIME": "harness-openarms-v10"
+#           "MCP_CLIENT_RUNTIME": "solo-control-plane"
 #         }
 #       }
 #     }
@@ -41,8 +41,11 @@ schema_version: 1
 #
 # Examples:
 #   - solo                              (the default; no project/version suffix)
-#   - harness-openarms-v10              (OpenArms harness at version 10)
-#   - harness-openarms-v11              (OpenArms harness at version 11 — when released)
+#   - harness-openarms-v10              (OpenArms harness at version 10 — DEPRECATED:
+#                                        OpenArms retired 2026-12-21; value retained for
+#                                        observability of historical declarations only)
+#   - harness-openarms-v11              (planned-then-RETIRED: never released; OpenArms
+#                                        retired 2026-12-21 before v11 shipped)
 #   - fleet-openfleet-v1                (OpenFleet fleet orchestrator at v1)
 #   - full-system-aicp-v1               (AICP full-system runtime)
 #   - sub-agent-openfleet-v1-qa         (a sub-agent dispatched by OpenFleet fleet v1; role=qa)
@@ -73,17 +76,30 @@ known_values:
     description: "The default. Solo human + Claude Code conversation (or any MCP client) with no harness/fleet wrapping."
     is_default: true
 
+  # Ecosystem note (2026-12-27, hub-evolve): OpenArms retired 2026-12-21 per operator
+  # directive (verbatim: "it still talk about openarms but that is deprecated, an old
+  # idea no longer needed" — raw/notes/2026-12-21-operator-directive-info-hub-outdated-
+  # openarms-deprecated.md). Ground truth re-verified 2026-12-27: ~/openarms absent from
+  # this host AND github.com/cyberpunk042/openarms returns HTTP 404 (repo deleted or made
+  # private — GitHub API /repos/cyberpunk042/openarms 404). Entries below flipped
+  # declared→deprecated / planned→deprecated; historical text retained verbatim
+  # (adding ≠ discarding). The MCP server accepts any runtime string regardless — this
+  # registry is advisory observability only.
   - value: harness-openarms-v10
     project: openarms
-    description: "OpenArms harness v10 — TypeScript harness with validate-stage.cjs + verify-done-when.cjs + pre-bash/pre-write hooks. Dispatches one task at a time, agent never sees backlog."
-    project_remote: https://github.com/cyberpunk042/openarms
-    status: declared
+    description: "OpenArms harness v10 — TypeScript harness with validate-stage.cjs + verify-done-when.cjs + pre-bash/pre-write hooks. Dispatches one task at a time, agent never sees backlog. [HISTORICAL — OpenArms retired 2026-12-21; GitHub repo 404 as of 2026-12-27; value accepted only as legacy declaration]"
+    project_remote: https://github.com/cyberpunk042/openarms  # 404/deleted as of 2026-12-27
+    status: deprecated
+    deprecated: 2026-12-21
+    repo_unreachable: 2026-12-27
 
   - value: harness-openarms-v11
     project: openarms
-    description: "OpenArms harness v11 — planned/in-progress version (per OpenArms roadmap). Update when released."
-    project_remote: https://github.com/cyberpunk042/openarms
-    status: planned
+    description: "OpenArms harness v11 — planned/in-progress version (per OpenArms roadmap). Update when released. [RETIRED UNRELEASED — never shipped; OpenArms retired 2026-12-21 before v11 existed; repo 404 as of 2026-12-27]"
+    project_remote: https://github.com/cyberpunk042/openarms  # 404/deleted as of 2026-12-27
+    status: deprecated
+    deprecated: 2026-12-21
+    repo_unreachable: 2026-12-27
 
   - value: fleet-openfleet-v1
     project: openfleet

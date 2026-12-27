@@ -83,8 +83,14 @@ known_contributors:
     description: "The human operator of this wiki"
 
   openarms-harness-v10:
-    tier: harness-trusted
-    description: "OpenArms harness v10 — hooks + skill-stage-mapping, 100% stage compliance"
+    tier: harness-trusted  # HISTORICAL — trust tier retained for audit of April 2026
+                           # contributions; OpenArms retired 2026-12-21 (operator
+                           # directive: "it still talk about openarms but that is
+                           # deprecated, an old idea no longer needed"). Ground truth
+                           # 2026-12-27: ~/openarms absent AND GitHub repo 404. No new
+                           # contributions can arrive via this identity; do not grant
+                           # it to anything new. Retained per adding≠discarding.
+    description: "OpenArms harness v10 — hooks + skill-stage-mapping, 100% stage compliance [DEPRECATED 2026-12-21]"
     contribution_history:
       - "22 lessons from overnight runs (April 2026)"
     project_path_hints:
