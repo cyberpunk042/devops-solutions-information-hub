@@ -11,8 +11,12 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-26
 sources:
+  - id: staleness-probe-2026-12-26
+    type: wiki
+    file: wiki/log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe.md
+    title: Evidence log — taxonomy/chains staleness probe (2026-12-26)
   - id: taxonomy
     type: wiki
     file: wiki/domains/cross-domain/methodology-artifact-taxonomy.md
@@ -26,6 +30,22 @@ tags: [methodology, artifact-chain, knowledge, evolution, wiki, domain-specific,
 ---
 
 # Artifact Chain — Knowledge-Evolution Domain
+
+> [!note] Staleness refresh — 2026-12-26
+> Doctrine on this page is unchanged and fully retained; the dated annotations
+> below record ground-truth verification only (evidence:
+> [[2026-12-26-artifact-taxonomy-and-chains-staleness-probe|Evidence Log]]).
+> (1) The upstream taxonomy count citation "78 types" was corrected to 77
+> measured on 2026-12-26 (see the taxonomy page's count-correction banner).
+> (2) The methodology-model authority `wiki/config/methodology.yaml` still
+> defines exactly 9 models with the stage sequences cited below — verified
+> current, no drift. (3) The Research Wiki ecosystem example row is
+> April-era framing; the profile page itself
+> (`wiki/ecosystem/project_profiles/research-wiki/identity-profile.md`) is
+> live in-vault. Operator directive 2026-12-21 (verbatim, sacrosanct):
+> *"it still talk about openarms but that is deprecated, an old idea no
+> longer needed"* — no deprecated-project state is asserted live here.
+
 > [!tip] AI Quick Start — Working on Wiki Knowledge (Ingestion, Evolution, Curation)
 >
 > 1. **Ingesting a source?** Fetch → read FULL file → synthesize (≥25% ratio to raw) → `pipeline post` → cross-reference

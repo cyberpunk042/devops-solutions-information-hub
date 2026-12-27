@@ -8,8 +8,12 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-12-22
+updated: 2026-12-26
 sources:
+  - id: staleness-probe-2026-12-26
+    type: wiki
+    file: wiki/log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe.md
+    title: Evidence log — taxonomy/chains staleness probe (2026-12-26)
   - id: note-operator-directive-2026-12-21-openarms-deprecated
     type: note
     file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
@@ -29,6 +33,18 @@ tags: [methodology, taxonomy, artifacts, documents, documentation, reference, fr
 ---
 
 # Methodology Artifact Taxonomy
+
+> [!note] Count correction — 2026-12-26
+> The Summary below historically cited "11 categories with 78 types". A
+> hand-verified re-count of the table rows actually present on this page
+> (evidence: [[2026-12-26-artifact-taxonomy-and-chains-staleness-probe|Evidence
+> Log — Artifact Taxonomy & Domain-Chains Staleness Probe]]) finds **77 type
+> rows across the same 11 categories** (Cat 1:7, 2:8, 3:7, 4:10, 5:7, 6:8,
+> 7:7, 8:5, 9:5, 10:8, 11:6). The 11-category skeleton and every type
+> definition are unchanged; only the count citation was corrected. Separate
+> note: `wiki/config/artifact-types.yaml` is a different, smaller machine
+> object (5 categories, 19 types, 7 methodology templates) — it is the config
+> subset, not this page's taxonomy; do not conflate the two counts.
 
 > [!warning] Provenance note — 2026-12-22
 > This page's origin/reference project, **OpenArms**, is **deprecated** per
@@ -50,7 +66,7 @@ tags: [methodology, taxonomy, artifacts, documents, documentation, reference, fr
 
 ## Summary
 
-The complete classification of every artifact, document, and documentation type produced during software development methodology execution. Organized into 11 categories with 78 types. This is the FRAMEWORK — it defines what each type IS, when it's produced, who the audience is, and what quality looks like. Projects select which types apply to their domain via domain profiles. Individual types are defined here; per-model chains are defined in [[artifact-chains-by-model|Artifact Chains by Methodology Model]]; per-type standards are in `wiki/spine/standards/`.
+The complete classification of every artifact, document, and documentation type produced during software development methodology execution. Organized into 11 categories with 77 types (re-counted 2026-12-26; historically cited as 78). This is the FRAMEWORK — it defines what each type IS, when it's produced, who the audience is, and what quality looks like. Projects select which types apply to their domain via domain profiles. Individual types are defined here; per-model chains are defined in [[artifact-chains-by-model|Artifact Chains by Methodology Model]]; per-type standards are in `wiki/spine/standards/`.
 
 ## Reference Content
 

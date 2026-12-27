@@ -11,8 +11,12 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-26
 sources:
+  - id: staleness-probe-2026-12-26
+    type: wiki
+    file: wiki/log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe.md
+    title: Evidence log — taxonomy/chains staleness probe (2026-12-26)
   - id: taxonomy
     type: wiki
     file: wiki/domains/cross-domain/methodology-artifact-taxonomy.md
@@ -26,6 +30,19 @@ tags: [methodology, artifact-chain, python, wiki, domain-specific, flexible]
 ---
 
 # Artifact Chain — Python-Wiki Domain
+
+> [!note] Staleness refresh — 2026-12-26
+> Doctrine unchanged and fully retained; annotations record ground-truth
+> verification only (evidence:
+> [[2026-12-26-artifact-taxonomy-and-chains-staleness-probe|Evidence Log]]).
+> This hub IS the live carrier of this chain: the "Python-Wiki" project is the
+> devops-solutions-information-hub vault itself (tools/pipeline.py, tools/
+> validate.py, 1373 pages at probe time), so every toolchain option and gate
+> cited below is exercised continuously by the unattended research/evolution
+> agents rather than being hypothetical. The 20-artifact wiki-chain example
+> ([[identity-profile|Research Wiki — Identity Profile]]) is April-era framing;
+> the profile page is live in-vault. Machine-config authority
+> `wiki/config/methodology.yaml` verified 2026-12-26: 9 models, no drift.
 
 > [!tip] AI Quick Start — Working in a Python Tool or Knowledge Wiki Project
 >
