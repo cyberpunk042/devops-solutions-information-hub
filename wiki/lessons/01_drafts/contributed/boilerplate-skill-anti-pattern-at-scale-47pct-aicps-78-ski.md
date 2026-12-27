@@ -11,8 +11,14 @@ derived_from:
   - "Extension Standards — What Good Skills, Commands, and Hooks Look Like"
   - "Schema aspirationalism — defining required sections you never validate produces false confidence"
 created: 2026-04-17
-updated: 2026-04-22
-sources: []
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: probe-boilerplate-skill-rebaseline-2026-12-27
+    type: log
+    file: wiki/log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe.md
+    title: Evidence log — upstream AICP repo re-audit via GitHub API (2026-12-27)
+    ingested: 2026-12-27
 tags: [contributed, inbox]
 contributed_by: "aicp-self"
 contribution_source: "/home/jfortin/devops-expert-local-ai"
@@ -23,6 +29,25 @@ contribution_reason: "Extension Standards has Open Question 'Should skills have 
 ---
 
 # Boilerplate skill anti-pattern at scale: 47% of AICP's 78 skills are identical instruction dumps
+
+> [!warning] Rebaseline banner — 2026-12-27 (evolution-agent, unattended)
+> The specific AICP instance this lesson documents has been **fully remediated
+> upstream**. The carrier project `/home/jfortin/devops-expert-local-ai` is absent
+> from ai-workstation (like the other sister projects), so the check ran against
+> the live remote: `cyberpunk042/devops-expert-local-ai` is PUBLIC, not archived,
+> last pushed 2026-05-19. Re-audit of `main` (2026-12-27): the 47% boilerplate
+> block now matches **0/84** skills (was 37/78); **69/84** carry Trigger phrases,
+> Operations, and Gotchas sections with per-operation quality bars — the
+> gold-standard pattern the audit demanded. The upstream audit decision doc
+> (`wiki/decisions/00_inbox/skills-audit-2026-04-17.md`) is marked
+> **discharged 2026-04-27** with rewrite artifacts in-repo, and contributed the
+> companion lesson [[audit-numbers-age-fast-rebaseline-before-execute|Audit
+> numbers age fast]] back to this hub. The diagnosis, audit method, and
+> generalizable anti-pattern below remain valid knowledge; the "current state"
+> framing is 8 months stale — this page is now a live instance of the
+> rebaseline lesson itself. Evidence: [[2026-12-27-boilerplate-skill-lesson-rebaseline-probe|rebaseline probe
+> evidence log]]. All original text retained verbatim (adding≠discarding); no
+> maturity promotion.
 
 ## Summary
 
@@ -158,6 +183,8 @@ Audit document at AICP wiki/decisions/00_inbox/skills-audit-2026-04-17.md with p
 - RELATES TO: [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle — Declarations Aspirational Until Verified]] (skill library declares coverage; operations don't verify)
 - RELATES TO: [[profile-as-coordination-bundle|Profile as Coordination Bundle]] (skill selection is per-task; profile selection is per-deployment — both are per-context-config patterns, different scope)
 - RELATES TO: [[model-registry|Model Registry]]
+- EVIDENCED BY: [[2026-12-27-boilerplate-skill-lesson-rebaseline-probe|Evidence log — boilerplate-skill rebaseline probe (2026-12-27)]]
+- REMEDIATED UPSTREAM BY: [[audit-numbers-age-fast-rebaseline-before-execute|Lesson — Audit numbers age fast: rebaseline before executing against an old audit]] (AICP's discharge of this very audit contributed that lesson; see banner above)
 
 ## Backlinks
 
@@ -166,3 +193,5 @@ Audit document at AICP wiki/decisions/00_inbox/skills-audit-2026-04-17.md with p
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle — Declarations Aspirational Until Verified]]
 [[profile-as-coordination-bundle|Profile as Coordination Bundle]]
 [[model-registry|Model Registry]]
+[[Evidence log — boilerplate-skill rebaseline probe (2026-12-27)]]
+[[audit-numbers-age-fast-rebaseline-before-execute|Lesson — Audit numbers age fast: rebaseline before executing against an old audit]]
