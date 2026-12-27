@@ -16,12 +16,46 @@ derived_from:
   - "Construction and Testing Artifacts — Standards and Guide"
   - "Deployment, Closure, and Monitoring Artifacts — Standards and Guide"
 created: 2026-04-12
-updated: 2026-04-13
-sources: []
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: staleness-probe-2026-12-27
+    type: wiki
+    file: wiki/log/2026-12-27-artifact-system-decisions-staleness-probe.md
+    title: "Evidence log — artifact-system decisions staleness probe (read-only, 2026-12-27)"
 tags: [methodology, decision, artifacts, templates, bridge-pattern, compliance, design]
 ---
 
 # Decision — Artifact System Design Decisions
+
+> [!warning] Staleness review — 2026-12-27 (ground-truth refresh)
+> This page was frozen at `updated: 2026-04-13` while its sources moved
+> (Methodology Artifact Taxonomy 2026-12-26; the three standards-and-guides
+> pages 2026-12-22/24). Read-only probe 2026-12-27 (evidence log
+> `wiki/log/2026-12-27-artifact-system-decisions-staleness-probe.md`): **all 6
+> decisions HOLD** — no reversal warranted. Carrier status per decision:
+> (1) ONE requirements template exists
+> (`wiki/config/templates/methodology/requirements-spec.md`) but its
+> scale-aware guidance comments are thinner than this page describes;
+> (2) interface content lives in Tech Spec as decided
+> (`tech-spec.md`: "LOOKUP material — API tables, interface definitions");
+> (3) bridge pattern is doctrine-only — carried in
+> [[construction-and-testing-artifacts]] lines 61/235-246 and
+> `model-methodology.md` (v6), no template/tooling carrier;
+> (4) `/stage-complete` gate does not exist in `tools/` — the decision's own
+> trigger ("When harness exists, make it blocking") is NOT fired;
+> (5) `python3 -m tools.gateway compliance` is LIVE with structural tiers +
+> operational usage checks — a stronger carrier than the "basic compliance
+> check" decided here; the trigger "detailed compliance metrics" may now be
+> met (left to operator review — lane does not rewrite decision text);
+> (6) completion-log carrier is this hub's own `wiki/log/ops/` surface
+> (DIGEST, upkeep, backlog, health, ALERT lifecycle) per the 2026-12-24
+> membership note on [[deployment-closure-monitoring-artifacts]]. Historical
+> caveat: OpenArms/OpenFleet references below are deprecated-project history
+> per operator directive 2026-12-21 (verbatim, sacrosanct): *"it still talk
+> about openarms but that is deprecated, an old idea no longer needed"*.
+> All April text retained verbatim (adding ≠ discarding).
+
 ## Summary
 
 Resolves 6 structural design questions about the methodology artifact system: requirements spec variants, interface spec separation, bridge pattern enforcement, scaffold self-checks, compliance automation, and completion log requirements. Each decision follows the principle: simplest mechanism at current scale with clear upgrade triggers.
