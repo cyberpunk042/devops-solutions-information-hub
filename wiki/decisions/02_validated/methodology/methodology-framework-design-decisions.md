@@ -16,12 +16,56 @@ derived_from:
   - "Skyscraper, Pyramid, Mountain"
 reversibility: moderate
 created: 2026-04-10
-updated: 2026-04-13
-sources: []
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: probe-methodology-framework-decisions-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-methodology-framework-decisions-config-carrier-probe.md
+    title: "Ground-truth probe 2026-12-27 — decisions 1-4/6 carrier-verified live in methodology.yaml; semver decision has no carrier; ecosystem scale drifted 4 → 7 sisters (3 now deprecated)"
+    ingested: 2026-12-27
 tags: [methodology, framework, model-selection, composition, versioning, quality-tiers, meta-methodology, design-decisions]
 ---
 
 # Decision — Methodology Framework Design Decisions
+
+> [!warning] Staleness review banner — 2026-12-27 (evolution-agent, layered not destructive)
+> Flagged by `pipeline evolve --stale` (sources 'Methodology Framework',
+> 'Stage-Gate Methodology', 'Task Type Artifact Matrix' all moved 2026-12-22).
+> Read-only probe evidence:
+> [[2026-12-27-methodology-framework-decisions-config-carrier-probe|config-carrier probe]].
+> The seven resolved decisions below **stand unchanged** — this page turned out
+> to have the strongest carrier alignment of the April decision pages probed to
+> date — but against live ground truth:
+> - **Decisions 1-4 and 6 are carrier-verified live.** The lookup-table
+>   selection engine is encoded verbatim (`model_selection.by_task_type`, 10
+>   task types + ordered overrides); the three quality tiers are in
+>   `quality_tiers:` with `defaults.quality_tier: skyscraper`; the
+>   "promote, don't restart" mid-execution change is encoded in
+>   `composition_rules.conditional_runtime.valid_promotions` (completed stages
+>   preserved, remaining stages appended); the declarative/imperative split
+>   matches `composition_rules:` with its `implementation_location` annotations;
+>   and the parallel rule names execution/PM/knowledge tracks with no
+>   cross-track dependencies, corroborating the soft-sync stance (decision 5's
+>   SFIF boundary check itself remains convention-level — no gate exists in
+>   config or tools).
+> - **Two exceptions have no live carrier:** (1) the `quality_override:`
+>   frontmatter escape hatch and (2) the **semver-on-methodology.yaml**
+>   discipline — the live file has no `version:` key (only a stale header
+>   comment `# Version: 1.0 (2026-04-11)`, last content change 2026-04-15).
+>   Versioning was declared in April but never implemented in the carrier —
+>   the hub's recurring "declarations are aspirational until infrastructure
+>   verifies them" pattern.
+> - **Scale premise drifted:** the page and its SDLC-profile box assume "a
+>   4-project ecosystem with 1 operator" and set the automation trigger at
+>   ">4 projects". `wiki/config/sister-projects.yaml` lists 7 projects — the
+>   threshold was crossed in April — of which 3 are now deprecated with layered
+>   banners (openarms 2026-12-23, openfleet and aicp 2026-12-26), leaving 4
+>   active members. The trigger as literally written fired, but the automated
+>   compatibility checking it would have demanded was never built. Surfaced as
+>   an operator-review item, not a lane reversal. All April text below retained
+>   verbatim (adding ≠ discarding).
+
 ## Summary
 
 Seven open questions from the Methodology Framework page resolved by cross-referencing the stage-gate methodology, task type artifact matrix, Skyscraper/Pyramid/Mountain quality tiers, and the wiki's own recursive application of SFIF. These are architectural questions about how the meta-methodology operates — selection engine design, composition strategy, mid-execution model changes, quality granularity, track synchronization, self-application, and versioning.
@@ -110,6 +154,7 @@ Moderate. The selection engine, composition strategy, and versioning approach ar
 - BUILDS ON: [[task-type-artifact-matrix|Task Type Artifact Matrix]]
 - RELATES TO: [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]
 - RELATES TO: [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
+- EVIDENCED BY: [[2026-12-27-methodology-framework-decisions-config-carrier-probe|Ground-truth probe 2026-12-27 — config-carrier check]]
 
 ## Backlinks
 
@@ -118,6 +163,7 @@ Moderate. The selection engine, composition strategy, and versioning approach ar
 [[task-type-artifact-matrix|Task Type Artifact Matrix]]
 [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]
 [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
+[[Ground-truth probe 2026-12-27 — config-carrier check]]
 [[quality-tier-operational-decisions|Decision — Quality Tier Operational Decisions]]
 [[task-type-edge-cases|Decision — Task Type Edge Cases]]
 [[methodology-is-a-framework-not-a-fixed-pipeline|Methodology Is a Framework, Not a Fixed Pipeline]]
