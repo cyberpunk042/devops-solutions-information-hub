@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T16:55:23.365960+00:00",
+  "generated": "2026-12-27T17:39:15.474808+00:00",
   "stats": {
     "pages": 1398,
     "domains": 27,
@@ -45687,8 +45687,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T11:43:38-0500",
-      "updated": "2026-12-27T11:43:38-0500",
+      "created": "2026-12-27T12:28:38-0500",
+      "updated": "2026-12-27T12:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -47965,8 +47965,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T11:43:38-0500",
-      "updated": "2026-12-27T11:43:38-0500",
+      "created": "2026-12-27T12:28:38-0500",
+      "updated": "2026-12-27T12:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -56821,7 +56821,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "last_reviewed": "2026-12-26",
       "tags": [
         "tier-progression",
@@ -56838,6 +56838,12 @@
           "type": "observation",
           "file": "raw/articles/openfleet-methodology-scan.md",
           "description": "OpenFleet tier-profiles.yaml (56 lines) + tier_progression.py (352 lines) \u2014 data-driven trust progression"
+        },
+        {
+          "id": "openfleet-tier-profiles-yaml",
+          "type": "file",
+          "file": "raw/articles/openfleet-tier-profiles.yaml",
+          "description": "Primary-source capture of config/tier-profiles.yaml verbatim (56 lines) \u2014 the four tier definitions (expert / capable / flagship_local / lightweight) with per-section depth values and the AICP operational-profile mapping"
         },
         {
           "id": "tier-probe-2026-12-26",

@@ -15,13 +15,17 @@ instances:
   - {'page': 'Three Lines of Defense — Immune System for Agent Quality', 'context': 'Tier profiles control what the doctor shows vs hides from agents at different trust levels'}
   - {'page': 'Harness-Owned Loop — Deterministic Agent Execution', 'context': 'Orchestrator uses tier to determine context depth for dispatch — lightweight agents get minimal context'}
 created: 2026-04-12
-updated: 2026-12-26
+updated: 2026-12-27
 last_reviewed: 2026-12-26
 sources:
   - id: openfleet-tiers
     type: observation
     file: raw/articles/openfleet-methodology-scan.md
     description: OpenFleet tier-profiles.yaml (56 lines) + tier_progression.py (352 lines) — data-driven trust progression
+  - id: openfleet-tier-profiles-yaml
+    type: file
+    file: raw/articles/openfleet-tier-profiles.yaml
+    description: "Primary-source capture of config/tier-profiles.yaml verbatim (56 lines) — the four tier definitions (expert / capable / flagship_local / lightweight) with per-section depth values and the AICP operational-profile mapping"
   - id: tier-probe-2026-12-26
     type: observation
     file: wiki/log/2026-12-26-tier-context-depth-live-instance-probe.md
@@ -90,6 +94,60 @@ Different AI models and agents receive different DEPTHS of context based on thei
 > | **role_data** | Full formatted (all items, messages, directives) | Counts + top 3 items | Counts only |
 > | **events_limit** | 10 recent events shown | 5 events | 0 events |
 > | **standing_orders** | Full standing orders shown | Omitted | Omitted |
+
+> [!example]- Verbatim Primary Source — config/tier-profiles.yaml (raw/articles/openfleet-tier-profiles.yaml, 56 lines)
+>
+> The config's own header states the architecture split: *"Each tier defines HOW MUCH of each section to render. Preembed owns ORDER. Renderer owns DEPTH."* — ordering of context sections is pipeline-level (not tier-dependent); only depth varies per tier. Tiers map to AICP operational profiles: `expert → claude (cloud)`, `capable → qwen3-8b, openrouter (default, code-review)`, `flagship_local → gemma4-26b dual GPU (dual-gpu)`, `lightweight → gemma4-e2b, qwen3-4b (fleet-light, fast)`.
+>
+> ```yaml
+> expert:
+>   description: "Full context — trust the agent"
+>   task_detail: full
+>   contributions: full_inline
+>   protocol: full
+>   phase_standards: full
+>   chain_awareness: full
+>   role_data: full_formatted
+>   events_limit: 10
+>   standing_orders: full
+>   messages: full
+>   action_directive: full
+>
+> capable:
+>   description: "Condensed — clear multi-step instructions"
+>   task_detail: core_fields
+>   contributions: status_only
+>   protocol: must_must_not
+>   phase_standards: one_liner
+>   chain_awareness: one_line
+>   role_data: counts_plus_top3
+>   events_limit: 5
+>   standing_orders: name_desc_only
+>   messages: full
+>   action_directive: full
+>
+> flagship_local:
+>   description: "Large context local — more budget, same capability"
+>   extends: capable
+>   contributions: summary
+>   role_data: counts_plus_top5
+>   events_limit: 8
+>
+> lightweight:
+>   description: "Focused — don't overwhelm the trainee"
+>   task_detail: title_stage_only
+>   contributions: names_only
+>   protocol: short_rules
+>   phase_standards: name_only
+>   chain_awareness: omit
+>   role_data: counts_only
+>   events_limit: 0
+>   standing_orders: omit
+>   messages: truncated
+>   action_directive: one_line
+> ```
+>
+> **What the verbatim adds beyond the reference card:** (1) the explicit `extends: capable` inheritance — `flagship_local` overrides only 3 of 11 dimensions, a concrete instance of the [[profile-as-coordination-bundle|Profile as Coordination Bundle]] `extends:` merge pattern; (2) dimensions absent from the card — `phase_standards`, `chain_awareness`, `messages`, `action_directive` (full even at capable tier; the only dimension that stays maximal while everything else shrinks); (3) per-tier AICP operational-profile mapping showing tiers double as backend-routing hints, not just rendering budgets.
 
 The mechanism: an AI model's approval rate is tracked per task type across rolling 20-record windows. When the approval rate crosses a threshold (70% → lightweight eligible, 85% → capable), the system signals the tier is available. The PO decides actual promotion — data informs but doesn't automate trust.
 
