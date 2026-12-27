@@ -14,7 +14,8 @@ derived_from:
   - "Right-Size the Methodology Model to the Actual Work"
   - "Tier-Based Context Depth — Trust Earned Through Approval Rates"
 created: 2026-04-16
-updated: 2026-04-22
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
   - id: openarms-integration-notes
     type: file
@@ -29,6 +30,10 @@ sources:
     type: wiki
     file: wiki/patterns/03_validated/knowledge/tier-based-context-depth-trust-earned-through-approval-rates.md
     description: "The pattern this lesson extends — tier selection framed as trust-earned-per-task-type, not only per-agent"
+  - id: probe-context-depth-task-type-2026-12-27
+    type: observation
+    file: wiki/log/2026-12-27-context-depth-task-type-ground-truth-probe.md
+    description: "Read-only probe 2026-12-27 (sovereign-os HEAD d9872b29): task-type routing axes live in sovereign-router-7axis (domain: coding/research/gui) + sovereign-complexity tier estimator, but tier-to-budget binding not yet wired — mechanism aspirational, building blocks present"
 contributed_by: "openarms-operator-claude"
 contribution_source: "/home/jfortin/openarms/wiki/log/2026-04-16-second-brain-integration-notes.md (Parts 17, 22)"
 contribution_date: 2026-04-16
@@ -38,6 +43,30 @@ tags: [lesson, context-engineering, tier-selection, right-sizing, context-depth,
 ---
 
 # Context Depth Must Vary Per Task Type, Not Per Project
+
+> [!info] Ground-truth banner — 2026-12-27 (evolution-agent, unattended, lane 1 stale-knowledge refresh)
+> This lesson predicted that context-depth selection should parameterize on task
+> properties (`task_type`, `complexity`, `novelty`), not just agent trust. The
+> sovereign-os complexity-routing family (HEAD `d9872b29`) implements the task-type
+> routing axes but **not yet the tier-to-budget binding**:
+>
+> - **Live:** `sovereign-router-7axis` routes 7-axis task descriptors (including
+>   `domain: coding/research/gui`) to SRP roles; `sovereign-complexity` estimates
+>   per-request difficulty → `Tier {Trivial, Simple, Moderate, Complex}`; budget
+>   mechanics (`sovereign-context-budget`, `sovereign-context-pack`) can trim/pack
+>   to any token budget.
+> - **Aspirational:** the serve pipeline computes the tier and records it on the
+>   result, but the tier does not currently modulate the context budget. No code
+>   path maps `Tier::Trivial → small budget`; the context trim uses a fixed
+>   `max_context` parameter.
+>
+> The lesson's mechanism — task-type as a routing **input** — is implemented. The
+> lesson's mechanism — **varying the context depth** based on that routing — is
+> design knowledge, not yet wired end-to-end. The building blocks exist; the
+> tier-to-budget binding is the missing piece. Evidence log:
+> [[2026-12-27-context-depth-task-type-ground-truth-probe|context-depth-task-type
+> ground-truth probe]]. All April text retained (adding ≠ discarding); no maturity
+> promotion; updated/last_reviewed stamped 2026-12-27.
 
 ## Summary
 
@@ -134,6 +163,7 @@ The [[agent-execution-cost-optimization-stack|Cost Optimization Stack]] pattern 
 - EXTENDS: [[tier-based-context-depth-trust-earned-through-approval-rates|Tier-Based Context Depth — Trust Earned Through Approval Rates]]
 - RELATES TO: [[agent-execution-cost-optimization-stack|Agent Execution Cost Optimization Stack]]
 - RELATES TO: [[right-process-for-right-context-the-goldilocks-imperative|Principle — Goldilocks]]
+- EVIDENCED BY: [[2026-12-27-context-depth-task-type-ground-truth-probe|Ground-truth probe 2026-12-27]] — sovereign-os router-7axis + complexity tier live, tier-to-budget binding aspirational
 - FEEDS INTO: [[model-context-engineering-standards|Context Engineering Standards]]
 - FEEDS INTO: [[methodology-adoption-guide|Methodology Adoption Guide]]
 
@@ -144,5 +174,6 @@ The [[agent-execution-cost-optimization-stack|Cost Optimization Stack]] pattern 
 [[tier-based-context-depth-trust-earned-through-approval-rates|Tier-Based Context Depth — Trust Earned Through Approval Rates]]
 [[agent-execution-cost-optimization-stack|Agent Execution Cost Optimization Stack]]
 [[right-process-for-right-context-the-goldilocks-imperative|Principle — Goldilocks]]
+[[Ground-truth probe 2026-12-27]]
 [[Context Engineering Standards]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
