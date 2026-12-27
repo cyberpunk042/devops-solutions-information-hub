@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T07:10:22.050162+00:00",
+  "generated": "2026-12-27T07:55:29.832455+00:00",
   "stats": {
-    "pages": 1384,
+    "pages": 1385,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4862,
-    "tags_unique": 4729,
+    "relationships": 4863,
+    "tags_unique": 4731,
     "layers": {
       "3": 9,
       "5": 40,
@@ -11362,8 +11362,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "methodology",
         "decision",
@@ -11373,7 +11373,15 @@
         "drift",
         "status-report"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-methodology-stage-extension-2026-12-27",
+          "type": "note",
+          "file": "wiki/log/2026-12-27-methodology-stage-extension-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-27 \u2014 9 models / 5 stages premise intact; epic.md carries decision 1; status-report template never created; no drift cron; Deploy stage documented but consumerless",
+          "ingested": "2026-12-27"
+        }
+      ],
       "layer": 6,
       "maturity": "growing",
       "derived_from": [
@@ -11409,6 +11417,10 @@
         {
           "verb": "FEEDS INTO",
           "target": "Methodology Evolution Protocol"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe \u2014 stage-extension carriers (2026-12-27)"
         }
       ]
     },
@@ -44605,6 +44617,60 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-methodology-stage-extension-carrier-probe.md",
+      "slug": "log/2026-12-27-methodology-stage-extension-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Methodology Stage Extension Decisions vs live carriers: 9 models / 5 universal stages unchanged since April; decision 3's status-report template was NEVER created; decision 4's drift-detection cron never built; decision 1's 'summary IS the charter' carrier exists in epic.md; decision 2's Deploy-stage annotations live only on the chain page, not in methodology.yaml",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "methodology",
+        "stage-extension",
+        "deploy-stage",
+        "status-report",
+        "drift-detection",
+        "2026-12-27",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-methodology-yaml-2026-12-27",
+          "type": "observation",
+          "file": "wiki/config/methodology.yaml (stages:, models: blocks)",
+          "description": "Live read 2026-12-27: stages: defines exactly 5 universal stages (document, design, scaffold, implement, test) with readiness ranges 0-25/25-50/50-80/80-95/95-100. models: defines exactly 9 models (feature-development, research, knowledge-evolution, documentation, bug-fix, refactor, hotfix, integration, project-lifecycle) \u2014 matching the decision page's premise ('the methodology already has 9 models and 5 stages'). No 'initiation' or 'deploy' stage exists anywhere in the file; no drift-detection model. File last substantively touched by E003 schema additions; the 9-model/5-stage skeleton is stable."
+        },
+        {
+          "id": "probe-templates-2026-12-27",
+          "type": "observation",
+          "file": "wiki/config/templates/methodology/ + wiki/config/templates/epic.md",
+          "description": "Live listing 2026-12-27: wiki/config/templates/methodology/ contains adr, design-plan, gap-analysis, infrastructure-analysis, requirements-spec, tech-spec, test-plan \u2014 SEVEN templates, and NO status-report.md. git log --all --diff-filter=A for any '*status-report*' path returns zero commits: the template named as decision 3's deliverable was never created (declarations-aspirational pattern). Decision 1's carrier, by contrast, IS live: wiki/config/templates/epic.md line 29 states 'The summary IS the charter \u2014 it defines scope boundaries.' \u2014 verbatim the fold-initiation-into-Document principle. Status reporting is practiced in ad-hoc form (wiki/log/2026-05-15-*backlog-status-report*.md exists as a named log) but not via a template."
+        },
+        {
+          "id": "probe-cron-2026-12-27",
+          "type": "observation",
+          "file": "crontab -l + repo scripts/",
+          "description": "Live check 2026-12-27: user crontab is empty; no drift-detection or periodic-monitoring job exists on ai-workstation for this vault or sovereign-os. tools/ contains no drift checker (grep 'drift' in tools/ hits only lint.py/gateway.py string usage, not drift detection). Decision 4's 'schedule via cron/manual triggers' remains unbuilt \u2014 drift detection in the hub is currently ad-hoc (this very lane's staleness probes are the closest living analogue)."
+        },
+        {
+          "id": "probe-chain-page-2026-12-27",
+          "type": "observation",
+          "file": "wiki/domains/cross-domain/methodology-artifacts/chains/domain-chain-infrastructure.md",
+          "description": "Live read 2026-12-27 (updated 2026-12-26, banner-borne): the chain page carries the optional deploy-stage artifacts as TABLE ROWS (artifact #18 Production Apply 'terraform apply (production)', #19 Runbook, #20 Monitoring Config) and states 'Unique to infra: Optional deploy stage (production apply), drift detection, state management, cost estimation' \u2014 so decision 2's dependency ('updating the Infrastructure domain profile and chain page') was fulfilled at the chain-doc level, but methodology.yaml itself has no deploy stage (by design \u2014 the decision kept it out of the universal model). The chain page's sole ecosystem example (devops-control-plane) is historical: ~/devops-control-plane absent per the 2026-12-26 absence probe."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-ollama-cloud-pricing-structure-probe.md",
       "slug": "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Ollama Cloud billing structure re-verified: flat subscription superseded by pay-as-you-go usage credits; Max $100/mo tier now exists",
@@ -45055,8 +45121,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T01:58:38-0500",
-      "updated": "2026-12-27T01:58:38-0500",
+      "created": "2026-12-27T02:43:38-0500",
+      "updated": "2026-12-27T02:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -47286,8 +47352,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T01:58:38-0500",
-      "updated": "2026-12-27T01:58:38-0500",
+      "created": "2026-12-27T02:43:38-0500",
+      "updated": "2026-12-27T02:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -87926,7 +87992,7 @@
     },
     "cross-domain": {
       "page_count": 410,
-      "relationship_count": 2141
+      "relationship_count": 2142
     },
     "ai-agents": {
       "page_count": 155,
@@ -87977,7 +88043,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 213,
+      "page_count": 214,
       "relationship_count": 79
     },
     "hardware": {
@@ -89585,6 +89651,7 @@
       "log/2026-05-08-standardize-extension-proposal-methodology-stage-class-enforcement-extension",
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "patterns/01_drafts/agent-execution-cost-optimization-stack",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "sources/ai-agents/src-openarms-agent-behavior-failures",
@@ -93723,7 +93790,8 @@
       "decisions/02_validated/methodology/methodology-stage-extension-decisions"
     ],
     "status-report": [
-      "decisions/02_validated/methodology/methodology-stage-extension-decisions"
+      "decisions/02_validated/methodology/methodology-stage-extension-decisions",
+      "log/2026-12-27-methodology-stage-extension-carrier-probe"
     ],
     "discovery": [
       "decisions/02_validated/methodology/stage-gate-operational-decisions"
@@ -94939,6 +95007,7 @@
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
+      "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
@@ -101396,6 +101465,7 @@
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
+      "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "spine/references/model-weights-manifest"
@@ -101420,6 +101490,7 @@
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
+      "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
     ],
@@ -101500,6 +101571,7 @@
     "2026-12-27": [
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
+      "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
     ],
@@ -101510,6 +101582,18 @@
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-13-domain-chains-bias-directive",
       "sources/cross-domain/src-2026-04-13-sdlc-methodology-layer-correction-directives"
+    ],
+    "stage-extension": [
+      "log/2026-12-27-methodology-stage-extension-carrier-probe"
+    ],
+    "deploy-stage": [
+      "log/2026-12-27-methodology-stage-extension-carrier-probe"
+    ],
+    "drift-detection": [
+      "log/2026-12-27-methodology-stage-extension-carrier-probe",
+      "patterns/01_drafts/active-task-anchor-and-drift-detection-gate-design",
+      "patterns/01_drafts/drift-detection-gate-implementation-spec-active-task-anchor-and-scope-sentinel",
+      "patterns/01_drafts/drift-detection-stress-test-scenario-spec-real-session-test-plan"
     ],
     "provider-economics": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
@@ -101988,11 +102072,6 @@
     ],
     "active-task-anchor": [
       "patterns/01_drafts/active-task-anchor-and-drift-detection-gate-design"
-    ],
-    "drift-detection": [
-      "patterns/01_drafts/active-task-anchor-and-drift-detection-gate-design",
-      "patterns/01_drafts/drift-detection-gate-implementation-spec-active-task-anchor-and-scope-sentinel",
-      "patterns/01_drafts/drift-detection-stress-test-scenario-spec-real-session-test-plan"
     ],
     "sidetrack-prevention": [
       "patterns/01_drafts/active-task-anchor-and-drift-detection-gate-design"
@@ -111266,6 +111345,12 @@
       "target": "Ground-truth probe \u2014 Quality Tier indicator carriers",
       "referenced_by": [
         "Decision \u2014 Quality Tier Operational Decisions"
+      ]
+    },
+    {
+      "target": "Ground-truth probe \u2014 stage-extension carriers",
+      "referenced_by": [
+        "Decision \u2014 Methodology Stage Extension Decisions"
       ]
     },
     {

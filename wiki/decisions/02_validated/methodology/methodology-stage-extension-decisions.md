@@ -15,12 +15,44 @@ derived_from:
   - "Deployment, Closure, and Monitoring Artifacts — Standards and Guide"
   - "Artifact Chain: Infrastructure/IaC Domain"
 created: 2026-04-12
-updated: 2026-04-13
-sources: []
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: probe-methodology-stage-extension-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-methodology-stage-extension-carrier-probe.md
+    title: "Ground-truth probe 2026-12-27 — 9 models / 5 stages premise intact; epic.md carries decision 1; status-report template never created; no drift cron; Deploy stage documented but consumerless"
+    ingested: 2026-12-27
 tags: [methodology, decision, stages, initiation, deployment, drift, status-report]
 ---
 
 # Decision — Methodology Stage Extension Decisions
+
+> [!warning] Staleness review banner — 2026-12-27 (evolution-agent, layered not destructive)
+> Flagged by `pipeline evolve --stale` (sources moved 2026-12-22/24). Read-only
+> probe evidence: [[2026-12-27-methodology-stage-extension-carrier-probe|carrier probe]].
+> All four decisions below **stand unchanged**; the drift is in fulfillment:
+> - **Premise intact:** live `wiki/config/methodology.yaml` still defines
+>   exactly 9 models and the universal 5 stages — no initiation, no deploy,
+>   no drift model was ever added, matching the decisions' minimal-change
+>   positions.
+> - **Decision 1 carrier is live:** `wiki/config/templates/epic.md` — "The
+>   summary IS the charter — it defines scope boundaries."
+> - **Decision 3 was never fulfilled:** the named deliverable
+>   `wiki/config/templates/methodology/status-report.md` does not exist and
+>   never existed in git history — the hub's recurring "declarations are
+>   aspirational until infrastructure verifies them" pattern. Status reports
+>   happen ad-hoc in logs without a template. Template creation = backlog
+>   item, not a lane action.
+> - **Decision 4 has no scheduler:** user crontab empty, no drift tooling in
+>   tools/; "periodic scheduling is a tooling concern" remains deferred.
+> - **Decision 2 is documented but consumerless:** the infrastructure chain
+>   page carries the deploy-stage artifact rows (#18-#20) as decided, but
+>   ~/devops-control-plane (and the rest of the Terraform-era ecosystem) is
+>   absent on ai-workstation — no live IaC production project consumes the
+>   optional stage.
+> All April text below retained verbatim (adding ≠ discarding).
+
 ## Summary
 
 Resolves 4 questions about extending the methodology's stage system: whether to add an Initiation stage before Document, a Deploy stage after Test, a formal Status Report template, and how to handle infrastructure drift detection. Decision: fold initiation into Document at epic scale, add Deploy as a domain-specific optional stage for infrastructure, create a lightweight Status Report template, and model drift detection as a periodic monitoring task.
@@ -100,6 +132,7 @@ Moderate. All decisions are reversible:
 - RELATES TO: [[model-methodology|Model — Methodology]]
 - RELATES TO: [[stage-gate-methodology|Stage-Gate Methodology]]
 - FEEDS INTO: [[methodology-evolution-protocol|Methodology Evolution Protocol]]
+- EVIDENCED BY: [[2026-12-27-methodology-stage-extension-carrier-probe|Ground-truth probe — stage-extension carriers (2026-12-27)]]
 
 ## Backlinks
 
@@ -109,3 +142,4 @@ Moderate. All decisions are reversible:
 [[model-methodology|Model — Methodology]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
 [[methodology-evolution-protocol|Methodology Evolution Protocol]]
+[[Ground-truth probe — stage-extension carriers (2026-12-27)]]
