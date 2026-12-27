@@ -15,12 +15,44 @@ derived_from:
   - "Harness Engineering"
 reversibility: easy
 created: 2026-04-10
-updated: 2026-04-13
-sources: []
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: probe-hooks-design-2026-12-27
+    type: wiki
+    file: wiki/log/2026-12-27-hooks-design-carrier-probe.md
+    title: "Ground-truth probe 2026-12-27 — all 5 decisions HOLD; async mechanism confirmed shipped upstream; stage-gating/plan-generation carriers never landed on this host"
+    ingested: 2026-12-27
 tags: [hooks, pretooluse, stage-gate, latency, recursive-hooks, plan-generation, design-decisions]
 ---
 
 # Decision — Hooks Design Decisions
+
+> [!warning] Staleness review banner — 2026-12-27 (evolution-agent, layered not destructive)
+> Probe evidence: [[2026-12-27-hooks-design-carrier-probe|carrier probe 2026-12-27]];
+> complement to the 2026-12-23/24 refresh of
+> [[hooks-lifecycle-architecture|Hooks Lifecycle Architecture]] (35 events / 5 handlers).
+> 1. **FS-read dynamic stage-gating — pattern LIVE, gate NEVER LANDED.** The hub's
+>    three live PreToolUse handlers prove the shell-with-FS-access pattern
+>    (pre-bash.sh, pre-write-no-blockers.sh, pre-webfetch-corpus-check.sh — all
+>    parse stdin JSON, exit 0/2), but none reads `wiki/backlog` task frontmatter or
+>    gates on `current_stage`. Stage enforcement is still Level-0 convention.
+> 2. **`--dangerously-skip-permissions` vs policy hooks — clause unchanged.** The
+>    live official docs (code.claude.com/docs/en/hooks, fetched 2026-12-27) say
+>    nothing about the flag's effect on hooks; the decision's own Medium confidence
+>    stands.
+> 3. **Latency budget + `async: true` — mechanism CONFIRMED shipped** (plus
+>    `asyncRewake`); async hooks cannot block by design. Unused on this host — all
+>    8 hub hooks are fast shell checks; the ≤50ms budget was never stress-tested.
+> 4. **Recursive depth-1 limit — MOOT as written.** Zero agent-type handlers exist
+>    here, and upstream documents no runtime hook-suspension for an agent handler's
+>    tool calls; the bounded-execution rule remains a convention, not a guarantee.
+> 5. **Plan generation via UserPromptSubmit — never exercised.** Zero
+>    UserPromptSubmit hooks wired; Plannotator is absent from ai-workstation (its
+>    wiki page is a research artifact). Upstream still has no PlanGenerated event —
+>    the rejected alternative was never overtaken. All April text below retained
+>    verbatim (adding ≠ discarding).
+
 ## Summary
 
 Five open questions from the Hooks Lifecycle Architecture page resolved by cross-referencing harness engineering guardrails, the stage-gate methodology, and Context Mode's implementation. The answers establish: PreToolUse command handlers CAN read filesystem state for dynamic stage-gating, hook latency budget is ~50ms per handler for hot-path hooks, recursive hook chains should be depth-limited to 1, and plan generation hooks are achieved via UserPromptSubmit with a `prompt` handler — not a dedicated event.
@@ -97,6 +129,7 @@ All decisions are easy to reverse. They're design guidelines, not infrastructure
 - BUILDS ON: [[agent-orchestration-patterns|Agent Orchestration Patterns]]
 - RELATES TO: [[stage-gate-methodology|Stage-Gate Methodology]]
 - RELATES TO: [[src-plannotator|Plannotator — Interactive Plan & Code Review for AI Agents]]
+- EVIDENCED BY: [[2026-12-27-hooks-design-carrier-probe|Ground-truth probe 2026-12-27 — Hooks Design Decisions vs live carriers]]
 
 ## Backlinks
 
@@ -105,4 +138,5 @@ All decisions are easy to reverse. They're design guidelines, not infrastructure
 [[agent-orchestration-patterns|Agent Orchestration Patterns]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
 [[Plannotator — Interactive Plan & Code Review for AI Agents]]
+[[Ground-truth probe 2026-12-27 — Hooks Design Decisions vs live carriers]]
 [[extension-system-operational-decisions|Decision — Extension System Operational Decisions]]
