@@ -15,16 +15,44 @@ derived_from:
   - "Second Brain Architecture"
 reversibility: easy
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-26
+last_reviewed: 2026-12-26
 sources:
   - id: src-karpathy-claude-code-10x
     type: youtube-transcript
     file: raw/transcripts/karpathy-claude-code-10x.txt
     title: Andrej Karpathy Just 10x'd Everyone's Claude Code
+  - id: log-obsidian-notebooklm-staleness-probe-2026-12-26
+    type: note
+    file: wiki/log/2026-12-26-obsidian-notebooklm-decision-staleness-probe.md
+    title: Ground-truth probe — Obsidian/NotebookLM decision-page staleness
+    ingested: 2026-12-26
+authorship_note: "2026-12-26 hub-evolve layered staleness banner; April-2026 text retained verbatim (adding≠discarding)"
 tags: [obsidian, notebooklm, knowledge-interface, second-brain, graph-view, grounded-qa, complementary-tools, wiki-frontend, research-interface]
 ---
 
 # Decision — Obsidian vs NotebookLM as Knowledge Interface
+
+> [!warning] 2026-12-26 staleness banner (hub-evolve, layered — April text below retained verbatim)
+> This decision was written 2026-04 in the **WSL2 era** and its mechanisms are
+> largely historical on the current host (ai-workstation, native Debian):
+> **(1)** no WSL2/Windows topology — no `/mnt/c`, single-OS workflow since
+> 2026-06-10; **(2)** `wiki-sync.service` does not exist on this host and no
+> `tools.sync` process runs — but Obsidian now opens **this hub vault directly**
+> (`~/.config/obsidian/obsidian.json` registers
+> `/home/jfortin/devops-solutions-information-hub` as its one, open vault), so
+> the graph-browser/editor role the decision gives Obsidian is carried *without*
+> any sync layer; **(3)** NotebookLM is **not installed**
+> (`pipeline integrations`: installed=NO) — `wiki_mirror_to_notebooklm` has no
+> live carrier; **(4)** `export.py` profiles target `../openfleet` and AICP,
+> both absent. The decision's *principle* — wiki as single source of truth with
+> complementary consumption interfaces — is **affirmed** and now simpler: the
+> repo is the vault. The custom-RAG (Subsystem 3) framing is superseded by the
+> live sovereign-os serving plane + hub MCP query layer (see
+> [[wiki-first-with-lightrag-upgrade-path|Wiki-First decision banner,
+> 2026-12-26]]). Evidence: [[log-obsidian-notebooklm-staleness-probe-2026-12-26|Ground-truth probe]].
+> Activation/reversal changes stay with operator review.
+
 ## Summary
 
 Obsidian and NotebookLM serve complementary roles as knowledge interfaces and should both be maintained rather than choosing one exclusively. Obsidian is the structured graph browser and editor: it visualizes the wiki's relationship graph, supports direct page editing, and provides the human's canonical view of the wiki's organization. NotebookLM is the grounded Q&A and content generation engine: it answers questions against specific source sets and generates multi-format content artifacts. The wiki is the source of truth synced to both.
@@ -114,6 +142,7 @@ The custom RAG alternative (Subsystem 3) is the likely long-term successor to bo
 - ENABLES: [[ai-driven-content-pipeline|AI-Driven Content Pipeline]]
 - FEEDS INTO: [[wiki-knowledge-graph|Wiki Knowledge Graph]]
 - RELATES TO: [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
+- INSTANTIATED BY: [[log-obsidian-notebooklm-staleness-probe-2026-12-26|Ground-truth probe 2026-12-26 — Obsidian/NotebookLM decision staleness]]
 
 ## Backlinks
 
@@ -126,3 +155,4 @@ The custom RAG alternative (Subsystem 3) is the likely long-term successor to bo
 [[ai-driven-content-pipeline|AI-Driven Content Pipeline]]
 [[wiki-knowledge-graph|Wiki Knowledge Graph]]
 [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
+[[Ground-truth probe 2026-12-26 — Obsidian/NotebookLM decision staleness]]
