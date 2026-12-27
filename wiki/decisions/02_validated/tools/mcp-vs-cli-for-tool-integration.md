@@ -16,8 +16,14 @@ derived_from:
   - "Claude Code"
 reversibility: easy
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
+  - id: probe-mcp-vs-cli-2026-12-27
+    type: wiki
+    file: wiki/log/2026-12-27-mcp-vs-cli-carrier-probe.md
+    title: "Ground-truth probe 2026-12-27 — CLI default LIVE and strengthened (routing.md: 28-tool MCP catalog 'deferred'); research-wiki MCP never registered on ai-workstation; planned NotebookLM/Obsidian MCP wrappers never landed; .venv premise drifted (system python3)"
+    ingested: 2026-12-27
   - id: src-harness-engineering-article
     type: article
     url: https://levelup.gitconnected.com/building-claude-code-with-harness-engineering-d2e8c0da85f0
@@ -26,6 +32,31 @@ tags: [mcp, cli, skills, tool-integration, token-efficiency, claude-code, integr
 ---
 
 # Decision — MCP vs CLI for Tool Integration
+
+> [!warning] Staleness review banner — 2026-12-27 (evolution-agent, layered not destructive)
+> Core decision holds and was in fact strengthened by the carriers; probe
+> evidence: [[2026-12-27-mcp-vs-cli-carrier-probe|carrier probe 2026-12-27]].
+> 1. **CLI+Skills default — LIVE.** CLAUDE.md's routing table names the CLI
+>    for every routine op (status/gaps/search/checkin/distill/gateway), and
+>    `.claude/rules/routing.md` labels the entire MCP catalog "28 tools,
+>    deferred — load via ToolSearch when needed". The April "13 tools" figure
+>    in this page is superseded by routing.md's 2026-04-27 verification gate
+>    (28 real tools; 2 phantoms removed).
+> 2. **MCP server — code LIVE, deployment deferred.** `tools/mcp_server.py`
+>    (FastMCP, 28 tools) still exists and imports the same `tools.*` modules
+>    (reversibility clause intact), but `research-wiki` was never registered
+>    on ai-workstation: no `.mcp.json`, and the per-machine generator points
+>    at a `.venv` this host forbids (system `python3` is the standing rule —
+>    the page's Hard-Rule-5 venv premise is WSL-era drift, operator-review
+>    item, not a lane reversal).
+> 3. **Planned MCP integrations — never landed.** NotebookLM/Obsidian MCP
+>    wrappers described below as "planned" were never built; the live
+>    `tools/integrations.py` wraps their CLIs directly — an implicit vote for
+>    this decision's CLI default. One anticipated counterexample is live:
+>    Context7 runs as user-level MCP on this host (operator chose
+>    cross-conversation discoverability over the skill form).
+> All April text below retained verbatim (adding ≠ discarding).
+
 ## Summary
 
 When integrating tools into LLM-powered workflows, CLI+Skills is the default preferred approach for operational tasks because it loads tool instructions contextually rather than exhausting the context window at startup. MCP servers are preferred for external service integration and tool discovery scenarios where persistent availability across any conversation is needed. The two approaches are complementary and the choice depends on the integration scenario, not a global winner.
@@ -110,6 +141,7 @@ The one nuance: if CLI skills accumulate significant institutional knowledge tha
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-27-mcp-vs-cli-carrier-probe|Ground-truth probe 2026-12-27 — MCP vs CLI decision vs live carriers]]
 - DERIVED FROM: [[src-harness-engineering|Synthesis — Claude Code Harness Engineering]]
 - DERIVED FROM: [[src-claude-code-accuracy-tips|Synthesis — Claude Code Accuracy Tips]]
 - DERIVED FROM: [[src-playwright-cli-vs-mcp|Synthesis — Playwright CLI vs MCP — Automate QA with Less Tokens]]
@@ -122,6 +154,7 @@ The one nuance: if CLI skills accumulate significant institutional knowledge tha
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-27 — MCP vs CLI decision vs live carriers]]
 [[src-harness-engineering|Synthesis — Claude Code Harness Engineering]]
 [[src-claude-code-accuracy-tips|Synthesis — Claude Code Accuracy Tips]]
 [[src-playwright-cli-vs-mcp|Synthesis — Playwright CLI vs MCP — Automate QA with Less Tokens]]

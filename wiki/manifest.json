@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T08:40:40.473280+00:00",
+  "generated": "2026-12-27T10:10:50.534511+00:00",
   "stats": {
-    "pages": 1386,
+    "pages": 1388,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4864,
-    "tags_unique": 4732,
+    "relationships": 4866,
+    "tags_unique": 4733,
     "layers": {
       "3": 9,
       "5": 40,
@@ -11499,8 +11499,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-10",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "task-types",
         "spike",
@@ -11508,7 +11508,15 @@
         "mid-execution",
         "design-decisions"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-task-type-edge-cases-2026-12-27",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-27-task-type-edge-cases-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-27 \u2014 spike separation LIVE via research model; semi-autonomous gating LIVE; parallel-board duality now one-sided (OpenFleet retired 2026-12-26)",
+          "ingested": "2026-12-27"
+        }
+      ],
       "layer": 6,
       "maturity": "growing",
       "derived_from": [
@@ -11521,6 +11529,10 @@
         "Decision: Task Type Edge Cases"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 config-carrier check"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Task Type Artifact Matrix"
@@ -11828,8 +11840,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "mcp",
         "cli",
@@ -11841,6 +11853,13 @@
         "context-management"
       ],
       "sources": [
+        {
+          "id": "probe-mcp-vs-cli-2026-12-27",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-27-mcp-vs-cli-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-27 \u2014 CLI default LIVE and strengthened (routing.md: 28-tool MCP catalog 'deferred'); research-wiki MCP never registered on ai-workstation; planned NotebookLM/Obsidian MCP wrappers never landed; .venv premise drifted (system python3)",
+          "ingested": "2026-12-27"
+        },
         {
           "id": "src-harness-engineering-article",
           "type": "article",
@@ -11861,6 +11880,10 @@
         "Decision: MCP vs CLI for Tool Integration"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 MCP vs CLI decision vs live carriers"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Synthesis \u2014 Claude Code Harness Engineering"
@@ -44576,6 +44599,52 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-mcp-vs-cli-carrier-probe.md",
+      "slug": "log/2026-12-27-mcp-vs-cli-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: MCP vs CLI for Tool Integration vs live carriers: CLI+Skills default LIVE and strengthened (CLAUDE.md routes every routine op CLI-or-MCP, routing.md calls the 28-tool MCP catalog 'deferred'); MCP server code exists (28 @server.tool decorators) but research-wiki MCP was NEVER registered on ai-workstation (.mcp.json absent, template points at a .venv this host forbids); planned NotebookLM/Obsidian MCP wrappers never landed",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "mcp",
+        "cli",
+        "tool-integration",
+        "carrier-probe",
+        "staleness",
+        "evidence-log",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-claude-md-routing-2026-12-27",
+          "type": "observation",
+          "file": "CLAUDE.md (lines 53-75), .claude/rules/routing.md (line 51)",
+          "description": "Live read 2026-12-27: CLAUDE.md Hard Rule 8 'Behave FROM the project, not OVER it. MCP/CLI/loaded knowledge are the operating system'; the routing table (lines 66-75) pairs every routine op as 'CLI OR MCP' (status = 'pipeline status OR wiki_status MCP', gaps, search, checkin, distill, gateway health/compliance/flow). routing.md line 51: 'MCP Tool Catalog (28 tools, deferred \u2014 load via ToolSearch when needed)' with a 2026-04-27 verification gate that removed 2 phantom tools from an earlier '30 tools' claim. tools/mcp_server.py: FastMCP server, 28 @server.tool() decorators counted live, last modified 2026-05-09. The decision's own '13 tools' figure is stale relative to these carriers."
+        },
+        {
+          "id": "probe-mcp-registration-2026-12-27",
+          "type": "observation",
+          "file": ".mcp.json (absent), .mcp.json.template, tools/setup.py (lines 52-56, 463-497), `claude mcp list` output",
+          "description": "Live read 2026-12-27: no .mcp.json in the hub on ai-workstation (gitignored, generated per-machine by `python3 -m tools.setup --init`; template sets command to {{BRAIN_ROOT}}/.venv/bin/python and setup.py's venv_python() hardcodes .venv \u2014 a host this operator forbids bootstrapping; system python3 is the standing rule). `claude mcp list` shows user-level MCPs (Claude Docs, Context7, Google Drive connected; Monte Carlo + Hugging Face need auth) and NO research-wiki entry. The decision's planned NotebookLM/Obsidian MCP wrappers never materialized; tools/integrations.py wraps the CLIs (obsidian, notebooklm-py) directly instead."
+        },
+        {
+          "id": "probe-env-premise-2026-12-27",
+          "type": "observation",
+          "file": "host state: no /home/jfortin/devops-solutions-information-hub/.venv; `python3 -m tools.pipeline status` clean on system python3",
+          "description": "Live read 2026-12-27: CLAUDE.md Hard Rule 5 ('Use .venv/bin/python for tools.* invocations; system python3 lacks venv-only deps') does not hold on ai-workstation \u2014 there is no .venv and system python3 runs pipeline status/gaps/evolve cleanly (340 raws, 1387 pages). The venv premise is WSL/Windows-era (portability directive lineage 2026-04-16); environment drift, not a decision reversal. Surfaced for operator review."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-methodology-framework-decisions-config-carrier-probe.md",
       "slug": "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Methodology Framework Design Decisions vs live wiki/config carrier: lookup engine + 3 quality tiers + promotion semantics ARE encoded in methodology.yaml; semver carrier absent; ecosystem scale drifted 4\u21927 sister projects (2 deprecated)",
@@ -44842,6 +44911,54 @@
           "type": "observation",
           "file": "wiki/ + tools/ (grep retroactive)",
           "description": "Live grep 2026-12-27: the '(retroactive \u2014 created after implementation)' marking convention appears nowhere in methodology.yaml, .claude/rules/, or templates; hits are only in historical wiki/log/ narrative pages. The retroactive-staging decision stands as guidance but has no enforcing or conventionalized carrier \u2014 an agent following only the live config would never know to mark post-hoc artifacts."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-27-task-type-edge-cases-carrier-probe.md",
+      "slug": "log/2026-12-27-task-type-edge-cases-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Task Type Edge Cases vs live carriers: spike-type separation LIVE via research model's forbidden_outputs; semi-autonomous gating LIVE in methodology.yaml but the wiki's only blocked task (T001) has no blocked_by note; the Plane/wiki parallel-board duality is now ONE-SIDED (OpenFleet retired 2026-12-26, no Plane process/repo on ai-workstation)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "task-types",
+        "edge-cases",
+        "methodology-yaml",
+        "backlog",
+        "read-only",
+        "2026-12-27",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-methodology-yaml-2026-12-27",
+          "type": "observation",
+          "file": "wiki/config/methodology.yaml (models:, model_selection:, modes: blocks)",
+          "description": "Live read 2026-12-27: the research model (line ~150) is 'Investigation without implementation. Produces understanding.' \u2014 stages [document, design], readiness_cap 50 ('50% is completion for research'), and BOTH stages carry forbidden: [code-file, test-file] with gates (wiki-page-exists / design-doc-exists, options-compared). There is NO spike model and no compound spike+implement type anywhere in the config (grep 'spike' returns zero hits in methodology.yaml; the only repo-wide hit is tools/gateway.py:500 help text 'Research / spike | research | document \u2192 design (caps at 50%)' \u2014 the CLI already maps the April word 'spike' onto today's research type). model_selection.by_task_type maps research \u2192 research model; composition_rules pair research: [feature-development, refactor] ('research leads to build or restructure'), i.e. the knowledge\u2192implementation separation the decision mandates is config-encoded. modes: carries semi-autonomous ('Stops after each task for human review', human_review: true) \u2014 the gating mechanism the decision chose."
+        },
+        {
+          "id": "probe-backlog-2026-12-27",
+          "type": "observation",
+          "file": "wiki/backlog/ (tasks/, index.md, operator-decision-queue.md)",
+          "description": "Read-only scan 2026-12-27: 36 backlog task pages, ALL task_type: task (zero task_type: spike pages have ever been materialized). Exactly ONE task is status: blocked \u2014 T001-test-openai-backend.md (created/updated 2026-04-09) \u2014 and its frontmatter carries status + a 'blocked' tag but NO blocked_by note describing what input is needed, so the decision's async-gating convention (blocked status + blocked_by describing needed input + session-artifact handoff) is only half-carried on the one live instance. The blocked_by frontmatter field itself is schema-documented (wiki-backlog-pattern.md: 'depends_on / blocked_by \u2014 Dependency graph for task selection'; backlog-hierarchy-rules.md: blocked_by + blocked_since + resolution fields with impediment-type escalation doctrine) but has never been populated on a live task. T001's premise ('requires 19GB VRAM hardware upgrade (pending)') is stale \u2014 the fleet has been 3-card with a resident RTX 4090 since the 2026-12-26 hardware probe \u2014 surfaced as operator-review staleness, not a lane action."
+        },
+        {
+          "id": "probe-plane-openfleet-2026-12-27",
+          "type": "observation",
+          "file": "wiki/config/sister-projects.yaml + host probes",
+          "description": "Read-only probes 2026-12-27: no Plane process running (pgrep -i 'plane|openfleet' empty), no Plane service in systemctl, no plane/sync entry in crontab, ~/openfleet repo ABSENT from ai-workstation (direct ls). sister-projects.yaml already carries the layered 2026-12-26 OpenFleet DEPRECATION annotation ('OpenFleet is retired as an ecosystem member', auto_connect flipped true\u2192false). So the decision's 'Keep Plane and wiki backlog in parallel \u2014 OpenFleet validates this architecture' is now ONE-SIDED: the wiki-backlog pole is live (36 tasks, frontmatter state machine), the human-PM pole has no carrier on this host. The decision's own principle (wiki answers 'what should the agent do next?') survives intact; the dual-board rationale needs operator review, not silent rewrite."
         }
       ],
       "layer": "",
@@ -45193,8 +45310,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T03:28:38-0500",
-      "updated": "2026-12-27T03:28:38-0500",
+      "created": "2026-12-27T04:58:38-0500",
+      "updated": "2026-12-27T04:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -47424,8 +47541,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T03:28:38-0500",
-      "updated": "2026-12-27T03:28:38-0500",
+      "created": "2026-12-27T04:58:38-0500",
+      "updated": "2026-12-27T04:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88080,7 +88197,7 @@
     },
     "devops": {
       "page_count": 25,
-      "relationship_count": 146
+      "relationship_count": 147
     },
     "tools-integration": {
       "page_count": 49,
@@ -88092,7 +88209,7 @@
     },
     "tools-and-platforms": {
       "page_count": 49,
-      "relationship_count": 223
+      "relationship_count": 224
     },
     "ai-infrastructure": {
       "page_count": 25,
@@ -88115,7 +88232,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 215,
+      "page_count": 217,
       "relationship_count": 79
     },
     "hardware": {
@@ -89108,6 +89225,7 @@
       "lessons/03_validated/tools-architecture/automation-is-bridge-between-knowledge-and-action",
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
+      "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/user-directive-mcp-cost-analysis",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
@@ -91936,6 +92054,7 @@
       "backlog/operator-decision-queue",
       "backlog/research-gaps",
       "domains/devops/backlog-hierarchy-rules",
+      "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "log/ops/BACKLOG",
       "log/ops/DASHBOARD",
       "log/ops/backlog-2026-12-09",
@@ -92110,6 +92229,7 @@
       "domains/tools-and-platforms/obsidian-skills-ecosystem",
       "lessons/01_drafts/layer-up-over-crate-already-shipped-promotion-pattern",
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
+      "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
       "sources/claude-code/src-claude-slash-commands",
       "sources/obsidian-notebooklm/src-notebooklm-claude-code-workflow",
@@ -92930,6 +93050,7 @@
       "comparisons/mcp-vs-cli-decision-vs-lesson",
       "decisions/02_validated/tools/mcp-vs-cli-for-tool-integration",
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
+      "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "spine/models/ecosystem/model-mcp-cli-integration"
     ],
     "token-efficiency": [
@@ -93811,7 +93932,8 @@
     ],
     "edge-cases": [
       "decisions/02_validated/methodology/execution-mode-edge-cases",
-      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe"
+      "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
+      "log/2026-12-27-task-type-edge-cases-carrier-probe"
     ],
     "framework": [
       "decisions/02_validated/methodology/methodology-framework-design-decisions",
@@ -93883,6 +94005,7 @@
     "task-types": [
       "decisions/02_validated/methodology/task-type-edge-cases",
       "domains/devops/task-type-artifact-matrix",
+      "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "spine/models/foundation/model-methodology"
     ],
     "spike": [
@@ -95087,6 +95210,7 @@
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
+      "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -101541,11 +101665,13 @@
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
+      "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
+      "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -101567,11 +101693,13 @@
       "log/2026-12-26-obsidian-notebooklm-decision-staleness-probe",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
+      "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
-      "log/2026-12-27-stage-gate-operational-carrier-probe"
+      "log/2026-12-27-stage-gate-operational-carrier-probe",
+      "log/2026-12-27-task-type-edge-cases-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -101581,7 +101709,8 @@
     "read-only": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
       "log/2026-12-26-hardware-pending-vs-live-fleet-probe",
-      "log/2026-12-26-local-vs-cloud-decision-staleness-probe"
+      "log/2026-12-26-local-vs-cloud-decision-staleness-probe",
+      "log/2026-12-27-task-type-edge-cases-carrier-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -101637,11 +101766,13 @@
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe"
     ],
     "staleness": [
-      "log/2026-12-27-artifact-system-decisions-staleness-probe"
+      "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-27-mcp-vs-cli-carrier-probe"
     ],
     "methodology-yaml": [
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
-      "log/2026-12-27-methodology-framework-decisions-config-carrier-probe"
+      "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
+      "log/2026-12-27-task-type-edge-cases-carrier-probe"
     ],
     "config-carrier": [
       "log/2026-12-27-execution-mode-edge-cases-config-carrier-probe",
@@ -101653,7 +101784,11 @@
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
-      "log/2026-12-27-stage-gate-operational-carrier-probe"
+      "log/2026-12-27-stage-gate-operational-carrier-probe",
+      "log/2026-12-27-task-type-edge-cases-carrier-probe"
+    ],
+    "carrier-probe": [
+      "log/2026-12-27-mcp-vs-cli-carrier-probe"
     ],
     "methodology-framework": [
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
@@ -111418,10 +111553,17 @@
       ]
     },
     {
+      "target": "Ground-truth probe 2026-12-27 \u2014 MCP vs CLI decision vs live carriers",
+      "referenced_by": [
+        "Decision \u2014 MCP vs CLI for Tool Integration"
+      ]
+    },
+    {
       "target": "Ground-truth probe 2026-12-27 \u2014 config-carrier check",
       "referenced_by": [
         "Decision \u2014 Execution Mode Edge Cases",
-        "Decision \u2014 Methodology Framework Design Decisions"
+        "Decision \u2014 Methodology Framework Design Decisions",
+        "Decision \u2014 Task Type Edge Cases"
       ]
     },
     {
