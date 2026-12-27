@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T07:55:29.832455+00:00",
+  "generated": "2026-12-27T08:40:40.473280+00:00",
   "stats": {
-    "pages": 1385,
+    "pages": 1386,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4863,
-    "tags_unique": 4731,
+    "relationships": 4864,
+    "tags_unique": 4732,
     "layers": {
       "3": 9,
       "5": 40,
@@ -11433,8 +11433,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-10",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "stage-gate",
         "readiness",
@@ -11443,7 +11443,15 @@
         "retroactive",
         "design-decisions"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-stage-gate-operational-2026-12-27",
+          "type": "note",
+          "file": "wiki/log/2026-12-27-stage-gate-operational-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-27 \u2014 protocol carrier live in .claude/rules/methodology.md; max_stage_retries=2 + stage vocabulary in methodology.yaml; artifacts-vs-filesystem lint, readiness computation, review ceiling, retroactive marking all never built",
+          "ingested": "2026-12-27"
+        }
+      ],
       "layer": 6,
       "maturity": "growing",
       "derived_from": [
@@ -11475,6 +11483,10 @@
         {
           "verb": "RELATES TO",
           "target": "Decision \u2014 Execution Mode Edge Cases"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe \u2014 Stage-Gate Operational Decisions vs live carriers (2026-12-27)"
         }
       ]
     },
@@ -44779,6 +44791,66 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-stage-gate-operational-carrier-probe.md",
+      "slug": "log/2026-12-27-stage-gate-operational-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Decision: Stage-Gate Operational Decisions vs live carriers: the one-commit-per-stage + stage-vocabulary protocol carrier is LIVE in .claude/rules/methodology.md and matches methodology.yaml; max_stage_retries=2 + valid_promotions are live config; the decision's 'lint extension comparing artifacts paths against filesystem' was never built; no code enforces simple-average readiness propagation or epic review ceiling",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "stage-gate",
+        "readiness",
+        "one-commit-per-stage",
+        "retroactive",
+        "epic-review",
+        "2026-12-27",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-rules-methodology-2026-12-27",
+          "type": "observation",
+          "file": ".claude/rules/methodology.md",
+          "description": "Live read 2026-12-27: the rules file carries the protocol carrier verbatim \u2014 'One commit per stage. Don't advance without the stage's quality gate passing.' and \"'Continue' = advance within CURRENT stage. NEVER skip ahead.\" The task-type\u2192model table maps the same stage sequences as methodology.yaml (bug-fix document\u2192implement\u2192test; documentation document-only; project-lifecycle SFIF scaffold\u2192foundation\u2192infrastructure\u2192features), plus the quality-tier ladder (Skyscraper 'full process, every stage, every gate, every artifact') and the config map table ('9 models, 5 stages, ALLOWED/FORBIDDEN, gates, end conditions, modes'). So decision 1's mechanism (CLAUDE.md/rules MUST-MUST-NOT + one-commit-per-stage, 'the audit trail is the git log') has a LIVE, current carrier \u2014 unlike the OpenArms-repo-only framing, the convention was re-homed into the hub's own .claude/rules/ and session-start.sh hook ('9 models, 5 stages' pointer lines)."
+        },
+        {
+          "id": "probe-methodology-yaml-2026-12-27",
+          "type": "observation",
+          "file": "wiki/config/methodology.yaml (defaults:, conditional_runtime: blocks)",
+          "description": "Live read 2026-12-27: defaults: carries max_stage_retries: 2 \u2014 the exact retry budget the decision page's discovery-task answer ('Return to Design stage. Max 2 retries applies') relies on. conditional_runtime.valid_promotions encodes the promotion graph (documentation\u2192[research,feature-development], research\u2192[feature-development,refactor], etc.) with promotion_rules preserving completed stages; the model-selection premise (bug-fix has no design stage, research capped at readiness 50) matches the page's stage vocabulary. readiness_range bands 0-25/25-50/50-80/80-95/95-100 on the 5 universal stages unchanged."
+        },
+        {
+          "id": "probe-artifacts-lint-2026-12-27",
+          "type": "observation",
+          "file": "tools/ (lint.py, validate.py, gateway.py, evolve.py)",
+          "description": "Live grep 2026-12-27: the decision's named future tool \u2014 'A lint extension that compares artifacts paths against the filesystem would catch this automatically' \u2014 DOES NOT EXIST. Zero filesystem-artifact-existence checks in tools/lint.py or tools/validate.py; gateway.py query --stage serves allowed/forbidden/gate metadata from methodology.yaml but does not verify artifact files on disk. Partial carrier only: tools/validate.py warns 'Backlog page has readiness=N but stages_completed is empty or missing' \u2014 a frontmatter-consistency check, NOT the artifacts-vs-filesystem check the decision specified. So 'readiness is computed, not self-reported' is honored at the metadata-consistency level and aspirational at the filesystem level (declarations-aspirational pattern)."
+        },
+        {
+          "id": "probe-review-ceiling-2026-12-27",
+          "type": "observation",
+          "file": "wiki/domains/devops/backlog-hierarchy-rules.md + tools/cross_project_task.py",
+          "description": "Live read 2026-12-27: the epic-review decision ('agent sets to review, logs what was done, stops') is documented as doctrine in the source page ('Status ceiling = review (never automatically moved to done); human confirmation required') and the semi-autonomous mode in methodology.yaml sets human_review: true \u2014 but no code implements the ceiling: cross_project_task.py manages parent_epic wiring only, and no tool computes a module/epic readiness average or blocks done-status. Simple-average-no-weighting: methodology.yaml mentions 'weighted average' ONLY in the nested-composition propagation note (inner\u2192outer readiness); the flat simple-average rule for modules/epics has no code carrier in any tools/ file \u2014 doctrine-only."
+        },
+        {
+          "id": "probe-retroactive-2026-12-27",
+          "type": "observation",
+          "file": "wiki/ + tools/ (grep retroactive)",
+          "description": "Live grep 2026-12-27: the '(retroactive \u2014 created after implementation)' marking convention appears nowhere in methodology.yaml, .claude/rules/, or templates; hits are only in historical wiki/log/ narrative pages. The retroactive-staging decision stands as guidance but has no enforcing or conventionalized carrier \u2014 an agent following only the live config would never know to mark post-hoc artifacts."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -45121,8 +45193,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T02:43:38-0500",
-      "updated": "2026-12-27T02:43:38-0500",
+      "created": "2026-12-27T03:28:38-0500",
+      "updated": "2026-12-27T03:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -47352,8 +47424,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T02:43:38-0500",
-      "updated": "2026-12-27T02:43:38-0500",
+      "created": "2026-12-27T03:28:38-0500",
+      "updated": "2026-12-27T03:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88008,7 +88080,7 @@
     },
     "devops": {
       "page_count": 25,
-      "relationship_count": 145
+      "relationship_count": 146
     },
     "tools-integration": {
       "page_count": 49,
@@ -88043,7 +88115,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 214,
+      "page_count": 215,
       "relationship_count": 79
     },
     "hardware": {
@@ -90608,6 +90680,7 @@
       "domains/devops/backlog-hierarchy-rules",
       "domains/devops/stage-gate-methodology",
       "log/2026-04-09/system/2026-04-09-directive-validate-second-brain-readiness",
+      "log/2026-12-27-stage-gate-operational-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close"
     ],
     "progress": [
@@ -93317,6 +93390,7 @@
       "domains/cross-domain/methodology-artifacts/chains/artifact-chains-by-model",
       "domains/cross-domain/methodology-framework/methodology-framework",
       "domains/devops/stage-gate-methodology",
+      "log/2026-12-27-stage-gate-operational-carrier-probe",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
       "sources/cross-domain/src-2026-04-09-user-directive-openarms-methodology-yaml",
@@ -93803,7 +93877,8 @@
       "decisions/02_validated/methodology/stage-gate-operational-decisions",
       "log/2026-05-16-ck-bootstrap-execution-batch-1",
       "log/2026-05-16-ck-bootstrap-execution-batch-2",
-      "log/2026-05-16-ck-bootstrap-pile-depile-batch-1"
+      "log/2026-05-16-ck-bootstrap-pile-depile-batch-1",
+      "log/2026-12-27-stage-gate-operational-carrier-probe"
     ],
     "task-types": [
       "decisions/02_validated/methodology/task-type-edge-cases",
@@ -94576,7 +94651,8 @@
       "domains/ai-agents/patterns/task-lifecycle-stage-gating"
     ],
     "one-commit-per-stage": [
-      "domains/ai-agents/patterns/task-lifecycle-stage-gating"
+      "domains/ai-agents/patterns/task-lifecycle-stage-gating",
+      "log/2026-12-27-stage-gate-operational-carrier-probe"
     ],
     "work-modes": [
       "domains/ai-agents/patterns/task-lifecycle-stage-gating",
@@ -95010,6 +95086,7 @@
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "log/2026-12-27-stage-gate-operational-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -101468,6 +101545,7 @@
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "log/2026-12-27-stage-gate-operational-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -101492,7 +101570,8 @@
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
-      "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "log/2026-12-27-stage-gate-operational-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -101573,7 +101652,8 @@
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
-      "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
+      "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
+      "log/2026-12-27-stage-gate-operational-carrier-probe"
     ],
     "methodology-framework": [
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
@@ -101614,6 +101694,9 @@
     ],
     "maintainence-automation": [
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
+    ],
+    "epic-review": [
+      "log/2026-12-27-stage-gate-operational-carrier-probe"
     ],
     "correction": [
       "log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p",
@@ -111345,6 +111428,12 @@
       "target": "Ground-truth probe \u2014 Quality Tier indicator carriers",
       "referenced_by": [
         "Decision \u2014 Quality Tier Operational Decisions"
+      ]
+    },
+    {
+      "target": "Ground-truth probe \u2014 Stage-Gate Operational Decisions vs live carriers",
+      "referenced_by": [
+        "Decision \u2014 Stage-Gate Operational Decisions"
       ]
     },
     {

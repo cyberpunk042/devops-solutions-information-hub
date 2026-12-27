@@ -15,12 +15,51 @@ derived_from:
   - "Backlog Hierarchy Rules"
 reversibility: easy
 created: 2026-04-10
-updated: 2026-04-13
-sources: []
+updated: 2026-12-27
+last_reviewed: 2026-12-27
+sources:
+  - id: probe-stage-gate-operational-2026-12-27
+    type: note
+    file: wiki/log/2026-12-27-stage-gate-operational-carrier-probe.md
+    title: "Ground-truth probe 2026-12-27 — protocol carrier live in .claude/rules/methodology.md; max_stage_retries=2 + stage vocabulary in methodology.yaml; artifacts-vs-filesystem lint, readiness computation, review ceiling, retroactive marking all never built"
+    ingested: 2026-12-27
 tags: [stage-gate, readiness, discovery, minimum-viable, retroactive, design-decisions]
 ---
 
 # Decision — Stage-Gate Operational Decisions
+
+> [!warning] Staleness review banner — 2026-12-27 (evolution-agent, layered not destructive)
+> Flagged by `pipeline evolve --stale` (sources moved 2026-12-22/23). Read-only
+> probe evidence: [[2026-12-27-stage-gate-operational-carrier-probe|carrier probe]].
+> All eleven resolved decisions below are interpretive and **stand unchanged**;
+> against live ground truth the carriers split three ways:
+> - **LIVE:** decision 1's protocol mechanism migrated into this hub and is
+>   current — `.claude/rules/methodology.md` carries "One commit per stage. Don't
+>   advance without the stage's quality gate passing." and "'Continue' = advance
+>   within CURRENT stage. NEVER skip ahead." The April-era OpenArms-repo
+>   attribution is historical (origin project deprecated 2026-12-21, operator
+>   directive verbatim sacrosanct), but the convention survived. Config anchors
+>   match too: `methodology.yaml` `defaults: max_stage_retries: 2` is the exact
+>   retry budget the discovery-task answer relies on, and the per-type stage
+>   sequences (bug-fix has no design stage, etc.) are unchanged.
+> - **PARTIAL:** decision 2's "readiness is computed, not self-reported" —
+>   the named lint extension comparing `artifacts` paths against the filesystem
+>   was NEVER built (zero hits in tools/); closest live partial is
+>   validate.py's readiness/stages_completed frontmatter-consistency warning.
+>   `conditional_runtime.valid_promotions` encodes the promotion graph the
+>   discovery/split answer presumes.
+> - **DOCTRINE-ONLY:** decision 5's simple-average readiness (no weighting) and
+>   decision 7's epic `review` ceiling have no code carrier — "weighted average"
+>   appears in config ONLY for nested composition; cross_project_task.py only
+>   wires parent_epic. The retroactive-staging marking convention
+>   (`(retroactive — created after implementation)`) appears nowhere in config,
+>   rules, or templates. Same declarations-aspirational pattern as the
+>   2026-12-27 execution-mode and stage-extension probes.
+> Highest-leverage unbuilt candidate surfaced for backlog/operator review:
+> the artifacts-vs-filesystem lint extension, which would give every readiness
+> claim an automatic honesty check. All April text retained verbatim
+> (adding≠discarding); no decision rewritten (lane does not reverse).
+
 ## Summary
 
 Eleven operational questions from Stage-Gate Methodology, Task Lifecycle Stage-Gating, and Backlog Hierarchy Rules — the mechanics of how stage gates work in edge cases. Minimum viable gating for solo developers, automatic readiness computation, discovery-driven tasks, retroactive staging, partial completion, sub-module readiness weighting, and epic review in solo context.
@@ -108,6 +147,7 @@ All easy. These are interpretive guidelines for an existing system. None require
 - DERIVED FROM: [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 - BUILDS ON: [[spec-driven-development|Spec-Driven Development]]
 - RELATES TO: [[execution-mode-edge-cases|Decision — Execution Mode Edge Cases]]
+- EVIDENCED BY: [[2026-12-27-stage-gate-operational-carrier-probe|Ground-truth probe — Stage-Gate Operational Decisions vs live carriers (2026-12-27)]]
 
 ## Backlinks
 
@@ -116,3 +156,4 @@ All easy. These are interpretive guidelines for an existing system. None require
 [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 [[spec-driven-development|Spec-Driven Development]]
 [[execution-mode-edge-cases|Decision — Execution Mode Edge Cases]]
+[[Ground-truth probe — Stage-Gate Operational Decisions vs live carriers (2026-12-27)]]
