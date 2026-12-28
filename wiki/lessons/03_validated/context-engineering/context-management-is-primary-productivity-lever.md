@@ -9,12 +9,18 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
   - id: src-shanraisshan-claude-code-best-practice
     type: documentation
     url: https://github.com/shanraisshan/claude-code-best-practice
     title: shanraisshan/claude-code-best-practice
+  - id: probe-context-management-carriers-2026-12-27
+    type: observation
+    file: "wiki/log/2026-12-27-context-management-primary-lever-carrier-probe.md"
+    title: "Ground-truth probe 2026-12-27 — upstream re-confirms convergence thesis; host Claude-Code carriers uninstalled; OpenClaw partial; autoCompactWindow defuses clearing cadence"
+    ingested: 2026-12-27
 tags: [context-management, claude-code, best-practices, productivity, CLAUDE.md, subagents, planning, accuracy]
 derived_from:
   - "Claude Code Best Practices"
@@ -23,6 +29,46 @@ derived_from:
 ---
 
 # Context Management Is the Primary LLM Productivity Lever
+
+> [!warning] Ground-truth refresh — 2026-12-27 (layered, historical text retained verbatim per adding≠discarding)
+> This lesson froze 2026-04-13. Its DERIVED FROM source (**Claude Code Best
+> Practices**) was itself refreshed 2026-12-24 against live upstream, and a
+> 2026-12-27 host probe ([[2026-12-27-context-management-primary-lever-carrier-probe|evidence log]])
+> verified carriers. Net: **thesis HOLDS, now better supported; the four
+> techniques table survives; two tactics have rotated.**
+>
+> - **The convergence thesis is now the source's own claim.** Upstream
+>   (shanraisshan/claude-code-best-practice, ~75.6k stars, last push 2026-12-24)
+>   states outright: *"All major workflows converge on the same architectural
+>   pattern: Research → Plan → Execute → Review → Ship"* — this lesson's
+>   "10 frameworks independently arrived at" quote is now a superset (~15+
+>   named frameworks, incl. OpenClaw itself).
+> - **`context: fork` is documented first-party upstream** (with the agent
+>   field) — the fourth row of the techniques table is now vendor surface, not
+>   community practice.
+> - **Host Claude-Code carriers UNINSTALLED** (2026-12-27): ~/.claude/CLAUDE.md
+>   absent; settings.json has no hooks. The CLAUDE.md-as-routing-table /
+>   plan-mode mandate exist only as sovereign-os templates
+>   (`scripts/claude-code-env/templates/CLAUDE.md` 50 lines + AGENTS.md 62,
+>   both self-described "ROUTERS over existing canon") — the routing-table
+>   technique nonetheless has a live host instance: sovereign-os/CLAUDE.md is
+>   50 lines, well under the 200-line budget, and is purely a delta-index over
+>   AGENTS.md and canonical docs.
+> - **The "/clear before 50%" cadence is deliberately DEFUSED on this host**:
+>   `~/.claude/settings.json` sets `autoCompactWindow: 1000000` for every
+>   configured model — in-session clearing is pushed out of the window, with
+>   continuity delegated to persistent on-disk state. The live runtime
+>   (OpenClaw) defends the same way (compaction safeguard + keepRecentTokens;
+>   see sibling probe [[2026-12-27-context-compaction-reset-event-carrier-probe|Context Compaction Is a Reset Event]]).
+>   This contradicts the literal April tactic while agreeing with the thesis:
+>   the variable you control is what's in context — here via small durable
+>   context, not periodic clearing.
+> - **Subagent partitioning is the best-carried technique**: productized in
+>   OpenClaw (sessions_spawn, isolated vs forked transcript context) and this
+>   hub's own AGENTS.md is a live CLAUDE.md-as-index. Plan-before-execute has
+>   live surfaces (progress cards, session goals) but no mechanical gate.
+>
+> No April text removed; no maturity promotion (human review owns tier moves).
 
 ## Summary
 
@@ -92,6 +138,7 @@ From Claude Code Best Practices: "All workflows converge on one pattern: Ten maj
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-27-context-management-primary-lever-carrier-probe|Ground-truth probe 2026-12-27 — Context Management carrier verification]]
 - DERIVED FROM: [[claude-code-best-practices|Claude Code Best Practices]]
 - DERIVED FROM: [[src-claude-code-accuracy-tips|Synthesis — Claude Code Accuracy Tips]]
 - DERIVED FROM: [[src-harness-engineering|Synthesis — Claude Code Harness Engineering]]
@@ -105,6 +152,7 @@ From Claude Code Best Practices: "All workflows converge on one pattern: Ten maj
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-27 — Context Management carrier verification]]
 [[claude-code-best-practices|Claude Code Best Practices]]
 [[src-claude-code-accuracy-tips|Synthesis — Claude Code Accuracy Tips]]
 [[src-harness-engineering|Synthesis — Claude Code Harness Engineering]]

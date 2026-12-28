@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T23:40:18.295557+00:00",
+  "generated": "2026-12-28T00:25:07.661000+00:00",
   "stats": {
-    "pages": 1405,
+    "pages": 1406,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4885,
-    "tags_unique": 4748,
+    "relationships": 4886,
+    "tags_unique": 4749,
     "layers": {
       "3": 9,
       "5": 40,
@@ -27267,8 +27267,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "context-management",
         "claude-code",
@@ -27285,6 +27285,13 @@
           "type": "documentation",
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
           "title": "shanraisshan/claude-code-best-practice"
+        },
+        {
+          "id": "probe-context-management-carriers-2026-12-27",
+          "type": "observation",
+          "file": "wiki/log/2026-12-27-context-management-primary-lever-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-27 \u2014 upstream re-confirms convergence thesis; host Claude-Code carriers uninstalled; OpenClaw partial; autoCompactWindow defuses clearing cadence",
+          "ingested": "2026-12-27"
         }
       ],
       "layer": 4,
@@ -27298,6 +27305,10 @@
         "Context Management Is the Primary LLM Productivity Lever"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-27 \u2014 Context Management carrier verification"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Claude Code Best Practices"
@@ -44886,6 +44897,59 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-context-management-primary-lever-carrier-probe.md",
+      "slug": "log/2026-12-27-context-management-primary-lever-carrier-probe",
+      "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Lesson: Context Management Is the Primary LLM Productivity Lever \u2014 carrier rotation verified: upstream source now states the convergence thesis outright; host carriers are UNINSTALLED (sovereign-os router-pair templates) or PARTIAL (OpenClaw context-dock); auto-compact-window config is the live carrier of the lesson's compaction cadence claim",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "ground-truth",
+        "context-management",
+        "productivity-lever",
+        "claude-code",
+        "openclaw",
+        "sovereign-os",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-upstream-revalidated-2026-12-27",
+          "type": "observation",
+          "file": "wiki/domains/ai-agents/claude-code/claude-code-best-practices.md (updated 2026-12-24) + wiki/domains/ai-agents/claude-code/claude-code-context-management.md (updated 2026-12-22) \u2014 read 2026-12-27",
+          "description": "The lesson's DERIVED FROM source ('Claude Code Best Practices') was itself refreshed 2026-12-24 against live upstream (shanraisshan/claude-code-best-practice, ~75.6k stars, last push 2026-12-24). The refresh CONFIRMS the lesson's central convergence thesis: upstream now states outright 'All major workflows converge on the same architectural pattern: Research \u2192 Plan \u2192 Execute \u2192 Review \u2192 Ship', and the credited framework list grew past the lesson's '10 frameworks'. New first-party surfaces recorded there: auto mode (model-classifier auto-approve, Shift+Tab Ask\u2192Plan\u2192Auto) and documented context: fork + agent field."
+        },
+        {
+          "id": "probe-host-carriers-uninstalled-2026-12-27",
+          "type": "observation",
+          "file": "~/.claude/settings.json + ~/.claude/ directory + ~/sovereign-os/scripts/claude-code-env/templates/ (read 2026-12-27; sovereign-os HEAD d9872b29, unchanged since 2026-12-21)",
+          "description": "The lesson's host-side carriers are UNINSTALLED, same pattern as the 2026-12-27 sibling probes. ~/.claude/CLAUDE.md does not exist; ~/.claude/settings.json has no hooks key (verified: keys = modelSettings, skipDangerousModePermissionPrompt, theme, tui). The CLAUDE.md-as-routing-table and plan-mode mandate carriers live as TEMPLATES in sovereign-os (scripts/claude-code-env/templates/: CLAUDE.md 50 lines + AGENTS.md 62 lines, both explicitly 'ROUTERS over existing canon', plus post-compact-reorient.sh) but are not applied to ~/.claude. sovereign-os/CLAUDE.md itself is a live host-side instance of the routing-table technique: 50 lines (< the lesson's 200-line budget), delta-over-AGENTS.md, every pointer a link to canonical files."
+        },
+        {
+          "id": "probe-live-runtime-partial-2026-12-27",
+          "type": "observation",
+          "file": "~/.openclaw/openclaw.json + this hub's own AGENTS.md (read 2026-12-27)",
+          "description": "The runtime that actually serves agents on this host (OpenClaw) carries the lesson's four techniques as a PARTIAL live implementation: subagent partitioning = sessions_spawn with clean context (context=isolated) vs transcript fork \u2014 the lesson's 'subagent partitioning' and 'context: fork' techniques, productized; plan-before-execute = progress cards + session goals; CLAUDE.md-as-index = workspace AGENTS.md is literally a routing file (links to detail docs, minimal doctrine). NOT live: the 50%-usage clearing cadence (OpenClaw uses compaction safeguard + keepRecentTokens instead) and skills context:fork (available but ~/.claude/skills/synced carries synced plugin skills, not fork-annotated user skills)."
+        },
+        {
+          "id": "probe-compact-window-config-2026-12-27",
+          "type": "observation",
+          "file": "~/.claude/settings.json modelSettings (read 2026-12-27)",
+          "description": "The lesson's compaction-cadence advice ('clear context before 50%', 'status line progress bar') has an unexpected live carrier: ~/.claude/settings.json sets autoCompactWindow: 1000000 for EVERY configured model (claude-opus-5-5, claude-sonnet-5-5, claude-fable-5-2, etc.) \u2014 i.e. the manual-clearing cadence is deliberately DEFUSED at the config level on this host (auto-compact effectively pushed out of the window), leaving continuity to external state (memory files, transcripts) rather than in-session clearing. This is a real operator decision that contradicts the April lesson's literal '/clear before 50%' tactic while agreeing with its thesis (context hygiene matters \u2014 here, by deferring hygiene to persistent state)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-cost-optimization-stack-carrier-probe.md",
       "slug": "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Pattern: Agent Execution Cost Optimization Stack \u2014 1st-order layer LIVE via hotfix-override config encoding; evidence base frozen on deprecated OpenArms; 3rd-order Claude model names two generations stale",
@@ -46110,8 +46174,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T18:28:38-0500",
-      "updated": "2026-12-27T18:28:38-0500",
+      "created": "2026-12-27T19:13:38-0500",
+      "updated": "2026-12-27T19:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48388,8 +48452,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T18:28:38-0500",
-      "updated": "2026-12-27T18:28:38-0500",
+      "created": "2026-12-27T19:13:38-0500",
+      "updated": "2026-12-27T19:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -89102,7 +89166,7 @@
     },
     "ai-agents": {
       "page_count": 155,
-      "relationship_count": 570
+      "relationship_count": 571
     },
     "ai-models": {
       "page_count": 58,
@@ -89149,7 +89213,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 229,
+      "page_count": 230,
       "relationship_count": 82
     },
     "hardware": {
@@ -90403,6 +90467,7 @@
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "log/2026-12-27-context-compaction-reset-event-carrier-probe",
+      "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "openclaw-command-center",
       "openclaw-subscription-billing-proxy-source-raw-articles-zacdcookopenclaw-billing",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
@@ -91950,6 +92015,7 @@
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
+      "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/ops/BACKLOG",
@@ -92800,6 +92866,7 @@
       "log/2026-04-22-openrouter-k2-6-day-1-setup-procedure",
       "log/2026-12-12-claude-code-hook-stamp-bug-cached-settings-local-hot-reload",
       "log/2026-12-23-opencode-skill-format",
+      "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "patterns/01_drafts/skill-systems-orchestrator-plus-modular-child-skills-the-architecture-pattern-anthropic-wont-solve-for-you",
       "patterns/03_validated/architecture/agent-modes-three-mode-pattern-with-mode-aware-loop-cycles",
       "patterns/03_validated/enforcement/enforcement-hook-patterns",
@@ -95025,6 +95092,7 @@
       "lessons/03_validated/context-engineering/context-management-is-primary-productivity-lever",
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
       "log/2026-04-09/methodology/2026-04-09-directive-stop-guessing-false-claims",
+      "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
       "sources/claude-code/src-claude-code-accuracy-tips",
       "sources/src-claude-code-works-better-when-you-do-this",
@@ -96175,6 +96243,7 @@
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
+      "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-defense-layer-progression-carrier-probe",
@@ -102652,6 +102721,7 @@
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-context-compaction-reset-event-carrier-probe",
+      "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-defense-layer-progression-carrier-probe",
@@ -102736,6 +102806,7 @@
       "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe",
       "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
+      "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-extension-system-carrier-probe"
     ],
@@ -102818,6 +102889,9 @@
     "task-type": [
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "sources/src-openarms-lesson-methodology-model-right-sizing"
+    ],
+    "productivity-lever": [
+      "log/2026-12-27-context-management-primary-lever-carrier-probe"
     ],
     "claude-lineup": [
       "log/2026-12-27-cost-optimization-stack-carrier-probe"
@@ -112556,6 +112630,12 @@
       "target": "Ground-truth probe 2026-12-27 \u2014 Adapters Never Raise",
       "referenced_by": [
         "Adapters Never Raise \u2014 Failure As Data at Integration Boundaries"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-27 \u2014 Context Management carrier verification",
+      "referenced_by": [
+        "Context Management Is the Primary LLM Productivity Lever"
       ]
     },
     {
