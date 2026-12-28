@@ -12,8 +12,8 @@ derived_from:
   - "Stage-Gate Methodology"
   - "Methodology Framework"
 created: 2026-04-09
-updated: 2026-04-10
-last_reviewed: 2026-04-22
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
   - id: directive-stop-rushing
     type: log
@@ -21,9 +21,32 @@ sources:
     title: User Directive — STOP RUSHING
     ingested: 2026-04-09
 tags: [failure-lesson, methodology, quality, stage-gates, rushing, misinterpretation, hard-boundaries, brainstorm]
+sources_added:
+  - id: directive-2026-12-21-openarms-deprecated
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim)"
+    ingested: 2026-12-28
 ---
 
 # Never Skip Stages Even When Told to Continue
+
+> [!warning] Carrier-status note — 2026-12-28 (stale-knowledge refresh, layered)
+> Flagged stale by `pipeline evolve --stale`: both DERIVED-FROM sources moved
+> (Stage-Gate Methodology updated 2026-12-22, Methodology Framework updated
+> 2026-12-22). Re-verified against both sources and live hub state:
+> **the lesson HOLDS unchanged.** The stage-gate doctrine it teaches is
+> retained as valid methodology in the (updated) source pages. Carrier
+> rotation: the lesson's evidence incident is historical — both origin
+> projects are now retired (OpenArms deprecated per operator directive
+> 2026-12-21, verbatim: *"it still talk about openarms but that is
+> deprecated, an old idea no longer needed"*; OpenFleet sister-registry
+> status deprecated 2026-12-26). Live ecosystem anchors: sovereign-os +
+> selfdef — see [[ecosystem/_index|Ecosystem index]]. The ambiguous-instruction
+> failure mode is carrier-independent and now applies directly to this hub's
+> own scheduled-agent lanes: an operator run-brief authorizes ONE lane item;
+> it is not license to jump lanes or stages. All April text retained verbatim
+> (adding ≠ discarding); no maturity promotion.
 
 ## Summary
 
@@ -109,6 +132,7 @@ This lesson applies to any system with sequential stages and a decision-making a
 
 - DERIVED FROM: [[stage-gate-methodology|Stage-Gate Methodology]]
 - DERIVED FROM: [[methodology-framework|Methodology Framework]]
+- EVIDENCED BY: [[src-2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated|Synthesis — Operator Directive (2026-12-21): The Hub Is Outdated — OpenArms Deprecated]] (carrier rotation for the origin projects)
 - RELATES TO: [[always-plan-before-executing|Always Plan Before Executing]]
 - RELATES TO: [[immune-system-rules|Immune System Rules]] (this lesson became a rule)
 - BUILDS ON: [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]
@@ -117,6 +141,7 @@ This lesson applies to any system with sequential stages and a decision-making a
 
 [[stage-gate-methodology|Stage-Gate Methodology]]
 [[methodology-framework|Methodology Framework]]
+[[Synthesis — Operator Directive (2026-12-21): The Hub Is Outdated — OpenArms Deprecated]]
 [[always-plan-before-executing|Always Plan Before Executing]]
 [[immune-system-rules|Immune System Rules]]
 [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]

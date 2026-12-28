@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-28T17:41:13.421292+00:00",
+  "generated": "2026-12-28T18:24:53.935869+00:00",
   "stats": {
     "pages": 1430,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4911,
+    "relationships": 4912,
     "tags_unique": 4776,
     "layers": {
       "3": 9,
@@ -29677,8 +29677,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-10",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "failure-lesson",
         "methodology",
@@ -29715,6 +29715,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "Methodology Framework"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Synthesis \u2014 Operator Directive (2026-12-21): The Hub Is Outdated \u2014 OpenArms Deprecated"
         },
         {
           "verb": "RELATES TO",
@@ -47162,8 +47166,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T12:28:38-0500",
-      "updated": "2026-12-28T12:28:38-0500",
+      "created": "2026-12-28T13:13:38-0500",
+      "updated": "2026-12-28T13:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49487,8 +49491,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T12:28:38-0500",
-      "updated": "2026-12-28T12:28:38-0500",
+      "created": "2026-12-28T13:13:38-0500",
+      "updated": "2026-12-28T13:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -90304,7 +90308,7 @@
     },
     "cross-domain": {
       "page_count": 412,
-      "relationship_count": 2154
+      "relationship_count": 2155
     },
     "ai-agents": {
       "page_count": 156,
@@ -116580,6 +116584,12 @@
       "target": "Synthesis \u2014 Operator Directive (2026-05-05): Modes Implementation + Second-Brain Knowledge Registration",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-05-05): Thorough-Review Protocol + Context-Engineering Doctrine + Frontmatter-as-Empowerment + Network-Spec Note + Path-Versatility"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 Operator Directive (2026-12-21): The Hub Is Outdated \u2014 OpenArms Deprecated",
+      "referenced_by": [
+        "Never Skip Stages Even When Told to Continue"
       ]
     },
     {
