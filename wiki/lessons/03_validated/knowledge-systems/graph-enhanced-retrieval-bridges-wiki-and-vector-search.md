@@ -9,7 +9,9 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-28
+last_reviewed: 2026-12-28
+authorship_note: "agent-authored; 2026-12-28 carrier-status refresh banner added by unattended evolution agent (lane 1 stale-knowledge refresh; historical text retained verbatim)"
 derived_from:
   - "LightRAG"
   - "LLM Wiki vs RAG"
@@ -19,10 +21,52 @@ sources:
     type: documentation
     url: https://github.com/HKUDS/LightRAG
     title: LightRAG — Graph-Based RAG Framework
+  - id: note-hub-evolve-lightrag-upstream-2026-12-23
+    type: note
+    file: wiki/domains/knowledge-systems/wiki-core/lightrag.md
+    title: "LightRAG page dated-update banner 2026-12-23 (GitHub API + release notes + README; v1.5.8 stable, mix default, first-party CLI + MCP)"
+    ingested: 2026-12-23
+  - id: note-hub-evolve-scale-boundary-2026-12-25
+    type: note
+    file: wiki/comparisons/llm-wiki-vs-rag.md
+    title: "Hub-evolve 2026-12-25 scale-boundary refresh banner (manifest 1,346-page probe; LightRAG/OpenFleet absence on host)"
+    ingested: 2026-12-25
 tags: [lightrag, graph-retrieval, hybrid-search, wiki-graph, knowledge-graph, rag, vector-search, bm25]
 ---
 
 # Graph-Enhanced Retrieval Bridges Wiki Navigation and Vector Search
+
+> [!note] Carrier-status refresh — 2026-12-28 (hub-evolve lane 1, stale-knowledge refresh)
+> Flagged stale by `pipeline evolve --stale` (all three DERIVED-FROM sources moved:
+> LightRAG 2026-12-23, LLM Wiki vs RAG 2026-12-25, Wiki Knowledge Graph 2026-12-25).
+> Read-only re-verification against the pages' own current banners + host state:
+> **The thesis HOLDS — and the hub has moved further past the scale boundary the
+> lesson describes.**
+> 1. **Scale**: this hub's manifest now reports **1,429 pages** (2026-12-28
+>    post-chain) — roughly 7x the lesson's "~200 pages" activation trigger and
+>    ~2.9x the "~500 total pages" upgrade threshold from the LLM Wiki vs RAG
+>    comparison. The false-binary argument is now load-bearing, not theoretical.
+> 2. **The prescription is still NOT activated here** — same finding as the
+>    2026-12-25 scale-boundary probe (manifest 1,346 pages then): the kb_sync.py →
+>    LightRAG path is implemented only for OpenFleet, and OpenFleet is retired
+>    (absent from host; sister registry `status: deprecated`, 2026-12-26
+>    annotation). The lesson's "activate at the scale boundary" step remains an
+>    open decision for the operator, not done work — surfaced, not lane-decided.
+> 3. **Carrier rotation, thesis intact**: upstream LightRAG moved fast since this
+>    lesson froze — v1.5.8 stable (2026-11-23), `mix` now the DEFAULT query mode,
+>    first-party `lightrag-cli` + `lightrag-mcp` (10 read-only tools by default)
+>    superseding the OpenFleet-custom `daniel-lightrag-mcp` framing, and the
+>    embedding-switch path is now a guarded rebuild (`lightrag-rebuild-vdb`)
+>    rather than silent vector-table recreation (LightRAG page dated banner
+>    2026-12-23, GitHub-API verified). None of this changes the lesson's core
+>    claim: curated ALL-CAPS-verb `## Relationships` edges remain higher-quality
+>    graph inputs than LLM-extracted ones, and the wiki stays the authoring layer
+>    with a graph engine as the query layer.
+> 4. **Relationship-authoring practice still stands** — every typed verb authored
+>    since April (this hub now reports ~4,910 relationships post-chain) is
+>    queryable graph signal for whenever the upgrade path is activated.
+> All April text below retained verbatim (adding ≠ discarding); no maturity
+> promotion. New frontmatter sources cite the two dated banners above.
 
 ## Summary
 
