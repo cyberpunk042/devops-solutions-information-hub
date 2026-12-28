@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-28T01:56:09.285455+00:00",
+  "generated": "2026-12-28T04:12:06.539407+00:00",
   "stats": {
-    "pages": 1408,
+    "pages": 1412,
     "domains": 27,
-    "sources": 352,
+    "sources": 353,
     "comparisons": 15,
-    "relationships": 4887,
-    "tags_unique": 4757,
+    "relationships": 4894,
+    "tags_unique": 4762,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
       "2": 133,
-      "1": 246,
+      "1": 247,
       "4": 90,
       "0": 4,
       "spine": 87
     },
     "maturity": {
-      "seed": 481,
+      "seed": 482,
       "growing": 348,
       "mature": 23
     }
@@ -25581,8 +25581,8 @@
       "status": "draft",
       "confidence": "medium",
       "created": "2026-05-16",
-      "updated": "2026-05-16",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "lesson",
         "overcorrection",
@@ -25595,6 +25595,12 @@
         "draft"
       ],
       "sources": [
+        {
+          "id": "probe-overcorrection-carrier-2026-12-28",
+          "type": "observation",
+          "file": "wiki/log/2026-12-28-overcorrection-binary-fix-carrier-probe.md",
+          "description": "Read-only carrier probe 2026-12-28 (flagged by pipeline evolve --stale: source Enforcement Must Be Mindful moved 2026-12-27): the lesson's calibration-not-impermissibility shape is LIVE in hub code \u2014 pre-bash.sh encodes a graded REASON-OR-threshold (head/tail N>=100) fallback instead of a binary truncation block; silent-bypass GAP (no audit trail) persists; root-ghostproxy evidence project now absent from host (vault copies verbatim)."
+        },
         {
           "id": "rgp-v5-evening-overcorrection-arc",
           "type": "file",
@@ -27819,8 +27825,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-12",
-      "updated": "2026-04-12",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "enforcement",
         "hooks",
@@ -27831,6 +27837,12 @@
         "quantified-evidence"
       ],
       "sources": [
+        {
+          "id": "probe-infrastructure-enforcement-carrier-status-2026-12-28",
+          "type": "observation",
+          "file": "wiki/log/2026-12-28-infrastructure-enforcement-carrier-status-probe.md",
+          "description": "Read-only carrier probe 2026-12-28: RECORD CORRECTION \u2014 cyberpunk042/openfleet GitHub repo is PUBLIC and resolvable (archived:false, pushed_at 2026-04-22, dormant); the cited enforcement artifacts (config/methodology.yaml per-stage tools_blocked MCP gating; config/agent-hooks.yaml per-role PreToolUse hooks) re-verified verifiable from raw.githubusercontent.com. OpenArms 404 stands (deleted/private, retired per sacrosanct 2026-12-21 directive). Local checkouts absent. Hub's live hooks enforce output hygiene/scope, not stage boundaries \u2014 the 75%\u21920% measured claim keeps April OpenArms provenance; mechanism-level carrier is hub handler set + sovereign-os daemon-side control."
+        },
         {
           "id": "openarms-v8-overnight",
           "type": "observation",
@@ -27872,6 +27884,10 @@
         {
           "verb": "BUILDS ON",
           "target": "Model \u2014 Quality and Failure Prevention"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 Infrastructure Enforcement carrier status (openfleet public upstream; openarms 404)"
         },
         {
           "verb": "RELATES TO",
@@ -45932,6 +45948,170 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-infrastructure-enforcement-carrier-status-probe.md",
+      "slug": "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Infrastructure Enforcement Proves Instructions Fail \u2014 remote-carrier correction: OpenArms GitHub 404 (deleted/private) but OpenFleet's GitHub repo is PUBLIC and resolvable (last push 2026-04-22, not archived) \u2014 the MCP stage-gating (tools_blocked) and per-role hook enforcement are re-verifiable from raw.githubusercontent.com, not gone; local absence of ~/openfleet stands (sibling probes); lesson thesis itself carried today by the hub's own live PreToolUse handler set",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "openfleet",
+        "openarms",
+        "enforcement",
+        "infrastructure",
+        "github-verification",
+        "correction",
+        "read-only",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-openfleet-github-2026-12-28",
+          "type": "observation",
+          "file": "https://api.github.com/repos/cyberpunk042/openfleet (read-only)",
+          "description": "GitHub API 2026-12-28 ~02:4x UTC: cyberpunk042/openfleet is PUBLIC (private: false), archived: false, default branch main, created 2026-03-26, pushed_at 2026-04-22T22:25:21Z \u2014 dormant since April, NOT deleted. Recent commits: WSL\u2192Ubuntu migration guide (2026-04-22), tier-rendering rationale, validation-matrix templates. Root tree includes config/ (agent-hooks.yaml, methodology.yaml, fleet.yaml, tier-profiles.yaml, skill-assignments.yaml, \u2026), agents/, gateway/, fleet/, scripts/, wiki/. CONTRAST: cyberpunk042/openarms returns 404 (Not Found) \u2014 deleted or made private; sibling probes' 'GitHub 404' claim was only ever verified for openarms in some cases and extended to openfleet by analogy in others (e.g. wiki/log/2026-12-28-harness-ownership-convergence-carrier-probe.md frontmatter). This probe corrects the record: the openfleet 404 claim is FALSE at the remote level."
+        },
+        {
+          "id": "probe-openfleet-enforcement-remote-2026-12-28",
+          "type": "observation",
+          "file": "https://raw.githubusercontent.com/cyberpunk042/openfleet/main/config/agent-hooks.yaml + config/methodology.yaml (read-only)",
+          "description": "Remote fetch 2026-12-28: the two enforcement artifacts this wiki's pattern page cites are LIVE and verifiable upstream. (1) config/methodology.yaml carries per-stage `tools_blocked` lists (CONVERSATION blocks fleet_commit/fleet_task_complete/fleet_task_accept; ANALYSIS + INVESTIGATION block fleet_task_complete) with the header comment 'The MCP server enforces this \u2014 blocked tools return an error' \u2014 exactly the MCP tool-blocking enforcement tier the Enforcement Hook Patterns page documents as Level 5. (2) config/agent-hooks.yaml carries the per-role hook config: defaults PreToolUse conventional-commit-format enforcement on fleet_commit (regex ^(feat|fix|refactor|test|docs|chore|ci|style|perf)\\(.+\\): .+ \\[task:[a-f0-9]{8}\\]$, exit 2 = block) and completion-without-progress-trail check on fleet_task_complete reading .fleet-trail.log; header documents the security-guidance (9 PreToolUse patterns) / safety-net (destructive-command detection) plugins. The April 'declarative YAML enforcement, not shell scripts' design claim is confirmed against the artifact, not just the April scan notes."
+        },
+        {
+          "id": "probe-openarms-404-2026-12-28",
+          "type": "observation",
+          "file": "https://api.github.com/repos/cyberpunk042/openarms (read-only)",
+          "description": "GitHub API 2026-12-28: openarms \u2192 'Not Found'. Consistent with all sibling probes (deprecated per operator directive 2026-12-21, sacrosanct). Note the ambiguity retained: 404 cannot distinguish deleted from made-private; hub doctrine already treats it as retired-ecosystem history."
+        },
+        {
+          "id": "probe-local-absence-2026-12-28",
+          "type": "observation",
+          "file": "ls ~/OpenArms ~/openarms ~/openfleet (read-only, ai-workstation)",
+          "description": "All three paths absent 2026-12-28 \u2014 local absence of the OpenFleet checkout stands. The correction is remote-only: the repo exists on GitHub."
+        },
+        {
+          "id": "probe-hub-hooks-live-2026-12-28",
+          "type": "observation",
+          "file": ".claude/settings.json + .claude/hooks/ (read-only)",
+          "description": "The lesson's thesis carrier, restated for this page: the hub's own live enforcement surface is 3 PreToolUse handlers (Bash truncation guard, WebFetch corpus guard, Write/Edit blockers) + SessionStart/PostCompact/Stop lifecycle hooks wired in .claude/settings.json (6 events, 8 handler files). Scope check: the hub handlers enforce OUTPUT HYGIENE and source scope \u2014 NOT stage boundaries or git ownership. So the lesson's specific measured claim (stage-boundary 75%\u21920% via pre-bash git-blocking) has NO live in-hub carrier; its live carriers are (a) the upstream OpenFleet config (remote, dormant) and (b) sovereign-os daemon-side control (read-only tool catalog, SDD-712 agentic path \u2014 sibling probe 2026-12-28-harness-ownership-convergence). The hierarchy claim (instructions are soft, infrastructure is hard) is mechanism-level and carrier-agnostic; the percentages remain April OpenArms history."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-28-llm-wiki-standards-ground-truth-probe.md",
+      "slug": "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
+      "title": "Hub-evolve 2026-12-28 ground-truth probe \u2014 LLM Wiki Standards page",
+      "type": "note",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "hub-evolve",
+        "probe",
+        "evidence-log",
+        "wiki-standards",
+        "ground-truth"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "Hub-evolve 2026-12-28 ground-truth probe \u2014 LLM Wiki Standards page"
+      ],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "LLM Wiki Standards \u2014 What Good Looks Like"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Standards-by-Example"
+        }
+      ]
+    },
+    {
+      "path": "log/2026-12-28-overcorrection-binary-fix-carrier-probe.md",
+      "slug": "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Overcorrection as binary fix \u2014 carrier re-verification: source Enforcement Must Be Mindful moved 2026-12-27 (hub is the live carrier); REASON+bypass still live in all 3 hub handlers with calibration-not-impermissibility shape; silent-bypass GAP persists; root-ghostproxy evidence base now historical (project absent from host)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "overcorrection",
+        "binary-fix",
+        "pendulum-anti-pattern",
+        "scope-distinction",
+        "REASON-bypass",
+        "enforcement",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-overcorrection-source-moved-2026-12-28",
+          "type": "observation",
+          "file": "pipeline evolve --stale output + git log (read-only)",
+          "description": "2026-12-28 'pipeline evolve --stale' flags this lesson (updated 2026-05-16) as stale against its DERIVED-FROM source 'Enforcement Must Be Mindful \u2014 Hard Blocks Need Justified Bypass' (updated 2026-12-27, commit d40d96c). The source's 2026-12-27 carrier probe found REASON+bypass live in all 3 hub PreToolUse handlers and named a GAP: bypasses are silent (no audit trail), contradicting the mindful-enforcement lesson's own property-2 spec."
+        },
+        {
+          "id": "probe-reason-bypass-still-live-2026-12-28",
+          "type": "observation",
+          "file": ".claude/hooks/pre-bash.sh + pre-write-no-blockers.sh + pre-webfetch-corpus-check.sh (read-only grep, 2026-12-28)",
+          "description": "Re-verified 2026-12-28: all 3 blocking handlers still print the REASON=<why> bypass recipe on every block (pre-bash.sh lines 9-10/30-31, pre-write-no-blockers.sh lines 23/56-57, pre-webfetch-corpus-check.sh lines 11/36-37). The bypass SHAPE is itself calibration-not-impermissibility: pre-bash.sh offers TWO graded exits \u2014 REASON env var OR 'head/tail N >= 100 (substantial)' threshold (line 43) \u2014 the exact priority-order-with-justified-fallback structure this lesson prescribes, one layer down. GAP persists: zero audit/log writes in any of the 3 handlers (grep 'trace|log' hits only comments + end-of-cycle-stamp's unrelated /tmp/hook-fire-trace.log); REASON bypasses remain silent as of 2026-12-28."
+        },
+        {
+          "id": "probe-rgp-evidence-base-historical-2026-12-28",
+          "type": "observation",
+          "file": "ls ~ (read-only)",
+          "description": "root-ghostproxy (the lesson's primary 2026-05-16 evidence project) is ABSENT from ai-workstation as of 2026-12-28 (~ holds sovereign-os, selfdef, this hub, and unrelated dirs only). The lesson's session artifacts (docs/SESSION-2026-05-16-final.md, -v2.md) and the sacrosanct operator directive raw/notes/2026-05-16-operator-directive-focus-profile-not-openclaw-do-not-decide-do-not-minimize-workflow.md remain in this vault verbatim, so the evidence survives as recorded history \u2014 but no live RGP runtime exists to re-probe. OpenArms/OpenFleet named in the lesson's hard-block exemption list are both retired (OpenArms operator-deprecated 2026-12-21, sacrosanct directive; both absent + GitHub 404 per the 2026-12-26/27/28 sibling probes)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "Lesson \u2014 Overcorrection as binary fix"
+        },
+        {
+          "verb": "SIBLING PROBES",
+          "target": "Ground-truth probe 2026-12-27 \u2014 mindful-enforcement bypass carrier"
+        },
+        {
+          "verb": "SIBLING PROBES",
+          "target": "Ground-truth probe 2026-12-27 \u2014 defense layer progression"
+        },
+        {
+          "verb": "SIBLING PROBES",
+          "target": "Ground-truth probe 2026-12-28 \u2014 infrastructure enforcement carrier status"
+        }
+      ]
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -46273,8 +46453,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T20:43:38-0500",
-      "updated": "2026-12-27T20:43:38-0500",
+      "created": "2026-12-27T22:58:38-0500",
+      "updated": "2026-12-27T22:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48551,8 +48731,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T20:43:38-0500",
-      "updated": "2026-12-27T20:43:38-0500",
+      "created": "2026-12-27T22:58:38-0500",
+      "updated": "2026-12-27T22:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59317,6 +59497,44 @@
       "maturity": "seed",
       "derived_from": [],
       "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "sources/ai-agents/src-artemgetmannclaude-slash-commands.md",
+      "slug": "sources/ai-agents/src-artemgetmannclaude-slash-commands",
+      "title": "Synthesis \u2014 artemgetmann/claude-slash-commands: A Three-Command Collection and the Claude Code Custom-Command Contract (Frontmatter, $ARGUMENTS, @file, Project-Bash Sandboxing)",
+      "type": "source-synthesis",
+      "domain": "ai-agents",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "claude-code",
+        "slash-commands",
+        "custom-commands",
+        "prompt-engineering",
+        "claude-md",
+        "security"
+      ],
+      "sources": [
+        {
+          "id": "artemgetmann-claude-slash-commands",
+          "type": "documentation",
+          "url": "https://github.com/artemgetmann/claude-slash-commands",
+          "file": "raw/articles/artemgetmannclaude-slash-commands.md",
+          "title": "artemgetmann/claude-slash-commands (README)",
+          "ingested": "2026-04-09"
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 artemgetmann claude-slash-commands",
+        "claude-slash-commands three-command collection"
+      ],
       "relationships": []
     },
     {
@@ -88042,8 +88260,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-11",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "standards",
         "quality",
@@ -88052,7 +88270,22 @@
         "best-practices",
         "gold-standard"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "hub-evolve-ground-truth-2026-12-28",
+          "type": "note",
+          "file": "wiki/log/2026-12-28-llm-wiki-standards-ground-truth-probe.md",
+          "title": "Hub-evolve 2026-12-28 ground-truth probe of verifiable counts/paths/claims on this page",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "e012-template-fix-fda18d4",
+          "type": "note",
+          "file": "wiki/config/templates/lesson.md",
+          "title": "E012 template duplicate-section fixes verified present (commit fda18d4)",
+          "ingested": "2026-12-28"
+        }
+      ],
       "layer": "spine",
       "maturity": "growing",
       "derived_from": [],
@@ -89260,12 +89493,12 @@
       "relationship_count": 640
     },
     "cross-domain": {
-      "page_count": 411,
-      "relationship_count": 2148
+      "page_count": 412,
+      "relationship_count": 2150
     },
     "ai-agents": {
-      "page_count": 155,
-      "relationship_count": 571
+      "page_count": 156,
+      "relationship_count": 572
     },
     "ai-models": {
       "page_count": 58,
@@ -89312,8 +89545,8 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 232,
-      "relationship_count": 82
+      "page_count": 234,
+      "relationship_count": 86
     },
     "hardware": {
       "page_count": 1,
@@ -89779,6 +90012,7 @@
       "patterns/01_drafts/progressive-structural-enrichment-in-agent-config",
       "patterns/01_drafts/three-layer-agent-context-architecture",
       "patterns/03_validated/knowledge/claude-md-structural-patterns",
+      "sources/ai-agents/src-artemgetmannclaude-slash-commands",
       "sources/ai-agents/src-openarms-claude-md",
       "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
       "sources/src-devops-control-plane-claude",
@@ -90390,6 +90624,7 @@
       "lessons/03_validated/context-engineering/context-compaction-is-a-reset-event",
       "lessons/03_validated/enforcement-compliance/agent-failure-taxonomy-seven-classes-of-behavioral-failure",
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
@@ -90843,6 +91078,7 @@
       "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept",
       "lessons/03_validated/tools-architecture/always-plan-before-executing",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "patterns/03_validated/architecture/deterministic-shell-llm-core",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "patterns/03_validated/architecture/plan-execute-review-cycle",
@@ -91024,6 +91260,8 @@
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/01_drafts/block-with-reason-and-justified-escalation",
@@ -91907,6 +92145,7 @@
       "domains/cross-domain/secure-tamper-proof-model-on-shared-gpu-research-synthesis",
       "ecosystem/project_profiles/selfdef/identity-profile",
       "runbooks/perimeter-key-rotation",
+      "sources/ai-agents/src-artemgetmannclaude-slash-commands",
       "sources/ai-agents/src-openarms-vision",
       "sources/src-polarproxy-tls-proxy",
       "sources/tools-integration/src-venturebeat-agent-integration-layer-supply-chain-poisoning-cli-anything-skill-md-2026"
@@ -92970,6 +93209,7 @@
       "patterns/01_drafts/skill-systems-orchestrator-plus-modular-child-skills-the-architecture-pattern-anthropic-wont-solve-for-you",
       "patterns/03_validated/architecture/agent-modes-three-mode-pattern-with-mode-aware-loop-cycles",
       "patterns/03_validated/enforcement/enforcement-hook-patterns",
+      "sources/ai-agents/src-artemgetmannclaude-slash-commands",
       "sources/ai-agents/src-skill-chaining-claude-os-skill-systems",
       "sources/ai-infrastructure/src-aicp-skills-as-primary-extension-pattern-2026-04-18",
       "sources/ai-models/src-anthropic-programmatic-credit-pool-policy-change-2026-06-15",
@@ -94865,6 +95105,7 @@
       "lessons/03_validated/enforcement-compliance/infrastructure-enforcement-proves-instructions-fail",
       "lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them",
       "lessons/04_principles/hypothesis/infrastructure-over-instructions-for-process-enforcement",
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/03_validated/architecture/scaffold-foundation-infrastructure-features",
@@ -95220,6 +95461,7 @@
       "decisions/02_validated/tools/per-role-command-design-decisions",
       "domains/ai-agents/patterns/per-role-command-architecture",
       "log/2026-12-27-per-role-command-design-carrier-probe",
+      "sources/ai-agents/src-artemgetmannclaude-slash-commands",
       "sources/claude-code/src-claude-slash-commands",
       "sources/cross-domain/src-2026-05-04-rename-continue-conflation-bug-and-similar-conflations",
       "sources/tools-integration/src-claude-code-harness-features",
@@ -96357,6 +96599,9 @@
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -98955,16 +99200,19 @@
       "lessons/01_drafts/metered-programmatic-agentic-economics-is-the-2026-convergent-direction"
     ],
     "overcorrection": [
-      "lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive"
+      "lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive",
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
     ],
     "binary-correction": [
       "lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive"
     ],
     "pendulum-anti-pattern": [
-      "lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive"
+      "lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive",
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
     ],
     "scope-distinction": [
-      "lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive"
+      "lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive",
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
     ],
     "soft-priority-vs-hard-block": [
       "lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive"
@@ -102844,6 +103092,8 @@
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -102883,7 +103133,10 @@
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
-      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe",
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -102896,7 +103149,8 @@
       "log/2026-12-26-local-vs-cloud-decision-staleness-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
-      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe",
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -102915,7 +103169,8 @@
       "log/2026-12-27-context-depth-task-type-ground-truth-probe",
       "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
-      "log/2026-12-27-extension-system-carrier-probe"
+      "log/2026-12-27-extension-system-carrier-probe",
+      "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
     ],
     "wikiops": [
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe"
@@ -103084,7 +103339,8 @@
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe"
     ],
     "hub-evolve": [
-      "log/2026-12-27-mindful-enforcement-bypass-carrier-probe"
+      "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
+      "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
     ],
     "provider-economics": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
@@ -103138,9 +103394,15 @@
       "log/2026-12-28-harness-ownership-convergence-carrier-probe"
     ],
     "2026-12-28": [
-      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe",
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
+    ],
+    "github-verification": [
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe"
     ],
     "correction": [
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p",
       "log/amendment-to-prior-compliance-checker-correction-root-depth",
       "log/compliance-checker-agents-md-match-by-filename-regardless-o",
@@ -103148,6 +103410,15 @@
       "log/openfleet-identity-profile-agents-md-layer-1-upgrade-compl",
       "log/walkthrough-c-openfleet-ground-truth-verification-2026-04",
       "patterns/03_validated/enforcement/three-lines-of-defense-immune-system-for-agent-quality"
+    ],
+    "wiki-standards": [
+      "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
+    ],
+    "binary-fix": [
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
+    ],
+    "REASON-bypass": [
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
     ],
     "archived": [
       "log/archived/agent-directive-original"
@@ -104920,6 +105191,17 @@
     "test-harness": [
       "runbooks/ux-coherence-failures"
     ],
+    "custom-commands": [
+      "sources/ai-agents/src-artemgetmannclaude-slash-commands"
+    ],
+    "prompt-engineering": [
+      "sources/ai-agents/src-artemgetmannclaude-slash-commands",
+      "sources/claude-code/src-claude-code-prompt-patcher-roman01la",
+      "sources/tools-integration/src-tokenization-drift-and-automated-prompt-optimization-marktechpost",
+      "sources/wiki-methodology/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
+      "spine/models/depth/model-context-engineering",
+      "voltagent-awesome-design-md"
+    ],
     "agent-computer-interface": [
       "sources/ai-agents/src-building-effective-ai-agents-anthropic"
     ],
@@ -106084,13 +106366,6 @@
     ],
     "prompt-patching": [
       "sources/claude-code/src-claude-code-prompt-patcher-roman01la"
-    ],
-    "prompt-engineering": [
-      "sources/claude-code/src-claude-code-prompt-patcher-roman01la",
-      "sources/tools-integration/src-tokenization-drift-and-automated-prompt-optimization-marktechpost",
-      "sources/wiki-methodology/src-mlmastery-effective-context-engineering-for-ai-agents-developers-guide",
-      "spine/models/depth/model-context-engineering",
-      "voltagent-awesome-design-md"
     ],
     "corner-cutting": [
       "sources/claude-code/src-claude-code-prompt-patcher-roman01la"
@@ -112809,6 +113084,12 @@
       ]
     },
     {
+      "target": "Ground-truth probe 2026-12-27 \u2014 defense layer progression",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Overcorrection as binary fix \u2014 carrier re-verification: source Enforcement Must Be Mindful moved 2026-12-27 (hub is the live carrier); REASON+bypass still live in all 3 hub handlers with calibration-not-impermissibility shape; silent-bypass GAP persists; root-ghostproxy evidence base now historical (project absent from host)"
+      ]
+    },
+    {
       "target": "Ground-truth probe 2026-12-27 \u2014 extension system decisions vs live carriers",
       "referenced_by": [
         "Decision \u2014 Extension System Operational Decisions"
@@ -112827,9 +113108,27 @@
       ]
     },
     {
+      "target": "Ground-truth probe 2026-12-27 \u2014 mindful-enforcement bypass carrier",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Overcorrection as binary fix \u2014 carrier re-verification: source Enforcement Must Be Mindful moved 2026-12-27 (hub is the live carrier); REASON+bypass still live in all 3 hub handlers with calibration-not-impermissibility shape; silent-bypass GAP persists; root-ghostproxy evidence base now historical (project absent from host)"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-28 \u2014 Infrastructure Enforcement carrier status",
+      "referenced_by": [
+        "Infrastructure Enforcement Proves Instructions Fail"
+      ]
+    },
+    {
       "target": "Ground-truth probe 2026-12-28 \u2014 harness-ownership convergence, live carriers",
       "referenced_by": [
         "Harness Ownership Converges Independently Across Projects"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-28 \u2014 infrastructure enforcement carrier status",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Overcorrection as binary fix \u2014 carrier re-verification: source Enforcement Must Be Mindful moved 2026-12-27 (hub is the live carrier); REASON+bypass still live in all 3 hub handlers with calibration-not-impermissibility shape; silent-bypass GAP persists; root-ghostproxy evidence base now historical (project absent from host)"
       ]
     },
     {
@@ -113250,6 +113549,12 @@
       "target": "Lesson \u2014 Never synthesize from descriptions alone",
       "referenced_by": [
         "Profile \u2014 this project Pipeline Synthesis: focused assistant Profile for synthesizing ingested information still not at end of pipeline (raw \u2192 wiki page); runnable as a 24/7 OpenClaw (or other tool) agent"
+      ]
+    },
+    {
+      "target": "Lesson \u2014 Overcorrection as binary fix",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Overcorrection as binary fix \u2014 carrier re-verification: source Enforcement Must Be Mindful moved 2026-12-27 (hub is the live carrier); REASON+bypass still live in all 3 hub handlers with calibration-not-impermissibility shape; silent-bypass GAP persists; root-ghostproxy evidence base now historical (project absent from host)"
       ]
     },
     {

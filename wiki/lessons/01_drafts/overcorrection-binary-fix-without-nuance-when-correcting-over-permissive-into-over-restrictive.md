@@ -10,13 +10,19 @@ status: draft
 confidence: medium
 maturity: seed
 created: 2026-05-16
-updated: 2026-05-16
+updated: 2026-12-28
+last_reviewed: 2026-12-28
+authorship_note: "2026-12-28 layered carrier re-verification banner added by unattended evolution agent (lane 1); all 2026-05-16 content retained verbatim (adding≠discarding); no maturity promotion"
 derived_from:
   - "Enforcement Must Be Mindful — Hard Blocks Need Justified Bypass"
   - "Going-to-Extremes Pendulum — Correction as Calibration Not Swing"
   - "Right Process for Right Context (Goldilocks Imperative)"
   - "Spec-Driven Evolution — The project evolves its own spec to fix bugs it exhibits"
 sources:
+  - id: probe-overcorrection-carrier-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-overcorrection-binary-fix-carrier-probe.md
+    description: "Read-only carrier probe 2026-12-28 (flagged by pipeline evolve --stale: source Enforcement Must Be Mindful moved 2026-12-27): the lesson's calibration-not-impermissibility shape is LIVE in hub code — pre-bash.sh encodes a graded REASON-OR-threshold (head/tail N>=100) fallback instead of a binary truncation block; silent-bypass GAP (no audit trail) persists; root-ghostproxy evidence project now absent from host (vault copies verbatim)."
   - id: rgp-v5-evening-overcorrection-arc
     type: file
     file: docs/SESSION-2026-05-16-final.md
@@ -41,6 +47,31 @@ tags: [lesson, overcorrection, binary-correction, pendulum-anti-pattern, scope-d
 ---
 
 # Lesson — Overcorrection as binary fix: when correcting over-permissive into over-restrictive without preserving nuance
+
+> [!note] 2026-12-28 carrier re-verification (hub-evolve lane 1)
+>
+> **Mechanism thesis HOLDS — now with a live code carrier.** The DERIVED-FROM
+> source [[enforcement-must-be-mindful-hard-blocks-need-justified-bypass|Enforcement
+> Must Be Mindful]] moved 2026-12-27 (its own carrier probe found REASON+bypass
+> live in all 3 hub PreToolUse handlers); re-verified 2026-12-28: all 3 handlers
+> still print the `REASON=<why>` bypass recipe on every block, and `pre-bash.sh`
+> itself encodes this lesson's calibrated shape one layer down — a graded
+> fallback (`REASON` env var OR `head/tail N >= 100` substantial-read threshold,
+> line 43) instead of a binary "NEVER truncate" hard filter. **GAP persists:**
+> REASON bypasses remain silent (zero audit-log writes across handlers,
+> grep-verified 2026-12-28) — surfaced for operator review, not lane-fixed.
+> **Evidence base now historical:** root-ghostproxy (the v5-evening arc project)
+> is absent from ai-workstation; the session artifacts and the sacrosanct
+> operator directive (*"SFIF also mean that you priritize Skffold before
+> fundation before infrastructure before future... obviously.... this does not
+> mean it completley block tasks either..."*) remain in-vault verbatim. The
+> hard-block exemption list below names OpenArms/OpenFleet as absolute-forbidden
+> sisters — both retired since (OpenArms operator-deprecated 2026-12-21,
+> sacrosanct directive; both absent + GitHub 404 per sibling probes); that
+> re-scoping is an operator decision, noted not edited. Evidence:
+> [[2026-12-28-overcorrection-binary-fix-carrier-probe|carrier probe log]].
+> All 2026-05-16 text below retained verbatim (adding≠discarding); no maturity
+> promotion.
 
 ## Summary
 
@@ -119,6 +150,7 @@ In the RGP v5-evening case, operator said *"ITS NOT THE INSTALL THE PROBLEM ITS 
 - DERIVED FROM: [[right-process-for-right-context-the-goldilocks-imperative|Principle — Right Process for Right Context]]
 - DERIVED FROM: [[spec-driven-evolution-the-project-evolves-its-own-spec-to-fix-bugs-it-exhibits|Principle — Spec-Driven Evolution]]
 - BUILDS ON: [[enforcement-must-be-mindful-hard-blocks-need-justified-bypass|enforcement-must-be-mindful-hard-blocks-need-justified-bypass]]
+- EVIDENCED BY (2026-12-28 carrier probe): [[2026-12-28-overcorrection-binary-fix-carrier-probe|Ground-truth probe 2026-12-28 — Overcorrection as binary fix carrier re-verification]]
 
 ## Backlinks
 
