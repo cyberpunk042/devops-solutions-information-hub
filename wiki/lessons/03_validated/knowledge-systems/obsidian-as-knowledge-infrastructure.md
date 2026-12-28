@@ -9,8 +9,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
+  - id: probe-obsidian-knowledge-infrastructure-carriers-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe.md
+    description: "Read-only carrier probe 2026-12-28: three-pillar thesis (graph feedback loop + CLI write path + git version control) HOLDS on live host — desktop/CLI v1.16.2 upstream-current, git-native vault, CLI is first-party and matured since April. Named carriers rotated: WSL↔Windows sync.py topology retired (bare-metal, sync never run), Obsidian Git plugin absent (repo-native git replaces it), OpenFleet/AICP sister carriers stale per 2026-12-25 ecosystem banners. Write-through-LLM discipline has its strongest carrier yet: unattended OpenClaw agent lanes behind the 0-error post-chain. Executor rotation; prescriptions executor-agnostic."
   - id: src-karpathy-claude-code-10x
     type: youtube-transcript
     file: raw/transcripts/karpathy-claude-code-10x.txt
@@ -22,6 +27,16 @@ derived_from:
 ---
 
 # Obsidian as Knowledge Infrastructure Not Just Note-Taking
+
+> [!note] Carrier re-verification — 2026-12-28 (hub-evolve lane 1)
+> Flagged stale by `pipeline evolve --stale` (this page frozen at
+> `updated: 2026-04-13`; both DERIVED-FROM sources moved — Obsidian Knowledge
+> Vault 2026-12-24, LLM Wiki Pattern 2026-12-25). Re-measured against ground
+> truth 2026-12-28 (evidence log: [[2026-12-28-obsidian-knowledge-infrastructure-carrier-probe|Ground-truth probe 2026-12-28 — Obsidian as Knowledge Infrastructure vs live carriers]]) — **the thesis HOLDS**, with three named carriers rotated and one strengthened:
+> - **Pillars intact:** graph view live on this vault; the CLI pillar matured from "enable the CLI in Settings" into a first-party product (`/usr/bin/obsidian` v1.16.2, upstream-current; deltas documented on [[obsidian-cli|Obsidian CLI]], 2026-12-23); version control is git-native (the vault IS the repo). No Obsidian Git plugin on this host (`.obsidian/` has no plugin directory) — plain git + the post-chain replaces the plugin carrier; the lesson's point (free VCS, no backend) survives.
+> - **Sync carrier retired:** the Applicability bullet describing the WSL↔Windows `tools/sync.py` topology is 2026-04-era history — host is bare-metal Linux (`systemd-detect-virt` = none, no `/mnt/c`; `sync --status`: Target NOT SET, Last sync never). The vault lives directly on the Linux filesystem and Obsidian reads it in place.
+> - **Ecosystem membership stale:** the "openfleet / AICP knowledge bases" sister-carrier bullets follow the standing 2026-12-25 banners (OpenFleet dormant upstream and absent locally; OpenArms deprecated per operator directive 2026-12-21, sacrosanct verbatim: *"it still talk about openarms but that is deprecated, an old idea no longer needed"*). April text retained verbatim.
+> - **Discipline strengthened:** "all writes flow through the LLM pipeline" now runs **unattended** — scheduled OpenClaw agent lanes mutate the vault behind the 0-error post-chain gate, the same executor-rotation finding as the 2026-12-25/26/28 sibling probes. Prescriptions are executor-agnostic; this host instantiates them more strongly than April did. All text below is retained verbatim (adding ≠ discarding).
 
 ## Summary
 
@@ -90,6 +105,7 @@ Karpathy's framing makes the infrastructure metaphor explicit: "Obsidian is the 
 
 - DERIVED FROM: [[obsidian-knowledge-vault|Obsidian Knowledge Vault]]
 - DERIVED FROM: [[llm-wiki-pattern|LLM Wiki Pattern]]
+- EVIDENCED BY: [[2026-12-28-obsidian-knowledge-infrastructure-carrier-probe|Ground-truth probe 2026-12-28 — Obsidian as Knowledge Infrastructure vs live carriers]]
 - IMPLEMENTS: [[llm-wiki-pattern|LLM Wiki Pattern]]
 - ENABLES: [[wiki-ingestion-pipeline|Wiki Ingestion Pipeline]]
 - RELATES TO: [[claude-code-skills|Claude Code Skills]]
@@ -100,6 +116,7 @@ Karpathy's framing makes the infrastructure metaphor explicit: "Obsidian is the 
 
 [[obsidian-knowledge-vault|Obsidian Knowledge Vault]]
 [[llm-wiki-pattern|LLM Wiki Pattern]]
+[[Ground-truth probe 2026-12-28 — Obsidian as Knowledge Infrastructure vs live carriers]]
 [[wiki-ingestion-pipeline|Wiki Ingestion Pipeline]]
 [[claude-code-skills|Claude Code Skills]]
 [[obsidian-skills-ecosystem|Obsidian Skills Ecosystem]]
