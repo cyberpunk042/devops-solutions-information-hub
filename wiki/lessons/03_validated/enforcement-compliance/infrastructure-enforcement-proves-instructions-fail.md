@@ -13,9 +13,13 @@ derived_from:
   - "Enforcement Hook Patterns"
   - "Model: Quality and Failure Prevention"
 created: 2026-04-12
-updated: 2026-04-12
-last_reviewed: 2026-04-22
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
+  - id: probe-infrastructure-enforcement-carrier-status-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-infrastructure-enforcement-carrier-status-probe.md
+    description: "Read-only carrier probe 2026-12-28: RECORD CORRECTION — cyberpunk042/openfleet GitHub repo is PUBLIC and resolvable (archived:false, pushed_at 2026-04-22, dormant); the cited enforcement artifacts (config/methodology.yaml per-stage tools_blocked MCP gating; config/agent-hooks.yaml per-role PreToolUse hooks) re-verified verifiable from raw.githubusercontent.com. OpenArms 404 stands (deleted/private, retired per sacrosanct 2026-12-21 directive). Local checkouts absent. Hub's live hooks enforce output hygiene/scope, not stage boundaries — the 75%→0% measured claim keeps April OpenArms provenance; mechanism-level carrier is hub handler set + sovereign-os daemon-side control."
   - id: openarms-v8-overnight
     type: observation
     file: raw/articles/openarms-methodology-scan.md
@@ -32,6 +36,32 @@ tags: [enforcement, hooks, infrastructure, instructions, compliance, agent-failu
 ---
 
 # Infrastructure Enforcement Proves Instructions Fail
+
+> [!note] 2026-12-28 carrier re-verification (hub-evolve lane 1)
+>
+> **Thesis (instructions ~25% vs infrastructure ~100%; "instructions are
+> suggestions, infrastructure is physics") HOLDS at mechanism level; the
+> evidence-base status gets a dated correction.** Read-only probe 2026-12-28:
+> `cyberpunk042/openarms` GitHub API → 404 (deleted or private; retired per the
+> sacrosanct 2026-12-21 operator directive — all v8/v10 figures stay April
+> history). But `cyberpunk042/openfleet` is **PUBLIC and resolvable** — not
+> archived, last push 2026-04-22 (dormant ~8 months, not gone) — and this
+> lesson's two cited enforcement artifacts were fetched and re-verified
+> verbatim from raw.githubusercontent.com: `config/methodology.yaml` per-stage
+> `tools_blocked` lists ("The MCP server enforces this — blocked tools return
+> an error" — the Level-5 MCP tier) and `config/agent-hooks.yaml` per-role
+> PreToolUse hooks (conventional-commit enforcement on `fleet_commit`, exit-2
+> block; progress-trail check on `fleet_task_complete`; security-guidance +
+> safety-net plugins). Local checkouts (`~/OpenArms`, `~/openarms`,
+> `~/openfleet`) all absent — re-verified. **Carrier honesty:** the hub's own
+> live PreToolUse handlers enforce output hygiene and source scope, NOT stage
+> boundaries or git ownership, so the measured 75%→0% stage-boundary claim
+> keeps its April OpenArms provenance; the mechanism-level thesis is carried
+> today by the hub handler set and sovereign-os daemon-side control (read-only
+> agentic tool catalog — sibling probe 2026-12-28 harness-ownership
+> convergence). Evidence: [[2026-12-28-infrastructure-enforcement-carrier-status-probe|carrier status probe log]].
+> All April text below retained verbatim (adding≠discarding); no maturity
+> promotion.
 
 ## Summary
 
@@ -137,6 +167,7 @@ This doesn't mean instructions are useless. Instructions handle the 80% of behav
 - DERIVED FROM: [[claude-md-structural-patterns|CLAUDE.md Structural Patterns for Agent Compliance]]
 - DERIVED FROM: [[enforcement-hook-patterns|Enforcement Hook Patterns]]
 - BUILDS ON: [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
+- EVIDENCED BY: [[2026-12-28-infrastructure-enforcement-carrier-status-probe|Ground-truth probe 2026-12-28 — Infrastructure Enforcement carrier status (openfleet public upstream; openarms 404)]]
 - RELATES TO: [[stage-aware-skill-injection|Stage-Aware Skill Injection]]
 - RELATES TO: [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]]
 - RELATES TO: [[ecosystem-feedback-loop-wiki-as-source-of-truth|Ecosystem Feedback Loop — Wiki as Source of Truth]]
@@ -147,6 +178,7 @@ This doesn't mean instructions are useless. Instructions handle the 80% of behav
 [[claude-md-structural-patterns|CLAUDE.md Structural Patterns for Agent Compliance]]
 [[enforcement-hook-patterns|Enforcement Hook Patterns]]
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
+[[Ground-truth probe 2026-12-28 — Infrastructure Enforcement carrier status (openfleet public upstream; openarms 404)]]
 [[stage-aware-skill-injection|Stage-Aware Skill Injection]]
 [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]]
 [[ecosystem-feedback-loop-wiki-as-source-of-truth|Ecosystem Feedback Loop — Wiki as Source of Truth]]
