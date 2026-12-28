@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-28T07:10:32.143843+00:00",
+  "generated": "2026-12-28T08:40:27.089626+00:00",
   "stats": {
-    "pages": 1417,
+    "pages": 1419,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
     "relationships": 4906,
-    "tags_unique": 4766,
+    "tags_unique": 4769,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
       "2": 133,
-      "1": 247,
+      "1": 249,
       "4": 90,
       "0": 4,
       "spine": 87
     },
     "maturity": {
-      "seed": 482,
+      "seed": 484,
       "growing": 348,
       "mature": 23
     }
@@ -45954,6 +45954,88 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-ark-cortex-v3-hf-verification.md",
+      "slug": "log/2026-12-28-ark-cortex-v3-hf-verification",
+      "title": "Hub-evolve 2026-12-28 lane-5 pass \u2014 Ark-Cortex-v3-8B ACX-03 HF-API verification",
+      "type": "note",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "model-catalog",
+        "huggingface",
+        "ternary",
+        "ark-cortex",
+        "arkheionnet",
+        "registry-hygiene",
+        "hub-evolve"
+      ],
+      "sources": [
+        {
+          "id": "hf-api-ark-cortex-v3-2026-12-28",
+          "type": "online-docs",
+          "url": "https://huggingface.co/api/models/Ooriginador/Ark-Cortex-v3-8B-Ternary-GGUF",
+          "description": "HF-API direct probes 2026-12-28 (repo detail + config.json raw + README raw + author listing): Ooriginador/Ark-Cortex-v3-8B-Ternary-GGUF live, sha 31c74431, apache-2.0, ~130 dl / 1 like, created + lastModified 2026-10-27; single-file acx3_8b_live_q2_0.gguf (4.14 GB per README); tags ternary/1.58-bit/q2_0/ark-cortex/arkheionnet/hip-wave32/amd-rocm; config.json says qwen3_vl / Qwen3VLForConditionalGeneration with image_token_id + 262144 max_position_embeddings while the README describes a text-only Qwen3-8B CoT distill \u2014 exact config ambiguous; author line re-listed via HF author query (ArkCompact siblings unchanged)."
+        },
+        {
+          "id": "registry-entry-2026-12-28b",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "wiki/config/model-catalog/models.yaml (entry ark-cortex-v3-8b-ternary-gguf) + VERIFICATION-LOG.md",
+          "description": "New models.yaml entry ark-cortex-v3-8b-ternary-gguf (status: real, confidence medium \u2014 upstream existence only; no vault copy, no group/profile bindings, no serving recommendation); VERIFICATION-LOG 2026-12-28 second-pass entry; model-catalog.generated.json regenerated via python3 -m tools.model_catalog export."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-28-arkcompact-qwen4-hf-verification.md",
+      "slug": "log/2026-12-28-arkcompact-qwen4-hf-verification",
+      "title": "Hub-evolve 2026-12-28 lane-5 pass \u2014 ArkCompact/ArkheionNet Qwen4-35B-A3B HF-API verification",
+      "type": "note",
+      "domain": "ai-models",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "model-catalog",
+        "huggingface",
+        "qwen4",
+        "arkcompact",
+        "arkheionnet",
+        "registry-hygiene",
+        "hub-evolve"
+      ],
+      "sources": [
+        {
+          "id": "hf-api-arkcompact-2026-12-28",
+          "type": "online-docs",
+          "url": "https://huggingface.co/api/models?search=arkcompact",
+          "description": "HF-API direct probes 2026-12-28 (search 'arkcompact' limit 50 + repo detail + README raw): Ooriginador (ArkheionNet) author line fully mapped \u2014 Qwen4-35B-A3B ArkCompact Q2_0 PTQ baseline (sha 862d4ea0, apache-2.0, 1,292 dl, created 2026-12-07; single-file + 14-shard sharded-gguf) and V2 trained release cut step 3675 (sha 64fc9dde, apache-2.0, 670 dl, created 2026-12-18; tags qat/acx-03, ships provenance.json + checksums + bundled patched llama.cpp runtime/, README states it does NOT replace the PTQ baseline); Qwen3.8-Flash-Next-ArkCompact-Q4_K_M (sha 6fc70ddc, 8,952 dl, created 2026-08-30, tags ternary/1.58-bit/moe/arkcompact); 1.58-bit ArkCompact siblings Qwen2.5-3B / Qwen2.5-Coder-1.5B (sha f22a7d31, re-confirmed) / LLaMA-3.2-3B (sha 33445b75, re-confirmed) / Phi-4 (sha 3b2a9504) / Granite-3.2-2B / Wan2.1-14B-DiT \u2014 all created 2026-08-31, 0 dl, apache-2.0; Q4_K_M cuts Devstral-24B / gpt-oss-20B / Gemma-4-31B / qwen2.5-coder-32b-arkcompact-gold (27 dl) / LLaMA-3.2-3B."
+        },
+        {
+          "id": "registry-entry-2026-12-28",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "wiki/config/model-catalog/models.yaml (entry qwen4-35b-a3b-arkcompact) + VERIFICATION-LOG.md",
+          "description": "New models.yaml entry qwen4-35b-a3b-arkcompact (status: real \u2014 upstream existence only; no vault copy, no group/profile bindings, no serving recommendation); layered dated note on qwen-coder-ternary for the 32B gold cut (prior text retained verbatim); VERIFICATION-LOG 2026-12-28 pass entry; model-catalog.generated.json regenerated via python3 -m tools.model_catalog export."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-28-harness-ownership-convergence-carrier-probe.md",
       "slug": "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Harness Ownership Converges Independently Across Projects \u2014 2026-12-28 carrier re-verification: convergence thesis stands, now with a LIVE Rust carrier \u2014 sovereign-os ships sovereign-agent-loop (ReAct control loop with step cap + repeat guard, StopReason enum), wired into gatewayd/chat/runtime/retrieval crates and LIVE-ENABLED on this host (SOVEREIGN_GATEWAY_AGENTIC=1 drop-in, SDD-712); OpenArms/OpenFleet April carriers retired (deprecated 2026-12-21, GitHub 404); loop ownership now also lives inside the model-serving daemon itself, gated two ways",
@@ -46649,8 +46731,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T01:58:38-0500",
-      "updated": "2026-12-28T01:58:38-0500",
+      "created": "2026-12-28T03:28:38-0500",
+      "updated": "2026-12-28T03:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48974,8 +49056,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T01:58:38-0500",
-      "updated": "2026-12-28T01:58:38-0500",
+      "created": "2026-12-28T03:28:38-0500",
+      "updated": "2026-12-28T03:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -89752,7 +89834,7 @@
       "relationship_count": 573
     },
     "ai-models": {
-      "page_count": 58,
+      "page_count": 60,
       "relationship_count": 187
     },
     "wiki-methodology": {
@@ -90198,6 +90280,7 @@
       "comparisons/cmp-bitnet-vs-fp16-execution-cost",
       "domains/ai-models/concept-1bit-ternary-weights",
       "domains/ai-models/reference-local-model-routing-catalog",
+      "log/2026-12-28-ark-cortex-v3-hf-verification",
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
       "sources/src-bitnet-b158-ternary-llm"
     ],
@@ -90397,6 +90480,8 @@
       "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe",
       "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
+      "log/2026-12-28-ark-cortex-v3-hf-verification",
+      "log/2026-12-28-arkcompact-qwen4-hf-verification",
       "sources/src-openaigpt-oss"
     ],
     "ling-2-6-flash": [
@@ -93814,7 +93899,9 @@
       "backlog/tasks/T008-verify-dev-sdd-filesystem-nondestructive"
     ],
     "huggingface": [
-      "backlog/tasks/T011-install-huggingface-hub-cli"
+      "backlog/tasks/T011-install-huggingface-hub-cli",
+      "log/2026-12-28-ark-cortex-v3-hf-verification",
+      "log/2026-12-28-arkcompact-qwen4-hf-verification"
     ],
     "cli": [
       "backlog/tasks/T011-install-huggingface-hub-cli",
@@ -96798,7 +96885,8 @@
       "domains/ai-models/reference-scientific-models-dna-protein-particle"
     ],
     "qwen4": [
-      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12"
+      "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
+      "log/2026-12-28-arkcompact-qwen4-hf-verification"
     ],
     "gpt-oss": [
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
@@ -103452,7 +103540,9 @@
     "registry-hygiene": [
       "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
-      "log/2026-12-27-dcp-registry-hygiene-probe"
+      "log/2026-12-27-dcp-registry-hygiene-probe",
+      "log/2026-12-28-ark-cortex-v3-hf-verification",
+      "log/2026-12-28-arkcompact-qwen4-hf-verification"
     ],
     "hf-verified": [
       "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe"
@@ -103609,6 +103699,8 @@
     ],
     "hub-evolve": [
       "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
+      "log/2026-12-28-ark-cortex-v3-hf-verification",
+      "log/2026-12-28-arkcompact-qwen4-hf-verification",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
     ],
     "provider-economics": [
@@ -103644,6 +103736,16 @@
     ],
     "epic-review": [
       "log/2026-12-27-stage-gate-operational-carrier-probe"
+    ],
+    "ark-cortex": [
+      "log/2026-12-28-ark-cortex-v3-hf-verification"
+    ],
+    "arkheionnet": [
+      "log/2026-12-28-ark-cortex-v3-hf-verification",
+      "log/2026-12-28-arkcompact-qwen4-hf-verification"
+    ],
+    "arkcompact": [
+      "log/2026-12-28-arkcompact-qwen4-hf-verification"
     ],
     "harness-ownership": [
       "log/2026-12-28-harness-ownership-convergence-carrier-probe"

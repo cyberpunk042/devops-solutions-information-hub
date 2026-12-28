@@ -1177,3 +1177,17 @@ models:
     confidence: high
     context_window: 262144
     notes: "HF-API verified 2026-12-26 (hub-evolve seventh pass): base repo moonshotai/Kimi-K2.6 live, sha 7eb5002f, license:other (modified-MIT family per release coverage), ~119.6K downloads / 1630 likes, lastModified 2026-05-19; config model_type kimi_k25; 96 files incl. .eval_results. 1T-total/32B-active MoE, 256K ctx, native MoonViT multimodal, QAT INT4 (synthesis: [[src-kimi-k2-6-moonshot-agent-swarm]]). GGUF lines live: unsloth/Kimi-K2.6-GGUF (sha 47c7cab1, ~4.7K dl; BF16/UD-Q2_K_XL/UD-Q4_K_XL/UD-Q8_K_XL + mmproj files; UD-Q2_K_XL measured 8 files / 340.5 GB via HF tree API) + bartowski (~6.1K dl), ubergarm, baa-ai RAM-344GB and others. OpenRouter still lists moonshotai/kimi-k2.6 (2026-12-26 /api/v1/models probe) alongside newer K2.5/K2.7-code/K3/K3.1-pro/K3.2-flash — K2.6 remains the page's subject but the OpenRouter line has moved on. LOCAL HISTORY (adding≠discarding): WSL-era Q2 UD-Q2_K_XL 318 GB downloaded + 8/8 SHA256-verified 2026-04-22/23 to /mnt/models/kimi-k2-6-q2/ (log wiki/log/2026-04-23-k2-6-q2-download-complete.md); that WSL host is gone — /mnt/models absent on ai-workstation, no kimi dir under /mnt/vault/models (23-entry manifest 2026-12-26), KTransformers prerequisite still unmet (nvcc absent, log 2026-12-24), /dev/sdd absent — so the E008 local-offline-tier premise is historical, and sovereign-os catalog.yaml carries no kimi entry (m017 portfolio strategy names 'Kimi ... large MoE quantized' only as a fleet-vision line). status: real records upstream existence only — no vault copy resident, no runtime_profile_bindings; E008 recovery (retarget to /mnt/vault/models) stays operator-owned."
+  - id: ark-cortex-v3-8b-ternary-gguf
+    name: "Ark-Cortex-v3-8B Ternary GGUF (ACX-03 Q2_0)"
+    family: qwen
+    params: "8.19B"
+    quantization: ternary
+    roles: [reasoning, chat, agent]
+    tiers: [cpu, rtx-4090, rtx-pro]
+    source: "https://huggingface.co/Ooriginador/Ark-Cortex-v3-8B-Ternary-GGUF"
+    base_model: "Qwen/Qwen3-8B"
+    status: real
+    confidence: medium
+    context_window: 262144
+    vram_gb: 4.14
+    notes: "HF-API verified 2026-12-28 (hub-evolve lane-5 registry hygiene): repo Ooriginador/Ark-Cortex-v3-8B-Ternary-GGUF live, sha 31c74431, apache-2.0, ~130 downloads / 1 like, created + lastModified 2026-10-27. ArkheionNet (Ooriginador — same author as the qwen4-35b-a3b-arkcompact ArkCompact line; ACX-03 is the training-program release line named by that entry's V2 QAT cut tag acx-03/qat) ACX-03 release: 8.19B params, native 1.58-bit Base-3 ternary weights (g=64, Q2_0 block spec), two-stage QAT + distillation against DeepSeek-R1 trajectories off a full-precision Qwen3 base; single acx3_8b_live_q2_0.gguf 4.14 GB (README: up to 68 tok/s on RDNA2/RDNA3 via fused HIP Wave32 kernels; vendor benchmarks GSM8K 78.4 / MMLU 74.2, ~92% teacher retention claimed — NOT independently validated). Drift note: repo tags say qwen3_vl / Qwen3VLForConditionalGeneration and config.json carries image_token_id + 262144 max_position_embeddings, while the README describes a text-only Qwen3-8B CoT model — the exact upstream config is ambiguous; confidence medium until probed. Family context (same author line): Ark-Cortex-v3 is the ACX-03 training program named in the Qwen4 ArkCompact V2 release cut (acx-03/qat tag). No sovereign-os catalog entry, no vault copy resident, no group/profile bindings, no serving recommendation — status real = upstream existence only."
