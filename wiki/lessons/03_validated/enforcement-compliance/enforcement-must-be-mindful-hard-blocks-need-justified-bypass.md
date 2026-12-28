@@ -13,8 +13,13 @@ derived_from:
   - "Enforcement Hook Patterns"
   - "Agent Failure Taxonomy — Seven Classes of Behavioral Failure"
 created: 2026-04-12
-updated: 2026-04-15
+updated: 2026-12-27
+last_reviewed: 2026-12-27
 sources:
+  - id: probe-mindful-enforcement-2026-12-27
+    type: observation
+    file: wiki/log/2026-12-27-mindful-enforcement-bypass-carrier-probe.md
+    description: "Read-only carrier probe 2026-12-27: REASON+BYPASS live in all 3 hub PreToolUse handlers (pre-bash/pre-webfetch-corpus-check/pre-write-no-blockers, exit-2); April OpenArms/OpenFleet carriers RETIRED (deprecated 2026-12-21, repos absent + GitHub 404); pre-bash.sh documents 'Pattern borrowed from ~/openarms' — pattern survived the carrier; GAP: bypasses are silent (no audit log), contradicting the lesson's own property-2 spec — surfaced for operator review, not lane-fixed."
   - id: operator-nuance
     type: directive
     file: raw/notes/2026-04-12-mega-vision-directive.md
@@ -37,6 +42,33 @@ tags: [enforcement, bypass, mindful, risk, justified-override, nuance, lesson-le
 ---
 
 # Enforcement Must Be Mindful — Hard Blocks Need Justified Bypass
+
+> [!note] 2026-12-27 carrier re-verification (hub-evolve lane 1)
+>
+> **Thesis HOLDS — and now has a stronger carrier than April: this hub itself.**
+> All three live PreToolUse handlers in `.claude/hooks/` (`pre-bash.sh`,
+> `pre-webfetch-corpus-check.sh`, `pre-write-no-blockers.sh`, wired in
+> `.claude/settings.json`) implement the lesson's three properties 1:1: WHY in
+> the block message (citing CLAUDE.md Hard Rules), an explicit
+> `REASON="<why>"` justified-bypass recipe printed on every block, and narrow
+> scope (truncation pipes / corpus hosts / literal operator asks — not broad
+> categories). `pre-bash.sh` documents the provenance: "Pattern borrowed from
+> ~/openarms/scripts/methodology/hooks/pre-bash.sh" — the April carrier's
+> design was carried forward. Evidence base rotated: OpenArms (operator-
+> deprecated 2026-12-21, sacrosanct directive) and OpenFleet are absent from
+> this host (GitHub 404 re-verified 2026-12-27); all T085/T086/T116 figures and
+> the `.openarms/methodology-enforced` flag pattern are April history. Level-0
+> counterpart live: `.claude/rules/work-mode.md` ("If you must truncate, state
+> a REASON first") — one of the rare Level-0→Level-2 graduations, since the
+> blocking hook cites Hard Rule 1 itself. **GAP vs this lesson's own spec:**
+> property 2 requires the bypass to "create an audit trail... flag for review";
+> today REASON bypasses are SILENT — no handler logs them (grep-verified
+> 2026-12-27). Same declarations-aspirational pattern as the 2026-12-27 sibling
+> probes; surfaced for operator review, not lane-fixed (new enforcement
+> infrastructure is not synthesis work). Evidence: 
+> [[2026-12-27-mindful-enforcement-bypass-carrier-probe|carrier probe log]].
+> All April text below retained verbatim (adding≠discarding); no maturity
+> promotion.
 
 ## Summary
 
