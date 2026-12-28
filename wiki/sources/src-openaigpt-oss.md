@@ -11,7 +11,8 @@ confidence: high
 maturity: seed
 layer: 1
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
   - id: github-openai-gpt-oss
     type: documentation
@@ -23,7 +24,7 @@ sources:
   - id: gpt-oss-model-card
     type: paper
     url: https://arxiv.org/abs/2508.10925
-    description: "gpt-oss-120b & gpt-oss-20b Model Card (OpenAI, 2025) — cited in the repo's BibTeX block; not fetched this run."
+    description: "gpt-oss-120b & gpt-oss-20b Model Card (OpenAI, 2025) — cited in the repo's BibTeX block. Abstract fetched online 2026-12-28 (arxiv.org/abs/2508.10925): the models 'use an efficient mixture-of-expert transformer architecture and are trained using large-scale distillation and reinforcement learning', optimized for agentic capabilities (deep-research browsing, python tool use, developer-provided functions) via a rendered chat format; weights, inference implementations, tool environments, and tokenizers released under Apache 2.0."
 tags: [gpt-oss, openai, open-weights, mxfp4, quantization, moe, reasoning, chain-of-thought, harmony-format, agentic, function-calling, tool-use, apache-2.0, fine-tuning, vllm, ollama, local-inference, h100, model-catalog]
 relationships:
   - verb: RELATES TO
@@ -175,6 +176,8 @@ implementations (e.g. new tools) are directed to the community
 - RELATES TO: [[local-llm-quantization|Local LLM quantization]]
 - RELATES TO: [[reference-local-model-routing-catalog|Local Model Routing Catalog (task × hardware tier)]]
 - RELATES TO: [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
+- RELATES TO: [[custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis|Custom-Tailored Senior-Engineer-Tier Model Group — Research Synthesis]] (gpt-oss is a cited open-weight MoE base candidate; the model card's distillation-training provenance is the architecture-precedent fact that base selection rests on)
+- RELATES TO: [[anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence|Anti-Vendor-Lock-In Is an Empirical Claim]] (Apache-2.0 weights + inference implementations + tool environments + tokenizers is an open-weight-base substitutability data point)
 - BUILDS ON: [[src-quantization-280gb-model-on-laptop-outliers-as-central-villain-and-five-algorithms|Synthesis — Quantization: outliers as central villain · 5 algorithms]] (MXFP4 block-scaled MoE weights are an instance of the per-group scaling mechanism family)
 
 ## Backlinks
@@ -182,4 +185,6 @@ implementations (e.g. new tools) are directed to the community
 [[Local LLM quantization]]
 [[reference-local-model-routing-catalog|Local Model Routing Catalog (task × hardware tier)]]
 [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
+[[Custom-Tailored Senior-Engineer-Tier Model Group — Research Synthesis]]
+[[Anti-Vendor-Lock-In Is an Empirical Claim]]
 [[Synthesis — Quantization: outliers as central villain · 5 algorithms]]

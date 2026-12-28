@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-28T04:12:06.539407+00:00",
+  "generated": "2026-12-28T04:55:48.791087+00:00",
   "stats": {
     "pages": 1412,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4894,
+    "relationships": 4897,
     "tags_unique": 4762,
     "layers": {
       "3": 9,
@@ -15462,8 +15462,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-05-04",
-      "updated": "2026-12-26",
-      "last_reviewed": "2026-12-26",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "concept",
         "custom-model",
@@ -15557,9 +15557,11 @@
         },
         {
           "id": "gpt-oss-architecture",
-          "type": "wiki",
-          "file": "wiki/sources/tools-integration/src-gpt-oss-architecture-shared-experts-distillation.md",
-          "description": "MoE architecture precedent \u2014 shared experts + distillation; relevant to operator's *'Group of MoE models of various sizes and needs'* framing"
+          "type": "paper",
+          "url": "https://arxiv.org/abs/2508.10925",
+          "file": "wiki/sources/src-openaigpt-oss.md",
+          "description": "MoE architecture precedent \u2014 corrected 2026-12-28 (registry-hygiene re-point): the May-2026 research plan cited 'shared experts + distillation' against a page (wiki/sources/tools-integration/src-gpt-oss-architecture-shared-experts-distillation.md) that was never created (broken orphan target). Re-grounded against the actual gpt-oss model card (arXiv 2508.10925, abstract fetched online 2026-12-28): gpt-oss uses 'an efficient mixture-of-expert transformer architecture \u2026 trained using large-scale distillation and reinforcement learning'. The distillation-precedent fact HOLDS verbatim; the 'shared experts' specificity was NOT verified against any gpt-oss source and is downgraded to unverified. Full synthesis now at wiki/sources/src-openaigpt-oss.md. Relevant to operator's *'Group of MoE models of various sizes and needs'* framing.",
+          "ingested": "2026-12-28"
         },
         {
           "id": "unsloth-synthesis",
@@ -26526,8 +26528,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-27",
-      "updated": "2026-12-27",
-      "last_reviewed": "2026-05-09",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "lesson",
         "anti-vendor-lock-in",
@@ -26548,6 +26550,12 @@
         "claim-vs-aspiration"
       ],
       "sources": [
+        {
+          "id": "gpt-oss-model-card-repoint-2026-12-28",
+          "type": "wiki",
+          "file": "wiki/sources/src-openaigpt-oss.md",
+          "description": "gpt-oss synthesis (README capture + arXiv 2508.10925 model-card abstract fetched online 2026-12-28) \u2014 re-grounding for the Evidence-12 'GPT-OSS shared-experts' open-weight-base citation, which pointed at a synthesis page that was never created (broken orphan target). Model card confirms MoE + large-scale distillation/RL training; 'shared experts' specificity unverified, downgraded."
+        },
         {
           "id": "rlm-paper-deep-dive",
           "type": "wiki",
@@ -26639,6 +26647,10 @@
         {
           "verb": "RELATES TO",
           "target": "AI Infrastructure Decision Framework 2026"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 openai/gpt-oss"
         }
       ]
     },
@@ -46453,8 +46465,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T22:58:38-0500",
-      "updated": "2026-12-27T22:58:38-0500",
+      "created": "2026-12-27T23:43:38-0500",
+      "updated": "2026-12-27T23:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48731,8 +48743,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T22:58:38-0500",
-      "updated": "2026-12-27T22:58:38-0500",
+      "created": "2026-12-27T23:43:38-0500",
+      "updated": "2026-12-27T23:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -72547,8 +72559,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-26",
-      "updated": "2026-12-26",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "gpt-oss",
         "openai",
@@ -72584,7 +72596,7 @@
           "id": "gpt-oss-model-card",
           "type": "paper",
           "url": "https://arxiv.org/abs/2508.10925",
-          "description": "gpt-oss-120b & gpt-oss-20b Model Card (OpenAI, 2025) \u2014 cited in the repo's BibTeX block; not fetched this run."
+          "description": "gpt-oss-120b & gpt-oss-20b Model Card (OpenAI, 2025) \u2014 cited in the repo's BibTeX block. Abstract fetched online 2026-12-28 (arxiv.org/abs/2508.10925): the models 'use an efficient mixture-of-expert transformer architecture and are trained using large-scale distillation and reinforcement learning', optimized for agentic capabilities (deep-research browsing, python tool use, developer-provided functions) via a rendered chat format; weights, inference implementations, tool environments, and tokenizers released under Apache 2.0."
         }
       ],
       "layer": 1,
@@ -72607,6 +72619,14 @@
         {
           "verb": "RELATES TO",
           "target": "Sovereign-OS current models & active profile (2026-12)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Custom-Tailored Senior-Engineer-Tier Model Group \u2014 Research Synthesis"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Anti-Vendor-Lock-In Is an Empirical Claim"
         },
         {
           "verb": "BUILDS ON",
@@ -89494,7 +89514,7 @@
     },
     "cross-domain": {
       "page_count": 412,
-      "relationship_count": 2150
+      "relationship_count": 2151
     },
     "ai-agents": {
       "page_count": 156,
@@ -89502,7 +89522,7 @@
     },
     "ai-models": {
       "page_count": 58,
-      "relationship_count": 185
+      "relationship_count": 187
     },
     "wiki-methodology": {
       "page_count": 9,
@@ -111822,6 +111842,12 @@
       ]
     },
     {
+      "target": "Anti-Vendor-Lock-In Is an Empirical Claim",
+      "referenced_by": [
+        "Synthesis \u2014 openai/gpt-oss (OpenAI open-weight models): Apache-2.0 reasoning MoEs, native MXFP4, harmony format, trained-in browser/python tools"
+      ]
+    },
+    {
       "target": "Anti-Vendor-Lock-In Is an Empirical Claim, Not an Aspirational One",
       "referenced_by": [
         "Synthesis \u2014 Operator Directive (2026-04-30): Secure Tamper-Proof Model on Shared GPU \u2014 the Cypher + Decypher + Compression concept that commissioned the Trust-Layer epic (80\u201390% space saved on large context)"
@@ -112237,6 +112263,12 @@
         "2026-05-09 Session Log \u2014 9 Pending Decisions Resolved (5 Executed \u00b7 3 Defer-Track \u00b7 1 Boundary-Correction) + 5-Channel RRF Retrieval Landed + Schema Extension + AVX512 Machine Plan Captured",
         "Synthesis \u2014 Anthropic Programmatic Credit Pool (effective 2026-06-15): separate metered budget for Claude Agent SDK / `claude -p` CLI / GitHub Actions / third-party Agent SDK apps, at API rates, with $20\u2013$200/month tier-by-tier allowance that does NOT roll over",
         "Synthesis \u2014 Strands Agents (AWS): Intent-Based Tool Design Cuts Token Usage 96% (52K \u2192 2K) via Narrow Scope + Semantic-Search MCP Gateway"
+      ]
+    },
+    {
+      "target": "Custom-Tailored Senior-Engineer-Tier Model Group \u2014 Research Synthesis",
+      "referenced_by": [
+        "Synthesis \u2014 openai/gpt-oss (OpenAI open-weight models): Apache-2.0 reasoning MoEs, native MXFP4, harmony format, trained-in browser/python tools"
       ]
     },
     {
@@ -115830,6 +115862,12 @@
         "Synthesis \u2014 gpt-oss-20b & gpt-oss-120b Hugging Face model cards: adoption data, per-provider serving economics, and reasoning-effort benchmarks",
         "Synthesis \u2014 GPT-Rosalind (OpenAI Life Sciences, 2026-04-17): first release in OpenAI's Life Sciences model series; a 'frontier reasoning model built to support research across biology, drug discovery, and translational medicine' for evidence synthesis, hypothesis generation, and experimental planning; research preview in ChatGPT + API for life-science partners; free Codex plugin connecting 50+ scientific tools/data sources; launches amid the 2026-Q2 vertical-specialization race (Amazon Bio Discovery days earlier, Novo Nordisk alliance, Amgen/Moderna/Allen Institute/Thermo Fisher partners)",
         "Synthesis \u2014 Operator Directive (2026-04-17): The Open-Model Ingestion Triad \u2014 AirLLM + NVMe disk-offload question, the gpt-oss 'Open Models Now Compete' push, and the 'I don't know where to look' meta-question that forged the Open-Model Evaluation Framework"
+      ]
+    },
+    {
+      "target": "Synthesis \u2014 openai/gpt-oss",
+      "referenced_by": [
+        "Anti-Vendor-Lock-In Is an Empirical Claim, Not an Aspirational One \u2014 When Every Layer of the Open-Source Stack Has Paper Evidence"
       ]
     },
     {

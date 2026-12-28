@@ -13,8 +13,8 @@ status: synthesized
 confidence: medium
 maturity: seed
 created: 2026-05-04
-updated: 2026-12-26
-last_reviewed: 2026-12-26
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
   - id: hardware-fleet-probe-2026-12-26
     type: wiki
@@ -61,9 +61,11 @@ sources:
     file: wiki/sources/src-qwopus-claude-opus-reasoning-distilled-qwen-27b.md
     description: "Distillation precedent — Claude Opus reasoning distilled into Qwen 27B; structural-alignment LoRA; reasoning-structure transfer demonstrated"
   - id: gpt-oss-architecture
-    type: wiki
-    file: wiki/sources/tools-integration/src-gpt-oss-architecture-shared-experts-distillation.md
-    description: "MoE architecture precedent — shared experts + distillation; relevant to operator's *'Group of MoE models of various sizes and needs'* framing"
+    type: paper
+    url: https://arxiv.org/abs/2508.10925
+    file: wiki/sources/src-openaigpt-oss.md
+    description: "MoE architecture precedent — corrected 2026-12-28 (registry-hygiene re-point): the May-2026 research plan cited 'shared experts + distillation' against a page (wiki/sources/tools-integration/src-gpt-oss-architecture-shared-experts-distillation.md) that was never created (broken orphan target). Re-grounded against the actual gpt-oss model card (arXiv 2508.10925, abstract fetched online 2026-12-28): gpt-oss uses 'an efficient mixture-of-expert transformer architecture … trained using large-scale distillation and reinforcement learning'. The distillation-precedent fact HOLDS verbatim; the 'shared experts' specificity was NOT verified against any gpt-oss source and is downgraded to unverified. Full synthesis now at wiki/sources/src-openaigpt-oss.md. Relevant to operator's *'Group of MoE models of various sizes and needs'* framing."
+    ingested: 2026-12-28
   - id: unsloth-synthesis
     type: wiki
     file: wiki/sources/tools-integration/src-unsloth-fast-lora-consumer-hardware.md
@@ -181,7 +183,7 @@ The custom-tailored model group is the **solution at the right place**: bake the
 
 > [!success] **MoE group of various sizes is achievable via two compatible patterns: (1) MoE-as-architecture or (2) Mixture-of-LoRAs with expert routing.**
 >
-> Pattern (1): operator picks an existing MoE base (Mixtral, DeepSeek V3, Qwen3-30B-A3B per LongBench Pro Finding 1, GPT-OSS shared-experts per [synthesis](../../sources/tools-integration/src-gpt-oss-architecture-shared-experts-distillation.md)) and fine-tunes; the experts already exist; operator's customization layers onto routing or expert weights. Pattern (2): Mixture-of-LoRAs ([LoRAHub](https://arxiv.org/abs/2307.13269), S-LoRA, expert-LoRA) — operator authors small specialized LoRAs per task class (senior-engineer-coding · methodology-reasoning · spec-authoring · validation-checking · refactor-planning · debug-analysis), then composes them via task-routing at inference time. Pattern (2) is **operator-feasible on RTX 4090**: each LoRA is 1–6 hours of consumer-hardware training; the group grows additively; the routing layer is the operator's intelligence-layer-at-the-input-boundary. **Operator's *"various sizes and needs"* maps cleanly onto either pattern: small router-LoRA + large reasoning-LoRA + medium spec-authoring-LoRA composed per workload.**
+> Pattern (1): operator picks an existing MoE base (Mixtral, DeepSeek V3, Qwen3-30B-A3B per LongBench Pro Finding 1, GPT-OSS MoE base trained via large-scale distillation + RL per [the gpt-oss model card / synthesis](../../sources/src-openaigpt-oss.md) (re-pointed 2026-12-28: the previously-cited 'shared-experts distillation' synthesis page was never created; the model card — arXiv 2508.10925, abstract fetched 2026-12-28 — states 'an efficient mixture-of-expert transformer architecture … trained using large-scale distillation and reinforcement learning'; the 'shared experts' specificity is unverified against any gpt-oss source and is not carried forward)) and fine-tunes; the experts already exist; operator's customization layers onto routing or expert weights. Pattern (2): Mixture-of-LoRAs ([LoRAHub](https://arxiv.org/abs/2307.13269), S-LoRA, expert-LoRA) — operator authors small specialized LoRAs per task class (senior-engineer-coding · methodology-reasoning · spec-authoring · validation-checking · refactor-planning · debug-analysis), then composes them via task-routing at inference time. Pattern (2) is **operator-feasible on RTX 4090**: each LoRA is 1–6 hours of consumer-hardware training; the group grows additively; the routing layer is the operator's intelligence-layer-at-the-input-boundary. **Operator's *"various sizes and needs"* maps cleanly onto either pattern: small router-LoRA + large reasoning-LoRA + medium spec-authoring-LoRA composed per workload.**
 
 > [!success] **2026-05-06 cross-reference — Cloudflare Agent Memory provides M003 memory-layer sub-practice with paper-grade architecture (5-channel RRF retrieval + 4 memory types + supersession via topic keys).**
 >

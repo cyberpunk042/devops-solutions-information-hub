@@ -12,8 +12,8 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-27
-updated: "2026-12-27"
-last_reviewed: "2026-05-09"
+updated: "2026-12-28"
+last_reviewed: "2026-12-28"
 derived_from:
   - "RLM Paper Deep Dive (Table 1, Training Recipe)"
   - "RLM Empirical Findings (OOLONG 114% improvement)"
@@ -22,6 +22,10 @@ derived_from:
   - "Prime Intellect Verifiers + prime-rl (Apache 2.0 training stack)"
   - "Declarations Are Aspirational Until Infrastructure Verifies Them"
 sources:
+  - id: gpt-oss-model-card-repoint-2026-12-28
+    type: wiki
+    file: wiki/sources/src-openaigpt-oss.md
+    description: "gpt-oss synthesis (README capture + arXiv 2508.10925 model-card abstract fetched online 2026-12-28) — re-grounding for the Evidence-12 'GPT-OSS shared-experts' open-weight-base citation, which pointed at a synthesis page that was never created (broken orphan target). Model card confirms MoE + large-scale distillation/RL training; 'shared experts' specificity unverified, downgraded."
   - id: rlm-paper-deep-dive
     type: wiki
     file: wiki/sources/tools-integration/src-rlm-paper-deep-dive-table-1-training-recipe-six-observations.md
@@ -165,7 +169,7 @@ The wiki's mission ([feedback_mission_framing.md](file:///home/jfortin/.claude/p
 >
 > | Substitution axis | Empirical substitutes |
 > |---|---|
-> | **Open-weight base** | Qwen3 / Qwen3-Coder / Qwen3.6-27B (per Evidence 1) · RLM-Qwen3-8B (per Evidence 8) · Llama 3 · DeepSeek V2/V3 · Mixtral · GPT-OSS shared-experts (per [synthesis](../../sources/tools-integration/src-gpt-oss-architecture-shared-experts-distillation.md)) |
+> | **Open-weight base** | Qwen3 / Qwen3-Coder / Qwen3.6-27B (per Evidence 1) · RLM-Qwen3-8B (per Evidence 8) · Llama 3 · DeepSeek V2/V3 · Mixtral · GPT-OSS MoE base (open-weight Apache-2.0; trained via large-scale distillation + RL per the [gpt-oss model card / synthesis](../../sources/src-openaigpt-oss.md) — re-pointed 2026-12-28: this row previously cited a 'GPT-OSS shared-experts' synthesis page that was never created; the model card (arXiv 2508.10925) supports MoE + distillation training, the 'shared experts' specificity is unverified and not carried forward)) |
 > | **Fine-tune method** | LoRA / QLoRA · full fine-tune · DPO ([arxiv:2305.18290](https://arxiv.org/abs/2305.18290)) · IPO ([arxiv:2310.12036](https://arxiv.org/abs/2310.12036)) · KTO · SLiC · GRPO · Constitutional AI / RLAIF |
 > | **Training framework** | [prime-rl (Apache 2.0)](../../sources/tools-integration/src-prime-intellect-prime-rl-async-rl-training-at-scale.md) · [Unsloth (consumer-hardware)](../../sources/tools-integration/src-unsloth-fast-lora-consumer-hardware.md) · TRL · Axolotl · LLaMA-Factory · Hugging Face PEFT |
 > | **Preference-data source** | operator-curated · synthetic from a stronger model · trace-distillation (per [Qwopus precedent](../../sources/src-qwopus-claude-opus-reasoning-distilled-qwen-27b.md)) · hybrid |
@@ -293,6 +297,7 @@ The wiki's mission ([feedback_mission_framing.md](file:///home/jfortin/.claude/p
 - DEMONSTRATED BY: [[2026-04-27-session-handoff-rlm-thread-complete-evidence-chain-t-0-mission|2026-04-27 Session Handoff]] (the session that closed 7 layers in one arc)
 - RELATES TO: [[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]] (spine reference where the mission claim lives)
 - RELATES TO: [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]] (decision-layer where the claim's empirical traceability matters)
+- RELATES TO: [[src-openaigpt-oss|Synthesis — openai/gpt-oss]] (Evidence-12 open-weight-base citation re-grounded on the gpt-oss model card / synthesis 2026-12-28, replacing a never-created 'shared-experts' page reference)
 
 ## Backlinks
 
@@ -304,3 +309,4 @@ The wiki's mission ([feedback_mission_framing.md](file:///home/jfortin/.claude/p
 [[2026-04-27 Session Handoff]]
 [[2026-consumer-hardware-ai-stack|2026 Consumer Hardware AI Stack]]
 [[ai-infrastructure-decision-framework-2026|AI Infrastructure Decision Framework 2026]]
+[[Synthesis — openai/gpt-oss]]
