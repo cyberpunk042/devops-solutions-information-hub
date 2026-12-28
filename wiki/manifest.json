@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T20:40:47.884833+00:00",
+  "generated": "2026-12-28T21:25:20.111444+00:00",
   "stats": {
-    "pages": 1433,
+    "pages": 1434,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
@@ -46995,6 +46995,57 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-wiki-maintenance-carrier-probe.md",
+      "slug": "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: The Wiki Maintenance Problem Is Solved by LLM Automation \u2014 carrier re-verified: thesis HOLDS and now runs unattended 24/7 (every-45m evolution lane); all three source carriers re-probed live; no numeric claims drifted",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "llm-wiki",
+        "maintenance",
+        "automation",
+        "wiki-decay",
+        "second-brain",
+        "executor-rotation",
+        "re-measurement",
+        "read-only",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-maintenance-economics-live-2026-12-28",
+          "type": "observation",
+          "file": "read-only: manifest.json stats, tools/pipeline.py post_chain, tools/validate.py, git log on tools/",
+          "description": "Local read 2026-12-28 ~21:2x UTC: the lesson's maintenance-economics inversion has a live unattended carrier. The hub's own scheduled evolution lane (OpenClaw cron 'Ops \u00b7 knowledge-hub evolution', every 45m) executes the post-chain (`python3 -m tools.pipeline post`: indexes \u2192 manifest \u2192 validate \u2192 obsidian \u2192 lint, tools/pipeline.py post_chain) with a 0-error gate; validate.py enforces wiki/config/wiki-schema.yaml (344 lines, 9 required fields, 23 relationship verbs). Today's commit history is itself the run-log: multiple lane-1 stale refreshes, a lane-5 registry pass (103 models), and three probe logs \u2014 all agent-executed, zero human bookkeeping. Scale: 1,433 pages / 4,915 relationships / 27 domains (manifest generated 2026-12-28T20:40 UTC) vs the lesson's April framing."
+        },
+        {
+          "id": "probe-source-carriers-live-2026-12-28",
+          "type": "observation",
+          "file": "read-only: wiki/domains/knowledge-systems/wiki-core/llm-wiki-pattern.md, wiki/domains/knowledge-systems/pkm-theory/second-brain-architecture.md, wiki/domains/knowledge-systems/pkm-theory/knowledge-evolution-pipeline.md, wiki/domains/ai-agents/patterns/llm-knowledge-linting.md",
+          "description": "All carriers of this lesson re-probed live: LLM Wiki Pattern (updated 2026-12-25, ecosystem-membership banner), Second Brain Architecture (2026-12-22), Knowledge Evolution Pipeline (2026-12-26, executor/ecosystem banner), LLM Knowledge Linting (2026-12-26). The 2026-12-21 \u2192 2026-12-26 executor-rotation banner chain (April interactive Claude Code + watcher daemon \u2192 post-chain tooling + scheduled OpenClaw agents) is fully consistent with this lesson's claim that the maintenance carrier is a replaceable component \u2014 the economics inversion is executor-agnostic. The lesson's own 'Human role is strategic' clause is exercised literally: maturity promotion remains human-gated while bookkeeping is automated."
+        },
+        {
+          "id": "probe-no-drift-2026-12-28",
+          "type": "observation",
+          "file": "cross-reference: same-day sibling probes wiki/log/2026-12-28-llm-maintained-wikis-carrier-probe.md + wiki/log/2026-12-28-knowledge-systems-foundational-carrier-probe.md (read-only)",
+          "description": "Unlike some April-frozen lessons, this page carries no numeric ground-truth claims that drifted (its cited figures \u2014 15-files-per-source, 383-file token reduction, 80-year Memex gap \u2014 are historical quotes from sources, not live-state assertions). The refresh is therefore a carrier-status confirmation, not a correction. One nuance recorded: the lesson's 'four-project ecosystem' Applicability bullet (openfleet, AICP, DSPD, devops-control-plane) is historical ecosystem membership \u2014 all four dirs absent from ai-workstation per the 2026-12-25/28 ecosystem probes and operator directive 2026-12-21 (verbatim, sacrosanct): *\"it still talk about openarms but that is deprecated, an old idea no longer needed\"*; the prescription survives executor-agnostically."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -47336,8 +47387,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T15:28:39-0500",
-      "updated": "2026-12-28T15:28:39-0500",
+      "created": "2026-12-28T16:13:39-0500",
+      "updated": "2026-12-28T16:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49661,8 +49712,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T15:28:39-0500",
-      "updated": "2026-12-28T15:28:39-0500",
+      "created": "2026-12-28T16:13:39-0500",
+      "updated": "2026-12-28T16:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -90529,7 +90580,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 243,
+      "page_count": 244,
       "relationship_count": 92
     },
     "hardware": {
@@ -93261,6 +93312,7 @@
       "log/2026-04-09/system/2026-04-09-directive-validate-second-brain-readiness",
       "log/2026-05-05-orient-pair-adoption-decision",
       "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
+      "log/2026-12-28-wiki-maintenance-carrier-probe",
       "patterns/02_synthesized/second-brain-observer-pattern-extracting-learnings-from-live-sister-project-sessions",
       "patterns/03_validated/architecture/progressive-distillation",
       "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth",
@@ -95385,6 +95437,7 @@
       "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
+      "log/2026-12-28-wiki-maintenance-carrier-probe",
       "sources/ai-agents/src-openarms-methodology-scan",
       "sources/src-andrej-karpathy-just-10xd-everyones-claude-code",
       "sources/wiki-methodology/src-karpathy-claude-code-10x",
@@ -96722,6 +96775,7 @@
       "lessons/03_validated/knowledge-systems/automated-knowledge-validation-prevents-wiki-decay",
       "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation",
       "lessons/03_validated/tools-architecture/automation-is-bridge-between-knowledge-and-action",
+      "log/2026-12-28-wiki-maintenance-carrier-probe",
       "sources/claude-code/src-claude-code-hooks-reference",
       "sources/claude-code/src-claude-slash-commands",
       "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution",
@@ -97623,6 +97677,7 @@
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
+      "log/2026-12-28-wiki-maintenance-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -100759,7 +100814,8 @@
     ],
     "wiki-decay": [
       "lessons/03_validated/knowledge-systems/automated-knowledge-validation-prevents-wiki-decay",
-      "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation"
+      "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation",
+      "log/2026-12-28-wiki-maintenance-carrier-probe"
     ],
     "post-chain": [
       "lessons/03_validated/knowledge-systems/automated-knowledge-validation-prevents-wiki-decay",
@@ -100769,7 +100825,8 @@
     "maintenance": [
       "lessons/03_validated/knowledge-systems/automated-knowledge-validation-prevents-wiki-decay",
       "lessons/03_validated/knowledge-systems/llm-maintained-wikis-outperform-static-documentation",
-      "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation"
+      "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation",
+      "log/2026-12-28-wiki-maintenance-carrier-probe"
     ],
     "bm25": [
       "lessons/03_validated/knowledge-systems/graph-enhanced-retrieval-bridges-wiki-and-vector-search",
@@ -104135,6 +104192,7 @@
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
+      "log/2026-12-28-wiki-maintenance-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -104189,7 +104247,8 @@
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
-      "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
+      "log/2026-12-28-wiki-maintenance-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -104207,7 +104266,8 @@
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
-      "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
+      "log/2026-12-28-wiki-maintenance-carrier-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -104497,7 +104557,8 @@
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
-      "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
+      "log/2026-12-28-wiki-maintenance-carrier-probe"
     ],
     "github-verification": [
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe"
@@ -104548,7 +104609,8 @@
     ],
     "re-measurement": [
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
-      "log/2026-12-28-schema-is-real-product-carrier-probe"
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
+      "log/2026-12-28-wiki-maintenance-carrier-probe"
     ],
     "binary-fix": [
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
@@ -104557,7 +104619,8 @@
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
     ],
     "executor-rotation": [
-      "log/2026-12-28-schema-is-real-product-carrier-probe"
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
+      "log/2026-12-28-wiki-maintenance-carrier-probe"
     ],
     "muse-glimmer": [
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe"
