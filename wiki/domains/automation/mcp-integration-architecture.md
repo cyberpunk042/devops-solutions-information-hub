@@ -9,8 +9,14 @@ domain: automation
 status: synthesized
 confidence: medium
 created: 2026-04-08
-updated: 2026-12-22
+updated: 2026-12-28
+authorship_note: "agent-authored; 2026-12-28 implementation-claims refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-mcp-carrier-probe-2026-12-28
+    type: note
+    file: wiki/log/2026-12-28-mcp-integration-carrier-probe.md
+    title: Hub-evolve 2026-12-28 implementation-claims probe (tool surface 28 tools; no live MCP client; watcher dormant)
+    ingested: 2026-12-28
   - id: src-user-directive-integration
     type: notes
     file: raw/notes/2026-04-08-user-directive-integration-vision.md
@@ -30,6 +36,31 @@ tags: [mcp, model-context-protocol, integration, services, daemon, watcher, rsyn
 ---
 
 # MCP Integration Architecture
+
+> [!warning] Implementation-claims refresh — 2026-12-28 (hub-evolve lane 1)
+> Read-only re-verification ([[2026-12-28-mcp-integration-carrier-probe|evidence
+> log]]) against ground truth on ai-workstation:
+> **(1)** the "17 tools" status-table figure is stale — `tools/mcp_server.py`
+> now defines **28 `wiki_*` tool functions** (the 2026-04-15 "26 tools"
+> note is likewise lagged; prefer reading the code over any frozen count —
+> see [[audit-numbers-age-fast-rebaseline-before-execute|Audit Numbers Age
+> Fast]]). **(2)** The IMPLEMENTED claim is true of the *server code*, but
+> there is **no registered MCP consumer on this host**: `.mcp.json` is absent
+> (only the gitignored template) and every `mcpServers` entry in
+> `~/.claude.json` is empty `{}` — the consumer layer is currently
+> aspirational here. **(3)** The watcher daemon is **dormant**: `.watcher-state.json`
+> `last_events` frozen 2026-04-08 (WSL2 era); its top-level timestamp is a
+> scheduled post-chain state rewrite, not liveness. The live executors of
+> this hub are the scheduled OpenClaw agents invoking the `pipeline` CLI
+> directly (2026-12-25/26 executor-rotation banners on
+> [[wiki-ingestion-pipeline|Wiki Ingestion Pipeline]] /
+> [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]) — consistent
+> with the sibling lesson [[cli-tools-beat-mcp-for-token-efficiency|CLI Tools
+> Beat MCP for Token Efficiency]]. The **architecture pattern stands** (one
+> server, prefix namespaces, services layer, "intelligence lives in the
+> tools"); only the currency of the status table and consumer claims is
+> corrected. All text below retained verbatim (adding ≠ discarding); no
+> maturity promotion.
 
 > [!warning] Ecosystem-membership correction — 2026-12-22
 > Per operator directive 2026-12-21 (verbatim, `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
@@ -186,6 +217,7 @@ Tools:
 - RELATES TO: [[openfleet|OpenFleet]]
 - RELATES TO: [[aicp|AICP]]
 - RELATES TO: [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
+- EVIDENCED BY: [[2026-12-28-mcp-integration-carrier-probe|Ground-truth probe 2026-12-28 — MCP implementation claims, live carrier status]]
 
 ## Backlinks
 
@@ -197,6 +229,7 @@ Tools:
 [[openfleet|OpenFleet]]
 [[aicp|AICP]]
 [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
+[[Ground-truth probe 2026-12-28 — MCP implementation claims, live carrier status]]
 [[agent-orchestration-patterns|Agent Orchestration Patterns]]
 [[cli-tools-beat-mcp-for-token-efficiency|CLI Tools Beat MCP for Token Efficiency]]
 [[context-aware-tool-loading|Context-Aware Tool Loading]]
