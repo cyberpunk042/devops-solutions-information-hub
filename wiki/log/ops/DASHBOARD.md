@@ -4,30 +4,30 @@ type: note
 domain: operations
 status: active
 confidence: high
-created: 2026-12-27T17:43:38-0500
-updated: 2026-12-27T17:43:38-0500
+created: 2026-12-28T06:28:38-0500
+updated: 2026-12-28T06:28:38-0500
 sources: []
 tags: [ops, dashboard, sovereign, backlog]
 ---
 
 # 🧠 Sovereign AI Powerhouse — Live Dashboard
 
-> [!info] Read-only, auto-generated 2026-12-27T17:43:38-0500. Mirrors the CI-locked backlog generators; never edits source. Refreshed by the `ops-dashboard` automation.
+> [!info] Read-only, auto-generated 2026-12-28T06:28:38-0500. Mirrors the CI-locked backlog generators; never edits source. Refreshed by the `ops-dashboard` automation.
 
 ## Summary
 Auto-generated ops dashboard. Host health: **OK**. Knowledge pipeline: 80 of 347 raw sources synthesized. Backlog: 7 of 84 milestones delivered (14,419 distinct R-rows).
 
 ## 🩺 Host health
-🟢 **OK** · updated 2026-12-27T17:43:01-0500
+🟢 **OK** · updated 2026-12-28T06:28:09-0500
 
 | signal | value |
 |---|---|
 | Inference tiers (router/gatewayd/embed) | 200 / 200 / 200 |
 | gpu-oracle (liveness / vram) | ok / 96.0 GB |
 | GPU0 utilization | 0% |
-| Max GPU temp | 38°C |
+| Max GPU temp | 32°C |
 | python3 threads (256-wedge watch) | 186 |
-| Load (1m) | 0.61 |
+| Load (1m) | 0.46 |
 | SAIN-01 Tetragon fence | disarmed (expected) |
 | Agent prompt files | ok |
 | Active alerts | 0 |
@@ -45,7 +45,7 @@ Raw sources captured: **347** · synthesized `src-` pages: **80**
 | transcripts | 24 |
 | dumps | 6 |
 
-> Watcher baseline: 1844 files @ 2026-12-27T10:24:50.863785 (the 24/7 research agent works the gap above this).
+> Watcher baseline: 1862 files @ 2026-12-28T00:39:49.104362 (the 24/7 research agent works the gap above this).
 
 ## 📋 sovereign-os backlog
 **84** milestones · **14,419** distinct R-rows · **7** delivered (8%) · **77** catalogued-only

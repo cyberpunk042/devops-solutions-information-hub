@@ -111,4 +111,5 @@ Every standard the wiki defines must ship with a gold-standard exemplar that pas
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 [[model-methodology-standards|Methodology Standards — What Good Execution Looks Like]]
 [[model-wiki-design|Model — Wiki Design]]
+[[2026-12-28-llm-wiki-standards-ground-truth-probe|Hub-evolve 2026-12-28 ground-truth probe — LLM Wiki Standards page]]
 [[methodology-standards-initiative-honest-assessment|Methodology Standards Initiative — Honest Assessment]]

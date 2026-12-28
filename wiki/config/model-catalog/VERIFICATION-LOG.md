@@ -742,3 +742,27 @@ python3, no venv, 2026-12-28.
 `validate_model_catalog`: PASS, referential integrity clean (**98 models · 59
 real · 27 aspirational · 12 unverified · 37 base-backed**); generated JSON
 regenerated via `python3 -m tools.model_catalog export`.
+
+## 2026-12-28 (hub-evolve lane-5, fourth pass) — GLM-4.7-Flash verified + registered (sovereign-os catalog diff)
+
+Ground-truth diff (sovereign-os `models/catalog.yaml` 92 ids vs hub registry
+98 ids) surfaced `GLM-4.7-Flash`: shipped in the sovereign-os catalog (logic
+tier, vllm, `operator-must-confirm`, operator evaluation 2026-07-19) but with
+zero mentions in the hub registry. HF-API direct probe confirmed the repo live
+(`zai-org/GLM-4.7-Flash`, sha 7dd20894, license:mit, ~546.8K dl / 1865 likes,
+created 2026-01-19; Glm4MoeLite 64-expert top-4, 31.22B params BF16 — matches
+the catalog's parameters_millions and its 2026-07-28 CORRECTION to bf16/58GiB).
+
+Appended registry entry `glm-4.7-flash`, `status: real` = upstream existence
+only (no vault copy, no group/profile bindings, no serving recommendation;
+runtime qualification stays with the operator; no maturity promotion).
+
+Evidence log: `wiki/log/2026-12-28-glm-4-7-flash-hf-verification.md`
+(new page). Method: HF-API direct + raw config probe, system python3/curl,
+no venv, 2026-12-28. Remaining absent entries (Mistral-Ternary-3x-70B,
+DeepSeek-V3-Quant, DeepSeek-R1-Distill-Llama-70B-FP16, three LoRA placeholders)
+noted for a future lane-5 pass — one advance per run.
+
+`validate_model_catalog`: PASS, referential integrity clean (**99 models · 60
+real · 27 aspirational · 12 unverified · 37 base-backed**); generated JSON
+regenerated via `python3 -m tools.model_catalog export`.

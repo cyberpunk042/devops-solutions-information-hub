@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T10:56:05.795128+00:00",
+  "generated": "2026-12-28T11:40:43.936906+00:00",
   "stats": {
-    "pages": 1422,
+    "pages": 1423,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
@@ -46106,6 +46106,39 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-glm-4-7-flash-hf-verification.md",
+      "slug": "log/2026-12-28-glm-4-7-flash-hf-verification",
+      "title": "GLM-4.7-Flash HF-API Verification + Registry Entry (2026-12-28)",
+      "type": "note",
+      "domain": "ai-models",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "model-catalog",
+        "registry-hygiene",
+        "glm",
+        "sovereign-os",
+        "hub-evolve"
+      ],
+      "sources": [
+        {
+          "id": "hf-api-zai-org-glm-4-7-flash",
+          "type": "web",
+          "file": "https://huggingface.co/api/models/zai-org/GLM-4.7-Flash",
+          "title": "HF API \u2014 zai-org/GLM-4.7-Flash model metadata",
+          "ingested": "2026-12-28"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-28-harness-ownership-convergence-carrier-probe.md",
       "slug": "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Harness Ownership Converges Independently Across Projects \u2014 2026-12-28 carrier re-verification: convergence thesis stands, now with a LIVE Rust carrier \u2014 sovereign-os ships sovereign-agent-loop (ReAct control loop with step cap + repeat guard, StopReason enum), wired into gatewayd/chat/runtime/retrieval crates and LIVE-ENABLED on this host (SOVEREIGN_GATEWAY_AGENTIC=1 drop-in, SDD-712); OpenArms/OpenFleet April carriers retired (deprecated 2026-12-21, GitHub 404); loop ownership now also lives inside the model-serving daemon itself, gated two ways",
@@ -46868,8 +46901,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T05:43:38-0500",
-      "updated": "2026-12-28T05:43:38-0500",
+      "created": "2026-12-28T06:28:38-0500",
+      "updated": "2026-12-28T06:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49193,8 +49226,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T05:43:38-0500",
-      "updated": "2026-12-28T05:43:38-0500",
+      "created": "2026-12-28T06:28:38-0500",
+      "updated": "2026-12-28T06:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -89971,7 +90004,7 @@
       "relationship_count": 573
     },
     "ai-models": {
-      "page_count": 61,
+      "page_count": 62,
       "relationship_count": 187
     },
     "wiki-methodology": {
@@ -90621,6 +90654,7 @@
       "log/2026-12-28-ace-music-and-step250-hf-verification",
       "log/2026-12-28-ark-cortex-v3-hf-verification",
       "log/2026-12-28-arkcompact-qwen4-hf-verification",
+      "log/2026-12-28-glm-4-7-flash-hf-verification",
       "sources/src-openaigpt-oss"
     ],
     "ling-2-6-flash": [
@@ -92833,6 +92867,7 @@
       "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
+      "log/2026-12-28-glm-4-7-flash-hf-verification",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
@@ -103692,7 +103727,8 @@
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-28-ace-music-and-step250-hf-verification",
       "log/2026-12-28-ark-cortex-v3-hf-verification",
-      "log/2026-12-28-arkcompact-qwen4-hf-verification"
+      "log/2026-12-28-arkcompact-qwen4-hf-verification",
+      "log/2026-12-28-glm-4-7-flash-hf-verification"
     ],
     "hf-verified": [
       "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe"
@@ -103852,6 +103888,7 @@
       "log/2026-12-28-ace-music-and-step250-hf-verification",
       "log/2026-12-28-ark-cortex-v3-hf-verification",
       "log/2026-12-28-arkcompact-qwen4-hf-verification",
+      "log/2026-12-28-glm-4-7-flash-hf-verification",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
     ],
     "provider-economics": [
@@ -103901,6 +103938,10 @@
     ],
     "arkcompact": [
       "log/2026-12-28-arkcompact-qwen4-hf-verification"
+    ],
+    "glm": [
+      "log/2026-12-28-glm-4-7-flash-hf-verification",
+      "sources/src-aicp-model-ecosystem-full-map-2026-04-24"
     ],
     "harness-ownership": [
       "log/2026-12-28-harness-ownership-convergence-carrier-probe"
@@ -108593,9 +108634,6 @@
       "sources/tools-integration/src-oolong-paper-deep-dive-synth-real-leaderboard-cmu-frontier-fails-128k",
       "sources/tools-integration/src-rlm-empirical-findings-oolong-browsecomp-rlm-qwen3-8b",
       "spine/references/ai-model-provider-harness-decision-matrix-2026"
-    ],
-    "glm": [
-      "sources/src-aicp-model-ecosystem-full-map-2026-04-24"
     ],
     "capability-insurance": [
       "sources/src-aicp-perspective-ai-infrastructure-decision-2026-04-24"

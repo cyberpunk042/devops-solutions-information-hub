@@ -150,6 +150,7 @@ Cross-referencing `Context-Aware Tool Loading` and `CLI Tools Beat MCP for Token
 [[wiki-first-with-lightrag-upgrade-path|Decision — Wiki-First with LightRAG Upgrade Path]]
 [[four-project-ecosystem|Four-Project Ecosystem]]
 [[graph-enhanced-retrieval-bridges-wiki-and-vector-search|Graph-Enhanced Retrieval Bridges Wiki Navigation and Vector Search]]
+[[2026-12-28-multi-stage-ingestion-carrier-probe|Ground-truth probe 2026-12-28 (hub-evolve) — Lesson: Multi-Stage Ingestion Beats Single-Pass Processing vs live carriers: April claims re-verified against 2026-12-28 ground truth — post-chain live (6 steps, 0-error gate, 1414 pages, 4883 typed edges from 783 pages), 'cycle not step' operating as the hub's actual evolution doctrine; v2 extensions NOT implemented in code (entity extraction = agent behavior, no tools/ code); OpenFleet FEEDS INTO edge historical (project retired)]]
 [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]
 [[llm-maintained-wikis-outperform-static-documentation|LLM-Maintained Wikis Outperform Static Documentation]]
 [[multi-stage-ingestion-beats-single-pass|Multi-Stage Ingestion Beats Single-Pass Processing]]

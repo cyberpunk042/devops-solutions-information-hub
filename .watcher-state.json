@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T10:24:50.863785",
+  "timestamp": "2026-12-28T00:39:49.104362",
   "snapshot": {
     "raw/articles/121-suricatayaml-mdash-suricata-900-dev-documentation.md": {
       "mtime": 1787263288.4213932,
@@ -1458,7 +1458,7 @@
       "size": 1712
     },
     "wiki/backlog/_index.md": {
-      "mtime": 1798382438.345871,
+      "mtime": 1798433746.2634501,
       "size": 8895
     },
     "wiki/backlog/epics/milestone-sain01/e100-hardware-foundation.md": {
@@ -1586,8 +1586,8 @@
       "size": 6130
     },
     "wiki/backlog/epics/pre-milestone/E006-standards-by-example.md": {
-      "mtime": 1787263288.4537582,
-      "size": 5514
+      "mtime": 1798428380.532756,
+      "size": 5636
     },
     "wiki/backlog/epics/pre-milestone/E007-openrouter-deadline-de-risk.md": {
       "mtime": 1787263288.4537582,
@@ -1654,7 +1654,7 @@
       "size": 13748
     },
     "wiki/backlog/modules/_index.md": {
-      "mtime": 1798382438.3964987,
+      "mtime": 1798433746.3138423,
       "size": 7533
     },
     "wiki/backlog/modules/e007-m002-harness-interactive-validation.md": {
@@ -1974,7 +1974,7 @@
       "size": 4990
     },
     "wiki/backlog/tasks/_index.md": {
-      "mtime": 1798382438.3682864,
+      "mtime": 1798433746.2856855,
       "size": 5867
     },
     "wiki/comparisons/_index.md": {
@@ -2054,8 +2054,8 @@
       "size": 21633
     },
     "wiki/config/contribution-policy.yaml": {
-      "mtime": 1787263288.4573386,
-      "size": 8105
+      "mtime": 1798387806.0870206,
+      "size": 8697
     },
     "wiki/config/domain-profiles/infrastructure.yaml": {
       "mtime": 1787263288.457369,
@@ -2082,8 +2082,8 @@
       "size": 2522
     },
     "wiki/config/mcp-runtime-values.yaml": {
-      "mtime": 1787263288.457444,
-      "size": 5165
+      "mtime": 1798387803.14001,
+      "size": 6602
     },
     "wiki/config/methodology-profiles/README.md": {
       "mtime": 1787263288.457444,
@@ -2154,8 +2154,8 @@
       "size": 3754
     },
     "wiki/config/sister-projects.yaml": {
-      "mtime": 1798301511.743298,
-      "size": 22342
+      "mtime": 1798398631.0362186,
+      "size": 23293
     },
     "wiki/config/templates/comparison.md": {
       "mtime": 1787263288.4581935,
@@ -2386,8 +2386,8 @@
       "size": 9992
     },
     "wiki/decisions/02_validated/tools/polling-vs-event-driven-change-detection.md": {
-      "mtime": 1787263288.4600165,
-      "size": 12840
+      "mtime": 1798385147.8159091,
+      "size": 14687
     },
     "wiki/decisions/_index.md": {
       "mtime": 1797543456.2705643,
@@ -2430,8 +2430,8 @@
       "size": 4637
     },
     "wiki/domains/ai-agents/orchestration/agent-orchestration-patterns.md": {
-      "mtime": 1798360781.138989,
-      "size": 15908
+      "mtime": 1798406791.1728938,
+      "size": 20270
     },
     "wiki/domains/ai-agents/orchestration/harness-engineering.md": {
       "mtime": 1798360781.1404207,
@@ -2578,8 +2578,8 @@
       "size": 10718
     },
     "wiki/domains/cross-domain/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis.md": {
-      "mtime": 1798379840.3011017,
-      "size": 58351
+      "mtime": 1798433730.4977612,
+      "size": 59489
     },
     "wiki/domains/cross-domain/integration/ai-methodology-consumption-guide.md": {
       "mtime": 1797879912.89509,
@@ -2906,8 +2906,8 @@
       "size": 15043
     },
     "wiki/ecosystem/project_profiles/devops-control-plane/identity-profile.md": {
-      "mtime": 1797977108.859221,
-      "size": 12207
+      "mtime": 1798398635.2572339,
+      "size": 13176
     },
     "wiki/ecosystem/project_profiles/openarms/identity-profile.md": {
       "mtime": 1797867952.4091249,
@@ -2958,8 +2958,8 @@
       "size": 26879
     },
     "wiki/lessons/01_drafts/audit-numbers-age-fast-rebaseline-before-execute.md": {
-      "mtime": 1787263288.4664133,
-      "size": 7432
+      "mtime": 1798401335.8661351,
+      "size": 7592
     },
     "wiki/lessons/01_drafts/audit-on-distillation-discipline-when-promoting-a-bug-class-to-lesson-layer-audit-codebase-immediately.md": {
       "mtime": 1787263288.4664133,
@@ -2994,24 +2994,24 @@
       "size": 25229
     },
     "wiki/lessons/01_drafts/contributed/boilerplate-skill-anti-pattern-at-scale-47pct-aicps-78-ski.md": {
-      "mtime": 1797545269.1896968,
-      "size": 11199
+      "mtime": 1798401335.8815508,
+      "size": 13433
     },
     "wiki/lessons/01_drafts/contributed/context-depth-must-vary-per-task-type-not-per-project.md": {
-      "mtime": 1787263288.4670978,
-      "size": 10978
+      "mtime": 1798404105.6051595,
+      "size": 13239
     },
     "wiki/lessons/01_drafts/contributed/defense-layer-progression-is-expensive.md": {
-      "mtime": 1787263288.4670978,
-      "size": 12385
+      "mtime": 1798409438.7037737,
+      "size": 14803
     },
     "wiki/lessons/01_drafts/contributed/first-consumer-integration-reveals-systematic-gaps-between-k.md": {
       "mtime": 1798271795.4687011,
       "size": 5883
     },
     "wiki/lessons/01_drafts/contributed/mandatory-without-verification-is-not-enforced.md": {
-      "mtime": 1787263288.4670978,
-      "size": 11203
+      "mtime": 1798412229.7492938,
+      "size": 13550
     },
     "wiki/lessons/01_drafts/contributed/per-task-cost-grows-monotonically-across-multi-task-runs.md": {
       "mtime": 1787263288.4670978,
@@ -3082,8 +3082,8 @@
       "size": 18970
     },
     "wiki/lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive.md": {
-      "mtime": 1787263288.467369,
-      "size": 11676
+      "mtime": 1798431122.233233,
+      "size": 14402
     },
     "wiki/lessons/01_drafts/p5-candidate-defense-in-depth-required-for-cross-cutting-failure-modes-hypothesis.md": {
       "mtime": 1787263288.467369,
@@ -3122,8 +3122,8 @@
       "size": 11768
     },
     "wiki/lessons/02_synthesized/anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence.md": {
-      "mtime": 1798379840.4752874,
-      "size": 41863
+      "mtime": 1798433766.6975837,
+      "size": 42927
     },
     "wiki/lessons/02_synthesized/contributed/agents-take-small-unauthorized-scope-expansions-when-the-cha.md": {
       "mtime": 1787263288.468684,
@@ -3150,12 +3150,12 @@
       "size": 10250
     },
     "wiki/lessons/03_validated/context-engineering/context-compaction-is-a-reset-event.md": {
-      "mtime": 1797545269.2481844,
-      "size": 8894
+      "mtime": 1798414836.1521235,
+      "size": 11919
     },
     "wiki/lessons/03_validated/context-engineering/context-management-is-primary-productivity-lever.md": {
-      "mtime": 1787263288.4690204,
-      "size": 9341
+      "mtime": 1798417525.6167102,
+      "size": 12719
     },
     "wiki/lessons/03_validated/context-engineering/structured-context-is-proto-programming-for-ai-agents.md": {
       "mtime": 1797858558.5820396,
@@ -3170,16 +3170,16 @@
       "size": 8082
     },
     "wiki/lessons/03_validated/enforcement-compliance/enforcement-must-be-mindful-hard-blocks-need-justified-bypass.md": {
-      "mtime": 1797707298.922728,
-      "size": 13183
+      "mtime": 1798420200.5888653,
+      "size": 15666
     },
     "wiki/lessons/03_validated/enforcement-compliance/harness-ownership-converges-independently-across-projects.md": {
-      "mtime": 1787263288.469234,
-      "size": 10433
+      "mtime": 1798422987.1718833,
+      "size": 13339
     },
     "wiki/lessons/03_validated/enforcement-compliance/infrastructure-enforcement-proves-instructions-fail.md": {
-      "mtime": 1797707298.9252222,
-      "size": 12528
+      "mtime": 1798425645.531873,
+      "size": 15522
     },
     "wiki/lessons/03_validated/enforcement-compliance/refine-triggers-not-revoke-permissions-when-fixing-overzealous-rules.md": {
       "mtime": 1787263288.469234,
@@ -4414,8 +4414,8 @@
       "size": 3852
     },
     "wiki/log/2026-12-26-three-lines-defense-live-carrier-probe.md": {
-      "mtime": 1798323104.4600487,
-      "size": 6369
+      "mtime": 1798409439.070302,
+      "size": 6760
     },
     "wiki/log/2026-12-26-tier-context-depth-live-instance-probe.md": {
       "mtime": 1798304171.4861517,
@@ -4425,9 +4425,41 @@
       "mtime": 1798331164.569094,
       "size": 4420
     },
+    "wiki/log/2026-12-27-adapters-never-raise-carrier-probe.md": {
+      "mtime": 1798395974.952587,
+      "size": 9969
+    },
     "wiki/log/2026-12-27-artifact-system-decisions-staleness-probe.md": {
       "mtime": 1798347334.0057516,
       "size": 5054
+    },
+    "wiki/log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe.md": {
+      "mtime": 1798401390.2771895,
+      "size": 4403
+    },
+    "wiki/log/2026-12-27-context-compaction-reset-event-carrier-probe.md": {
+      "mtime": 1798414804.3102007,
+      "size": 10021
+    },
+    "wiki/log/2026-12-27-context-depth-task-type-ground-truth-probe.md": {
+      "mtime": 1798404030.9874508,
+      "size": 8418
+    },
+    "wiki/log/2026-12-27-context-management-primary-lever-carrier-probe.md": {
+      "mtime": 1798417493.7454708,
+      "size": 8152
+    },
+    "wiki/log/2026-12-27-cost-optimization-stack-carrier-probe.md": {
+      "mtime": 1798390510.674739,
+      "size": 5782
+    },
+    "wiki/log/2026-12-27-dcp-registry-hygiene-probe.md": {
+      "mtime": 1798398627.6932065,
+      "size": 4864
+    },
+    "wiki/log/2026-12-27-defense-layer-progression-carrier-probe.md": {
+      "mtime": 1798409439.0792353,
+      "size": 6831
     },
     "wiki/log/2026-12-27-execution-mode-edge-cases-config-carrier-probe.md": {
       "mtime": 1798352813.4043987,
@@ -4440,6 +4472,10 @@
     "wiki/log/2026-12-27-hooks-design-carrier-probe.md": {
       "mtime": 1798371611.7004642,
       "size": 7322
+    },
+    "wiki/log/2026-12-27-mandatory-without-verification-carrier-probe.md": {
+      "mtime": 1798412200.2132137,
+      "size": 6798
     },
     "wiki/log/2026-12-27-mcp-vs-cli-carrier-probe.md": {
       "mtime": 1798366246.386908,
@@ -4457,6 +4493,10 @@
       "mtime": 1798374409.6267135,
       "size": 8994
     },
+    "wiki/log/2026-12-27-mindful-enforcement-bypass-carrier-probe.md": {
+      "mtime": 1798420237.713995,
+      "size": 4999
+    },
     "wiki/log/2026-12-27-ollama-cloud-pricing-structure-probe.md": {
       "mtime": 1798344663.1941001,
       "size": 6515
@@ -4464,6 +4504,10 @@
     "wiki/log/2026-12-27-per-role-command-design-carrier-probe.md": {
       "mtime": 1798382430.1356661,
       "size": 8714
+    },
+    "wiki/log/2026-12-27-polling-vs-event-driven-carrier-probe.md": {
+      "mtime": 1798385161.2804978,
+      "size": 7224
     },
     "wiki/log/2026-12-27-quality-tier-indicators-live-carrier-probe.md": {
       "mtime": 1798350262.2563,
@@ -4481,13 +4525,29 @@
       "mtime": 1798363539.126279,
       "size": 7513
     },
+    "wiki/log/2026-12-28-harness-ownership-convergence-carrier-probe.md": {
+      "mtime": 1798422951.2410738,
+      "size": 9399
+    },
+    "wiki/log/2026-12-28-infrastructure-enforcement-carrier-status-probe.md": {
+      "mtime": 1798425614.699234,
+      "size": 8308
+    },
+    "wiki/log/2026-12-28-llm-wiki-standards-ground-truth-probe.md": {
+      "mtime": 1798428381.2897534,
+      "size": 3730
+    },
+    "wiki/log/2026-12-28-overcorrection-binary-fix-carrier-probe.md": {
+      "mtime": 1798431095.4507496,
+      "size": 7729
+    },
     "wiki/log/5-candidate-behavioral-failure-detection-rules-from-openflee.md": {
       "mtime": 1787263288.478369,
       "size": 5882
     },
     "wiki/log/_index.md": {
-      "mtime": 1798382438.6065009,
-      "size": 112165
+      "mtime": 1798433746.5393012,
+      "size": 120240
     },
     "wiki/log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p.md": {
       "mtime": 1787263288.478369,
@@ -4530,8 +4590,8 @@
       "size": 3396
     },
     "wiki/log/ops/DASHBOARD.md": {
-      "mtime": 1798384418.5081103,
-      "size": 3667
+      "mtime": 1798435718.7811885,
+      "size": 3669
     },
     "wiki/log/ops/DIGEST.md": {
       "mtime": 1798376401.590505,
@@ -4698,8 +4758,12 @@
       "size": 30418
     },
     "wiki/log/ops/health-2026-12-27.md": {
-      "mtime": 1798384976.703834,
-      "size": 13619
+      "mtime": 1798433886.2753289,
+      "size": 30417
+    },
+    "wiki/log/ops/health-2026-12-28.md": {
+      "mtime": 1798436286.326083,
+      "size": 1563
     },
     "wiki/log/ops/reports/ALERT-cleared-2026-12-03T150242.md": {
       "mtime": 1796328878.7428699,
@@ -4862,8 +4926,12 @@
       "size": 3667
     },
     "wiki/log/ops/reports/dashboard-2026-12-27.md": {
-      "mtime": 1798384418.5081928,
-      "size": 3667
+      "mtime": 1798433918.7709744,
+      "size": 3669
+    },
+    "wiki/log/ops/reports/dashboard-2026-12-28.md": {
+      "mtime": 1798435718.781267,
+      "size": 3669
     },
     "wiki/log/ops/reports/digest-2026-12-09.md": {
       "mtime": 1796839029.3522968,
@@ -5038,8 +5106,8 @@
       "size": 7602
     },
     "wiki/manifest.json": {
-      "mtime": 1798385057.111123,
-      "size": 4734870
+      "mtime": 1798436353.0293262,
+      "size": 4822213
     },
     "wiki/openclaw-command-center.md": {
       "mtime": 1797545269.5627346,
@@ -5066,8 +5134,8 @@
       "size": 22637
     },
     "wiki/patterns/01_drafts/agent-execution-cost-optimization-stack.md": {
-      "mtime": 1787263288.485714,
-      "size": 7004
+      "mtime": 1798390541.3870182,
+      "size": 9442
     },
     "wiki/patterns/01_drafts/aidlc-sdlc-integration-pattern-13-gate-pipeline-mapped-to-canonical-stages-and-methodology-engine.md": {
       "mtime": 1787263288.485714,
@@ -5406,8 +5474,8 @@
       "size": 20107
     },
     "wiki/patterns/02_synthesized/adapters-never-raise-failure-as-data-at-integration-boundaries.md": {
-      "mtime": 1797673068.9774163,
-      "size": 17360
+      "mtime": 1798396005.7400687,
+      "size": 19426
     },
     "wiki/patterns/02_synthesized/second-brain-observer-pattern-extracting-learnings-from-live-sister-project-sessions.md": {
       "mtime": 1787263288.4895537,
@@ -5458,8 +5526,8 @@
       "size": 8732
     },
     "wiki/patterns/03_validated/enforcement/three-lines-of-defense-immune-system-for-agent-quality.md": {
-      "mtime": 1798323092.5404434,
-      "size": 19376
+      "mtime": 1798409439.323271,
+      "size": 19767
     },
     "wiki/patterns/03_validated/knowledge/claude-md-structural-patterns.md": {
       "mtime": 1797669473.301564,
@@ -5474,8 +5542,8 @@
       "size": 15932
     },
     "wiki/patterns/03_validated/knowledge/tier-based-context-depth-trust-earned-through-approval-rates.md": {
-      "mtime": 1798304120.6369793,
-      "size": 14350
+      "mtime": 1798393042.029868,
+      "size": 17158
     },
     "wiki/patterns/03_validated/knowledge/validation-matrix-test-suite-for-context-injection.md": {
       "mtime": 1787263288.490369,
@@ -5622,8 +5690,12 @@
       "size": 6429
     },
     "wiki/sources/_index.md": {
-      "mtime": 1798360761.0364642,
-      "size": 118156
+      "mtime": 1798427216.926451,
+      "size": 118516
+    },
+    "wiki/sources/ai-agents/src-artemgetmannclaude-slash-commands.md": {
+      "mtime": 1798427258.1289618,
+      "size": 7454
     },
     "wiki/sources/ai-agents/src-building-effective-ai-agents-anthropic.md": {
       "mtime": 1797617198.163055,
@@ -6554,8 +6626,8 @@
       "size": 8606
     },
     "wiki/sources/src-openaigpt-oss.md": {
-      "mtime": 1798304914.0168476,
-      "size": 12677
+      "mtime": 1798433767.6291156,
+      "size": 13882
     },
     "wiki/sources/src-openarms-lesson-clean-win-scope-expansion.md": {
       "mtime": 1797674818.8509207,
@@ -7294,8 +7366,8 @@
       "size": 14757
     },
     "wiki/spine/standards/model-standards/model-llm-wiki-standards.md": {
-      "mtime": 1797755855.2892184,
-      "size": 37984
+      "mtime": 1798428382.1292045,
+      "size": 41554
     },
     "wiki/spine/standards/model-standards/model-methodology-standards.md": {
       "mtime": 1797755855.2904058,
@@ -7378,5 +7450,330 @@
       "size": 6034
     }
   },
-  "last_events": []
+  "last_events": [
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-adapters-never-raise-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103705"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103720"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-context-compaction-reset-event-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103721"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-context-depth-task-type-ground-truth-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103722"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-context-management-primary-lever-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103722"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-cost-optimization-stack-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103723"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-dcp-registry-hygiene-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103724"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-defense-layer-progression-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103724"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-mandatory-without-verification-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103725"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-mindful-enforcement-bypass-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103725"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-27-polling-vs-event-driven-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103726"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-28-harness-ownership-convergence-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103726"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-28-infrastructure-enforcement-carrier-status-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103727"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-28-llm-wiki-standards-ground-truth-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103727"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/2026-12-28-overcorrection-binary-fix-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103728"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/ops/health-2026-12-28.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103728"
+    },
+    {
+      "type": "created",
+      "path": "wiki/log/ops/reports/dashboard-2026-12-28.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.103728"
+    },
+    {
+      "type": "created",
+      "path": "wiki/sources/ai-agents/src-artemgetmannclaude-slash-commands.md",
+      "category": "wiki-source",
+      "timestamp": "2026-12-28T00:39:49.103729"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/backlog/_index.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104117"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/backlog/epics/pre-milestone/E006-standards-by-example.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104124"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/backlog/modules/_index.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104127"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/backlog/tasks/_index.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104140"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/config/contribution-policy.yaml",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104144"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/config/mcp-runtime-values.yaml",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104146"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/config/sister-projects.yaml",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104149"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/decisions/02_validated/tools/polling-vs-event-driven-change-detection.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104159"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/domains/ai-agents/orchestration/agent-orchestration-patterns.md",
+      "category": "wiki-page",
+      "timestamp": "2026-12-28T00:39:49.104161"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/domains/cross-domain/custom-tailored-senior-engineer-tier-model-group-with-recreated-intelligence-layer-research-synthesis.md",
+      "category": "wiki-page",
+      "timestamp": "2026-12-28T00:39:49.104167"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/ecosystem/project_profiles/devops-control-plane/identity-profile.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104178"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/01_drafts/audit-numbers-age-fast-rebaseline-before-execute.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104181"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/01_drafts/contributed/boilerplate-skill-anti-pattern-at-scale-47pct-aicps-78-ski.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104183"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/01_drafts/contributed/context-depth-must-vary-per-task-type-not-per-project.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104184"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/01_drafts/contributed/defense-layer-progression-is-expensive.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104184"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/01_drafts/contributed/mandatory-without-verification-is-not-enforced.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104185"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104188"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/02_synthesized/anti-vendor-lock-in-is-an-empirical-claim-when-every-stack-layer-has-paper-evidence.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104190"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/03_validated/context-engineering/context-compaction-is-a-reset-event.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104192"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/03_validated/context-engineering/context-management-is-primary-productivity-lever.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104192"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/03_validated/enforcement-compliance/enforcement-must-be-mindful-hard-blocks-need-justified-bypass.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104194"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/03_validated/enforcement-compliance/harness-ownership-converges-independently-across-projects.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104194"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/lessons/03_validated/enforcement-compliance/infrastructure-enforcement-proves-instructions-fail.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104195"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/log/2026-12-26-three-lines-defense-live-carrier-probe.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104239"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/log/_index.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104242"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/log/ops/DASHBOARD.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104245"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/log/ops/health-2026-12-27.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104251"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/log/ops/reports/dashboard-2026-12-27.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104257"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/manifest.json",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104263"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/patterns/01_drafts/agent-execution-cost-optimization-stack.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104264"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/patterns/02_synthesized/adapters-never-raise-failure-as-data-at-integration-boundaries.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104276"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/patterns/03_validated/enforcement/three-lines-of-defense-immune-system-for-agent-quality.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104278"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/patterns/03_validated/knowledge/tier-based-context-depth-trust-earned-through-approval-rates.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104279"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/sources/_index.md",
+      "category": "wiki-source",
+      "timestamp": "2026-12-28T00:39:49.104285"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/sources/src-openaigpt-oss.md",
+      "category": "wiki-source",
+      "timestamp": "2026-12-28T00:39:49.104316"
+    },
+    {
+      "type": "modified",
+      "path": "wiki/spine/standards/model-standards/model-llm-wiki-standards.md",
+      "category": "wiki-meta",
+      "timestamp": "2026-12-28T00:39:49.104344"
+    }
+  ]
 }

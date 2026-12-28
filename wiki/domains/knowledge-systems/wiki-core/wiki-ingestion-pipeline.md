@@ -175,6 +175,7 @@ Cross-referencing `Knowledge Evolution Pipeline` and `WSL2 Development Patterns`
 [[context-aware-tool-loading|Context-Aware Tool Loading]]
 [[mcp-vs-cli-for-tool-integration|Decision — MCP vs CLI for Tool Integration]]
 [[obsidian-vs-notebooklm-as-knowledge-interface|Decision — Obsidian vs NotebookLM as Knowledge Interface]]
+[[2026-12-28-multi-stage-ingestion-carrier-probe|Ground-truth probe 2026-12-28 (hub-evolve) — Lesson: Multi-Stage Ingestion Beats Single-Pass Processing vs live carriers: April claims re-verified against 2026-12-28 ground truth — post-chain live (6 steps, 0-error gate, 1414 pages, 4883 typed edges from 783 pages), 'cycle not step' operating as the hub's actual evolution doctrine; v2 extensions NOT implemented in code (entity extraction = agent behavior, no tools/ code); OpenFleet FEEDS INTO edge historical (project retired)]]
 [[infrastructure-must-be-reproducible-not-manual|Infrastructure Must Be Reproducible, Not Manual]]
 [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]
 [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
