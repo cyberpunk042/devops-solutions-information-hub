@@ -9,12 +9,42 @@ status: synthesized
 confidence: authoritative
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-11
-sources: []
+updated: 2026-12-28
+last_reviewed: 2026-12-28
+sources:
+  - id: hub-evolve-ground-truth-2026-12-28
+    type: note
+    file: wiki/log/2026-12-28-llm-wiki-standards-ground-truth-probe.md
+    title: Hub-evolve 2026-12-28 ground-truth probe of verifiable counts/paths/claims on this page
+    ingested: 2026-12-28
+  - id: e012-template-fix-fda18d4
+    type: note
+    file: wiki/config/templates/lesson.md
+    title: E012 template duplicate-section fixes verified present (commit fda18d4)
+    ingested: 2026-12-28
 tags: [standards, quality, examples, wiki-model, best-practices, gold-standard]
 ---
 
 # LLM Wiki Standards — What Good Looks Like
+
+> [!warning] Ground-truth re-verification — 2026-12-28 (hub-evolve, read-only probe)
+> This April page's normative content still holds, but its embedded COUNTS, PATHS,
+> and two ANTI-PATTERN entries had drifted from ground truth. Re-verified this run
+> (evidence log `wiki/log/2026-12-28-llm-wiki-standards-ground-truth-probe.md`):
+>
+> | Claim (April) | Ground truth (2026-12-28) | Disposition |
+> |---|---|---|
+> | lesson.md template has `## Evidence` heading twice | **FIXED** — single occurrence at line 49 (commit fda18d4 "fix: E012 — lesson.md and reference.md template duplicate-section bugs"); grep-verified | Anti-pattern entry superseded below |
+> | reference.md has HTML-comment example AND live example section outside comments | **FIXED** — single `EXAMPLE:` block, fully inside comments (same commit fda18d4) | Superseded below |
+> | Lesson exemplar path `wiki/lessons/cli-tools-beat-mcp-for-token-efficiency.md` | Moved to `wiki/lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency.md` (maturity-tier reorg); wikilink still resolves but `lesson-page-standards.md` frontmatter cites the stale raw path | Surfaced for a standards-page follow-up edit; not mutated here |
+> | Exemplar line counts: methodology-framework 347 · cli-tools lesson 122 · mcp-vs-cli decision 121 · src-context-mode 254 · adoption-guide 325 | Now: 465 · 158 · 175 · 283 · 348 (companion methodology-adoption-guide: 488) | April snapshot retained as history; quality bars unchanged |
+> | "16 pages have Quick Start callouts as of 2026-04-14" | 24 pages carry `AI Quick Start` blocks now (grep, 2026-12-28) | Dated snapshot; adoption grew |
+> | 18 page-type templates + 7 methodology templates | **CONFIRMED** — 18 `.md` in `wiki/config/templates/`, 7 in `templates/methodology/` | Accurate |
+> | `wiki/config/artifact-types.yaml` content thresholds | **CONFIRMED** — file present | Accurate |
+>
+> All April text below is retained verbatim (adding ≠ discarding); the two stale
+> anti-pattern bullets are annotated in place with dated FIX banners, not deleted.
+> No maturity promotion performed.
 
 > [!tip] AI Quick Start — What You Do With This Page
 >
@@ -104,8 +134,19 @@ The summaries below are quick reference. For full quality bars, common failures,
 >
 > **Anti-patterns observed in the corpus** (flagged for E012 cleanup):
 >
-> - `wiki/config/templates/lesson.md` — has `## Evidence` heading twice (once at line 33 with HTML comment, once at line 83 with live example callout). Scaffolds to a page with duplicate headers.
-> - `wiki/config/templates/reference.md` — has HTML-comment example AND live example section outside comments. Same risk: duplicate or conflicting structure on scaffold.
+> **STATUS UPDATE — 2026-12-28: both anti-patterns below are FIXED.** Commit fda18d4
+> ("fix: E012 — lesson.md and reference.md template duplicate-section bugs") resolved
+> both. Re-verified this run: `lesson.md` has exactly one `## Evidence` heading
+> (line 49); `reference.md` has one `EXAMPLE:` block fully inside an HTML comment.
+> Bullets retained verbatim — they describe the PRE-fix state.
+>
+> - `wiki/config/templates/lesson.md` — has `## Evidence` heading twice (once at line 33 with HTML comment, once at line 83 with live example callout). Scaffolds to a page with duplicate headers. **(FIXED — verified 2026-12-28, commit fda18d4)**
+> - `wiki/config/templates/reference.md` — has HTML-comment example AND live example section outside comments. Same risk: duplicate or conflicting structure on scaffold. **(FIXED — verified 2026-12-28, commit fda18d4)**
+>
+> **Exemplar-count drift note — 2026-12-28:** every gold-standard exemplar has grown
+> since this page was written (see the re-verification table at the top). Line/
+> relationship counts in the Gold Standard sections are the April exemplification
+> snapshot, retained as history; the QUALITY BAR each section defines is unchanged.
 >
 > **Gold-standard template examples:**
 > - [decision.md](wiki/config/templates/decision.md) — rich `EXAMPLE:` blocks inside HTML comments for every section. Concrete names (MCP vs CLI decision, work hierarchy decision) drawn from real wiki pages. No duplicate sections.
@@ -403,6 +444,7 @@ What makes it the standard:
 [[evolution-page-standards|Evolution Page Standards]]
 [[model-knowledge-evolution-standards|Evolution Standards — What Good Knowledge Promotion Looks Like]]
 [[model-skills-commands-hooks-standards|Extension Standards — What Good Skills, Commands, and Hooks Look Like]]
+[[2026-12-28-llm-wiki-standards-ground-truth-probe|Hub-evolve 2026-12-28 ground-truth probe — LLM Wiki Standards page]]
 [[learning-path-page-standards|Learning Path Page Standards]]
 [[methodology-fundamentals|Learning Path — Methodology Fundamentals]]
 [[lesson-page-standards|Lesson Page Standards]]
