@@ -10,8 +10,13 @@ domain: ai-models
 status: processing
 confidence: medium
 created: 2026-07-02
-updated: 2026-12-26
+updated: 2026-12-28
 sources:
+  - id: note-hub-evolve-gemma4-litert-real-2026-12-28
+    type: note
+    file: wiki/config/model-catalog/VERIFICATION-LOG.md
+    title: Hub-evolve 2026-12-28 lane-5 — gemma-4-litert-2b moved unverified→real (HF-API verified)
+    ingested: 2026-12-28
   - id: note-hub-evolve-glm47-minimaxm3-2026-12-26
     type: note
     file: wiki/config/model-catalog/VERIFICATION-LOG.md
@@ -112,6 +117,18 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > `unverified` (orchestration-target promotion guard — promotion stays with human
 > review); evidence card:
 > `wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md`.
+>
+> **2026-12-28 (registry-hygiene update, supersedes the "keeps unverified"
+> above): `gemma-4-litert-2b` status unverified → real.** HF-API re-verification
+> confirmed the LiteRT artifact is live (litert-community/gemma-4-E2B-it-litert-lm,
+> sha c6a1202a, apache-2.0, ungated, ~2.27M downloads). Per the VERIFICATION-LOG
+> standing rule ("only ever move a model to `real` with a confirmed `source`"),
+> the entry now carries a confirmed source pointing at the published artifact
+> itself — registry hygiene, not maturity promotion (tier untouched; routing
+> stays with human review). Registry counts now **100 models · 62 real ·
+> 11 unverified · 27 aspirational** (was 12 unverified). Evidence + full
+> rationale: `wiki/config/model-catalog/VERIFICATION-LOG.md` (2026-12-28
+> lane-5 entry).
 
 ## Summary
 

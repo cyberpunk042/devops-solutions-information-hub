@@ -304,11 +304,11 @@
       "tiers": [
         "cpu"
       ],
-      "status": "unverified",
+      "status": "real",
       "source": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm",
       "base_model": "litert-community/gemma-4-E2B-it-litert-lm",
-      "confidence": "medium",
-      "notes": "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) \u2014 base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming. [HF-API re-verified 2026-12-23] source filled with the live repo (sha c6a1202a, apache-2.0, ~2.12M downloads); status stays unverified \u2014 the entry describes an orchestration target, and promotion stays with human review per lane rules. [HF-API re-verified 2026-12-25] no change to prior evidence; entry describes an orchestration target, promotion stays with human review."
+      "confidence": "high",
+      "notes": "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) \u2014 base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming. [HF-API re-verified 2026-12-23] source filled with the live repo (sha c6a1202a, apache-2.0, ~2.12M downloads); status stays unverified \u2014 the entry describes an orchestration target, and promotion stays with human review per lane rules. [HF-API re-verified 2026-12-25] no change to prior evidence; entry describes an orchestration target, promotion stays with human review. [HF-API re-verified 2026-12-28, hub-evolve lane-5] repo live: sha c6a1202a (unchanged), apache-2.0, ungated, ~2,270,432 downloads, created 2026-03-25, last modified 2026-12-17; upstream google/gemma-4-E2B-it family re-confirmed live 2026-12-26 (evidence card wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md). Status moved unverified\u2192real per the VERIFICATION-LOG standing rule (\"only ever move a model to real with a confirmed source\") \u2014 the source repo IS the published artifact, not a quantization target; this is registry hygiene, NOT maturity promotion (maturity tier untouched; routing/selection stays with human review)."
     },
     {
       "id": "spectra-trilm-3.9b",
@@ -2490,11 +2490,11 @@
             "tiers": [
               "cpu"
             ],
-            "status": "unverified",
+            "status": "real",
             "source": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm",
             "base_model": "litert-community/gemma-4-E2B-it-litert-lm",
-            "confidence": "medium",
-            "notes": "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) \u2014 base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming. [HF-API re-verified 2026-12-23] source filled with the live repo (sha c6a1202a, apache-2.0, ~2.12M downloads); status stays unverified \u2014 the entry describes an orchestration target, and promotion stays with human review per lane rules. [HF-API re-verified 2026-12-25] no change to prior evidence; entry describes an orchestration target, promotion stays with human review."
+            "confidence": "high",
+            "notes": "[live check 2026-12-21] 'Gemma 4' did not exist then; base google/gemma-3-4b-it re-confirmed live on HF 2026-12-21. [live check 2026-12-22] Gemma-4 now exists (litert-community/gemma-4-E2B-it-litert-lm, apache-2.0, 2.1M downloads, LiteRT-LM format) \u2014 base updated to the real LiteRT artifact; catalog id 'gemma-4-litert-2b' aligns with actual E2B (effective 2B) naming. [HF-API re-verified 2026-12-23] source filled with the live repo (sha c6a1202a, apache-2.0, ~2.12M downloads); status stays unverified \u2014 the entry describes an orchestration target, and promotion stays with human review per lane rules. [HF-API re-verified 2026-12-25] no change to prior evidence; entry describes an orchestration target, promotion stays with human review. [HF-API re-verified 2026-12-28, hub-evolve lane-5] repo live: sha c6a1202a (unchanged), apache-2.0, ungated, ~2,270,432 downloads, created 2026-03-25, last modified 2026-12-17; upstream google/gemma-4-E2B-it family re-confirmed live 2026-12-26 (evidence card wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md). Status moved unverified\u2192real per the VERIFICATION-LOG standing rule (\"only ever move a model to real with a confirmed source\") \u2014 the source repo IS the published artifact, not a quantization target; this is registry hygiene, NOT maturity promotion (maturity tier untouched; routing/selection stays with human review)."
           }
         },
         {

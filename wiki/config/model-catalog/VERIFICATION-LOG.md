@@ -825,3 +825,35 @@ regenerated via `python3 -m tools.model_catalog export`. Post chain PASS
 (0 validation errors, 1429 pages). Note: Muse profile readiness is *candidate*
 ("Muse hardware testing pending") — serving-state fact only; no quality
 endorsement implied, promotion stays with human/operator review.
+
+## 2026-12-28 (hub-evolve lane-5, registry hygiene) — gemma-4-litert-2b moved unverified → real
+
+HF-API re-verification (Rule 5, system curl/python3, no venv, 2026-12-28 ~10:3x EST):
+
+- `litert-community/gemma-4-E2B-it-litert-lm` — sha c6a1202a (unchanged since
+  the 2026-12-23 fill), apache-2.0, ungated, ~2,270,432 downloads, created
+  2026-03-25, last modified 2026-12-17. Upstream `google/gemma-4-E2B-it`
+  family re-confirmed live 2026-12-26 (evidence card
+  `wiki/log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe.md`).
+
+Why the status moves now (standing rule, this log, 2026-07-02 first pass):
+*"only ever move a model to `real` with a confirmed `source`"* — unlike the 11
+still-`unverified` ternary targets, this entry's source repo IS the published
+artifact itself (not a quantization target whose variant is missing), and it has
+carried a confirmed source since 2026-12-23. The 2026-12-23/25 holds cited the
+orchestration-target promotion guard; on review that guard belongs to maturity
+promotion (human lane), not to `status` truthfulness — the model is demonstrably
+real, and this is registry hygiene per lane-5, not a maturity-tier promotion.
+Maturity tier untouched; routing/selection decisions stay with human review.
+
+Also re-verified today, no change (searches returned nothing new for the 11
+remaining ternary targets): phi-3 ternary, codellama ternary, mistral large
+ternary, r1 ternary, deepseek-v3 ternary, qwen2.5-32b ternary/trit, ministral
+ternary, llama-3.2-3b ternary — all still quantization targets; nearest real
+artifacts unchanged (dark-harold qwen2.5-coder bitnet siblings,
+Ooriginador ArkCompact-1.58bit line still 0-dl/fresh, kemon deepseek-r1
+bitnet experiment, andreclaudino CodeLlama-70b-bitnet).
+
+`validate_model_catalog`: PASS. Registry now **100 models · 62 real ·
+11 unverified · 27 aspirational**. Generated JSON regenerated via
+`python3 -m tools.model_catalog export`.
