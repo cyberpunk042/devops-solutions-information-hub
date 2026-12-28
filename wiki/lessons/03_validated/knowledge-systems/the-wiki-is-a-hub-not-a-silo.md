@@ -13,8 +13,23 @@ derived_from:
   - "Model: Ecosystem Architecture"
   - "Ecosystem Feedback Loop — Wiki as Source of Truth"
 created: 2026-04-10
-updated: 2026-04-13
+updated: 2026-12-28
+last_reviewed: 2026-12-28
+derived_from:
+  - "Four-Project Ecosystem"
+  - "Model: Ecosystem Architecture"
+  - "Ecosystem Feedback Loop — Wiki as Source of Truth"
 sources:
+  - id: probe-hub-not-silo-carriers-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-wiki-hub-not-silo-carrier-probe.md
+    title: "Ground-truth probe 2026-12-28 — bidirectional-hub carriers re-verified (sovereign-os wikiops law + MCP surface live; selfdef PR #22 feed-back instance in main; wikiops registry pending on this host)"
+    ingested: 2026-12-28
+  - id: note-openarms-deprecated-2026-12-21
+    type: directive
+    file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
+    title: "Operator directive — hub outdated; OpenArms deprecated (verbatim, sacrosanct)"
+    ingested: 2026-12-21
   - id: directive-hub-mindset
     type: log
     file: wiki/log/2026-04-09-directive-quality-models-hub-mindset.md
@@ -36,6 +51,40 @@ tags: [lesson, hub, ecosystem, aggregation, cross-project, knowledge-flow, dual-
 ---
 
 # The Wiki Is a Hub, Not a Silo
+
+> [!warning] Ecosystem-membership + carrier refresh — 2026-12-28 (evolution-agent sweep)
+> **The OpenArms / OpenFleet instances throughout this lesson are
+> historical.** OpenArms is **deprecated** per operator directive 2026-12-21
+> (verbatim, sacrosanct,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"the second-brain / devops-information-hub is outdated, it still talk about
+> openarms but that is deprecated, an old idea no longer needed"*. The April
+> evidence figures (22 lessons / 3,001 lines ingested; cross-pollination
+> pairs) are retained verbatim as history; the raw captures stay in-vault
+> (`raw/articles/openarms-*`, `raw/articles/openfleet-*`). The bidirectional
+> thesis HOLDS on rotated carriers, re-verified read-only 2026-12-28
+> ([[2026-12-28-wiki-hub-not-silo-carrier-probe|probe log]]):
+> 1. **Consume leg (live law + surface):** sovereign-os AGENTS.md rule 4 —
+>    *"Wiki mutations ONLY through the target wiki's own tool chain —
+>    `tools/wikiops.py`, dry-run default … the info-hub is otherwise READ-ONLY
+>    from here"* (standing directive 2026-07-19) — plus the hub's live
+>    dual-perspective tools: `gateway --wiki-root` (the flag-is-the-principle
+>    claim re-verified) and the MCP server's 28 `wiki_*` tools
+>    (`wiki_gateway_query/contribute/orient/flow`, `wiki_sister_project`).
+>    Drift note: `config/wikis.toml` is ABSENT on ai-workstation (example
+>    only; `wikiops.py targets` errors) — registry instantiation is a pending
+>    sovereign-os first-run step (§F), not yet performed here.
+> 2. **Feed-back leg (verified instance):** selfdef's 2026-07-02 CI arc —
+>    2 runbooks authored, `pipeline post` PASS, merged as info-hub PR #22
+>    (commits a925b4b/213118f, contained in origin/main, re-verified
+>    2026-12-28). Since April the hub also feeds itself through scheduled
+>    agent lanes (research ingests, evolution refreshes via `pipeline post`).
+> 3. Live anchors are **sovereign-os + selfdef** (the two ultimate
+>    solutions); the sister registry already carries `status: deprecated`
+>    annotations on the retired members. "Value scales with the number of
+>    projects feeding it" — fewer named projects than April, same or more
+>    mechanized flow. No maturity promotion; all April text retained
+>    verbatim (adding≠discarding).
 
 ## Summary
 
@@ -138,6 +187,7 @@ The gateway tool embodies this: `--wiki-root` switches between perspectives. Sam
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-28-wiki-hub-not-silo-carrier-probe|Ground-truth probe 2026-12-28 — Wiki-as-hub bidirectional legs re-verified]]
 - DERIVED FROM: [[four-project-ecosystem|Four-Project Ecosystem]]
 - DERIVED FROM: [[model-ecosystem|Model — Ecosystem Architecture]]
 - BUILDS ON: [[ecosystem-feedback-loop-wiki-as-source-of-truth|Ecosystem Feedback Loop — Wiki as Source of Truth]]
@@ -149,6 +199,7 @@ The gateway tool embodies this: `--wiki-root` switches between perspectives. Sam
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-28 — Wiki-as-hub bidirectional legs re-verified]]
 [[four-project-ecosystem|Four-Project Ecosystem]]
 [[model-ecosystem|Model — Ecosystem Architecture]]
 [[ecosystem-feedback-loop-wiki-as-source-of-truth|Ecosystem Feedback Loop — Wiki as Source of Truth]]

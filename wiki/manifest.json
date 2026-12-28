@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28T13:11:32.645385+00:00",
+  "generated": "2026-12-28T13:55:47.528162+00:00",
   "stats": {
-    "pages": 1426,
+    "pages": 1427,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4909,
-    "tags_unique": 4772,
+    "relationships": 4910,
+    "tags_unique": 4773,
     "layers": {
       "3": 9,
       "5": 40,
@@ -29066,8 +29066,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-10",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "lesson",
         "hub",
@@ -29079,6 +29079,20 @@
         "second-brain"
       ],
       "sources": [
+        {
+          "id": "probe-hub-not-silo-carriers-2026-12-28",
+          "type": "observation",
+          "file": "wiki/log/2026-12-28-wiki-hub-not-silo-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-28 \u2014 bidirectional-hub carriers re-verified (sovereign-os wikiops law + MCP surface live; selfdef PR #22 feed-back instance in main; wikiops registry pending on this host)",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "note-openarms-deprecated-2026-12-21",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive \u2014 hub outdated; OpenArms deprecated (verbatim, sacrosanct)",
+          "ingested": "2026-12-21"
+        },
         {
           "id": "directive-hub-mindset",
           "type": "log",
@@ -29116,6 +29130,10 @@
         "The Wiki Is a Hub, Not a Silo"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 Wiki-as-hub bidirectional legs re-verified"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Four-Project Ecosystem"
@@ -46660,6 +46678,43 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-wiki-hub-not-silo-carrier-probe.md",
+      "slug": "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: The Wiki Is a Hub, Not a Silo \u2014 bidirectional-hub thesis HOLDS on live carriers: consume leg = sovereign-os AGENTS.md rule 4 (wiki mutations ONLY through the target wiki's own tool chain) + hub MCP server (28 wiki_* tools, gateway query/contribute/orient/flow), feed-back leg = selfdef PR #22 (2 runbooks merged 2026-07-02, still in origin/main); April OpenArms/OpenFleet instances historical (deprecated 2026-12-21, verbatim sacrosanct); DRIFT NOTE: the 2026-12-26 pattern probe called the wikiops registry live, but config/wikis.toml is ABSENT on ai-workstation (example-only; wikiops.py targets errors) \u2014 consume leg is codified law + MCP surface, registry instantiation pending first-run step F",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "hub-mindset",
+        "feedback-loop",
+        "wikiops",
+        "mcp",
+        "selfdef",
+        "read-only",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-hub-legs-2026-12-28",
+          "type": "observation",
+          "file": "read-only probes: ~/sovereign-os/AGENTS.md rule 4 + context.md + tools/wikiops.py + config/wikis.toml presence; hub tools/mcp_server.py + tools/gateway.py; wiki/config/sister-projects.yaml; git log hub repo",
+          "description": "Read-only probe 2026-12-28 on ai-workstation. Findings below."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -47001,8 +47056,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T07:58:38-0500",
-      "updated": "2026-12-28T07:58:38-0500",
+      "created": "2026-12-28T08:43:38-0500",
+      "updated": "2026-12-28T08:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49326,8 +49381,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T07:58:38-0500",
-      "updated": "2026-12-28T07:58:38-0500",
+      "created": "2026-12-28T08:43:38-0500",
+      "updated": "2026-12-28T08:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -90120,7 +90175,7 @@
     },
     "cross-domain": {
       "page_count": 412,
-      "relationship_count": 2153
+      "relationship_count": 2154
     },
     "ai-agents": {
       "page_count": 156,
@@ -90171,7 +90226,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 240,
+      "page_count": 241,
       "relationship_count": 92
     },
     "hardware": {
@@ -91175,6 +91230,7 @@
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/user-directive-mcp-cost-analysis",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
@@ -94859,6 +94915,7 @@
       "log/2026-06-06-perpetual-goal-resumed-three-repo-ci-green-out",
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "patterns/01_drafts/ms5a-state-journal-vs-enforcement-layer-separation",
       "patterns/01_drafts/paired-enforcement-primitive-five-milestone-architecture",
       "runbooks/federated-destructive-action-refused",
@@ -97253,6 +97310,7 @@
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -97639,6 +97697,7 @@
     "feedback-loop": [
       "domains/cross-domain/methodology-evolution-protocol",
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "patterns/03_validated/architecture/plan-execute-review-cycle",
       "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth"
     ],
@@ -103759,6 +103818,7 @@
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -103807,7 +103867,8 @@
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
-      "log/2026-12-28-shallow-ingestion-ratio-gate-probe"
+      "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -103823,7 +103884,8 @@
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
-      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe"
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -103847,7 +103909,8 @@
       "log/2026-12-28-multi-stage-ingestion-carrier-probe"
     ],
     "wikiops": [
-      "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe"
+      "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
     ],
     "hf-api": [
       "log/2026-12-26-gemma4-family-upstream-and-candidate-staging-probe"
@@ -104105,7 +104168,8 @@
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
-      "log/2026-12-28-shallow-ingestion-ratio-gate-probe"
+      "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
     ],
     "github-verification": [
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe"
@@ -104151,6 +104215,9 @@
     ],
     "source-ratio": [
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe"
+    ],
+    "hub-mindset": [
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
     ],
     "archived": [
       "log/archived/agent-directive-original"
@@ -113875,6 +113942,12 @@
       "target": "Ground-truth probe 2026-12-28 \u2014 Multi-Stage Ingestion carrier verification",
       "referenced_by": [
         "Multi-Stage Ingestion Beats Single-Pass Processing"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-28 \u2014 Wiki-as-hub bidirectional legs re-verified",
+      "referenced_by": [
+        "The Wiki Is a Hub, Not a Silo"
       ]
     },
     {
