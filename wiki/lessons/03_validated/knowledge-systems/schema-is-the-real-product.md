@@ -14,8 +14,14 @@ derived_from:
   - "LLM Wiki Pattern"
   - "Second Brain Architecture"
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-28
+authorship_note: "agent-authored; 2026-12-28 carrier-status refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-schema-carrier-probe-2026-12-28
+    type: note
+    file: wiki/log/2026-12-28-schema-is-real-product-carrier-probe.md
+    title: Hub-evolve 2026-12-28 carrier probe — schema artifact growth git-verified; thesis HOLDS; two figures corrected
+    ingested: 2026-12-28
   - id: src-karpathy-llm-wiki-idea-file
     type: documentation
     url: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
@@ -24,6 +30,30 @@ tags: [schema, karpathy, llm-wiki, second-brain, knowledge-systems, config, desi
 ---
 
 # Lesson — Schema Is the Real Product — Not the Content
+
+> [!warning] Carrier-status note — 2026-12-28 (evolution-agent refresh)
+> This lesson froze 2026-04-13. Read-only re-verification 2026-12-28
+> ([[2026-12-28-schema-is-real-product-carrier-probe|evidence log]]): the
+> thesis **HOLDS and strengthened**. (1) The schema artifact verifiably
+> accumulated the operational knowledge the lesson predicts: `git log --follow`
+> shows `wiki/config/wiki-schema.yaml` (344 lines; 9 required fields, 19 page
+> types, 23 relationship verbs) evolving through the Q38/Q39/Q41/Q42 additions,
+> the contribution-trust maturity model, and the 2026-05-09 content-type update;
+> the doc stack was refactored (CLAUDE.md split into thematic rule files) not
+> abandoned. (2) Executor rotated — April: interactive Claude Code single
+> writer; now: code-enforced via `tools/validate.py` ("Layer-1 lint is the law")
+> + scheduled OpenClaw agent lanes with a 0-error post-chain gate. All
+> prescriptions are executor-agnostic and unchanged. (3) **Figure corrections**
+> (April text retained verbatim per adding ≠ discarding): the Evidence section's
+> `config/schema.yaml` path is now **`wiki/config/wiki-schema.yaml`**, and the
+> "90+ individual pages" comparison now measures against **1,432 pages /
+> 4,914 relationships / 27 domains** (manifest 2026-12-28) — the asymmetry claim
+> survives at 7x scale: schema + `raw/` remain the irreplaceable layer; pages
+> are regenerable synthesis. (4) Flagged for operator, not lane-fixed: CLAUDE.md
+> line 80 still reads "17 relationship verbs"; the parsed schema now defines 23
+> (CLAUDE.md is an executor config file — human edit lane). No maturity
+> promotion (human review).
+
 ## Summary
 
 Karpathy's primary source document identifies the schema file (CLAUDE.md or AGENTS.md) as the most important artifact in an LLM wiki system — not the wiki pages themselves. Content is regenerable from raw sources; the schema encodes accumulated operational knowledge about how to organize, validate, and evolve that content, and it is not regenerable without starting over. This wiki's `config/schema.yaml` and `CLAUDE.md` are more strategically valuable than any individual page.
@@ -92,6 +122,7 @@ The practical test: this wiki's `config/schema.yaml` defines valid page types, r
 - BUILDS ON: [[llm-wiki-pattern|LLM Wiki Pattern]]
 - FEEDS INTO: [[wiki-ingestion-pipeline|Wiki Ingestion Pipeline]]
 - RELATES TO: [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
+- EVIDENCED BY: [[2026-12-28-schema-is-real-product-carrier-probe|Ground-truth probe 2026-12-28 — schema-artifact growth git-verified; thesis holds at 7x scale]]
 
 ## Backlinks
 
@@ -101,4 +132,5 @@ The practical test: this wiki's `config/schema.yaml` defines valid page types, r
 [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]
 [[wiki-ingestion-pipeline|Wiki Ingestion Pipeline]]
 [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
+[[Ground-truth probe 2026-12-28 — schema-artifact growth git-verified; thesis holds at 7x scale]]
 [[2026-04-09-directive-model-quality-links-schema|Model Quality + Links + Schema Naming Issues]]

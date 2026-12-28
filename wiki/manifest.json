@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28T19:11:12.598662+00:00",
+  "generated": "2026-12-28T20:40:47.884833+00:00",
   "stats": {
-    "pages": 1431,
+    "pages": 1433,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4913,
-    "tags_unique": 4777,
+    "relationships": 4915,
+    "tags_unique": 4779,
     "layers": {
       "3": 9,
       "5": 40,
@@ -14874,7 +14874,7 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-08",
-      "updated": "2026-12-22",
+      "updated": "2026-12-28",
       "last_reviewed": "",
       "tags": [
         "mcp",
@@ -14890,6 +14890,13 @@
         "hub-currency"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-mcp-carrier-probe-2026-12-28",
+          "type": "note",
+          "file": "wiki/log/2026-12-28-mcp-integration-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-28 implementation-claims probe (tool surface 28 tools; no live MCP client; watcher dormant)",
+          "ingested": "2026-12-28"
+        },
         {
           "id": "src-user-directive-integration",
           "type": "notes",
@@ -14950,6 +14957,10 @@
         {
           "verb": "RELATES TO",
           "target": "Wiki Event-Driven Automation"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 MCP implementation claims, live carrier status"
         }
       ]
     },
@@ -28994,7 +29005,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-28",
       "last_reviewed": "",
       "tags": [
         "schema",
@@ -29006,6 +29017,13 @@
         "design-principles"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-schema-carrier-probe-2026-12-28",
+          "type": "note",
+          "file": "wiki/log/2026-12-28-schema-is-real-product-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-28 carrier probe \u2014 schema artifact growth git-verified; thesis HOLDS; two figures corrected",
+          "ingested": "2026-12-28"
+        },
         {
           "id": "src-karpathy-llm-wiki-idea-file",
           "type": "documentation",
@@ -29052,6 +29070,10 @@
         {
           "verb": "RELATES TO",
           "target": "LLM Wiki vs RAG"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 schema-artifact growth git-verified; thesis holds at 7x scale"
         }
       ]
     },
@@ -46490,6 +46512,53 @@
       ]
     },
     {
+      "path": "log/2026-12-28-mcp-integration-carrier-probe.md",
+      "slug": "log/2026-12-28-mcp-integration-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 MCP Integration Architecture: implementation-claim re-verification: tool count drifted 17 \u2192 28 (wiki_* functions in tools/mcp_server.py), no live MCP client on ai-workstation (.mcp.json absent; empty mcpServers in ~/.claude.json), watcher dormant (last_events frozen 2026-04-08), architecture stands but consumer layer is aspirational on this host",
+      "type": "note",
+      "domain": "automation",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "ground-truth-probe",
+        "hub-evolve",
+        "mcp",
+        "implementation-claims",
+        "evidence-log"
+      ],
+      "sources": [
+        {
+          "id": "probe-mcp-tools-mcp-server-py",
+          "type": "file",
+          "file": "tools/mcp_server.py",
+          "title": "tools/mcp_server.py \u2014 28 wiki_* tool functions measured by read-only regex probe 2026-12-28",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "probe-claude-json-mcp-servers",
+          "type": "file",
+          "file": "~/.claude.json",
+          "title": "~/.claude.json mcpServers entries \u2014 all empty objects ({}), no research-wiki registration on ai-workstation",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "probe-watcher-state-json",
+          "type": "file",
+          "file": ".watcher-state.json",
+          "title": ".watcher-state.json \u2014 last_events frozen at 2026-04-08T10:45 (WSL2 era); timestamp field 2026-12-28T00:39 is a scheduled post-chain state rewrite, not watcher activity",
+          "ingested": "2026-12-28"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-28-multi-stage-ingestion-carrier-probe.md",
       "slug": "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Multi-Stage Ingestion Beats Single-Pass Processing vs live carriers: April claims re-verified against 2026-12-28 ground truth \u2014 post-chain live (6 steps, 0-error gate, 1414 pages, 4883 typed edges from 783 pages), 'cycle not step' operating as the hub's actual evolution doctrine; v2 extensions NOT implemented in code (entity extraction = agent behavior, no tools/ code); OpenFleet FEEDS INTO edge historical (project retired)",
@@ -46722,6 +46791,55 @@
           "target": "Ground-truth probe 2026-12-28 \u2014 infrastructure enforcement carrier status"
         }
       ]
+    },
+    {
+      "path": "log/2026-12-28-schema-is-real-product-carrier-probe.md",
+      "slug": "log/2026-12-28-schema-is-real-product-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Schema Is the Real Product \u2014 Not the Content \u2014 carrier re-verified: thesis HOLDS and strengthened; schema artifacts grew via git-verified evolution; executor rotated (April Claude Code single-writer \u2192 layered rules + scheduled OpenClaw agents) but prescriptions are executor-agnostic; two stale figures corrected with dated banner (config/schema.yaml \u2192 wiki/config/wiki-schema.yaml; '17 relationship verbs' \u2192 23; '90+ pages' \u2192 1,432)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "schema",
+        "llm-wiki",
+        "knowledge-systems",
+        "executor-rotation",
+        "re-measurement",
+        "read-only",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-schema-artifact-growth-2026-12-28",
+          "type": "observation",
+          "file": "read-only: wc -l / git log --follow on wiki/config/wiki-schema.yaml, CLAUDE.md, AGENTS.md, .claude/rules/ (this repo)",
+          "description": "Local read 2026-12-28 ~20:4x UTC: the lesson's 'schema is the real product' artifacts verifiably evolved since the April freeze. wiki/config/wiki-schema.yaml = 344 lines (9 required fields, 19 page types in required_sections, 23 relationship verbs per parsed YAML); git log --follow shows continuous evolution since at least 2026-04 (commits: 'E003 schema additions \u2014 Q38+Q39+Q41+Q42', 'contribution trust model \u2014 tiered via maturity lifecycle (Q8 resolved)', '2a23485 Enhance wiki search ... update schema for new content types' 2026-05-09, 'cleanup and refactor and continue'). The schema doc stack was REFACTORED not abandoned: CLAUDE.md (119 lines, delta layer) + AGENTS.md (178 lines, universal layer) + .claude/rules/ (7 thematic rule files, 728 lines total) + 21 .claude/commands/ \u2014 commit e9b5332 'root documentation \u2014 README + AGENTS + split CLAUDE into 6 thematic files'. The lesson's rebuild thought experiment still holds: schema artifacts + raw/ (340 raw files) are the irreplaceable layer; wiki pages (1,432) are regenerable synthesis."
+        },
+        {
+          "id": "probe-figure-drift-2026-12-28",
+          "type": "observation",
+          "file": "read-only: grep over lesson page + CLAUDE.md line 80 + manifest.json stats",
+          "description": "Two figures on the lesson page (updated 2026-04-13) drifted from ground truth, corrected in the layered banner, April text retained verbatim: (1) the page cites 'this wiki's `config/schema.yaml`' \u2014 that path no longer exists; the live file is wiki/config/wiki-schema.yaml (344 lines). (2) The page's Evidence section claims the schema artifacts hold 'more operational knowledge ... than all 90+ individual pages combined' \u2014 the hub is now 1,432 pages / 4,914 relationships / 27 domains (wiki/manifest.json stats, generated 2026-12-28T20:39 UTC); the comparison claim is retained as historical framing, re-stated executor/scale-agnostically. Bonus drift (NOT fixed \u2014 CLAUDE.md is an executor config file, flagged for human/operator): CLAUDE.md line 80 still says '17 relationship verbs' where the parsed schema now defines 23."
+        },
+        {
+          "id": "probe-executor-rotation-2026-12-28",
+          "type": "observation",
+          "file": "cross-reference: same-day sibling probes wiki/log/2026-12-28-llm-maintained-wikis-carrier-probe.md + wiki/log/2026-12-28-knowledge-systems-foundational-carrier-probe.md (read-only)",
+          "description": "Carrier rotation consistent with the 2026-12-25/26/28 banner chain across sibling lessons: the April single-writer executor (interactive Claude Code + watcher daemon) is retired; live schema-maintenance carriers are (a) the post-chain validate/lint tooling (tools/validate.py enforces wiki/config/wiki-schema.yaml \u2014 'Layer-1 lint is the law'), and (b) scheduled OpenClaw agent lanes (hub-evolve/research) running `python3 -m tools.pipeline post` with a 0-error gate. The lesson's prescriptions (schema before volume; port the schema not the content; evaluate by schema maturity) are executor-agnostic and unaffected by the rotation."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
     },
     {
       "path": "log/2026-12-28-serving-plane-profile-catalog-probe.md",
@@ -47218,8 +47336,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T13:58:39-0500",
-      "updated": "2026-12-28T13:58:39-0500",
+      "created": "2026-12-28T15:28:39-0500",
+      "updated": "2026-12-28T15:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49543,8 +49661,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T13:58:39-0500",
-      "updated": "2026-12-28T13:58:39-0500",
+      "created": "2026-12-28T15:28:39-0500",
+      "updated": "2026-12-28T15:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -90360,7 +90478,7 @@
     },
     "cross-domain": {
       "page_count": 412,
-      "relationship_count": 2156
+      "relationship_count": 2157
     },
     "ai-agents": {
       "page_count": 156,
@@ -90395,8 +90513,8 @@
       "relationship_count": 63
     },
     "automation": {
-      "page_count": 8,
-      "relationship_count": 60
+      "page_count": 9,
+      "relationship_count": 61
     },
     "infrastructure": {
       "page_count": 7,
@@ -90411,7 +90529,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 242,
+      "page_count": 243,
       "relationship_count": 92
     },
     "hardware": {
@@ -91415,6 +91533,7 @@
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
+      "log/2026-12-28-mcp-integration-carrier-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/user-directive-mcp-cost-analysis",
       "patterns/03_validated/architecture/gateway-centric-routing",
@@ -95204,6 +95323,7 @@
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
       "patterns/03_validated/architecture/progressive-distillation",
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug",
@@ -95264,6 +95384,7 @@
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product",
       "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
       "sources/ai-agents/src-openarms-methodology-scan",
       "sources/src-andrej-karpathy-just-10xd-everyones-claude-code",
       "sources/wiki-methodology/src-karpathy-claude-code-10x",
@@ -97497,6 +97618,7 @@
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
@@ -98717,6 +98839,7 @@
       "lessons/01_drafts/contributed/schema-aspirationalism-defining-required-sections-you-neve",
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product",
       "log/2026-04-09/models/2026-04-09-directive-model-quality-links-schema",
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
       "sources/ai-agents/src-openarms-lesson-schema-aspirationalism",
       "spine/models/foundation/model-llm-wiki",
@@ -104007,6 +104130,7 @@
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
@@ -104055,11 +104179,13 @@
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
+      "log/2026-12-28-mcp-integration-carrier-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
@@ -104080,6 +104206,7 @@
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
     ],
     "gatewayd": [
@@ -104285,7 +104412,8 @@
       "log/2026-12-28-glm-4-7-flash-hf-verification",
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
-      "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
+      "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
+      "log/2026-12-28-mcp-integration-carrier-probe"
     ],
     "provider-economics": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
@@ -104365,6 +104493,7 @@
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
@@ -104385,7 +104514,8 @@
     ],
     "ground-truth-probe": [
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
-      "log/2026-12-28-llm-maintained-wikis-carrier-probe"
+      "log/2026-12-28-llm-maintained-wikis-carrier-probe",
+      "log/2026-12-28-mcp-integration-carrier-probe"
     ],
     "meta-domain": [
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe"
@@ -104395,6 +104525,9 @@
     ],
     "wiki-standards": [
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
+    ],
+    "implementation-claims": [
+      "log/2026-12-28-mcp-integration-carrier-probe"
     ],
     "multi-pass-ingestion": [
       "log/2026-12-28-multi-stage-ingestion-carrier-probe"
@@ -104414,13 +104547,17 @@
       "spine/models/depth/model-notebooklm"
     ],
     "re-measurement": [
-      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe"
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
+      "log/2026-12-28-schema-is-real-product-carrier-probe"
     ],
     "binary-fix": [
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
     ],
     "REASON-bypass": [
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
+    ],
+    "executor-rotation": [
+      "log/2026-12-28-schema-is-real-product-carrier-probe"
     ],
     "muse-glimmer": [
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe"
@@ -114159,6 +114296,12 @@
       ]
     },
     {
+      "target": "Ground-truth probe 2026-12-28 \u2014 MCP implementation claims, live carrier status",
+      "referenced_by": [
+        "MCP Integration Architecture"
+      ]
+    },
+    {
       "target": "Ground-truth probe 2026-12-28 \u2014 Multi-Stage Ingestion carrier verification",
       "referenced_by": [
         "Multi-Stage Ingestion Beats Single-Pass Processing"
@@ -114199,6 +114342,12 @@
       "referenced_by": [
         "Design.md Pattern",
         "Never Synthesize from Descriptions Alone"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-28 \u2014 schema-artifact growth git-verified; thesis holds at 7x scale",
+      "referenced_by": [
+        "Lesson \u2014 Schema Is the Real Product \u2014 Not the Content"
       ]
     },
     {
