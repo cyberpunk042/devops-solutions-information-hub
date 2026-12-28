@@ -857,3 +857,72 @@ bitnet experiment, andreclaudino CodeLlama-70b-bitnet).
 `validate_model_catalog`: PASS. Registry now **100 models · 62 real ·
 11 unverified · 27 aspirational**. Generated JSON regenerated via
 `python3 -m tools.model_catalog export`.
+
+## 2026-12-28 (hub-evolve lane-5, sixth pass) — DeepSeek-V3-FP8 + DeepSeek-R1-Distill-Llama-70B-FP16 + Mistral-Large-Instruct-2411 registered (sovereign-os catalog diff closure)
+
+Continuing the sovereign-os catalog diff noted in the 2026-12-28 fifth pass
+(VERIFICATION-LOG fifth pass entry, "GLM-4.7-Flash verified + registered"), the
+three remaining absent catalog entries (Mistral-Ternary-3x-70B, DeepSeek-V3-Quant,
+DeepSeek-R1-Distill-Llama-70B-FP16) and three LoRA placeholders are now closed
+where upstream reality is verified.
+
+HF-API direct probe (Rule 5, system curl/python3, no venv, 2026-12-28 ~12:1x EST):
+
+1. **DeepSeek-V3 (FP8)** — sovereign-os catalog id `DeepSeek-V3-Quant` (§18.3):
+   repo `deepseek-ai/DeepSeek-V3` live, sha `e815299b0bcbac849fa540c768ef21845365c9eb`,
+   license other, ~1M downloads / 4K likes, lastModified 2025-03-27. Config
+   DeepseekV3ForCausalLM, 684.5B params MoE, arxiv 2412.19437, tags `fp8`.
+   Sovereign-os catalog: tier oracle, engine vllm, class mixture, quantization
+   fp8, status verified-real, vram_gib_min 120 (native FP8 on dual-GPU tensor
+   parallel), runtime_profile_bindings [] (§18 trio retired 2026-10-08).
+
+2. **DeepSeek-R1-Distill-Llama-70B (FP16)** — sovereign-os catalog id
+   `DeepSeek-R1-Distill-Llama-70B-FP16` (§18.2): repo
+   `deepseek-ai/DeepSeek-R1-Distill-Llama-70B` live, sha
+   `b1c0b44b4369b597ad119a196caf79a9c40e141e`, license:mit, ~14K downloads /
+   816 likes, lastModified 2025-02-24. Config LlamaForCausalLM, 70.5B params,
+   arxiv 2501.12948. Sovereign-os catalog: tier oracle, engine llama.cpp,
+   status verified-real, purpose [reasoning, distillation-base],
+   runtime_profile_bindings [] (§18 trio retired 2026-10-08).
+
+3. **Mistral-Large-Instruct-2411 (FP16)** — base for the operator's 2026-07-02
+   handwritten 80B/123B ternary targets (mistral-large-ternary-80b):
+   repo `mistralai/Mistral-Large-Instruct-2411` live, sha
+   `d1490ce9ce24d80866a4d7269f1b67fc0c07829f`, license:other, ~13K downloads /
+   277 likes, lastModified 2026-11-24. Config MistralForCausalLM, 123B params,
+   128K context window.
+
+All three: `status: real` = upstream existence only; no vault copy, no
+group/profile bindings, no serving recommendation; runtime qualification stays
+with the operator; no maturity promotion.
+
+**Mistral-Ternary-3x-70B** remains absent from the hub registry — the
+sovereign-os catalog entry (status `operator-must-confirm`, mixture of three
+replicated models) captures the operator's handwritten 2026-07-02
+"Mistral-Ternary 3×70B" catalog note: "a replicated/ensemble group of 3;
+captured as a single mixture entry pending real base + composition decision."
+No upstream artifact or composition details verified; this entry stays with the
+operator for decision (real base, composition, and serving recommendation
+remain open).
+
+**Three LoRA placeholders** (R212 LoRA-adapter taxonomy examples) also remain
+absent from the hub registry — sovereign-os catalog entries
+(`deepseek-coder-loras-rust-systems`, `sovereign-os-admin-lora`,
+`coding-style-lora`) are explicitly `class: lora-adapter` with
+`base_model` required per schema 1.1.0, marked "Real adapter content is
+operator-authored" / "operator-must-confirm: real weights". These are
+operator-authored artifacts with no upstream publication verified; they stay
+out of the hub's `models.yaml` until the operator publishes them or provides
+upstream sources.
+
+Changes (layered, dated):
+- THREE new `models.yaml` entries appended (status real, confidence high):
+  `deepseek-v3-fp8`, `deepseek-r1-distill-llama-70b-fp16`,
+  `mistral-large-instruct-2411`. Registry now **103 models · 65 real ·
+  11 unverified · 27 aspirational · 12 profiles**.
+- `KNOWN_QUANT` set in `tools/model_catalog.py` extended to include `fp8`
+  (the sovereign-os catalog's native FP8 DeepSeek-V3 checkpoint uses it;
+  previously the validator warned "unknown quantization 'fp8'").
+- Generated JSON regenerated via `python3 -m tools.model_catalog export`.
+
+`validate_model_catalog`: PASS, referential integrity clean. Post chain PASS.
