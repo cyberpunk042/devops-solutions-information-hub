@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28T16:10:44.070957+00:00",
+  "generated": "2026-12-28T17:41:13.421292+00:00",
   "stats": {
-    "pages": 1429,
+    "pages": 1430,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4910,
-    "tags_unique": 4774,
+    "relationships": 4911,
+    "tags_unique": 4776,
     "layers": {
       "3": 9,
       "5": 40,
@@ -28580,8 +28580,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "lightrag",
         "graph-retrieval",
@@ -28598,6 +28598,20 @@
           "type": "documentation",
           "url": "https://github.com/HKUDS/LightRAG",
           "title": "LightRAG \u2014 Graph-Based RAG Framework"
+        },
+        {
+          "id": "note-hub-evolve-lightrag-upstream-2026-12-23",
+          "type": "note",
+          "file": "wiki/domains/knowledge-systems/wiki-core/lightrag.md",
+          "title": "LightRAG page dated-update banner 2026-12-23 (GitHub API + release notes + README; v1.5.8 stable, mix default, first-party CLI + MCP)",
+          "ingested": "2026-12-23"
+        },
+        {
+          "id": "note-hub-evolve-scale-boundary-2026-12-25",
+          "type": "note",
+          "file": "wiki/comparisons/llm-wiki-vs-rag.md",
+          "title": "Hub-evolve 2026-12-25 scale-boundary refresh banner (manifest 1,346-page probe; LightRAG/OpenFleet absence on host)",
+          "ingested": "2026-12-25"
         }
       ],
       "layer": 4,
@@ -28732,7 +28746,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
+      "updated": "2026-12-28",
       "last_reviewed": "",
       "tags": [
         "llm-wiki",
@@ -28744,6 +28758,13 @@
         "quality-gates"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-carrier-probe-2026-12-28",
+          "type": "note",
+          "file": "wiki/log/2026-12-28-llm-maintained-wikis-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-28 carrier re-verification probe (thesis holds; hub agent lanes are the live carrier)",
+          "ingested": "2026-12-28"
+        },
         {
           "id": "src-karpathy-claude-code-10x",
           "type": "youtube-transcript",
@@ -28808,6 +28829,10 @@
         {
           "verb": "FEEDS INTO",
           "target": "OpenFleet"
+        },
+        {
+          "verb": "FEEDS INTO",
+          "target": "re-probed 2026-12-28; retained verbatim -->"
         }
       ]
     },
@@ -46333,6 +46358,46 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-llm-maintained-wikis-carrier-probe.md",
+      "slug": "log/2026-12-28-llm-maintained-wikis-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: LLM-Maintained Wikis Outperform Static Documentation \u2014 carrier re-verification: thesis HOLDS at ~1,430 pages; hub is now its own primary live carrier via scheduled evolution/research agent lanes; FEEDS INTO OpenFleet edge is historical (sister registry deprecated 2026-12-26)",
+      "type": "note",
+      "domain": "knowledge-systems",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "ground-truth-probe",
+        "hub-evolve",
+        "llm-wiki",
+        "maintenance-economics",
+        "evidence-log"
+      ],
+      "sources": [
+        {
+          "id": "manifest-2026-12-28",
+          "type": "file",
+          "file": "wiki/manifest.json",
+          "title": "Hub manifest post-chain stats (1,429 pages, 4,910 relationships, 2026-12-28)",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "sister-registry-openfleet-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 (OpenArms deprecated) + sister registry status: deprecated on retired members (2026-12-26)",
+          "ingested": "2026-12-28"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-28-llm-wiki-standards-ground-truth-probe.md",
       "slug": "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
       "title": "Hub-evolve 2026-12-28 ground-truth probe \u2014 LLM Wiki Standards page",
@@ -47097,8 +47162,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T10:58:38-0500",
-      "updated": "2026-12-28T10:58:38-0500",
+      "created": "2026-12-28T12:28:38-0500",
+      "updated": "2026-12-28T12:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49422,8 +49487,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T10:58:38-0500",
-      "updated": "2026-12-28T10:58:38-0500",
+      "created": "2026-12-28T12:28:38-0500",
+      "updated": "2026-12-28T12:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -90282,8 +90347,8 @@
       "relationship_count": 8
     },
     "knowledge-systems": {
-      "page_count": 41,
-      "relationship_count": 216
+      "page_count": 42,
+      "relationship_count": 217
     },
     "build-pipeline": {
       "page_count": 1,
@@ -95141,6 +95206,7 @@
       "lessons/03_validated/knowledge-systems/obsidian-as-knowledge-infrastructure",
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product",
       "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation",
+      "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "sources/ai-agents/src-openarms-methodology-scan",
       "sources/src-andrej-karpathy-just-10xd-everyones-claude-code",
       "sources/wiki-methodology/src-karpathy-claude-code-10x",
@@ -103928,6 +103994,7 @@
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
@@ -104157,6 +104224,7 @@
       "log/2026-12-28-arkcompact-qwen4-hf-verification",
       "log/2026-12-28-bitnet-70b-aspirational-confirmation",
       "log/2026-12-28-glm-4-7-flash-hf-verification",
+      "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
     ],
     "provider-economics": [
@@ -104254,6 +104322,12 @@
       "log/openfleet-identity-profile-agents-md-layer-1-upgrade-compl",
       "log/walkthrough-c-openfleet-ground-truth-verification-2026-04",
       "patterns/03_validated/enforcement/three-lines-of-defense-immune-system-for-agent-quality"
+    ],
+    "ground-truth-probe": [
+      "log/2026-12-28-llm-maintained-wikis-carrier-probe"
+    ],
+    "maintenance-economics": [
+      "log/2026-12-28-llm-maintained-wikis-carrier-probe"
     ],
     "wiki-standards": [
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
@@ -117489,6 +117563,12 @@
       "target": "raw note \u2014 Full Directive Log: Methodology Standards Initiative",
       "referenced_by": [
         "Synthesis \u2014 Full Directive Log: Methodology Standards Initiative (2026-04-11) \u2014 Nine Verbatim Operator Directives, the Eight-Point Extraction of What Was Actually Asked, and the Candid Asked-vs-Produced Gap Table"
+      ]
+    },
+    {
+      "target": "re-probed 2026-12-28; retained verbatim -->",
+      "referenced_by": [
+        "LLM-Maintained Wikis Outperform Static Documentation"
       ]
     },
     {

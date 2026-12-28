@@ -9,8 +9,14 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-28
+authorship_note: "agent-authored; 2026-12-28 carrier-status refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-carrier-probe-2026-12-28
+    type: note
+    file: wiki/log/2026-12-28-llm-maintained-wikis-carrier-probe.md
+    title: Hub-evolve 2026-12-28 carrier re-verification probe (thesis holds; hub agent lanes are the live carrier)
+    ingested: 2026-12-28
   - id: src-karpathy-claude-code-10x
     type: youtube-transcript
     file: raw/transcripts/karpathy-claude-code-10x.txt
@@ -30,6 +36,24 @@ derived_from:
 ---
 
 # LLM-Maintained Wikis Outperform Static Documentation
+
+> [!warning] Carrier-status note — 2026-12-28 (evolution-agent refresh)
+> This lesson froze 2026-04-13. Read-only re-verification 2026-12-28
+> ([[2026-12-28-llm-maintained-wikis-carrier-probe|evidence log]]): the thesis
+> **HOLDS**, with carriers rotated. (1) Scale: the hub is now ~7x past the
+> lesson's ~200-page activation band (1,429 pages / 4,910 typed relationships,
+> 2026-12-28 manifest). (2) The maintenance-economics inversion has a live
+> carrier: this hub is maintained by scheduled OpenClaw agents running
+> `pipeline post` chains with a 0-error gate — the April executor (Claude Code
+> interactive + watcher daemon) is retired, per the 2026-12-25
+> executor-infrastructure banner on [[wiki-ingestion-pipeline|Wiki Ingestion
+> Pipeline]]. (3) The `FEEDS INTO: [[openfleet]]` edge below is **historical**:
+> the sister registry carries `status: deprecated` on retired members
+> (2026-12-26) and OpenFleet is absent from the host (re-probed 2026-12-28);
+> edge retained per adding ≠ discarding. (4) Inbound connectivity grew: 13
+> pages outside `wiki/log/` now link inbound, incl. spine models — the
+> compounding claim is itself evidenced. All April text retained verbatim; no
+> maturity promotion (human review).
 
 ## Summary
 
@@ -108,7 +132,7 @@ From the LLM Wiki Pattern on the Memex lineage: "Karpathy explicitly connects th
 - ENABLES: [[wiki-knowledge-graph|Wiki Knowledge Graph]]
 - RELATES TO: [[obsidian-knowledge-vault|Obsidian Knowledge Vault]]
 - RELATES TO: [[memory-lifecycle-management|Memory Lifecycle Management]]
-- FEEDS INTO: [[openfleet|OpenFleet]]
+- FEEDS INTO: [[openfleet|OpenFleet]] <!-- historical ecosystem edge — sister registry status: deprecated (2026-12-26); absent from host, re-probed 2026-12-28; retained verbatim -->
 
 ## Backlinks
 
@@ -120,4 +144,5 @@ From the LLM Wiki Pattern on the Memex lineage: "Karpathy explicitly connects th
 [[obsidian-knowledge-vault|Obsidian Knowledge Vault]]
 [[memory-lifecycle-management|Memory Lifecycle Management]]
 [[openfleet|OpenFleet]]
+[[re-probed 2026-12-28; retained verbatim -->]]
 [[wiki-maintenance-problem-solved-by-llm-automation|The Wiki Maintenance Problem Is Solved by LLM Automation]]
