@@ -1235,3 +1235,16 @@ models:
     confidence: high
     context_window: 200000
     notes: "HF-API verified 2026-12-28 (hub-evolve lane-5 registry hygiene): repo zai-org/GLM-4.7-Flash live, sha 7dd20894, license:mit, ~546.8K downloads / 1865 likes, created 2026-01-19, lastModified 2026-01-29. Config Glm4MoeLiteForCausalLM (glm4_moe_lite), 64 routed experts top-4, 47 layers; safetensors total 31.22B params BF16 (~62.4 GB file set) — matches the sovereign-os catalog's parameters_millions 31221.5 and the 2026-07-28 CORRECTION there (the earlier fp8/32-GiB description referenced a checkpoint that does NOT exist at this repo; bf16 + 58 GiB VRAM min is the corrected state). Sovereign-os catalog: tier logic, engine vllm, status operator-must-confirm (operator evaluation 2026-07-19, 'oracle alternatives that fit SAIN-01'), 200K context. Status real = upstream existence only; no vault copy resident, no group/profile bindings, no serving recommendation; runtime qualification stays with the operator."
+  - id: muse-glimmer-1.5-30b-nvfp4
+    name: "Muse-Glimmer-1.5-30B-NVFP4"
+    family: other
+    params: "30B"
+    quantization: nvfp4
+    roles: [coding, agent, chat, function-calling, vision]
+    tiers: [rtx-pro, rtx-4090]
+    source: "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4"
+    base_model: "meta-models/Muse-Glimmer-1.5-30B"
+    status: real
+    confidence: high
+    context_window: 524288
+    notes: "HF-API verified 2026-12-28 (hub-evolve lane-1, system curl, no venv): repo meta-models/Muse-Glimmer-1.5-30B-NVFP4 live, sha 10be8b0abc62ea899ac715f7d9ad29517b203604, license:apache-2.0, 40,339 downloads / 487 likes, created 2026-12-10, lastModified 2026-12-18; tags nvfp4/modelopt/muse_glimmer/image-text-to-text, arxiv 2504.13181 + 2609.19969. Model card: 30B causal LM with dedicated perception encoder, agentic + coding focus, efficient local deployment; NVFP4 = QAT ModelOpt checkpoint with quantized vision encoder for NVIDIA Blackwell. Base meta-models/Muse-Glimmer-1.5-30B sha 4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa (2,243 likes). Sovereign-os: vault dir /mnt/vault/models/Muse-Glimmer-1.5-30B-NVFP4 resident 2026-12-28 (~16.7 GB); ACTIVE logic tier (served gpu-logic :8082, vLLM, RTX 5090, 524288 ctx, --tool-call-parser muse_glimmer, fp8 KV) on the muse-glimmer-qwen4-dual profile (readiness candidate, 'Muse hardware testing pending'), activated 2026-12-28 ~08:35 EST. Source: wiki/log/2026-12-28-serving-plane-switch-muse-glimmer-probe.md"

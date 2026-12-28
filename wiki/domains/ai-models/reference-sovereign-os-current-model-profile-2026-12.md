@@ -11,6 +11,10 @@ confidence: high
 created: 2026-12-21
 updated: 2026-12-28
 sources:
+  - id: probe-serving-plane-switch-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-serving-plane-switch-muse-glimmer-probe.md
+    description: "Read-only probe 2026-12-28 ~09:40 EST: serving plane SWITCHED — /etc/sovereign-os/active-runtime-profile now muse-glimmer-qwen4-dual; logic :8082 = Muse-Glimmer-1.5-30B-NVFP4 (vLLM, 5090, 524288 ctx); oracle unchanged Qwen4 NVFP4; profile catalog 32 YAMLs."
   - id: probe-serving-plane-2026-12-28
     type: observation
     file: wiki/log/2026-12-28-serving-plane-profile-catalog-probe.md
@@ -51,6 +55,21 @@ tags: [ai-models, sovereign-os, sain-01, model-routing, qwen4, gpt-oss, nemotron
 # Sovereign-OS current models & active profile (2026-12)
 
 ## Summary
+
+> [!warning] Serving-plane update — 2026-12-28 (evolution-agent probe ~09:40 EST)
+> The active runtime profile has **switched again**: `/etc/sovereign-os/
+> active-runtime-profile` now reads **`muse-glimmer-qwen4-dual`** (was
+> `qwen4-nvfp4-dual-candidate`). The box is live on the new candidate profile
+> as of ~08:35 EST 2026-12-28: **oracle :8083 = Qwen4-35B-A3B-NVFP4 vLLM
+> 524288 ctx (unchanged)**; **logic :8082 = Muse-Glimmer-1.5-30B-NVFP4 vLLM
+> 524288 ctx on the RTX 5090** (replacing Qwen4 GGUF; `--tool-call-parser
+> muse_glimmer`, fp8 KV). Pulse BitNet + BGE embed/rerank unchanged. Profile
+> readiness=candidate — its own YAML says "Muse hardware testing pending".
+> Muse-Glimmer-1.5-30B-NVFP4 is HF-verified (meta-models, sha 10be8b0a,
+> apache-2.0, created 2026-12-10) and cataloged (`muse-glimmer-1.5-30b-nvfp4`).
+> Evidence: [[2026-12-28-serving-plane-switch-muse-glimmer-probe|Ground-truth
+> probe 2026-12-28 — serving plane switched]]. Everything below the banners is
+> the preserved prior-generation record (adding ≠ discarding).
 
 Ground-truth snapshot (2026-12-21) of the sovereign-os local inference plane:
 the active runtime profile is **`qwen4-nvfp4-dual-candidate`** (Qwen4 NVFP4
@@ -243,6 +262,14 @@ readiness=candidate; `bonsai-27b-test` is an explicit benchmark-only profile
 
 ## Active runtime profile (best current profile for sovereign-os)
 
+> [!warning] Superseded 2026-12-28 — active profile is now
+> **`muse-glimmer-qwen4-dual`** (Muse-Glimmer-1.5-30B-NVFP4 logic @ 524288
+> vLLM on the 5090 + Qwen4 NVFP4 oracle @ 524288 on the PRO 6000; readiness
+> candidate, hardware testing pending). The `qwen4-nvfp4-dual-candidate`
+> section below is the preserved prior generation (active 2026-12-21 →
+> 2026-12-28 ~08:35 EST). Profile catalog is now **32 YAMLs** (26 tracked +
+> 6 untracked).
+
 **`qwen4-nvfp4-dual-candidate`** is what `/etc/sovereign-os/active-runtime-profile`
 points to on ai-workstation as of 2026-12-21:
 
@@ -259,6 +286,13 @@ points to on ai-workstation as of 2026-12-21:
   verified on SM120.
 
 ## Actually-serving tiers right now (gateway :8081-:8085, 2026-12-21)
+
+> [!warning] Superseded 2026-12-28 — live tiers as of ~09:40 EST probe:
+> :8081 pulse BitNet i2_s (llama-server pid 3308370) · :8082 gpu-logic
+> **Muse-Glimmer-1.5-30B-NVFP4** 524288 ctx (vLLM pid 3315057, RTX 5090) ·
+> :8083 gpu-oracle Qwen4-35B-A3B-NVFP4 524288 ctx (vLLM pid 3308791) ·
+> :8084/:8085 BGE embed/rerank unchanged. The 2026-12-21→27 table below
+> (Qwen4 GGUF logic) is preserved verbatim per adding-≠-discarding.
 
 > [!warning] Serving-plane correction — 2026-12-21 (late re-verification)
 > The first same-day snapshot of this page recorded the serving tiers as

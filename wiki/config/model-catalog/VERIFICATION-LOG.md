@@ -789,3 +789,39 @@ Method: HF-API direct + GitHub-API, system python3/curl, no venv, 2026-12-28.
 `validate_model_catalog`: PASS, referential integrity clean (**99 models · 60
 real · 27 aspirational · 12 unverified · 37 base-backed**); generated JSON
 regenerated via `python3 -m tools.model_catalog export`.
+
+## 2026-12-28 (hub-evolve lane-1, stale-knowledge refresh) — serving plane switched to muse-glimmer-qwen4-dual; Muse-Glimmer-1.5-30B-NVFP4 added (HF-API verified)
+
+Read-only host probe 2026-12-28 ~09:40 EST (system curl/ps/python3, no venv)
+found the box moved since the 07:1x-UTC probe earlier the same day:
+`/etc/sovereign-os/active-runtime-profile` is now **`muse-glimmer-qwen4-dual`**
+(new untracked profile YAML, mtime 2026-12-28 08:34); serving plane restarted
+~08:35 EST — logic :8082 now **Muse-Glimmer-1.5-30B-NVFP4** (vLLM, RTX 5090,
+524288 ctx, fp8 KV, `--tool-call-parser muse_glimmer`), oracle :8083 unchanged
+(Qwen4-35B-A3B-NVFP4), pulse BitNet + BGE embed/rerank unchanged. Profile
+catalog 31→32 YAMLs; vault 23→24 entries (+Muse-Glimmer-1.5-30B-NVFP4 ~16.7 GB).
+
+HF-API verification (Rule 5 — searched online before writing):
+- `meta-models/Muse-Glimmer-1.5-30B-NVFP4` — sha 10be8b0abc62ea899ac715f7d9ad29517b203604,
+  created 2026-12-10, modified 2026-12-18, apache-2.0, 40,339 dl / 487 likes;
+  QAT ModelOpt NVFP4 checkpoint w/ quantized vision encoder for Blackwell;
+  arxiv 2504.13181 + 2609.19969.
+- base `meta-models/Muse-Glimmer-1.5-30B` — sha 4bc2b405…, 2,243 likes.
+
+Changes (layered, dated):
+- NEW `models.yaml` entry `muse-glimmer-1.5-30b-nvfp4` (status real,
+  confidence high, base-backed) — registry now **100 models · 61 real ·
+  38 base-backed · 12 profiles**.
+- `profiles.yaml`: `live-serving-2026-12-muse-glimmer` row added (generation-2
+  live plane); 2026-12-22 `live-serving-2026-12` row annotated SUPERSEDED
+  (kept, not deleted).
+- `wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md`:
+  dated update banners on Summary + active-profile + serving-tier sections;
+  prior rows preserved.
+- Evidence log: `wiki/log/2026-12-28-serving-plane-switch-muse-glimmer-probe.md`.
+
+`validate_model_catalog`: PASS, referential integrity clean. Generated JSON
+regenerated via `python3 -m tools.model_catalog export`. Post chain PASS
+(0 validation errors, 1429 pages). Note: Muse profile readiness is *candidate*
+("Muse hardware testing pending") — serving-state fact only; no quality
+endorsement implied, promotion stays with human/operator review.

@@ -124,7 +124,11 @@ profiles:
   # ---- live sovereign-os serving plane (added 2026-12-22 — registry hygiene) ----
   # Mirrors the ACTIVE qwen4-nvfp4-dual-candidate orchestration profile on
   # sovereign-os (verified 2026-12-22 via /etc/sovereign-os/active-runtime-profile
-  # + gateway /v1/models probes on :8081-:8085). This is the operator-quality-
+  # + gateway /v1/models probes on :8081-:8085). SUPERSEDED 2026-12-28: the
+  # active profile is now muse-glimmer-qwen4-dual — see the
+  # live-serving-2026-12-muse-glimmer row below (this row kept per adding-≠-
+  # discarding; it records the 2026-12-22→27 generation).
+  # This is the operator-quality-
   # endorsed frontier set (operator 2026-12-21: "its the qwen flash next and
   # qwen4 and bonsai 2.5 that are good"). Tier names: rtx-pro = RTX PRO 6000
   # (oracle, 512K Qwen4 NVFP4 via isolated vLLM), rtx-4090 = the 4090 eGPU
@@ -141,4 +145,24 @@ profiles:
       - {band: trivial,  prefer: microsoft-bitnet-b158-2b}
       - {band: moderate, prefer: qwen4-35b-a3b-gguf}
       - {band: hard,     prefer: qwen4-35b-a3b-nvfp4}
-    notes: "Live on the box 2026-12-22: pulse :8081 BitNet b1.58 2B (CPU), logic :8082 Qwen4-35B-A3B-UD-Q4_K_XL GGUF 128K (llama.cpp, 5090), oracle :8083 Qwen4-35B-A3B-NVFP4 524288 ctx (vLLM, RTX PRO 6000), embed/rerank :8084/:8085 BGE on 4090 eGPU. Flash-Next + Bonsai 2.5 are operator-endorsed candidates resident on disk, not currently serving. Source: ground-truth snapshot wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md"
+    notes: "Live on the box 2026-12-22: pulse :8081 BitNet b1.58 2B (CPU), logic :8082 Qwen4-35B-A3B-UD-Q4_K_XL GGUF 128K (llama.cpp, 5090), oracle :8083 Qwen4-35B-A3B-NVFP4 524288 ctx (vLLM, RTX PRO 6000), embed/rerank :8084/:8085 BGE on 4090 eGPU. Flash-Next + Bonsai 2.5 are operator-endorsed candidates resident on disk, not currently serving. Source: ground-truth snapshot wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md [SUPERSEDED 2026-12-28 — active profile is now muse-glimmer-qwen4-dual; logic tier is Muse-Glimmer NVFP4, not Qwen4 GGUF]"
+
+  # ---- live serving plane, generation 2 (added 2026-12-28 — hub-evolve lane-1) ----
+  # Mirrors the ACTIVE muse-glimmer-qwen4-dual orchestration profile, verified
+  # 2026-12-28 ~09:40 EST via /etc/sovereign-os/active-runtime-profile +
+  # gateway /v1/models + ps probes. Oracle unchanged (Qwen4 NVFP4); logic tier
+  # switched from Qwen4 GGUF to Muse-Glimmer-1.5-30B-NVFP4 (vLLM on the RTX
+  # 5090, 524288 ctx, fp8 KV, muse_glimmer tool parser). Profile readiness is
+  # candidate — 'Muse hardware testing pending' per its own YAML description.
+  - id: live-serving-2026-12-muse-glimmer
+    name: "Live serving plane (2026-12-28→, muse-glimmer-qwen4-dual)"
+    task: general
+    selections:
+      cpu: [microsoft-bitnet-b158-2b]
+      rtx-4090: [bge-m3, bge-reranker-v2-m3]
+      rtx-pro: [qwen4-35b-a3b-nvfp4, muse-glimmer-1.5-30b-nvfp4]
+    routing:
+      - {band: trivial,  prefer: microsoft-bitnet-b158-2b}
+      - {band: moderate, prefer: muse-glimmer-1.5-30b-nvfp4}
+      - {band: hard,     prefer: qwen4-35b-a3b-nvfp4}
+    notes: "Live on the box 2026-12-28 ~08:35 EST: pulse :8081 BitNet b1.58 2B i2_s (CPU, llama-server pid 3308370), logic :8082 Muse-Glimmer-1.5-30B-NVFP4 524288 ctx (vLLM, RTX 5090, pid 3315057), oracle :8083 Qwen4-35B-A3B-NVFP4 524288 ctx (vLLM, RTX PRO 6000, pid 3308791), embed/rerank :8084/:8085 BGE on 4090 eGPU (bge-m3 + bge-reranker-v2-m3 bound to cpu and rtx-4090 here per the existing tier vocabulary; the physical card is the 4090 eGPU). Muse-Glimmer serves tool-calls via --tool-call-parser muse_glimmer with fp8 KV cache. Source: wiki/log/2026-12-28-serving-plane-switch-muse-glimmer-probe.md"

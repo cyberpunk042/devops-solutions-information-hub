@@ -1931,6 +1931,30 @@
       "confidence": "high",
       "context_window": 200000,
       "notes": "HF-API verified 2026-12-28 (hub-evolve lane-5 registry hygiene): repo zai-org/GLM-4.7-Flash live, sha 7dd20894, license:mit, ~546.8K downloads / 1865 likes, created 2026-01-19, lastModified 2026-01-29. Config Glm4MoeLiteForCausalLM (glm4_moe_lite), 64 routed experts top-4, 47 layers; safetensors total 31.22B params BF16 (~62.4 GB file set) \u2014 matches the sovereign-os catalog's parameters_millions 31221.5 and the 2026-07-28 CORRECTION there (the earlier fp8/32-GiB description referenced a checkpoint that does NOT exist at this repo; bf16 + 58 GiB VRAM min is the corrected state). Sovereign-os catalog: tier logic, engine vllm, status operator-must-confirm (operator evaluation 2026-07-19, 'oracle alternatives that fit SAIN-01'), 200K context. Status real = upstream existence only; no vault copy resident, no group/profile bindings, no serving recommendation; runtime qualification stays with the operator."
+    },
+    {
+      "id": "muse-glimmer-1.5-30b-nvfp4",
+      "name": "Muse-Glimmer-1.5-30B-NVFP4",
+      "family": "other",
+      "params": "30B",
+      "quantization": "nvfp4",
+      "roles": [
+        "coding",
+        "agent",
+        "chat",
+        "function-calling",
+        "vision"
+      ],
+      "tiers": [
+        "rtx-pro",
+        "rtx-4090"
+      ],
+      "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+      "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+      "status": "real",
+      "confidence": "high",
+      "context_window": 524288,
+      "notes": "HF-API verified 2026-12-28 (hub-evolve lane-1, system curl, no venv): repo meta-models/Muse-Glimmer-1.5-30B-NVFP4 live, sha 10be8b0abc62ea899ac715f7d9ad29517b203604, license:apache-2.0, 40,339 downloads / 487 likes, created 2026-12-10, lastModified 2026-12-18; tags nvfp4/modelopt/muse_glimmer/image-text-to-text, arxiv 2504.13181 + 2609.19969. Model card: 30B causal LM with dedicated perception encoder, agentic + coding focus, efficient local deployment; NVFP4 = QAT ModelOpt checkpoint with quantized vision encoder for NVIDIA Blackwell. Base meta-models/Muse-Glimmer-1.5-30B sha 4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa (2,243 likes). Sovereign-os: vault dir /mnt/vault/models/Muse-Glimmer-1.5-30B-NVFP4 resident 2026-12-28 (~16.7 GB); ACTIVE logic tier (served gpu-logic :8082, vLLM, RTX 5090, 524288 ctx, --tool-call-parser muse_glimmer, fp8 KV) on the muse-glimmer-qwen4-dual profile (readiness candidate, 'Muse hardware testing pending'), activated 2026-12-28 ~08:35 EST. Source: wiki/log/2026-12-28-serving-plane-switch-muse-glimmer-probe.md"
     }
   ],
   "groups": [
@@ -3093,7 +3117,7 @@
           "prefer": "qwen4-35b-a3b-nvfp4"
         }
       ],
-      "notes": "Live on the box 2026-12-22: pulse :8081 BitNet b1.58 2B (CPU), logic :8082 Qwen4-35B-A3B-UD-Q4_K_XL GGUF 128K (llama.cpp, 5090), oracle :8083 Qwen4-35B-A3B-NVFP4 524288 ctx (vLLM, RTX PRO 6000), embed/rerank :8084/:8085 BGE on 4090 eGPU. Flash-Next + Bonsai 2.5 are operator-endorsed candidates resident on disk, not currently serving. Source: ground-truth snapshot wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md",
+      "notes": "Live on the box 2026-12-22: pulse :8081 BitNet b1.58 2B (CPU), logic :8082 Qwen4-35B-A3B-UD-Q4_K_XL GGUF 128K (llama.cpp, 5090), oracle :8083 Qwen4-35B-A3B-NVFP4 524288 ctx (vLLM, RTX PRO 6000), embed/rerank :8084/:8085 BGE on 4090 eGPU. Flash-Next + Bonsai 2.5 are operator-endorsed candidates resident on disk, not currently serving. Source: ground-truth snapshot wiki/domains/ai-models/reference-sovereign-os-current-model-profile-2026-12.md [SUPERSEDED 2026-12-28 \u2014 active profile is now muse-glimmer-qwen4-dual; logic tier is Muse-Glimmer NVFP4, not Qwen4 GGUF]",
       "routing_resolved": [
         {
           "band": "trivial",
@@ -3145,6 +3169,122 @@
             "confidence": "high",
             "context_window": 1048576,
             "notes": "HF-API verified 2026-12-21 (repo unsloth/Qwen4-35B-A3B-GGUF, apache-2.0, image-text-to-text; base Qwen/Qwen4-35B-A3B also live). Sovereign-os catalog ships Q8_0 (oracle tier) + UD-Q4_K_XL (logic tier \u2014 the active qwen4-nvfp4-dual-candidate Logic allocation at 128K on llama.cpp). Both shards include required Engram; CPU offload with mmap/lazy loading; 1M is native capacity, not a hardware guarantee."
+          }
+        },
+        {
+          "band": "hard",
+          "prefer": "qwen4-35b-a3b-nvfp4",
+          "model": {
+            "record_type": "model",
+            "id": "qwen4-35b-a3b-nvfp4",
+            "name": "Qwen4-35B-A3B-NVFP4",
+            "family": "qwen",
+            "params": "35B-A3B",
+            "quantization": "nvfp4",
+            "roles": [
+              "chat",
+              "coding",
+              "agent",
+              "reasoning",
+              "vision"
+            ],
+            "tiers": [
+              "rtx-pro"
+            ],
+            "source": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_model": "Qwen/Qwen4-35B-A3B",
+            "status": "real",
+            "confidence": "high",
+            "context_window": 1048576,
+            "notes": "HF-API verified 2026-12-21 (repo nvidia/Qwen4-35B-A3B-NVFP4, sha 00b1f612, apache-2.0, Qwen4MoeForConditionalGeneration; base Qwen/Qwen4-35B-A3B also live). NVIDIA ModelOpt mixed precision (NVFP4 experts / FP8 Engram / BF16 rest; 46.88 GB checkpoint). Sovereign-os catalog: verified-real, ACTIVE oracle candidate on the qwen4-nvfp4-dual-candidate profile (512K on RTX PRO 6000 via isolated vLLM nightly); OpenClaw tool + 120K retrieval checks passed 2026-12-18, broader coding/vision qualification pending. Operator verdict 2026-12-21: qwen4 is GOOD."
+          }
+        }
+      ]
+    },
+    {
+      "id": "live-serving-2026-12-muse-glimmer",
+      "name": "Live serving plane (2026-12-28\u2192, muse-glimmer-qwen4-dual)",
+      "task": "general",
+      "selections": {
+        "cpu": [
+          "microsoft-bitnet-b158-2b"
+        ],
+        "rtx-4090": [
+          "bge-m3",
+          "bge-reranker-v2-m3"
+        ],
+        "rtx-pro": [
+          "qwen4-35b-a3b-nvfp4",
+          "muse-glimmer-1.5-30b-nvfp4"
+        ]
+      },
+      "routing": [
+        {
+          "band": "trivial",
+          "prefer": "microsoft-bitnet-b158-2b"
+        },
+        {
+          "band": "moderate",
+          "prefer": "muse-glimmer-1.5-30b-nvfp4"
+        },
+        {
+          "band": "hard",
+          "prefer": "qwen4-35b-a3b-nvfp4"
+        }
+      ],
+      "notes": "Live on the box 2026-12-28 ~08:35 EST: pulse :8081 BitNet b1.58 2B i2_s (CPU, llama-server pid 3308370), logic :8082 Muse-Glimmer-1.5-30B-NVFP4 524288 ctx (vLLM, RTX 5090, pid 3315057), oracle :8083 Qwen4-35B-A3B-NVFP4 524288 ctx (vLLM, RTX PRO 6000, pid 3308791), embed/rerank :8084/:8085 BGE on 4090 eGPU (bge-m3 + bge-reranker-v2-m3 bound to cpu and rtx-4090 here per the existing tier vocabulary; the physical card is the 4090 eGPU). Muse-Glimmer serves tool-calls via --tool-call-parser muse_glimmer with fp8 KV cache. Source: wiki/log/2026-12-28-serving-plane-switch-muse-glimmer-probe.md",
+      "routing_resolved": [
+        {
+          "band": "trivial",
+          "prefer": "microsoft-bitnet-b158-2b",
+          "model": {
+            "record_type": "model",
+            "id": "microsoft-bitnet-b158-2b",
+            "name": "microsoft/bitnet-b1.58-2B-4T",
+            "family": "bitnet",
+            "params": "2B",
+            "quantization": "bitnet-1.58",
+            "roles": [
+              "chat",
+              "general"
+            ],
+            "tiers": [
+              "cpu",
+              "rtx-4090"
+            ],
+            "source": "microsoft/bitnet-b1.58-2B-4T",
+            "confidence": "high",
+            "status": "real",
+            "notes": "the canonical released BitNet (verified on HF 2026-07-02, 850M params, arxiv 2504.12285). The real, shippable substitute for the aspirational bitnet-70b. [HF-API re-verified 2026-12-26 sixth pass] base repo microsoft/bitnet-b1.58-2B-4T live (sha 04c3b9ad, 9523 dl, 1530 likes); the GGUF flavor microsoft/bitnet-b1.58-2B-4T-gguf (sha a1f2f1c7, 18831 dl, 306 likes, lastModified 2025-12-17) deliberately stays folded into THIS entry per the 2026-12-23 pass decision \u2014 and the GGUF flavor is what actually serves: pulse :8081 has run /mnt/vault/models/microsoft__bitnet-b1.58-2B-4T-gguf/ggml-model-i2_s.gguf via llama-server since the 2026-12-25 boot (vault dir matches the repo file-for-file; evidence wiki/log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe.md). Status real unchanged \u2014 promotion guard moot, this is a shipped-and-serving artifact."
+          }
+        },
+        {
+          "band": "moderate",
+          "prefer": "muse-glimmer-1.5-30b-nvfp4",
+          "model": {
+            "record_type": "model",
+            "id": "muse-glimmer-1.5-30b-nvfp4",
+            "name": "Muse-Glimmer-1.5-30B-NVFP4",
+            "family": "other",
+            "params": "30B",
+            "quantization": "nvfp4",
+            "roles": [
+              "coding",
+              "agent",
+              "chat",
+              "function-calling",
+              "vision"
+            ],
+            "tiers": [
+              "rtx-pro",
+              "rtx-4090"
+            ],
+            "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+            "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+            "status": "real",
+            "confidence": "high",
+            "context_window": 524288,
+            "notes": "HF-API verified 2026-12-28 (hub-evolve lane-1, system curl, no venv): repo meta-models/Muse-Glimmer-1.5-30B-NVFP4 live, sha 10be8b0abc62ea899ac715f7d9ad29517b203604, license:apache-2.0, 40,339 downloads / 487 likes, created 2026-12-10, lastModified 2026-12-18; tags nvfp4/modelopt/muse_glimmer/image-text-to-text, arxiv 2504.13181 + 2609.19969. Model card: 30B causal LM with dedicated perception encoder, agentic + coding focus, efficient local deployment; NVFP4 = QAT ModelOpt checkpoint with quantized vision encoder for NVIDIA Blackwell. Base meta-models/Muse-Glimmer-1.5-30B sha 4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa (2,243 likes). Sovereign-os: vault dir /mnt/vault/models/Muse-Glimmer-1.5-30B-NVFP4 resident 2026-12-28 (~16.7 GB); ACTIVE logic tier (served gpu-logic :8082, vLLM, RTX 5090, 524288 ctx, --tool-call-parser muse_glimmer, fp8 KV) on the muse-glimmer-qwen4-dual profile (readiness candidate, 'Muse hardware testing pending'), activated 2026-12-28 ~08:35 EST. Source: wiki/log/2026-12-28-serving-plane-switch-muse-glimmer-probe.md"
           }
         },
         {
