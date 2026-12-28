@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-28T06:25:47.628808+00:00",
+  "generated": "2026-12-28T07:10:32.143843+00:00",
   "stats": {
-    "pages": 1416,
+    "pages": 1417,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4903,
+    "relationships": 4906,
     "tags_unique": 4766,
     "layers": {
       "3": 9,
@@ -14573,7 +14573,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -14589,6 +14589,12 @@
         "live-ground-truth"
       ],
       "sources": [
+        {
+          "id": "probe-serving-plane-2026-12-28",
+          "type": "observation",
+          "file": "wiki/log/2026-12-28-serving-plane-profile-catalog-probe.md",
+          "description": "Read-only probe 2026-12-28 07:1x UTC: serving plane + profile catalog + repo HEAD all unchanged (confirmation-only; boot 2026-12-25 17:51, pids 5656/5658/5660/5711/5713, active profile qwen4-nvfp4-dual-candidate, 31 orchestration YAMLs, 23 vault entries, HEAD d9872b29)."
+        },
         {
           "id": "probe-serving-plane-2026-12-27",
           "type": "observation",
@@ -22766,7 +22772,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-28",
       "last_reviewed": "",
       "tags": [
         "ecosystem",
@@ -22779,6 +22785,12 @@
         "two-ultimate-solutions"
       ],
       "sources": [
+        {
+          "id": "probe-serving-plane-2026-12-28",
+          "type": "observation",
+          "file": "wiki/log/2026-12-28-serving-plane-profile-catalog-probe.md",
+          "description": "Read-only probe 2026-12-28 07:1x UTC: serving plane, active profile, fleet, repo HEAD, profile catalog (31 YAMLs), and vault all unchanged from 2026-12-27 (confirmation-only row on [[reference-sovereign-os-current-model-profile-2026-12]])."
+        },
         {
           "id": "two-ultimate-solutions",
           "type": "wiki",
@@ -46249,6 +46261,53 @@
       ]
     },
     {
+      "path": "log/2026-12-28-serving-plane-profile-catalog-probe.md",
+      "slug": "log/2026-12-28-serving-plane-profile-catalog-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 serving plane + profile catalog + repo HEAD all unchanged",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "sovereign-os",
+        "serving-plane",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "live-probe-ai-workstation-2026-12-28",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os + ps + gateway /v1/models :8081-:8085 + /mnt/vault/models + nvidia-smi + ~/sovereign-os git (read-only)",
+          "description": "Read-only host probe 2026-12-28 07:1x UTC: system boot 2026-12-25 17:51 (uptime -s / who -b); five serving processes unchanged (pids 5656/5658/5660/5711/5713, Dec25); /v1/models answers BitNet ggml-model-i2_s / gpu-logic / gpu-oracle Qwen4 NVFP4 (max_model_len 524288, root /mnt/vault/models/Qwen4-35B-A3B-NVFP4) / BAAI-bge-m3 / bge-reranker-v2-m3; /etc/sovereign-os/active-runtime-profile still qwen4-nvfp4-dual-candidate; three-card fleet unchanged (RTX PRO 6000 Blackwell Max-Q 97887 MiB + RTX 5090 32607 MiB + RTX 4090 24564 MiB); ~/sovereign-os HEAD still d9872b29 (2026-12-21), no new commits; profiles/orchestration still 31 YAMLs (26 tracked + 5 untracked: codernext-qwen4-dual, gemma4-dual-agent-candidate, qwen4-logic-candidate, qwen4-nvfp4-dual-candidate, qwen4-oracle-candidate); /mnt/vault/models still 23 entries, still no Gemma4 dir, Bonsai 2.5 files untouched, Ternary-Bonsai-27B-dspark retirement still queued."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "Sovereign-OS current models & active profile (2026-12)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Serving-plane reboot probe (2026-12-27)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "sovereign-os Identity Profile"
+        }
+      ]
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -46590,8 +46649,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T01:13:38-0500",
-      "updated": "2026-12-28T01:13:38-0500",
+      "created": "2026-12-28T01:58:38-0500",
+      "updated": "2026-12-28T01:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48915,8 +48974,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T01:13:38-0500",
-      "updated": "2026-12-28T01:13:38-0500",
+      "created": "2026-12-28T01:58:38-0500",
+      "updated": "2026-12-28T01:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -89737,8 +89796,8 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 236,
-      "relationship_count": 89
+      "page_count": 237,
+      "relationship_count": 92
     },
     "hardware": {
       "page_count": 1,
@@ -92549,6 +92608,7 @@
       "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
+      "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-21",
@@ -96798,6 +96858,7 @@
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-serving-plane-profile-catalog-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -103295,6 +103356,7 @@
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-serving-plane-profile-catalog-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -103339,7 +103401,8 @@
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
-      "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-serving-plane-profile-catalog-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -103576,7 +103639,8 @@
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe"
     ],
     "serving-plane": [
-      "log/2026-12-27-serving-plane-reboot-probe"
+      "log/2026-12-27-serving-plane-reboot-probe",
+      "log/2026-12-28-serving-plane-profile-catalog-probe"
     ],
     "epic-review": [
       "log/2026-12-27-stage-gate-operational-carrier-probe"
@@ -103603,7 +103667,8 @@
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
-      "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-serving-plane-profile-catalog-probe"
     ],
     "github-verification": [
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe"
@@ -115009,6 +115074,12 @@
       ]
     },
     {
+      "target": "Serving-plane reboot probe",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 serving plane + profile catalog + repo HEAD all unchanged"
+      ]
+    },
+    {
       "target": "Setting Up IPS/Inline for Linux",
       "referenced_by": [
         "Suricata \u2014 Project, QA Process, Security Policy and Library Embedding"
@@ -115050,6 +115121,7 @@
       "target": "Sovereign-OS current models & active profile",
       "referenced_by": [
         "Local LLM Quantization",
+        "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 serving plane + profile catalog + repo HEAD all unchanged",
         "Deterministic Shell, LLM Core",
         "Synthesis \u2014 Gateway Large-Context Transport Correction (sovereign-gatewayd, 2026-12-24): 1 MiB \u2192 32 MiB on generation routes; HTTP 413 as a long-context failure mode",
         "Synthesis \u2014 openai/gpt-oss (OpenAI open-weight models): Apache-2.0 reasoning MoEs, native MXFP4, harmony format, trained-in browser/python tools",
@@ -116843,6 +116915,12 @@
       "target": "root-ghostproxy \u2014 Identity Profile",
       "referenced_by": [
         "Milestone: Post-Anthropic Self-Autonomous AI Stack"
+      ]
+    },
+    {
+      "target": "sovereign-os Identity Profile",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 serving plane + profile catalog + repo HEAD all unchanged"
       ]
     },
     {

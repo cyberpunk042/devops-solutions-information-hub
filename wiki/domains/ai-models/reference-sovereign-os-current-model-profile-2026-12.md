@@ -9,8 +9,12 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-12-21
-updated: 2026-12-27
+updated: 2026-12-28
 sources:
+  - id: probe-serving-plane-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-serving-plane-profile-catalog-probe.md
+    description: "Read-only probe 2026-12-28 07:1x UTC: serving plane + profile catalog + repo HEAD all unchanged (confirmation-only; boot 2026-12-25 17:51, pids 5656/5658/5660/5711/5713, active profile qwen4-nvfp4-dual-candidate, 31 orchestration YAMLs, 23 vault entries, HEAD d9872b29)."
   - id: probe-serving-plane-2026-12-27
     type: observation
     file: wiki/log/2026-12-27-serving-plane-reboot-probe.md
@@ -195,6 +199,21 @@ source line). Evidence:
 [[2026-12-27-serving-plane-reboot-probe|Serving-plane reboot probe
 (2026-12-27)]].
 
+**Re-verification 2026-12-28 (evolution-agent, on the box):** confirmation-only
+row — every observable identical to the 2026-12-27 row: same boot generation
+(2026-12-25 17:51), same five serving processes (pids
+5656/5658/5660/5711/5713), `/v1/models` answers BitNet / gpu-logic /
+gpu-oracle Qwen4 NVFP4 (max_model_len 524288, root
+`/mnt/vault/models/Qwen4-35B-A3B-NVFP4`) / BGE-M3 / bge-reranker; active
+profile still `qwen4-nvfp4-dual-candidate`; three-card fleet unchanged
+(nvidia-smi); ~/sovereign-os HEAD still d9872b29; `profiles/orchestration/`
+still 31 YAMLs (26 tracked + 5 untracked, incl. the staged-not-activated
+`gemma4-dual-agent-candidate`); vault still 23 entries (no Gemma4 dir, Bonsai
+2.5 untouched, `Ternary-Bonsai-27B-dspark` retirement still queued,
+operator-owned). Evidence:
+[[2026-12-28-serving-plane-profile-catalog-probe|Serving-plane + profile
+catalog probe (2026-12-28)]].
+
 **Standing rule: "what is serving" ≠ "what is good."** As of the late
 2026-12-21 re-verification the serving plane has already converged toward the
 good models (Qwen4 both GPU tiers), but the rule stands: verify serving state
@@ -328,6 +347,7 @@ profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
 [[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]
 [[routing-review-ritual|AICP Routing Review Ritual — Weekly Routing-Split Review Standard]]
 [[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]
+[[2026-12-28-serving-plane-profile-catalog-probe|Ground-truth probe 2026-12-28 (hub-evolve) — serving plane + profile catalog + repo HEAD all unchanged]]
 [[local-llm-quantization|Local LLM Quantization]]
 [[model-weights-manifest|Model Weights Manifest (/mnt/vault/models)]]
 [[src-gateway-large-context-transport-correction-2026-12-24|Synthesis — Gateway Large-Context Transport Correction (sovereign-gatewayd, 2026-12-24): 1 MiB → 32 MiB on generation routes; HTTP 413 as a long-context failure mode]]

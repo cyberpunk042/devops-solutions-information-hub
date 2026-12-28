@@ -8,8 +8,12 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-28
 sources:
+  - id: probe-serving-plane-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-serving-plane-profile-catalog-probe.md
+    description: "Read-only probe 2026-12-28 07:1x UTC: serving plane, active profile, fleet, repo HEAD, profile catalog (31 YAMLs), and vault all unchanged from 2026-12-27 (confirmation-only row on [[reference-sovereign-os-current-model-profile-2026-12]])."
   - id: two-ultimate-solutions
     type: wiki
     file: wiki/ecosystem/two-ultimate-solutions-canonical-index.md
@@ -81,6 +85,14 @@ Three-GPU layout (SDD-993 supersession of the original dual-GPU plan):
   profile (2026-12)]] for the full correction banner.
 - The `as-deployed` profile is the reality baseline; 30 orchestration profiles exist under
   `profiles/orchestration/` (qwen38/qwen4/qwythos/deepseek/GLM families + focus variants).
+  **Update 2026-12-28 (probe-verified):** the directory now holds **31 YAMLs** — 26
+  tracked + 5 untracked candidates, incl. the staged-not-activated
+  `gemma4-dual-agent-candidate` (operator directive 2026-12-25 "Gemma4 profile";
+  weights not yet on the vault, "Existing profile stays active" per its eval doc).
+  Serving plane re-probed unchanged 2026-12-28 (active profile still
+  `qwen4-nvfp4-dual-candidate`, same PIDs from the 2026-12-25 17:51 boot). See
+  [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+  models & active profile (2026-12)]] for the dated re-verification chain.
 - Per-tier model swap on `trinity profile switch` + restart is real; N-models-per-card /
   new tiers from a profile is the SDD-903 reconciler arc (phases 0-1b done, 2-3 gated on live env).
 - **Operator quality verdict (2026-12-21, verbatim):** *"gpt-oss-120b (oracle :8083),
