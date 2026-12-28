@@ -12,8 +12,15 @@ derived_from:
   - "Design.md Pattern"
   - "Synthesis: awesome-design-md — 58 Design Systems for AI Agents"
 created: 2026-04-09
-updated: 2026-04-13
+updated: 2026-12-28
+last_reviewed: 2026-12-28
+authorship_note: "agent-authored; 2026-12-28 carrier re-verification banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: probe-never-synthesize-depth-verification-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-never-synthesize-depth-verification-carrier-probe.md
+    title: Hub-evolve 2026-12-28 read-only ground-truth probe (evidence intact; Layer-2 carrier = hub DESIGN.md 355 lines)
+    ingested: 2026-12-28
   - id: directive-never-stop-at-surface
     type: log
     file: wiki/log/2026-04-09-directive-never-stop-at-surface.md
@@ -23,6 +30,21 @@ tags: [failure-lesson, methodology, quality, depth-verification, ingestion, surf
 ---
 
 # Never Synthesize from Descriptions Alone
+
+> [!warning] Carrier re-verification note — 2026-12-28 (evolution-agent sweep)
+> Flagged stale by `pipeline evolve --stale` (source "Design.md Pattern" moved
+> 2026-12-25; lesson frozen at 2026-04-13). Read-only probe verified the
+> evidence base INTACT — no carrier lost: (1) the staleness trigger is source-date
+> drift (the 2026-12-25 source change was an annotation sweep, not a knowledge
+> change); (2) the Layer-1 artifact survives in-vault
+> (`raw/articles/claude-design-md-example.md`, the actual 312-line DESIGN.md) and
+> is still cited by the awesome-design-md synthesis; (3) the lesson now has a
+> live **Layer-2** carrier — the hub's own root `DESIGN.md` (355 lines, "Wiki
+> Visual Design System", live since 2026-04-14, re-verified 2026-12-28) answers
+> the Design.md Pattern page's open question about the wiki adopting its own
+> DESIGN.md. Thesis HOLDS; all April text below retained verbatim.
+> Evidence log:
+> [[2026-12-28-never-synthesize-depth-verification-carrier-probe|Ground-truth probe 2026-12-28 — never-synthesize depth-verification carrier]].
 
 ## Summary
 
@@ -109,6 +131,7 @@ This lesson applies far beyond wiki ingestion:
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-28-never-synthesize-depth-verification-carrier-probe|Ground-truth probe 2026-12-28 — never-synthesize depth-verification carrier]]
 - DERIVED FROM: [[design-md-pattern|Design.md Pattern]]
 - DERIVED FROM: [[src-awesome-design-md|Synthesis — awesome-design-md — 58 Design Systems for AI Agents]]
 - RELATES TO: [[stage-gate-methodology|Stage-Gate Methodology]] (depth gates prevent surface-level output)
@@ -119,6 +142,7 @@ This lesson applies far beyond wiki ingestion:
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-28 — never-synthesize depth-verification carrier]]
 [[design-md-pattern|Design.md Pattern]]
 [[src-awesome-design-md|Synthesis — awesome-design-md — 58 Design Systems for AI Agents]]
 [[stage-gate-methodology|Stage-Gate Methodology]]

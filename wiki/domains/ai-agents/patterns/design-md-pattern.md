@@ -9,9 +9,14 @@ domain: ai-agents
 status: synthesized
 confidence: high
 created: 2026-04-08
-updated: 2026-12-25
-authorship_note: "agent-authored; 2026-12-25 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim)"
+updated: 2026-12-28
+authorship_note: "agent-authored; 2026-12-25 ecosystem-membership banner added by unattended evolution agent (historical text retained verbatim); 2026-12-28 open-question answer + Layer-2 instance note added (question text retained verbatim)"
 sources:
+  - id: probe-never-synthesize-depth-verification-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-never-synthesize-depth-verification-carrier-probe.md
+    title: Hub-evolve 2026-12-28 read-only ground-truth probe (hub DESIGN.md 355 lines = live Layer-2 instance; open question answered)
+    ingested: 2026-12-28
   - id: note-operator-directive-2026-12-21-openarms-deprecated
     type: directive
     file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
@@ -150,6 +155,16 @@ Design.md files are static context (loaded at session start). Skills are dynamic
 ## Open Questions
 
 - Should this wiki adopt a DESIGN.md for its own Obsidian vault appearance (graph colors, note styling)? (Requires: decision by the curator; technically feasible but not yet prioritized in the wiki's IaC layer)
+
+> [!tip] ANSWERED — 2026-12-28 (evolution-agent probe; question text retained verbatim above per adding≠discarding)
+> The wiki **did** adopt one: `DESIGN.md` (355 lines, "Wiki Visual Design
+> System") has lived at the hub repo root since 2026-04-14 (commit e9b5332;
+> re-verified live 2026-12-28, wc -l = 355 unchanged), citing this page's sister
+> spine models ([Model — Wiki Design], [Wiki Design Standards], [Model — Markdown
+> as IaC]) as source authority — a live **Layer-2** instance of the pattern, with
+> the companion-file set (CLAUDE.md 119 / AGENTS.md 178 / CONTEXT.md) beside it.
+> Evidence: [[2026-12-28-never-synthesize-depth-verification-carrier-probe|Ground-truth probe 2026-12-28 — never-synthesize depth-verification carrier]].
+
 - How does Design.md interact with component libraries like Tailwind or Shadcn that already encode design decisions? (Requires: external research on Design.md + Tailwind integration patterns; not covered in existing wiki pages)
 
 ## Answered Open Questions
@@ -184,6 +199,7 @@ Cross-referencing `Infrastructure as Code Patterns` and `Agent Orchestration Pat
 - RELATES TO: [[claude-code-context-management|Claude Code Context Management]] (context budget considerations)
 - ENABLES: [[mcp-integration-architecture|MCP Integration Architecture]] (Design.md + MCP Stitch server)
 - RELATES TO: [[llm-wiki-pattern|LLM Wiki Pattern]] (markdown as AI-native knowledge format)
+- EVIDENCED BY: [[2026-12-28-never-synthesize-depth-verification-carrier-probe|Ground-truth probe 2026-12-28 — never-synthesize depth-verification carrier]] (hub DESIGN.md = live Layer-2 instance; answers the wiki-adopt-DESIGN.md open question)
 
 ## Backlinks
 
@@ -193,6 +209,7 @@ Cross-referencing `Infrastructure as Code Patterns` and `Agent Orchestration Pat
 [[claude-code-context-management|Claude Code Context Management]]
 [[mcp-integration-architecture|MCP Integration Architecture]]
 [[llm-wiki-pattern|LLM Wiki Pattern]]
+[[Ground-truth probe 2026-12-28 — never-synthesize depth-verification carrier]]
 [[hooks-lifecycle-architecture|Hooks Lifecycle Architecture]]
 [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
 [[model-markdown-as-iac|Model — Markdown as IaC — Design.md and Agent Configuration]]
