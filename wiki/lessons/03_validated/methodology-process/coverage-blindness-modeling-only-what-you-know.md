@@ -13,13 +13,38 @@ derived_from:
   - "Synthesis: Methodology Artifact Taxonomy — Full Spectrum Research"
   - "Methodology Standards Initiative — Honest Assessment"
 created: 2026-04-12
-updated: 2026-04-12
-last_reviewed: 2026-04-22
-sources: []
+updated: 2026-12-28
+last_reviewed: 2026-12-28
+sources:
+  - id: probe-coverage-blindness-carrier-2026-12-28
+    type: note
+    file: wiki/log/2026-12-28-coverage-blindness-carrier-probe.md
+    title: "Evidence log — Coverage Blindness carrier re-verification (2026-12-28): thesis HOLDS; schema grew 17→19 page types post-recovery; OpenArms evidence historical (deprecated); 78+→77 and 220→1,435-page figure re-measures"
+    ingested: 2026-12-28
 tags: [methodology, coverage, blindness, taxonomy, lesson, gap]
 ---
 
 # Coverage Blindness — Modeling Only What You Know
+
+> [!note] Carrier-status refresh — 2026-12-28
+> Flagged stale by `pipeline evolve --stale` (DERIVED-FROM source Methodology
+> Artifact Taxonomy moved 2026-12-26). Read-only re-verification
+> ([[2026-12-28-coverage-blindness-carrier-probe|evidence log]]): **thesis HOLDS**,
+> and the hub is now its own live carrier of the recovery — the external-research
+> pass the lesson prescribes produced the 11-category taxonomy, and the hub's
+> page-type enum has since grown **17 → 19 types** (`wiki/config/wiki-schema.yaml`,
+> parsed 2026-12-28), with `wiki/config/artifact-types.yaml` spanning 5 categories /
+> 19 types / 7 methodology templates. The warning is still unfalsified: the hub
+> cannot validate artifact types it has not defined, and the 77-type SDLC taxonomy
+> remains the external denominator. Two figure notes (April text below retained
+> verbatim — adding ≠ discarding): the "78+ artifact types" citation was re-counted
+> to **77 type rows** by the taxonomy page's 2026-12-26 probe; the "220 pages"
+> figure is the April incident snapshot — the hub is now **1,435 pages / 4,916
+> relationships / 27 domains** (manifest 2026-12-28). Evidence-section carrier
+> rotation: the OpenArms example is historical — OpenArms deprecated per operator
+> directive 2026-12-21 (verbatim, sacrosanct): *"it still talk about openarms but
+> that is deprecated, an old idea no longer needed"*; the quote stands as record,
+> the "most evolved instance" framing no longer maps to a live project.
 
 ## Summary
 
@@ -109,6 +134,7 @@ This lesson applies when:
 ## Relationships
 
 - DERIVED FROM: [[methodology-artifact-taxonomy|Methodology Artifact Taxonomy]]
+- EVIDENCED BY: [[2026-12-28-coverage-blindness-carrier-probe|Ground-truth probe — Coverage Blindness carrier re-verification (2026-12-28)]]
 - DERIVED FROM: [[methodology-artifact-taxonomy-research|Synthesis — Methodology Artifact Taxonomy — Full Spectrum Research]]
 - DERIVED FROM: [[methodology-standards-initiative-honest-assessment|Methodology Standards Initiative — Honest Assessment]]
 - RELATES TO: [[systemic-incompleteness-is-invisible-to-validation|Systemic Incompleteness Is Invisible to Validation]]
@@ -118,6 +144,7 @@ This lesson applies when:
 ## Backlinks
 
 [[methodology-artifact-taxonomy|Methodology Artifact Taxonomy]]
+[[Ground-truth probe — Coverage Blindness carrier re-verification (2026-12-28)]]
 [[methodology-artifact-taxonomy-research|Synthesis — Methodology Artifact Taxonomy — Full Spectrum Research]]
 [[methodology-standards-initiative-honest-assessment|Methodology Standards Initiative — Honest Assessment]]
 [[systemic-incompleteness-is-invisible-to-validation|Systemic Incompleteness Is Invisible to Validation]]

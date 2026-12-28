@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-28T21:25:20.111444+00:00",
+  "generated": "2026-12-28T22:56:03.123851+00:00",
   "stats": {
-    "pages": 1434,
+    "pages": 1436,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4915,
+    "relationships": 4917,
     "tags_unique": 4779,
     "layers": {
       "3": 9,
@@ -28936,8 +28936,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "obsidian",
         "knowledge-infrastructure",
@@ -28949,6 +28949,12 @@
         "knowledge-vault"
       ],
       "sources": [
+        {
+          "id": "probe-obsidian-knowledge-infrastructure-carriers-2026-12-28",
+          "type": "observation",
+          "file": "wiki/log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe.md",
+          "description": "Read-only carrier probe 2026-12-28: three-pillar thesis (graph feedback loop + CLI write path + git version control) HOLDS on live host \u2014 desktop/CLI v1.16.2 upstream-current, git-native vault, CLI is first-party and matured since April. Named carriers rotated: WSL\u2194Windows sync.py topology retired (bare-metal, sync never run), Obsidian Git plugin absent (repo-native git replaces it), OpenFleet/AICP sister carriers stale per 2026-12-25 ecosystem banners. Write-through-LLM discipline has its strongest carrier yet: unattended OpenClaw agent lanes behind the 0-error post-chain. Executor rotation; prescriptions executor-agnostic."
+        },
         {
           "id": "src-karpathy-claude-code-10x",
           "type": "youtube-transcript",
@@ -28973,6 +28979,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "LLM Wiki Pattern"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 Obsidian as Knowledge Infrastructure vs live carriers"
         },
         {
           "verb": "IMPLEMENTS",
@@ -29441,8 +29451,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-12",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "methodology",
         "coverage",
@@ -29451,7 +29461,15 @@
         "lesson",
         "gap"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-coverage-blindness-carrier-2026-12-28",
+          "type": "note",
+          "file": "wiki/log/2026-12-28-coverage-blindness-carrier-probe.md",
+          "title": "Evidence log \u2014 Coverage Blindness carrier re-verification (2026-12-28): thesis HOLDS; schema grew 17\u219219 page types post-recovery; OpenArms evidence historical (deprecated); 78+\u219277 and 220\u21921,435-page figure re-measures",
+          "ingested": "2026-12-28"
+        }
+      ],
       "layer": 4,
       "maturity": "growing",
       "derived_from": [
@@ -29466,6 +29484,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "Methodology Artifact Taxonomy"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe \u2014 Coverage Blindness carrier re-verification (2026-12-28)"
         },
         {
           "verb": "DERIVED FROM",
@@ -46249,6 +46271,57 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-coverage-blindness-carrier-probe.md",
+      "slug": "log/2026-12-28-coverage-blindness-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Coverage Blindness \u2014 Modeling Only What You Know \u2014 carrier re-verified: thesis HOLDS; the recovery the lesson precribes is itself the live carrier (the 77-type taxonomy was discovered via external research, and the schema has since grown 17\u219219 page types with zero human prompting); two stale numeric claims re-measured with dated banner; OpenArms evidence historical (deprecated); no maturity promotion",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "coverage",
+        "blindness",
+        "methodology",
+        "taxonomy",
+        "artifact-types",
+        "validation",
+        "re-measurement",
+        "read-only",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-schema-growth-2026-12-28",
+          "type": "observation",
+          "file": "read-only: wiki/config/wiki-schema.yaml (parsed), wiki/config/artifact-types.yaml (parsed), git log --follow on the lesson page",
+          "description": "Local read 2026-12-28 ~22:0x UTC: the hub's own page-type enum (wiki/config/wiki-schema.yaml, enums.type) now defines 19 page types (April framing: 17; the 2 additions trace to the 2026-05-09 'schema-follows-usage' extension and the operations-plan/backlog era \u2014 see the schema's own dated comments), and wiki/config/artifact-types.yaml spans 5 categories / 19 types / 7 methodology templates. This is exactly the lesson's predicted trajectory: the system expanded its defined type space after an external-research pass, rather than declaring completeness at its initial coverage. The lesson's core warning (100% of 20% is invisible incompleteness) remains unfalsified \u2014 the hub still cannot validate artifact types it has not defined; the 77-type SDLC taxonomy remains the external denominator."
+        },
+        {
+          "id": "probe-openarms-evidence-historical-2026-12-28",
+          "type": "observation",
+          "file": "read-only: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md, wiki/ecosystem/project_profiles/openarms/identity-profile.md, wiki/domains/cross-domain/methodology-artifacts/categories/methodology-artifact-taxonomy.md",
+          "description": "The lesson's Evidence section cites OpenArms's methodology-document-chain.md (24 artifacts, 'a first draft, a 20% subset') as proof that 'even the most evolved instance in the ecosystem acknowledges its own incompleteness'. That instance is now historical: OpenArms is deprecated per operator directive 2026-12-21 (verbatim, sacrosanct): *\"it still talk about openarms but that is deprecated, an old idea no longer needed\"*. The evidence quote stays valid as a historical record (adding \u2260 discarding); the 'most evolved instance' framing no longer maps to a live project. The taxonomy page carrying the same chain carries the same dated provenance banner (2026-12-22)."
+        },
+        {
+          "id": "probe-numeric-remeasure-2026-12-28",
+          "type": "observation",
+          "file": "cross-reference: wiki/domains/cross-domain/methodology-artifacts/categories/methodology-artifact-taxonomy.md (count-correction banner 2026-12-26), wiki/manifest.json (stats 2026-12-28)",
+          "description": "Two figures on the lesson page drifted and were re-measured: (1) the page cites '78+ artifact types across 11 categories' \u2014 the taxonomy page's own hand-verified re-count (2026-12-26 probe) corrected this to 77 type rows across the same 11 categories; the lesson's April citation is historical and retained, with the corrected figure noted. (2) the page's '0 validation errors across 220 pages' is an April-era incident figure (historical, not re-measurable); current hub scale is 1,435 pages / 4,916 relationships / 27 domains (manifest.json, generated 2026-12-28). Neither figure is a live-state assertion today, but both are now banner-annotated so a reader does not mistake them for current counts."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-28-glm-4-7-flash-hf-verification.md",
       "slug": "log/2026-12-28-glm-4-7-flash-hf-verification",
       "title": "GLM-4.7-Flash HF-API Verification + Registry Entry (2026-12-28)",
@@ -46675,6 +46748,62 @@
           "type": "web",
           "url": "https://api.github.com/repos/claude-world/notebooklm-skill",
           "description": "Read-only GitHub API + PyPI index probe 2026-12-28 ~10:1x UTC (api.github.com repos/releases, pip index versions notebooklm-py, pipeline integrations)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe.md",
+      "slug": "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Obsidian as Knowledge Infrastructure Not Just Note-Taking \u2014 thesis HOLDS; all three capability pillars re-probed live (desktop v1.16.2 current, first-party CLI matured, git-native version control); the WSL/sync.py carrier named in Applicability is retired history (bare-metal Ubuntu, /mnt/c absent, sync never run, no Windows hop), and the write-through-LLM discipline now has its strongest carrier yet: unattended OpenClaw agent lanes",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "obsidian",
+        "knowledge-infrastructure",
+        "cli",
+        "git-sync",
+        "wsl2",
+        "carrier-probe",
+        "staleness",
+        "evidence-log",
+        "evolution-agent",
+        "second-brain",
+        "llm-wiki"
+      ],
+      "sources": [
+        {
+          "id": "probe-obsidian-desktop-2026-12-28",
+          "type": "observation",
+          "file": "/usr/bin/obsidian, ~/.config/obsidian/obsidian.json, ~/.config/obsidian/obsidian-1.16.2.asar, .obsidian/ (vault config)",
+          "description": "Live read 2026-12-28: /usr/bin/obsidian loads obsidian-1.16.2.asar (upstream-current per the 2026-12-24 ground-truth refresh on [[obsidian-knowledge-vault|Obsidian Knowledge Vault]]: GitHub obsidianmd/obsidian-releases latestVersion=1.16.2, tag 2026-12-21/22). ~/.config/obsidian/ registers this hub vault as the open vault. Vault-local .obsidian/ contains only core config (app/appearance/core-plugins/graph/workspace.json) \u2014 no plugin directory, i.e. no Git plugin and no community plugins on this host."
+        },
+        {
+          "id": "probe-obsidian-cli-2026-12-28",
+          "type": "observation",
+          "file": "command -v obsidian, hub wiki pages, ~/.claude.json mcpServers",
+          "description": "Live read 2026-12-28: the CLI capability pillar is live and has since the lesson froze MATURED INTO FIRST-PARTY PRODUCT \u2014 /usr/bin/obsidian is the official desktop/CLI binary (v1.16.2), and the hub's own [[obsidian-cli|Obsidian CLI]] page (refreshed 2026-12-23) documents the v1.15.0\u2013v1.16.2 CLI delta walk (append/prepend-to-heading, script-visible output, top-level await in eval, faster large-vault search) against official docs. The April 'enable the CLI in Settings > General' bridge is superseded in substance. No registered MCP consumer on this host (~/.claude.json mcpServers = {}) \u2014 consistent with the sibling MCP probe 2026-12-28 and [[cli-tools-beat-mcp-for-token-efficiency|CLI Tools Beat MCP for Token Efficiency]]."
+        },
+        {
+          "id": "probe-sync-carrier-2026-12-28",
+          "type": "observation",
+          "file": "systemd-detect-virt, /mnt/c, tools/sync.py --status",
+          "description": "Live read 2026-12-28: systemd-detect-virt = none, /mnt/c absent \u2014 ai-workstation is bare-metal Linux with no Windows hop. tools/sync.py --status: 'Target: NOT SET, Last sync: never' \u2014 the cross-platform WSL\u2194Windows sync daemon named in the lesson's first Applicability bullet has no carrier here; version control is plain git at the repo level (the vault IS the repo). The lesson's devops-solutions-research-wiki Applicability bullet describes the 2026-04 WSL2-era topology, retired in the migration arc (see the 2026-12-24 banner on [[obsidian-knowledge-vault|Obsidian Knowledge Vault]] and the 2026-12-27 [[polling-vs-event-driven-change-detection|polling-vs-event-driven probe]]); the code survives, the topology is history."
+        },
+        {
+          "id": "probe-write-discipline-carrier-2026-12-28",
+          "type": "observation",
+          "file": "ops/prompts/evolution-agent.md, ops/prompts/ research-agent prompt, wiki commit history, tools/obsidian.py, tools/pipeline.py",
+          "description": "Live read 2026-12-28: the lesson's self-check #2 (all writes flow through the LLM pipeline; Obsidian is the read interface) is enforced by infrastructure on this host \u2014 scheduled OpenClaw agent lanes (hub-evolve, research) mutate the vault exclusively via file writes gated by the 0-error post-chain (indexes \u2192 manifest \u2192 validate \u2192 obsidian \u2192 lint), and hub convention treats the 9 frontmatter fields + generated Backlinks sections as pipeline-owned. tools/obsidian.py exists in the hub toolchain. This is the same executor-rotation finding as the 2026-12-25/26/28 sibling probes: the prescriptions are executor-agnostic; the executor changed from interactive Claude Code to unattended agents behind a validation gate."
         }
       ],
       "layer": "",
@@ -47387,8 +47516,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T16:13:39-0500",
-      "updated": "2026-12-28T16:13:39-0500",
+      "created": "2026-12-28T17:43:39-0500",
+      "updated": "2026-12-28T17:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49712,8 +49841,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T16:13:39-0500",
-      "updated": "2026-12-28T16:13:39-0500",
+      "created": "2026-12-28T17:43:39-0500",
+      "updated": "2026-12-28T17:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -90529,7 +90658,7 @@
     },
     "cross-domain": {
       "page_count": 412,
-      "relationship_count": 2157
+      "relationship_count": 2158
     },
     "ai-agents": {
       "page_count": 156,
@@ -90557,7 +90686,7 @@
     },
     "tools-and-platforms": {
       "page_count": 49,
-      "relationship_count": 224
+      "relationship_count": 225
     },
     "ai-infrastructure": {
       "page_count": 25,
@@ -90580,7 +90709,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 244,
+      "page_count": 246,
       "relationship_count": 92
     },
     "hardware": {
@@ -92208,6 +92337,7 @@
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
+      "log/2026-12-28-coverage-blindness-carrier-probe",
       "patterns/01_drafts/agent-execution-cost-optimization-stack",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "sources/ai-agents/src-openarms-agent-behavior-failures",
@@ -92248,6 +92378,7 @@
       "backlog/epics/pre-milestone/E003-artifact-type-system",
       "domains/cross-domain/methodology-initiative/e003-artifact-type-system-design",
       "domains/cross-domain/methodology-initiative/e003-artifact-type-system-requirements",
+      "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe"
     ],
     "type-system": [
@@ -92433,6 +92564,7 @@
       "lessons/03_validated/knowledge-systems/automated-knowledge-validation-prevents-wiki-decay",
       "lessons/03_validated/methodology-quality/systemic-incompleteness-is-invisible-to-validation",
       "log/2026-04-09/system/2026-04-09-directive-validate-second-brain-readiness",
+      "log/2026-12-28-coverage-blindness-carrier-probe",
       "sources/ai-agents/src-openarms-lesson-schema-aspirationalism"
     ],
     "annotations": [
@@ -93312,6 +93444,7 @@
       "log/2026-04-09/system/2026-04-09-directive-validate-second-brain-readiness",
       "log/2026-05-05-orient-pair-adoption-decision",
       "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "patterns/02_synthesized/second-brain-observer-pattern-extracting-learnings-from-live-sister-project-sessions",
       "patterns/03_validated/architecture/progressive-distillation",
@@ -94632,6 +94765,7 @@
       "lessons/01_drafts/layer-up-over-crate-already-shipped-promotion-pattern",
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
       "sources/claude-code/src-claude-slash-commands",
       "sources/obsidian-notebooklm/src-notebooklm-claude-code-workflow",
@@ -94742,6 +94876,7 @@
       "decisions/02_validated/tools/polling-vs-event-driven-change-detection",
       "domains/devops/wsl2-development-patterns",
       "log/2026-12-27-polling-vs-event-driven-carrier-probe",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "sources/ai-infrastructure/src-aicp-session-2026-04-24-handoff"
     ],
     "python": [
@@ -95436,6 +95571,7 @@
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product",
       "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "sources/ai-agents/src-openarms-methodology-scan",
@@ -95811,6 +95947,7 @@
       "log/2026-04-09/models/2026-04-09-directive-wiki-design-model-research",
       "log/2026-04-09/system/2026-04-09-directive-styling-obsidian",
       "log/2026-12-26-obsidian-notebooklm-decision-staleness-probe",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "log/obsidian-links-failing",
       "sources/cross-domain/src-2026-04-12-session-wrapup-directive",
       "sources/cross-domain/src-2026-04-12-still-not-progressed",
@@ -97664,6 +97801,7 @@
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
+      "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
@@ -98007,6 +98145,7 @@
       "lessons/03_validated/methodology-process/coverage-blindness-modeling-only-what-you-know",
       "lessons/03_validated/methodology-process/three-classes-of-methodology-output",
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
+      "log/2026-12-28-coverage-blindness-carrier-probe",
       "sources/wiki-methodology/methodology-artifact-taxonomy-research",
       "spine/references/context-file-taxonomy"
     ],
@@ -99054,6 +99193,7 @@
     "git-sync": [
       "domains/tools-and-platforms/obsidian-knowledge-vault",
       "lessons/03_validated/knowledge-systems/obsidian-as-knowledge-infrastructure",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "sources/obsidian-notebooklm/src-obsidian-claude-code-second-brain"
     ],
     "agent-skills": [
@@ -100856,7 +100996,8 @@
       "patterns/01_drafts/hierarchical-metrics-fail-on-sparse-coverage"
     ],
     "knowledge-infrastructure": [
-      "lessons/03_validated/knowledge-systems/obsidian-as-knowledge-infrastructure"
+      "lessons/03_validated/knowledge-systems/obsidian-as-knowledge-infrastructure",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe"
     ],
     "design-principles": [
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product"
@@ -100955,10 +101096,12 @@
     ],
     "coverage": [
       "lessons/03_validated/methodology-process/coverage-blindness-modeling-only-what-you-know",
+      "log/2026-12-28-coverage-blindness-carrier-probe",
       "patterns/01_drafts/hierarchical-metrics-fail-on-sparse-coverage"
     ],
     "blindness": [
-      "lessons/03_validated/methodology-process/coverage-blindness-modeling-only-what-you-know"
+      "lessons/03_validated/methodology-process/coverage-blindness-modeling-only-what-you-know",
+      "log/2026-12-28-coverage-blindness-carrier-probe"
     ],
     "gap": [
       "lessons/03_validated/methodology-process/coverage-blindness-modeling-only-what-you-know"
@@ -104180,11 +104323,13 @@
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
+      "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
@@ -104232,6 +104377,7 @@
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
+      "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
@@ -104241,6 +104387,7 @@
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
@@ -104261,6 +104408,7 @@
       "log/2026-12-26-local-vs-cloud-decision-staleness-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
+      "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
@@ -104355,7 +104503,8 @@
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/2026-12-27-per-role-command-design-carrier-probe",
-      "log/2026-12-27-polling-vs-event-driven-carrier-probe"
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe"
     ],
     "skills-audit": [
       "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe"
@@ -104426,7 +104575,8 @@
       "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
       "log/2026-12-27-per-role-command-design-carrier-probe",
       "log/2026-12-27-polling-vs-event-driven-carrier-probe",
-      "log/2026-12-28-multi-stage-ingestion-carrier-probe"
+      "log/2026-12-28-multi-stage-ingestion-carrier-probe",
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe"
     ],
     "async": [
       "log/2026-12-27-hooks-design-carrier-probe"
@@ -104524,6 +104674,27 @@
     "arkcompact": [
       "log/2026-12-28-arkcompact-qwen4-hf-verification"
     ],
+    "re-measurement": [
+      "log/2026-12-28-coverage-blindness-carrier-probe",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
+      "log/2026-12-28-wiki-maintenance-carrier-probe"
+    ],
+    "2026-12-28": [
+      "log/2026-12-28-coverage-blindness-carrier-probe",
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe",
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
+      "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
+      "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-schema-is-real-product-carrier-probe",
+      "log/2026-12-28-serving-plane-profile-catalog-probe",
+      "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
+      "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
+      "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
+      "log/2026-12-28-wiki-maintenance-carrier-probe"
+    ],
     "glm": [
       "log/2026-12-28-glm-4-7-flash-hf-verification",
       "sources/src-aicp-model-ecosystem-full-map-2026-04-24"
@@ -104545,20 +104716,6 @@
     ],
     "step-cap": [
       "log/2026-12-28-harness-ownership-convergence-carrier-probe"
-    ],
-    "2026-12-28": [
-      "log/2026-12-28-harness-ownership-convergence-carrier-probe",
-      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
-      "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
-      "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
-      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
-      "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
-      "log/2026-12-28-schema-is-real-product-carrier-probe",
-      "log/2026-12-28-serving-plane-profile-catalog-probe",
-      "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
-      "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
-      "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
-      "log/2026-12-28-wiki-maintenance-carrier-probe"
     ],
     "github-verification": [
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe"
@@ -104606,11 +104763,6 @@
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
       "sources/obsidian-notebooklm/src-notebooklm-claude-code-workflow",
       "spine/models/depth/model-notebooklm"
-    ],
-    "re-measurement": [
-      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
-      "log/2026-12-28-schema-is-real-product-carrier-probe",
-      "log/2026-12-28-wiki-maintenance-carrier-probe"
     ],
     "binary-fix": [
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
@@ -114371,6 +114523,12 @@
       ]
     },
     {
+      "target": "Ground-truth probe 2026-12-28 \u2014 Obsidian as Knowledge Infrastructure vs live carriers",
+      "referenced_by": [
+        "Obsidian as Knowledge Infrastructure Not Just Note-Taking"
+      ]
+    },
+    {
       "target": "Ground-truth probe 2026-12-28 \u2014 Wiki-as-hub bidirectional legs re-verified",
       "referenced_by": [
         "The Wiki Is a Hub, Not a Silo"
@@ -114411,6 +114569,12 @@
       "target": "Ground-truth probe 2026-12-28 \u2014 schema-artifact growth git-verified; thesis holds at 7x scale",
       "referenced_by": [
         "Lesson \u2014 Schema Is the Real Product \u2014 Not the Content"
+      ]
+    },
+    {
+      "target": "Ground-truth probe \u2014 Coverage Blindness carrier re-verification",
+      "referenced_by": [
+        "Coverage Blindness \u2014 Modeling Only What You Know"
       ]
     },
     {
