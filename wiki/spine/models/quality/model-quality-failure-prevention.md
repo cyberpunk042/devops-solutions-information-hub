@@ -10,8 +10,14 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-28
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
+  - id: probe-quality-failure-prevention-carrier-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-quality-failure-prevention-carrier-probe.md
+    title: "Ground-truth probe 2026-12-28 (hub-evolve) — carrier re-verification: retired-project citations absent locally; sovereign-os Line-1 carriers intact at HEAD d9872b29; Level-3 deterministic orchestration re-verified in crates/sovereign-agent-loop/src/lib.rs"
+    ingested: 2026-12-28
   - id: src-autobe-compiler-verified-backend-generation
     type: wiki
     file: wiki/sources/tools-integration/src-autobe-compiler-verified-backend-generation.md
@@ -44,6 +50,43 @@ sources:
 tags: [model, spine, quality, failure-prevention, harness, immune-system, rework, depth-verification, stage-gates, methodology]
 ---
 # Model — Quality and Failure Prevention
+
+> [!note] 2026-12-28 carrier-status refresh (hub-evolve lane 1)
+>
+> **Thesis ("quality enforcement must live in code that runs at execution time")
+> HOLDS — and its strongest live carrier is now sovereign-os.** Read-only probe
+> 2026-12-28 (`wiki/log/2026-12-28-quality-failure-prevention-carrier-probe.md`):
+>
+> - **Retired-project citations are historical evidence.** OpenFleet
+>   doctor.py (24 rules / 16 post-mortems), the AICP inference-reliability
+>   stack (`aicp/core/*.py`), OpenArms's 215-line hook set, and
+>   devops-control-plane are all absent from this host (sibling probes
+>   2026-12-26/27/28; OpenArms deprecated per operator directive 2026-12-21,
+>   verbatim, sacrosanct; OpenFleet's GitHub repo public + dormant upstream,
+>   enforcement artifacts verifiable remotely). Every April figure below is
+>   retained verbatim (adding ≠ discarding).
+> - **Live sovereign-os carriers re-verified at HEAD `d9872b29` (unchanged
+>   since the 2026-12-26 three-lines probe):** `sovereign-zfs-commit-gate`
+>   (every agent write through a gate), `sovereign-trust-boundaries`
+>   (4 trust zones + sandbox ladder), `sovereign-fs-boundary` /
+>   `sovereign-network-boundary`, `sovereign-eval-plane`, and the gateway
+>   safety spine (SDD-206). The enforcement hierarchy's **Level 3
+>   (deterministic orchestration)** claim is re-verified in source:
+>   `crates/sovereign-agent-loop/src/lib.rs` carries
+>   `StopReason{FinalAnswer,StepCap,RepeatedAction}`, a repeat guard that
+>   returns RepeatedAction "instead of spinning until the step cap",
+>   step-cap termination, and a control-flow test — wired into
+>   `sovereign-gatewayd` as the SDD-712 agentic path.
+> - **The page's own lesson recurs in its live carrier:** gatewayd
+>   main.rs's AGENTIC-FIRST comment documents a silent-drop failure (an
+>   agentic request to a proxy model returned an ordinary completion —
+>   "no tools, no error, nothing in the journal"), fixed by ordering. A live
+>   instance of silent enforcement failure — the exact class the
+>   [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop]]
+>   pattern exists to prevent.
+>
+> Updated 2026-04-28 → 2026-12-28; no maturity promotion; April text retained.
+
 ## Summary
 
 Quality and failure prevention for AI agents is not a set of best practices — it is a system with three enforcement layers (structural prevention, teaching, review), six codified failure lessons, and deterministic mechanisms that cannot be bypassed by prompt engineering. The model synthesizes evidence from four domains: harness engineering (13 guardrail rules enforced via hooks), OpenFleet's immune system (24 rules from 16 post-mortems), rework prevention economics, and this wiki's own operational failures. ==The central thesis: quality enforcement must live in code that runs at execution time, not in documentation that the agent may or may not consult.==
@@ -470,6 +513,7 @@ The community prompt patch project catalogued 11 specific Claude Code behaviors 
 - RELATES TO: [[model-claude-code|Model — Claude Code]]
 - RELATES TO: [[model-automation-pipelines|Model — Automation and Pipelines]]
 - RELATES TO: [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]
+- EVIDENCED BY: [[2026-12-28-quality-failure-prevention-carrier-probe|Ground-truth probe 2026-12-28 — Quality and Failure Prevention carrier status]]
 
 ## Backlinks
 
@@ -487,6 +531,7 @@ The community prompt patch project catalogued 11 specific Claude Code behaviors 
 [[model-claude-code|Model — Claude Code]]
 [[model-automation-pipelines|Model — Automation and Pipelines]]
 [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]
+[[Ground-truth probe 2026-12-28 — Quality and Failure Prevention carrier status]]
 [[E005-agent-compliance-framework|Agent Compliance Framework]]
 [[agent-failure-taxonomy-seven-classes-of-behavioral-failure|Agent Failure Taxonomy — Seven Classes of Behavioral Failure]]
 [[contribution-gating-cross-agent-inputs-before-work|Contribution Gating — Cross-Agent Inputs Before Work]]
