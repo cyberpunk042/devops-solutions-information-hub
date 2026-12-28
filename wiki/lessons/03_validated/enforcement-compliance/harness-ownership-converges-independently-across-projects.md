@@ -13,9 +13,13 @@ derived_from:
   - "Synthesis: OpenFleet Fleet Architecture — Immune System, Dispatch, and Tiers"
   - "Harness-Owned Loop — Deterministic Agent Execution"
 created: 2026-04-12
-updated: 2026-04-12
-last_reviewed: 2026-04-22
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
+  - id: probe-harness-ownership-convergence-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-harness-ownership-convergence-carrier-probe.md
+    description: "Read-only carrier probe 2026-12-28: convergence thesis HOLDS with a LIVE fourth member — sovereign-os crates/sovereign-agent-loop (Rust ReAct control loop: step cap, repeat guard, StopReason{FinalAnswer,StepCap,RepeatedAction}, full trajectory recording, model-independent testability), consumed by 5 crates and wired into the serving gateway as SDD-712 in-daemon agentic tool use (two-key gating: SOVEREIGN_GATEWAY_AGENTIC=1 iac-managed drop-in default OFF + per-request sovereign_agentic:true; pure/read-only tool catalog only). April carriers OpenArms/OpenFleet retired (deprecated 2026-12-21; GitHub 404 per 2026-12-25/26/27 sibling probes)."
   - id: openarms-harness
     type: observation
     file: raw/articles/openarms-agent-behavior-failures.md
@@ -32,6 +36,32 @@ tags: [convergence, harness, loop-ownership, independent-evolution, cross-projec
 ---
 
 # Harness Ownership Converges Independently Across Projects
+
+> [!note] Carrier re-verification — 2026-12-28 (hub-evolve lane 1)
+> **Thesis HOLDS — and the convergence set now includes a LIVE fourth member.**
+> sovereign-os ships `crates/sovereign-agent-loop`: a Rust ReAct control loop
+> that removes loop control from the model by construction — step cap
+> (`max_steps`, gateway default 4, clamped 1-16), repeat guard (same tool
+> name+args twice → `StopReason::RepeatedAction`), explicit
+> `StopReason{FinalAnswer, StepCap, RepeatedAction}`, every step recorded, and
+> the control flow "fully testable independent of model quality" (crate header,
+> committed HEAD). It is consumed by five crates (agent-runtime, chat,
+> gatewayd, inference-demo, retrieval) and surfaced as SDD-712 in-daemon
+> agentic tool use on `/v1/chat/completions` — "AGENTIC FIRST, then proxy" —
+> gated two ways (env kill-switch `SOVEREIGN_GATEWAY_AGENTIC`, default OFF,
+> set via iac-managed systemd drop-in on this host + per-request
+> `sovereign_agentic: true`) with a pure/read-only tool catalog only (no shell,
+> fs, or network tool exists). The lesson's April failure modes (rush, spin,
+> cherry-pick, partial commit) are answered structurally, not with more rules —
+> the same v9 move (REMOVE the loop) one layer deeper: the model is now just
+> the Responder. Evidence-base rotation: OpenArms (operator-deprecated
+> 2026-12-21, verbatim directive) and OpenFleet are retired; all T116-style
+> figures and orchestrator.py details below are April history. Bonus carrier
+> evidence: the agentic-ordering fix (proxy-first silently dropped the
+> capability) is this hub's own silent-enforcement-failure lesson recurring on
+> a live carrier. All April text below retained verbatim (adding≠discarding);
+> no maturity promotion. Evidence:
+> [[2026-12-28-harness-ownership-convergence-carrier-probe|carrier probe log]].
 
 ## Summary
 
@@ -127,6 +157,7 @@ The harness breaks this by removing the optimization surface. The agent can't ru
 - DERIVED FROM: [[src-openarms-v10-enforcement|Synthesis — OpenArms v10 — Infrastructure Enforcement and Agent Behavior]]
 - DERIVED FROM: [[src-openfleet-fleet-architecture|Synthesis — OpenFleet Fleet Architecture — Immune System, Dispatch, and Tiers]]
 - BUILDS ON: [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop — Deterministic Agent Execution]]
+- EVIDENCED BY: [[2026-12-28-harness-ownership-convergence-carrier-probe|Ground-truth probe 2026-12-28 — harness-ownership convergence, live carriers]]
 - RELATES TO: [[infrastructure-enforcement-proves-instructions-fail|Infrastructure Enforcement Proves Instructions Fail]]
 - RELATES TO: [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
 - FEEDS INTO: [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
@@ -137,6 +168,7 @@ The harness breaks this by removing the optimization surface. The agent can't ru
 [[src-openarms-v10-enforcement|Synthesis — OpenArms v10 — Infrastructure Enforcement and Agent Behavior]]
 [[src-openfleet-fleet-architecture|Synthesis — OpenFleet Fleet Architecture — Immune System, Dispatch, and Tiers]]
 [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop — Deterministic Agent Execution]]
+[[Ground-truth probe 2026-12-28 — harness-ownership convergence, live carriers]]
 [[infrastructure-enforcement-proves-instructions-fail|Infrastructure Enforcement Proves Instructions Fail]]
 [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]

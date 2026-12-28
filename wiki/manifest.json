@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28T00:25:07.661000+00:00",
+  "generated": "2026-12-28T01:56:09.285455+00:00",
   "stats": {
-    "pages": 1406,
+    "pages": 1408,
     "domains": 27,
     "sources": 352,
     "comparisons": 15,
-    "relationships": 4886,
-    "tags_unique": 4749,
+    "relationships": 4887,
+    "tags_unique": 4757,
     "layers": {
       "3": 9,
       "5": 40,
@@ -27634,8 +27634,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-15",
-      "last_reviewed": "",
+      "updated": "2026-12-27",
+      "last_reviewed": "2026-12-27",
       "tags": [
         "enforcement",
         "bypass",
@@ -27646,6 +27646,12 @@
         "lesson-learned"
       ],
       "sources": [
+        {
+          "id": "probe-mindful-enforcement-2026-12-27",
+          "type": "observation",
+          "file": "wiki/log/2026-12-27-mindful-enforcement-bypass-carrier-probe.md",
+          "description": "Read-only carrier probe 2026-12-27: REASON+BYPASS live in all 3 hub PreToolUse handlers (pre-bash/pre-webfetch-corpus-check/pre-write-no-blockers, exit-2); April OpenArms/OpenFleet carriers RETIRED (deprecated 2026-12-21, repos absent + GitHub 404); pre-bash.sh documents 'Pattern borrowed from ~/openarms' \u2014 pattern survived the carrier; GAP: bypasses are silent (no audit log), contradicting the lesson's own property-2 spec \u2014 surfaced for operator review, not lane-fixed."
+        },
         {
           "id": "operator-nuance",
           "type": "directive",
@@ -27723,8 +27729,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-12",
-      "updated": "2026-04-12",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "convergence",
         "harness",
@@ -27734,6 +27740,12 @@
         "lesson-learned"
       ],
       "sources": [
+        {
+          "id": "probe-harness-ownership-convergence-2026-12-28",
+          "type": "observation",
+          "file": "wiki/log/2026-12-28-harness-ownership-convergence-carrier-probe.md",
+          "description": "Read-only carrier probe 2026-12-28: convergence thesis HOLDS with a LIVE fourth member \u2014 sovereign-os crates/sovereign-agent-loop (Rust ReAct control loop: step cap, repeat guard, StopReason{FinalAnswer,StepCap,RepeatedAction}, full trajectory recording, model-independent testability), consumed by 5 crates and wired into the serving gateway as SDD-712 in-daemon agentic tool use (two-key gating: SOVEREIGN_GATEWAY_AGENTIC=1 iac-managed drop-in default OFF + per-request sovereign_agentic:true; pure/read-only tool catalog only). April carriers OpenArms/OpenFleet retired (deprecated 2026-12-21; GitHub 404 per 2026-12-25/26/27 sibling probes)."
+        },
         {
           "id": "openarms-harness",
           "type": "observation",
@@ -27775,6 +27787,10 @@
         {
           "verb": "BUILDS ON",
           "target": "Harness-Owned Loop \u2014 Deterministic Agent Execution"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 harness-ownership convergence, live carriers"
         },
         {
           "verb": "RELATES TO",
@@ -45485,6 +45501,38 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-27-mindful-enforcement-bypass-carrier-probe.md",
+      "slug": "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
+      "title": "Evidence log 2026-12-27 \u2014 mindful-enforcement bypass carrier probe",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-27",
+      "updated": "2026-12-27",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "enforcement",
+        "bypass",
+        "carrier-probe",
+        "hub-evolve"
+      ],
+      "sources": [
+        {
+          "id": "probe-mindful-enforcement-2026-12-27-self",
+          "type": "observation",
+          "file": ".claude/hooks/pre-bash.sh",
+          "description": "Direct read of hub PreToolUse handlers + settings.json wiring, 2026-12-27 (read-only)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-27-ollama-cloud-pricing-structure-probe.md",
       "slug": "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "title": "Ground-truth probe 2026-12-27 (hub-evolve) \u2014 Ollama Cloud billing structure re-verified: flat subscription superseded by pay-as-you-go usage credits; Max $100/mo tier now exists",
@@ -45824,6 +45872,57 @@
           "type": "observation",
           "file": "wiki/config/sister-projects.yaml + host probes",
           "description": "Read-only probes 2026-12-27: no Plane process running (pgrep -i 'plane|openfleet' empty), no Plane service in systemctl, no plane/sync entry in crontab, ~/openfleet repo ABSENT from ai-workstation (direct ls). sister-projects.yaml already carries the layered 2026-12-26 OpenFleet DEPRECATION annotation ('OpenFleet is retired as an ecosystem member', auto_connect flipped true\u2192false). So the decision's 'Keep Plane and wiki backlog in parallel \u2014 OpenFleet validates this architecture' is now ONE-SIDED: the wiki-backlog pole is live (36 tasks, frontmatter state machine), the human-PM pole has no carrier on this host. The decision's own principle (wiki answers 'what should the agent do next?') survives intact; the dual-board rationale needs operator review, not silent rewrite."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-28-harness-ownership-convergence-carrier-probe.md",
+      "slug": "log/2026-12-28-harness-ownership-convergence-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Harness Ownership Converges Independently Across Projects \u2014 2026-12-28 carrier re-verification: convergence thesis stands, now with a LIVE Rust carrier \u2014 sovereign-os ships sovereign-agent-loop (ReAct control loop with step cap + repeat guard, StopReason enum), wired into gatewayd/chat/runtime/retrieval crates and LIVE-ENABLED on this host (SOVEREIGN_GATEWAY_AGENTIC=1 drop-in, SDD-712); OpenArms/OpenFleet April carriers retired (deprecated 2026-12-21, GitHub 404); loop ownership now also lives inside the model-serving daemon itself, gated two ways",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "harness-ownership",
+        "convergence",
+        "sovereign-agent-loop",
+        "sdd-712",
+        "sdd-713",
+        "repeat-guard",
+        "step-cap",
+        "read-only",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-agent-loop-crate-2026-12-28",
+          "type": "observation",
+          "file": "~/sovereign-os/crates/sovereign-agent-loop/src/lib.rs (read-only)",
+          "description": "Live read 2026-12-28 (repo HEAD d9872b29, crate last touched 2026-07-13, commits 740e29db 'feat(agent-loop): ReAct-style agent control loop' + 8f8b75fc 'agent-loop: repeat-guard + explicit StopReason'): sovereign-agent-loop is the harness-owns-the-loop lesson encoded in Rust. AgentLoop asks a Responder for a reply; if it contains a [[tool:NAME|ARGS]] call the loop dispatches it via ToolRegistry, appends an Observation, and asks again \u2014 the model NEVER drives the cycle. Structural guarantees: max_steps step cap; with_repeat_guard (same tool name+args N times \u2192 StopReason::RepeatedAction); explicit StopReason enum {FinalAnswer, StepCap, RepeatedAction}; every step recorded (AgentStep {reply, tool}) so the whole trajectory is inspectable; generic over Responder so 'the control flow itself is fully testable independent of model quality'; #![forbid(unsafe_code)]. Crate header states the premise verbatim: 'A language model plus tools becomes an agent only with a control loop around them.'"
+        },
+        {
+          "id": "probe-agent-loop-consumers-2026-12-28",
+          "type": "observation",
+          "file": "~/sovereign-os crates/*/Cargo.toml (read-only grep)",
+          "description": "Live grep 2026-12-28: sovereign-agent-loop is consumed by FIVE crates \u2014 sovereign-agent-runtime (LlmResponder bridges the real quantized inference engine into the loop), sovereign-chat, sovereign-gatewayd, sovereign-inference-demo, sovereign-retrieval (RagResponder injects retrieval context per prompt). The harness pattern is not a single-instance artifact; it is the shared control-flow spine of the live serving stack \u2014 the same 'one harness, many runtimes' convergence shape as the April OpenArms/OpenFleet pair, in a third language (Rust) and a fourth project."
+        },
+        {
+          "id": "probe-gatewayd-agentic-live-2026-12-28",
+          "type": "observation",
+          "file": "~/sovereign-os/crates/sovereign-gatewayd/src/agentic.rs + /etc/systemd/system/sovereign-gatewayd.service.d/20-agentic.conf + localhost probe",
+          "description": "SDD-712/713 (F-2026-088) runs the ReAct loop INSIDE the gateway daemon: 'AGENTIC FIRST, then proxy' ordering in main.rs (agentic check precedes proxy dispatch; the comment records the pre-fix silent-drop failure where an agentic request to a proxy model returned an ordinary completion). Sovereignty posture = TWO gates: per-request opt-in ('sovereign_agentic': true) AND daemon env kill-switch SOVEREIGN_GATEWAY_AGENTIC (default OFF). LIVE ON THIS HOST: /etc/systemd/system/sovereign-gatewayd.service.d/20-agentic.conf (scripts/iac-managed) sets Environment=SOVEREIGN_GATEWAY_AGENTIC=1; DEFAULT_MAX_STEPS=4 (request-overridable, clamped 1-16), DEFAULT_MAX_REPEATS=2; tool catalog is all read-only/pure (string transforms, calc, time, recall via Cortex, search over the RAG corpus \u2014 'no shell / fs / network tool exists'). Live localhost probe 2026-12-28 ~01:5x UTC: POST :8081/v1/chat/completions with sovereign_agentic:true returned a normal completion served by the local BitNet GGUF model (finish_reason:stop) \u2014 daemon-side agentic path is enabled and answering (the small model's tool-call compliance is a separate, model-quality question, not a harness one)."
         }
       ],
       "layer": "",
@@ -46174,8 +46273,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T19:13:38-0500",
-      "updated": "2026-12-27T19:13:38-0500",
+      "created": "2026-12-27T20:43:38-0500",
+      "updated": "2026-12-27T20:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48452,8 +48551,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T19:13:38-0500",
-      "updated": "2026-12-27T19:13:38-0500",
+      "created": "2026-12-27T20:43:38-0500",
+      "updated": "2026-12-27T20:43:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -89162,7 +89261,7 @@
     },
     "cross-domain": {
       "page_count": 411,
-      "relationship_count": 2147
+      "relationship_count": 2148
     },
     "ai-agents": {
       "page_count": 155,
@@ -89213,7 +89312,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 230,
+      "page_count": 232,
       "relationship_count": 82
     },
     "hardware": {
@@ -90924,6 +91023,7 @@
       "lessons/04_principles/hypothesis/infrastructure-over-instructions-for-process-enforcement",
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "log/2026-12-27-mandatory-without-verification-carrier-probe",
+      "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/01_drafts/block-with-reason-and-justified-escalation",
@@ -96256,6 +96356,7 @@
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -98682,6 +98783,7 @@
       "lessons/03_validated/ingestion-research/notebooklm-as-grounded-research-engine",
       "log/2026-05-04-session-log-spec-driven-convergence-arc-fowler-spdd-jsmastery-six-file-context-7-instance-lesson",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives"
     ],
     "deterministic-shell": [
@@ -99237,6 +99339,7 @@
     ],
     "bypass": [
       "lessons/03_validated/enforcement-compliance/enforcement-must-be-mindful-hard-blocks-need-justified-bypass",
+      "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
       "patterns/01_drafts/block-with-reason-and-justified-escalation"
     ],
     "mindful": [
@@ -102740,6 +102843,7 @@
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -102771,13 +102875,15 @@
       "log/2026-12-27-methodology-framework-decisions-config-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
+      "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "log/2026-12-27-per-role-command-design-carrier-probe",
       "log/2026-12-27-polling-vs-event-driven-carrier-probe",
       "log/2026-12-27-quality-tier-indicators-live-carrier-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-27-stage-gate-operational-carrier-probe",
-      "log/2026-12-27-task-type-edge-cases-carrier-probe"
+      "log/2026-12-27-task-type-edge-cases-carrier-probe",
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -102789,7 +102895,8 @@
       "log/2026-12-26-hardware-pending-vs-live-fleet-probe",
       "log/2026-12-26-local-vs-cloud-decision-staleness-probe",
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
-      "log/2026-12-27-task-type-edge-cases-carrier-probe"
+      "log/2026-12-27-task-type-edge-cases-carrier-probe",
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -102937,6 +103044,7 @@
       "log/2026-12-27-hooks-design-carrier-probe",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
+      "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
       "log/2026-12-27-per-role-command-design-carrier-probe",
       "log/2026-12-27-polling-vs-event-driven-carrier-probe"
     ],
@@ -102975,6 +103083,9 @@
     "review-ceiling": [
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe"
     ],
+    "hub-evolve": [
+      "log/2026-12-27-mindful-enforcement-bypass-carrier-probe"
+    ],
     "provider-economics": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
       "sources/tools-integration/src-ollama-cloud-top-tier-slow-empirical-observation-and-subscription-vs-per-token-tradeoff-2026-05-06"
@@ -103007,6 +103118,27 @@
     ],
     "epic-review": [
       "log/2026-12-27-stage-gate-operational-carrier-probe"
+    ],
+    "harness-ownership": [
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
+    ],
+    "sovereign-agent-loop": [
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
+    ],
+    "sdd-712": [
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
+    ],
+    "sdd-713": [
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
+    ],
+    "repeat-guard": [
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
+    ],
+    "step-cap": [
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
+    ],
+    "2026-12-28": [
+      "log/2026-12-28-harness-ownership-convergence-carrier-probe"
     ],
     "correction": [
       "log/aicp-identity-profile.md-needs-reconciliation-per-consumer-p",
@@ -112692,6 +112824,12 @@
       "target": "Ground-truth probe 2026-12-27 \u2014 mandatory carrier re-verification",
       "referenced_by": [
         "Mandatory Without Verification Is Not Enforced \u2014 Skill-Layer Instance of Infrastructure > Instructions"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-28 \u2014 harness-ownership convergence, live carriers",
+      "referenced_by": [
+        "Harness Ownership Converges Independently Across Projects"
       ]
     },
     {
