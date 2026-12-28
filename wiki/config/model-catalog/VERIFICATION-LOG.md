@@ -703,3 +703,42 @@ nvidia-smi, ls), system python3, no venv, 2026-12-26.
 
 `validate_model_catalog`: PASS, referential integrity clean (fleet unchanged at
 93 models · 54 real · 27 aspirational · 12 unverified · 33 base-backed).
+
+## 2026-12-28 (hub-evolve lane-5, third pass) — Ooriginador author line closed out: ACE-Music ACX3 + LLaMA-3.2-3B Step250 added
+
+The ArkheionNet (Ooriginador) author listing was re-enumerated in full via
+HF-API (`?author=Ooriginador`, 23 repos) to complete the mapping begun in the
+first two passes today. Two previously uncatalogued releases verified and
+appended as new entries:
+
+- **`ace-music-v1-flash-acx3-q2-0-gguf`** — `Ooriginador/ACE-Music-V1-Flash-ACX3-Q2_0`
+  (sha `ac1e4929`, apache-2.0, 418 dl, created 2026-12-16). Text-to-music
+  GGUF: Q2_0 1.58-bit ternary (g=64) + Q8_0 embeddings off ACE-Music-V1-Flash
+  (Qwen3.5-2B Looped [8,8,8] + orthoinj), ACX-03 Track 1 + H-Opt + FP Surgery.
+  Single ~1.31 GB GGUF; config `Qwen3_5ForConditionalGeneration`, 262144 ctx.
+  WildSongBench model-index metrics (cosine 0.82 vs BF16, top-1 85.2,
+  compression 3.2) are vendor-reported (`verified: false` on the card itself) —
+  recorded, not independently validated. First audio-modality entry in the
+  registry.
+- **`llama-3-2-3b-checkpoint-step250`** — `Ooriginador/LLaMA-3.2-3B-Checkpoint-Step250`
+  (sha `2e0f1eee`, apache-2.0, 0 dl, created 2026-08-31). Intermediate
+  ArkCompact training checkpoint — single `llama-3.2-3b-step250.ark` file
+  (**not** GGUF) + tokenizer.json. 3.21B 1.58-bit Base-3 ternary STE/Poincare
+  fine-tune of Llama-3.2-3B-Instruct, 250 steps; earlier stage of the program
+  behind the already-cited `LLaMA-3.2-3B-ArkCompact-1.58bit` release.
+  Confidence medium — `.ark` container unprobed.
+
+All other author repos were already catalogued or cited as family context in
+existing entries (Q4_K_M cuts, 1.58-bit siblings, Qwen4 line, Ark-Cortex-v3,
+qwen2.5-coder-32b-arkcompact-gold, 0-dl Q4_K_M re-uploads) — author line
+complete for upstream-existence scope. Both new entries: `status: real` =
+upstream existence only; no vault copy, no group/profile bindings, no serving
+recommendation; no maturity promotion.
+
+Evidence log: `wiki/log/2026-12-28-ace-music-and-step250-hf-verification.md`
+(new page). Method: HF-API direct + raw README/config/tree probes, system
+python3, no venv, 2026-12-28.
+
+`validate_model_catalog`: PASS, referential integrity clean (**98 models · 59
+real · 27 aspirational · 12 unverified · 37 base-backed**); generated JSON
+regenerated via `python3 -m tools.model_catalog export`.
