@@ -14,8 +14,15 @@ derived_from:
   - "Second Brain Architecture"
   - "Knowledge Evolution Pipeline"
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-28
+last_reviewed: 2026-12-28
+authorship_note: "agent-authored; 2026-12-28 carrier-status refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-carrier-probe-2026-12-28
+    type: note
+    file: wiki/log/2026-12-28-knowledge-systems-foundational-carrier-probe.md
+    title: "Hub-evolve 2026-12-28 carrier re-verification probe (thesis holds; breadth claim re-measured: 7 non-log inbound pages, 3 domains)"
+    ingested: 2026-12-28
   - id: src-karpathy-llm-wiki-idea-file
     type: documentation
     url: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
@@ -24,6 +31,27 @@ tags: [knowledge-systems, hub-domain, second-brain, llm-wiki, foundational, self
 ---
 
 # Lesson — Knowledge Systems Is the Foundational Domain for the Entire Wiki
+
+> [!warning] Carrier-status note — 2026-12-28 (stale-knowledge refresh, layered)
+> Flagged stale by `pipeline evolve --stale`: all three DERIVED-FROM sources
+> moved (LLM Wiki Pattern 2026-12-25, Second Brain Architecture 2026-12-22,
+> Knowledge Evolution Pipeline 2026-12-26). Read-only re-verification
+> 2026-12-28 ([[2026-12-28-knowledge-systems-foundational-carrier-probe|evidence
+> log]]): **the thesis HOLDS.** All three core pages are live, current, and
+> still document this wiki's own architecture; the hub is ~7x past the
+> sources' ~200-page emergence scale (1,430 pages / 4,912 relationships / 27
+> domains, 2026-12-28 manifest), and the meta-domain is exercised daily by the
+> hub's own scheduled evolution/research lanes — the self-referential loop now
+> has a live carrier. **Breadth correction:** the April Evidence figure
+> ("30+ backlinks from at least 8 different domains") re-measures as **7
+> non-log inbound pages across 3 domains** (knowledge-systems, automation,
+> comparisons); the corrected figure is recorded in the probe log and the
+> April text retained verbatim (adding ≠ discarding). The April executor
+> rotation (AICP/watcher → scheduled OpenClaw agents, per the 2026-12-26 banner
+> on [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]) does not
+> weaken the lesson — its prescriptions are executor-agnostic. All April text
+> retained verbatim; no maturity promotion (human review).
+
 ## Summary
 
 The knowledge-systems domain is the only domain in this wiki where the wiki documents how it works. LLM Wiki Pattern describes this wiki's architecture, Second Brain Architecture maps its design to PKM principles, and Knowledge Evolution Pipeline describes its maintenance loop. Every other domain consumes knowledge-systems outputs (the ingestion pattern, the evolution pipeline, the schema) or feeds raw material into them. This self-referential quality makes knowledge-systems the foundation layer everything else stands on.
@@ -95,6 +123,7 @@ The cross-domain connectivity pattern is visible in the relationship verbs. LLM 
 - FEEDS INTO: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 - FEEDS INTO: [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
 - RELATES TO: [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
+- EVIDENCED BY: [[2026-12-28-knowledge-systems-foundational-carrier-probe|Ground-truth probe 2026-12-28 (hub-evolve) — carrier re-verification + breadth re-measurement]]
 
 ## Backlinks
 
@@ -104,3 +133,4 @@ The cross-domain connectivity pattern is visible in the relationship verbs. LLM 
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
 [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
+[[Ground-truth probe 2026-12-28 (hub-evolve) — carrier re-verification + breadth re-measurement]]

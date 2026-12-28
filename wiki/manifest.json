@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28T18:24:53.935869+00:00",
+  "generated": "2026-12-28T19:11:12.598662+00:00",
   "stats": {
-    "pages": 1430,
+    "pages": 1431,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4912,
-    "tags_unique": 4776,
+    "relationships": 4913,
+    "tags_unique": 4777,
     "layers": {
       "3": 9,
       "5": 40,
@@ -28668,8 +28668,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "knowledge-systems",
         "hub-domain",
@@ -28680,6 +28680,13 @@
         "cross-domain"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-carrier-probe-2026-12-28",
+          "type": "note",
+          "file": "wiki/log/2026-12-28-knowledge-systems-foundational-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-28 carrier re-verification probe (thesis holds; breadth claim re-measured: 7 non-log inbound pages, 3 domains)",
+          "ingested": "2026-12-28"
+        },
         {
           "id": "src-karpathy-llm-wiki-idea-file",
           "type": "documentation",
@@ -28734,6 +28741,10 @@
         {
           "verb": "RELATES TO",
           "target": "LLM Wiki vs RAG"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 carrier re-verification + breadth re-measurement"
         }
       ]
     },
@@ -46362,6 +46373,47 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-knowledge-systems-foundational-carrier-probe.md",
+      "slug": "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Knowledge Systems Is the Foundational Domain for the Entire Wiki \u2014 carrier re-verification: thesis HOLDS, self-referential hub is now its own primary live carrier; breadth claim re-measured (7 non-log inbound pages, 3 domains \u2014 narrower than the April '30+ pages / 8 domains' framing); hub ~7x past the sources' own ~200-page emergence scale",
+      "type": "note",
+      "domain": "knowledge-systems",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "ground-truth-probe",
+        "hub-evolve",
+        "knowledge-systems",
+        "meta-domain",
+        "self-referential",
+        "evidence-log"
+      ],
+      "sources": [
+        {
+          "id": "manifest-2026-12-28",
+          "type": "file",
+          "file": "wiki/manifest.json",
+          "title": "Hub manifest post-chain stats (1,430 pages, 4,912 relationships, 27 domains, 2026-12-28)",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "sister-registry-openfleet-deprecated",
+          "type": "directive",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "title": "Operator directive 2026-12-21 (OpenArms deprecated) + sister registry status: deprecated on retired members (2026-12-26)",
+          "ingested": "2026-12-28"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-28-llm-maintained-wikis-carrier-probe.md",
       "slug": "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: LLM-Maintained Wikis Outperform Static Documentation \u2014 carrier re-verification: thesis HOLDS at ~1,430 pages; hub is now its own primary live carrier via scheduled evolution/research agent lanes; FEEDS INTO OpenFleet edge is historical (sister registry deprecated 2026-12-26)",
@@ -47166,8 +47218,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T13:13:38-0500",
-      "updated": "2026-12-28T13:13:38-0500",
+      "created": "2026-12-28T13:58:39-0500",
+      "updated": "2026-12-28T13:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49491,8 +49543,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T13:13:38-0500",
-      "updated": "2026-12-28T13:13:38-0500",
+      "created": "2026-12-28T13:58:39-0500",
+      "updated": "2026-12-28T13:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -90308,7 +90360,7 @@
     },
     "cross-domain": {
       "page_count": 412,
-      "relationship_count": 2155
+      "relationship_count": 2156
     },
     "ai-agents": {
       "page_count": 156,
@@ -90351,7 +90403,7 @@
       "relationship_count": 8
     },
     "knowledge-systems": {
-      "page_count": 42,
+      "page_count": 43,
       "relationship_count": 217
     },
     "build-pipeline": {
@@ -95151,6 +95203,7 @@
       "lessons/03_validated/knowledge-systems/knowledge-systems-is-foundational-domain",
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product",
       "log/2026-12-26-wiki-first-lightrag-decision-staleness-probe",
+      "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "patterns/03_validated/architecture/progressive-distillation",
       "sources/knowledge-systems/src-2026-04-13-obsidian-zero-coverage-directive",
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug",
@@ -98884,7 +98937,8 @@
     "self-referential": [
       "ecosystem/project_profiles/research-wiki/identity-profile",
       "lessons/03_validated/knowledge-systems/knowledge-systems-is-foundational-domain",
-      "lessons/03_validated/methodology-quality/standards-must-preach-by-example"
+      "lessons/03_validated/methodology-quality/standards-must-preach-by-example",
+      "log/2026-12-28-knowledge-systems-foundational-carrier-probe"
     ],
     "root-modules": [
       "ecosystem/project_profiles/root-modules/identity-profile",
@@ -103998,6 +104052,7 @@
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
@@ -104228,6 +104283,7 @@
       "log/2026-12-28-arkcompact-qwen4-hf-verification",
       "log/2026-12-28-bitnet-70b-aspirational-confirmation",
       "log/2026-12-28-glm-4-7-flash-hf-verification",
+      "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
     ],
@@ -104328,7 +104384,11 @@
       "patterns/03_validated/enforcement/three-lines-of-defense-immune-system-for-agent-quality"
     ],
     "ground-truth-probe": [
+      "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe"
+    ],
+    "meta-domain": [
+      "log/2026-12-28-knowledge-systems-foundational-carrier-probe"
     ],
     "maintenance-economics": [
       "log/2026-12-28-llm-maintained-wikis-carrier-probe"
@@ -114078,6 +114138,12 @@
       "target": "Ground-truth probe 2026-12-27 \u2014 mindful-enforcement bypass carrier",
       "referenced_by": [
         "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Overcorrection as binary fix \u2014 carrier re-verification: source Enforcement Must Be Mindful moved 2026-12-27 (hub is the live carrier); REASON+bypass still live in all 3 hub handlers with calibration-not-impermissibility shape; silent-bypass GAP persists; root-ghostproxy evidence base now historical (project absent from host)"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 carrier re-verification + breadth re-measurement",
+      "referenced_by": [
+        "Lesson \u2014 Knowledge Systems Is the Foundational Domain for the Entire Wiki"
       ]
     },
     {
