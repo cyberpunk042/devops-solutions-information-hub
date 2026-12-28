@@ -12,9 +12,14 @@ derived_from:
   - "Knowledge Evolution Pipeline"
   - "Wiki Ingestion Pipeline"
 created: 2026-04-09
-updated: 2026-04-10
-last_reviewed: 2026-04-22
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
+  - id: probe-shallow-ingestion-ratio-gate-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-shallow-ingestion-ratio-gate-probe.md
+    title: "Ground-truth probe 2026-12-28 — systemic fix landed at instruction layer; declared 0.25 ratio gate unenforced; 66/325 src pages below ratio"
+    ingested: 2026-12-28
   - id: directive-systemic-shallow-ingestion
     type: log
     file: raw/notes/2026-04-09-user-directive-systemic-shallow-ingestion.md
@@ -24,6 +29,32 @@ tags: [failure-lesson, methodology, quality, systemic-issue, shallow-ingestion, 
 ---
 
 # Shallow Ingestion Is Systemic, Not Isolated
+
+> [!warning] Carrier-status refresh — 2026-12-28 (evolution-agent, adding ≠ discarding)
+> This lesson is the oldest stale entry in `pipeline evolve --stale` (April
+> sources; its DERIVED-FROM pages Knowledge Evolution Pipeline / Wiki Ingestion
+> Pipeline moved 2026-12-25/26). Read-only re-verification (evidence log
+> [[2026-12-28-shallow-ingestion-ratio-gate-probe|Ground-truth probe
+> 2026-12-28]]): **thesis HOLDS; fix PARTIALLY LANDED; the lesson's own
+> "verify the fix prevents recurrence" step fires on a fresh instance.**
+> (1) The prescribed systemic fix is LIVE at the instruction layer — AGENTS.md
+> Hard Rule 4 ("ALWAYS read full files before synthesizing. `wc -l` first.
+> Offset reads for >200 lines. Page ≥0.25× source length.") plus
+> `.claude/rules/ingestion.md` step 3 and the Depth Verification section.
+> (2) The declared gate has NO code carrier: `artifact-types.yaml`
+> `source_ratio: 0.25` / `custom: source-ratio-check` has **zero**
+> references in `tools/` (grep-verified 2026-12-28) — a sixth instance of the
+> hub's own "Declarations Are Aspirational Until Infrastructure Verifies
+> Them" meta-pattern, this time on the quality gate itself.
+> (3) Recurrence measure: of 325 src- pages with a resolvable `raw/` source,
+> **66 (20%) sit below the declared 0.25 ratio** (median 0.118; worst ≈0.01
+> on 10k–23k-line captures); 21 more have no resolvable raw at all. Low ratio
+> is not per-se proof of shallowness (multi-repo capture dumps, transcript
+> concatenations), but nothing forces the per-page look the declared gate
+> exists to require. Fixing the mechanism at the CODE layer (implementing
+> source-ratio-check in validate.py, or an explicit waiver list) and any
+> per-page rewrite queue are **surfaced for operator review** — not
+> lane-decided. All April text retained verbatim; no maturity promotion.
 
 ## Summary
 
@@ -118,6 +149,7 @@ This lesson applies to any system where automated agents produce artifacts from 
 - RELATES TO: [[stage-gate-methodology|Stage-Gate Methodology]] (depth gates should catch truncation)
 - BUILDS ON: [[never-synthesize-from-descriptions-alone|Never Synthesize from Descriptions Alone]] (same depth-verification principle)
 - ENABLES: [[immune-system-rules|Immune System Rules]] (this lesson became a rule)
+- EVIDENCED BY: [[2026-12-28-shallow-ingestion-ratio-gate-probe|Ground-truth probe 2026-12-28 — fix landed at instruction layer; declared ratio gate unenforced; 66/325 src pages below ratio]]
 
 ## Backlinks
 
@@ -128,6 +160,7 @@ This lesson applies to any system where automated agents produce artifacts from 
 [[stage-gate-methodology|Stage-Gate Methodology]]
 [[never-synthesize-from-descriptions-alone|Never Synthesize from Descriptions Alone]]
 [[immune-system-rules|Immune System Rules]]
+[[Ground-truth probe 2026-12-28 — fix landed at instruction layer; declared ratio gate unenforced; 66/325 src pages below ratio]]
 [[model-llm-wiki-standards|LLM Wiki Standards — What Good Looks Like]]
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 [[never-present-speculation-as-fact|Never Present Speculation as Fact]]
