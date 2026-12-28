@@ -9,7 +9,8 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 derived_from:
   - "Synthesis: claude-world/notebooklm-skill"
   - "NotebookLM Skills"
@@ -19,10 +20,36 @@ sources:
     type: documentation
     url: https://github.com/claude-world/notebooklm-skill
     title: claude-world/notebooklm-skill
+  - id: live-probe-notebooklm-carriers-2026-12-28
+    type: web
+    url: https://api.github.com/repos/claude-world/notebooklm-skill
+    file: wiki/log/2026-12-28-notebooklm-grounded-research-carrier-probe.md
+    title: "Ground-truth probe 2026-12-28 — carriers re-verified (PleasePrompto archived, claude-world v1.4.0 alive, notebooklm-py 0.8.7 current, not installed here)"
+    ingested: 2026-12-28
 tags: [notebooklm, research-engine, grounded-qa, source-grounded, knowledge-management, convergence]
 ---
 
 # NotebookLM as Grounded Research Engine Not Just Note Storage
+
+> [!note] Carrier-status re-verification — 2026-12-28 (evolution-agent, layered per adding≠discarding)
+> Flagged stale by `pipeline evolve --stale` (DERIVED-FROM source NotebookLM
+> Skills moved 2026-12-24). Read-only probe (evidence log
+> [[2026-12-28-notebooklm-grounded-research-carrier-probe|probe]]): the
+> architectural thesis HOLDS unchanged — source-grounding constraint as the
+> value proposition, grounded-Q&A-as-brain over note storage. Carrier
+> landscape rotated: **PleasePrompto/notebooklm-skill remains ARCHIVED**
+> (api.github.com 2026-12-28: archived=true, last push 2026-09-10; companion
+> notebooklm-mcp likewise archived), so that evidence leg is now historical —
+> the April text below is retained verbatim as history. **claude-world/
+> notebooklm-skill remains the alive survivor** (not archived, last push
+> 2026-10-21, latest release still v1.4.0 — no change since the 2026-12-24
+> refresh on [[notebooklm-skills|NotebookLM Skills]]). New version fact:
+> notebooklm-py is at **0.8.7** on PyPI (one ahead of the 0.8.x line the
+> claude-world README pins). Host status: notebooklm-py **not installed**
+> (importlib.metadata lookup fails, no `notebooklm` binary, pipeline
+> integrations installed=NO) — same uninstalled-carrier pattern as the
+> 2026-12-26 Obsidian/NotebookLM decision probe. No maturity promotion;
+> lesson text otherwise unchanged.
 
 ## Summary
 
@@ -97,6 +124,7 @@ This lesson applies to:
 - RELATES TO: [[llm-wiki-pattern|LLM Wiki Pattern]]
 - FEEDS INTO: [[ai-driven-content-pipeline|AI-Driven Content Pipeline]]
 - COMPARES TO: [[agentic-search-vs-vector-search|Agentic Search vs Vector Search]]
+- EVIDENCED BY: [[2026-12-28-notebooklm-grounded-research-carrier-probe|Ground-truth probe 2026-12-28 — carriers re-verified]]
 
 ## Backlinks
 
@@ -108,4 +136,5 @@ This lesson applies to:
 [[llm-wiki-pattern|LLM Wiki Pattern]]
 [[ai-driven-content-pipeline|AI-Driven Content Pipeline]]
 [[agentic-search-vs-vector-search|Agentic Search vs Vector Search]]
+[[Ground-truth probe 2026-12-28 — carriers re-verified]]
 [[model-notebooklm|Model — NotebookLM]]
