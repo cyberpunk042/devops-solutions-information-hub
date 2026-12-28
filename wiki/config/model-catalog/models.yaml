@@ -17,7 +17,7 @@ models:
     source: null
     base_model: "Qwen/Qwen2.5-Coder-14B-Instruct"
     confidence: medium
-    notes: "bases verified real on HF 2026-07-02: Qwen2.5-Coder-1.5B-Instruct (inline) + Qwen2.5-Coder-14B-Instruct (chat/refactor); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (Qwen/Qwen2.5-Coder-14B-Instruct); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] a real 1.58-bit variant now exists on HF: dark-harold/qwen2.5-coder-14b-bitnet-1.58b (sha 1bc062b4, apache-2.0, base_model:quantized:Qwen/Qwen2.5-Coder-14B-Instruct, ~1.3K downloads, created 2026-01-29) + a 32B sibling dark-harold/qwen2.5-coder-32b-bitnet-1.58b (sha 9ac46529, ~1.6K dl) and Ooriginador/Qwen2.5-Coder-1.5B-ArkCompact-1.58bit (sha f22a7d31, apache-2.0, created 2026-08-31) for the 1.5B inline slot. Base repos re-confirmed live (Qwen2.5-Coder-14B-Instruct sha aedcc2d4, -1.5B sha 2e1fd397). Status stays unverified — the entry describes the routing target; promotion stays with human review per lane rules; see VERIFICATION-LOG 2026-12-25 pass."
+    notes: "bases verified real on HF 2026-07-02: Qwen2.5-Coder-1.5B-Instruct (inline) + Qwen2.5-Coder-14B-Instruct (chat/refactor); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (Qwen/Qwen2.5-Coder-14B-Instruct); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] a real 1.58-bit variant now exists on HF: dark-harold/qwen2.5-coder-14b-bitnet-1.58b (sha 1bc062b4, apache-2.0, base_model:quantized:Qwen/Qwen2.5-Coder-14B-Instruct, ~1.3K downloads, created 2026-01-29) + a 32B sibling dark-harold/qwen2.5-coder-32b-bitnet-1.58b (sha 9ac46529, ~1.6K dl) and Ooriginador/Qwen2.5-Coder-1.5B-ArkCompact-1.58bit (sha f22a7d31, apache-2.0, created 2026-08-31) for the 1.5B inline slot. Base repos re-confirmed live (Qwen2.5-Coder-14B-Instruct sha aedcc2d4, -1.5B sha 2e1fd397). [HF-API re-verified 2026-12-28] ArkCompact author (Ooriginador/ArkheionNet) additionally ships a Q4_K_M cut Ooriginador/qwen2.5-coder-32b-arkcompact-gold (27 dl, created 2026-08-25) — family context only; this entry's 1.58-bit evidence unchanged. Status stays unverified — the entry describes the routing target; promotion stays with human review per lane rules; see VERIFICATION-LOG 2026-12-25 pass."
   - id: rlm-code-reasoner-8b
     name: "RLM-Code-Reasoner-8B"
     family: other
@@ -761,6 +761,18 @@ models:
     confidence: high
     context_window: 1048576
     notes: "HF-API verified 2026-12-21 (repo unsloth/Qwen4-35B-A3B-GGUF, apache-2.0, image-text-to-text; base Qwen/Qwen4-35B-A3B also live). Sovereign-os catalog ships Q8_0 (oracle tier) + UD-Q4_K_XL (logic tier — the active qwen4-nvfp4-dual-candidate Logic allocation at 128K on llama.cpp). Both shards include required Engram; CPU offload with mmap/lazy loading; 1M is native capacity, not a hardware guarantee."
+  - id: qwen4-35b-a3b-arkcompact
+    name: "Qwen4-35B-A3B ArkCompact (Q2_0 PTQ / V2 QAT)"
+    family: qwen
+    params: "35B-A3B"
+    quantization: ternary
+    roles: [chat, coding, agent, reasoning]
+    tiers: [cpu, rtx-4090, rtx-pro]
+    source: "https://huggingface.co/Ooriginador/Qwen4-35B-A3B-ArkCompact-Q2_0-GGUF"
+    base_model: "Qwen/Qwen4-35B-A3B"
+    status: real
+    confidence: high
+    notes: "HF-API verified 2026-12-28 (hub-evolve lane-5 registry hygiene): ArkheionNet (Ooriginador) publishes TWO live Q2_0 GGUF lines on the operator-verdict-good Qwen4-35B-A3B base. (1) PTQ baseline Ooriginador/Qwen4-35B-A3B-ArkCompact-Q2_0-GGUF (sha 862d4ea0, apache-2.0, ~1.3K dl, created 2026-12-07): single-file + 14-shard sharded-gguf layout, 'reproducible pre-training quantization reference'. (2) V2 trained release cut Ooriginador/Qwen4-35B-A3B-ArkCompact-Q2_0-GGUF-v2 (sha 64fc9dde, apache-2.0, ~670 dl, created 2026-12-18): ACX-03 Sovereign Training Release Cut step 3675, QAT tag acx-03/qat, single qwen4-35b-a3b-arkcompact-v2-step3675-q2_0.gguf + provenance.json + checksums + bundled runtime/ (patched llama.cpp binaries + run-server.sh); README states it does NOT replace the PTQ baseline. Repo tags: moe, hybrid-attention, gated-deltanet, rocm, llama-cpp, 1.58-bit family context. quantization: ternary per the registry's coarse weight class (repo tags name it q2_0/arkcompact). ArkCompact family context (same author, HF-API 2026-12-28): 1.58-bit ArkCompact siblings for Qwen2.5-3B / Qwen2.5-Coder-1.5B / LLaMA-3.2-3B / Phi-4 / Granite-3.2-2B (all created 2026-08-31, 0 dl, apache-2.0) plus Q4_K_M cuts across Devstral-24B / gpt-oss-20B / Gemma-4-31B / Qwen3.8-Flash-Next (~77-8.9K dl) — the author's ArkCompact line touches several existing catalog entries (see notes there); no group/profile bindings, no vault copy resident, no serving recommendation (lane scope: upstream existence only)."
   - id: qwen38-flash-next-gsq-rco-iq3-s
     name: "Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S"
     family: qwen

@@ -612,6 +612,39 @@ venv, 2026-12-26.
 `validate_model_catalog`: PASS, referential integrity clean (93 models · 54
 real · 27 aspirational · 12 unverified · 33 base-backed).
 
+## 2026-12-28 (hub-evolve lane-5 registry hygiene) — ArkCompact/ArkheionNet Qwen4-35B-A3B lines verified + registered
+
+`qwen4-35b-a3b-arkcompact` appended — `status: real` = HF-verified **upstream
+existence only**; no vault copy resident, no group/profile bindings, no serving
+recommendation (lane scope).
+
+- HF-API direct 2026-12-28, author **Ooriginador (ArkheionNet)**, two live
+  Q2_0 GGUF lines on the operator-verdict-good Qwen4-35B-A3B base:
+  1. PTQ baseline `Ooriginador/Qwen4-35B-A3B-ArkCompact-Q2_0-GGUF` (sha
+     `862d4ea0`, apache-2.0, ~1.3K dl, created 2026-12-07) — single file +
+     14-shard layout, "reproducible pre-training quantization reference".
+  2. V2 trained release cut `...-Q2_0-GGUF-v2` (sha `64fc9dde`, apache-2.0,
+     ~670 dl, created 2026-12-18) — ACX-03 Sovereign Training Release Cut
+     step 3675 (QAT tag `acx-03`); ships `provenance.json`, `checksums.sha256`,
+     and a bundled `runtime/` (patched llama.cpp binaries, run-server.sh);
+     README states it does **not** replace the PTQ baseline.
+- ArkCompact family context (same author, same probe): 1.58-bit siblings for
+  Qwen2.5-3B / Qwen2.5-Coder-1.5B / LLaMA-3.2-3B / Phi-4 / Granite-3.2-2B
+  (all created 2026-08-31, 0 dl, apache-2.0 — re-confirmed this run, shas
+  match the 2026-12-25 pass notes), plus Q4_K_M cuts across Devstral-24B /
+  gpt-oss-20B / Gemma-4-31B / Qwen3.8-Flash-Next (~77–8.9K dl). Layered
+  dated note (adding≠discarding) on `qwen-coder-ternary` for the 32B
+  gold cut; no other entry changed.
+- Context: the operator's 2026-12-21 verdict (verbatim): *"its the qwen flash
+  next and qwen4 and bonsai 2.5 that are good"* — this author's Qwen4 line is
+  a third-party QAT/PTQ route onto that base; evaluation stays operator-owned.
+
+Method: HF-API direct (search + repo detail + README raw), system python3, no
+venv, 2026-12-28.
+
+`validate_model_catalog`: PASS, referential integrity clean (**95 models · 56
+real · 27 aspirational · 12 unverified · 34 base-backed**).
+
 ## 2026-12-26 (hub-evolve seventh pass) — registry hygiene: Kimi K2.6 verified + registered
 
 Closes a referential gap: the hub held the April-2026 K2.6 source-synthesis and
