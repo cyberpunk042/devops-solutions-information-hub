@@ -101,7 +101,7 @@ models:
     source: null
     confidence: low
     status: aspirational
-    notes: "Instruct; a 120B variant is also noted. No public 70B/120B BitNet found on HF (2026-07-02) — the canonical released BitNet is microsoft-bitnet-b158-2b (2B). Treated as a target, not a shippable model."
+    notes: "Instruct; a 120B variant is also noted. No public 70B/120B BitNet found on HF (2026-07-02) — the canonical released BitNet is microsoft-bitnet-b158-2b (2B). Treated as a target, not a shippable model. [HF-API re-verified 2026-12-28] searches 'bitnet 70b' and 'bitnet 120b' still return no true BitNet-architecture 70B/120B repo; the single 'bitnet 70b' hit is andreclaudino/CodeLlama-70b-Instruct-bitnet (sha ab896bf6, 151 dl, 0 likes, created 2024-11-14) — a LlamaForCausalLM CodeLlama with a bitnet-style tag, NOT a BitNet b1.58 artifact, so it does not satisfy this entry. Upstream microsoft/BitNet repo active (43,088 stars; last push 2026-07-27 per GitHub API) but no 70B release. Quant remains a target; status unchanged."
   - id: microsoft-bitnet-b158-2b
     name: "microsoft/bitnet-b1.58-2B-4T"
     family: bitnet
@@ -233,7 +233,7 @@ models:
     confidence: low
     status: aspirational
     context_window: 132000
-    notes: "132k context window (named in source). Same caveat as bitnet-70b — no public 70B BitNet; a long-context BitNet at this scale is a target, not a released model."
+    notes: "132k context window (named in source). Same caveat as bitnet-70b — no public 70B BitNet; a long-context BitNet at this scale is a target, not a released model. [HF-API re-verified 2026-12-28] no long-context 70B BitNet artifact exists upstream (see bitnet-70b entry for the same-day search evidence); status unchanged."
 
   # ---- Agents / RTX 4090 (Image 1) ----
   - id: nexus-spec-1.1b

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T12:25:32.450439+00:00",
+  "generated": "2026-12-28T13:11:32.645385+00:00",
   "stats": {
-    "pages": 1424,
+    "pages": 1426,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
@@ -46116,6 +46116,53 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-bitnet-70b-aspirational-confirmation.md",
+      "slug": "log/2026-12-28-bitnet-70b-aspirational-confirmation",
+      "title": "BitNet-70B Aspirational-Status Confirmation (2026-12-28)",
+      "type": "note",
+      "domain": "ai-models",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "model-catalog",
+        "registry-hygiene",
+        "bitnet",
+        "hub-evolve",
+        "aspirational"
+      ],
+      "sources": [
+        {
+          "id": "hf-api-bitnet-70b-search",
+          "type": "web",
+          "file": "https://huggingface.co/api/models?search=bitnet%2070b",
+          "title": "HF API \u2014 bitnet 70b search results",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "hf-api-bitnet-120b-search",
+          "type": "web",
+          "file": "https://huggingface.co/api/models?search=bitnet%20120b",
+          "title": "HF API \u2014 bitnet 120b search results",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "github-api-microsoft-bitnet",
+          "type": "web",
+          "file": "https://api.github.com/repos/microsoft/BitNet",
+          "title": "GitHub API \u2014 microsoft/BitNet repo metadata",
+          "ingested": "2026-12-28"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-28-glm-4-7-flash-hf-verification.md",
       "slug": "log/2026-12-28-glm-4-7-flash-hf-verification",
       "title": "GLM-4.7-Flash HF-API Verification + Registry Entry (2026-12-28)",
@@ -46954,8 +47001,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T07:13:38-0500",
-      "updated": "2026-12-28T07:13:38-0500",
+      "created": "2026-12-28T07:58:38-0500",
+      "updated": "2026-12-28T07:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -46973,13 +47020,13 @@
     {
       "path": "log/ops/DIGEST.md",
       "slug": "log/ops/DIGEST",
-      "title": "Ops daily digest 2026-12-27",
+      "title": "Ops daily digest 2026-12-28",
       "type": "note",
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T08:00:00-0500",
-      "updated": "2026-12-27T08:00:00-0500",
+      "created": "2026-12-28T08:00:00-0500",
+      "updated": "2026-12-28T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49279,8 +49326,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T07:13:38-0500",
-      "updated": "2026-12-28T07:13:38-0500",
+      "created": "2026-12-28T07:58:38-0500",
+      "updated": "2026-12-28T07:58:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49719,6 +49766,29 @@
       "confidence": "high",
       "created": "2026-12-27T08:00:00-0500",
       "updated": "2026-12-27T08:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "digest",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/digest-2026-12-28.md",
+      "slug": "log/ops/reports/digest-2026-12-28",
+      "title": "Ops daily digest 2026-12-28",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-28T08:00:00-0500",
+      "updated": "2026-12-28T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -90057,7 +90127,7 @@
       "relationship_count": 574
     },
     "ai-models": {
-      "page_count": 62,
+      "page_count": 63,
       "relationship_count": 187
     },
     "wiki-methodology": {
@@ -90113,7 +90183,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 108,
+      "page_count": 109,
       "relationship_count": 0
     },
     "agent-config": {
@@ -90494,6 +90564,7 @@
       "domains/ai-models/reference-local-model-routing-catalog",
       "domains/ai-models/reference-sovereign-os-current-model-profile-2026-12",
       "log/2026-12-26-bitnet-gguf-repo-and-serving-plane-probe",
+      "log/2026-12-28-bitnet-70b-aspirational-confirmation",
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim",
       "sources/src-bitnet-b158-ternary-llm",
       "sources/src-sain-01-sovereign-node-spec"
@@ -90708,6 +90779,7 @@
       "log/2026-12-28-ace-music-and-step250-hf-verification",
       "log/2026-12-28-ark-cortex-v3-hf-verification",
       "log/2026-12-28-arkcompact-qwen4-hf-verification",
+      "log/2026-12-28-bitnet-70b-aspirational-confirmation",
       "log/2026-12-28-glm-4-7-flash-hf-verification",
       "sources/src-openaigpt-oss"
     ],
@@ -99461,6 +99533,7 @@
       "lessons/01_drafts/contributed/structural-compliance-is-not-operational-compliance",
       "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability",
       "lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them",
+      "log/2026-12-28-bitnet-70b-aspirational-confirmation",
       "patterns/01_drafts/aspirational-declaration-without-enforcement"
     ],
     "false-confidence": [
@@ -103789,6 +103862,7 @@
       "log/2026-12-28-ace-music-and-step250-hf-verification",
       "log/2026-12-28-ark-cortex-v3-hf-verification",
       "log/2026-12-28-arkcompact-qwen4-hf-verification",
+      "log/2026-12-28-bitnet-70b-aspirational-confirmation",
       "log/2026-12-28-glm-4-7-flash-hf-verification"
     ],
     "hf-verified": [
@@ -103949,6 +104023,7 @@
       "log/2026-12-28-ace-music-and-step250-hf-verification",
       "log/2026-12-28-ark-cortex-v3-hf-verification",
       "log/2026-12-28-arkcompact-qwen4-hf-verification",
+      "log/2026-12-28-bitnet-70b-aspirational-confirmation",
       "log/2026-12-28-glm-4-7-flash-hf-verification",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
     ],
@@ -104194,6 +104269,7 @@
       "log/ops/reports/digest-2026-12-25",
       "log/ops/reports/digest-2026-12-26",
       "log/ops/reports/digest-2026-12-27",
+      "log/ops/reports/digest-2026-12-28",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -104332,7 +104408,8 @@
       "log/ops/reports/digest-2026-12-24",
       "log/ops/reports/digest-2026-12-25",
       "log/ops/reports/digest-2026-12-26",
-      "log/ops/reports/digest-2026-12-27"
+      "log/ops/reports/digest-2026-12-27",
+      "log/ops/reports/digest-2026-12-28"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -104354,7 +104431,8 @@
       "log/ops/reports/digest-2026-12-24",
       "log/ops/reports/digest-2026-12-25",
       "log/ops/reports/digest-2026-12-26",
-      "log/ops/reports/digest-2026-12-27"
+      "log/ops/reports/digest-2026-12-27",
+      "log/ops/reports/digest-2026-12-28"
     ],
     "shipped-tracker": [
       "log/ops/backlog-2026-12-09",

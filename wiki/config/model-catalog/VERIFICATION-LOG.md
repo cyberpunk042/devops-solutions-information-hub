@@ -766,3 +766,26 @@ noted for a future lane-5 pass — one advance per run.
 `validate_model_catalog`: PASS, referential integrity clean (**99 models · 60
 real · 27 aspirational · 12 unverified · 37 base-backed**); generated JSON
 regenerated via `python3 -m tools.model_catalog export`.
+
+## 2026-12-28 (hub-evolve lane-5, fifth pass) — bitnet-70b + bitnet-70b-132k-context aspirational-status confirmation (HF-API + GitHub-API)
+
+HF-API direct probe + GitHub-API metadata probe (system python3/curl, 2026-12-28):
+- **`bitnet-70b`** remains aspirational — HF searches 'bitnet 70b' and 'bitnet 120b'
+  return no true BitNet b1.58 architecture repo at 70B or 120B scale. Single 'bitnet
+  70b' hit: `andreclaudino/CodeLlama-70b-Instruct-bitnet` (sha ab896bf6, 151 dl, 0 likes,
+  created 2024-11-14) — a LlamaForCausalLM CodeLlama with a bitnet-style tag, NOT a
+  BitNet artifact, does not satisfy this entry.
+- Upstream microsoft/BitNet repo active: 43,088 stars, last push 2026-07-27 (GitHub API
+  metadata) — active development but no 70B or 120B release shipped.
+- **`bitnet-70b-132k-context`** inherits the same caveat — no long-context 70B BitNet
+  exists upstream.
+
+Both entries updated with dated banner + search evidence. Status stays aspirational —
+promotion remains with human review per lane rules.
+
+Evidence: `wiki/config/model-catalog/models.yaml` entries lines 94-105, 225-236.
+Method: HF-API direct + GitHub-API, system python3/curl, no venv, 2026-12-28.
+
+`validate_model_catalog`: PASS, referential integrity clean (**99 models · 60
+real · 27 aspirational · 12 unverified · 37 base-backed**); generated JSON
+regenerated via `python3 -m tools.model_catalog export`.

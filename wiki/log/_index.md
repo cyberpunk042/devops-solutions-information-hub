@@ -41,6 +41,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-07T19:35:00-0500 | [sovereign-os upkeep 2026-12-07](ops/upkeep-2026-12-07.md) | note | `ops`, `upkeep`, `sovereign-os` |
 | 2026-12-05T09:00:00-0500 | [sovereign-os upkeep 2026-12-05](ops/upkeep-2026-12-05.md) | note | `ops`, `upkeep`, `sovereign-os` |
 | 2026-12-03T15:20:00-0500 | [sovereign-os upkeep 2026-12-03](ops/upkeep-2026-12-03.md) | note | `ops`, `upkeep`, `sovereign-os` |
+| 2026-12-28T08:00:00-0500 | [Ops daily digest 2026-12-28](ops/reports/digest-2026-12-28.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-27T08:00:00-0500 | [Ops daily digest 2026-12-27](ops/reports/digest-2026-12-27.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-26T08:00:00-0500 | [Ops daily digest 2026-12-26](ops/reports/digest-2026-12-26.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-25T08:00:00-0500 | [Ops daily digest 2026-12-25](ops/reports/digest-2026-12-25.md) | note | `ops`, `digest`, `sovereign` |
@@ -60,7 +61,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-28T07:13:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-28.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-28T07:58:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-28.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-27T23:58:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-27.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-26T23:58:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-26.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-25T23:58:36-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-25.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -144,8 +145,8 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-11.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
-| 2026-12-27T08:00:00-0500 | [Ops daily digest 2026-12-27](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-28T07:13:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-28T08:00:00-0500 | [Ops daily digest 2026-12-28](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
+| 2026-12-28T07:58:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-27T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-27](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
@@ -168,6 +169,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-28 | [Ground-truth probe 2026-12-28 (hub-evolve) — Lesson: Infrastructure Enforcement Proves Instructions Fail — remote-carrier correction: OpenArms GitHub 404 (deleted/private) but OpenFleet's GitHub repo is PUBLIC and resolvable (last push 2026-04-22, not archived) — the MCP stage-gating (tools_blocked) and per-role hook enforcement are re-verifiable from raw.githubusercontent.com, not gone; local absence of ~/openfleet stands (sibling probes); lesson thesis itself carried today by the hub's own live PreToolUse handler set](2026-12-28-infrastructure-enforcement-carrier-status-probe.md) | note | `evidence-log`, `ground-truth`, `openfleet`, `openarms`, `enforcement`, `infrastructure`, `github-verification`, `correction`, `read-only`, `2026-12-28`, `evolution-agent` |
 | 2026-12-28 | [Ground-truth probe 2026-12-28 (hub-evolve) — Lesson: Harness Ownership Converges Independently Across Projects — 2026-12-28 carrier re-verification: convergence thesis stands, now with a LIVE Rust carrier — sovereign-os ships sovereign-agent-loop (ReAct control loop with step cap + repeat guard, StopReason enum), wired into gatewayd/chat/runtime/retrieval crates and LIVE-ENABLED on this host (SOVEREIGN_GATEWAY_AGENTIC=1 drop-in, SDD-712); OpenArms/OpenFleet April carriers retired (deprecated 2026-12-21, GitHub 404); loop ownership now also lives inside the model-serving daemon itself, gated two ways](2026-12-28-harness-ownership-convergence-carrier-probe.md) | note | `evidence-log`, `ground-truth`, `harness-ownership`, `convergence`, `sovereign-agent-loop`, `sdd-712`, `sdd-713`, `repeat-guard`, `step-cap`, `read-only`, `2026-12-28`, `evolution-agent` |
 | 2026-12-28 | [GLM-4.7-Flash HF-API Verification + Registry Entry (2026-12-28)](2026-12-28-glm-4-7-flash-hf-verification.md) | note | `model-catalog`, `registry-hygiene`, `glm`, `sovereign-os`, `hub-evolve` |
+| 2026-12-28 | [BitNet-70B Aspirational-Status Confirmation (2026-12-28)](2026-12-28-bitnet-70b-aspirational-confirmation.md) | note | `model-catalog`, `registry-hygiene`, `bitnet`, `hub-evolve`, `aspirational` |
 | 2026-12-28 | [Hub-evolve 2026-12-28 lane-5 pass — ArkCompact/ArkheionNet Qwen4-35B-A3B HF-API verification](2026-12-28-arkcompact-qwen4-hf-verification.md) | completion | `model-catalog`, `huggingface`, `qwen4`, `arkcompact`, `arkheionnet`, `registry-hygiene`, `hub-evolve` |
 | 2026-12-28 | [Hub-evolve 2026-12-28 lane-5 pass — Ark-Cortex-v3-8B ACX-03 HF-API verification](2026-12-28-ark-cortex-v3-hf-verification.md) | completion | `model-catalog`, `huggingface`, `ternary`, `ark-cortex`, `arkheionnet`, `registry-hygiene`, `hub-evolve` |
 | 2026-12-28 | [Hub-evolve 2026-12-28 lane-5 pass — ACE-Music ACX3 + LLaMA-3.2-3B Step250 HF-API verification](2026-12-28-ace-music-and-step250-hf-verification.md) | completion | `model-catalog`, `huggingface`, `ternary`, `arkheionnet`, `acx-03`, `registry-hygiene`, `hub-evolve` |
