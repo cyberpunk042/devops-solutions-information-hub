@@ -5,7 +5,7 @@ domain: log
 status: active
 confidence: high
 created: 2026-04-09
-updated: 2026-12-27
+updated: 2026-12-28
 sources: []
 tags: [log, directives, sessions]
 ---
@@ -60,7 +60,8 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-27T22:58:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-27.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-28T00:28:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-28.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-27T23:58:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-27.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-26T23:58:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-26.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-25T23:58:36-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-25.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-24T23:56:11-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-24.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -101,6 +102,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-09T12:52:43-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-09T125701.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-09T11:28:16-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-09T112816.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-03T15:02:25-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-03T150242.md) | note | `ops`, `alert`, `sovereign` |
+| 2026-12-28T00:03:06-0500 | [Health log 2026-12-28](ops/health-2026-12-28.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-27T00:02:47-0500 | [Health log 2026-12-27](ops/health-2026-12-27.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-26T00:02:19-0500 | [Health log 2026-12-26](ops/health-2026-12-26.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-25T00:01:21-0500 | [Health log 2026-12-25](ops/health-2026-12-25.md) | note | `ops`, `healthwatch`, `sovereign` |
@@ -143,7 +145,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-27T08:00:00-0500 | [Ops daily digest 2026-12-27](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-27T22:58:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-28T00:28:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-27T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-27](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
@@ -156,6 +158,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-04-17 | [AICP identity-profile.md needs reconciliation per consumer-property doctrine + outdated facts](aicp-identity-profile.md-needs-reconciliation-per-consumer-p.md) | session | `contributed`, `correction` |
 | 2026-04-18 | [5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)](5-candidate-behavioral-failure-detection-rules-from-openflee.md) | session | `contributed`, `remark` |
 | 2026-12-28 | [Ground-truth probe 2026-12-28 (hub-evolve) — Lesson: Overcorrection as binary fix — carrier re-verification: source Enforcement Must Be Mindful moved 2026-12-27 (hub is the live carrier); REASON+bypass still live in all 3 hub handlers with calibration-not-impermissibility shape; silent-bypass GAP persists; root-ghostproxy evidence base now historical (project absent from host)](2026-12-28-overcorrection-binary-fix-carrier-probe.md) | note | `evidence-log`, `ground-truth`, `overcorrection`, `binary-fix`, `pendulum-anti-pattern`, `scope-distinction`, `REASON-bypass`, `enforcement`, `2026-12-28`, `evolution-agent` |
+| 2026-12-28 | [Ground-truth probe 2026-12-28 (hub-evolve) — Lesson: Multi-Stage Ingestion Beats Single-Pass Processing vs live carriers: April claims re-verified against 2026-12-28 ground truth — post-chain live (6 steps, 0-error gate, 1414 pages, 4883 typed edges from 783 pages), 'cycle not step' operating as the hub's actual evolution doctrine; v2 extensions NOT implemented in code (entity extraction = agent behavior, no tools/ code); OpenFleet FEEDS INTO edge historical (project retired)](2026-12-28-multi-stage-ingestion-carrier-probe.md) | note | `probe`, `ground-truth`, `multi-pass-ingestion`, `carrier-probe`, `evidence-log`, `evolution-agent`, `post-chain`, `entity-extraction` |
 | 2026-12-28 | [Hub-evolve 2026-12-28 ground-truth probe — LLM Wiki Standards page](2026-12-28-llm-wiki-standards-ground-truth-probe.md) | note | `hub-evolve`, `probe`, `evidence-log`, `wiki-standards`, `ground-truth` |
 | 2026-12-28 | [Ground-truth probe 2026-12-28 (hub-evolve) — Lesson: Infrastructure Enforcement Proves Instructions Fail — remote-carrier correction: OpenArms GitHub 404 (deleted/private) but OpenFleet's GitHub repo is PUBLIC and resolvable (last push 2026-04-22, not archived) — the MCP stage-gating (tools_blocked) and per-role hook enforcement are re-verifiable from raw.githubusercontent.com, not gone; local absence of ~/openfleet stands (sibling probes); lesson thesis itself carried today by the hub's own live PreToolUse handler set](2026-12-28-infrastructure-enforcement-carrier-status-probe.md) | note | `evidence-log`, `ground-truth`, `openfleet`, `openarms`, `enforcement`, `infrastructure`, `github-verification`, `correction`, `read-only`, `2026-12-28`, `evolution-agent` |
 | 2026-12-28 | [Ground-truth probe 2026-12-28 (hub-evolve) — Lesson: Harness Ownership Converges Independently Across Projects — 2026-12-28 carrier re-verification: convergence thesis stands, now with a LIVE Rust carrier — sovereign-os ships sovereign-agent-loop (ReAct control loop with step cap + repeat guard, StopReason enum), wired into gatewayd/chat/runtime/retrieval crates and LIVE-ENABLED on this host (SOVEREIGN_GATEWAY_AGENTIC=1 drop-in, SDD-712); OpenArms/OpenFleet April carriers retired (deprecated 2026-12-21, GitHub 404); loop ownership now also lives inside the model-serving daemon itself, gated two ways](2026-12-28-harness-ownership-convergence-carrier-probe.md) | note | `evidence-log`, `ground-truth`, `harness-ownership`, `convergence`, `sovereign-agent-loop`, `sdd-712`, `sdd-713`, `repeat-guard`, `step-cap`, `read-only`, `2026-12-28`, `evolution-agent` |

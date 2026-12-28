@@ -9,9 +9,15 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-10
-last_reviewed: 2026-04-22
+updated: 2026-12-28
+last_reviewed: 2026-12-28
+authorship_note: "agent-authored; 2026-12-28 carrier re-verification banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: probe-multi-stage-ingestion-carrier-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-multi-stage-ingestion-carrier-probe.md
+    title: Hub-evolve 2026-12-28 read-only ground-truth probe (post-chain live, 4,883 typed edges, entity-extraction not in code, OpenFleet edge historical)
+    ingested: 2026-12-28
   - id: src-karpathy-llm-wiki-idea-file
     type: documentation
     url: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
@@ -23,6 +29,28 @@ derived_from:
 ---
 
 # Multi-Stage Ingestion Beats Single-Pass Processing
+
+> [!warning] Carrier re-verification — 2026-12-28 (evolution-agent probe)
+> Every verifiable claim below was re-checked against live ground truth
+> (evidence log: [[2026-12-28-multi-stage-ingestion-carrier-probe|Ground-truth
+> probe 2026-12-28 — Multi-Stage Ingestion carrier verification]]). Verdict:
+> **thesis HOLDS — the cycle is the hub's operating doctrine.** (1) The
+> 6-step post-ingestion chain is LIVE (`tools/pipeline.py` `post_chain()`,
+> 0-error exit-1 gate; 2026-12-28 baseline: 1,414 pages). (2) The second-pass
+> payoff is measurable: 783 pages carry `## Relationships` sections with
+> 4,883 typed edges across 91 verbs. (3) The extract → cross-reference →
+> gaps → deepen cycle is institutionalized in the scheduled hub-evolve agents
+> (`pipeline gaps` / `evolve --stale` — 44 stale evolved pages queued on
+> 2026-12-28), not in watcher code: `tools/watcher.py` exists but is
+> undeployed (no unit, no process; consistent with the 2026-12-27
+> polling-vs-event-driven probe). (4) Caveat: the v2 "entity extraction"
+> extension is NOT implemented in `tools/` code — entity decomposition is
+> agent editorial behavior at synthesis time, with typed edges living in
+> markdown sections (the wiki-knowledge-graph page's "markdown/YAML is
+> sufficient at this scale" answer). The `FEEDS INTO: OpenFleet` relationship
+> below is historical — openfleet is `status: deprecated` in
+> `wiki/config/sister-projects.yaml` and absent from ai-workstation. All April
+> text retained verbatim (adding ≠ discarding); no maturity promotion.
 
 ## Summary
 
@@ -97,7 +125,8 @@ From the LLM Wiki Pattern on the compounding mechanic: "Filing answers back into
 - ENABLES: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 - RELATES TO: [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
 - RELATES TO: [[memory-lifecycle-management|Memory Lifecycle Management]]
-- FEEDS INTO: [[openfleet|OpenFleet]]
+- FEEDS INTO: [[openfleet|OpenFleet]] <!-- historical: openfleet deprecated per sister-projects.yaml 2026-12-26 annotation; repo absent from ai-workstation — see 2026-12-28 carrier probe -->
+- EVIDENCED BY: [[2026-12-28-multi-stage-ingestion-carrier-probe|Ground-truth probe 2026-12-28 — Multi-Stage Ingestion carrier verification]]
 
 ## Backlinks
 
@@ -109,6 +138,8 @@ From the LLM Wiki Pattern on the compounding mechanic: "Filing answers back into
 [[wiki-event-driven-automation|Wiki Event-Driven Automation]]
 [[memory-lifecycle-management|Memory Lifecycle Management]]
 [[openfleet|OpenFleet]]
+[[Ground-truth probe 2026-12-28 — Multi-Stage Ingestion carrier verification]]
+[[2026-12-28-multi-stage-ingestion-carrier-probe|Ground-truth probe 2026-12-28 (hub-evolve) — Lesson: Multi-Stage Ingestion Beats Single-Pass Processing vs live carriers: April claims re-verified against 2026-12-28 ground truth — post-chain live (6 steps, 0-error gate, 1414 pages, 4883 typed edges from 783 pages), 'cycle not step' operating as the hub's actual evolution doctrine; v2 extensions NOT implemented in code (entity extraction = agent behavior, no tools/ code); OpenFleet FEEDS INTO edge historical (project retired)]]
 [[model-knowledge-evolution|Model — Knowledge Evolution]]
 [[never-synthesize-from-descriptions-alone|Never Synthesize from Descriptions Alone]]
 [[progressive-distillation|Progressive Distillation]]

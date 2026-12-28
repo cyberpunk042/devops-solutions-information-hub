@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28T04:55:48.791087+00:00",
+  "generated": "2026-12-28T05:41:12.563314+00:00",
   "stats": {
-    "pages": 1412,
+    "pages": 1415,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4897,
-    "tags_unique": 4762,
+    "relationships": 4901,
+    "tags_unique": 4763,
     "layers": {
       "3": 9,
       "5": 40,
@@ -28062,8 +28062,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "ingestion",
         "multi-pass",
@@ -28075,6 +28075,13 @@
         "compounding-knowledge"
       ],
       "sources": [
+        {
+          "id": "probe-multi-stage-ingestion-carrier-2026-12-28",
+          "type": "observation",
+          "file": "wiki/log/2026-12-28-multi-stage-ingestion-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-28 read-only ground-truth probe (post-chain live, 4,883 typed edges, entity-extraction not in code, OpenFleet edge historical)",
+          "ingested": "2026-12-28"
+        },
         {
           "id": "src-karpathy-llm-wiki-idea-file",
           "type": "documentation",
@@ -28127,6 +28134,10 @@
         {
           "verb": "FEEDS INTO",
           "target": "OpenFleet"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 Multi-Stage Ingestion carrier verification"
         }
       ]
     },
@@ -46058,6 +46069,49 @@
       ]
     },
     {
+      "path": "log/2026-12-28-multi-stage-ingestion-carrier-probe.md",
+      "slug": "log/2026-12-28-multi-stage-ingestion-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Multi-Stage Ingestion Beats Single-Pass Processing vs live carriers: April claims re-verified against 2026-12-28 ground truth \u2014 post-chain live (6 steps, 0-error gate, 1414 pages, 4883 typed edges from 783 pages), 'cycle not step' operating as the hub's actual evolution doctrine; v2 extensions NOT implemented in code (entity extraction = agent behavior, no tools/ code); OpenFleet FEEDS INTO edge historical (project retired)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "ground-truth",
+        "multi-pass-ingestion",
+        "carrier-probe",
+        "evidence-log",
+        "evolution-agent",
+        "post-chain",
+        "entity-extraction"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Multi-Stage Ingestion carrier verification"
+      ],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "Multi-Stage Ingestion Beats Single-Pass Processing"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Wiki Ingestion Pipeline"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Wiki Knowledge Graph"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-28-overcorrection-binary-fix-carrier-probe.md",
       "slug": "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Overcorrection as binary fix \u2014 carrier re-verification: source Enforcement Must Be Mindful moved 2026-12-27 (hub is the live carrier); REASON+bypass still live in all 3 hub handlers with calibration-not-impermissibility shape; silent-bypass GAP persists; root-ghostproxy evidence base now historical (project absent from host)",
@@ -46465,8 +46519,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T23:43:38-0500",
-      "updated": "2026-12-27T23:43:38-0500",
+      "created": "2026-12-28T00:28:38-0500",
+      "updated": "2026-12-28T00:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -47792,6 +47846,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/health-2026-12-28.md",
+      "slug": "log/ops/health-2026-12-28",
+      "title": "Health log 2026-12-28",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-28T00:03:06-0500",
+      "updated": "2026-12-28T00:03:06-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "healthwatch",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/ALERT-cleared-2026-12-03T150242.md",
       "slug": "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "title": "ACTIVE ALERT",
@@ -48743,8 +48820,32 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-27T23:43:38-0500",
-      "updated": "2026-12-27T23:43:38-0500",
+      "created": "2026-12-27T23:58:38-0500",
+      "updated": "2026-12-27T23:58:38-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "dashboard",
+        "sovereign",
+        "backlog"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/dashboard-2026-12-28.md",
+      "slug": "log/ops/reports/dashboard-2026-12-28",
+      "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-28T00:28:38-0500",
+      "updated": "2026-12-28T00:28:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -89558,15 +89659,15 @@
     },
     "knowledge-systems": {
       "page_count": 41,
-      "relationship_count": 214
+      "relationship_count": 215
     },
     "build-pipeline": {
       "page_count": 1,
       "relationship_count": 0
     },
     "log": {
-      "page_count": 234,
-      "relationship_count": 86
+      "page_count": 235,
+      "relationship_count": 89
     },
     "hardware": {
       "page_count": 1,
@@ -89577,7 +89678,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 106,
+      "page_count": 108,
       "relationship_count": 0
     },
     "agent-config": {
@@ -93462,6 +93563,7 @@
       "log/ops/reports/dashboard-2026-12-25",
       "log/ops/reports/dashboard-2026-12-26",
       "log/ops/reports/dashboard-2026-12-27",
+      "log/ops/reports/dashboard-2026-12-28",
       "sources/src-openarms-lesson-hook-protects-operator-during-runs",
       "spine/models/foundation/model-methodology",
       "spine/standards/epic-page-standards",
@@ -96621,6 +96723,7 @@
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
+      "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
@@ -97801,7 +97904,8 @@
     "entity-extraction": [
       "domains/knowledge-systems/wiki-core/lightrag",
       "domains/knowledge-systems/wiki-core/wiki-ingestion-pipeline",
-      "domains/knowledge-systems/wiki-core/wiki-knowledge-graph"
+      "domains/knowledge-systems/wiki-core/wiki-knowledge-graph",
+      "log/2026-12-28-multi-stage-ingestion-carrier-probe"
     ],
     "graph-retrieval": [
       "domains/knowledge-systems/wiki-core/lightrag",
@@ -99752,6 +99856,7 @@
     ],
     "post-chain": [
       "lessons/03_validated/knowledge-systems/automated-knowledge-validation-prevents-wiki-decay",
+      "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "spine/models/ecosystem/model-automation-pipelines"
     ],
     "maintenance": [
@@ -103113,6 +103218,7 @@
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
@@ -103156,6 +103262,7 @@
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
+      "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
     ],
     "staleness-probe": [
@@ -103190,7 +103297,8 @@
       "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-extension-system-carrier-probe",
-      "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
+      "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
+      "log/2026-12-28-multi-stage-ingestion-carrier-probe"
     ],
     "wikiops": [
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe"
@@ -103321,7 +103429,8 @@
       "log/2026-12-27-milestone-epic-hierarchy-carrier-probe",
       "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
       "log/2026-12-27-per-role-command-design-carrier-probe",
-      "log/2026-12-27-polling-vs-event-driven-carrier-probe"
+      "log/2026-12-27-polling-vs-event-driven-carrier-probe",
+      "log/2026-12-28-multi-stage-ingestion-carrier-probe"
     ],
     "async": [
       "log/2026-12-27-hooks-design-carrier-probe"
@@ -103434,6 +103543,9 @@
     "wiki-standards": [
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
     ],
+    "multi-pass-ingestion": [
+      "log/2026-12-28-multi-stage-ingestion-carrier-probe"
+    ],
     "binary-fix": [
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
     ],
@@ -103495,6 +103607,7 @@
       "log/ops/health-2026-12-25",
       "log/ops/health-2026-12-26",
       "log/ops/health-2026-12-27",
+      "log/ops/health-2026-12-28",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -103536,6 +103649,7 @@
       "log/ops/reports/dashboard-2026-12-25",
       "log/ops/reports/dashboard-2026-12-26",
       "log/ops/reports/dashboard-2026-12-27",
+      "log/ops/reports/dashboard-2026-12-28",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -103601,7 +103715,8 @@
       "log/ops/reports/dashboard-2026-12-24",
       "log/ops/reports/dashboard-2026-12-25",
       "log/ops/reports/dashboard-2026-12-26",
-      "log/ops/reports/dashboard-2026-12-27"
+      "log/ops/reports/dashboard-2026-12-27",
+      "log/ops/reports/dashboard-2026-12-28"
     ],
     "sovereign": [
       "log/ops/DASHBOARD",
@@ -103631,6 +103746,7 @@
       "log/ops/health-2026-12-25",
       "log/ops/health-2026-12-26",
       "log/ops/health-2026-12-27",
+      "log/ops/health-2026-12-28",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -103672,6 +103788,7 @@
       "log/ops/reports/dashboard-2026-12-25",
       "log/ops/reports/dashboard-2026-12-26",
       "log/ops/reports/dashboard-2026-12-27",
+      "log/ops/reports/dashboard-2026-12-28",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -103775,7 +103892,8 @@
       "log/ops/health-2026-12-24",
       "log/ops/health-2026-12-25",
       "log/ops/health-2026-12-26",
-      "log/ops/health-2026-12-27"
+      "log/ops/health-2026-12-27",
+      "log/ops/health-2026-12-28"
     ],
     "alert": [
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
@@ -113149,6 +113267,12 @@
       "target": "Ground-truth probe 2026-12-28 \u2014 Infrastructure Enforcement carrier status",
       "referenced_by": [
         "Infrastructure Enforcement Proves Instructions Fail"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-28 \u2014 Multi-Stage Ingestion carrier verification",
+      "referenced_by": [
+        "Multi-Stage Ingestion Beats Single-Pass Processing"
       ]
     },
     {
