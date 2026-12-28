@@ -14,8 +14,13 @@ derived_from:
   - "Plan Execute Review Cycle"
   - "Deterministic Shell, LLM Core"
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
+  - id: probe-orchestration-hub-connectivity-2026-12-28
+    type: observation
+    file: wiki/log/2026-12-28-orchestration-hub-connectivity-carrier-probe.md
+    description: "Read-only connectivity re-measurement 2026-12-28: hub claim HOLDS and GREW — 23 pages outside wiki/log/ now link inbound to Agent Orchestration Patterns (April evidence text cited 12 backlinks); all 10 April inbound members survive, 13 new members added since April. Carrier rotation noted: OpenFleet orchestrator dormant upstream (public repo, last push 2026-04-22) and absent locally; live structural carriers are sovereign-os crates/sovereign-agent-loop + SDD-712 in-daemon agentic path (same-day sibling probes)."
   - id: src-openfleet-local
     type: documentation
     project: openfleet
@@ -25,6 +30,30 @@ tags: [orchestration, ai-agents, hub-page, knowledge-graph, connectivity, cross-
 ---
 
 # Lesson — Agent Orchestration Is the Highest-Connected Concept in the Wiki
+
+> [!note] Carrier re-verification — 2026-12-28 (hub-evolve lane 1)
+> Flagged stale by `pipeline evolve --stale` (this page frozen at
+> `updated: 2026-04-13`; its three DERIVED-FROM sources moved 2026-12-26/27).
+> Re-measured against ground truth 2026-12-28 — **the hub thesis HOLDS and the
+> connectivity figure GREW**: 23 pages outside `wiki/log/` now carry an inbound
+> link to [[agent-orchestration-patterns|Agent Orchestration Patterns]] (the
+> April evidence text below cited 12 backlinks; the hub page's own generated
+> Backlinks section now lists 19). All 10 April-named inbound concepts still
+> link in; new members since April include Hooks Lifecycle Architecture,
+> Spec-Driven Development, Task Lifecycle Stage-Gating, Multi-Channel AI Agent
+> Access, Cross-Domain Patterns, and the AI Agents domain overview.
+> **Carrier rotation:** the lesson's primary worked example — OpenFleet's
+> deterministic 12-step orchestrator — is dormant upstream (GitHub repo public,
+> last push 2026-12-28 probe: 2026-04-22) and absent from this host; OpenArms
+> is deprecated per operator directive 2026-12-21 (sacrosanct, verbatim:
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*). The same structural patterns (deterministic brain, bounded
+> sub-agent dispatch, plan-execute-review, mechanical guardrails) are now
+> instantiated LIVE by sovereign-os `crates/sovereign-agent-loop` + the SDD-712
+> in-daemon agentic path — a live carrier, not a lost one. The convergence
+> argument is carrier-agnostic and gains a fourth independent member. All
+> April text below is retained verbatim (adding ≠ discarding).
+
 ## Summary
 
 Agent Orchestration Patterns is the most inbound-linked concept in the ai-agents domain. It sits at the junction where OpenFleet's deterministic brain, Harness Engineering's 5-verb workflow, the Plan Execute Review Cycle pattern, and the Deterministic Shell LLM Core pattern all converge. Understanding this page is effectively a prerequisite for understanding the entire ai-agents domain and much of the automation domain that feeds from it.
@@ -93,6 +122,7 @@ The Research Pipeline Orchestration page answers its open question about paralle
 - FEEDS INTO: [[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]
 - RELATES TO: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 - RELATES TO: [[mcp-integration-architecture|MCP Integration Architecture]]
+- EVIDENCED BY: [[2026-12-28-orchestration-hub-connectivity-carrier-probe|Ground-truth probe 2026-12-28 — Agent Orchestration hub claim, re-measured]]
 
 ## Backlinks
 
@@ -101,3 +131,4 @@ The Research Pipeline Orchestration page answers its open question about paralle
 [[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 [[mcp-integration-architecture|MCP Integration Architecture]]
+[[Ground-truth probe 2026-12-28 — Agent Orchestration hub claim, re-measured]]

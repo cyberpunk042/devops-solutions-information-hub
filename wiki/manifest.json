@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28T11:40:43.936906+00:00",
+  "generated": "2026-12-28T12:25:32.450439+00:00",
   "stats": {
-    "pages": 1423,
+    "pages": 1424,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4908,
-    "tags_unique": 4771,
+    "relationships": 4909,
+    "tags_unique": 4772,
     "layers": {
       "3": 9,
       "5": 40,
@@ -28420,8 +28420,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "orchestration",
         "ai-agents",
@@ -28433,6 +28433,12 @@
         "harness-engineering"
       ],
       "sources": [
+        {
+          "id": "probe-orchestration-hub-connectivity-2026-12-28",
+          "type": "observation",
+          "file": "wiki/log/2026-12-28-orchestration-hub-connectivity-carrier-probe.md",
+          "description": "Read-only connectivity re-measurement 2026-12-28: hub claim HOLDS and GREW \u2014 23 pages outside wiki/log/ now link inbound to Agent Orchestration Patterns (April evidence text cited 12 backlinks); all 10 April inbound members survive, 13 new members added since April. Carrier rotation noted: OpenFleet orchestrator dormant upstream (public repo, last push 2026-04-22) and absent locally; live structural carriers are sovereign-os crates/sovereign-agent-loop + SDD-712 in-daemon agentic path (same-day sibling probes)."
+        },
         {
           "id": "src-openfleet-local",
           "type": "documentation",
@@ -28484,6 +28490,10 @@
         {
           "verb": "RELATES TO",
           "target": "MCP Integration Architecture"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 Agent Orchestration hub claim, re-measured"
         }
       ]
     },
@@ -46413,6 +46423,49 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-orchestration-hub-connectivity-carrier-probe.md",
+      "slug": "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Agent Orchestration Is the Highest-Connected Concept in the Wiki \u2014 re-measured connectivity: hub page HOLDS #1 in ai-agents (23 inbounding pages outside wiki/log/, up from the April count of 12 backlinks), but the specific inbound roster and evidence figures have rotated; all cited structural patterns now have LIVE sovereign-os carriers (SDD-712 agent-loop probe) while OpenFleet's orchestrator is dormant upstream (public repo, last push 2026-04-22) and absent locally",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "knowledge-graph",
+        "connectivity",
+        "hub-page",
+        "orchestration",
+        "re-measurement",
+        "read-only",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-inbound-remeasure-2026-12-28",
+          "type": "observation",
+          "file": "regex scan of [[agent-orchestration-patterns links across wiki/ excluding wiki/log/ (read-only)",
+          "description": "Local scan 2026-12-28: 23 distinct pages outside wiki/log/ carry an inbound [[agent-orchestration-patterns]] link (21 bare + 13 typed-edge instances: BUILDS ON x7, RELATES TO x6, DERIVED FROM x1, FEEDS INTO x1 plus prose/table mentions). The April evidence text on the lesson page cited 'The Backlinks section lists 12 inbound connections' \u2014 that figure is now stale at 23; the hub claim HOLDS and strengthened, not weakened. The April roster (OpenFleet, Harness Engineering, Plan Execute Review Cycle, Always Plan Before Executing, Rework Prevention, Claude Code Best Practices, Claude Code Context Management, Research Pipeline Orchestration, Wiki Event-Driven Automation, MCP Integration Architecture) survives in full inside the page's own generated Backlinks section, now 19 entries; new inbound members since April include Hooks Lifecycle Architecture, Spec-Driven Development, Task Lifecycle Stage-Gating, Multi-Channel AI Agent Access, Cross-Domain Patterns, the OpenFleet core-docs synthesis, and the AI Agents domain overview."
+        },
+        {
+          "id": "probe-carrier-rotation-2026-12-28",
+          "type": "observation",
+          "file": "cross-reference: wiki/log/2026-12-28-harness-ownership-convergence-carrier-probe.md + wiki/log/2026-12-28-infrastructure-enforcement-carrier-status-probe.md (read-only, same-day sibling probes)",
+          "description": "The structural patterns the lesson routes to now have live carriers: sovereign-os crates/sovereign-agent-loop (Rust ReAct loop, step cap + repeat guard + StopReason, consumed by 5 crates, SDD-712 in-daemon agentic path enabled on this host) per the 2026-12-28 harness-ownership probe; the hub's own live PreToolUse handler set per the infrastructure-enforcement probe. OpenFleet's deterministic orchestrator (the lesson's primary worked example) is DORMANT upstream \u2014 GitHub repo public, not archived, last push 2026-04-22 (infrastructure-enforcement probe, 2026-12-28) \u2014 and absent locally (~/openfleet not present, 2026-12-25 probe). OpenFleet specifics in the lesson are therefore historical instantiation, not live machine state; the convergence thesis is carrier-agnostic and intact."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-28-overcorrection-binary-fix-carrier-probe.md",
       "slug": "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Overcorrection as binary fix \u2014 carrier re-verification: source Enforcement Must Be Mindful moved 2026-12-27 (hub is the live carrier); REASON+bypass still live in all 3 hub handlers with calibration-not-impermissibility shape; silent-bypass GAP persists; root-ghostproxy evidence base now historical (project absent from host)",
@@ -46901,8 +46954,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T06:28:38-0500",
-      "updated": "2026-12-28T06:28:38-0500",
+      "created": "2026-12-28T07:13:38-0500",
+      "updated": "2026-12-28T07:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49226,8 +49279,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T06:28:38-0500",
-      "updated": "2026-12-28T06:28:38-0500",
+      "created": "2026-12-28T07:13:38-0500",
+      "updated": "2026-12-28T07:13:38-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -90001,7 +90054,7 @@
     },
     "ai-agents": {
       "page_count": 156,
-      "relationship_count": 573
+      "relationship_count": 574
     },
     "ai-models": {
       "page_count": 62,
@@ -90048,7 +90101,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 239,
+      "page_count": 240,
       "relationship_count": 92
     },
     "hardware": {
@@ -90575,6 +90628,7 @@
       "lessons/03_validated/ingestion-research/multi-stage-ingestion-beats-single-pass",
       "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept",
       "lessons/03_validated/tools-architecture/always-plan-before-executing",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "patterns/03_validated/architecture/deterministic-shell-llm-core",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "patterns/03_validated/architecture/plan-execute-review-cycle",
@@ -97123,6 +97177,7 @@
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
@@ -98299,6 +98354,7 @@
       "domains/knowledge-systems/wiki-core/wiki-knowledge-graph",
       "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept",
       "lessons/03_validated/knowledge-systems/graph-enhanced-retrieval-bridges-wiki-and-vector-search",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "sources/src-llm-wiki-v2-extending-karpathys-llm-wiki-pattern-with-lessons-from-building-agen",
       "sources/wiki-methodology/src-llm-wiki-v2-agentmemory"
     ],
@@ -100248,10 +100304,12 @@
       "lessons/03_validated/ingestion-research/shallow-ingestion-is-systemic-not-isolated"
     ],
     "hub-page": [
-      "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept"
+      "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe"
     ],
     "connectivity": [
-      "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept"
+      "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe"
     ],
     "wiki-decay": [
       "lessons/03_validated/knowledge-systems/automated-knowledge-validation-prevents-wiki-decay",
@@ -103624,6 +103682,7 @@
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
@@ -103672,6 +103731,7 @@
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe"
@@ -103689,7 +103749,8 @@
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
-      "log/2026-12-28-never-synthesize-depth-verification-carrier-probe"
+      "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -103966,6 +104027,7 @@
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe"
@@ -104002,6 +104064,9 @@
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
       "sources/obsidian-notebooklm/src-notebooklm-claude-code-workflow",
       "spine/models/depth/model-notebooklm"
+    ],
+    "re-measurement": [
+      "log/2026-12-28-orchestration-hub-connectivity-carrier-probe"
     ],
     "binary-fix": [
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
@@ -113714,6 +113779,12 @@
       "target": "Ground-truth probe 2026-12-27 \u2014 mindful-enforcement bypass carrier",
       "referenced_by": [
         "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Overcorrection as binary fix \u2014 carrier re-verification: source Enforcement Must Be Mindful moved 2026-12-27 (hub is the live carrier); REASON+bypass still live in all 3 hub handlers with calibration-not-impermissibility shape; silent-bypass GAP persists; root-ghostproxy evidence base now historical (project absent from host)"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-28 \u2014 Agent Orchestration hub claim, re-measured",
+      "referenced_by": [
+        "Lesson \u2014 Agent Orchestration Is the Highest-Connected Concept in the Wiki"
       ]
     },
     {
