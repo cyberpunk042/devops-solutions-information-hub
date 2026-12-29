@@ -14,8 +14,8 @@ derived_from:
   - "Claude Code"
   - "MCP Integration Architecture"
 created: 2026-04-08
-updated: 2026-04-10
-last_reviewed: 2026-04-22
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 sources:
   - id: src-claude-code-accuracy-tips
     type: youtube-transcript
@@ -29,10 +29,40 @@ sources:
     type: youtube-transcript
     url: https://www.youtube.com/watch?v=nN5R9DFYsXY
     title: "Claude Code + Playwright CLI: Automate QA with Less Tokens"
+  - id: probe-anthropic-code-execution-with-mcp-2026-12-29
+    type: online-docs
+    url: https://www.anthropic.com/research/code-execution-with-mcp
+    title: "Anthropic engineering post — Code execution with MCP (fetched 2026-12-29): eager tool-definition loading + intermediates-through-model named as the cost mechanisms; on-demand file-API alternative measured 150,000 → 2,000 tokens (−98.7%)"
+    ingested: 2026-12-29
+  - id: probe-cli-vs-mcp-carrier-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe.md
+    title: "Ground-truth probe 2026-12-29 — carrier re-verification evidence log"
+    ingested: 2026-12-29
 tags: [cli, mcp, token-efficiency, skills, context-management, accuracy, tool-integration, agent-design]
 ---
 
 # CLI Tools Beat MCP for Token Efficiency
+
+> [!success] Carrier-status refresh — 2026-12-29 (hub-evolve lane 1)
+> Thesis **HOLDS**, now vendor-confirmed. Anthropic's own engineering post
+> "Code execution with MCP" (fetched 2026-12-29,
+> anthropic.com/engineering/code-execution-with-mcp) names the exact mechanisms
+> this lesson identified in April — eager upfront tool-definition loading and
+> intermediate results passing through the model — and publishes a measured
+> 150,000 → 2,000 tokens (−98.7%) for the on-demand file-API alternative. The
+> April "practitioner consensus" framing is now a first-party vendor position.
+> Hub's own instance re-measured 2026-12-29: `tools/mcp_server.py` carries
+> **28** `wiki_*` tools (the How-This-Connects note below says 26 as of
+> 2026-04-15 — figure retained verbatim, drift recorded; counts on tool
+> surfaces age fast). The live host path is still CLI-first: no registered MCP
+> consumer on ai-workstation, scheduled agents invoke the `pipeline` CLI
+> directly (sibling probes 2026-12-28). OpenFleet/AICP applicability bullets
+> are historical context — OpenFleet upstream dormant (2026-12-25/26 banners),
+> AICP working copy absent from this host (2026-12-23); the prescription is
+> project-agnostic and stands. Evidence log:
+> [[2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe|carrier probe]]. All
+> April text retained verbatim (adding ≠ discarding); no maturity promotion.
 
 ## Summary
 
@@ -131,6 +161,7 @@ The accuracy implication compounds: schema tokens from unused tools occupy space
 - RELATES TO: [[claude-code-context-management|Claude Code Context Management]]
 - RELATES TO: [[claude-code-skills|Claude Code Skills]]
 - FEEDS INTO: [[mcp-integration-architecture|MCP Integration Architecture]]
+- EVIDENCED BY: [[2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe|Ground-truth probe 2026-12-29 — CLI vs MCP carrier re-verification]]
 
 ## Backlinks
 
@@ -141,6 +172,7 @@ The accuracy implication compounds: schema tokens from unused tools occupy space
 [[mcp-integration-architecture|MCP Integration Architecture]]
 [[claude-code-context-management|Claude Code Context Management]]
 [[claude-code-skills|Claude Code Skills]]
+[[Ground-truth probe 2026-12-29 — CLI vs MCP carrier re-verification]]
 [[context-management-is-primary-productivity-lever|Context Management Is the Primary LLM Productivity Lever]]
 [[context-aware-tool-loading|Context-Aware Tool Loading]]
 [[skills-as-primary-extension-pattern|Decision — Skills as the Primary Extension Pattern (over MCP-everywhere or hooks-only)]]

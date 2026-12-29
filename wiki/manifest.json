@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T16:12:02.078539+00:00",
+  "generated": "2026-12-29T16:55:39.935505+00:00",
   "stats": {
-    "pages": 1463,
+    "pages": 1464,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4944,
+    "relationships": 4945,
     "tags_unique": 4818,
     "layers": {
       "3": 9,
@@ -31182,8 +31182,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "cli",
         "mcp",
@@ -31212,6 +31212,20 @@
           "type": "youtube-transcript",
           "url": "https://www.youtube.com/watch?v=nN5R9DFYsXY",
           "title": "Claude Code + Playwright CLI: Automate QA with Less Tokens"
+        },
+        {
+          "id": "probe-anthropic-code-execution-with-mcp-2026-12-29",
+          "type": "online-docs",
+          "url": "https://www.anthropic.com/research/code-execution-with-mcp",
+          "title": "Anthropic engineering post \u2014 Code execution with MCP (fetched 2026-12-29): eager tool-definition loading + intermediates-through-model named as the cost mechanisms; on-demand file-API alternative measured 150,000 \u2192 2,000 tokens (\u221298.7%)",
+          "ingested": "2026-12-29"
+        },
+        {
+          "id": "probe-cli-vs-mcp-carrier-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-29 \u2014 carrier re-verification evidence log",
+          "ingested": "2026-12-29"
         }
       ],
       "layer": 4,
@@ -31257,6 +31271,10 @@
         {
           "verb": "FEEDS INTO",
           "target": "MCP Integration Architecture"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-29 \u2014 CLI vs MCP carrier re-verification"
         }
       ]
     },
@@ -47668,6 +47686,60 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe.md",
+      "slug": "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 CLI Tools Beat MCP for Token Efficiency: thesis HOLDS and is now vendor-confirmed; Anthropic's own engineering post (Code Execution with MCP, anthropic.com/engineering/code-execution-with-mcp, fetched 2026-12-29) names eager MCP tool-definition loading + intermediates passing through the model as the cost mechanisms and measures 150,000 \u2192 2,000 tokens (\u221298.7%) for on-demand file-reading vs direct tool calls; wiki's own instance drifted 17 \u2192 26 (2026-04-15 note) \u2192 28 wiki_* tools (re-measured 2026-12-29, sibling 2026-12-28 probe)",
+      "type": "note",
+      "domain": "ai-agents",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "ground-truth-probe",
+        "hub-evolve",
+        "cli-vs-mcp",
+        "token-efficiency",
+        "evidence-log"
+      ],
+      "sources": [
+        {
+          "id": "probe-cli-tools-beat-mcp-lesson",
+          "type": "wiki",
+          "file": "wiki/lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency.md",
+          "title": "The lesson page itself \u2014 frozen at updated 2026-04-10, flagged stale by `pipeline evolve --stale`",
+          "ingested": "2026-12-29"
+        },
+        {
+          "id": "probe-mcp-server-py-wiki-count",
+          "type": "file",
+          "file": "tools/mcp_server.py",
+          "title": "28 wiki_* tool functions re-measured by read-only regex probe (`grep -c 'def wiki_'`) 2026-12-29",
+          "ingested": "2026-12-29"
+        },
+        {
+          "id": "probe-anthropic-code-execution-with-mcp",
+          "type": "online-docs",
+          "url": "https://www.anthropic.com/research/code-execution-with-mcp",
+          "title": "Anthropic engineering post \u2014 Code execution with MCP: Building more efficient agents (fetched 2026-12-29; original URL anthropic.com/engineering/code-execution-with-mcp redirects to /research/)",
+          "ingested": "2026-12-29"
+        },
+        {
+          "id": "probe-mcp-integration-carrier-2026-12-28",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-28-mcp-integration-carrier-probe.md",
+          "title": "Sibling probe 2026-12-28 \u2014 MCP Integration Architecture: 28 tools, no live MCP consumer on ai-workstation, watcher dormant",
+          "ingested": "2026-12-29"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-follow-method-of-work-carrier-probe.md",
       "slug": "log/2026-12-29-follow-method-of-work-carrier-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Follow the Method of Work Not the Methodology Label \u2014 oldest stale [lesson] (updated 2026-04-13); thesis HOLDS; carrier rotation: April evidence projects retired (OpenArms GitHub 404 per sibling probes, deprecated per sacrosanct operator directive 2026-12-21; OpenFleet upstream dormant-but-public per sibling probe), live carriers are this hub's own run-brief lanes and selfdef's CLAUDE.md template",
@@ -48753,8 +48825,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T10:58:39-0500",
-      "updated": "2026-12-29T10:58:39-0500",
+      "created": "2026-12-29T11:43:39-0500",
+      "updated": "2026-12-29T11:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51125,8 +51197,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T10:58:39-0500",
-      "updated": "2026-12-29T10:58:39-0500",
+      "created": "2026-12-29T11:43:39-0500",
+      "updated": "2026-12-29T11:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92145,8 +92217,8 @@
       "relationship_count": 2179
     },
     "ai-agents": {
-      "page_count": 157,
-      "relationship_count": 574
+      "page_count": 158,
+      "relationship_count": 575
     },
     "ai-models": {
       "page_count": 63,
@@ -97160,6 +97232,7 @@
       "comparisons/mcp-vs-cli-decision-vs-lesson",
       "decisions/02_validated/tools/mcp-vs-cli-for-tool-integration",
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
+      "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
       "sources/ai-agents/src-tirth8205code-review-graph",
       "sources/cross-domain/src-2026-04-08-user-directive-mcp-cost-skills-design-md",
@@ -106018,6 +106091,7 @@
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
@@ -106286,6 +106360,7 @@
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
       "log/2026-12-28-mcp-integration-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
     ],
     "provider-economics": [
@@ -106366,7 +106441,8 @@
       "log/2026-12-28-gateway-centric-routing-carrier-probe",
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
-      "log/2026-12-28-mcp-integration-carrier-probe"
+      "log/2026-12-28-mcp-integration-carrier-probe",
+      "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe"
     ],
     "glm": [
       "log/2026-12-28-glm-4-7-flash-hf-verification",
@@ -106488,6 +106564,10 @@
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe"
+    ],
+    "cli-vs-mcp": [
+      "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
+      "log/user-directive-mcp-cost-analysis"
     ],
     "structural-patterns": [
       "log/2026-12-29-follow-method-of-work-carrier-probe",
@@ -106974,9 +107054,6 @@
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
       "patterns/00_inbox/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
       "patterns/01_drafts/three-permission-modes-think-edit-act"
-    ],
-    "cli-vs-mcp": [
-      "log/user-directive-mcp-cost-analysis"
     ],
     "multi-task": [
       "longbench-v2-towards-deeper-understanding-and-reasoning-on-realistic-long-contex",
@@ -116450,6 +116527,12 @@
       "target": "Ground-truth probe 2026-12-29 \u2014 Automation Is the Bridge carrier re-verification",
       "referenced_by": [
         "Lesson \u2014 Automation Is the Bridge Between Knowledge and Action"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-29 \u2014 CLI vs MCP carrier re-verification",
+      "referenced_by": [
+        "CLI Tools Beat MCP for Token Efficiency"
       ]
     },
     {
