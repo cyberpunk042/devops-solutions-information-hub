@@ -13,13 +13,40 @@ derived_from:
   - "Synthesis: Methodology Artifact Taxonomy — Full Spectrum Research"
   - "Construction and Testing Artifacts — Standards and Guide"
 created: 2026-04-12
-updated: 2026-04-12
-last_reviewed: 2026-04-22
-sources: []
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+sources:
+  - id: three-classes-carrier-probe-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-three-classes-carrier-probe.md
+    title: "Evidence log — three-classes carrier probe (read-only, 2026-12-29)"
 tags: [methodology, artifacts, documents, documentation, taxonomy, lesson]
 ---
 
 # Three Classes of Methodology Output
+
+> [!warning] Carrier-status refresh — 2026-12-29 (ground-truth probe)
+> This page was frozen at `updated: 2026-04-12` while its DERIVED-FROM sources
+> moved (Methodology Artifact Taxonomy 2026-12-26; Construction and Testing
+> Artifacts 2026-12-22). Read-only probe 2026-12-29 (evidence log
+> [[2026-12-29-three-classes-carrier-probe|Evidence Log — Three Classes of
+> Methodology Output Carrier Probe]]): **thesis HOLDS** — and the lesson has
+> been ingested into its own source: the taxonomy page now opens with an
+> "Artifacts vs Documents vs Documentation" table mirroring this page's Insight
+> table (including the Test Plan / Test Result / Testing Guide example). Strongest
+> live carriers: (a) this hub's artifact-type system — wiki-schema.yaml type
+> enum 19 types, artifact-types.yaml 5 categories / 19 types with per-category
+> layering, document-class templates (requirements-spec.md FR/NFR/AC "SHALL"
+> scaffolding, tech-spec.md LOOKUP material), artifact-class gate evidence
+> (gate command output, exit 0); (b) sovereign-os SDD corpus at HEAD d9872b29 —
+> docs/sdd/033 "Acceptance criteria for a round to count" checklist gates enforced
+> at push time. Count re-measure: taxonomy 77 type rows across 11 categories
+> (2026-12-26 correction stands; this page's April "78+" retained verbatim as
+> the April citation). Historical caveat: the OpenArms evidence below is frozen
+> history — OpenArms deprecated per sacrosanct operator directive 2026-12-21
+> (verbatim): *"it still talk about openarms but that is deprecated, an old idea
+> no longer needed"*. All April text retained verbatim (adding ≠ discarding);
+> no maturity promotion.
 
 ## Summary
 
@@ -104,6 +131,7 @@ This lesson applies when:
 - DERIVED FROM: [[methodology-artifact-taxonomy|Methodology Artifact Taxonomy]]
 - DERIVED FROM: [[methodology-artifact-taxonomy-research|Synthesis — Methodology Artifact Taxonomy — Full Spectrum Research]]
 - DERIVED FROM: [[construction-and-testing-artifacts|Construction and Testing Artifacts — Standards and Guide]]
+- EVIDENCED BY: [[2026-12-29-three-classes-carrier-probe|Evidence Log — Three Classes of Methodology Output Carrier Probe (2026-12-29)]]
 - RELATES TO: [[model-methodology|Model — Methodology]]
 - RELATES TO: [[stage-gate-methodology|Stage-Gate Methodology]]
 - FEEDS INTO: [[model-methodology-standards|Methodology Standards — What Good Execution Looks Like]]
@@ -113,6 +141,7 @@ This lesson applies when:
 [[methodology-artifact-taxonomy|Methodology Artifact Taxonomy]]
 [[methodology-artifact-taxonomy-research|Synthesis — Methodology Artifact Taxonomy — Full Spectrum Research]]
 [[construction-and-testing-artifacts|Construction and Testing Artifacts — Standards and Guide]]
+[[2026-12-29-three-classes-carrier-probe|Evidence Log — Three Classes of Methodology Output Carrier Probe (2026-12-29)]]
 [[model-methodology|Model — Methodology]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
 [[model-methodology-standards|Methodology Standards — What Good Execution Looks Like]]
