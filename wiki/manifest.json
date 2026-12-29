@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T15:25:55.433688+00:00",
+  "generated": "2026-12-29T16:12:02.078539+00:00",
   "stats": {
-    "pages": 1462,
+    "pages": 1463,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4943,
-    "tags_unique": 4816,
+    "relationships": 4944,
+    "tags_unique": 4818,
     "layers": {
       "3": 9,
       "5": 40,
@@ -30311,8 +30311,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-12",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "methodology",
         "domain-specific",
@@ -30321,7 +30321,14 @@
         "artifacts",
         "lesson"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-universal-stages-carrier-2026-12-29",
+          "type": "observation",
+          "file": "wiki/log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe.md",
+          "description": "Read-only probe 2026-12-29 (hub-evolve lane 1): two-layer split verified as live hub config \u2014 methodology.yaml generic stages, 4 domain-profiles with divergent gates, 6 domain_resolved stage_artifacts; stale flag was DERIVED-FROM source movement (taxonomy + 3 chain pages refreshed 2026-12-26), thesis HOLDS."
+        }
+      ],
       "layer": 4,
       "maturity": "growing",
       "derived_from": [
@@ -30358,6 +30365,10 @@
         {
           "verb": "RELATES TO",
           "target": "Stage-Gate Methodology"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Carrier-status probe 2026-12-29 \u2014 two-layer split verified as live hub config"
         },
         {
           "verb": "RELATES TO",
@@ -48297,6 +48308,58 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe.md",
+      "slug": "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
+      "title": "Universal Stages, Domain-Specific Artifacts \u2014 Carrier-Status Probe 2026-12-29",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "hub-evolve",
+        "methodology",
+        "universal-stages",
+        "domain-specific",
+        "artifacts",
+        "domain-profiles",
+        "artifact-types",
+        "carrier-rotation",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-two-layer-config-live-2026-12-29",
+          "type": "observation",
+          "file": "read-only: wiki/config/methodology.yaml, wiki/config/artifact-types.yaml, wiki/config/domain-profiles/*.yaml, wiki/config/templates/",
+          "description": "Census 2026-12-29: the lesson's prescribed two-layer split IS the live hub config structure. methodology.yaml v1.0 (2026-04-11) header verbatim: 'NOT hardcoded to any technology stack. Domain-specific details (path patterns, gate commands, forbidden zones) live in config/domain-profiles/*.yaml'; universal stages = document/design/scaffold/implement/test exactly as the lesson names them. artifact-types.yaml: 5 artifact categories; 6 stage_artifacts (type-definition, test-stub, implementation, integration-wiring, test-implementation, code-fix) carry domain_resolved: true \u2014 the generic-category-vs-domain-resolution split the 2026-04 hardcoding failure demanded. domain-profiles/ = 4 files (typescript, python-wiki, infrastructure, knowledge) \u2014 one per April domain; gate commands differ per profile (pipeline post / terraform validate+plan / pnpm toolchain) while stage NAMES + PURPOSES are shared. templates/ = 18 shared page-type templates (document/design layer is one set, as prescribed) + methodology/ subdir."
+        },
+        {
+          "id": "probe-chains-taxonomy-moved-2026-12-29",
+          "type": "observation",
+          "file": "read-only: wiki/domains/cross-domain/methodology-artifacts/ + wiki/log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe.md",
+          "description": "Stale-flag cause verified: DERIVED-FROM sources moved after the lesson's 2026-04-12 freeze \u2014 Methodology Artifact Taxonomy refreshed 2026-12-26 (staleness probe that day), Artifact Chain Python-Wiki / Infrastructure / Knowledge all refreshed 2026-12-26, Artifact Chain TypeScript-Node refreshed 2026-12-22. The four domain chain pages still exist and still carry the per-domain artifact tables the lesson cites."
+        },
+        {
+          "id": "probe-openarms-deprecation-frozen-2026-12-29",
+          "type": "observation",
+          "file": "read-only: wiki/config/domain-profiles/typescript.yaml, wiki/ecosystem/project_profiles/openarms/identity-profile.md",
+          "description": "The lesson's OpenArms transfer evidence is historical and frozen: OpenArms deprecated 2026-12-21 per sacrosanct operator directive (verbatim quoted on the ecosystem profile). domain-profiles/typescript.yaml still names examples: [openarms, openfleet] and header comment 'For projects like OpenArms, OpenFleet' \u2014 header-example drift previously surfaced to operator review in the 2026-12-29 hardcoded-instances probe; not lane-fixed here. The transfer evidence (universal layer ported, domain layer replaced) remains valid as historical record."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-wiki-maintenance-refresh-completion-probe.md",
       "slug": "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: The Wiki Maintenance Problem Is Solved by LLM Automation \u2014 refresh completion: the 2026-12-28 carrier probe's lesson-side banner was found NEVER COMMITTED (commit a206bc77 contained only the probe log); carriers re-verified live and the banner applied 2026-12-29; thesis HOLDS unchanged",
@@ -48690,8 +48753,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T10:13:39-0500",
-      "updated": "2026-12-29T10:13:39-0500",
+      "created": "2026-12-29T10:58:39-0500",
+      "updated": "2026-12-29T10:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51062,8 +51125,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T10:13:39-0500",
-      "updated": "2026-12-29T10:13:39-0500",
+      "created": "2026-12-29T10:58:39-0500",
+      "updated": "2026-12-29T10:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92079,7 +92142,7 @@
     },
     "cross-domain": {
       "page_count": 417,
-      "relationship_count": 2178
+      "relationship_count": 2179
     },
     "ai-agents": {
       "page_count": 157,
@@ -92130,7 +92193,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 259,
+      "page_count": 260,
       "relationship_count": 92
     },
     "hardware": {
@@ -93778,6 +93841,7 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "patterns/01_drafts/agent-execution-cost-optimization-stack",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "sources/ai-agents/src-openarms-agent-behavior-failures",
@@ -93819,7 +93883,8 @@
       "domains/cross-domain/methodology-initiative/e003-artifact-type-system-design",
       "domains/cross-domain/methodology-initiative/e003-artifact-type-system-requirements",
       "log/2026-12-28-coverage-blindness-carrier-probe",
-      "log/2026-12-28-shallow-ingestion-ratio-gate-probe"
+      "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
     ],
     "type-system": [
       "backlog/epics/pre-milestone/E003-artifact-type-system",
@@ -96492,6 +96557,7 @@
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-three-classes-carrier-probe",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "T075": [
@@ -97938,6 +98004,7 @@
       "lessons/03_validated/methodology-process/three-classes-of-methodology-output",
       "lessons/03_validated/methodology-process/universal-stages-domain-specific-artifacts",
       "log/2026-12-29-three-classes-carrier-probe",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "sources/tools-integration/src-cloudflare-agents-week-2026-summary-and-cross-cutting-announcements",
       "sources/wiki-methodology/methodology-artifact-taxonomy-research"
@@ -99323,6 +99390,7 @@
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
@@ -99625,7 +99693,8 @@
       "domains/cross-domain/methodology-artifacts/chains/domain-chain-knowledge",
       "domains/cross-domain/methodology-artifacts/chains/domain-chain-python-wiki",
       "domains/cross-domain/methodology-artifacts/chains/domain-chain-typescript",
-      "lessons/03_validated/methodology-process/universal-stages-domain-specific-artifacts"
+      "lessons/03_validated/methodology-process/universal-stages-domain-specific-artifacts",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
     ],
     "closure": [
       "domains/cross-domain/methodology-artifacts/categories/deployment-closure-monitoring-artifacts"
@@ -105884,6 +105953,7 @@
       "log/2026-12-29-t072-profile-template-delivery",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-three-classes-carrier-probe",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "spine/references/model-weights-manifest"
     ],
@@ -105954,6 +106024,7 @@
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "staleness-probe": [
@@ -105988,6 +106059,7 @@
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "gatewayd": [
@@ -106213,7 +106285,8 @@
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
       "log/2026-12-28-mcp-integration-carrier-probe",
-      "log/2026-12-29-automation-bridge-carrier-probe"
+      "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
     ],
     "provider-economics": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
@@ -106399,7 +106472,8 @@
     "carrier-rotation": [
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
-      "log/2026-12-29-sfif-carrier-probe"
+      "log/2026-12-29-sfif-carrier-probe",
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
     ],
     "executor-agnostic": [
       "log/2026-12-29-automation-bridge-carrier-probe"
@@ -106472,6 +106546,12 @@
     ],
     "three-classes": [
       "log/2026-12-29-three-classes-carrier-probe"
+    ],
+    "universal-stages": [
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
+    ],
+    "domain-profiles": [
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
     ],
     "lost-update": [
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
@@ -115016,6 +115096,12 @@
       "target": "CLAUDE.md Structural Patterns",
       "referenced_by": [
         "Synthesis \u2014 JS Mastery Six-File Context System: Spec-Driven Agentic Build Methodology (project-overview \u00b7 architecture \u00b7 code-standards \u00b7 ai-workflow-rules \u00b7 ui-context \u00b7 progress-tracker + AGENTS.md, 2026 video tutorial + downloadable templates)"
+      ]
+    },
+    {
+      "target": "Carrier-status probe 2026-12-29 \u2014 two-layer split verified as live hub config",
+      "referenced_by": [
+        "Universal Stages, Domain-Specific Artifacts"
       ]
     },
     {

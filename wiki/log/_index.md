@@ -64,7 +64,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-29T10:13:39-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-29.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-29T10:58:39-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-29.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-28T23:58:39-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-28.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-27T23:58:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-27.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-26T23:58:37-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-26.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -151,7 +151,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-29T08:00:00-0500 | [Ops daily digest 2026-12-29](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-29T10:13:39-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-29T10:58:39-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-27T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-27](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
@@ -164,6 +164,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-04-17 | [AICP identity-profile.md needs reconciliation per consumer-property doctrine + outdated facts](aicp-identity-profile.md-needs-reconciliation-per-consumer-p.md) | session | `contributed`, `correction` |
 | 2026-04-18 | [5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)](5-candidate-behavioral-failure-detection-rules-from-openflee.md) | session | `contributed`, `remark` |
 | 2026-12-29 | [Ground-truth probe 2026-12-29 (hub-evolve) — Lesson: The Wiki Maintenance Problem Is Solved by LLM Automation — refresh completion: the 2026-12-28 carrier probe's lesson-side banner was found NEVER COMMITTED (commit a206bc77 contained only the probe log); carriers re-verified live and the banner applied 2026-12-29; thesis HOLDS unchanged](2026-12-29-wiki-maintenance-refresh-completion-probe.md) | note | `evidence-log`, `ground-truth`, `llm-wiki`, `maintenance`, `automation`, `wiki-decay`, `second-brain`, `lost-update`, `refresh-completion`, `re-measurement`, `read-only`, `2026-12-29`, `evolution-agent` |
+| 2026-12-29 | [Universal Stages, Domain-Specific Artifacts — Carrier-Status Probe 2026-12-29](2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe.md) | session | `evidence-log`, `ground-truth`, `hub-evolve`, `methodology`, `universal-stages`, `domain-specific`, `artifacts`, `domain-profiles`, `artifact-types`, `carrier-rotation`, `read-only`, `2026-12-29`, `evolution-agent` |
 | 2026-12-29 | [Evidence Log — Three Classes of Methodology Output Carrier Probe (2026-12-29)](2026-12-29-three-classes-carrier-probe.md) | note | `evidence`, `probe`, `methodology`, `artifacts`, `three-classes`, `taxonomy`, `carrier-status`, `read-only`, `2026-12-29`, `evolution-agent` |
 | 2026-12-29 | [Ground-truth re-validation 2026-12-29 — T075 reconciliation: four live .assistant/ Profiles re-gated against schema v1 (CR/PS/RGP PASS, CK FAILS same 4 gates); canonical example = existing fourfold, not a fifth profile](2026-12-29-t075-profile-revalidation.md) | completion | `evidence-log`, `ground-truth`, `e024`, `t075`, `assistant-profile`, `schema-v1`, `gate-validation`, `reconciliation`, `evolution-agent`, `2026-12-29` |
 | 2026-12-29 | [T072 profile template delivery — evidence log](2026-12-29-t072-profile-template-delivery.md) | completion | `e024`, `t072`, `profile-template`, `evidence`, `evolution-agent` |

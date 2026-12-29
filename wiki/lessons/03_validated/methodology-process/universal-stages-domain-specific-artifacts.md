@@ -15,14 +15,36 @@ derived_from:
   - "Artifact Chain: Infrastructure/IaC Domain"
   - "Artifact Chain: Knowledge/Evolution Domain"
 created: 2026-04-12
-updated: 2026-04-12
-last_reviewed: 2026-04-22
-sources: []
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+sources:
+  - id: probe-universal-stages-carrier-2026-12-29
+    type: observation
+    file: wiki/log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe.md
+    description: "Read-only probe 2026-12-29 (hub-evolve lane 1): two-layer split verified as live hub config — methodology.yaml generic stages, 4 domain-profiles with divergent gates, 6 domain_resolved stage_artifacts; stale flag was DERIVED-FROM source movement (taxonomy + 3 chain pages refreshed 2026-12-26), thesis HOLDS."
 tags: [methodology, domain-specific, universal, stages, artifacts, lesson]
 ---
 
 # Universal Stages, Domain-Specific Artifacts
 
+> [!warning] Carrier-status refresh — 2026-12-29 (evolution-agent probe)
+> Flagged stale by `pipeline evolve --stale` (DERIVED-FROM source Methodology
+> Artifact Taxonomy moved 2026-12-26). Read-only re-verification: **thesis
+> HOLDS** — the two-layer split this lesson discovered in April is now the
+> enforced structure of this hub's methodology engine: `methodology.yaml`
+> (v1.0) defines the five universal stages with the header policy *"NOT
+> hardcoded to any technology stack"*; `domain-profiles/` holds exactly the
+> four April domains (typescript, python-wiki, infrastructure, knowledge)
+> with divergent gate commands; `artifact-types.yaml` marks 6 stage_artifacts
+> `domain_resolved: true` — the fix for the April hardcoding failure, encoded
+> as a flag. OpenArms transfer evidence is frozen historical record (OpenArms
+> deprecated 2026-12-21 per sacrosanct operator directive); residual
+> `examples: [openarms, openfleet]` header drift in
+> `domain-profiles/typescript.yaml` already surfaced for operator review in
+> the sibling hardcoded-instances probe. Evidence:
+> [[2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe|Carrier-
+> status probe 2026-12-29]]. All April text below retained verbatim
+> (adding ≠ discarding); no maturity promotion.
 ## Summary
 
 The methodology's stage sequence (Document → Design → Scaffold → Implement → Test) is universal across all domains. But the ARTIFACTS produced at each stage change completely based on the technology domain. Document and Design stages are 95% domain-agnostic — a Requirements Spec and an ADR look the same whether the project is TypeScript, Python, Terraform, or knowledge work. Scaffold, Implement, and Test stages are 95% domain-specific — a TypeScript scaffold produces .ts type files while an infrastructure scaffold produces .tf variable definitions. This split is the key to building a portable methodology that works across the entire ecosystem.
@@ -112,6 +134,7 @@ This lesson applies when:
 - DERIVED FROM: [[domain-chain-infrastructure|Artifact Chain — Infrastructure-IaC Domain]]
 - DERIVED FROM: [[domain-chain-knowledge|Artifact Chain — Knowledge-Evolution Domain]]
 - RELATES TO: [[stage-gate-methodology|Stage-Gate Methodology]]
+- EVIDENCED BY: [[2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe|Carrier-status probe 2026-12-29 — two-layer split verified as live hub config]]
 - RELATES TO: [[model-methodology|Model — Methodology]]
 - FEEDS INTO: [[methodology-adoption-guide|Methodology Adoption Guide]]
 - FEEDS INTO: [[model-methodology-standards|Methodology Standards — What Good Execution Looks Like]]
@@ -124,6 +147,7 @@ This lesson applies when:
 [[domain-chain-infrastructure|Artifact Chain — Infrastructure-IaC Domain]]
 [[domain-chain-knowledge|Artifact Chain — Knowledge-Evolution Domain]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
+[[Carrier-status probe 2026-12-29 — two-layer split verified as live hub config]]
 [[model-methodology|Model — Methodology]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
 [[model-methodology-standards|Methodology Standards — What Good Execution Looks Like]]
