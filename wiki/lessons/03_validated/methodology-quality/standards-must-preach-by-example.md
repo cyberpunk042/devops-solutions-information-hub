@@ -12,8 +12,13 @@ derived_from:
   - "The Agent Must Practice What It Documents"
   - "Wiki Design Standards — What Good Styling Looks Like"
 created: 2026-04-10
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 sources:
+  - id: note-hub-evolve-preach-by-example-carrier-probe-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-standards-preach-by-example-carrier-probe.md
+    title: "Evidence log — standards-preach-by-example carrier probe (read-only, 2026-12-29)"
   - id: directive-preach-by-example
     type: log
     file: wiki/log/2026-04-09-directive-record-process-skills-supermodel.md
@@ -23,6 +28,27 @@ tags: [lesson, standards, self-referential, quality, integrity, example]
 ---
 
 # Standards Must Preach by Example
+
+> [!warning] Carrier-status refresh — 2026-12-29 (ground-truth probe)
+> This page was frozen at `updated: 2026-04-13` while its DERIVED-FROM source
+> The Agent Must Practice What It Documents moved 2026-12-29 (sibling-lane
+> carrier refresh). Read-only probe 2026-12-29 (evidence log
+> [[2026-12-29-standards-preach-by-example-carrier-probe|Ground-truth probe —
+> Standards Must Preach by Example carrier status]]): **thesis HOLDS — carrier
+> rotation, not decay.** Every April carrier is still live: the self-referential
+> showcase page [[model-wiki-design-standards|Wiki Design Standards]] now
+> stands at 480 lines (April figure 454) with 65 callout instances and its
+> explicit contract "Every technique documented on this page is demonstrated by
+> this page"; the model-builder skill exists (`skills/model-builder/skill.md`,
+> 174 lines) with a Styling Standards section that itself follows the standard
+> it points to. Shape deviation surfaced for operator (not lane-fixed): the
+> April tip's `/build-model` + `/evolve` + `/review` skills were fulfilled as
+> one consolidated command `.claude/commands/build-model.md` ("Build, review,
+> or evolve a wiki model" — step 5: "Always verify self-referential integrity
+> — the model must pass its own standards") inside a 21-command layer; the
+> lesson's actual claim (process captured as consumable knowledge) holds under
+> the fulfilled shape. No numeric drift; all April text retained verbatim
+> (adding ≠ discarding); no maturity promotion.
 
 ## Summary
 
@@ -96,6 +122,7 @@ A standard that exists only as text is an ASPIRATION. A standard that demonstrat
 - DERIVED FROM: [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 - RELATES TO: [[model-wiki-design-standards|Wiki Design Standards — What Good Styling Looks Like]]
 - RELATES TO: [[model-methodology|Model — Methodology]]
+- EVIDENCED BY: [[2026-12-29-standards-preach-by-example-carrier-probe|Ground-truth probe 2026-12-29 — Standards Must Preach by Example carrier status]]
 - FEEDS INTO: [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 
 ## Backlinks
@@ -103,6 +130,7 @@ A standard that exists only as text is an ASPIRATION. A standard that demonstrat
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 [[model-wiki-design-standards|Wiki Design Standards — What Good Styling Looks Like]]
 [[model-methodology|Model — Methodology]]
+[[Ground-truth probe 2026-12-29 — Standards Must Preach by Example carrier status]]
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 [[hardcoded-instances-fail-build-frameworks-not-solutions|Hardcoded Instances Fail — Build Frameworks Not Solutions]]
 [[methodology-standards-initiative-gaps|Methodology Standards Initiative — Gap Analysis]]
