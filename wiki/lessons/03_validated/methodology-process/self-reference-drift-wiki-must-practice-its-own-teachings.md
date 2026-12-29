@@ -10,8 +10,8 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-24
-updated: 2026-04-27
-last_reviewed: 2026-04-27
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 derived_from:
   - "Infrastructure Over Instructions for Process Enforcement"
   - "Declarations Are Aspirational Until Infrastructure Verifies Them"
@@ -36,10 +36,37 @@ sources:
   - id: principle-4
     type: wiki
     file: wiki/lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them.md
+  - id: probe-self-reference-drift-carrier-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-self-reference-drift-carrier-probe.md
+    description: "Read-only carrier probe 2026-12-29: thesis HOLDS; the corrective infrastructure this lesson demanded is the hub's live config (8 hooks / 4 lifecycle classes wired, 7 rules files, 21 commands; top layer 119+178 lines above the April failure state); reasoning-layer gap structurally confirmed still open; OpenArms sister-project figures frozen historical per 2026-12-21 deprecation directive."
+    ingested: 2026-12-29
 tags: [lesson, self-reference, principle-validation, brain, claude-md, markdown-as-iac, agent-failure, distillation, predictability, dogfooding]
 ---
 
 # Self-Reference Drift — A Wiki That Teaches a Principle Predicts Its Own Failure When It Doesn't Apply That Principle to Its Own Config
+
+> [!note] Carrier-status refresh — 2026-12-29 (ground-truth probe)
+> This page was flagged stale by `pipeline evolve --stale` (DERIVED-FROM
+> source The Agent Must Practice What It Documents moved 2026-12-29).
+> Read-only probe 2026-12-29 (evidence log
+> [[2026-12-29-self-reference-drift-carrier-probe|Self-Reference Drift
+> Carrier Probe]]): **thesis HOLDS** — and the corrective infrastructure this
+> lesson demanded is now the hub's live config: 8 hook scripts wired across
+> 4 lifecycle classes in `.claude/settings.json` (PreToolUse ×3 incl. the
+> Write|Edit gate added after April, SessionStart ×2, PostCompact ×2, Stop
+> ×1), the documented 7-file rules layer intact, 21 commands including
+> ingest.md, and a top layer (CLAUDE.md 119 + AGENTS.md 178 lines) above the
+> ~95-line instructions-only state that caused the 2026-04-24 incident.
+> **The lesson's architectural gap is structurally confirmed still open:**
+> no response-composition hook class exists and `.claude/skills/` still
+> does not exist — reasoning-layer self-reference remains operator-corrected
+> (Open Question 2 stays open per its own text). Sister-project figures
+> (OpenArms v10 hooks) are frozen historical per sacrosanct operator
+> deprecation directive 2026-12-21 (verbatim quoted on the ecosystem
+> profile); the lesson's home-project proof needed no sister carrier to
+> survive. All April text retained verbatim (adding ≠ discarding); no
+> maturity promotion.
 
 ## Summary
 
@@ -199,6 +226,7 @@ The corrective insight: **for any principle the wiki documents about AI agent co
 - DEMONSTRATES: [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]] at five sub-layers in a single config file
 - RELATES TO: [[structural-compliance-is-not-operational-compliance|Structural Compliance Is Not Operational Compliance]]
 - RELATES TO: [[mandatory-without-verification-is-not-enforced|Mandatory Without Verification Is Not Enforced]]
+- EVIDENCED BY: [[2026-12-29-self-reference-drift-carrier-probe|Ground-truth probe — Self-Reference Drift carrier status (2026-12-29)]]
 
 ## Backlinks
 
@@ -210,4 +238,5 @@ The corrective insight: **for any principle the wiki documents about AI agent co
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle 4]]
 [[structural-compliance-is-not-operational-compliance|Structural Compliance Is Not Operational Compliance]]
 [[mandatory-without-verification-is-not-enforced|Mandatory Without Verification Is Not Enforced]]
+[[Ground-truth probe — Self-Reference Drift carrier status (2026-12-29)]]
 [[src-2026-04-08-user-directive-mcp-cost-skills-design-md|Synthesis — Operator Directive (2026-04-08): MCP Cost Analysis (12x Costlier, Less Accurate Than Skills+CLI) + Design.md Exploration + Sub-Agent/Skill Operability]]

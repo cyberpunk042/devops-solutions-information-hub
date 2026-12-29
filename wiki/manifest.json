@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T14:41:55.971748+00:00",
+  "generated": "2026-12-29T15:25:55.433688+00:00",
   "stats": {
-    "pages": 1461,
+    "pages": 1462,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4942,
-    "tags_unique": 4815,
+    "relationships": 4943,
+    "tags_unique": 4816,
     "layers": {
       "3": 9,
       "5": 40,
@@ -29920,8 +29920,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-24",
-      "updated": "2026-04-27",
-      "last_reviewed": "2026-04-27",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "lesson",
         "self-reference",
@@ -29962,6 +29962,13 @@
           "id": "principle-4",
           "type": "wiki",
           "file": "wiki/lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them.md"
+        },
+        {
+          "id": "probe-self-reference-drift-carrier-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-self-reference-drift-carrier-probe.md",
+          "description": "Read-only carrier probe 2026-12-29: thesis HOLDS; the corrective infrastructure this lesson demanded is the hub's live config (8 hooks / 4 lifecycle classes wired, 7 rules files, 21 commands; top layer 119+178 lines above the April failure state); reasoning-layer gap structurally confirmed still open; OpenArms sister-project figures frozen historical per 2026-12-21 deprecation directive.",
+          "ingested": "2026-12-29"
         }
       ],
       "layer": 4,
@@ -30008,6 +30015,10 @@
         {
           "verb": "RELATES TO",
           "target": "Mandatory Without Verification Is Not Enforced"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe \u2014 Self-Reference Drift carrier status (2026-12-29)"
         }
       ]
     },
@@ -47930,6 +47941,56 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-self-reference-drift-carrier-probe.md",
+      "slug": "log/2026-12-29-self-reference-drift-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Self-Reference Drift \u2014 oldest stale [lesson] (updated 2026-04-27); thesis HOLDS and the corrective infrastructure it demanded is now the hub's live config: 7 rules files + 8 hooks + 21 commands wired in .claude/settings.json, hub CLAUDE.md 119 lines + AGENTS.md 178 lines (no longer the ~95-line instructions-only top layer that caused the April incident); the reasoning-layer gap the lesson names is structurally confirmed still open (no response-composition hook exists in the wired event set)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "self-reference",
+        "hooks",
+        "dogfooding",
+        "claude-md",
+        "carrier-status",
+        "reasoning-layer-gap",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-self-reference-carrier-2026-12-29",
+          "type": "observation",
+          "file": ".claude/settings.json + .claude/rules/ + .claude/hooks/ + .claude/commands/ (read-only census)",
+          "description": "The lesson's corrective layer is verified live and has GROWN since the April incident. settings.json hook census 2026-12-29: PreToolUse \u00d7 3 (WebFetch \u2192 pre-webfetch-corpus-check.sh, Bash \u2192 pre-bash.sh, Write|Edit|MultiEdit \u2192 pre-write-no-blockers.sh), SessionStart \u00d7 2 (session-start.sh, session-orient.sh), PostCompact \u00d7 2 (post-compact.sh, post-orient.sh), Stop \u00d7 1 (end-of-cycle-stamp.sh) \u2014 8 hook scripts on disk, 4 lifecycle event classes wired (PreToolUse/SessionStart/PostCompact/Stop). The 7-file rules layer the lesson documents exists as authored: .claude/rules/{routing, methodology, self-reference, learnings, work-mode, ingestion, hook-architecture}.md (728 lines total). Commands layer: 21 command files including the ingest.md the April incident proved should have structurally routed ingestion. Home top layer today: CLAUDE.md 119 lines + AGENTS.md 178 lines \u2014 above the distilled ~95-line instructions-only state that caused the incident. Evidence 4's claim (infrastructure catches what instructions miss) is carried by a strictly larger hook set than the April arc's 4 hooks."
+        },
+        {
+          "id": "probe-reasoning-layer-gap-2026-12-29",
+          "type": "observation",
+          "file": ".claude/settings.json event classes + sibling probe 2026-12-29-claude-md-structural-patterns-carrier-probe.md",
+          "description": "The lesson's architectural gap claim is structurally re-confirmed: the wired event set is tool-call-boundary only (PreToolUse/SessionStart/PostCompact/Stop) \u2014 there is no response-composition or pre-emit hook class in the configuration, matching Evidence 6's statement that Claude Code exposes no PreEmit/PreResponse event. The reasoning-layer fabrication surface (Evidence 5's ~/aicp/ path projection) therefore remains operator-corrected, not infrastructure-enforced. .claude/skills/ still does not exist (option (b) of Evidence 6's three closure paths \u2014 skills-layer auto-trigger \u2014 remains unbuilt). Host caveat carried from sibling probes: the hub's GENERATED scripts/claude-code-env/templates/CLAUDE.md (180 lines) is the env-bootstrap artifact, but ~/.claude/env-bootstrap/ mirror is absent on this box \u2014 the repo-side carrier is live, the host mirror is not (surfaced for operator, not lane-fixed)."
+        },
+        {
+          "id": "probe-derived-source-rotation-2026-12-29",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-29 run flags this lesson stale because its DERIVED-FROM source 'The Agent Must Practice What It Documents' moved 2026-12-29 (sibling lane refreshed it the same window) while this lesson stayed at updated 2026-04-27. Among stale [lesson] entries it has the newest updated date (2026-04-27) \u2014 the older April lessons were covered by earlier same-day sibling probes \u2014 and its subject (self-reference at the home project) makes it the highest-value remaining stale item: the lesson PREDICTED the carrier rotation its sister probes are documenting."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-sfif-carrier-probe.md",
       "slug": "log/2026-12-29-sfif-carrier-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Pattern: Scaffold \u2192 Foundation \u2192 Infrastructure \u2192 Features \u2014 oldest stale [pattern] (updated 2026-04-10); thesis HOLDS and the pattern now has its strongest carrier yet: sovereign-os SDD-000 charter enshrines SFIF as verbatim sacrosanct discipline with per-tier stage gates, while the page's April instance carriers (this hub's watcher/sync features, OpenFleet doctor.py, AICP) are frozen historical state per the 2026-12-25/26 executor-rotation and deprecation banner chain",
@@ -48629,8 +48690,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T09:28:39-0500",
-      "updated": "2026-12-29T09:28:39-0500",
+      "created": "2026-12-29T10:13:39-0500",
+      "updated": "2026-12-29T10:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51001,8 +51062,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T09:28:39-0500",
-      "updated": "2026-12-29T09:28:39-0500",
+      "created": "2026-12-29T10:13:39-0500",
+      "updated": "2026-12-29T10:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92018,7 +92079,7 @@
     },
     "cross-domain": {
       "page_count": 417,
-      "relationship_count": 2177
+      "relationship_count": 2178
     },
     "ai-agents": {
       "page_count": 157,
@@ -92069,7 +92130,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 258,
+      "page_count": 259,
       "relationship_count": 92
     },
     "hardware": {
@@ -92538,6 +92599,7 @@
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
+      "log/2026-12-29-self-reference-drift-carrier-probe",
       "patterns/01_drafts/progressive-structural-enrichment-in-agent-config",
       "patterns/01_drafts/three-layer-agent-context-architecture",
       "patterns/03_validated/knowledge/claude-md-structural-patterns",
@@ -93866,6 +93928,7 @@
       "log/2026-12-27-extension-system-carrier-probe",
       "log/2026-12-27-hooks-design-carrier-probe",
       "log/2026-12-27-per-role-command-design-carrier-probe",
+      "log/2026-12-29-self-reference-drift-carrier-probe",
       "patterns/03_validated/enforcement/enforcement-hook-patterns",
       "sources/ai-infrastructure/src-aicp-contribution-drafts-enforcement-runtime-2026-04-18",
       "sources/claude-code/src-claude-code-hook-stamp-bug-settings-cache-vs-local-hot-reload",
@@ -96423,6 +96486,7 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
+      "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
@@ -99255,6 +99319,7 @@
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
@@ -101975,7 +102040,8 @@
       "lessons/01_drafts/saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work",
       "lessons/03_validated/methodology-process/self-reference-drift-wiki-must-practice-its-own-teachings",
       "log/2026-04-24-session-handoff-brain-refactor-rules-and-hooks",
-      "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis"
+      "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
+      "log/2026-12-29-self-reference-drift-carrier-probe"
     ],
     "day-arc-2026-04-27": [
       "lessons/01_drafts/saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work"
@@ -102631,7 +102697,8 @@
       "lessons/03_validated/methodology-process/self-reference-drift-wiki-must-practice-its-own-teachings"
     ],
     "dogfooding": [
-      "lessons/03_validated/methodology-process/self-reference-drift-wiki-must-practice-its-own-teachings"
+      "lessons/03_validated/methodology-process/self-reference-drift-wiki-must-practice-its-own-teachings",
+      "log/2026-12-29-self-reference-drift-carrier-probe"
     ],
     "sidetrack": [
       "lessons/03_validated/methodology-process/sidetrack-detection-and-recovery-when-agent-loses-the-original-task"
@@ -105810,6 +105877,7 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
+      "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
@@ -105882,6 +105950,7 @@
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
@@ -105915,6 +105984,7 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
+      "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
@@ -106340,6 +106410,7 @@
       "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
+      "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe"
@@ -106356,6 +106427,9 @@
     ],
     "maturity-lifecycle": [
       "log/2026-12-29-models-built-in-layers-carrier-probe"
+    ],
+    "reasoning-layer-gap": [
+      "log/2026-12-29-self-reference-drift-carrier-probe"
     ],
     "build-lifecycle": [
       "log/2026-12-29-sfif-carrier-probe",
@@ -116326,6 +116400,12 @@
       "target": "Ground-truth probe \u2014 Quality Tier indicator carriers",
       "referenced_by": [
         "Decision \u2014 Quality Tier Operational Decisions"
+      ]
+    },
+    {
+      "target": "Ground-truth probe \u2014 Self-Reference Drift carrier status",
+      "referenced_by": [
+        "Self-Reference Drift \u2014 A Wiki That Teaches a Principle Predicts Its Own Failure When It Doesn't Apply That Principle to Its Own Config"
       ]
     },
     {
