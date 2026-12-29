@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T06:26:06.262209+00:00",
+  "generated": "2026-12-29T07:55:54.159036+00:00",
   "stats": {
-    "pages": 1448,
+    "pages": 1449,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4926,
+    "relationships": 4927,
     "tags_unique": 4803,
     "layers": {
       "3": 9,
@@ -47487,6 +47487,32 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-claude-md-structural-patterns-carrier-probe.md",
+      "slug": "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
+      "title": "CLAUDE.md Structural Patterns \u2014 Carrier-Status Probe 2026-12-29",
+      "type": "note",
+      "domain": "cross-domain",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "evolution-agent",
+        "carrier-status",
+        "claude-md",
+        "sovereign-os",
+        "evidence"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-follow-method-of-work-carrier-probe.md",
       "slug": "log/2026-12-29-follow-method-of-work-carrier-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Follow the Method of Work Not the Methodology Label \u2014 oldest stale [lesson] (updated 2026-04-13); thesis HOLDS; carrier rotation: April evidence projects retired (OpenArms GitHub 404 per sibling probes, deprecated per sacrosanct operator directive 2026-12-21; OpenFleet upstream dormant-but-public per sibling probe), live carriers are this hub's own run-brief lanes and selfdef's CLAUDE.md template",
@@ -48051,8 +48077,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T01:13:39-0500",
-      "updated": "2026-12-29T01:13:39-0500",
+      "created": "2026-12-29T02:43:39-0500",
+      "updated": "2026-12-29T02:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50423,8 +50449,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T01:13:39-0500",
-      "updated": "2026-12-29T01:13:39-0500",
+      "created": "2026-12-29T02:43:39-0500",
+      "updated": "2026-12-29T02:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59066,8 +59092,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-11",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "claude-md",
         "agent-compliance",
@@ -59087,6 +59113,12 @@
           "type": "file",
           "file": "wiki/ecosystem/project_profiles/openarms/identity-profile.md",
           "description": "OpenArms agent directive"
+        },
+        {
+          "id": "claude-md-carrier-probe-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-claude-md-structural-patterns-carrier-probe.md",
+          "description": "Read-only carrier-status probe 2026-12-29: generated claude-code-env template + sovereign-os router CLAUDE.md/AGENTS.md verified live at HEAD d9872b29"
         }
       ],
       "layer": 5,
@@ -59111,6 +59143,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "Always Plan Before Executing"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "CLAUDE.md Structural Patterns \u2014 Carrier-Status Probe 2026-12-29"
         },
         {
           "verb": "BUILDS ON",
@@ -88361,7 +88397,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-26",
-      "updated": "2026-12-26",
+      "updated": "2026-12-29",
       "last_reviewed": "",
       "tags": [
         "models",
@@ -88376,6 +88412,13 @@
         "evolution-agent"
       ],
       "sources": [
+        {
+          "id": "live-inventory-probe-2026-12-29",
+          "type": "observation",
+          "project": "devops-solutions-information-hub",
+          "path": "/mnt/vault/models + zfs list tank/models + du -sb sweep + find file counts",
+          "description": "Read-only re-inventory 2026-12-29 07:1x UTC: 24 model directories, 1009.1 GiB enumerated (tank/models 984G used / 814G avail); new entry Muse-Glimmer-1.5-30B-NVFP4 (16.2 GB, 52 files, 2026-12-28) \u2014 now the ACTIVE gpu-logic tier per the 2026-12-28 serving-plane switch; companion files still absent vault-wide; no .inventory.json (vault root still root-owned)."
+        },
         {
           "id": "live-inventory-probe-2026-12-26",
           "type": "observation",
@@ -91332,8 +91375,8 @@
       "relationship_count": 640
     },
     "cross-domain": {
-      "page_count": 412,
-      "relationship_count": 2165
+      "page_count": 413,
+      "relationship_count": 2166
     },
     "ai-agents": {
       "page_count": 157,
@@ -91851,6 +91894,7 @@
       "lessons/03_validated/methodology-process/the-agent-must-practice-what-it-documents",
       "log/2026-04-24-session-handoff-brain-refactor-rules-and-hooks",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
+      "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "patterns/01_drafts/progressive-structural-enrichment-in-agent-config",
       "patterns/01_drafts/three-layer-agent-context-architecture",
       "patterns/03_validated/knowledge/claude-md-structural-patterns",
@@ -94228,6 +94272,7 @@
       "log/2026-12-28-quality-failure-prevention-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
+      "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
@@ -105063,6 +105108,7 @@
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
@@ -105182,7 +105228,8 @@
       "log/2026-12-27-dcp-registry-hygiene-probe",
       "log/2026-12-27-extension-system-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
-      "log/2026-12-28-multi-stage-ingestion-carrier-probe"
+      "log/2026-12-28-multi-stage-ingestion-carrier-probe",
+      "log/2026-12-29-claude-md-structural-patterns-carrier-probe"
     ],
     "wikiops": [
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
@@ -105221,7 +105268,8 @@
     ],
     "evidence": [
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
-      "log/2026-12-27-artifact-system-decisions-staleness-probe"
+      "log/2026-12-27-artifact-system-decisions-staleness-probe",
+      "log/2026-12-29-claude-md-structural-patterns-carrier-probe"
     ],
     "live-carrier": [
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
@@ -105570,13 +105618,14 @@
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
+    "carrier-status": [
+      "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-skill-specification-carrier-probe"
+    ],
     "structural-patterns": [
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "patterns/03_validated/knowledge/claude-md-structural-patterns"
-    ],
-    "carrier-status": [
-      "log/2026-12-29-follow-method-of-work-carrier-probe",
-      "log/2026-12-29-skill-specification-carrier-probe"
     ],
     "build-lifecycle": [
       "log/2026-12-29-sfif-carrier-probe",

@@ -19,7 +19,8 @@ instances:
   - {'page': 'OpenArms stage skills (5 files)', 'context': '29-43 lines each, MUST/MUST NOT lists, runtime state injection, stage-specific narrowing — highest per-stage compliance'}
   - {'page': 'OpenArms AGENTS.md adoption (2026-04-16)', 'context': '471 → 124 → 144 line trajectory. First real adoption of this standard by a consumer project. Session restructured AGENTS.md from encyclopedia (bullets only, 0 tables) to routing table + 12 companion rule files in .claude/rules/. Then added Goldilocks identity table + Principles table with measured evidence. 5 of 8 patterns applied in one session: Sacrosanct (retained), Progressive Disclosure (routing to rule files), Command Checkpoints (/stage-complete, /task-done), Section Dividers (in restructured learnings.md), Hard/Soft Rule Separation (in learnings.md tables). Missing: Anchor Phrases (Pattern 7), Concrete Examples (Pattern 8). Evidence the standard is adoptable by a real project in a single session.'}
 created: 2026-04-11
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 sources:
   - id: openarms-agents
     type: file
@@ -29,10 +30,34 @@ sources:
     type: file
     file: wiki/ecosystem/project_profiles/openarms/identity-profile.md
     description: "OpenArms agent directive"
+  - id: claude-md-carrier-probe-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-claude-md-structural-patterns-carrier-probe.md
+    description: "Read-only carrier-status probe 2026-12-29: generated claude-code-env template + sovereign-os router CLAUDE.md/AGENTS.md verified live at HEAD d9872b29"
 tags: [claude-md, agent-compliance, structural-patterns, formatting, enforcement]
 ---
 
 # CLAUDE.md Structural Patterns for Agent Compliance
+
+> [!note] Carrier-status refresh — 2026-12-29 (evolution-agent, read-only)
+> The pattern HOLDS and gained its strongest carrier yet: this hub's own
+> **generated** `scripts/claude-code-env/templates/CLAUDE.md` (180 lines, mirrored
+> to `~/.claude/env-bootstrap/templates/`, idempotently re-applied by `apply.sh` at
+> every SessionStart and re-injected post-compaction by `post-compact-reorient.sh`)
+> implements the Sacrosanct, hard/soft-table, enumerable, progressive-disclosure,
+> divider, anchor-phrase, and concrete-example patterns — structure is now enforced
+> by the harness itself, not agent discipline. A new instance shape appeared in
+> sovereign-os (HEAD `d9872b29`): the **router CLAUDE.md** (50-line delta over
+> AGENTS.md, 62 lines; "Both files are ROUTERS over existing canon… they add no new
+> doctrine") with an operator-intent routing table and a 24-file verbatim
+> standing-directives corpus. Mirror drift flagged for operator (not lane-fixed):
+> the sovereign-os template copy has one extra Parallel-session protocol (SDD-100)
+> row the hub copy lacks. The April OpenArms instance roster is frozen historical
+> state — OpenArms deprecated 2026-12-21 per the sacrosanct operator directive
+> (*"an old idea no longer needed"*), GitHub 404 per sibling probes; the 75%→90%
+> figures cite OpenArms overnight-run data and must not be re-measured. Evidence:
+> [[2026-12-29-claude-md-structural-patterns-carrier-probe|carrier probe]]. All
+> April text below retained verbatim (adding≠discarding); no maturity promotion.
 
 ## Summary
 
@@ -306,6 +331,7 @@ Examples:
 - DERIVED FROM: [[model-methodology|Model — Methodology]]
 - DERIVED FROM: [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]]
 - DERIVED FROM: [[always-plan-before-executing|Always Plan Before Executing]]
+- EVIDENCED BY: [[2026-12-29-claude-md-structural-patterns-carrier-probe|CLAUDE.md Structural Patterns — Carrier-Status Probe 2026-12-29]]
 - BUILDS ON: [[model-claude-code|Model — Claude Code]]
 - BUILDS ON: [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
 - RELATES TO: [[plan-execute-review-cycle|Plan Execute Review Cycle]]
@@ -317,6 +343,7 @@ Examples:
 [[model-methodology|Model — Methodology]]
 [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]]
 [[always-plan-before-executing|Always Plan Before Executing]]
+[[2026-12-29-claude-md-structural-patterns-carrier-probe|CLAUDE.md Structural Patterns — Carrier-Status Probe 2026-12-29]]
 [[model-claude-code|Model — Claude Code]]
 [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
 [[plan-execute-review-cycle|Plan Execute Review Cycle]]
