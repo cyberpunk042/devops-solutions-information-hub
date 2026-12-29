@@ -17,9 +17,15 @@ instances:
   - {'page': 'AICP', 'context': 'Scaffold (venv, profile system, CLAUDE.md) → Foundation (backend router, circuit breaker, complexity scorer) → Infrastructure (MCP tools, guardrails pipeline, path protection) → Features (backend routing, voice pipeline, 5-stage LocalAI independence roadmap).'}
   - {'page': 'Front-Middleware-Backend', 'context': 'Each layer (frontend, middleware, backend) independently traverses SFIF. The frontend has its own scaffold (design system decisions) → foundation (component library, routing) → infrastructure (auth, state management) → features (screens, flows). Same for middleware and backend.'}
 created: 2026-04-09
-updated: 2026-04-10
-last_reviewed: 2026-04-22
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+authorship_note: "agent-authored; 2026-12-29 carrier-status refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-sfif-carrier-probe-2026-12-29
+    type: note
+    file: wiki/log/2026-12-29-sfif-carrier-probe.md
+    title: Hub-evolve 2026-12-29 SFIF carrier probe (sovereign-os charter live carrier; April instance rosters frozen)
+    ingested: 2026-12-29
   - id: src-four-project-ecosystem
     type: documentation
     file: wiki/domains/devops/four-project-ecosystem.md
@@ -28,6 +34,26 @@ tags: [scaffold, foundation, infrastructure, features, build-lifecycle, architec
 ---
 
 # Scaffold → Foundation → Infrastructure → Features
+
+> [!warning] Carrier-status refresh — 2026-12-29 (hub-evolve lane 1)
+> Stale per `pipeline evolve --stale` (DERIVED-FROM source 'Four-Project
+> Ecosystem' moved 2026-12-21). Read-only probe ([[2026-12-29-sfif-carrier-probe|evidence
+> log]]): the pattern **HOLDS and gained its strongest carrier** —
+> sovereign-os `docs/sdd/000-charter.md` enshrines SFIF as verbatim sacrosanct
+> discipline (operator, verbatim: *"we remember the SFIF, Skaffold, Fundation,
+> Infrastructure, Features"*) with a concrete per-tier PR mapping and
+> operator-confirmed stage gates, and its BUILDS ON line traces provenance back
+> to this hub's own 2026-04-09 directive note — the hub's pattern was ingested
+> and is now enforcing a downstream project's build process. Instance rosters
+> below are **frozen historical state**, each already banner-covered by sibling
+> probes: this hub's own SFIF traversal is live but the named feature figures
+> drifted ("15 tools" → 28 `wiki_*` functions with no registered MCP consumer,
+> 2026-12-28 MCP probe; watcher dormant and WSL↔Windows sync inert on bare
+> metal, 2026-12-25 probe); OpenFleet is dormant upstream/absent locally and
+> AICP absent locally (2026-12-25/26 ecosystem banners); OpenArms deprecated
+> per sacrosanct operator directive 2026-12-21 (not an instance of this page).
+> All April text retained verbatim (adding ≠ discarding); no maturity
+> promotion.
 
 ## Summary
 
@@ -173,6 +199,7 @@ SFIF applies everywhere software is built from scratch or significantly refactor
 - RELATES TO: [[plan-execute-review-cycle|Plan Execute Review Cycle]]
 - FEEDS INTO: [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]
 - RELATES TO: [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
+- EVIDENCED BY: [[2026-12-29-sfif-carrier-probe|Ground-truth probe 2026-12-29 — SFIF carrier status]]
 
 ## Backlinks
 
@@ -185,6 +212,7 @@ SFIF applies everywhere software is built from scratch or significantly refactor
 [[plan-execute-review-cycle|Plan Execute Review Cycle]]
 [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]
 [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
+[[Ground-truth probe 2026-12-29 — SFIF carrier status]]
 [[methodology-framework-design-decisions|Decision — Methodology Framework Design Decisions]]
 [[model-knowledge-evolution-standards|Evolution Standards — What Good Knowledge Promotion Looks Like]]
 [[methodology-framework|Methodology Framework]]
