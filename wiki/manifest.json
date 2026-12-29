@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T19:10:47.072954+00:00",
+  "generated": "2026-12-29T19:56:22.877854+00:00",
   "stats": {
     "pages": 1467,
     "domains": 27,
@@ -48982,8 +48982,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T13:58:39-0500",
-      "updated": "2026-12-29T13:58:39-0500",
+      "created": "2026-12-29T14:43:39-0500",
+      "updated": "2026-12-29T14:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51354,8 +51354,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T13:58:39-0500",
-      "updated": "2026-12-29T13:58:39-0500",
+      "created": "2026-12-29T14:43:39-0500",
+      "updated": "2026-12-29T14:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88622,7 +88622,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-23",
-      "updated": "2026-12-27",
+      "updated": "2026-12-29",
       "last_reviewed": "",
       "tags": [
         "reference",
@@ -90185,7 +90185,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-11",
-      "updated": "2026-04-13",
+      "updated": "2026-12-29",
       "last_reviewed": "",
       "tags": [
         "standards",
@@ -90204,6 +90204,14 @@
           "id": "exemplar",
           "type": "wiki",
           "file": "wiki/comparisons/cross-domain-patterns.md"
+        },
+        {
+          "id": "probe-openarms-absence-2026-12-29",
+          "type": "observation",
+          "project": "research-wiki",
+          "path": "wiki/spine/standards/comparison-page-standards.md",
+          "description": "Read-only filesystem probe 2026-12-29: ~/OpenArms ~/openfleet ~/AICP ~/devops-control-plane all absent (continuing 2026-12-24 sweep ground truth); banner added for OpenArms/OpenFleet exemplar references per sacrosanct 2026-12-21 deprecation directive.",
+          "ingested": "2026-12-29"
         }
       ],
       "layer": "spine",
@@ -90951,7 +90959,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-13",
+      "updated": "2026-12-29",
       "last_reviewed": "",
       "tags": [
         "claude-code",
@@ -90971,6 +90979,13 @@
           "type": "documentation",
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
           "title": "Claude Code Best Practices"
+        },
+        {
+          "id": "probe-openarms-absence-2026-12-29",
+          "type": "observation",
+          "project": "research-wiki",
+          "path": "wiki/spine/standards/model-standards/model-claude-code-standards.md",
+          "description": "Read-only filesystem probe 2026-12-29: ~/OpenArms ~/openfleet ~/AICP ~/devops-control-plane all absent; ecosystem-membership banner added to the OpenArms-deployment gold standard per sacrosanct 2026-12-21 deprecation directive."
         }
       ],
       "layer": "spine",

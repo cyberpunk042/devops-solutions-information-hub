@@ -13,7 +13,7 @@ confidence: high
 maturity: growing
 priority: P0
 created: 2026-04-23
-updated: 2026-12-27
+updated: 2026-12-29
 sources:
   - id: ai-infra-framework-2026
     type: wiki
@@ -66,6 +66,20 @@ tags: [reference, p0, decision-matrix, ai-models, providers, harnesses, k2-6, gp
 ---
 
 # AI Model × Provider × Harness Decision Matrix 2026
+
+> [!warning] Ecosystem-membership note — 2026-12-29 (evolution-agent sweep, lane 1)
+> This page's custom-model section references **OpenArms · OpenFleet · AICP ·
+> devops-control-plane** as sister-project consumers. All four are
+> **deprecated/retired** per operator directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth re-probed 2026-12-29: `~/OpenArms`, `~/openfleet`,
+> `~/AICP`, and `~/devops-control-plane` are all absent from this host. The
+> custom-model layer's live anchors are **sovereign-os + selfdef**. The C-tier
+> opt-in ladder below is project-agnostic and stands; only the sister-project
+> consumer row's named roster is historical. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
 
 > [!warning] Ollama Cloud billing-structure change — 2026-12-27 (live pricing-page fetch)
 > The 2026-04-24 framing carried below — **"Ollama Cloud Pro $20 USD/mo (~$27

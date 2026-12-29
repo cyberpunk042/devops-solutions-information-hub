@@ -9,7 +9,7 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-11
-updated: 2026-04-13
+updated: 2026-12-29
 sources:
   - id: artifact-types
     type: file
@@ -17,10 +17,32 @@ sources:
   - id: exemplar
     type: wiki
     file: wiki/comparisons/cross-domain-patterns.md
+  - id: probe-openarms-absence-2026-12-29
+    type: observation
+    project: research-wiki
+    path: wiki/spine/standards/comparison-page-standards.md
+    description: "Read-only filesystem probe 2026-12-29: ~/OpenArms ~/openfleet ~/AICP ~/devops-control-plane all absent (continuing 2026-12-24 sweep ground truth); banner added for OpenArms/OpenFleet exemplar references per sacrosanct 2026-12-21 deprecation directive."
+    ingested: 2026-12-29
 tags: [standards, comparison, page-type, quality, exemplar]
 ---
 
 # Comparison Page Standards
+
+> [!warning] Ecosystem-membership note — 2026-12-29 (evolution-agent sweep, lane 1)
+> This page's gold-standard and annotated exemplars reference **OpenArms** and
+> **OpenFleet**, which are **deprecated** per operator directive 2026-12-21
+> (verbatim, `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth re-probed 2026-12-29: `~/OpenArms`, `~/openfleet`,
+> `~/AICP`, and `~/devops-control-plane` are all absent from this host — the
+> April-era ecosystem's live projects no longer exist as running code here. The
+> ecosystem's live anchors are **sovereign-os + selfdef**. The exemplar
+> architecture content below is retained as historical record (adding ≠
+> discarding); the enforcement evidence it cites stands on its own measured
+> data, and the page's structural standards (matrix-as-page, recommendation
+> required) are project-agnostic. See
+> [[ecosystem/_index|Ecosystem index]] and
+> [[openarms|OpenArms — Identity Profile (historical record)]].
 
 ## Summary
 

@@ -9,16 +9,34 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-13
+updated: 2026-12-29
 sources:
   - id: src-shanraisshan-claude-code-best-practice
     type: documentation
     url: https://github.com/shanraisshan/claude-code-best-practice
     title: Claude Code Best Practices
+  - id: probe-openarms-absence-2026-12-29
+    type: observation
+    project: research-wiki
+    path: wiki/spine/standards/model-standards/model-claude-code-standards.md
+    description: "Read-only filesystem probe 2026-12-29: ~/OpenArms ~/openfleet ~/AICP ~/devops-control-plane all absent; ecosystem-membership banner added to the OpenArms-deployment gold standard per sacrosanct 2026-12-21 deprecation directive."
 tags: [claude-code, standards, quality, configuration, skills, hooks, context-management, harness, gold-standard, anti-patterns]
 ---
 
 # Claude Code Standards — What Good Agent Configuration Looks Like
+
+> [!warning] Ecosystem-membership note — 2026-12-29 (evolution-agent sweep, lane 1)
+> The "Complete Harness" gold standard below is the **OpenArms deployment**,
+> which is **deprecated** per operator directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth re-probed 2026-12-29: `~/OpenArms` and the rest of the
+> April-era ecosystem (`~/openfleet`, `~/AICP`, `~/devops-control-plane`) are
+> absent from this host; the live anchors are **sovereign-os + selfdef**. The
+> deployment table is retained as historical record (adding ≠ discarding) — the
+> four-level structure and the standards themselves are harness-agnostic and
+> remain the quality bar for any project. See [[ecosystem/_index|Ecosystem
+> index]] and [[openarms|OpenArms — Identity Profile (historical record)]].
 
 ## Summary
 
