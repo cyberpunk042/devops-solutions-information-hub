@@ -12,7 +12,8 @@ derived_from:
   - "Model: Methodology"
   - "Never Skip Stages Even When Told to Continue"
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 sources:
   - id: session-loop
     type: observation
@@ -22,10 +23,38 @@ sources:
     type: directive
     file: raw/notes/2026-04-12-restart-from-scratch.md
     description: "Operator gave explicit 5-step method: record requirements → research → synthesize → investigate code → suggest solutions"
+sources_added:
+  - id: probe-follow-method-carrier-2026-12-29
+    type: observation
+    file: wiki/log/2026-12-29-follow-method-of-work-carrier-probe.md
+    title: "Ground-truth probe 2026-12-29 — carrier-status refresh (openfleet upstream structural artifacts re-verified; hub run-briefs + selfdef template are the live carriers)"
+    ingested: 2026-12-29
 tags: [methodology, agent-failure, execution, circular-failure, method-of-work, lesson-learned]
 ---
 
 # Follow the Method of Work Not the Methodology Label
+
+> [!warning] Carrier-status note — 2026-12-29 (stale-knowledge refresh, layered)
+> Flagged stale by `pipeline evolve --stale`: DERIVED-FROM source 'Never Skip
+> Stages Even When Told to Continue' moved (updated 2026-12-28 via its own
+> sibling refresh). Re-verified against live ground truth (evidence log
+> [[2026-12-29-follow-method-of-work-carrier-probe|probe 2026-12-29]]):
+> **the lesson HOLDS and is strengthened.** The prescription — replace the
+> ambiguous label with a numbered method having concrete deliverables — now has
+> verified live carriers: (a) upstream OpenFleet's root CLAUDE.md (public,
+> dormant since 2026-04-22) implements it structurally — sacrosanct directive
+> section, table-form hard rules with per-rule citations, progressive disclosure
+> into `.claude/rules/`, 13 `.claude/commands/` checkpoints; (b) this hub's own
+> scheduled lanes — each evolution/research run-brief IS a numbered method of
+> work (one lane item, ordered steps, 0-error post-chain gate); (c) selfdef
+> ships a generated CLAUDE.md pipeline (`scripts/claude-code-env/templates/`).
+> Carrier rotation: April origin projects retired — OpenArms GitHub-404 and
+> deprecated per operator directive 2026-12-21 (verbatim, sacrosanct: *"it still
+> talk about openarms but that is deprecated, an old idea no longer needed"*);
+> OpenFleet dormant-but-public. The April evidence incidents below are frozen
+> historical record, retained verbatim (adding ≠ discarding); the cited OpenArms
+> `agent-directive.md` is NOT in openfleet upstream (404) — do not re-attribute.
+> All text retained; no maturity promotion.
 
 ## Summary
 
@@ -133,6 +162,7 @@ This is different from a methodology stage gate. Stage gates define WHAT is allo
 
 - DERIVED FROM: [[model-methodology|Model — Methodology]]
 - DERIVED FROM: [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]]
+- EVIDENCED BY: [[2026-12-29-follow-method-of-work-carrier-probe|Ground-truth probe 2026-12-29 — Follow the Method of Work carrier status]]
 - RELATES TO: [[always-plan-before-executing|Always Plan Before Executing]]
 - RELATES TO: [[hardcoded-instances-fail-build-frameworks-not-solutions|Hardcoded Instances Fail — Build Frameworks Not Solutions]]
 - RELATES TO: [[execution-modes-and-end-conditions|Execution Modes and End Conditions]]
@@ -142,6 +172,7 @@ This is different from a methodology stage gate. Stage gates define WHAT is allo
 
 [[model-methodology|Model — Methodology]]
 [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]]
+[[Ground-truth probe 2026-12-29 — Follow the Method of Work carrier status]]
 [[always-plan-before-executing|Always Plan Before Executing]]
 [[hardcoded-instances-fail-build-frameworks-not-solutions|Hardcoded Instances Fail — Build Frameworks Not Solutions]]
 [[execution-modes-and-end-conditions|Execution Modes and End Conditions]]

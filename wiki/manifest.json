@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-29T00:25:17.618266+00:00",
+  "generated": "2026-12-29T03:25:53.629034+00:00",
   "stats": {
-    "pages": 1438,
+    "pages": 1442,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4919,
-    "tags_unique": 4784,
+    "relationships": 4922,
+    "tags_unique": 4796,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
-      "2": 133,
+      "2": 134,
       "1": 251,
       "4": 90,
       "0": 4,
       "spine": 87
     },
     "maturity": {
-      "seed": 486,
+      "seed": 487,
       "growing": 348,
       "mature": 23
     }
@@ -25327,8 +25327,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-16",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "lesson",
         "portability",
@@ -25341,6 +25341,13 @@
         "self"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-portability-carrier-probe-2026-12-28",
+          "type": "note",
+          "file": "wiki/log/2026-12-28-machine-specific-config-portability-probe.md",
+          "title": "Ground-truth probe 2026-12-28 \u2014 fix mechanism intact (gitignore+template+setup --init), venv-less fallback verified, audit-rule scope carve-out for frozen knowledge content",
+          "ingested": "2026-12-28"
+        },
         {
           "id": "research-wiki-mcp-json",
           "type": "file",
@@ -25371,6 +25378,10 @@
         "Committed Absolute Paths Break Portability"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 fix mechanism intact, venv-less fallback verified, audit-rule carve-out"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Aspirational Declaration Produces False Confidence at Every Layer"
@@ -29563,8 +29574,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "methodology",
         "agent-failure",
@@ -29604,6 +29615,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "Never Skip Stages Even When Told to Continue"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-29 \u2014 Follow the Method of Work carrier status"
         },
         {
           "verb": "RELATES TO",
@@ -46333,6 +46348,53 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-gateway-centric-routing-carrier-probe.md",
+      "slug": "log/2026-12-28-gateway-centric-routing-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Gateway-Centric Routing: carrier-status re-verification: pattern HOLDS with a new live carrier (sovereign-gatewayd agentic path, SDD-712); OpenArms/OpenFleet instances confirmed historical (deprecated/dormant); wiki-MCP instance's '15 tools' figure drifted to 28",
+      "type": "note",
+      "domain": "tools-and-platforms",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "ground-truth-probe",
+        "hub-evolve",
+        "gateway",
+        "routing",
+        "evidence-log"
+      ],
+      "sources": [
+        {
+          "id": "probe-sovereign-gatewayd-main-rs",
+          "type": "file",
+          "file": "/home/jfortin/sovereign-os/crates/sovereign-gatewayd/src/main.rs",
+          "title": "sovereign-os crates/sovereign-gatewayd/src/main.rs \u2014 SOVEREIGN_GATEWAY_AGENTIC env doc (default OFF; \"sovereign_agentic\":true runs the ReAct loop inside the daemon, SDD-712), safety-spine env family, coat/cache envs \u2014 read at HEAD d9872b29 on 2026-12-28",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "probe-sovereign-gatewayd-layout",
+          "type": "file",
+          "file": "/home/jfortin/sovereign-os/crates/sovereign-gatewayd/src/",
+          "title": "sovereign-gatewayd src layout at HEAD d9872b29 \u2014 main.rs, agentic.rs (565 lines), http.rs, lib.rs, neural_rag.rs, model_fixture.rs",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "probe-mcp-tool-count-sibling",
+          "type": "file",
+          "file": "wiki/log/2026-12-28-mcp-integration-carrier-probe.md",
+          "title": "Sibling lane-1 probe 2026-12-28 measured 28 wiki_* functions in tools/mcp_server.py (page under refresh claimed 15)",
+          "ingested": "2026-12-28"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-28-glm-4-7-flash-hf-verification.md",
       "slug": "log/2026-12-28-glm-4-7-flash-hf-verification",
       "title": "GLM-4.7-Flash HF-API Verification + Registry Entry (2026-12-28)",
@@ -46646,6 +46708,59 @@
           "target": "Standards-by-Example"
         }
       ]
+    },
+    {
+      "path": "log/2026-12-28-machine-specific-config-portability-probe.md",
+      "slug": "log/2026-12-28-machine-specific-config-portability-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Machine-Specific Config in Version Control Is Aspirational Portability \u2014 thesis HOLDS, corrective mechanism intact (gitignore + template + setup --init generator, re-verified in live repo); new nuance: the lesson's own audit rule needs a scope carve-out for frozen knowledge content, and TOOLS.md carries the exact 'frozen count vs live code' drift the sibling MCP probe named",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "portability",
+        "machine-specific",
+        "config",
+        "mcp",
+        "absolute-paths",
+        "setup-tooling",
+        "venv",
+        "frozen-counts",
+        "carrier-probe",
+        "read-only",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-fix-mechanism-live-2026-12-28",
+          "type": "observation",
+          "file": "read-only: .gitignore, .mcp.json.template, tools/setup.py (init_self_mcp), git ls-files",
+          "description": "Live read 2026-12-28 ~02:0x UTC: the lesson's corrective mechanism is intact in the hub repo. `.mcp.json` is gitignored (.gitignore lines 40-41, comment: 'The template .mcp.json.template is tracked as reference'); `.claude/settings.local.json` also ignored; `.mcp.json.template` is tracked with `{{BRAIN_ROOT}}` placeholders; `tools/setup.py` `init_self_mcp()` generates `.mcp.json` per-machine (idempotent, resolves brain root + interpreter at setup time). `git ls-files` confirms only the template is tracked \u2014 the real file never re-entered the index after the 2026-04-16 fix."
+        },
+        {
+          "id": "probe-system-python-fallback-2026-12-28",
+          "type": "observation",
+          "file": "read-only: tools/setup.py init_self_mcp, host filesystem",
+          "description": "New nuance since April: this host has NO `.venv` (standing directive: system `python3` only, no venv bootstrapping). `init_self_mcp()` already handles this \u2014 it warns and falls back to `shutil.which('python3')` \u2014 so the portability fix survives the venv-less topology that the lesson's original Evidence 2 (`/home/jfortin/.venv/bin/python`) did not anticipate. The generator resolves whatever interpreter the machine actually has."
+        },
+        {
+          "id": "probe-audit-rule-scope-2026-12-28",
+          "type": "observation",
+          "file": "read-only: git grep -l '/home/jfortin'",
+          "description": "Applying the lesson's own Applicability audit ('grep for /home/<user> in tracked files') today hits 219 tracked files. Almost all are frozen knowledge content \u2014 raw/ ingests, wiki/log evidence logs, session docs, backlog pages quoting operator directives \u2014 which the hub's adding\u2260discarding doctrine protects verbatim, and which are EVIDENCE about machine-specific state, not runtime config that breaks a clone. Runtime-config drift found: TOOLS.md line 496 says '21 tools registered' while tools/mcp_server.py now defines 28 `wiki_*` functions (same frozen-count-vs-live-code drift as the sibling 2026-12-28 MCP Integration Architecture probe); TOOLS.md also still prescribes `.venv/bin/python` invocations that do not exist on this venv-less host. The audit rule needs the carve-out: portability applies to RUNTIME config, not to historical knowledge artifacts."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
     },
     {
       "path": "log/2026-12-28-mcp-integration-carrier-probe.md",
@@ -47287,6 +47402,69 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-follow-method-of-work-carrier-probe.md",
+      "slug": "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Follow the Method of Work Not the Methodology Label \u2014 oldest stale [lesson] (updated 2026-04-13); thesis HOLDS; carrier rotation: April evidence projects retired (OpenArms GitHub 404 per sibling probes, deprecated per sacrosanct operator directive 2026-12-21; OpenFleet upstream dormant-but-public per sibling probe), live carriers are this hub's own run-brief lanes and selfdef's CLAUDE.md template",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "openfleet",
+        "openarms",
+        "methodology",
+        "method-of-work",
+        "structural-patterns",
+        "carrier-status",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "lesson-follow-method-of-work",
+          "type": "note",
+          "file": "wiki/lessons/03_validated/methodology-process/follow-the-method-of-work-not-the-methodology-label.md",
+          "title": "Subject page of this probe \u2014 layered 2026-12-29 carrier-status banner applied",
+          "ingested": "2026-12-29"
+        },
+        {
+          "id": "probe-source-moved-2026-12-29",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (hub root, read-only)",
+          "description": "2026-12-29 ~03:3x UTC: page flagged stale because DERIVED-FROM source 'Never Skip Stages Even When Told to Continue' carries updated 2026-12-28 (that page received its own lane-1 refresh banner + probe on 2026-12-28). Stage-Gate Methodology and Methodology Framework both updated 2026-12-22. This probe covers the follow-the-method page itself, which the 2026-12-28 sibling runs did not touch."
+        },
+        {
+          "id": "probe-openfleet-structural-artifacts-2026-12-29",
+          "type": "observation",
+          "file": "https://api.github.com/repos/cyberpunk042/openfleet + raw.githubusercontent.com/cyberpunk042/openfleet/main/{CLAUDE.md,AGENTS.md,.claude/rules/,.claude/commands/} (read-only)",
+          "description": "GitHub API 2026-12-29: cyberpunk042/openfleet PUBLIC (private: false), archived: false, pushed_at 2026-04-22T22:25:21Z (dormant since April; consistent with sibling 2026-12-28 infrastructure-enforcement probe). The structural-pattern artifacts this wiki's pattern pages cite are LIVE upstream and re-measured: root CLAUDE.md 118 lines with 33 table lines and 11 heading/divider breaks, 0 numbered-list items; sacrosanct operator-directive section at top (verbatim quotes); Identity Profile table; Three Governing Principles table; 5-rule Claude-Specific Hard Rules table each with a 'Why' citation to a PO directive; progressive-disclosure delta pattern ('This is the Claude Code delta. For cross-tool universal context see AGENTS.md. For detailed rules see .claude/rules/'); .claude/rules/ contains work-mode.md + second-brain-connection.md; .claude/commands/ contains 13 command checkpoint files (audit, contribute, deploy, design, document, health, implement, predefine, review, scan, standup, triage, ux-spec). Pattern 4 (Progressive Disclosure), Pattern 5 (Command Checkpoints), Pattern 1 (Sacrosanct Section), and Pattern 2 (table-form rules) all have a verifiable upstream instance. Note: .claude/CLAUDE.md and docs/agent-directive.md \u2192 404; the directive doc cited in April OpenArms evidence (agent-directive.md, 424 lines) is NOT in openfleet upstream \u2014 it is OpenArms-era evidence and stays historical."
+        },
+        {
+          "id": "probe-live-carriers-2026-12-29",
+          "type": "observation",
+          "file": "hub run-brief ops/prompts/evolution-agent.md + ~/selfdef/scripts/claude-code-env/templates/CLAUDE.md (read-only)",
+          "description": "Two live carriers verified on ai-workstation 2026-12-29. (1) This hub's own scheduled lanes: the evolution-agent run-brief is an explicit numbered procedure (Procedure \u00a71-6: pull \u2192 survey \u2192 ONE lane item \u2192 post-chain 0-error gate \u2192 commit+push \u2192 final summary) plus an explicit one-item lane priority list \u2014 the lesson's prescribed fix (a numbered method with concrete deliverables per step) applied to an unattended agent. The 2026-12-28 never-skip-stages sibling banner already records the same discipline ('one run-brief = one lane item'). (2) selfdef ships scripts/claude-code-env/templates/CLAUDE.md + apply.sh + post-compact-reorient.sh \u2014 a generated-CLAUDE.md pipeline, i.e. the structural-pattern method is packaged as infrastructure, not prose advice."
+        },
+        {
+          "id": "probe-openarms-absent-2026-12-29",
+          "type": "observation",
+          "file": "ls ~/OpenArms + sibling probes (read-only)",
+          "description": "~/OpenArms absent; openarms GitHub 404 per sibling 2026-12-28 probes; project deprecated per operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed'. The April evidence incidents in this lesson (research-produce loop, OpenArms 451-line doc missing a mode) are frozen historical record \u2014 retained verbatim (adding \u2260 discarding), annotated not deleted."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -47628,8 +47806,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T19:13:39-0500",
-      "updated": "2026-12-28T19:13:39-0500",
+      "created": "2026-12-28T22:13:39-0500",
+      "updated": "2026-12-28T22:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49953,8 +50131,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T19:13:39-0500",
-      "updated": "2026-12-28T19:13:39-0500",
+      "created": "2026-12-28T22:13:39-0500",
+      "updated": "2026-12-28T22:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -57723,8 +57901,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-12-22",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "gateway",
         "routing",
@@ -57739,6 +57917,13 @@
         "agent-dispatch"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-gateway-routing-probe-2026-12-28",
+          "type": "note",
+          "file": "wiki/log/2026-12-28-gateway-centric-routing-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-28 (hub-evolve lane-1) \u2014 pattern HOLDS; new live carrier sovereign-gatewayd agentic path (SDD-712, HEAD d9872b29); wiki-MCP instance tool count drifted 15 \u2192 28",
+          "ingested": "2026-12-28"
+        },
         {
           "id": "note-operator-directive-2026-12-21-openarms-deprecated",
           "type": "note",
@@ -57788,6 +57973,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "OpenFleet"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 Gateway-Centric Routing carrier re-verification"
         },
         {
           "verb": "RELATES TO",
@@ -59842,6 +60031,66 @@
           "project": "selfdef",
           "path": "crates/selfdef-api/src/network.rs",
           "note": "selfdef-api network probe handler (5 components, per-request)"
+        }
+      ],
+      "layer": 2,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "runbooks/panel-live-reload.md",
+      "slug": "runbooks/panel-live-reload",
+      "title": "Operator runbook \u2014 panel live-reload (no-restart panel iteration, dev + installed box)",
+      "type": "reference",
+      "domain": "ai-agents",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "runbook",
+        "panel",
+        "live-reload",
+        "livereload",
+        "sdd-203",
+        "reload-run",
+        "livereload-broker",
+        "make-panel",
+        "systemd-drop-in",
+        "operator-dashboard",
+        "sovereign-os"
+      ],
+      "sources": [
+        {
+          "id": "sovereign-os-sdd-203",
+          "type": "internal",
+          "project": "sovereign-os",
+          "path": "docs/sdd/203-live-reload-dev-panels.md",
+          "note": "SDD-203 live-reload for the dev operator panels \u2014 status complete, last updated 2026-07-11 (commit cccf127d)"
+        },
+        {
+          "id": "sovereign-os-reload-run",
+          "type": "internal",
+          "project": "sovereign-os",
+          "path": "scripts/operator/lib/reload-run.py",
+          "note": "Self-re-exec launcher (same PID, os.execv, no kill)"
+        },
+        {
+          "id": "sovereign-os-livereload-broker",
+          "type": "internal",
+          "project": "sovereign-os",
+          "path": "scripts/operator/livereload-broker.py",
+          "note": "One fleet-wide file-watcher, SSE fan-out on loopback :8136"
+        },
+        {
+          "id": "hub-ground-truth-2026-12-28",
+          "type": "verification",
+          "project": "devops-solutions-information-hub",
+          "path": "wiki/runbooks/panel-live-reload.md",
+          "note": "Live-host verification 2026-12-28: sovereign-livereload-broker.service enabled+active; 62 systemd livereload drop-ins present; active-runtime-profile=muse-glimmer-qwen4-dual"
         }
       ],
       "layer": 2,
@@ -90781,10 +91030,10 @@
     },
     "cross-domain": {
       "page_count": 412,
-      "relationship_count": 2160
+      "relationship_count": 2162
     },
     "ai-agents": {
-      "page_count": 156,
+      "page_count": 157,
       "relationship_count": 574
     },
     "ai-models": {
@@ -90808,8 +91057,8 @@
       "relationship_count": 7
     },
     "tools-and-platforms": {
-      "page_count": 49,
-      "relationship_count": 225
+      "page_count": 50,
+      "relationship_count": 226
     },
     "ai-infrastructure": {
       "page_count": 25,
@@ -90832,7 +91081,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 248,
+      "page_count": 250,
       "relationship_count": 92
     },
     "hardware": {
@@ -91772,6 +92021,7 @@
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-12-23-routing-integration-first-week-STUB",
       "log/2026-12-26-local-vs-cloud-decision-staleness-probe",
+      "log/2026-12-28-gateway-centric-routing-carrier-probe",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "spine/goldilocks-flow",
       "spine/references/ai-model-provider-harness-decision-matrix-2026",
@@ -91793,6 +92043,7 @@
       "domains/ai-agents/orchestration/openclaw",
       "domains/tools-and-platforms/multi-channel-ai-agent-access",
       "domains/tools-and-platforms/openarms",
+      "log/2026-12-28-gateway-centric-routing-carrier-probe",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "sources/ai-agents/src-openarms-lesson-knowledge-tooling-gap",
       "sources/ai-agents/src-openarms-readme",
@@ -91836,6 +92087,7 @@
       "lessons/03_validated/tools-architecture/cli-tools-beat-mcp-for-token-efficiency",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-12-27-mcp-vs-cli-carrier-probe",
+      "log/2026-12-28-machine-specific-config-portability-probe",
       "log/2026-12-28-mcp-integration-carrier-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/user-directive-mcp-cost-analysis",
@@ -91923,6 +92175,7 @@
       "lessons/03_validated/enforcement-compliance/agent-failure-taxonomy-seven-classes-of-behavioral-failure",
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
@@ -92377,6 +92630,7 @@
       "lessons/03_validated/tools-architecture/always-plan-before-executing",
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
       "patterns/03_validated/architecture/deterministic-shell-llm-core",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "patterns/03_validated/architecture/plan-execute-review-cycle",
@@ -92461,6 +92715,7 @@
       "log/2026-12-27-cost-optimization-stack-carrier-probe",
       "log/2026-12-27-methodology-stage-extension-carrier-probe",
       "log/2026-12-28-coverage-blindness-carrier-probe",
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
       "patterns/01_drafts/agent-execution-cost-optimization-stack",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "sources/ai-agents/src-openarms-agent-behavior-failures",
@@ -93694,6 +93949,7 @@
       "log/ops/upkeep-2026-12-27",
       "log/ops/upkeep-2026-12-28",
       "runbooks/m060-mirror-export-publish-anomalies",
+      "runbooks/panel-live-reload",
       "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
       "sources/ai-models/src-m083-dflash-speculative-decoding-contract-2026-12-25",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
@@ -93863,6 +94119,7 @@
       "domains/cross-domain/methodology-framework/methodology-config-architecture",
       "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability",
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product",
+      "log/2026-12-28-machine-specific-config-portability-probe",
       "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix"
     ],
     "research-wiki": [
@@ -93887,6 +94144,7 @@
       "backlog/modules/e009-m003-skill-portability",
       "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability",
       "lessons/03_validated/tools-architecture/skill-specification-is-key-to-interoperability",
+      "log/2026-12-28-machine-specific-config-portability-probe",
       "sources/cross-domain/src-2026-04-15-directive-project-based-source-mechanism-with-git-fallback",
       "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix",
       "sources/src-markdown-guide-basic-syntax",
@@ -94469,6 +94727,7 @@
       "runbooks/metrics-ingest-lag",
       "runbooks/metrics-responder-lag",
       "runbooks/network-degraded",
+      "runbooks/panel-live-reload",
       "runbooks/perimeter-audit-log-corruption",
       "runbooks/perimeter-extension-create",
       "runbooks/perimeter-key-rotation",
@@ -95015,7 +95274,8 @@
     ],
     "venv": [
       "backlog/tasks/T031-create-ktransformers-venv",
-      "backlog/tasks/T058-create-unsloth-venv"
+      "backlog/tasks/T058-create-unsloth-venv",
+      "log/2026-12-28-machine-specific-config-portability-probe"
     ],
     "isolation": [
       "backlog/tasks/T031-create-ktransformers-venv"
@@ -97932,6 +98192,7 @@
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
+      "log/2026-12-28-machine-specific-config-portability-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
@@ -97944,6 +98205,7 @@
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -100425,10 +100687,12 @@
       "lessons/01_drafts/layer-up-over-crate-already-shipped-promotion-pattern"
     ],
     "machine-specific": [
-      "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability"
+      "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability",
+      "log/2026-12-28-machine-specific-config-portability-probe"
     ],
     "absolute-paths": [
       "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability",
+      "log/2026-12-28-machine-specific-config-portability-probe",
       "sources/cross-domain/src-2026-04-16-directive-portability-audit-and-absolute-path-fix"
     ],
     "self": [
@@ -101260,7 +101524,8 @@
       "lessons/03_validated/methodology-process/follow-the-method-of-work-not-the-methodology-label"
     ],
     "method-of-work": [
-      "lessons/03_validated/methodology-process/follow-the-method-of-work-not-the-methodology-label"
+      "lessons/03_validated/methodology-process/follow-the-method-of-work-not-the-methodology-label",
+      "log/2026-12-29-follow-method-of-work-carrier-probe"
     ],
     "composability": [
       "lessons/03_validated/methodology-process/methodology-is-a-framework-not-a-fixed-pipeline"
@@ -101417,7 +101682,8 @@
     ],
     "setup-tooling": [
       "lessons/03_validated/methodology-quality/infrastructure-must-be-reproducible-not-manual",
-      "log/2026-12-28-infrastructure-reproducible-carrier-probe"
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe",
+      "log/2026-12-28-machine-specific-config-portability-probe"
     ],
     "invisible-infrastructure": [
       "lessons/03_validated/methodology-quality/infrastructure-must-be-reproducible-not-manual"
@@ -104459,6 +104725,7 @@
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-infrastructure-reproducible-carrier-probe",
+      "log/2026-12-28-machine-specific-config-portability-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
@@ -104472,6 +104739,7 @@
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -104512,12 +104780,14 @@
       "log/2026-12-27-stage-gate-operational-carrier-probe",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "log/2026-12-28-coverage-blindness-carrier-probe",
+      "log/2026-12-28-gateway-centric-routing-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
+      "log/2026-12-28-machine-specific-config-portability-probe",
       "log/2026-12-28-mcp-integration-carrier-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
@@ -104531,7 +104801,8 @@
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
-      "log/2026-12-28-wiki-maintenance-carrier-probe"
+      "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-follow-method-of-work-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -104548,12 +104819,14 @@
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-infrastructure-reproducible-carrier-probe",
+      "log/2026-12-28-machine-specific-config-portability-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-quality-failure-prevention-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
-      "log/2026-12-28-wiki-maintenance-carrier-probe"
+      "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-follow-method-of-work-carrier-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -104714,6 +104987,7 @@
       "log/2026-12-27-per-role-command-design-carrier-probe",
       "log/2026-12-27-polling-vs-event-driven-carrier-probe",
       "log/2026-12-28-infrastructure-reproducible-carrier-probe",
+      "log/2026-12-28-machine-specific-config-portability-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe"
     ],
@@ -104758,6 +105032,7 @@
       "log/2026-12-28-ark-cortex-v3-hf-verification",
       "log/2026-12-28-arkcompact-qwen4-hf-verification",
       "log/2026-12-28-bitnet-70b-aspirational-confirmation",
+      "log/2026-12-28-gateway-centric-routing-carrier-probe",
       "log/2026-12-28-glm-4-7-flash-hf-verification",
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
@@ -104824,6 +105099,7 @@
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-infrastructure-reproducible-carrier-probe",
+      "log/2026-12-28-machine-specific-config-portability-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
@@ -104835,6 +105111,12 @@
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe"
+    ],
+    "ground-truth-probe": [
+      "log/2026-12-28-gateway-centric-routing-carrier-probe",
+      "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
+      "log/2026-12-28-llm-maintained-wikis-carrier-probe",
+      "log/2026-12-28-mcp-integration-carrier-probe"
     ],
     "glm": [
       "log/2026-12-28-glm-4-7-flash-hf-verification",
@@ -104877,11 +105159,6 @@
     "bare-metal": [
       "log/2026-12-28-infrastructure-reproducible-carrier-probe"
     ],
-    "ground-truth-probe": [
-      "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
-      "log/2026-12-28-llm-maintained-wikis-carrier-probe",
-      "log/2026-12-28-mcp-integration-carrier-probe"
-    ],
     "meta-domain": [
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe"
     ],
@@ -104890,6 +105167,9 @@
     ],
     "wiki-standards": [
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe"
+    ],
+    "frozen-counts": [
+      "log/2026-12-28-machine-specific-config-portability-probe"
     ],
     "implementation-claims": [
       "log/2026-12-28-mcp-integration-carrier-probe"
@@ -104938,6 +105218,16 @@
     ],
     "hub-mindset": [
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
+    ],
+    "structural-patterns": [
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "patterns/03_validated/knowledge/claude-md-structural-patterns"
+    ],
+    "carrier-status": [
+      "log/2026-12-29-follow-method-of-work-carrier-probe"
+    ],
+    "2026-12-29": [
+      "log/2026-12-29-follow-method-of-work-carrier-probe"
     ],
     "archived": [
       "log/archived/agent-directive-original"
@@ -106374,9 +106664,6 @@
     "agent-fleet": [
       "patterns/03_validated/enforcement/three-lines-of-defense-immune-system-for-agent-quality"
     ],
-    "structural-patterns": [
-      "patterns/03_validated/knowledge/claude-md-structural-patterns"
-    ],
     "formatting": [
       "patterns/03_validated/knowledge/claude-md-structural-patterns",
       "sources/obsidian-notebooklm/src-obsidian-basic-formatting-syntax",
@@ -106622,6 +106909,33 @@
     "sdd-026": [
       "runbooks/network-degraded",
       "runbooks/storage-degraded"
+    ],
+    "panel": [
+      "runbooks/panel-live-reload"
+    ],
+    "live-reload": [
+      "runbooks/panel-live-reload"
+    ],
+    "livereload": [
+      "runbooks/panel-live-reload"
+    ],
+    "sdd-203": [
+      "runbooks/panel-live-reload"
+    ],
+    "reload-run": [
+      "runbooks/panel-live-reload"
+    ],
+    "livereload-broker": [
+      "runbooks/panel-live-reload"
+    ],
+    "make-panel": [
+      "runbooks/panel-live-reload"
+    ],
+    "systemd-drop-in": [
+      "runbooks/panel-live-reload"
+    ],
+    "operator-dashboard": [
+      "runbooks/panel-live-reload"
     ],
     "core-law": [
       "runbooks/peace-machine-and-core-law-doctrine-citation-index",
@@ -114661,6 +114975,12 @@
       ]
     },
     {
+      "target": "Ground-truth probe 2026-12-28 \u2014 Gateway-Centric Routing carrier re-verification",
+      "referenced_by": [
+        "Gateway-Centric Routing"
+      ]
+    },
+    {
       "target": "Ground-truth probe 2026-12-28 \u2014 Infrastructure Enforcement carrier status",
       "referenced_by": [
         "Infrastructure Enforcement Proves Instructions Fail"
@@ -114709,6 +115029,12 @@
       ]
     },
     {
+      "target": "Ground-truth probe 2026-12-28 \u2014 fix mechanism intact, venv-less fallback verified, audit-rule carve-out",
+      "referenced_by": [
+        "Machine-Specific Config in Version Control Is Aspirational Portability"
+      ]
+    },
+    {
       "target": "Ground-truth probe 2026-12-28 \u2014 harness-ownership convergence, live carriers",
       "referenced_by": [
         "Harness Ownership Converges Independently Across Projects"
@@ -114737,6 +115063,12 @@
       "target": "Ground-truth probe 2026-12-28 \u2014 setup.py intact, no manual drift, hub lanes are the live carrier",
       "referenced_by": [
         "Infrastructure Must Be Reproducible, Not Manual"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-29 \u2014 Follow the Method of Work carrier status",
+      "referenced_by": [
+        "Follow the Method of Work Not the Methodology Label"
       ]
     },
     {
