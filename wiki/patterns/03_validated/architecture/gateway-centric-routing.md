@@ -18,8 +18,14 @@ instances:
   - {'page': 'Research Pipeline Orchestration', 'context': 'Wiki MCP server (tools/mcp_server.py, 15 tools) acts as a gateway: any Claude Code conversation or OpenArms agent connects once to the MCP server and gains access to all wiki operations. Tools are discoverable through the gateway without per-tool configuration.'}
   - {'page': 'OpenFleet', 'context': "OpenFleet's deterministic orchestrator acts as the task routing gateway: all PO directives enter via the orchestrator, which evaluates readiness, security, budget, and agent availability before dispatching to the appropriate agent. No agent receives work except through the gateway."}
 created: 2026-04-08
-updated: 2026-12-22
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
+  - id: note-hub-evolve-gateway-routing-probe-2026-12-28
+    type: note
+    file: wiki/log/2026-12-28-gateway-centric-routing-carrier-probe.md
+    title: "Ground-truth probe 2026-12-28 (hub-evolve lane-1) — pattern HOLDS; new live carrier sovereign-gatewayd agentic path (SDD-712, HEAD d9872b29); wiki-MCP instance tool count drifted 15 → 28"
+    ingested: 2026-12-28
   - id: note-operator-directive-2026-12-21-openarms-deprecated
     type: note
     file: raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md
@@ -53,6 +59,24 @@ tags: [gateway, routing, single-control-plane, multi-channel, orchestration, ope
 > sovereign-os (channels, sessions, cron, and tool dispatch all route through one
 > gateway). Live ecosystem anchors: sovereign-os + selfdef — see
 > [[ecosystem/_index|Ecosystem index]] and [[openarms|OpenArms (deprecated)]].
+
+> [!info] Carrier-status refresh — 2026-12-28 (layered annotation)
+> Lane-1 stale-knowledge refresh (`pipeline evolve --stale`: DERIVED-FROM
+> sources OpenClaw 2026-12-24, OpenFleet 2026-12-25 both moved). Read-only
+> probe: [[2026-12-28-gateway-centric-routing-carrier-probe|gateway-centric
+> routing carrier probe (evidence log)]]. Findings: (1) **new live carrier**
+> — sovereign-os `sovereign-gatewayd` now hosts a server-side agentic path
+> (SDD-712: `"sovereign_agentic":true` runs the ReAct loop inside the daemon,
+> env `SOVEREIGN_GATEWAY_AGENTIC`, default OFF; verified at HEAD d9872b29,
+> `crates/sovereign-gatewayd/src/agentic.rs` 565 lines + safety-spine env
+> family) — the gateway now routes AND executes centrally, strengthening the
+> pattern's central-control-plane claim; (2) OpenFleet instance is
+> historical-upstream (dormant per 2026-12-25/26 sibling banners), OpenArms
+> historical-deprecated (banner above, unchanged); (3) the Wiki MCP Server
+> instance's frozen "15 tools" figure has drifted to **28 `wiki_*` functions**
+> in `tools/mcp_server.py` (sibling 2026-12-28 MCP probe), and no MCP
+> consumer is registered on ai-workstation — live executors use the pipeline
+> CLI. April-era instance prose retained verbatim (adding ≠ discarding).
 
 ## Summary
 
@@ -142,6 +166,7 @@ Avoid Gateway-Centric Routing when:
 - DERIVED FROM: [[openarms|OpenArms]]
 - DERIVED FROM: [[openclaw|OpenClaw]]
 - DERIVED FROM: [[openfleet|OpenFleet]]
+- EVIDENCED BY: [[2026-12-28-gateway-centric-routing-carrier-probe|Ground-truth probe 2026-12-28 — Gateway-Centric Routing carrier re-verification]]
 - RELATES TO: [[mcp-integration-architecture|MCP Integration Architecture]]
 - RELATES TO: [[multi-channel-ai-agent-access|Multi-Channel AI Agent Access]]
 - RELATES TO: [[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]
@@ -155,6 +180,7 @@ Avoid Gateway-Centric Routing when:
 [[openarms|OpenArms]]
 [[openclaw|OpenClaw]]
 [[openfleet|OpenFleet]]
+[[Ground-truth probe 2026-12-28 — Gateway-Centric Routing carrier re-verification]]
 [[mcp-integration-architecture|MCP Integration Architecture]]
 [[multi-channel-ai-agent-access|Multi-Channel AI Agent Access]]
 [[deterministic-shell-llm-core|Deterministic Shell, LLM Core]]
