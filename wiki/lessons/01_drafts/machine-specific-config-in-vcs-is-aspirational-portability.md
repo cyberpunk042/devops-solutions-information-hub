@@ -14,8 +14,14 @@ derived_from:
   - "Infrastructure Must Be Reproducible, Not Manual"
   - "Infrastructure Over Instructions for Process Enforcement"
 created: 2026-04-16
-updated: 2026-04-22
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
+  - id: note-hub-evolve-portability-carrier-probe-2026-12-28
+    type: note
+    file: wiki/log/2026-12-28-machine-specific-config-portability-probe.md
+    title: "Ground-truth probe 2026-12-28 — fix mechanism intact (gitignore+template+setup --init), venv-less fallback verified, audit-rule scope carve-out for frozen knowledge content"
+    ingested: 2026-12-28
   - id: research-wiki-mcp-json
     type: file
     file: .mcp.json.template
@@ -31,6 +37,28 @@ tags: [lesson, portability, machine-specific, config, absolute-paths, mcp, aspir
 ---
 
 # Machine-Specific Config in Version Control Is Aspirational Portability
+
+> [!warning] Carrier-status refresh — 2026-12-28 (evolution-agent, stale-knowledge sweep)
+> Thesis HOLDS and the prescribed fix is verified intact in the live repo —
+> read-only probe evidence: [[2026-12-28-machine-specific-config-portability-probe|Ground-truth
+> probe 2026-12-28]]. Flagged stale by `pipeline evolve --stale` (DERIVED-FROM
+> source Infrastructure Must Be Reproducible, Not Manual moved 2026-12-28). Three
+> notes, all April text below retained verbatim (adding ≠ discarding):
+>
+> 1. **The fix never broke.** `.mcp.json` is gitignored, only the
+>    `{{BRAIN_ROOT}}`-placeholder template is tracked, and
+>    `python3 -m tools.setup --init` regenerates the real file per-machine;
+>    `git ls-files` confirms the real file never re-entered the index.
+> 2. **The venv-less topology is handled.** This host runs system `python3` with no
+>    `.venv`; `init_self_mcp()` already falls back to `shutil.which("python3")`, so
+>    the portability claim survives where the original incident's venv path could
+>    never exist.
+> 3. **Audit-rule scope carve-out.** The Applicability grep ('audit tracked files
+>    for /home/<user>') now hits 219 tracked files — nearly all frozen knowledge
+>    content (raw ingests, evidence logs, verbatim directive quotes) that is
+>    *evidence about* machine-specific state, protected by adding≠discarding and
+>    read by no runtime. The rule scopes to **runtime config**; historical
+>    knowledge artifacts are annotated, never scrubbed.
 
 ## Summary
 
@@ -156,6 +184,7 @@ For any project with this issue, the pattern is:
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-28-machine-specific-config-portability-probe|Ground-truth probe 2026-12-28 — fix mechanism intact, venv-less fallback verified, audit-rule carve-out]]
 - DERIVED FROM: [[aspirational-declaration-without-enforcement|Aspirational Declaration Produces False Confidence at Every Layer]]
 - BUILDS ON: [[infrastructure-over-instructions-for-process-enforcement|Principle — Infrastructure Over Instructions]]
 - RELATES TO: [[infrastructure-must-be-reproducible-not-manual|Infrastructure Must Be Reproducible, Not Manual]]
@@ -167,6 +196,7 @@ For any project with this issue, the pattern is:
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-28 — fix mechanism intact, venv-less fallback verified, audit-rule carve-out]]
 [[aspirational-declaration-without-enforcement|Aspirational Declaration Produces False Confidence at Every Layer]]
 [[Principle — Infrastructure Over Instructions]]
 [[infrastructure-must-be-reproducible-not-manual|Infrastructure Must Be Reproducible, Not Manual]]
