@@ -17,8 +17,13 @@ depends_on:
   - T071                                  # need the schema before authoring the instance
 confidence: high
 created: 2026-05-09
-updated: "2026-12-23"
+updated: "2026-12-29"
 sources:
+  - id: t075-revalidation-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-t075-profile-revalidation.md
+    title: "Ground-truth re-validation 2026-12-29 — 2026-12-23 banner verdict holds unchanged (CR/PS/RGP PASS; CK v3 same 4 gate failures)"
+    description: "Read-only re-gate of all four live .assistant/ Profiles against schema v1 (system python3 + yaml.safe_load, 2026-12-29): verdict identical to the 2026-12-23 banner; no live Profile mutated; T075 stays draft."
   - id: parent-module
     type: wiki
     file: wiki/backlog/modules/e024-m003-assistant-profile-canonical-example.md
@@ -68,6 +73,16 @@ tags: [task, "T075", opt-second-brain, per-project-assistant-profile, canonical-
 >
 > Task `status` stays `draft` (promotion is operator-territory). This banner is additive —
 > no historical content was removed.
+
+> [!note] **Re-validation — 2026-12-29 (evolution-agent, unattended)** — All four findings
+> above were re-validated read-only against the live `.assistant/` Profiles and schema v1
+> (system python3 + yaml.safe_load): CR v3 / PS v3 / RGP v4 still PASS all gates; CK v3
+> still FAILS the same four required subfield gates (action_surface.escalation_triggers,
+> model_routing.preferences, model_routing.cost_ceilings,
+> success_criteria.observable_outcomes). The verdict is unchanged and T075 stays `draft` —
+> the remaining work (CK v3→v4 conforming migration) is operator-territory per the
+> schema's versioning policy. Evidence log:
+> `wiki/log/2026-12-29-t075-profile-revalidation.md`. No live Profile was mutated.
 
 ## Summary
 

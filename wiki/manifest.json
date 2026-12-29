@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T13:10:43.165446+00:00",
+  "generated": "2026-12-29T13:55:58.320217+00:00",
   "stats": {
-    "pages": 1458,
+    "pages": 1459,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4938,
-    "tags_unique": 4810,
+    "relationships": 4941,
+    "tags_unique": 4814,
     "layers": {
       "3": 9,
       "5": 40,
@@ -8226,7 +8226,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "last_reviewed": "",
       "tags": [
         "task",
@@ -8238,6 +8238,13 @@
         "draft"
       ],
       "sources": [
+        {
+          "id": "t075-revalidation-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-t075-profile-revalidation.md",
+          "title": "Ground-truth re-validation 2026-12-29 \u2014 2026-12-23 banner verdict holds unchanged (CR/PS/RGP PASS; CK v3 same 4 gate failures)",
+          "description": "Read-only re-gate of all four live .assistant/ Profiles against schema v1 (system python3 + yaml.safe_load, 2026-12-29): verdict identical to the 2026-12-23 banner; no live Profile mutated; T075 stays draft."
+        },
         {
           "id": "parent-module",
           "type": "wiki",
@@ -48034,6 +48041,64 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-t075-profile-revalidation.md",
+      "slug": "log/2026-12-29-t075-profile-revalidation",
+      "title": "Ground-truth re-validation 2026-12-29 \u2014 T075 reconciliation: four live .assistant/ Profiles re-gated against schema v1 (CR/PS/RGP PASS, CK FAILS same 4 gates); canonical example = existing fourfold, not a fifth profile",
+      "type": "note",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "e024",
+        "t075",
+        "assistant-profile",
+        "schema-v1",
+        "gate-validation",
+        "reconciliation",
+        "evolution-agent",
+        "2026-12-29"
+      ],
+      "sources": [
+        {
+          "id": "t075-banner-2026-12-23",
+          "type": "wiki",
+          "file": "wiki/backlog/tasks/T075-author-assistant-profile-canonical-example.md",
+          "description": "The 2026-12-23 dated status banner whose findings this run re-validates (4 CK gate failures; canonical-examples-already-exist verdict; remediation = human-reviewed migration)."
+        },
+        {
+          "id": "revalidation-gate-run-2026-12-29",
+          "type": "observation",
+          "file": ".assistant/{continuous-research,pipeline-synthesis,circular-knowledge,root-ghostproxy-rollout}.yaml + wiki/config/assistant-profile-schema.yaml",
+          "description": "System python3 + yaml.safe_load re-gate 2026-12-29 ~14:0x UTC against schema v1 required top-level fields + 6 sections + section-required subfields + forbidden-field check. Results identical to the 2026-12-23 banner: CR v3 / PS v3 / RGP v4 PASS all gates; CK v3 FAILS the same four required subfield gates (action_surface.escalation_triggers, model_routing.preferences, model_routing.cost_ceilings, success_criteria.observable_outcomes)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "T075 profile re-validation 2026-12-29"
+      ],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "T075 \u2014 Author this project Second-Brain Assistant Profile"
+        },
+        {
+          "verb": "EVIDENCES",
+          "target": "E024-M003 \u2014 this project Profile (canonical example)"
+        },
+        {
+          "verb": "CONSULTS",
+          "target": "Assistant Profile Schema v1"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-29-three-classes-carrier-probe.md",
       "slug": "log/2026-12-29-three-classes-carrier-probe",
       "title": "Evidence Log \u2014 Three Classes of Methodology Output Carrier Probe (2026-12-29)",
@@ -48502,8 +48567,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T07:58:39-0500",
-      "updated": "2026-12-29T07:58:39-0500",
+      "created": "2026-12-29T08:43:39-0500",
+      "updated": "2026-12-29T08:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50874,8 +50939,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T07:58:39-0500",
-      "updated": "2026-12-29T07:58:39-0500",
+      "created": "2026-12-29T08:43:39-0500",
+      "updated": "2026-12-29T08:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -91867,8 +91932,8 @@
       "relationship_count": 643
     },
     "cross-domain": {
-      "page_count": 416,
-      "relationship_count": 2173
+      "page_count": 417,
+      "relationship_count": 2176
     },
     "ai-agents": {
       "page_count": 157,
@@ -93181,6 +93246,7 @@
     ],
     "assistant-profile": [
       "backlog/epics/milestone-v2/e024-per-project-assistant-configurations-to-capture-programmatic-credit-and-enable-ecosystem-spawn",
+      "log/2026-12-29-t075-profile-revalidation",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes"
     ],
     "openclaw": [
@@ -96252,6 +96318,7 @@
     "e024": [
       "backlog/tasks/T072-author-profile-template",
       "log/2026-12-29-t072-profile-template-delivery",
+      "log/2026-12-29-t075-profile-revalidation",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface"
@@ -96269,6 +96336,7 @@
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
+      "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
@@ -99098,6 +99166,7 @@
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
@@ -105652,6 +105721,7 @@
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-t072-profile-template-delivery",
+      "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "spine/references/model-weights-manifest"
@@ -105720,6 +105790,7 @@
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "staleness-probe": [
@@ -106213,6 +106284,18 @@
     ],
     "t072": [
       "log/2026-12-29-t072-profile-template-delivery"
+    ],
+    "t075": [
+      "log/2026-12-29-t075-profile-revalidation"
+    ],
+    "schema-v1": [
+      "log/2026-12-29-t075-profile-revalidation"
+    ],
+    "gate-validation": [
+      "log/2026-12-29-t075-profile-revalidation"
+    ],
+    "reconciliation": [
+      "log/2026-12-29-t075-profile-revalidation"
     ],
     "three-classes": [
       "log/2026-12-29-three-classes-carrier-probe"
@@ -114670,6 +114753,12 @@
       ]
     },
     {
+      "target": "Assistant Profile Schema v1",
+      "referenced_by": [
+        "Ground-truth re-validation 2026-12-29 \u2014 T075 reconciliation: four live .assistant/ Profiles re-gated against schema v1 (CR/PS/RGP PASS, CK FAILS same 4 gates); canonical example = existing fourfold, not a fifth profile"
+      ]
+    },
+    {
       "target": "Automation Is the Bridge Between Knowledge and Action",
       "referenced_by": [
         "Synthesis \u2014 Ecosystem Connections & Automation Vision, plus Integration Vision & Service Architecture (2026-04-08 founding directives)"
@@ -115495,7 +115584,8 @@
     {
       "target": "E024-M003 \u2014 this project Profile",
       "referenced_by": [
-        "T075 \u2014 Author this project Second-Brain Assistant Profile per M002 schema (canonical tailored example)"
+        "T075 \u2014 Author this project Second-Brain Assistant Profile per M002 schema (canonical tailored example)",
+        "Ground-truth re-validation 2026-12-29 \u2014 T075 reconciliation: four live .assistant/ Profiles re-gated against schema v1 (CR/PS/RGP PASS, CK FAILS same 4 gates); canonical example = existing fourfold, not a fifth profile"
       ]
     },
     {
@@ -119094,6 +119184,12 @@
       "target": "T075",
       "referenced_by": [
         "T071 \u2014 Author Per-Project Assistant Profile schema formal definition (YAML schema for the 6 sections)"
+      ]
+    },
+    {
+      "target": "T075 \u2014 Author this project Second-Brain Assistant Profile",
+      "referenced_by": [
+        "Ground-truth re-validation 2026-12-29 \u2014 T075 reconciliation: four live .assistant/ Profiles re-gated against schema v1 (CR/PS/RGP PASS, CK FAILS same 4 gates); canonical example = existing fourfold, not a fifth profile"
       ]
     },
     {
