@@ -1290,3 +1290,29 @@ models:
     confidence: high
     context_window: 131072
     notes: "HF-API verified 2026-12-28 (hub-evolve lane-5): repo mistralai/Mistral-Large-Instruct-2411 live, sha d1490ce9ce24d80866a4d7269f1b67fc0c07829f, license:other, ~13K downloads / 277 likes, lastModified 2026-11-24. Config MistralForCausalLM, 123B params, 128K ctx. The sovereign-os catalog (§18.2/§18.3 DeepSeek-V3-Quant and DeepSeek-R1-Distill-Llama-70B-FP16 operator notes) and the operator's 2026-07-02 handwritten routing catalog both name this model as the real base for ternary quantization targets (mistral-large-ternary-80b). Status real = upstream existence only; no vault copy, no group/profile bindings, no serving recommendation; runtime qualification stays with the operator."
+  - id: bitnet-b1.58-3b
+    name: "BitNet-b1.58-3B (1bitLLM reproduction)"
+    family: bitnet
+    params: "3B"
+    quantization: bitnet-1.58
+    roles: [chat, agent, general]
+    tiers: [cpu, rtx-4090]
+    source: "https://huggingface.co/1bitLLM/bitnet_b1_58-3B"
+    base_model: null
+    status: real
+    confidence: high
+    context_window: 2048
+    notes: "HF-API verified 2026-12-29 (hub-evolve lane-5, sovereign-os catalog diff closure): repo 1bitLLM/bitnet_b1_58-3B live, sha af89e318, mit, 264 likes / ~450 dl, created + lastModified 2024-03-29. Config BitnetForCausalLM (hidden 3200, 26 layers, weight_bits 1, 2048 ctx) — a genuine BitNet b1.58 reproduction (arxiv 2402.17764, RedPajama 100B tokens), distinct from the microsoft canonical 2B-4T (arxiv 2504.12285). Sovereign-os catalog id BitNet-b1.58-3B (pulse tier, bitnet.cpp engine, §18.1 ultra-sovereign-efficiency conductor) is status aspirational with closest_real_alternative microsoft/bitnet-b1.58-2B-4T ('No 3B BitNet release on HF as of L0 ingest') — that note is now partially stale: a real 3B BitNet-architecture artifact exists, just not from microsoft. The 1bitLLM line tops out here (large ~700M / xl 2-shard; no 13B): BitNet-b1.58-13B stays a true upstream-absent target. GGUF quantizations exist (kousw/bitnet_b1_58-3B_quantized, TechxGenus/bitnet_b1_58-3B-Coder) — family context only. Status real = upstream existence only; no vault copy, no profile binding, no serving recommendation."
+  - id: qwen-32b-ternary-quant
+    name: "Qwen-32B-Ternary-Quant (AWQ substitute)"
+    family: qwen
+    params: "32B"
+    quantization: int4
+    roles: [chat, coding, general]
+    tiers: [rtx-4090, rtx-pro]
+    source: "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-AWQ"
+    base_model: "Qwen/Qwen2.5-32B"
+    status: real
+    confidence: high
+    context_window: 32768
+    notes: "HF-API verified 2026-12-29 (hub-evolve lane-5, sovereign-os catalog diff closure): the sovereign-os catalog entry Qwen-32B-Ternary-Quant (logic tier, vllm-vulkan, §18.2 high-concurrency-burst translator_01) is itself status aspirational — 'No ternary-quantized 32B Qwen on HF; AWQ 4-bit is the operator substitute' — and that substitute is now registered as a real artifact: Qwen/Qwen2.5-32B-Instruct-AWQ live, sha 5c7cb76a, apache-2.0, ~580K downloads / 103 likes, lastModified 2024-10-09. int4 = the registry's coarse weight class for AWQ. Composes with the existing qwen25-32b-trit-uniform entry (same Qwen/Qwen2.5-32B base, ternary target, still unverified). ~24 GiB min VRAM per the sovereign-os operator note (vllm-vulkan, RTX 4090 compatible). Status real = upstream existence of the substitute only; no vault copy, no profile binding, no serving recommendation."

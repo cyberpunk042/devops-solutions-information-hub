@@ -926,3 +926,63 @@ Changes (layered, dated):
 - Generated JSON regenerated via `python3 -m tools.model_catalog export`.
 
 `validate_model_catalog`: PASS, referential integrity clean. Post chain PASS.
+
+## 2026-12-29 (hub-evolve lane-5, seventh pass) — BitNet-b1.58-3B + Qwen-32B-ternary AWQ substitute registered (sovereign-os catalog diff closure)
+
+HF-API direct probes (Rule 5/6, system curl/python3, 2026-12-29 ~15:5x EST).
+Scope: close the last sovereign-os catalog entries whose "closest real
+alternative" is itself a real, registerable HF artifact (per the 2026-12-28
+sixth-pass precedent: register upstream existence, leave sovereign-os-side
+qualification to the operator).
+
+1. **BitNet-b1.58-3B** — sovereign-os catalog §18.1 (pulse tier, bitnet.cpp)
+   is `status: aspirational` with note "No 3B BitNet release on HF as of L0
+   ingest. Operator substitutes the real 2B-4T variant." That note is now
+   partially stale: a genuine BitNet-architecture 3B exists on HF —
+   repo `1bitLLM/bitnet_b1_58-3B` live, sha `af89e318d78a70802061246bf037199d2fb97020`,
+   mit, 264 likes / ~450 dl, created+lastModified 2024-03-29. config.json:
+   BitnetForCausalLM, hidden 3200 / 26 layers / weight_bits 1 / 2048 ctx —
+   a reproduction of arxiv 2402.17764 (RedPajama 100B tokens), distinct from
+   microsoft's canonical bitnet-b1.58-2B-4T (arxiv 2504.12285). The 1bitLLM
+   line tops out at ~700M (large) / xl 2-shard — no 13B: **BitNet-b1.58-13B
+   stays a true upstream-absent target** (HF search: microsoft author line
+   ships only 2B-4T flavors + bitnet-embedding + VibeVoice-ASR-BitNet).
+
+2. **Qwen-32B-Ternary-Quant** — sovereign-os catalog §18.2 (logic tier,
+   vllm-vulkan) is `status: aspirational`, "No ternary-quantized 32B Qwen on
+   HF; AWQ 4-bit is the operator substitute." The substitute
+   `Qwen/Qwen2.5-32B-Instruct-AWQ` verified live: sha `5c7cb76a268fc6cfbb9c4777eb24ba6e27f9ee6c`,
+   apache-2.0, ~580K downloads / 103 likes, lastModified 2024-10-09.
+   Registered as hub entry `qwen-32b-ternary-quant` (int4 = coarse class for
+   AWQ), composing with the existing unverified `qwen25-32b-trit-uniform`
+   target on the same base.
+
+Both: `status: real` = upstream existence only; no vault copy, no group/profile
+bindings, no serving recommendation; the sovereign-os-side status flips
+(aspirational→qualified) stay with the operator; no maturity promotion.
+
+**Registry hygiene note (search-before-hedging):** the sovereign-os catalog
+ships several ids whose hub coverage was previously ambiguous in normalized-id
+diffs — confirmed COVERED this pass by source URL: `Qwen4-35B-A3B-Q8_0` +
+`Qwen4-35B-A3B-UD-Q4_K_XL` (→ qwen4-35b-a3b-gguf), `Qwen3-Coder-32B-Instruct`
+(→ qwen3-coder-30b-a3b-instruct), `Qwen3.6-27B-{Dense,Coder}` +
+`GGML-Qwen3.6-27B-Coder` (→ qwen36-27b-line trio entry), `Qwen3.8-27B-{Q4_K_M,Q8_0}`
+(→ qwen38-27b-gguf), `Qwen3-Coder-Next-Q6_K` (→ qwen3-coder-next-gguf),
+`Gemma4-31B-BF16` (→ gemma-4-31b-bf16-gguf), `Prism-Ternary-Bonsai-8B`
+(→ prism-ml-ternary-bonsai-8b), `BAAI-bge-m3` / `BAAI-bge-reranker-v2-m3`
+(exist as bge-m3 / bge-reranker-v2-m3), `DeepSeek-R1-Distill-Llama-70B-Q4_K_M`
+(→ deepseek-r1-distill-llama-70b-gguf-q4), `DeepSeek-V3-Quant` (→ deepseek-v3-fp8).
+Re-verified live in passing: ggml-org/Qwen3.8-27B-GGUF sha 04022f64 unchanged
+(~1.22M dl), Qwen/Qwen3.6-27B sha 1cda14dd (~916K dl), Qwen/Qwen3.6-27B-FP8
+sha a56219b8 (~701K dl), ggml-org/Qwen3.6-27B-GGUF sha 2a220fd6 (~115K dl),
+Qwen/Qwen3-Coder-30B-A3B-Instruct sha b2cff646 (~1.30M dl),
+Qwen/Qwen3-Coder-Next-GGUF sha b82fb738 (~80K dl), unsloth/gemma-4-31B-it-GGUF
+sha c1ac76e9 (~1.26M dl), unsloth/Qwen4-35B-A3B-GGUF (~48.9M dl). All shas
+match prior passes — no drift.
+
+Changes (layered, dated):
+- TWO new `models.yaml` entries appended (status real, confidence high):
+  `bitnet-b1.58-3b`, `qwen-32b-ternary-quant`. Registry now **105 models ·
+  67 real · 11 unverified · 27 aspirational · 12 profiles**.
+
+`validate_model_catalog`: see run output. Post chain: see run output.
