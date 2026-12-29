@@ -10,8 +10,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-11
-updated: 2026-04-13
+updated: 2026-12-29
 sources:
+  - id: probe-methodology-evolution-history-2026-12-29
+    type: note
+    file: wiki/log/2026-12-29-methodology-evolution-history-carrier-probe.md
+    title: "Ground-truth probe 2026-12-29 — timeline carrier re-verification; roster frozen historical, v1.0 structure holds with rotated counts"
+    ingested: 2026-12-29
   - id: openarms-evolution
     type: file
     file: wiki/ecosystem/project_profiles/openarms/identity-profile.md
@@ -23,6 +28,26 @@ tags: [evolution, methodology, history, stage-gate, enforcement]
 ---
 
 # Evolution — Methodology System
+
+> [!warning] Ecosystem-membership note — 2026-12-29 (evolution-agent lane-1 sweep)
+> This page's timeline (2026-04-01 → 04-11) is narrated around **OpenArms**
+> v1→v9. OpenArms is **deprecated** per operator directive 2026-12-21
+> (verbatim, `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth re-probed 2026-12-29: `~/OpenArms`, `~/openfleet`,
+> `~/AICP`, `~/devops-control-plane` all absent from this host; `~/selfdef`
+> present. The timeline is **frozen historical evidence** — valid as the
+> journey record, not as current ecosystem membership. The "Current State"
+> section below is April-frozen: the methodology engine v1.0 structure HOLDS
+> with rotated counts (9 models / 5 stages unchanged; domain profiles 3 → **4**
+> with knowledge; 17 page types → **19** schema types / 22 template files;
+> new methodology-profiles/ + sdlc-profiles/ composition layers). The
+> "OpenArms consuming the generic base" frontier is moot — live consumer
+> anchors are **sovereign-os + selfdef**. Evidence:
+> [[2026-12-29-methodology-evolution-history-carrier-probe|Ground-truth probe
+> 2026-12-29]]. All April text retained verbatim (adding ≠ discarding); no
+> maturity promotion.
+
 ## Summary
 
 How the methodology system evolved from prose instructions to infrastructure-enforced stage gates. Tracks the journey from OpenArms v1 (manual rules) through v9 (14 enforcement scripts + 4 hooks) and the research wiki's formalization into a portable methodology engine with artifact chains, domain profiles, and structural compliance patterns.
@@ -92,6 +117,7 @@ The methodology system is at v1.0 — first complete version with:
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-29-methodology-evolution-history-carrier-probe|Ground-truth probe 2026-12-29 — methodology-evolution timeline carrier re-verification]]
 - BUILDS ON: [[model-methodology|Model — Methodology]]
 - BUILDS ON: [[stage-gate-methodology|Stage-Gate Methodology]]
 - RELATES TO: [[methodology-evolution-protocol|Methodology Evolution Protocol]]
@@ -100,10 +126,12 @@ The methodology system is at v1.0 — first complete version with:
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-29 — methodology-evolution timeline carrier re-verification]]
 [[model-methodology|Model — Methodology]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
 [[methodology-evolution-protocol|Methodology Evolution Protocol]]
 [[model-methodology-standards|Methodology Standards — What Good Execution Looks Like]]
 [[super-model|Super-Model — Research Wiki as Ecosystem Intelligence Hub]]
+[[2026-12-29-methodology-evolution-history-carrier-probe|Ground-truth probe 2026-12-29 (hub-evolve) — Methodology-evolution timeline carrier re-verification: April OpenArms roster frozen historical (sister repos absent, OpenArms deprecated per sacrosanct 2026-12-21 directive); the four April-era 'next frontiers' verified against live hub config — methodology engine v1.0 structure HOLDS with rotated counts (9 models / 5 stages, 4 domain profiles not 3, 19 schema types not 17, 22 template files); zero body text deleted]]
 [[2026-04-09-session-summary|Session 2026-04-09 Summary]]
 [[2026-04-10-session-summary|Session 2026-04-10 Summary]]

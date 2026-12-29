@@ -10,8 +10,14 @@ status: synthesized
 confidence: authoritative
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-28
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 sources:
+  - id: probe-model-methodology-2026-12-29
+    type: note
+    file: wiki/log/2026-12-29-methodology-evolution-history-carrier-probe.md
+    title: "Ground-truth probe 2026-12-29 — model-page membership banner; OpenArms citations frozen historical, engine structure holds with rotated counts"
+    ingested: 2026-12-29
   - id: src-openarms-methodology
     type: documentation
     file: raw/articles/openarms-methodology-yaml-full.md
@@ -40,6 +46,25 @@ sources:
 tags: [methodology, model, stage-gate, task-types, composable, backlog, execution-modes, framework, spine, flexible, multi-track, multi-model]
 ---
 # Model — Methodology
+
+> [!warning] Ecosystem-membership note — 2026-12-29 (evolution-agent lane-1 sweep)
+> This page's evidence base is heavily drawn from **OpenArms/OpenFleet**
+> sessions (frontmatter sources, Key Insights examples). Both are
+> **deprecated/retired** per operator directive 2026-12-21 (verbatim,
+> `raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md`):
+> *"it still talk about openarms but that is deprecated, an old idea no longer
+> needed"*. Ground truth re-probed 2026-12-29: `~/OpenArms`, `~/openfleet`,
+> `~/AICP`, `~/devops-control-plane` all absent from this host; `~/selfdef`
+> present. The OpenArms-era evidence is **frozen historical citation** — the
+> model framework itself is project-agnostic and stands, with live consumer
+> anchors **sovereign-os + selfdef**. Count rotation recorded (not scrubbed):
+> `artifact-types.yaml` now holds **19** types (not 17), `domain-profiles/`
+> **4** (TypeScript, Python/wiki, Infrastructure, + Knowledge), plus new
+> `methodology-profiles/` (4) + `sdlc-profiles/` (3) composition layers.
+> Evidence: [[2026-12-29-methodology-evolution-history-carrier-probe|Ground-truth
+> probe 2026-12-29]]. April text retained verbatim (adding ≠ discarding); no
+> maturity promotion.
+
 > [!tip] AI Quick Start — What You Do With This Page
 >
 > 1. **Determine your task type** (epic, module, task, bug, spike, docs, refactor, hotfix, integration, evolve)
@@ -849,6 +874,7 @@ This page is ONE thread in a woven system. Here's how to navigate from here to A
 [[execution-mode-is-consumer-property-not-project-property|Execution Mode Is a Consumer Property, Not a Project Property — Guard Against Conflation Drift]]
 [[follow-the-method-of-work-not-the-methodology-label|Follow the Method of Work Not the Methodology Label]]
 [[goldilocks-flow|Goldilocks Flow — From Identity to Action]]
+[[2026-12-29-methodology-evolution-history-carrier-probe|Ground-truth probe 2026-12-29 (hub-evolve) — Methodology-evolution timeline carrier re-verification: April OpenArms roster frozen historical (sister repos absent, OpenArms deprecated per sacrosanct 2026-12-21 directive); the four April-era 'next frontiers' verified against live hub config — methodology engine v1.0 structure HOLDS with rotated counts (9 models / 5 stages, 4 domain profiles not 3, 19 schema types not 17, 22 template files); zero body text deleted]]
 [[hardcoded-instances-fail-build-frameworks-not-solutions|Hardcoded Instances Fail — Build Frameworks Not Solutions]]
 [[hierarchical-metrics-fail-on-sparse-coverage|Hierarchical Metrics Fail on Sparse Coverage]]
 [[ai-methodology-consumption-guide|How AI Agents Consume the Methodology Wiki]]
