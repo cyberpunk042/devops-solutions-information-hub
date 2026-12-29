@@ -13,9 +13,13 @@ derived_from:
   - "Model: Methodology"
   - "Methodology Framework"
 created: 2026-04-12
-updated: 2026-04-12
-last_reviewed: 2026-04-22
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 sources:
+  - id: note-hub-evolve-hardcoded-instances-carrier-probe-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-hardcoded-instances-carrier-probe.md
+    title: "Evidence log — hardcoded-instances carrier probe (read-only, 2026-12-29)"
   - id: phase1-failure
     type: observation
     file: docs/SESSION-2026-04-12-handoff.md
@@ -32,6 +36,30 @@ tags: [methodology, framework, anti-pattern, quality, lesson-learned, agent-fail
 ---
 
 # Hardcoded Instances Fail — Build Frameworks Not Solutions
+
+> [!warning] Carrier-status refresh — 2026-12-29 (ground-truth probe)
+> This page was frozen at `updated: 2026-04-12` while its DERIVED-FROM source
+> "Methodology Framework" moved (2026-12-22). Read-only probe 2026-12-29
+> (evidence log [[2026-12-29-hardcoded-instances-carrier-probe|Evidence Log —
+> Hardcoded Instances Carrier Probe]]): **thesis HOLDS** — and the fix the lesson
+> prescribes is now the live, verified structure of this hub's own methodology
+> engine: `wiki/config/methodology.yaml` defines the stage vocabulary generically
+> ("NOT hardcoded to any technology stack"), `artifact-types.yaml` marks seven
+> `stage_artifacts` categories `domain_resolved: true` (categories define WHAT
+> KIND; domain profiles resolve concrete paths/gates), and 4 domain profiles +
+> 3 SDLC profiles + 4 methodology profiles vary the instance layer — the
+> framework/instance boundary encoded as data. External carrier: sovereign-os
+> charter at HEAD d9872b29 (`docs/sdd/000-charter.md` lines 102–114) encodes the
+> SFIF lifecycle as a per-stage deliverable table — a project-level INSTANCE of
+> the generic `project-lifecycle` model methodology.yaml now defines, adopting
+> the framework without rewriting it. Historical caveat: the April evidence
+> project (OpenArms Phase-1 failure) is frozen history — deprecated 2026-12-21
+> per sacrosanct operator directive (verbatim quoted in the probe log); the
+> April operator quotes below are historical citations and the doctrine itself
+> is undeprecated. Residual drift recorded, not fixed: `domain-profiles/typescript.yaml`
+> header still lists `examples: [openarms, openfleet]`; config/README.md already
+> carries the 2026-12-24 provenance-not-live-state note; config annotation left
+> to operator review.
 
 ## Summary
 
@@ -127,6 +155,7 @@ The solution: design the framework FIRST (what are the extension points, what va
 - DERIVED FROM: [[methodology-standards-initiative-honest-assessment|Methodology Standards Initiative — Honest Assessment]]
 - BUILDS ON: [[model-methodology|Model — Methodology]]
 - BUILDS ON: [[methodology-framework|Methodology Framework]]
+- EVIDENCED BY: [[2026-12-29-hardcoded-instances-carrier-probe|Evidence Log — Hardcoded Instances Carrier Probe (2026-12-29)]]
 - RELATES TO: [[coverage-blindness-modeling-only-what-you-know|Coverage Blindness — Modeling Only What You Know]]
 - RELATES TO: [[always-plan-before-executing|Always Plan Before Executing]]
 - RELATES TO: [[standards-must-preach-by-example|Standards Must Preach by Example]]
@@ -137,12 +166,14 @@ The solution: design the framework FIRST (what are the extension points, what va
 [[methodology-standards-initiative-honest-assessment|Methodology Standards Initiative — Honest Assessment]]
 [[model-methodology|Model — Methodology]]
 [[methodology-framework|Methodology Framework]]
+[[Evidence Log — Hardcoded Instances Carrier Probe (2026-12-29)]]
 [[coverage-blindness-modeling-only-what-you-know|Coverage Blindness — Modeling Only What You Know]]
 [[always-plan-before-executing|Always Plan Before Executing]]
 [[standards-must-preach-by-example|Standards Must Preach by Example]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
 [[ecosystem-feedback-loop-wiki-as-source-of-truth|Ecosystem Feedback Loop — Wiki as Source of Truth]]
 [[follow-the-method-of-work-not-the-methodology-label|Follow the Method of Work Not the Methodology Label]]
+[[2026-12-29-hardcoded-instances-carrier-probe|Hardcoded Instances Fail — Carrier-Status Probe 2026-12-29]]
 [[new-content-must-integrate-into-existing-pages|New Content Must Integrate Into Existing Pages]]
 [[right-process-for-right-context-the-goldilocks-imperative|Principle — Right Process for Right Context — The Goldilocks Imperative]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle — Structured Context Governs Agent Behavior More Than Content]]

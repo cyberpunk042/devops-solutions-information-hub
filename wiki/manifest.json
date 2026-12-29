@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T12:25:15.464257+00:00",
+  "generated": "2026-12-29T13:10:43.165446+00:00",
   "stats": {
-    "pages": 1456,
+    "pages": 1458,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4934,
-    "tags_unique": 4809,
+    "relationships": 4938,
+    "tags_unique": 4810,
     "layers": {
       "3": 9,
       "5": 40,
@@ -30505,8 +30505,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-12",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "methodology",
         "framework",
@@ -30516,6 +30516,12 @@
         "agent-failure"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-hardcoded-instances-carrier-probe-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-hardcoded-instances-carrier-probe.md",
+          "title": "Evidence log \u2014 hardcoded-instances carrier probe (read-only, 2026-12-29)"
+        },
         {
           "id": "phase1-failure",
           "type": "observation",
@@ -30557,6 +30563,10 @@
         {
           "verb": "BUILDS ON",
           "target": "Methodology Framework"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Evidence Log \u2014 Hardcoded Instances Carrier Probe (2026-12-29)"
         },
         {
           "verb": "RELATES TO",
@@ -47680,6 +47690,46 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-hardcoded-instances-carrier-probe.md",
+      "slug": "log/2026-12-29-hardcoded-instances-carrier-probe",
+      "title": "Hardcoded Instances Fail \u2014 Carrier-Status Probe 2026-12-29",
+      "type": "note",
+      "domain": "cross-domain",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "evolution-agent",
+        "carrier-status",
+        "hardcoded-instances",
+        "framework",
+        "evidence",
+        "read-only"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "Hardcoded Instances Fail \u2014 Build Frameworks Not Solutions"
+        },
+        {
+          "verb": "CROSS-REF",
+          "target": "Methodology Framework Carrier Probe (2026-12-29)"
+        },
+        {
+          "verb": "CROSS-REF",
+          "target": "Follow the Method of Work Carrier Probe (2026-12-29)"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-29-methodology-framework-carrier-probe.md",
       "slug": "log/2026-12-29-methodology-framework-carrier-probe",
       "title": "Evidence Log \u2014 Methodology Is a Framework, Not a Fixed Pipeline \u2014 Carrier Probe (2026-12-29)",
@@ -48452,8 +48502,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T07:13:39-0500",
-      "updated": "2026-12-29T07:13:39-0500",
+      "created": "2026-12-29T07:58:39-0500",
+      "updated": "2026-12-29T07:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -48471,13 +48521,13 @@
     {
       "path": "log/ops/DIGEST.md",
       "slug": "log/ops/DIGEST",
-      "title": "Ops daily digest 2026-12-28",
+      "title": "Ops daily digest 2026-12-29",
       "type": "note",
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T08:00:00-0500",
-      "updated": "2026-12-28T08:00:00-0500",
+      "created": "2026-12-29T08:00:00-0500",
+      "updated": "2026-12-29T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50824,8 +50874,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T07:13:39-0500",
-      "updated": "2026-12-29T07:13:39-0500",
+      "created": "2026-12-29T07:58:39-0500",
+      "updated": "2026-12-29T07:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51287,6 +51337,29 @@
       "confidence": "high",
       "created": "2026-12-28T08:00:00-0500",
       "updated": "2026-12-28T08:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "digest",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/digest-2026-12-29.md",
+      "slug": "log/ops/reports/digest-2026-12-29",
+      "title": "Ops daily digest 2026-12-29",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-29T08:00:00-0500",
+      "updated": "2026-12-29T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -91794,8 +91867,8 @@
       "relationship_count": 643
     },
     "cross-domain": {
-      "page_count": 415,
-      "relationship_count": 2169
+      "page_count": 416,
+      "relationship_count": 2173
     },
     "ai-agents": {
       "page_count": 157,
@@ -91858,7 +91931,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 112,
+      "page_count": 113,
       "relationship_count": 0
     },
     "agent-config": {
@@ -97693,6 +97766,7 @@
       "lessons/03_validated/methodology-process/methodology-is-a-framework-not-a-fixed-pipeline",
       "lessons/03_validated/methodology-quality/hardcoded-instances-fail-build-frameworks-not-solutions",
       "lessons/04_principles/hypothesis/structured-context-governs-agent-behavior-more-than-content",
+      "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "spine/models/foundation/model-methodology",
       "spine/references/methodology-system-map",
@@ -105571,6 +105645,7 @@
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
@@ -105671,6 +105746,7 @@
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
@@ -105699,6 +105775,7 @@
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
+      "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
@@ -105743,6 +105820,7 @@
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
+      "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
@@ -106092,6 +106170,7 @@
     "carrier-status": [
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
@@ -106101,6 +106180,9 @@
     "structural-patterns": [
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "patterns/03_validated/knowledge/claude-md-structural-patterns"
+    ],
+    "hardcoded-instances": [
+      "log/2026-12-29-hardcoded-instances-carrier-probe"
     ],
     "selection": [
       "log/2026-12-29-methodology-framework-carrier-probe"
@@ -106261,6 +106343,7 @@
       "log/ops/reports/digest-2026-12-26",
       "log/ops/reports/digest-2026-12-27",
       "log/ops/reports/digest-2026-12-28",
+      "log/ops/reports/digest-2026-12-29",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -106404,7 +106487,8 @@
       "log/ops/reports/digest-2026-12-25",
       "log/ops/reports/digest-2026-12-26",
       "log/ops/reports/digest-2026-12-27",
-      "log/ops/reports/digest-2026-12-28"
+      "log/ops/reports/digest-2026-12-28",
+      "log/ops/reports/digest-2026-12-29"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -106427,7 +106511,8 @@
       "log/ops/reports/digest-2026-12-25",
       "log/ops/reports/digest-2026-12-26",
       "log/ops/reports/digest-2026-12-27",
-      "log/ops/reports/digest-2026-12-28"
+      "log/ops/reports/digest-2026-12-28",
+      "log/ops/reports/digest-2026-12-29"
     ],
     "shipped-tracker": [
       "log/ops/backlog-2026-12-09",
@@ -115475,6 +115560,12 @@
       ]
     },
     {
+      "target": "Evidence Log \u2014 Hardcoded Instances Carrier Probe",
+      "referenced_by": [
+        "Hardcoded Instances Fail \u2014 Build Frameworks Not Solutions"
+      ]
+    },
+    {
       "target": "Evidence Log \u2014 Methodology Framework Carrier Probe",
       "referenced_by": [
         "Methodology Is a Framework, Not a Fixed Pipeline"
@@ -115708,6 +115799,12 @@
       "target": "First Real Model-Weights Inventory",
       "referenced_by": [
         "Hub-evolve 2026-12-26 seventh pass \u2014 Kimi K2.6 HF-API verification + local-tier ground-truth probe"
+      ]
+    },
+    {
+      "target": "Follow the Method of Work Carrier Probe",
+      "referenced_by": [
+        "Hardcoded Instances Fail \u2014 Carrier-Status Probe 2026-12-29"
       ]
     },
     {
@@ -116734,6 +116831,12 @@
       "target": "Methodology Config Architecture",
       "referenced_by": [
         "Synthesis \u2014 Operator Directives (2026-04-13): SDLC Is NOT Methodology, the SDLC Configs Were Slop, and the Configs Remain Drafts \u2014 The Layer Correction That Made SDLC Profiles Policy-Only"
+      ]
+    },
+    {
+      "target": "Methodology Framework Carrier Probe",
+      "referenced_by": [
+        "Hardcoded Instances Fail \u2014 Carrier-Status Probe 2026-12-29"
       ]
     },
     {
