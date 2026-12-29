@@ -17,9 +17,15 @@ instances:
   - {'page': 'NotebookLM', 'context': 'Source → research → artifact pipeline: raw source files loaded into notebook, synthesized into grounded research, then generated as 10 artifact types.'}
   - {'page': 'Research Wiki', 'context': 'The wiki itself: raw/ → sources/ → domains/ → lessons/ → patterns/ → decisions/. Six layers, each qualitatively different from the previous.'}
 created: 2026-04-08
-updated: 2026-04-10
-last_reviewed: 2026-04-22
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+authorship_note: "agent-authored; 2026-12-29 carrier-status refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: probe-progressive-distillation-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-progressive-distillation-carrier-probe.md
+    title: "Evidence Log — Progressive Distillation Carrier Probe (2026-12-29): thesis HOLDS; the hub's own daily unattended evolution runs are the promotion mechanism the page describes; figure rotation recorded (1,466 pages · seed 488 / growing 348 / mature 23 · 108 pattern pages)"
+    ingested: 2026-12-29
   - id: src-second-brain-research
     type: article
     file: raw/articles/second-brain-pkm-research.md
@@ -36,6 +42,25 @@ tags: [progressive-distillation, knowledge-systems, maturity, zettelkasten, para
 ---
 
 # Progressive Distillation
+
+> [!warning] Carrier-status refresh — 2026-12-29 (ground-truth probe)
+> This page was frozen at `updated: 2026-04-10` while both DERIVED-FROM sources
+> moved (Second Brain Architecture 2026-12-22; Knowledge Evolution Pipeline
+> 2026-12-26 — the latter's executor/ecosystem banner records the scoring engine,
+> maturity ladder, and human gate as "unchanged and executor-agnostic," which is
+> this pattern's own claim surviving a backend swap). Read-only probe 2026-12-29
+> (evidence log [[2026-12-29-progressive-distillation-carrier-probe|Evidence Log
+> — Progressive Distillation Carrier Probe]]): **thesis HOLDS** — and the pattern
+> now has its strongest carrier: the hub's own daily unattended evolution-agent
+> runs execute exactly the loop this page describes (score/stale survey → pick one
+> write-lane item → layered dated edit → post-chain validation gate), and the
+> 2026-12-29 evidence-log probe chain is itself distillation output of that
+> mechanism. The human promotion GATE is honored — no maturity change in any
+> 2026-12-29 run; census at the 2026-12-29 post-chain baseline: **1,466 pages**,
+> maturity seed 488 / growing 348 / mature 23, **108 pattern pages** (tier census
+> 00_inbox 2 / 01_drafts 87 / 02_synthesized 2 / 03_validated 17). April-era scale
+> references are directional doctrine, not measurements; nothing scrubbed. No body
+> edit; no maturity promotion.
 
 ## Summary
 
@@ -183,6 +208,7 @@ Three-layer distillation in a content generation context: raw sources (uploaded 
 - FEEDS INTO: [[wiki-knowledge-graph|Wiki Knowledge Graph]]
 - RELATES TO: [[notebooklm|NotebookLM]]
 - BUILDS ON: [[multi-stage-ingestion-beats-single-pass|Multi-Stage Ingestion Beats Single-Pass Processing]]
+- EVIDENCED BY: [[2026-12-29-progressive-distillation-carrier-probe|Evidence Log — Progressive Distillation Carrier Probe (2026-12-29)]]
 
 ## Backlinks
 
@@ -195,6 +221,7 @@ Three-layer distillation in a content generation context: raw sources (uploaded 
 [[wiki-knowledge-graph|Wiki Knowledge Graph]]
 [[notebooklm|NotebookLM]]
 [[multi-stage-ingestion-beats-single-pass|Multi-Stage Ingestion Beats Single-Pass Processing]]
+[[Evidence Log — Progressive Distillation Carrier Probe (2026-12-29)]]
 [[methodology-framework|Methodology Framework]]
 [[model-knowledge-evolution|Model — Knowledge Evolution]]
 [[model-sfif-architecture|Model — SFIF and Architecture]]

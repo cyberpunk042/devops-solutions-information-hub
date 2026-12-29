@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T18:25:50.509387+00:00",
+  "generated": "2026-12-29T19:10:47.072954+00:00",
   "stats": {
-    "pages": 1466,
+    "pages": 1467,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4946,
+    "relationships": 4947,
     "tags_unique": 4823,
     "layers": {
       "3": 9,
@@ -48083,6 +48083,54 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-progressive-distillation-carrier-probe.md",
+      "slug": "log/2026-12-29-progressive-distillation-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Pattern: Progressive Distillation \u2014 oldest stale [pattern] tie (updated 2026-04-10, last_reviewed 2026-04-22); thesis HOLDS and its central claim is now exercised daily \u2014 the unattended evolution-agent runs ARE the promotion mechanism the page describes as automation; figure rotation recorded (wiki 1,466 pages \u00b7 maturity seed 488 / growing 348 / mature 23 \u00b7 108 pattern pages \u00b7 tier census inbox 2 / drafts 87 / synthesized 2 / validated 17)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "progressive-distillation",
+        "distillation",
+        "maturity",
+        "carrier-rotation",
+        "evolution-agent",
+        "read-only",
+        "2026-12-29"
+      ],
+      "sources": [
+        {
+          "id": "probe-stale-flag-2026-12-29",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-29 run flags Progressive Distillation stale: its two DERIVED-FROM sources moved \u2014 Second Brain Architecture (updated 2026-12-22) and Knowledge Evolution Pipeline (updated 2026-12-26, executor/ecosystem banner) \u2014 while the pattern sits at updated 2026-04-10 / last_reviewed 2026-04-22. The same run ties it with SFIF as the oldest updated [pattern]; the sibling SFIF probe ([[2026-12-29-sfif-carrier-probe|2026-12-29 SFIF carrier probe]]) explicitly deferred this page to a sibling run because its sources carry no retired-carrier figures."
+        },
+        {
+          "id": "probe-manifest-census-2026-12-29",
+          "type": "observation",
+          "file": "wiki/manifest.json (generated 2026-12-29T19:09 UTC) + find over wiki/patterns/ (read-only)",
+          "description": "Live census backing the banner figures: manifest reports 1,466 pages / 4,946 relationships; maturity distribution seed 488 / growing 348 / mature 23 (607 untyped); patterns/ holds 108 pages across tiers 00_inbox 2, 01_drafts 87, 02_synthesized 2, 03_validated 17. The pattern's own page carries maturity: growing, status: synthesized, confidence: high \u2014 no maturity change made by this run (promotion stays with human review per lane doctrine)."
+        },
+        {
+          "id": "probe-live-executor-2026-12-29",
+          "type": "observation",
+          "file": "this run + sibling 2026-12-29 probe chain + tools/evolve.py, tools/pipeline.py, tools/mcp_server.py, tools/gateway.py (read-only)",
+          "description": "The page's central prediction \u2014 'deterministic scoring automates candidate identification, removing the human attention bottleneck from the promotion SIGNAL while preserving human judgment at the review GATE' \u2014 now has its strongest carrier: the hub's own daily unattended evolution-agent runs. Each run executes the page's exact loop (score/stale survey \u2192 pick one write-lane item \u2192 layered dated edit \u2192 post-chain validation gate \u2192 commit/push), and every same-day sibling probe (SFIF, models-built-in-layers, cli-vs-mcp, structured-context, three-classes, etc.) is a distillation artifact produced by the mechanism this pattern describes. The promotion GATE is also live and honored: maturity promotion still requires human review \u2014 the 2026-12-29 runs layered banners and recorded figure rotation instead of promoting."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-self-reference-drift-carrier-probe.md",
       "slug": "log/2026-12-29-self-reference-drift-carrier-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Self-Reference Drift \u2014 oldest stale [lesson] (updated 2026-04-27); thesis HOLDS and the corrective infrastructure it demanded is now the hub's live config: 7 rules files + 8 hooks + 21 commands wired in .claude/settings.json, hub CLAUDE.md 119 lines + AGENTS.md 178 lines (no longer the ~95-line instructions-only top layer that caused the April incident); the reasoning-layer gap the lesson names is structurally confirmed still open (no response-composition hook exists in the wired event set)",
@@ -48934,8 +48982,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T13:13:39-0500",
-      "updated": "2026-12-29T13:13:39-0500",
+      "created": "2026-12-29T13:58:39-0500",
+      "updated": "2026-12-29T13:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51306,8 +51354,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T13:13:39-0500",
-      "updated": "2026-12-29T13:13:39-0500",
+      "created": "2026-12-29T13:58:39-0500",
+      "updated": "2026-12-29T13:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59353,8 +59401,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "progressive-distillation",
         "knowledge-systems",
@@ -59368,6 +59416,13 @@
         "distillation"
       ],
       "sources": [
+        {
+          "id": "probe-progressive-distillation-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-progressive-distillation-carrier-probe.md",
+          "title": "Evidence Log \u2014 Progressive Distillation Carrier Probe (2026-12-29): thesis HOLDS; the hub's own daily unattended evolution runs are the promotion mechanism the page describes; figure rotation recorded (1,466 pages \u00b7 seed 488 / growing 348 / mature 23 \u00b7 108 pattern pages)",
+          "ingested": "2026-12-29"
+        },
         {
           "id": "src-second-brain-research",
           "type": "article",
@@ -59436,6 +59491,10 @@
         {
           "verb": "BUILDS ON",
           "target": "Multi-Stage Ingestion Beats Single-Pass Processing"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Evidence Log \u2014 Progressive Distillation Carrier Probe (2026-12-29)"
         }
       ]
     },
@@ -92367,14 +92426,14 @@
     },
     "knowledge-systems": {
       "page_count": 43,
-      "relationship_count": 218
+      "relationship_count": 219
     },
     "build-pipeline": {
       "page_count": 1,
       "relationship_count": 0
     },
     "log": {
-      "page_count": 262,
+      "page_count": 263,
       "relationship_count": 92
     },
     "hardware": {
@@ -96737,6 +96796,7 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
+      "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
@@ -97233,6 +97293,7 @@
     "progressive-distillation": [
       "comparisons/cross-domain-patterns",
       "domains/knowledge-systems/pkm-theory/second-brain-architecture",
+      "log/2026-12-29-progressive-distillation-carrier-probe",
       "patterns/03_validated/architecture/progressive-distillation",
       "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "sources/knowledge-systems/src-second-brain-pkm-research",
@@ -99575,6 +99636,7 @@
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
@@ -100619,6 +100681,7 @@
     ],
     "maturity": [
       "domains/knowledge-systems/pkm-theory/knowledge-evolution-pipeline",
+      "log/2026-12-29-progressive-distillation-carrier-probe",
       "patterns/03_validated/architecture/progressive-distillation",
       "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "spine/models/depth/model-knowledge-evolution",
@@ -101657,6 +101720,7 @@
     "distillation": [
       "lessons/01_drafts/audit-on-distillation-discipline-when-promoting-a-bug-class-to-lesson-layer-audit-codebase-immediately",
       "lessons/03_validated/methodology-process/self-reference-drift-wiki-must-practice-its-own-teachings",
+      "log/2026-12-29-progressive-distillation-carrier-probe",
       "patterns/03_validated/architecture/progressive-distillation",
       "sources/knowledge-systems/src-2026-04-13-14-genericize-and-evolved-knowledge-directives",
       "sources/src-qwopus-claude-opus-reasoning-distilled-qwen-27b"
@@ -106138,6 +106202,7 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
+      "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
@@ -106215,6 +106280,7 @@
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
@@ -106252,6 +106318,7 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
+      "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
@@ -106672,6 +106739,7 @@
     "carrier-rotation": [
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
     ],
@@ -116149,6 +116217,12 @@
       "target": "Evidence Log \u2014 Practice What It Documents Carrier Probe",
       "referenced_by": [
         "The Agent Must Practice What It Documents"
+      ]
+    },
+    {
+      "target": "Evidence Log \u2014 Progressive Distillation Carrier Probe",
+      "referenced_by": [
+        "Progressive Distillation"
       ]
     },
     {
