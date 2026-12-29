@@ -14,17 +14,48 @@ derived_from:
   - "Wiki Event-Driven Automation"
   - "MCP Integration Architecture"
 created: 2026-04-08
-updated: 2026-04-10
-last_reviewed: 2026-04-22
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+authorship_note: "agent-authored; 2026-12-29 carrier-status refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
   - id: src-user-directive-ecosystem
     type: notes
     file: raw/notes/2026-04-08-user-directive-ecosystem-connections.md
     title: User Directive — Ecosystem Connections & Automation Vision
+  - id: note-hub-evolve-automation-bridge-probe-2026-12-29
+    type: note
+    file: wiki/log/2026-12-29-automation-bridge-carrier-probe.md
+    title: Hub-evolve 2026-12-29 carrier probe — thesis HOLDS; carrier rotated to unattended scheduled-agent lanes; MCP/event leg unchanged (28 wiki_* fns, no .mcp.json, watcher dormant)
+    ingested: 2026-12-29
 tags: [automation, bridge, knowledge-action, pipeline, event-driven, mcp, cross-domain]
 ---
 
 # Lesson — Automation Is the Bridge Between Knowledge and Action
+
+> [!warning] Carrier-status refresh — 2026-12-29 (hub-evolve lane 1)
+> Read-only re-verification ([[2026-12-29-automation-bridge-carrier-probe|evidence
+> log]]) against ground truth on ai-workstation. The thesis **HOLDS**, and its
+> strongest evidence is operational: this very refresh is being executed by an
+> unattended scheduled agent lane passing through the bridge — `post_chain` at
+> `tools/pipeline.py:177`, manifest regenerated 2026-12-29, hub at ~1,447 pages /
+> ~4,925 typed relationships with zero human bookkeeping. Carrier rotation, not
+> decay: the lesson's predicted carriers are still the aspirational leg here
+> (`tools/mcp_server.py` defines 28 `wiki_*` functions but `.mcp.json` is absent —
+> no registered MCP consumer; watcher `.watcher-state.json` last events frozen
+> 2026-12-28T00:39; crontab empty), while the live executors are scheduled
+> OpenClaw agent lanes invoking the pipeline CLI — an executor-agnostic
+> confirmation of the page's own "intelligence lives in the tools, not the
+> executor" durability claim. All three DERIVED-FROM sources are current
+> (Research Pipeline Orchestration 2026-12-21; Wiki Event-Driven Automation
+> 2026-12-25; MCP Integration Architecture 2026-12-28). Historical nuance: the
+> April Applicability/Evidence references to OpenArms/OpenFleet/AICP are frozen
+> context — hosts absent per the 2026-12-25/26 probes, and OpenArms is retired per
+> the sacrosanct operator directive 2026-12-21 (verbatim:
+> *"the hub still talk about openarms but that is deprecated, an old idea no
+> longer needed"*). The page's quoted user directives are historical citations —
+> no numeric drift. All April text retained verbatim (adding ≠ discarding); no
+> maturity promotion.
+
 ## Summary
 
 The automation domain occupies a distinct structural position in this wiki: it bridges what the knowledge-systems domain knows with what the devops ecosystem actually does. Research Pipeline Orchestration turns wiki knowledge into systematic research execution. Wiki Event-Driven Automation turns wiki changes into autonomous maintenance operations. MCP Integration Architecture turns wiki tools into capabilities accessible from any agent or conversation. Without the automation layer, the wiki is an archive; with it, the wiki is an operational system.
@@ -94,6 +125,7 @@ The automation domain's connectivity pattern confirms its bridge role. Research 
 - FEEDS INTO: [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]
 - BUILDS ON: [[agent-orchestration-patterns|Agent Orchestration Patterns]]
 - RELATES TO: [[llm-wiki-pattern|LLM Wiki Pattern]]
+- EVIDENCED BY: [[2026-12-29-automation-bridge-carrier-probe|Ground-truth probe 2026-12-29 — Automation Is the Bridge carrier re-verification]]
 
 ## Backlinks
 
@@ -103,3 +135,4 @@ The automation domain's connectivity pattern confirms its bridge role. Research 
 [[knowledge-evolution-pipeline|Knowledge Evolution Pipeline]]
 [[agent-orchestration-patterns|Agent Orchestration Patterns]]
 [[llm-wiki-pattern|LLM Wiki Pattern]]
+[[Ground-truth probe 2026-12-29 — Automation Is the Bridge carrier re-verification]]
