@@ -78,3 +78,7 @@ Open questions include:
 ## Acknowledgements
 
 Authored by Justin Young, with contributions from multiple Anthropic teams including code RL and Claude Code.
+
+## Backlinks
+
+[[src-firecrawl-firecrawl|Synthesis — Firecrawl (firecrawl/firecrawl): Web Data API for AI Agents]]

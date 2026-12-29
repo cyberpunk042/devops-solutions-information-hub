@@ -14,8 +14,13 @@ derived_from:
   - "Model: Markdown as IaC — Design.md and Agent Configuration"
   - "Model: Skills, Commands, and Hooks"
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 sources:
+  - id: probe-structured-context-2026-12-29
+    type: observation
+    file: wiki/log/2026-12-29-structured-context-proto-programming-carrier-probe.md
+    description: "Read-only carrier probe 2026-12-29: lesson flagged stale because DERIVED-FROM source 'CLAUDE.md Structural Patterns for Agent Compliance' moved 2026-12-29 (sibling carrier refresh); thesis HOLDS — no content drift, refreshed via layered banner per lane rules (no maturity promotion)"
   - id: operator-insight
     type: directive
     file: raw/notes/2026-04-12-mega-vision-directive.md
@@ -32,6 +37,26 @@ tags: [proto-programming, structured-context, markdown, agent-compliance, magic-
 ---
 
 # Structured Context Is Proto-Programming for AI Agents
+
+> [!note] Carrier-status refresh — 2026-12-29 (evolution-agent, read-only)
+> This lesson was flagged stale by `pipeline evolve --stale` because its
+> DERIVED-FROM source [[claude-md-structural-patterns|CLAUDE.md Structural
+> Patterns for Agent Compliance]] moved 2026-12-29 (its own carrier-status
+> refresh — generated CLAUDE.md template verified live, router-CLAUDE.md
+> instance shape in sovereign-os at HEAD `d9872b29`). Verified against that
+> moved source: **thesis HOLDS, no numeric drift.** The lesson's evidence
+> (25% → 60% compliance from structural restructure, 100% with hooks; OpenFleet
+> 29-scenario validation matrix; Five Cognitive Contexts) is frozen
+> historical data and stands; the 2026-12-29 sibling findings *strengthen* it —
+> the structural claim is now enforced by infrastructure (a generated template
+> re-applied at every SessionStart + post-compaction re-injection hook) rather
+> than agent discipline, which is exactly the progression this lesson predicts
+> (structural engineering → infrastructure enforcement). The April OpenArms
+> instances cited here are frozen historical state (deprecated 2026-12-21 per
+> the sacrosanct operator directive — *"an old idea no longer needed"*). No
+> maturity promotion (human review owns that gate); all prior text retained
+> verbatim (adding ≠ discarding). Evidence:
+> [[2026-12-29-structured-context-proto-programming-carrier-probe|carrier probe]].
 
 ## Summary
 

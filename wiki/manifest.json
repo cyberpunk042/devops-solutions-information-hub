@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T07:55:54.159036+00:00",
+  "generated": "2026-12-29T08:41:34.455386+00:00",
   "stats": {
-    "pages": 1449,
+    "pages": 1451,
     "domains": 27,
-    "sources": 353,
+    "sources": 354,
     "comparisons": 15,
-    "relationships": 4927,
-    "tags_unique": 4803,
+    "relationships": 4928,
+    "tags_unique": 4804,
     "layers": {
       "3": 9,
       "5": 40,
@@ -18,7 +18,7 @@
       "spine": 87
     },
     "maturity": {
-      "seed": 487,
+      "seed": 488,
       "growing": 348,
       "mature": 23
     }
@@ -27429,8 +27429,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "proto-programming",
         "structured-context",
@@ -27441,6 +27441,12 @@
         "frontmatter"
       ],
       "sources": [
+        {
+          "id": "probe-structured-context-2026-12-29",
+          "type": "observation",
+          "file": "wiki/log/2026-12-29-structured-context-proto-programming-carrier-probe.md",
+          "description": "Read-only carrier probe 2026-12-29: lesson flagged stale because DERIVED-FROM source 'CLAUDE.md Structural Patterns for Agent Compliance' moved 2026-12-29 (sibling carrier refresh); thesis HOLDS \u2014 no content drift, refreshed via layered banner per lane rules (no maturity promotion)"
+        },
         {
           "id": "operator-insight",
           "type": "directive",
@@ -47684,6 +47690,33 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-structured-context-proto-programming-carrier-probe.md",
+      "slug": "log/2026-12-29-structured-context-proto-programming-carrier-probe",
+      "title": "Structured Context Is Proto-Programming \u2014 Carrier-Status Probe 2026-12-29",
+      "type": "note",
+      "domain": "cross-domain",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "evolution-agent",
+        "carrier-status",
+        "structured-context",
+        "proto-programming",
+        "evidence",
+        "2026-12-29"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-wiki-maintenance-refresh-completion-probe.md",
       "slug": "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: The Wiki Maintenance Problem Is Solved by LLM Automation \u2014 refresh completion: the 2026-12-28 carrier probe's lesson-side banner was found NEVER COMMITTED (commit a206bc77 contained only the probe log); carriers re-verified live and the banner applied 2026-12-29; thesis HOLDS unchanged",
@@ -48077,8 +48110,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T02:43:39-0500",
-      "updated": "2026-12-29T02:43:39-0500",
+      "created": "2026-12-29T03:28:39-0500",
+      "updated": "2026-12-29T03:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50449,8 +50482,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T02:43:39-0500",
-      "updated": "2026-12-29T02:43:39-0500",
+      "created": "2026-12-29T03:28:39-0500",
+      "updated": "2026-12-29T03:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -73841,6 +73874,50 @@
       "relationships": []
     },
     {
+      "path": "sources/src-firecrawl-firecrawl.md",
+      "slug": "sources/src-firecrawl-firecrawl",
+      "title": "Synthesis \u2014 Firecrawl (firecrawl/firecrawl): Web Data API for AI Agents",
+      "type": "source-synthesis",
+      "domain": "tools-and-platforms",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "firecrawl",
+        "web-scraping",
+        "llm-data-pipeline",
+        "agent-tools",
+        "self-hosting",
+        "web-search"
+      ],
+      "sources": [
+        {
+          "id": "github-firecrawl-firecrawl",
+          "type": "documentation",
+          "title": "firecrawl/firecrawl \u2014 GitHub repository (README + 30 key files: CLAUDE.md, CONTRIBUTING, SELF_HOST, blog posts, docker-compose, Helm charts)",
+          "author": "firecrawl (Mendable)",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "file": "raw/articles/firecrawlfirecrawl.md",
+          "ingested": "2026-04-24"
+        }
+      ],
+      "layer": "",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 Firecrawl web scraping API",
+        "Firecrawl self-hosting architecture"
+      ],
+      "relationships": [
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Effective harnesses for long-running agents \u2014 Anthropic Engineering"
+        }
+      ]
+    },
+    {
       "path": "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a.md",
       "slug": "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
       "title": "Synthesis \u2014 How Senior Engineers Actually Build With AI in 2026 (Ghost AI full-stack build)",
@@ -91375,7 +91452,7 @@
       "relationship_count": 640
     },
     "cross-domain": {
-      "page_count": 413,
+      "page_count": 414,
       "relationship_count": 2166
     },
     "ai-agents": {
@@ -91403,8 +91480,8 @@
       "relationship_count": 7
     },
     "tools-and-platforms": {
-      "page_count": 50,
-      "relationship_count": 226
+      "page_count": 51,
+      "relationship_count": 227
     },
     "ai-infrastructure": {
       "page_count": 25,
@@ -92265,6 +92342,7 @@
       "backlog/epics/milestone-v2/e022-context-aware-gateway-orientation-and-routing",
       "lessons/03_validated/context-engineering/structured-context-is-proto-programming-for-ai-agents",
       "lessons/04_principles/hypothesis/structured-context-governs-agent-behavior-more-than-content",
+      "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "spine/models/depth/model-context-engineering",
       "spine/standards/gateway-output-contract",
@@ -99894,7 +99972,8 @@
     ],
     "agent-tools": [
       "domains/tools-and-platforms/notebooklm-py-cli",
-      "domains/tools-and-platforms/obsidian-cli"
+      "domains/tools-and-platforms/obsidian-cli",
+      "sources/src-firecrawl-firecrawl"
     ],
     "google": [
       "domains/tools-and-platforms/notebooklm-py-cli",
@@ -101515,6 +101594,7 @@
     "structured-context": [
       "lessons/03_validated/context-engineering/structured-context-is-proto-programming-for-ai-agents",
       "lessons/04_principles/hypothesis/structured-context-governs-agent-behavior-more-than-content",
+      "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "patterns/03_validated/knowledge/validation-matrix-test-suite-for-context-injection",
       "sources/cross-domain/src-2026-04-12-mega-vision-directive",
       "spine/standards/gateway-output-contract",
@@ -105112,6 +105192,7 @@
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "spine/references/model-weights-manifest"
     ],
@@ -105229,7 +105310,8 @@
       "log/2026-12-27-extension-system-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
-      "log/2026-12-29-claude-md-structural-patterns-carrier-probe"
+      "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
+      "log/2026-12-29-structured-context-proto-programming-carrier-probe"
     ],
     "wikiops": [
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
@@ -105269,7 +105351,8 @@
     "evidence": [
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
-      "log/2026-12-29-claude-md-structural-patterns-carrier-probe"
+      "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
+      "log/2026-12-29-structured-context-proto-programming-carrier-probe"
     ],
     "live-carrier": [
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
@@ -105616,12 +105699,14 @@
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "carrier-status": [
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
-      "log/2026-12-29-skill-specification-carrier-probe"
+      "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-structured-context-proto-programming-carrier-probe"
     ],
     "structural-patterns": [
       "log/2026-12-29-follow-method-of-work-carrier-probe",
@@ -109115,6 +109200,7 @@
     ],
     "firecrawl": [
       "sources/cross-domain/src-2026-04-24-new-ingestions-aidlc-firecrawl-youtube",
+      "sources/src-firecrawl-firecrawl",
       "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
     ],
     "youtube": [
@@ -110552,6 +110638,21 @@
     "environment-scaffolding": [
       "sources/src-effective-harnesses-for-long-running-agents-anthropic"
     ],
+    "web-scraping": [
+      "sources/src-firecrawl-firecrawl",
+      "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
+    ],
+    "llm-data-pipeline": [
+      "sources/src-firecrawl-firecrawl"
+    ],
+    "self-hosting": [
+      "sources/src-firecrawl-firecrawl",
+      "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
+    ],
+    "web-search": [
+      "sources/src-firecrawl-firecrawl",
+      "sources/tools-integration/src-gemma4-searxng-openclaw"
+    ],
     "agentic-development": [
       "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a"
     ],
@@ -111823,9 +111924,6 @@
     "muon-optimizer": [
       "sources/tools-integration/src-deepseek-v4-token-wise-compression-dsa-sparse-attention-1m-context-default-2026-04"
     ],
-    "web-scraping": [
-      "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
-    ],
     "fire-1": [
       "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
     ],
@@ -111841,9 +111939,6 @@
     "javascript-rendering": [
       "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
     ],
-    "self-hosting": [
-      "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
-    ],
     "agpl": [
       "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
     ],
@@ -111854,9 +111949,6 @@
       "sources/tools-integration/src-firecrawl-web-scraper-for-ai-agents"
     ],
     "searxng": [
-      "sources/tools-integration/src-gemma4-searxng-openclaw"
-    ],
-    "web-search": [
       "sources/tools-integration/src-gemma4-searxng-openclaw"
     ],
     "free-ai": [
