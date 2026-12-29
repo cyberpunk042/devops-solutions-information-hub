@@ -12,18 +12,42 @@ derived_from:
   - "Infrastructure as Code Patterns"
   - "Stage-Gate Methodology"
 created: 2026-04-09
-updated: 2026-04-10
-last_reviewed: 2026-04-22
+updated: 2026-12-28
+last_reviewed: 2026-12-28
 sources:
   - id: directive-no-new-sources
     type: log
     file: raw/notes/2026-04-08-user-directive-no-new-sources-unless-relevant.md
     title: "User Directive — No New Sources Unless Relevant"
     ingested: 2026-04-08
+  - id: note-hub-evolve-iac-carrier-probe-2026-12-28
+    type: note
+    file: wiki/log/2026-12-28-infrastructure-reproducible-carrier-probe.md
+    title: "Ground-truth probe 2026-12-28 — setup.py --services intact, no manual drift, hub lanes are the live carrier"
+    ingested: 2026-12-28
 tags: [failure-lesson, methodology, quality, infrastructure-as-code, reproducibility, systemd, setup-tooling, invisible-infrastructure]
 ---
 
 # Infrastructure Must Be Reproducible, Not Manual
+
+> [!warning] Carrier-status refresh — 2026-12-28 (evolution-agent, stale-knowledge sweep)
+> Thesis HOLDS and is now the hub's own operating law — read-only probe evidence:
+> [[2026-12-28-infrastructure-reproducible-carrier-probe|Ground-truth probe
+> 2026-12-28]]. Flagged stale by `pipeline evolve --stale` (DERIVED-FROM source
+> Infrastructure as Code Patterns moved 2026-12-25). Two concrete-state notes, all
+> April text below retained verbatim (adding ≠ discarding):
+>
+> 1. **The corrective mechanism is intact.** `python3 -m tools.setup --services`
+>    still lists wiki-sync + wiki-watcher from in-repo templates
+>    (`services/*.service.template`) with the documented deploy/manage commands.
+> 2. **The incident's carriers are retired history, never deleted.** No wiki/hub
+>    service units exist on ai-workstation (bare-metal Linux; the 2026-04 WSL↔Windows
+>    sync topology is history — `/mnt/c` absent, sync never run, per sibling
+>    2026-12-28 probes). The litmus test still passes: the templates are tracked, so
+>    a fresh clone reproduces the services on demand.
+> 3. **No drift found.** Every hub mutation is a dated git commit + `python3 -m
+>    tools.pipeline post` behind a 0-error gate — reproducible tooling applied to the
+>    knowledge system itself.
 
 ## Summary
 
@@ -112,6 +136,7 @@ This lesson applies universally across infrastructure work:
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-28-infrastructure-reproducible-carrier-probe|Ground-truth probe 2026-12-28 — setup.py intact, no manual drift, hub lanes are the live carrier]]
 - DERIVED FROM: [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
 - DERIVED FROM: [[stage-gate-methodology|Stage-Gate Methodology]] (the setup tooling IS a stage gate for infrastructure)
 - RELATES TO: [[always-plan-before-executing|Always Plan Before Executing]] (plan the infrastructure approach before writing files)
@@ -121,6 +146,7 @@ This lesson applies universally across infrastructure work:
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-28 — setup.py intact, no manual drift, hub lanes are the live carrier]]
 [[infrastructure-as-code-patterns|Infrastructure as Code Patterns]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
 [[always-plan-before-executing|Always Plan Before Executing]]

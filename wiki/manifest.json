@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-28T22:56:03.123851+00:00",
+  "generated": "2026-12-29T00:25:17.618266+00:00",
   "stats": {
-    "pages": 1436,
+    "pages": 1438,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4917,
-    "tags_unique": 4779,
+    "relationships": 4919,
+    "tags_unique": 4784,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
       "2": 133,
-      "1": 250,
+      "1": 251,
       "4": 90,
       "0": 4,
       "spine": 87
     },
     "maturity": {
-      "seed": 485,
+      "seed": 486,
       "growing": 348,
       "mature": 23
     }
@@ -30448,8 +30448,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-10",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "failure-lesson",
         "methodology",
@@ -30467,6 +30467,13 @@
           "file": "raw/notes/2026-04-08-user-directive-no-new-sources-unless-relevant.md",
           "title": "User Directive \u2014 No New Sources Unless Relevant",
           "ingested": "2026-04-08"
+        },
+        {
+          "id": "note-hub-evolve-iac-carrier-probe-2026-12-28",
+          "type": "note",
+          "file": "wiki/log/2026-12-28-infrastructure-reproducible-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-28 \u2014 setup.py --services intact, no manual drift, hub lanes are the live carrier",
+          "ingested": "2026-12-28"
         }
       ],
       "layer": 4,
@@ -30479,6 +30486,10 @@
         "Infrastructure Must Be Reproducible, Not Manual"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 setup.py intact, no manual drift, hub lanes are the live carrier"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Infrastructure as Code Patterns"
@@ -46468,6 +46479,58 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-28-infrastructure-reproducible-carrier-probe.md",
+      "slug": "log/2026-12-28-infrastructure-reproducible-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Infrastructure Must Be Reproducible, Not Manual \u2014 thesis HOLDS and the hub is its own strongest carrier (every lane-1 refresh is a reproducible git commit + 0-error post-chain); the lesson's own incident carrier (wiki-sync systemd service) is retired history on this box \u2014 templates intact in repo, services never installed, host is bare-metal with no /mnt/c",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "iac",
+        "reproducibility",
+        "systemd",
+        "setup-tooling",
+        "service-templates",
+        "wiki-sync",
+        "bare-metal",
+        "carrier-probe",
+        "read-only",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-setup-py-live-2026-12-28",
+          "type": "observation",
+          "file": "read-only: tools/setup.py, services/, python3 -m tools.setup --services",
+          "description": "Live read 2026-12-28 ~22:4x UTC: the lesson's corrective artifact \u2014 `python3 -m tools.setup --services` \u2014 is intact and functional. The module lists both registered services (wiki-sync, wiki-watcher) from in-repo templates (services/wiki-sync.service.template, services/wiki-watcher.service.template) with the documented deploy/manage/log commands. The mechanism the 2026-04-08 incident corrected INTO still exists exactly as the lesson describes: reproducible service deployment from repository-tracked templates."
+        },
+        {
+          "id": "probe-no-manual-drift-2026-12-28",
+          "type": "observation",
+          "file": "read-only: systemctl --user list-unit-files, ~/.config/systemd/user/, crontab -l",
+          "description": "No manual-infrastructure drift found: zero wiki-*/hub units installed in the user systemd manager (the 261 listed units contain no wiki-sync or wiki-watcher), no stray service files in ~/.config/systemd/user/, empty crontab. The templates have never been deployed on ai-workstation \u2014 consistent with the sibling 2026-12-28 probes: the host is bare-metal Linux (no /mnt/c, sync Target NOT SET, sync never run), so the WSL-era wiki-sync/wiki-watcher daemons have no carrier here. The lesson's rule ('if it cannot be reproduced by running a command from the repository, it is a bug') has not been violated: all live maintenance runs through repository tooling."
+        },
+        {
+          "id": "probe-lesson-as-live-carrier-2026-12-28",
+          "type": "observation",
+          "file": "read-only: git log on this hub",
+          "description": "The lesson's own doctrine is the hub's operating law today: every wiki mutation by the scheduled agent lanes is a dated, descriptive git commit followed by `python3 -m tools.pipeline post` (indexes \u2192 manifest \u2192 validate \u2192 obsidian \u2192 lint) behind a 0-error gate \u2014 infrastructure-as-code applied to the knowledge system itself. A fresh clone + the post-chain reproduces the entire maintenance surface; nothing about this wiki depends on hand-made state on this box. This is the strongest carrier of the lesson yet \u2014 the 'infrastructure' being made reproducible is the wiki pipeline itself."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-28-knowledge-systems-foundational-carrier-probe.md",
       "slug": "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Lesson: Knowledge Systems Is the Foundational Domain for the Entire Wiki \u2014 carrier re-verification: thesis HOLDS, self-referential hub is now its own primary live carrier; breadth claim re-measured (7 non-log inbound pages, 3 domains \u2014 narrower than the April '30+ pages / 8 domains' framing); hub ~7x past the sources' own ~200-page emergence scale",
@@ -46920,6 +46983,55 @@
           "target": "Ground-truth probe 2026-12-28 \u2014 infrastructure enforcement carrier status"
         }
       ]
+    },
+    {
+      "path": "log/2026-12-28-quality-failure-prevention-carrier-probe.md",
+      "slug": "log/2026-12-28-quality-failure-prevention-carrier-probe",
+      "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 Model \u2014 Quality and Failure Prevention \u2014 spine model page last touched 2026-12-21 (body frozen 2026-04-28): re-probes its cited carriers read-only. Retired-project citations confirmed absent locally (OpenFleet doctor.py, AICP aicp/core/*.py, devops-control-plane README, OpenArms); sovereign-os line-1/2/3 carriers intact at unchanged HEAD d9872b29 (zfs-commit-gate, trust-boundaries, fs/network-boundary, agent-loop + gatewayd agentic path, eval-plane); Level-3 'deterministic orchestration' claim re-verified in-code: crates/sovereign-agent-loop/src/lib.rs StopReason{FinalAnswer,StepCap,RepeatedAction} + repeat guard at HEAD; AGENTIC-FIRST ordering comment (main.rs ~L1792) records the pre-fix silent-drop failure. No mutation of sovereign-os; hub-only writes.",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "quality-failure-prevention",
+        "spine-model",
+        "enforcement",
+        "carriers",
+        "sovereign-os",
+        "read-only",
+        "2026-12-28",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-local-absence-model-quality-2026-12-28",
+          "type": "observation",
+          "file": "ls ~/OpenFleet ~/openfleet ~/OpenArms ~/openarms ~/AICP ~/aicp ~/devops-control-plane (read-only, ai-workstation)",
+          "description": "All absent 2026-12-28 ~23:0x UTC \u2014 consistent with sibling probes 2026-12-26/27/28. The spine page's OpenFleet doctor.py (24 rules / 16 post-mortems), AICP aicp/core/{circuit_breaker,controller,dlq}.py stack, devops-control-plane README, and OpenArms 215-line hook set are historical evidence, not live state on this host. OpenFleet's GitHub repo remains public + dormant upstream (pushed_at 2026-04-22) per sibling probe wiki/log/2026-12-28-infrastructure-enforcement-carrier-status-probe.md \u2014 its enforcement artifacts are verifiable remotely, just not local/running."
+        },
+        {
+          "id": "probe-sovereign-os-carriers-2026-12-28",
+          "type": "observation",
+          "file": "~/sovereign-os crates/ (read-only) + git log -1",
+          "description": "sovereign-os HEAD unchanged at d9872b29 (same as 2026-12-26 three-lines probe). All Line-1 carrier crates present: sovereign-zfs-commit-gate, sovereign-trust-boundaries, sovereign-fs-boundary, sovereign-network-boundary, sovereign-eval-plane, sovereign-agent-loop. crates/sovereign-gatewayd/Cargo.toml line 62 wires sovereign-agent-loop. crates/sovereign-agent-loop/src/lib.rs at HEAD: StopReason enum {FinalAnswer, StepCap, RepeatedAction} (L61-68), repeat guard returns RepeatedAction 'instead of spinning until the step cap' (L107, L157), step-cap termination (L183), and a control-flow test asserting StepCap (L271) \u2014 the deterministic-orchestration (Level 3) property of the enforcement hierarchy is testable in-repo, not just documented."
+        },
+        {
+          "id": "probe-agentic-first-comment-2026-12-28",
+          "type": "observation",
+          "file": "~/sovereign-os/crates/sovereign-gatewayd/src/main.rs L1789-1800 (read-only)",
+          "description": "The AGENTIC-FIRST ordering comment (added with the silent-drop fix) is itself Line-1 evidence and a live instance of the spine model's own failure taxonomy: 'This ordering was reversed, and the consequence was silent: a request naming a proxy-backed model with sovereign_agentic:true returned an ordinary proxied completion \u2014 the capability dropped without a word, no tools, no error, nothing in the journal.' Silent enforcement failure, recorded in code comments, fixed by ordering + documentation. Gateway :8081 answered /v1/models with the BitNet GGUF backend; active-runtime-profile = muse-glimmer-qwen4-dual (rotated since 2026-12-26 probe's qwen4-nvfp4-dual-candidate \u2014 serving-plane churn is owned by other lanes; this probe records only)."
+        }
+      ],
+      "layer": 1,
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
     },
     {
       "path": "log/2026-12-28-schema-is-real-product-carrier-probe.md",
@@ -47516,8 +47628,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T17:43:39-0500",
-      "updated": "2026-12-28T17:43:39-0500",
+      "created": "2026-12-28T19:13:39-0500",
+      "updated": "2026-12-28T19:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49841,8 +49953,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T17:43:39-0500",
-      "updated": "2026-12-28T17:43:39-0500",
+      "created": "2026-12-28T19:13:39-0500",
+      "updated": "2026-12-28T19:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -86417,8 +86529,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-28",
-      "last_reviewed": "",
+      "updated": "2026-12-28",
+      "last_reviewed": "2026-12-28",
       "tags": [
         "model",
         "spine",
@@ -86432,6 +86544,13 @@
         "methodology"
       ],
       "sources": [
+        {
+          "id": "probe-quality-failure-prevention-carrier-2026-12-28",
+          "type": "observation",
+          "file": "wiki/log/2026-12-28-quality-failure-prevention-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-28 (hub-evolve) \u2014 carrier re-verification: retired-project citations absent locally; sovereign-os Line-1 carriers intact at HEAD d9872b29; Level-3 deterministic orchestration re-verified in crates/sovereign-agent-loop/src/lib.rs",
+          "ingested": "2026-12-28"
+        },
         {
           "id": "src-autobe-compiler-verified-backend-generation",
           "type": "wiki",
@@ -86537,6 +86656,10 @@
         {
           "verb": "RELATES TO",
           "target": "Skyscraper, Pyramid, Mountain"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-28 \u2014 Quality and Failure Prevention carrier status"
         }
       ]
     },
@@ -90658,7 +90781,7 @@
     },
     "cross-domain": {
       "page_count": 412,
-      "relationship_count": 2158
+      "relationship_count": 2160
     },
     "ai-agents": {
       "page_count": 156,
@@ -90709,7 +90832,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 246,
+      "page_count": 248,
       "relationship_count": 92
     },
     "hardware": {
@@ -92440,6 +92563,7 @@
       "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-quality-failure-prevention-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/01_drafts/block-with-reason-and-justified-escalation",
@@ -93539,6 +93663,7 @@
       "log/2026-12-27-mandatory-without-verification-carrier-probe",
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-28-glm-4-7-flash-hf-verification",
+      "log/2026-12-28-quality-failure-prevention-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/ops/BACKLOG",
@@ -93713,6 +93838,7 @@
       "domains/devops/wsl2-development-patterns",
       "lessons/03_validated/methodology-quality/infrastructure-must-be-reproducible-not-manual",
       "log/2026-12-27-polling-vs-event-driven-carrier-probe",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "sources/tools-and-platforms/src-openclaw-billing-proxy-zacdcook"
     ],
     "endpoint": [
@@ -97804,12 +97930,14 @@
       "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-quality-failure-prevention-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
@@ -98181,6 +98309,7 @@
     "iac": [
       "domains/cross-domain/methodology-artifacts/chains/domain-chain-infrastructure",
       "domains/devops/infrastructure-as-code-patterns",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan",
       "spine/models/agent-config/model-markdown-as-iac"
     ],
@@ -98734,7 +98863,8 @@
       "domains/devops/infrastructure-as-code-patterns"
     ],
     "service-templates": [
-      "domains/devops/infrastructure-as-code-patterns"
+      "domains/devops/infrastructure-as-code-patterns",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe"
     ],
     "document": [
       "domains/devops/stage-gate-methodology"
@@ -101282,10 +101412,12 @@
     ],
     "reproducibility": [
       "lessons/03_validated/methodology-quality/infrastructure-must-be-reproducible-not-manual",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "sources/src-browsecomp-plus-a-more-fair-and-transparent-evaluation-benchmark-of-deep-researc"
     ],
     "setup-tooling": [
-      "lessons/03_validated/methodology-quality/infrastructure-must-be-reproducible-not-manual"
+      "lessons/03_validated/methodology-quality/infrastructure-must-be-reproducible-not-manual",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe"
     ],
     "invisible-infrastructure": [
       "lessons/03_validated/methodology-quality/infrastructure-must-be-reproducible-not-manual"
@@ -104326,12 +104458,14 @@
       "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
       "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-quality-failure-prevention-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
@@ -104380,6 +104514,7 @@
       "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
@@ -104390,6 +104525,7 @@
       "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-quality-failure-prevention-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
@@ -104411,8 +104547,10 @@
       "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
+      "log/2026-12-28-quality-failure-prevention-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe"
@@ -104575,6 +104713,7 @@
       "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
       "log/2026-12-27-per-role-command-design-carrier-probe",
       "log/2026-12-27-polling-vs-event-driven-carrier-probe",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe"
     ],
@@ -104684,10 +104823,12 @@
       "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-harness-ownership-convergence-carrier-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
+      "log/2026-12-28-quality-failure-prevention-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
@@ -104730,6 +104871,12 @@
       "log/walkthrough-c-openfleet-ground-truth-verification-2026-04",
       "patterns/03_validated/enforcement/three-lines-of-defense-immune-system-for-agent-quality"
     ],
+    "wiki-sync": [
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe"
+    ],
+    "bare-metal": [
+      "log/2026-12-28-infrastructure-reproducible-carrier-probe"
+    ],
     "ground-truth-probe": [
       "log/2026-12-28-knowledge-systems-foundational-carrier-probe",
       "log/2026-12-28-llm-maintained-wikis-carrier-probe",
@@ -104769,6 +104916,15 @@
     ],
     "REASON-bypass": [
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe"
+    ],
+    "quality-failure-prevention": [
+      "log/2026-12-28-quality-failure-prevention-carrier-probe"
+    ],
+    "spine-model": [
+      "log/2026-12-28-quality-failure-prevention-carrier-probe"
+    ],
+    "carriers": [
+      "log/2026-12-28-quality-failure-prevention-carrier-probe"
     ],
     "executor-rotation": [
       "log/2026-12-28-schema-is-real-product-carrier-probe",
@@ -114529,6 +114685,12 @@
       ]
     },
     {
+      "target": "Ground-truth probe 2026-12-28 \u2014 Quality and Failure Prevention carrier status",
+      "referenced_by": [
+        "Model \u2014 Quality and Failure Prevention"
+      ]
+    },
+    {
       "target": "Ground-truth probe 2026-12-28 \u2014 Wiki-as-hub bidirectional legs re-verified",
       "referenced_by": [
         "The Wiki Is a Hub, Not a Silo"
@@ -114569,6 +114731,12 @@
       "target": "Ground-truth probe 2026-12-28 \u2014 schema-artifact growth git-verified; thesis holds at 7x scale",
       "referenced_by": [
         "Lesson \u2014 Schema Is the Real Product \u2014 Not the Content"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-28 \u2014 setup.py intact, no manual drift, hub lanes are the live carrier",
+      "referenced_by": [
+        "Infrastructure Must Be Reproducible, Not Manual"
       ]
     },
     {
