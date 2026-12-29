@@ -12,7 +12,8 @@ derived_from:
   - "Methodology Framework"
   - "Stage-Gate Methodology"
 created: 2026-04-09
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 sources:
   - id: directive-follow-own-methodology
     type: log
@@ -24,10 +25,38 @@ sources:
     file: raw/notes/2026-04-09-user-directive-stop-rushing.md
     title: User Directive — STOP RUSHING
     ingested: 2026-04-09
+  - id: probe-practice-what-it-documents-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-practice-what-it-documents-carrier-probe.md
+    title: "Evidence Log — Practice What It Documents Carrier Probe (2026-12-29): thesis HOLDS, fix verified as live mechanism"
+    ingested: 2026-12-29
 tags: [failure-lesson, methodology, quality, self-enforcement, claude-md, practice-what-you-preach, rules, agent-behavior]
 ---
 
 # The Agent Must Practice What It Documents
+
+> [!warning] Carrier-status refresh — 2026-12-29 (ground-truth probe)
+> This page was frozen at `updated: 2026-04-13` while its DERIVED-FROM sources
+> moved (Methodology Framework 2026-12-22; Stage-Gate Methodology 2026-12-22).
+> Read-only probe 2026-12-29 (evidence log
+> [[2026-12-29-practice-what-it-documents-carrier-probe|Evidence Log — Practice
+> What It Documents Carrier Probe]]): **thesis HOLDS** — and the fix this
+> lesson demanded is now the mechanism: this hub's GENERATED
+> `scripts/claude-code-env/templates/CLAUDE.md` (180 lines) carries the
+> methodology as OPERATIONAL rules ("SDD + TDD as standing methodology":
+> spec-before-code, tests-before-implementation, "Layer 0 = operator words
+> verbatim … logged verbatim to `raw/notes/` BEFORE acting. Sacrosanct."),
+> idempotently re-applied at every SessionStart and re-injected post-compaction
+> by the env-bootstrap hooks — enforcement by harness, not agent discipline,
+> exactly the knowledge-flow-upward hierarchy this page's Insight table
+> prescribes. External carrier: sovereign-os charter at HEAD d9872b29
+> (`docs/sdd/000-charter.md`: "every stage **specified before built** (SDD)
+> and **tested before run on real hardware** (TDD)"). Host caveat surfaced
+> for the operator: `~/.claude/env-bootstrap/` mirror absent on this box at
+> probe time. Historical caveat: both sources carry OpenArms-deprecation
+> provenance banners per sacrosanct operator directive 2026-12-21 (verbatim
+> quoted on the sources); the April operator quote below is a historical
+> citation and the lesson itself is undeprecated.
 
 ## Summary
 
@@ -122,6 +151,7 @@ This lesson applies to any system that both produces and consumes its own method
 
 - DERIVED FROM: [[methodology-framework|Methodology Framework]]
 - DERIVED FROM: [[stage-gate-methodology|Stage-Gate Methodology]]
+- EVIDENCED BY: [[2026-12-29-practice-what-it-documents-carrier-probe|Evidence Log — Practice What It Documents Carrier Probe (2026-12-29)]]
 - RELATES TO: [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]] (the same incident)
 - RELATES TO: [[always-plan-before-executing|Always Plan Before Executing]]
 - RELATES TO: [[immune-system-rules|Immune System Rules]] (this lesson IS the immune system principle)
@@ -131,6 +161,7 @@ This lesson applies to any system that both produces and consumes its own method
 
 [[methodology-framework|Methodology Framework]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
+[[Evidence Log — Practice What It Documents Carrier Probe (2026-12-29)]]
 [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]]
 [[always-plan-before-executing|Always Plan Before Executing]]
 [[immune-system-rules|Immune System Rules]]

@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T11:40:08.502404+00:00",
+  "generated": "2026-12-29T12:25:15.464257+00:00",
   "stats": {
-    "pages": 1455,
+    "pages": 1456,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4933,
+    "relationships": 4934,
     "tags_unique": 4809,
     "layers": {
       "3": 9,
@@ -30141,8 +30141,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "failure-lesson",
         "methodology",
@@ -30167,6 +30167,13 @@
           "file": "raw/notes/2026-04-09-user-directive-stop-rushing.md",
           "title": "User Directive \u2014 STOP RUSHING",
           "ingested": "2026-04-09"
+        },
+        {
+          "id": "probe-practice-what-it-documents-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-practice-what-it-documents-carrier-probe.md",
+          "title": "Evidence Log \u2014 Practice What It Documents Carrier Probe (2026-12-29): thesis HOLDS, fix verified as live mechanism",
+          "ingested": "2026-12-29"
         }
       ],
       "layer": 4,
@@ -30186,6 +30193,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "Stage-Gate Methodology"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Evidence Log \u2014 Practice What It Documents Carrier Probe (2026-12-29)"
         },
         {
           "verb": "RELATES TO",
@@ -47732,6 +47743,74 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-practice-what-it-documents-carrier-probe.md",
+      "slug": "log/2026-12-29-practice-what-it-documents-carrier-probe",
+      "title": "Evidence Log \u2014 The Agent Must Practice What It Documents \u2014 Carrier Probe (2026-12-29)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence",
+        "probe",
+        "methodology",
+        "self-enforcement",
+        "claude-md",
+        "carrier-status",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "pipeline-evolve-stale",
+          "type": "tool",
+          "file": "tools/pipeline.py",
+          "title": "pipeline evolve --stale (lesson flagged: sources Methodology Framework updated 2026-12-22 + Stage-Gate Methodology updated 2026-12-22; lesson still updated 2026-04-13)"
+        },
+        {
+          "id": "methodology-framework-page",
+          "type": "wiki",
+          "file": "wiki/domains/cross-domain/methodology-framework/methodology-framework.md",
+          "title": "DERIVED-FROM source page (updated 2026-12-22, carries OpenArms-deprecation provenance banner)"
+        },
+        {
+          "id": "stage-gate-page",
+          "type": "wiki",
+          "file": "wiki/domains/devops/stage-gate-methodology.md",
+          "title": "DERIVED-FROM source page (updated 2026-12-22, same provenance banner)"
+        },
+        {
+          "id": "claude-md-template",
+          "type": "file",
+          "file": "scripts/claude-code-env/templates/CLAUDE.md",
+          "title": "This hub's GENERATED operator-template CLAUDE.md (180 lines) \u2014 operational carrier of methodology rules"
+        },
+        {
+          "id": "sfif-charter",
+          "type": "file",
+          "file": "~/sovereign-os/docs/sdd/000-charter.md",
+          "title": "External carrier: sovereign-os charter 'every stage specified before built (SDD) and tested before run on real hardware (TDD)' (HEAD d9872b29, read-only)"
+        },
+        {
+          "id": "claude-md-structural-patterns-probe",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-claude-md-structural-patterns-carrier-probe.md",
+          "title": "Sibling probe (2026-12-29) \u2014 the harness re-assertion mechanism verified live"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "Practice What It Documents Carrier Probe"
+      ],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-sfif-carrier-probe.md",
       "slug": "log/2026-12-29-sfif-carrier-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Pattern: Scaffold \u2192 Foundation \u2192 Infrastructure \u2192 Features \u2014 oldest stale [pattern] (updated 2026-04-10); thesis HOLDS and the pattern now has its strongest carrier yet: sovereign-os SDD-000 charter enshrines SFIF as verbatim sacrosanct discipline with per-tier stage gates, while the page's April instance carriers (this hub's watcher/sync features, OpenFleet doctor.py, AICP) are frozen historical state per the 2026-12-25/26 executor-rotation and deprecation banner chain",
@@ -48373,8 +48452,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T06:28:39-0500",
-      "updated": "2026-12-29T06:28:39-0500",
+      "created": "2026-12-29T07:13:39-0500",
+      "updated": "2026-12-29T07:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50745,8 +50824,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T06:28:39-0500",
-      "updated": "2026-12-29T06:28:39-0500",
+      "created": "2026-12-29T07:13:39-0500",
+      "updated": "2026-12-29T07:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -91716,7 +91795,7 @@
     },
     "cross-domain": {
       "page_count": 415,
-      "relationship_count": 2168
+      "relationship_count": 2169
     },
     "ai-agents": {
       "page_count": 157,
@@ -91767,7 +91846,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 256,
+      "page_count": 257,
       "relationship_count": 92
     },
     "hardware": {
@@ -92235,6 +92314,7 @@
       "log/2026-04-24-session-handoff-brain-refactor-rules-and-hooks",
       "log/2026-04-24-top-layer-routing-refactor-claude-md-gap-analysis",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
+      "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "patterns/01_drafts/progressive-structural-enrichment-in-agent-config",
       "patterns/01_drafts/three-layer-agent-context-architecture",
       "patterns/03_validated/knowledge/claude-md-structural-patterns",
@@ -93409,6 +93489,7 @@
       "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
       "patterns/01_drafts/agent-execution-cost-optimization-stack",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
@@ -96111,6 +96192,7 @@
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
@@ -101034,7 +101116,8 @@
     ],
     "self-enforcement": [
       "lessons/01_drafts/audit-on-distillation-discipline-when-promoting-a-bug-class-to-lesson-layer-audit-codebase-immediately",
-      "lessons/03_validated/methodology-process/the-agent-must-practice-what-it-documents"
+      "lessons/03_validated/methodology-process/the-agent-must-practice-what-it-documents",
+      "log/2026-12-29-practice-what-it-documents-carrier-probe"
     ],
     "tdd": [
       "lessons/01_drafts/build-pipeline-via-sdd-tdd-real-bugs-caught-only-when-tests-execute-actual-renderers",
@@ -105489,6 +105572,7 @@
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
@@ -105588,6 +105672,7 @@
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
@@ -105615,6 +105700,7 @@
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe"
     ],
@@ -105658,6 +105744,7 @@
       "log/2026-12-27-artifact-system-decisions-staleness-probe",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-t072-profile-template-delivery",
       "log/2026-12-29-three-classes-carrier-probe"
@@ -106006,6 +106093,7 @@
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe"
@@ -115390,6 +115478,12 @@
       "target": "Evidence Log \u2014 Methodology Framework Carrier Probe",
       "referenced_by": [
         "Methodology Is a Framework, Not a Fixed Pipeline"
+      ]
+    },
+    {
+      "target": "Evidence Log \u2014 Practice What It Documents Carrier Probe",
+      "referenced_by": [
+        "The Agent Must Practice What It Documents"
       ]
     },
     {
