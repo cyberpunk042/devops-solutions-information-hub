@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T03:25:53.629034+00:00",
+  "generated": "2026-12-29T04:10:26.698224+00:00",
   "stats": {
-    "pages": 1442,
+    "pages": 1443,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4922,
-    "tags_unique": 4796,
+    "relationships": 4923,
+    "tags_unique": 4798,
     "layers": {
       "3": 9,
       "5": 40,
@@ -31127,8 +31127,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-10",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "skills",
         "interoperability",
@@ -31183,6 +31183,10 @@
         {
           "verb": "FEEDS INTO",
           "target": "LLM Wiki Pattern"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-29 \u2014 Skill Specification carrier status"
         }
       ]
     },
@@ -47465,6 +47469,64 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-skill-specification-carrier-probe.md",
+      "slug": "log/2026-12-29-skill-specification-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Skill Specification Is the Key to Ecosystem Interoperability \u2014 oldest stale [lesson] alongside sibling (updated 2026-04-10); thesis HOLDS and is STRONGER \u2014 spec gravity well widened to marketplace-wide distribution (obsidianmd org plugin for OpenClaw/ClawHub) and the host's own agent runtimes are verified SKILL.md consumers",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "obsidian-skills",
+        "agentskills-io",
+        "skillmd",
+        "interoperability",
+        "openclaw",
+        "clawhub",
+        "carrier-status",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "lesson-skill-specification",
+          "type": "note",
+          "file": "wiki/lessons/03_validated/tools-architecture/skill-specification-is-key-to-interoperability.md",
+          "title": "Subject page of this probe \u2014 layered 2026-12-29 carrier-status banner applied",
+          "ingested": "2026-12-29"
+        },
+        {
+          "id": "probe-source-moved-2026-12-29",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (hub root, read-only)",
+          "description": "2026-12-29 ~04:1x UTC: page flagged stale because DERIVED-FROM source 'Obsidian Skills Ecosystem' carries updated 2026-12-23 (that page received its own dated banner 2026-12-23 recording the kepano\u2192obsidianmd repo move, skill-set growth 5\u21927, and marketplace-wide distribution). The lesson page itself was last touched 2026-04-10. This probe verifies the lesson's thesis against that moved ground truth plus the host's own runtime."
+        },
+        {
+          "id": "probe-obsidianmd-upstream-2026-12-29",
+          "type": "observation",
+          "file": "https://api.github.com/repos/kepano/obsidian-skills (redirect) + https://api.github.com/repos/obsidianmd/obsidian-skills + raw README (read-only)",
+          "description": "GitHub API 2026-12-29: kepano/obsidian-skills 301-redirects to repositories/1126947080 = obsidianmd/obsidian-skills (official org; consistent with sibling 2026-12-23 banner). Re-measured: 60,172 stars (sibling recorded ~59.7k on 2026-12-23 \u2014 still growing), pushed_at 2026-12-14T17:54:00Z, archived: false, latest release tag 1.2.4 published 2026-12-14T17:39:28Z. README (raw, main) line 3: skills 'follow the Agent Skills specification (agentskills.io), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenClaw, OpenCode, and many more' \u2014 the spec-gravity-well claim now names OpenClaw explicitly. README lines 77-90: an official OpenClaw plugin install path exists ('openclaw plugins install @obsidian/obsidian' from ClawHub, clawhub.ai/obsidian/plugins/obsidian) plus 'npx skills add' (vercel-labs/skills) for the rest. Repo root carries .agents/, .claude-plugin/, .cursor-plugin/, plugins/ \u2014 multi-marketpackaged from inside the spec repo itself."
+        },
+        {
+          "id": "probe-host-skillmd-consumers-2026-12-29",
+          "type": "observation",
+          "file": "ls ~/.claude/skills/synced/... + ~/.openclaw/workspace/skills/ + npm global openclaw skills dir + ~/.codex/skills (read-only)",
+          "description": "The host's own agent runtimes are live SKILL.md consumers, confirming the lesson's 'any conforming agent can load' claim locally: (1) OpenClaw 2026.9.1 installed globally ships 50+ bundled SKILL.md skills (weather, tmux, healthcheck, skill-creator, obsidian, clawhub, \u2026) under the npm package skills/ dir; (2) four custom workspace skills in SKILL.md format with name+description frontmatter (~/.openclaw/workspace/skills/: gpu-workload-qualification-on-live-host, nspawn-tests-on-live-host, ops-cron-worker, trace-live-output-markers); (3) ~/.claude/skills/synced/ holds a synced bundle of 16 SKILL.md-format skills (deep-research, skill-creator, docx, pptx, xlsx, pdf, mcp-builder, \u2026) \u2014 the same skill-creator name exists in both ecosystems, independent convergent instances of one format; (4) the hub's own AGENTS.md Skills section instructs the agent to load skills from <location> SKILL.md files. The lesson's prescription ('this wiki's skill system: skills should be published as agentskills.io-conformant files') is already how this host's skills are packaged."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -47806,8 +47868,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T22:13:39-0500",
-      "updated": "2026-12-28T22:13:39-0500",
+      "created": "2026-12-28T22:58:39-0500",
+      "updated": "2026-12-28T22:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50131,8 +50193,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T22:13:39-0500",
-      "updated": "2026-12-28T22:13:39-0500",
+      "created": "2026-12-28T22:58:39-0500",
+      "updated": "2026-12-28T22:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -91030,7 +91092,7 @@
     },
     "cross-domain": {
       "page_count": 412,
-      "relationship_count": 2162
+      "relationship_count": 2163
     },
     "ai-agents": {
       "page_count": 157,
@@ -91081,7 +91143,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 250,
+      "page_count": 251,
       "relationship_count": 92
     },
     "hardware": {
@@ -92353,6 +92415,7 @@
       "log/2026-12-26-markdown-as-iac-live-companion-file-probe",
       "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "log/2026-12-27-context-management-primary-lever-carrier-probe",
+      "log/2026-12-29-skill-specification-carrier-probe",
       "openclaw-command-center",
       "openclaw-subscription-billing-proxy-source-raw-articles-zacdcookopenclaw-billing",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
@@ -98206,6 +98269,7 @@
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-skill-specification-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -101768,7 +101832,8 @@
       "lessons/03_validated/tools-architecture/hook-scope-machine-vs-project-level-cross-firing-anti-pattern"
     ],
     "interoperability": [
-      "lessons/03_validated/tools-architecture/skill-specification-is-key-to-interoperability"
+      "lessons/03_validated/tools-architecture/skill-specification-is-key-to-interoperability",
+      "log/2026-12-29-skill-specification-carrier-probe"
     ],
     "specification": [
       "lessons/03_validated/tools-architecture/skill-specification-is-key-to-interoperability"
@@ -104740,6 +104805,7 @@
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-skill-specification-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -104802,7 +104868,8 @@
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
-      "log/2026-12-29-follow-method-of-work-carrier-probe"
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-skill-specification-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -104826,7 +104893,8 @@
       "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
-      "log/2026-12-29-follow-method-of-work-carrier-probe"
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-skill-specification-carrier-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -105224,10 +105292,27 @@
       "patterns/03_validated/knowledge/claude-md-structural-patterns"
     ],
     "carrier-status": [
-      "log/2026-12-29-follow-method-of-work-carrier-probe"
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-skill-specification-carrier-probe"
     ],
     "2026-12-29": [
-      "log/2026-12-29-follow-method-of-work-carrier-probe"
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-skill-specification-carrier-probe"
+    ],
+    "obsidian-skills": [
+      "log/2026-12-29-skill-specification-carrier-probe"
+    ],
+    "agentskills-io": [
+      "log/2026-12-29-skill-specification-carrier-probe",
+      "sources/tools-integration/src-hermes-agent-nousresearch-self-improving-personal-agent"
+    ],
+    "skillmd": [
+      "log/2026-12-29-skill-specification-carrier-probe"
+    ],
+    "clawhub": [
+      "log/2026-12-29-skill-specification-carrier-probe",
+      "sources/ai-agents/src-openarms-vision",
+      "sources/tools-integration/src-venturebeat-agent-integration-layer-supply-chain-poisoning-cli-anything-skill-md-2026"
     ],
     "archived": [
       "log/archived/agent-directive-original"
@@ -107354,10 +107439,6 @@
     ],
     "skill-registry": [
       "sources/ai-agents/src-openarms-vision"
-    ],
-    "clawhub": [
-      "sources/ai-agents/src-openarms-vision",
-      "sources/tools-integration/src-venturebeat-agent-integration-layer-supply-chain-poisoning-cli-anything-skill-md-2026"
     ],
     "mcporter": [
       "sources/ai-agents/src-openarms-vision"
@@ -111494,9 +111575,6 @@
     "dialectic-user-modeling": [
       "sources/tools-integration/src-hermes-agent-nousresearch-self-improving-personal-agent"
     ],
-    "agentskills-io": [
-      "sources/tools-integration/src-hermes-agent-nousresearch-self-improving-personal-agent"
-    ],
     "openclaw-migration": [
       "sources/tools-integration/src-hermes-agent-nousresearch-self-improving-personal-agent"
     ],
@@ -115069,6 +115147,12 @@
       "target": "Ground-truth probe 2026-12-29 \u2014 Follow the Method of Work carrier status",
       "referenced_by": [
         "Follow the Method of Work Not the Methodology Label"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-29 \u2014 Skill Specification carrier status",
+      "referenced_by": [
+        "Skill Specification Is the Key to Ecosystem Interoperability"
       ]
     },
     {

@@ -9,7 +9,8 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-10
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 derived_from:
   - "Synthesis: kepano/obsidian-skills"
   - "Obsidian Skills Ecosystem"
@@ -18,10 +19,41 @@ sources:
     type: documentation
     url: https://github.com/kepano/obsidian-skills
     title: kepano/obsidian-skills
+sources_added:
+  - id: probe-skill-specification-carrier-2026-12-29
+    type: observation
+    file: wiki/log/2026-12-29-skill-specification-carrier-probe.md
+    title: "Ground-truth probe 2026-12-29 — carrier-status refresh (obsidianmd upstream re-measured: 60,172 stars, v1.2.4, marketplace-wide incl. OpenClaw/ClawHub; host OpenClaw+Claude skill dirs verified as SKILL.md consumers)"
+    ingested: 2026-12-29
 tags: [skills, interoperability, specification, obsidian, agent-skills, portability, standards]
 ---
 
 # Skill Specification Is the Key to Ecosystem Interoperability
+
+> [!warning] Carrier-status note — 2026-12-29 (stale-knowledge refresh, layered)
+> Flagged stale by `pipeline evolve --stale`: DERIVED-FROM source 'Obsidian
+> Skills Ecosystem' moved (updated 2026-12-23 via its own dated banner — repo
+> moved kepano/ → obsidianmd/ org, skill set grew 5→7, distribution went
+> marketplace-wide). Re-verified against live ground truth (evidence log
+> [[2026-12-29-skill-specification-carrier-probe|probe 2026-12-29]]):
+> **the lesson HOLDS and is strengthened.** (a) The spec gravity well widened:
+> upstream obsidianmd/obsidian-skills (60,172 stars, release 1.2.4, not
+> archived, re-measured 2026-12-29) documents first-party installs across
+> Claude, ChatGPT/Codex, Cursor, Copilot, Hermes, Kiro, **OpenClaw (ClawHub
+> plugin `@obsidian/obsidian`)**, and OpenCode — from inside the spec-conformant
+> repo itself (`.claude-plugin/`, `.cursor-plugin/`, `plugins/` at root);
+> marketplaces add an Obsidian channel rather than Obsidian building
+> channel-specific formats — exactly the causation predicted. (b) This host is
+> itself a conforming consumer: OpenClaw 2026.9.1 ships 50+ bundled SKILL.md
+> skills; four custom workspace skills are SKILL.md-format; ~/.claude/skills/
+> synced holds 16 more (including a `skill-creator` — the same skill name
+> independently present in both ecosystems). The April applicability bullet's
+> named projects (openfleet/AICP/DSPD) are historical context — openfleet
+> dormant-but-public, OpenArms deprecated per operator directive 2026-12-21
+> (verbatim, sacrosanct: *"it still talk about openarms but that is deprecated,
+> an old idea no longer needed"*) — the prescription (publish SKILL.md for
+> inherited compatibility) is project-agnostic and stands. All April text
+> retained verbatim (adding ≠ discarding); no maturity promotion.
 
 ## Summary
 
@@ -85,6 +117,7 @@ This lesson applies directly to:
 - RELATES TO: [[notebooklm-skills|NotebookLM Skills]]
 - ENABLES: [[obsidian-skills-ecosystem|Obsidian Skills Ecosystem]]
 - FEEDS INTO: [[llm-wiki-pattern|LLM Wiki Pattern]]
+- EVIDENCED BY: [[2026-12-29-skill-specification-carrier-probe|Ground-truth probe 2026-12-29 — Skill Specification carrier status]]
 
 ## Backlinks
 
@@ -94,4 +127,5 @@ This lesson applies directly to:
 [[claude-code-skills|Claude Code Skills]]
 [[notebooklm-skills|NotebookLM Skills]]
 [[llm-wiki-pattern|LLM Wiki Pattern]]
+[[Ground-truth probe 2026-12-29 — Skill Specification carrier status]]
 [[model-skills-commands-hooks|Model — Skills, Commands, and Hooks]]
