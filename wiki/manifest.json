@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T04:56:42.337648+00:00",
+  "generated": "2026-12-29T05:40:48.593064+00:00",
   "stats": {
-    "pages": 1444,
+    "pages": 1447,
     "domains": 27,
     "sources": 353,
     "comparisons": 15,
-    "relationships": 4924,
-    "tags_unique": 4800,
+    "relationships": 4925,
+    "tags_unique": 4802,
     "layers": {
       "3": 9,
       "5": 40,
@@ -29262,8 +29262,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "llm-wiki",
         "maintenance",
@@ -29279,6 +29279,20 @@
           "type": "youtube-transcript",
           "file": "raw/transcripts/karpathy-claude-code-10x.txt",
           "title": "Andrej Karpathy Just 10x'd Everyone's Claude Code"
+        },
+        {
+          "id": "note-hub-evolve-carrier-probe-2026-12-28",
+          "type": "note",
+          "file": "wiki/log/2026-12-28-wiki-maintenance-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-28 carrier re-verification probe (thesis holds; unattended every-45m lane is the live carrier)",
+          "ingested": "2026-12-28"
+        },
+        {
+          "id": "note-hub-evolve-refresh-completion-2026-12-29",
+          "type": "note",
+          "file": "wiki/log/2026-12-29-wiki-maintenance-refresh-completion-probe.md",
+          "title": "Hub-evolve 2026-12-29 probe \u2014 2026-12-28 refresh banner found never committed; carriers re-verified live and banner applied here",
+          "ingested": "2026-12-29"
         }
       ],
       "layer": 4,
@@ -29318,6 +29332,10 @@
         {
           "verb": "COMPARES TO",
           "target": "LLM Wiki vs RAG"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-29 \u2014 Wiki Maintenance refresh completion"
         }
       ]
     },
@@ -47577,6 +47595,58 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-wiki-maintenance-refresh-completion-probe.md",
+      "slug": "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: The Wiki Maintenance Problem Is Solved by LLM Automation \u2014 refresh completion: the 2026-12-28 carrier probe's lesson-side banner was found NEVER COMMITTED (commit a206bc77 contained only the probe log); carriers re-verified live and the banner applied 2026-12-29; thesis HOLDS unchanged",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "llm-wiki",
+        "maintenance",
+        "automation",
+        "wiki-decay",
+        "second-brain",
+        "lost-update",
+        "refresh-completion",
+        "re-measurement",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-lost-banner-2026-12-29",
+          "type": "observation",
+          "file": "read-only: git show --stat a206bc77, git log -- wiki/lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation.md, pipeline evolve --stale",
+          "description": "Local read 2026-12-29 ~05:4x UTC: the 2026-12-28 16:25 commit (a206bc77, 'Lesson \u2014 The Wiki Maintenance Problem Is Solved by LLM Automation \u2014 layered 2026-12-28 carrier-status refresh banner') contains ONLY the probe log + log index + ops churn + manifest \u2014 6 files, none of them the lesson page. `git log` on the lesson path shows its last commit is 2026-04-13 (6f00e1f L2 sweep); the page still carries `updated: 2026-04-13` and no banner, and `pipeline evolve --stale` still flags it. The sibling run's lesson-side edit was written but never committed \u2014 a lost update. This run completes it."
+        },
+        {
+          "id": "probe-carriers-live-2026-12-29",
+          "type": "observation",
+          "file": "read-only: tools/pipeline.py post_chain, wiki/config/wiki-schema.yaml, wiki/manifest.json, .watcher-state.json, ls .mcp.json, tools/mcp_server.py",
+          "description": "Carrier re-verification 2026-12-29: post_chain intact (Step 1 indexes \u2192 2 manifest \u2192 3 validate \u2192 4a/4b obsidian+wikilinks \u2192 5 lint, tools/pipeline.py lines ~187-259); schema live at 344 lines / 9 required fields / 22 whitelisted relationship verbs (wiki/config/wiki-schema.yaml, 2026-05-09 operator-authorized extension block included); hub scale 1,446 pages / 4,924 relationships / 27 domains (manifest generated 2026-12-29T05:39 UTC); watcher last_events frozen 2026-12-28T00:39 (dormant, consistent with sibling probes); no .mcp.json on host \u2014 CLI/scheduled-agent executors remain the live maintenance carriers, consistent with the lesson's executor-agnostic economics claim."
+        },
+        {
+          "id": "probe-no-drift-2026-12-29",
+          "type": "observation",
+          "file": "cross-reference: wiki/log/2026-12-28-wiki-maintenance-carrier-probe.md (read-only)",
+          "description": "All findings of the 2026-12-28 probe re-confirmed unchanged: thesis HOLDS; the page's numeric content (15 files/pass, 383-file token reduction, Memex 1945) is historical source citation, not live-state assertion \u2014 no drift. The 'four-project ecosystem' Applicability members remain absent from the host; OpenArms deprecated per sacrosanct operator directive 2026-12-21 (verbatim quoted on the lesson banner). The refresh is a carrier-status confirmation, same verdict as the sibling probe \u2014 now actually reflected in the page."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -47918,8 +47988,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T23:43:39-0500",
-      "updated": "2026-12-28T23:43:39-0500",
+      "created": "2026-12-29T00:28:39-0500",
+      "updated": "2026-12-29T00:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49268,6 +49338,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/health-2026-12-29.md",
+      "slug": "log/ops/health-2026-12-29",
+      "title": "Health log 2026-12-29",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-29T00:03:10-0500",
+      "updated": "2026-12-29T00:03:10-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "healthwatch",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/ALERT-cleared-2026-12-03T150242.md",
       "slug": "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "title": "ACTIVE ALERT",
@@ -50243,8 +50336,32 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-28T23:43:39-0500",
-      "updated": "2026-12-28T23:43:39-0500",
+      "created": "2026-12-28T23:58:39-0500",
+      "updated": "2026-12-28T23:58:39-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "dashboard",
+        "sovereign",
+        "backlog"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/dashboard-2026-12-29.md",
+      "slug": "log/ops/reports/dashboard-2026-12-29",
+      "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-29T00:28:39-0500",
+      "updated": "2026-12-29T00:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -91197,14 +91314,14 @@
     },
     "knowledge-systems": {
       "page_count": 43,
-      "relationship_count": 217
+      "relationship_count": 218
     },
     "build-pipeline": {
       "page_count": 1,
       "relationship_count": 0
     },
     "log": {
-      "page_count": 252,
+      "page_count": 253,
       "relationship_count": 92
     },
     "hardware": {
@@ -91216,7 +91333,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 110,
+      "page_count": 112,
       "relationship_count": 0
     },
     "agent-config": {
@@ -93950,6 +94067,7 @@
       "log/2026-05-21-selfdef-layer-up-batch-15-milestones-promoted-to-done",
       "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "patterns/02_synthesized/second-brain-observer-pattern-extracting-learnings-from-live-sister-project-sessions",
       "patterns/03_validated/architecture/progressive-distillation",
       "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth",
@@ -95139,6 +95257,7 @@
       "log/ops/reports/dashboard-2026-12-26",
       "log/ops/reports/dashboard-2026-12-27",
       "log/ops/reports/dashboard-2026-12-28",
+      "log/ops/reports/dashboard-2026-12-29",
       "sources/src-openarms-lesson-hook-protects-operator-during-runs",
       "spine/models/foundation/model-methodology",
       "spine/standards/epic-page-standards",
@@ -96086,6 +96205,7 @@
       "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "sources/ai-agents/src-openarms-methodology-scan",
       "sources/src-andrej-karpathy-just-10xd-everyones-claude-code",
       "sources/wiki-methodology/src-karpathy-claude-code-10x",
@@ -97425,6 +97545,7 @@
       "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation",
       "lessons/03_validated/tools-architecture/automation-is-bridge-between-knowledge-and-action",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "sources/claude-code/src-claude-code-hooks-reference",
       "sources/claude-code/src-claude-slash-commands",
       "sources/knowledge-systems/src-2026-04-08-founding-directives-learning-framework-and-continuous-evolution",
@@ -98334,6 +98455,7 @@
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -101477,7 +101599,8 @@
     "wiki-decay": [
       "lessons/03_validated/knowledge-systems/automated-knowledge-validation-prevents-wiki-decay",
       "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation",
-      "log/2026-12-28-wiki-maintenance-carrier-probe"
+      "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "post-chain": [
       "lessons/03_validated/knowledge-systems/automated-knowledge-validation-prevents-wiki-decay",
@@ -101488,7 +101611,8 @@
       "lessons/03_validated/knowledge-systems/automated-knowledge-validation-prevents-wiki-decay",
       "lessons/03_validated/knowledge-systems/llm-maintained-wikis-outperform-static-documentation",
       "lessons/03_validated/knowledge-systems/wiki-maintenance-problem-solved-by-llm-automation",
-      "log/2026-12-28-wiki-maintenance-carrier-probe"
+      "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "bm25": [
       "lessons/03_validated/knowledge-systems/graph-enhanced-retrieval-bridges-wiki-and-vector-search",
@@ -104872,6 +104996,7 @@
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -104936,7 +105061,8 @@
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
-      "log/2026-12-29-skill-specification-carrier-probe"
+      "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -104962,7 +105088,8 @@
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
-      "log/2026-12-29-skill-specification-carrier-probe"
+      "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -105228,7 +105355,8 @@
       "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-28-orchestration-hub-connectivity-carrier-probe",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
-      "log/2026-12-28-wiki-maintenance-carrier-probe"
+      "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "2026-12-28": [
       "log/2026-12-28-coverage-blindness-carrier-probe",
@@ -105366,7 +105494,8 @@
     "2026-12-29": [
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
-      "log/2026-12-29-skill-specification-carrier-probe"
+      "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "build-lifecycle": [
       "log/2026-12-29-sfif-carrier-probe",
@@ -105394,6 +105523,12 @@
       "log/2026-12-29-skill-specification-carrier-probe",
       "sources/ai-agents/src-openarms-vision",
       "sources/tools-integration/src-venturebeat-agent-integration-layer-supply-chain-poisoning-cli-anything-skill-md-2026"
+    ],
+    "lost-update": [
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
+    ],
+    "refresh-completion": [
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
     "archived": [
       "log/archived/agent-directive-original"
@@ -105451,6 +105586,7 @@
       "log/ops/health-2026-12-26",
       "log/ops/health-2026-12-27",
       "log/ops/health-2026-12-28",
+      "log/ops/health-2026-12-29",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -105493,6 +105629,7 @@
       "log/ops/reports/dashboard-2026-12-26",
       "log/ops/reports/dashboard-2026-12-27",
       "log/ops/reports/dashboard-2026-12-28",
+      "log/ops/reports/dashboard-2026-12-29",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -105561,7 +105698,8 @@
       "log/ops/reports/dashboard-2026-12-25",
       "log/ops/reports/dashboard-2026-12-26",
       "log/ops/reports/dashboard-2026-12-27",
-      "log/ops/reports/dashboard-2026-12-28"
+      "log/ops/reports/dashboard-2026-12-28",
+      "log/ops/reports/dashboard-2026-12-29"
     ],
     "sovereign": [
       "log/ops/DASHBOARD",
@@ -105592,6 +105730,7 @@
       "log/ops/health-2026-12-26",
       "log/ops/health-2026-12-27",
       "log/ops/health-2026-12-28",
+      "log/ops/health-2026-12-29",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -105634,6 +105773,7 @@
       "log/ops/reports/dashboard-2026-12-26",
       "log/ops/reports/dashboard-2026-12-27",
       "log/ops/reports/dashboard-2026-12-28",
+      "log/ops/reports/dashboard-2026-12-29",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -105740,7 +105880,8 @@
       "log/ops/health-2026-12-25",
       "log/ops/health-2026-12-26",
       "log/ops/health-2026-12-27",
-      "log/ops/health-2026-12-28"
+      "log/ops/health-2026-12-28",
+      "log/ops/health-2026-12-29"
     ],
     "alert": [
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
@@ -115235,6 +115376,12 @@
       "target": "Ground-truth probe 2026-12-29 \u2014 Skill Specification carrier status",
       "referenced_by": [
         "Skill Specification Is the Key to Ecosystem Interoperability"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-29 \u2014 Wiki Maintenance refresh completion",
+      "referenced_by": [
+        "The Wiki Maintenance Problem Is Solved by LLM Automation"
       ]
     },
     {

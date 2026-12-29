@@ -9,7 +9,9 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+authorship_note: "agent-authored; 2026-12-29 carrier-status refresh banner added by unattended evolution agent, completing the 2026-12-28 probe whose lesson-side edit was never committed (historical text retained verbatim)"
 derived_from:
   - "Synthesis: Karpathy LLM Wiki Method via Claude Code"
   - "LLM Wiki Pattern"
@@ -18,10 +20,51 @@ sources:
     type: youtube-transcript
     file: raw/transcripts/karpathy-claude-code-10x.txt
     title: Andrej Karpathy Just 10x'd Everyone's Claude Code
+  - id: note-hub-evolve-carrier-probe-2026-12-28
+    type: note
+    file: wiki/log/2026-12-28-wiki-maintenance-carrier-probe.md
+    title: Hub-evolve 2026-12-28 carrier re-verification probe (thesis holds; unattended every-45m lane is the live carrier)
+    ingested: 2026-12-28
+  - id: note-hub-evolve-refresh-completion-2026-12-29
+    type: note
+    file: wiki/log/2026-12-29-wiki-maintenance-refresh-completion-probe.md
+    title: Hub-evolve 2026-12-29 probe — 2026-12-28 refresh banner found never committed; carriers re-verified live and banner applied here
+    ingested: 2026-12-29
 tags: [llm-wiki, maintenance, automation, karpathy, wiki-decay, second-brain, compounding-knowledge]
 ---
 
 # The Wiki Maintenance Problem Is Solved by LLM Automation
+
+> [!warning] Carrier-status note — 2026-12-29 (evolution-agent refresh; completes the 2026-12-28 probe)
+> This lesson froze 2026-04-13. The 2026-12-28 sibling lane verified the thesis and
+> wrote its evidence log ([[2026-12-28-wiki-maintenance-carrier-probe|carrier probe]]) but
+> its lesson-side edit never landed in git — `pipeline evolve --stale` still flagged this
+> page on 2026-12-29. Read-only re-verification 2026-12-29
+> ([[2026-12-29-wiki-maintenance-refresh-completion-probe|completion probe]]): the thesis
+> **HOLDS** and its carrier is now the strongest instance yet — an unattended
+> scheduled agent lane runs the full maintenance post-chain (indexes → manifest →
+> validate → obsidian/wikilinks → lint; `tools/pipeline.py post_chain`) behind a 0-error
+> gate with zero human bookkeeping. Scale: 1,446 pages / 4,924 typed relationships /
+> 27 domains (manifest 2026-12-29). The schema the lesson calls the co-evolved artifact
+> is live at 344 lines / 9 required fields / 22 whitelisted relationship verbs
+> (`wiki/config/wiki-schema.yaml`). Executor rotation (April interactive Claude Code +
+> watcher → scheduled lanes; watcher `.watcher-state.json` last events frozen
+> 2026-12-28T00:39, no `.mcp.json` consumer on this host) does not weaken the lesson —
+> the maintenance carrier is a replaceable component, the economics inversion is not.
+> The page's own numeric content (15 files/pass, 383-file token reduction, Memex 1945)
+> cites sources, not live state — no drift. Historical nuance per sibling probes: the
+> 'four-project ecosystem' Applicability members are absent from the host (OpenArms
+> deprecated per sacrosanct operator directive 2026-12-21, verbatim: *"it still talk
+> about openarms but that is deprecated, an old idea no longer needed"*); April text
+> retained verbatim (adding ≠ discarding). No maturity promotion (human review owns
+> that gate — the lesson's own 'human role is strategic' prescription).
+
+> [!meta] Self-referential postscript — this banner's own refresh is the pattern
+> The 2026-12-28 banner was written but never committed; 2026-12-29's `evolve --stale`
+> caught it and this run finished the job. That is the lesson exercising its own
+> failure-recovery loop: stale detection → re-probe → layered banner → post-chain gate.
+> Even the knowledge system's maintenance carries a maintenance failure mode, and the
+> automated cycle is what closes it.
 
 ## Summary
 
@@ -95,6 +138,7 @@ This lesson applies to:
 - RELATES TO: [[second-brain-architecture|Second Brain Architecture]]
 - FEEDS INTO: [[llm-maintained-wikis-outperform-static-documentation|LLM-Maintained Wikis Outperform Static Documentation]]
 - COMPARES TO: [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
+- EVIDENCED BY: [[2026-12-29-wiki-maintenance-refresh-completion-probe|Ground-truth probe 2026-12-29 — Wiki Maintenance refresh completion]]
 
 ## Backlinks
 
@@ -105,3 +149,4 @@ This lesson applies to:
 [[second-brain-architecture|Second Brain Architecture]]
 [[llm-maintained-wikis-outperform-static-documentation|LLM-Maintained Wikis Outperform Static Documentation]]
 [[llm-wiki-vs-rag|LLM Wiki vs RAG]]
+[[Ground-truth probe 2026-12-29 — Wiki Maintenance refresh completion]]
