@@ -12,8 +12,13 @@ derived_from:
   - "Methodology Framework"
   - "Stage-Gate Methodology"
 created: 2026-04-10
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 sources:
+  - id: note-hub-evolve-framework-carrier-probe-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-methodology-framework-carrier-probe.md
+    title: "Evidence log — methodology-framework carrier probe (read-only, 2026-12-29)"
   - id: directive-methodology-flexible
     type: log
     file: wiki/log/2026-04-09-directive-methodology-is-flexible-not-fixed.md
@@ -23,6 +28,27 @@ tags: [failure-lesson, methodology, flexibility, framework, composability, overf
 ---
 
 # Methodology Is a Framework, Not a Fixed Pipeline
+
+> [!warning] Carrier-status refresh — 2026-12-29 (ground-truth probe)
+> This page was frozen at `updated: 2026-04-13` while its DERIVED-FROM sources
+> moved (Methodology Framework 2026-12-22; Stage-Gate Methodology 2026-12-22).
+> Read-only probe 2026-12-29 (evidence log
+> [[2026-12-29-methodology-framework-carrier-probe|Evidence Log — Methodology
+> Framework Carrier Probe]]): **thesis HOLDS** — and the fix the lesson
+> prescribes is now live structure: the framework page (465 lines) is organized
+> exactly as this lesson demands — model definition, 5-dimension Selection,
+> 4-pattern Composition (sequential/nested/conditional/parallel, incl. a
+> 3-level nesting example), Adaptation, Recursion, Multi-Track — with the
+> 5-stage sequence as ONE model inside, never the whole system. Strongest live
+> carrier: sovereign-os charter SFIF discipline at HEAD d9872b29
+> (`docs/sdd/000-charter.md`, operator verbatim *"we remember the SFIF,
+> Skaffold, Fundation, Infrastructure, Features"*, BUILDS ON tracing to this
+> hub's own 2026-04-09 raw directive) — a project-level model composing with
+> the task-level 5-stage, a real-world instance of composition-over-fixed-
+> pipeline. Historical caveat: both sources now carry OpenArms-deprecation
+> provenance banners per sacrosanct operator directive 2026-12-21 (verbatim
+> quoted on the sources); the April operator quote below is a historical
+> citation and the doctrine itself is undeprecated.
 
 ## Summary
 
@@ -92,6 +118,7 @@ The failure is conceptual, not technical. The agent understood the 5-stage seque
 ## Relationships
 
 - DERIVED FROM: [[methodology-framework|Methodology Framework]]
+- EVIDENCED BY: [[2026-12-29-methodology-framework-carrier-probe|Evidence Log — Methodology Framework Carrier Probe (2026-12-29)]]
 - RELATES TO: [[stage-gate-methodology|Stage-Gate Methodology]]
 - RELATES TO: [[models-are-systems-not-documents|Models Are Systems, Not Documents]]
 - RELATES TO: [[methodology-framework-design-decisions|Decision — Methodology Framework Design Decisions]]
@@ -99,6 +126,7 @@ The failure is conceptual, not technical. The agent understood the 5-stage seque
 ## Backlinks
 
 [[methodology-framework|Methodology Framework]]
+[[Evidence Log — Methodology Framework Carrier Probe (2026-12-29)]]
 [[stage-gate-methodology|Stage-Gate Methodology]]
 [[models-are-systems-not-documents|Models Are Systems, Not Documents]]
 [[methodology-framework-design-decisions|Decision — Methodology Framework Design Decisions]]
