@@ -1,0 +1,158 @@
+# Assistant Profile template (T072 / E024-M002) — deployable Profile scaffold
+# =============================================================================
+#
+# Copy this file to `.assistant/<profile-name>.yaml` in the project's OWN repo
+# and fill every required field. One file per FOCUSED JOB; a project authors
+# PLURAL Profiles (operator-doctrinal 2026-05-09, sacrosanct:
+# "PROFILES... PROFILES... NOT PROFILE.. I CAN RUN MULTIPLE OPENCLAW
+#  ASSISTANT AT THE SAME TIME FOR ONE PROJECT").
+#
+# CONSUMED BY / GOVERNED BY:
+#   - Formal schema:   wiki/config/assistant-profile-schema.yaml (schema_version 1, draft)
+#   - Quality contract: wiki/spine/standards/per-project-assistant-profile-standards.md
+#   - Pattern page:     wiki/patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes.md
+#   - Live examples:    .assistant/continuous-research.yaml, .assistant/pipeline-synthesis.yaml
+#
+# TOOL-AGNOSTICISM (the constitutive requirement): this document has NO
+# `runtime_targets:` field and no vendor-specific keys — that field was removed
+# as vendor-lock corruption in the 2026-05-09 turn-4 operator correction
+# ("A PROFILE IS WAY MORE THAN JUST SETTING FOR ONE TOOL"). Tools CONSUME
+# Profiles through their native mechanisms via separate vendor config files
+# (e.g. .assistant/<name>.openclaw.json5). Substituting any tool name anywhere
+# in this document must still make sense.
+#
+# VALIDATE BEFORE COMMITTING (system python3; this host has no .venv):
+#   python3 - <<'EOF'
+#   import yaml; p = yaml.safe_load(open(".assistant/<name>.yaml"))
+#   req = ["profile_version","profile_name","project","owner"]
+#   secs = ["identity","knowledge_scope","action_surface","model_routing",
+#           "prompt_templates","success_criteria"]
+#   missing = [k for k in req if not p.get(k)] + [s for s in secs if not p.get(s)]
+#   print("PASS" if not missing else f"FAIL: missing {missing}")
+#   EOF
+#
+# PLACEHOLDER CONVENTION: {{like-this}} marks a required value to replace.
+# Comments marked OPTIONAL may be deleted; comments marked sacrosanct may not.
+
+# ── TOP-LEVEL CONTRACT (all four required) ──────────────────────────────────
+profile_version: 1          # schema_version this Profile was authored against
+profile_name: "kebab-case-job-name"   # stable, unique per project
+project: "repo-or-project-name"       # e.g. devops-solutions-information-hub
+owner: operator
+
+# ── TOP-LEVEL OPTIONAL (keep only what applies) ─────────────────────────────
+job: "one-line job name"          # e.g. Continuous Research
+focus: "what this job keeps current"
+tagline: "public one-liner"
+runnable_24_7: false                    # true only if designed for continuous operation
+# workspace_mode: shared                # shared | worktree | own-workspace | cross_project_target
+# target_project: ~/path/to/target      # only when workspace_mode: cross_project_target
+
+# -----------------------------------------------------------------------------
+# 1. IDENTITY — what the assistant IS (never which tool consumes it)
+# -----------------------------------------------------------------------------
+identity:
+  tagline: >
+    "one-breath statement of the job"
+  purpose: |
+    {{Multi-line. What the assistant IS and does — abstractly, independent of
+    any tool. Quote operator doctrine VERBATIM where it shapes the job
+    (sacrosanct); never paraphrase a directive.}}
+  # what_this_profile_is_NOT: |
+  #   {{OPTIONAL — explicit non-scope declarations (anti-lumping, anti-drift).}}
+  # relationship_to_ecosystem: |
+  #   {{OPTIONAL — how this Profile relates to companion Profiles.}}
+
+# -----------------------------------------------------------------------------
+# 2. KNOWLEDGE SCOPE — bounds what the assistant may know (anti-knowledge-bloat)
+# -----------------------------------------------------------------------------
+knowledge_scope:
+  brain_files:                          # L0 agent brain files the assistant loads
+    - CLAUDE.md
+    - AGENTS.md
+  forbidden_scope:                      # what it must NOT bring in or edit
+    - "{{e.g. raw/notes/ — sacrosanct verbatim records}}"
+  # project_scope: []                   # OPTIONAL — paths defining working territory
+  # second_brain_references: []         # OPTIONAL — hub content this Profile references
+  # input_corpus: []                    # OPTIONAL — corpora the job consumes
+  # output_target_paths: []             # OPTIONAL — where authored outputs land
+  # monitoring_surfaces: []             # OPTIONAL — external surfaces monitored
+
+# -----------------------------------------------------------------------------
+# 3. ACTION SURFACE — abstract capabilities, NEVER tool-specific API calls
+# -----------------------------------------------------------------------------
+action_surface:
+  allowed_actions:                      # grouped capability names (not tool calls)
+    capability-group:
+      - "knowledge search"
+  forbidden_actions:                    # named prohibitions WITH reasons
+    - "action — reason (MUST include cross-project edit boundaries)"
+  escalation_triggers:                  # conditions to STOP and escalate to operator
+    - "destructive git operation on committed content"
+
+# -----------------------------------------------------------------------------
+# 4. MODEL ROUTING — abstract tiers only; NO vendor/model names as requirements
+# -----------------------------------------------------------------------------
+model_routing:
+  preferences:                          # per-complexity-tier needs
+    high_complexity:
+      need: "x"
+      tier: "abstract tier description"
+    medium_complexity:
+      need: "{{...}}"
+      tier: "{{...}}"
+    low_complexity:
+      need: "{{...}}"
+      tier: "{{...}}"
+  cost_ceilings:                        # value-equivalent USD, never tool credit units
+    target_monthly_usd: 0
+    hard_stop_usd: 0
+  # principles: []                      # OPTIONAL — e.g. local-when-possible, low-tier-first
+
+# -----------------------------------------------------------------------------
+# 5. PROMPT TEMPLATES — tool-agnostic prose; sacrosanct language stays verbatim
+# -----------------------------------------------------------------------------
+prompt_templates:
+  system: |
+    {{Primary system prompt the assistant inherits when spawned. Operator-
+    doctrinal language preserved VERBATIM inside templates (sacrosanct).}}
+  # on_uncertainty: |
+  #   {{OPTIONAL per-trigger template, e.g. on_error, on_directive_received.}}
+
+# -----------------------------------------------------------------------------
+# 6. SUCCESS CRITERIA — falsifiable outcomes, never aspiration (Principle 4)
+# -----------------------------------------------------------------------------
+success_criteria:
+  observable_outcomes:                  # grouped by layer; checkable
+    layer-name:
+      - "observable, checkable outcome"
+  # measurable_value_per_month:         # OPTIONAL — at least ONE measurable
+  #   target_usd: 0            # criterion is required (value/month
+  #   quality_proxy: "{{...}}"          # OR progress/week OR equivalent)
+  #   failure_signal: "{{...}}"
+  # measurable_progress_per_week: {}    # OPTIONAL — worker-profile shape
+  telemetry:                            # what is logged, where, per cycle
+    - "{{log surface + cadence}}"
+  # anti_signals_to_watch: []           # OPTIONAL — Profile-drift patterns
+  # quality_gates: []                   # OPTIONAL — gates before done-ness
+
+# -----------------------------------------------------------------------------
+# ADDITIONAL OPTIONAL BLOCKS (schema v1 reconciliation 2026-12-23)
+# -----------------------------------------------------------------------------
+# requirements_mapping: {}   # R-framework traceability (observed in live Profiles)
+# workflow: {}               # structured pipeline contract, NOT prose-in-prompt
+# subagents: []              # named scoped helper contracts for dispatch
+# Worker-governance family (self_deprecation, concurrency_control,
+# output_governance, methodology_binding, anti_patterns, ...) — see
+# .assistant/root-ghostproxy-rollout.yaml v4 for the pattern.
+
+# -----------------------------------------------------------------------------
+# POST-AUTHORING (do not skip)
+# -----------------------------------------------------------------------------
+# 1. Validate the required gates above with system python3.
+# 2. Documentation layer: author/refresh wiki/domains/cross-domain/profile-
+#    <job-slug>.md wrapping these sections (knowledge-layer narrative; must
+#    not contradict the YAML).
+# 3. Vendor configurations are SEPARATE derivative artifacts
+#    (.assistant/<name>.<vendor>.*), never embedded in this Profile.
+# 4. Run `python3 -m tools.pipeline post` and require 0 errors before commit.
