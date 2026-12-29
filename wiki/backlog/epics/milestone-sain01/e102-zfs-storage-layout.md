@@ -15,7 +15,7 @@ stages_completed: []
 artifacts: []
 confidence: high
 created: 2026-05-16
-updated: 2026-05-16
+updated: 2026-12-29
 sources:
   - id: milestone
     type: file
@@ -26,10 +26,30 @@ sources:
   - id: concept-zfs-tiered-storage-llm-inference
     type: wiki
     file: "wiki/domains/devops/concept-zfs-tiered-storage-llm-inference.md"
+  - id: probe-e102-zfs-ground-truth-2026-12-29
+    type: observation
+    file: "wiki/log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe.md"
+    description: "Read-only probe 2026-12-29: ai-workstation tank pool live with the epic's dataset layout; single vdev nvme1n1 not the spec'd RAID 0 pair; OpenZFS 2.4.1; scrub 2026-12-27 clean."
 tags: [epic, sain-01, zfs, storage, nvme, raid-0, recordsize, sync-always, arc, openzfs]
 ---
 
 # E102 — ZFS Storage Layout
+
+> [!info] Live-host status note — 2026-12-29 (evolution-agent, read-only probe)
+> The ai-workstation `tank` pool **already realizes this epic's dataset layout**
+> today: `tank/models` (1M/lz4/redundant_metadata=most), `tank/context`
+> (16K/zstd-9/copies=2/sync=always), `tank/agents` (128K/zstd-3) — plus
+> `tank/archive`, a fourth dataset beyond the three-dataset SAIN-01 spec. The
+> pool is however **single-vdev** (`nvme1n1`, Samsung 990 EVO Plus), not the
+> spec'd 2x PCIe 5.0 NVMe RAID 0, and the host runs Ubuntu 26.04 / kernel
+> 7.0.0-28-generic — the E101 custom Debian Trixie + znver5 kernel has not
+> been built. OpenZFS 2.4.1 satisfies the >=2.2 O_DIRECT pin; scrub 2026-12-27
+> clean. Done-When checkpoints are NOT ticked by this note — verification of
+> the SAIN-01 node build stays with the operator. Evidence: the 2026-12-29
+> ground-truth probe log (`wiki/log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe.md`).
+> The concept page carries the same facts since its 2026-12-24 banner
+> ([[concept-zfs-tiered-storage-llm-inference|ZFS Tiered Storage for LLM
+> Inference]]).
 
 ## Summary
 

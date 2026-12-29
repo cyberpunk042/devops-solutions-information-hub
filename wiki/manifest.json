@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T16:55:39.935505+00:00",
+  "generated": "2026-12-29T17:40:35.313710+00:00",
   "stats": {
-    "pages": 1464,
+    "pages": 1465,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
     "relationships": 4945,
-    "tags_unique": 4818,
+    "tags_unique": 4820,
     "layers": {
       "3": 9,
       "5": 40,
@@ -202,7 +202,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-16",
-      "updated": "2026-05-16",
+      "updated": "2026-12-29",
       "last_reviewed": "",
       "tags": [
         "epic",
@@ -231,6 +231,12 @@
           "id": "concept-zfs-tiered-storage-llm-inference",
           "type": "wiki",
           "file": "wiki/domains/devops/concept-zfs-tiered-storage-llm-inference.md"
+        },
+        {
+          "id": "probe-e102-zfs-ground-truth-2026-12-29",
+          "type": "observation",
+          "file": "wiki/log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe.md",
+          "description": "Read-only probe 2026-12-29: ai-workstation tank pool live with the epic's dataset layout; single vdev nvme1n1 not the spec'd RAID 0 pair; OpenZFS 2.4.1; scrub 2026-12-27 clean."
         }
       ],
       "layer": "",
@@ -47740,6 +47746,49 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe.md",
+      "slug": "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 E102 ZFS epic refresh: the ai-workstation tank pool already realizes the dataset layout the 2026-05-16 epic described as future work (single-vdev, not the spec'd RAID 0 pair); layered dated status banner applied to the epic; OpenZFS 2.4.1 verified; scrub 2026-12-27 clean",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "zfs",
+        "e102",
+        "sain-01",
+        "storage",
+        "refresh",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-zfs-live-2026-12-29",
+          "type": "observation",
+          "file": "read-only: zpool status tank; zfs list -o name,used,avail,recordsize,compression,sync,copies,redundant_metadata; dpkg -l libzfs; uname -r; cat /etc/os-release",
+          "description": "Live read 2026-12-29 ~17:4x UTC on ai-workstation: pool tank ONLINE, single vdev nvme1n1 (NOT the spec'd 2\u00d7 PCIe 5.0 RAID 0 pair); scrub repaired 0B with 0 errors on 2026-12-27 02:14; OpenZFS 2.4.1-1ubuntu5.1 (satisfies the epic's \u22652.2 O_DIRECT pin); host is Ubuntu 26.04.1 LTS, kernel 7.0.0-28-generic (NOT the E101 Debian 13 Trixie + custom znver5 kernel the epic assumed). Dataset properties live: tank/models 984G used, 1M/lz4/redundant_metadata=most; tank/context 16K/zstd-9/copies=2/sync=always; tank/agents 128K/zstd-3; plus tank/archive (1M/lz4, 1021M) which the SAIN-01 three-dataset design does not include."
+        },
+        {
+          "id": "concept-zfs-page-prior-banner",
+          "type": "wiki",
+          "file": "wiki/domains/devops/concept-zfs-tiered-storage-llm-inference.md",
+          "description": "The concept page already carries a 2026-12-24 live-host verification banner (evolution-agent) documenting the same single-vdev + tank/archive facts; this probe re-confirms them five days later and extends the finding to the E102 epic page, which was still dated 2026-05-16 and presented the pool as purely future work."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-follow-method-of-work-carrier-probe.md",
       "slug": "log/2026-12-29-follow-method-of-work-carrier-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Follow the Method of Work Not the Methodology Label \u2014 oldest stale [lesson] (updated 2026-04-13); thesis HOLDS; carrier rotation: April evidence projects retired (OpenArms GitHub 404 per sibling probes, deprecated per sacrosanct operator directive 2026-12-21; OpenFleet upstream dormant-but-public per sibling probe), live carriers are this hub's own run-brief lanes and selfdef's CLAUDE.md template",
@@ -48825,8 +48874,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T11:43:39-0500",
-      "updated": "2026-12-29T11:43:39-0500",
+      "created": "2026-12-29T12:28:39-0500",
+      "updated": "2026-12-29T12:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51197,8 +51246,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T11:43:39-0500",
-      "updated": "2026-12-29T11:43:39-0500",
+      "created": "2026-12-29T12:28:39-0500",
+      "updated": "2026-12-29T12:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92265,7 +92314,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 260,
+      "page_count": 261,
       "relationship_count": 92
     },
     "hardware": {
@@ -92386,6 +92435,7 @@
       "domains/devops/concept-vfio-gpu-isolation-amd-iommu",
       "domains/devops/concept-zfs-tiered-storage-llm-inference",
       "ecosystem/project_profiles/sovereign-os/identity-profile",
+      "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "runbooks/friction-audit-immutability",
       "runbooks/friction-audit-memory",
       "runbooks/friction-audit-pcie",
@@ -92465,6 +92515,7 @@
       "domains/ai-agents/concept-srp-trinity-pulse-weaver-auditor",
       "domains/devops/concept-zfs-tiered-storage-llm-inference",
       "log/2026-12-26-model-weights-manifest-first-inventory",
+      "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "runbooks/friction-audit-zfs",
       "runbooks/guardian-audit-log-corruption",
       "runbooks/guardian-not-running",
@@ -92481,6 +92532,7 @@
       "backlog/modules/e010-m003-storage-tiering-documentation",
       "backlog/tasks/T041-author-operator-workstation-storage-tiering-reference",
       "domains/devops/concept-zfs-tiered-storage-llm-inference",
+      "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "runbooks/storage-degraded",
       "spine/references/model-weights-manifest",
       "spine/references/operator-workstation-storage-tiering"
@@ -96619,6 +96671,7 @@
     "2026-12-29": [
       "backlog/tasks/T072-author-profile-template",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
@@ -99457,6 +99510,7 @@
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
@@ -106014,6 +106068,7 @@
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
+      "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
@@ -106092,6 +106147,7 @@
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
+      "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
@@ -106124,6 +106180,7 @@
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
@@ -106568,6 +106625,12 @@
     "cli-vs-mcp": [
       "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
       "log/user-directive-mcp-cost-analysis"
+    ],
+    "e102": [
+      "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe"
+    ],
+    "refresh": [
+      "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe"
     ],
     "structural-patterns": [
       "log/2026-12-29-follow-method-of-work-carrier-probe",
