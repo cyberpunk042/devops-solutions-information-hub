@@ -10,8 +10,15 @@ status: synthesized
 confidence: authoritative
 maturity: growing
 created: 2026-04-10
-updated: 2026-12-22
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+authorship_note: "agent-authored; 2026-12-29 census-refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: probe-super-model-census-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-super-model-census-refresh-probe.md
+    title: "Evidence Log — Super-Model Census Refresh Probe (2026-12-29): live census 17 models / 30 standards pages / 1,468 pages / 4,947 relationships vs April-frozen body figures"
+    ingested: 2026-12-29
   - id: operator-vision
     type: directive
     file: raw/notes/2026-04-12-mega-vision-directive.md
@@ -27,6 +34,24 @@ tags: [super-model, second-brain, hub, ecosystem, adoption, models, standards, i
 ---
 
 # Super-Model — Research Wiki as Ecosystem Intelligence Hub
+
+> [!warning] Census refresh — 2026-12-29 (ground-truth probe)
+> This page's body figures are frozen at the 2026-04-28 v2.0 metrics callout
+> while the vault moved on. Read-only probe 2026-12-29 (evidence log
+> [[2026-12-29-super-model-census-refresh-probe|Evidence Log — Super-Model
+> Census Refresh Probe]]): **live census 17 models** (the 17th, [[model-per-project-assistant-profile|Model —
+> Per-Project Assistant Profile]], authored 2026-05-09 and registered on the
+> [[model-registry|Model Registry]] 2026-12-24 at `maturity: seed` — the
+> adoption-order graph below still lists 16; row 17 of the registry is now
+> the discoverability path), **30 standards pages** under
+> `wiki/spine/standards/` (22 top-level + 8 per-model companions in
+> `model-standards/`; the April "26" breakdown predates the taxonomy moves
+> recorded in the 2026-12-29 backlog artifact-path audit), and **1,468 pages
+> / 4,947 relationships / 27 domains** (manifest 2026-12-29; maturity seed
+> 488 / growing 348 / mature 23). This closes the drift item the registry's
+> 2026-12-24 banner and two same-day sibling probes deferred "for a sibling
+> super-model refresh". All April figures are retained verbatim in place
+> (adding ≠ discarding); no body edit; no maturity promotion.
 
 > [!warning] Membership update — 2026-12-21
 > OpenArms is **deprecated** per operator directive 2026-12-21 (*"an old idea no
@@ -259,6 +284,8 @@ Each sub-model is a NAVIGATION HUB for its domain — it lists member pages, ent
 > | **Learning path (read in order)** | [[methodology-fundamentals|Learning Path — Methodology Fundamentals]] |
 > | **Adoption guide (get started)** | [[methodology-adoption-guide|Methodology Adoption Guide]] |
 > | **Identity protocol** | [[project-self-identification-protocol|Project Self-Identification Protocol]] |
+
+- EVIDENCED BY: [[2026-12-29-super-model-census-refresh-probe|Evidence Log — Super-Model Census Refresh Probe (2026-12-29)]]
 
 ## Relationships
 

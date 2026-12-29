@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T21:26:08.928881+00:00",
+  "generated": "2026-12-29T22:11:39.354435+00:00",
   "stats": {
-    "pages": 1468,
+    "pages": 1469,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
     "relationships": 4947,
-    "tags_unique": 4826,
+    "tags_unique": 4827,
     "layers": {
       "3": 9,
       "5": 40,
@@ -48411,6 +48411,55 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-super-model-census-refresh-probe.md",
+      "slug": "log/2026-12-29-super-model-census-refresh-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Super-Model census refresh: the deferred sibling refresh \u2014 live census 17 models / 30 standards pages / 1,468 pages / 4,947 relationships vs the super-model body's frozen April figures (16 models, 26 standards, 525 pages, 3,298 relationships); registry's 2026-12-24 banner drift item now closed by dated banner, all April text retained verbatim",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "super-model",
+        "census",
+        "model-registry",
+        "maturity-lifecycle",
+        "carrier-rotation",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-super-model-census-2026-12-29",
+          "type": "observation",
+          "file": "wiki/spine/super-model/super-model.md + wiki/spine/models/ + wiki/spine/standards/ + wiki/manifest.json (read-only)",
+          "description": "Live census 2026-12-29 vs super-model body (last refreshed 2026-12-22, membership banner only; body figures frozen at the 2026-04-28 v2.0 metrics callout): model pages under wiki/spine/models/ = 17 (body says 16 in five places \u2014 Summary, dependency-graph heading, Key Pages table, navigation table, metrics table); standards pages under wiki/spine/standards/ = 30 (22 top-level incl. per-project-assistant-profile-standards + session-handoff-standards, plus 8 per-model companions in model-standards/; body says 26 with an April-era 15+8+3 breakdown whose taxonomy has since moved); manifest 2026-12-29 = 1,468 pages / 4,947 relationships / 27 domains (metrics callout says 525 / 3,298, updated 2026-04-28); maturity distribution seed 488 / growing 348 / mature 23 of 1,468 (609 pages unmarked). The 17th model \u2014 [[model-per-project-assistant-profile|Per-Project Assistant Profile]], authored 2026-05-09, registered on the Model Registry 2026-12-24 at maturity: seed \u2014 is absent from the super-model's adoption-order dependency graph."
+        },
+        {
+          "id": "probe-deferral-chain-2026-12-29",
+          "type": "observation",
+          "file": "wiki/log/2026-12-29-models-built-in-layers-carrier-probe.md + wiki/spine/references/model-registry.md (read-only)",
+          "description": "The drift item this probe closes was explicitly deferred twice today by sibling lanes: the models-built-in-layers carrier probe records 'retained per adding \u2260 discarding, left for a sibling super-model refresh', and the Model Registry's 2026-12-24 banner names the super-model body's '16 models' as 'a known drift item for a future super-model refresh'. This run is that sibling refresh \u2014 read-only verification done, layered dated banner written, zero body text deleted."
+        },
+        {
+          "id": "probe-spine-index-2026-12-29",
+          "type": "observation",
+          "file": "wiki/spine/_index.md (read-only; curated line above ## Pages, preserved by rebuild_domain_index)",
+          "description": "spine/_index.md curated entry-point line (line 5) also says 'all 16 models' \u2014 curated content above ## Pages is preserved (not regenerated) by tools/common.py rebuild_domain_index, so a dated annotation there is safe and survives pipeline post. The generated Pages/Tags sections were not touched."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-t072-profile-template-delivery.md",
       "slug": "log/2026-12-29-t072-profile-template-delivery",
       "title": "T072 profile template delivery \u2014 evidence log",
@@ -49027,8 +49076,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T16:13:39-0500",
-      "updated": "2026-12-29T16:13:39-0500",
+      "created": "2026-12-29T16:58:39-0500",
+      "updated": "2026-12-29T16:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51399,8 +51448,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T16:13:39-0500",
-      "updated": "2026-12-29T16:13:39-0500",
+      "created": "2026-12-29T16:58:39-0500",
+      "updated": "2026-12-29T16:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92277,8 +92326,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-10",
-      "updated": "2026-12-22",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "super-model",
         "second-brain",
@@ -92291,6 +92340,13 @@
         "quality"
       ],
       "sources": [
+        {
+          "id": "probe-super-model-census-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-super-model-census-refresh-probe.md",
+          "title": "Evidence Log \u2014 Super-Model Census Refresh Probe (2026-12-29): live census 17 models / 30 standards pages / 1,468 pages / 4,947 relationships vs April-frozen body figures",
+          "ingested": "2026-12-29"
+        },
         {
           "id": "operator-vision",
           "type": "directive",
@@ -92493,7 +92549,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 264,
+      "page_count": 265,
       "relationship_count": 92
     },
     "hardware": {
@@ -93358,6 +93414,7 @@
       "log/2026-04-09/system/2026-04-09-directive-record-process-skills-supermodel",
       "log/2026-05-08-canonical-spine-update-preview-post-promotion-spine-super-model-16-models",
       "log/2026-05-08-modelize-extension-proposal-super-model-dashboard-integration-note",
+      "log/2026-12-29-super-model-census-refresh-probe",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
       "spine/doctrine/peace-machine-and-core-law",
       "spine/super-model/super-model"
@@ -96864,6 +96921,7 @@
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
+      "log/2026-12-29-super-model-census-refresh-probe",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
@@ -99704,6 +99762,7 @@
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
+      "log/2026-12-29-super-model-census-refresh-probe",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
@@ -106272,6 +106331,7 @@
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
+      "log/2026-12-29-super-model-census-refresh-probe",
       "log/2026-12-29-t072-profile-template-delivery",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-three-classes-carrier-probe",
@@ -106350,6 +106410,7 @@
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
+      "log/2026-12-29-super-model-census-refresh-probe",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
@@ -106388,6 +106449,7 @@
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
+      "log/2026-12-29-super-model-census-refresh-probe",
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
@@ -106807,6 +106869,7 @@
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
+      "log/2026-12-29-super-model-census-refresh-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
     ],
     "executor-agnostic": [
@@ -106858,7 +106921,8 @@
       "log/2026-12-29-methodology-framework-carrier-probe"
     ],
     "maturity-lifecycle": [
-      "log/2026-12-29-models-built-in-layers-carrier-probe"
+      "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-super-model-census-refresh-probe"
     ],
     "reasoning-layer-gap": [
       "log/2026-12-29-self-reference-drift-carrier-probe"
@@ -106895,6 +106959,13 @@
     ],
     "commands-as-skills": [
       "log/2026-12-29-standards-preach-by-example-carrier-probe"
+    ],
+    "census": [
+      "log/2026-12-29-super-model-census-refresh-probe"
+    ],
+    "model-registry": [
+      "log/2026-12-29-super-model-census-refresh-probe",
+      "sources/ai-models/src-sebastianraschka-llm-architecture-gallery"
     ],
     "t072": [
       "log/2026-12-29-t072-profile-template-delivery"
@@ -109836,9 +109907,6 @@
       "sources/ai-models/src-sebastianraschka-llm-architecture-gallery"
     ],
     "sebastian-raschka": [
-      "sources/ai-models/src-sebastianraschka-llm-architecture-gallery"
-    ],
-    "model-registry": [
       "sources/ai-models/src-sebastianraschka-llm-architecture-gallery"
     ],
     "deepseek-v3": [

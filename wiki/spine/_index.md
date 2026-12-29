@@ -2,7 +2,7 @@
 
 Strategic architecture: models, standards, domain overviews, and the adoption guide.
 
-**Entry point:** [[model-registry|Model Registry]] — all 16 models with status and standards links.
+**Entry point:** [[model-registry|Model Registry]] — all 16 models with status and standards links. *(2026-12-29 census: the registry now lists **17** models — row 17, [[model-per-project-assistant-profile|Per-Project Assistant Profile]], `maturity: seed`; see [[2026-12-29-super-model-census-refresh-probe|census-refresh probe]]. April-era "16" phrasing retained.)*
 
 ## Methodology System
 
