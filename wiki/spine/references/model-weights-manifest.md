@@ -10,8 +10,13 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-29
 sources:
+  - id: live-inventory-probe-2026-12-29
+    type: observation
+    project: devops-solutions-information-hub
+    path: /mnt/vault/models + zfs list tank/models + du -sb sweep + find file counts
+    description: "Read-only re-inventory 2026-12-29 07:1x UTC: 24 model directories, 1009.1 GiB enumerated (tank/models 984G used / 814G avail); new entry Muse-Glimmer-1.5-30B-NVFP4 (16.2 GB, 52 files, 2026-12-28) — now the ACTIVE gpu-logic tier per the 2026-12-28 serving-plane switch; companion files still absent vault-wide; no .inventory.json (vault root still root-owned)."
   - id: live-inventory-probe-2026-12-26
     type: observation
     project: devops-solutions-information-hub
@@ -42,6 +47,17 @@ tags: [models, weights, inventory, manifest, storage, tank-models, zfs, recovery
 
 Running inventory of the model weights on the live model vault — **`/mnt/vault/models/`** (ZFS `tank/models` dataset on the Samsung 990 EVO Plus 2TB, mounted at `/mnt/vault/models`). Weights are public and re-downloadable, so this page is the **recovery plan, not a backup**: inventory + source URLs, no binary backups. First populated inventory 2026-12-26: **23 model directories, 992.9 GiB enumerated** (tank/models: 968G used, 830G avail).
 
+> [!note] Re-inventory — 2026-12-29 (evolution-agent, read-only)
+> The vault grew by one directory since the first inventory: **24 model directories,
+> 1009.1 GiB enumerated** (tank/models now 984G used / 814G avail). The new entry is
+> **Muse-Glimmer-1.5-30B-NVFP4** (16.2 GB, 52 files, mtime 2026-12-28) — the weights
+> of the now-ACTIVE `gpu-logic` serving tier (serving-plane switched
+> 2026-12-28 ~08:35 EST to profile `muse-glimmer-qwen4-dual`; see
+> [[2026-12-28-serving-plane-switch-muse-glimmer-probe|switch probe]] and
+> [[reference-sovereign-os-current-model-profile-2026-12|current-profile page]]).
+> The table below is the 2026-12-29 state; the 2026-12-26 table it replaces differs
+> only by this entry and rounding (percentages re-based on the new total).
+
 > [!warning] Path supersession — `/mnt/models` is history; the live vault is `/mnt/vault/models/`
 > The E010-M004 module spec (2026-04-22) and the WSL-era E008-M002 download module
 > target `/mnt/models` (the ext4 mount of the WSL models VHDX). That path **does not
@@ -54,7 +70,7 @@ Running inventory of the model weights on the live model vault — **`/mnt/vault
 
 ## Current inventory
 
-Generated 2026-12-26 by applying the E010-M004 inventory logic
+Generated 2026-12-26, refreshed 2026-12-29 (24 dirs, Muse-Glimmer row added), by applying the E010-M004 inventory logic
 (`tools/inventory_models.sh`, python block — `du -sb` per entry, companion-file
 pickup) to `/mnt/vault/models`. Regenerate the same way after each major download;
 see the gotcha below about the script's default root.
@@ -78,6 +94,7 @@ see the gotcha below about the script's default root.
 | Qwen3.8-27B-Q8_0 | 26.6 GB | 2.7% | 7 | 2026-09-24 | — | — |
 | Nemotron-3-Nano-Omni-30B-Reasoning-NVFP4 | 20.9 GB | 2.1% | 81 | 2026-08-02 | — | — |
 | Qwen3.8-27B-Q4_K_M | 17.7 GB | 1.8% | 7 | 2026-09-24 | — | — |
+| Muse-Glimmer-1.5-30B-NVFP4 | 16.2 GB | 1.6% | 52 | 2026-12-28 | — | — |
 | Ternary-Bonsai-2.5-27B | 15.1 GB | 1.5% | 18 | 2026-12-21 | — | — |
 | smollm2-1.7b-instruct | 3.2 GB | 0.3% | 4 | 2026-07-31 | — | — |
 | BAAI-bge-m3 | 2.1 GB | 0.2% | 48 | 2026-08-14 | — | — |
@@ -85,16 +102,23 @@ see the gotcha below about the script's default root.
 | microsoft__bitnet-b1.58-2B-4T-gguf | 1.1 GB | 0.1% | 13 | 2026-08-21 | — | — |
 | microsoft__bitnet-b1.58-2B-4T | 1.1 GB | 0.1% | 31 | 2026-08-20 | — | — |
 
-**Total enumerated: 992.9 GiB across 23 directories.** `tank/models` (ZFS) reports
-968G used / 830G avail — the dataset is essentially full of model weights.
+**Total enumerated: 1009.1 GiB across 24 directories** (2026-12-29). `tank/models`
+(ZFS) reports 984G used / 814G avail — the dataset is essentially full of model
+weights.
 
 > [!tip] Serving-plane cross-reference
 > Which of these weights are actually *serving* (as opposed to stored) is documented
 > on [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
-> models & active profile (2026-12)]] — live snapshot 2026-12-25: pulse tier
-> BitNet b1.58 i2_s GGUF (:8081), gpu-logic + gpu-oracle on Qwen4-35B-A3B
-> (NVFP4 vLLM 512K), bge-m3 + reranker on the 4090 eGPU. This manifest answers
-> "what's on disk and how do I get it back", not "what's loaded".
+> models & active profile (2026-12)]]. This manifest answers "what's on disk and how
+> do I get it back", not "what's loaded".
+>
+> **2026-12-29 update (supersedes the 2026-12-25 snapshot below, which is retained
+> for history):** live snapshot 2026-12-28/29 — pulse tier BitNet b1.58 i2_s GGUF
+> (:8081), **gpu-logic = Muse-Glimmer-1.5-30B-NVFP4** (:8082, vLLM, RTX 5090, 512K
+> ctx, `--tool-call-parser muse_glimmer`), gpu-oracle = Qwen4-35B-A3B-NVFP4 (:8083,
+> vLLM 512K), bge-m3 + reranker on the 4090 eGPU (:8084/:8085); active runtime
+> profile `muse-glimmer-qwen4-dual`. Muse-Glimmer is therefore a **serving tier —
+> never a deletion candidate** until the operator retires it.
 
 ## Re-download procedures
 
@@ -127,6 +151,14 @@ SHA256-verified 8/8 — see
 to `/mnt/vault/models/kimi-k2-6-q2/`). E008's KTransformers offline-frontier tier
 remains aspirational on this hardware generation.
 
+### Muse-Glimmer-1.5-30B-NVFP4 — live gpu-logic serving tier
+Downloaded 2026-12-28 (vault dir mtime 2026-12-28, ~16.7 GB as staged per the
+switch probe; 16.2 GB enumerated 2026-12-29). Canonical recovery:
+`https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4` (HF-API verified
+2026-12-28: sha `10be8b0abc62ea899ac715f7d9ad29517b203604`, apache-2.0 — see
+[[2026-12-28-serving-plane-switch-muse-glimmer-probe|switch probe]] and
+`wiki/config/model-catalog/models.yaml` id `muse-glimmer-1.5-30b-nvfp4`).
+
 ### Other entries
 For any dir not covered above, the HF repo is findable by directory name (each dir
 matches its upstream repo slug or quantization variant). **Record the URL when you
@@ -138,9 +170,9 @@ automatically.
 
 - `tank/models`: 968G used, **830G avail** (ZFS, single-vdev `nvme1n1p1`, scrub
   2026-12-20: 0 errors — see [[operator-workstation-storage-tiering|Storage Tiering]]).
-- Largest single entry: Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S (121.4 GB, 12.2%).
-- Top 5 entries = 49.4% of the vault; the three Qwen4-35B-A3B variants together
-  are 133.7 GB (13.5%).
+- Largest single entry: Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S (121.4 GB, 12.0%).
+- Top 5 entries = 48.8% of the vault (2026-12-29 re-base); the three
+  Qwen4-35B-A3B variants together are 133.6 GB (13.2%).
 
 ## When the vault fills up
 
@@ -163,9 +195,11 @@ and Nemotron-3-Nano-Omni-30B are "bad"; qwen flash next, qwen4, and bonsai 2.5 a
 > by this agent (no host mutation in the evolution lane).
 
 > [!warning] Companion files do not exist yet
-> No `.source.url` or `.sha256-verified` files exist under any of the 23 entries
-> (verified 2026-12-26), so Source/Verified columns render `—`. The inventory logic
-> supports them; the data was never recorded at download time. Seed them going forward.
+> No `.source.url` or `.sha256-verified` files exist under any of the entries
+> (verified 2026-12-26; re-verified vault-wide 2026-12-29 — still none, including
+> the new Muse-Glimmer dir), so Source/Verified columns render `—`. The inventory
+> logic supports them; the data was never recorded at download time. Seed them
+> going forward.
 
 > [!info] Script default root still `/mnt/models`
 > The script's default argument is the WSL-era path; on this host always pass
