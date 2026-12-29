@@ -12,9 +12,9 @@ readiness: 10
 progress: 0
 stages_completed:
 artifacts:
-  - "wiki/domains/cross-domain/sdlc-customization-framework.md"
-  - "wiki/domains/cross-domain/readiness-vs-progress.md"
-  - "wiki/domains/cross-domain/three-pm-levels.md"
+  - "wiki/domains/cross-domain/methodology-framework/sdlc-customization-framework.md"
+  - "wiki/domains/cross-domain/methodology-framework/readiness-vs-progress.md"
+  - "wiki/domains/cross-domain/methodology-framework/three-pm-levels.md"
 confidence: high
 created: 2026-04-12
 updated: 2026-04-13

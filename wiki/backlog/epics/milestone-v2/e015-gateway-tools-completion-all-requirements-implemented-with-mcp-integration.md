@@ -15,7 +15,7 @@ stages_completed:
   - "scaffold"
 artifacts:
   - "tools/gateway.py"
-  - "wiki/backlog/epics/wiki-gateway-tools-unified-knowledge-interface.md"
+  - "wiki/backlog/epics/pre-milestone/wiki-gateway-tools-unified-knowledge-interface.md"
 confidence: high
 created: 2026-04-12
 updated: 2026-04-13

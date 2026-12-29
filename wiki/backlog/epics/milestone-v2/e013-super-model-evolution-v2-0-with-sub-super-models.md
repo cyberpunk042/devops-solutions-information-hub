@@ -13,7 +13,7 @@ readiness: 70
 progress: 75
 stages_completed:
 artifacts:
-  - "wiki/spine/super-model.md"
+  - "wiki/spine/super-model/super-model.md"
 confidence: high
 created: 2026-04-12
 updated: 2026-04-13

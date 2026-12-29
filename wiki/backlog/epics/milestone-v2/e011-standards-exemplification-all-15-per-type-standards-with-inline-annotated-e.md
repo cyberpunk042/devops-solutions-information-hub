@@ -14,7 +14,7 @@ progress: 80
 stages_completed:
 artifacts:
   - "raw/notes/2026-04-12-documentation-standards-directive.md"
-  - "wiki/domains/cross-domain/second-brain-integration-requirements.md"
+  - "wiki/domains/cross-domain/integration/second-brain-integration-requirements.md"
 confidence: high
 created: 2026-04-12
 updated: 2026-04-13

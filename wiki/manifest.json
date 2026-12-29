@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T19:56:22.877854+00:00",
+  "generated": "2026-12-29T21:26:08.928881+00:00",
   "stats": {
-    "pages": 1467,
+    "pages": 1468,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
     "relationships": 4947,
-    "tags_unique": 4823,
+    "tags_unique": 4826,
     "layers": {
       "3": 9,
       "5": 40,
@@ -47676,6 +47676,51 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-backlog-artifact-path-audit-and-repair.md",
+      "slug": "log/2026-12-29-backlog-artifact-path-audit-and-repair",
+      "title": "Evidence Log \u2014 Backlog Artifact-Path Audit + Reference Repair (2026-12-29)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "artifact-path-verification",
+        "gate-close",
+        "readiness-lies",
+        "backlog",
+        "hub-evolve",
+        "read-only-audit",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-artifact-path-audit-2026-12-29",
+          "type": "observation",
+          "file": "python3 audit over wiki/backlog/**/*.md frontmatter `artifacts:` lists vs os.path.exists (read-only scan, then targeted repairs)",
+          "description": "44 task/epic files declare artifact paths; 41 declared paths across 17 files were missing from disk at scan time."
+        },
+        {
+          "id": "pattern-page-carrier",
+          "type": "wiki",
+          "file": "wiki/patterns/01_drafts/artifact-path-verification-at-gate-close.md",
+          "description": "The pattern page this audit instantiates \u2014 its Instance 2 ('Research Wiki gap \u2014 not yet implemented') predicted exactly this failure class."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "Backlog Artifact-Path Audit 2026-12-29"
+      ],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-claude-md-structural-patterns-carrier-probe.md",
       "slug": "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "title": "CLAUDE.md Structural Patterns \u2014 Carrier-Status Probe 2026-12-29",
@@ -48982,8 +49027,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T14:43:39-0500",
-      "updated": "2026-12-29T14:43:39-0500",
+      "created": "2026-12-29T16:13:39-0500",
+      "updated": "2026-12-29T16:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51354,8 +51399,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T14:43:39-0500",
-      "updated": "2026-12-29T14:43:39-0500",
+      "created": "2026-12-29T16:13:39-0500",
+      "updated": "2026-12-29T16:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92448,7 +92493,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 263,
+      "page_count": 264,
       "relationship_count": 92
     },
     "hardware": {
@@ -96363,6 +96408,7 @@
       "backlog/research-gaps",
       "domains/devops/backlog-hierarchy-rules",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/ops/BACKLOG",
       "log/ops/DASHBOARD",
       "log/ops/backlog-2026-12-09",
@@ -96806,6 +96852,7 @@
     "2026-12-29": [
       "backlog/tasks/T072-author-profile-template",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
@@ -99648,6 +99695,7 @@
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
@@ -106210,6 +106258,7 @@
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
@@ -106291,6 +106340,7 @@
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
@@ -106566,6 +106616,7 @@
       "log/2026-12-28-llm-wiki-standards-ground-truth-probe",
       "log/2026-12-28-mcp-integration-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
     ],
@@ -106760,6 +106811,19 @@
     ],
     "executor-agnostic": [
       "log/2026-12-29-automation-bridge-carrier-probe"
+    ],
+    "artifact-path-verification": [
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair"
+    ],
+    "gate-close": [
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair",
+      "patterns/01_drafts/artifact-path-verification-at-gate-close"
+    ],
+    "readiness-lies": [
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair"
+    ],
+    "read-only-audit": [
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair"
     ],
     "carrier-status": [
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
@@ -107366,9 +107430,6 @@
     ],
     "13-gate-mapping": [
       "patterns/01_drafts/aidlc-sdlc-integration-pattern-13-gate-pipeline-mapped-to-canonical-stages-and-methodology-engine"
-    ],
-    "gate-close": [
-      "patterns/01_drafts/artifact-path-verification-at-gate-close"
     ],
     "implementation-spec": [
       "patterns/01_drafts/authorship-classification-gate-implementation-spec-frontmatter-taxonomy-enforcement",

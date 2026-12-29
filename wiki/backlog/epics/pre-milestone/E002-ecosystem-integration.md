@@ -13,7 +13,7 @@ stages_completed:
   - "document"
 artifacts:
   - "wiki/domains/devops/four-project-ecosystem.md"
-  - [[adoption-guide|Adoption Guide — How to Use This Wiki's Standards]]
+  - "wiki/spine/references/adoption-guide.md"
 confidence: high
 created: 2026-04-09
 updated: 2026-12-24

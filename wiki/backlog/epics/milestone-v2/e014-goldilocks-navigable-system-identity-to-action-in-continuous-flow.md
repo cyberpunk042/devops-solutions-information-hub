@@ -13,7 +13,7 @@ readiness: 70
 progress: 60
 stages_completed:
 artifacts:
-  - "wiki/domains/cross-domain/project-self-identification-protocol.md"
+  - "wiki/domains/cross-domain/methodology-framework/project-self-identification-protocol.md"
 confidence: high
 created: 2026-04-12
 updated: 2026-04-13

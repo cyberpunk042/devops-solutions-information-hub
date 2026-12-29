@@ -11,7 +11,7 @@ progress: 0
 stages_completed: [document, design]
 artifacts:
   - wiki/log/2026-12-23-adapter-dataset-design.md
-  - wiki/log/2026-04-23-adapter-dataset-design.md
+  - wiki/log/2026-12-23-adapter-dataset-design.md
 estimate: M
 epic: "E012"
 module: "E012-m004"
@@ -61,7 +61,7 @@ Design the SFT dataset schema for each of the 3 planned adapters: **methodology-
   - holdout split (typically 10–20%)
   - accuracy metric (exact match / BLEU / structured-field match)
 - [ ] Sample 5 hand-authored pairs per adapter demonstrate the template works
-- [ ] Output at `wiki/log/2026-04-23-adapter-dataset-design.md`
+- [ ] Output at `wiki/log/2026-12-23-adapter-dataset-design.md`
 - [ ] Decision: which adapter to train first (ordering by data-availability × expected value)
 
 ## Procedure
@@ -124,7 +124,7 @@ RELATES TO: [[target-3-slug]], [[target-4-slug]]
 ```bash
 cd /home/jfortin/devops-solutions-research-wiki
 python3 -m tools.pipeline scaffold note "2026-04-23-adapter-dataset-design"
-$EDITOR wiki/log/2026-04-23-adapter-dataset-design.md
+$EDITOR wiki/log/2026-12-23-adapter-dataset-design.md
 # Include 5 hand-authored examples per adapter
 python3 -m tools.pipeline post
 ```

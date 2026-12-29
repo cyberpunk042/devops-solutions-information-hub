@@ -19,8 +19,8 @@ stages_completed:
 artifacts:
   - "wiki/sources/tools-integration/src-multica-managed-agents-platform.md"
   - "wiki/sources/tools-integration/src-opencode-harness-features.md"
-  - "tools/mcp_server.py (research-wiki MCP — 28 tools)"
-  - ".mcp.json (research-wiki MCP config)"
+  - "tools/mcp_server.py"
+  - ".mcp.json.template"
 confidence: high
 created: 2026-04-28
 updated: 2026-12-25

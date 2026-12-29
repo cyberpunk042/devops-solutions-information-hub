@@ -14,9 +14,8 @@ readiness: 10
 stages_completed:
   - "document"
 artifacts:
-  - [[aicp|AICP]]
   - "wiki/domains/ai-models/local-llm-quantization.md"
-  - "wiki/decisions/local-model-vs-cloud-api-for-routine-operations.md"
+  - "wiki/decisions/02_validated/tools/local-model-vs-cloud-api-for-routine-operations.md"
   - "docs/superpowers/specs/2026-04-08-knowledge-evolution-pipeline-design.md"
 confidence: high
 created: 2026-04-09

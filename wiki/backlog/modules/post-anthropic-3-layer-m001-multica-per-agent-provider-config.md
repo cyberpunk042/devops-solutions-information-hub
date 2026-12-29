@@ -18,7 +18,7 @@ stages_completed:
   - "scaffold"
   - "implement"
 artifacts:
-  - "raw/articles/multica-aimultica.md (Multica README + 29 fetched files)"
+  - "raw/articles/multica-aimultica.md"
 confidence: high
 created: 2026-04-28
 updated: 2026-12-25
