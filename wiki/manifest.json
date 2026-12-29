@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T13:55:58.320217+00:00",
+  "generated": "2026-12-29T14:41:55.971748+00:00",
   "stats": {
-    "pages": 1459,
+    "pages": 1461,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4941,
-    "tags_unique": 4814,
+    "relationships": 4942,
+    "tags_unique": 4815,
     "layers": {
       "3": 9,
       "5": 40,
@@ -30679,8 +30679,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "lesson",
         "failure-lesson",
@@ -30690,7 +30690,15 @@
         "layers",
         "methodology"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-models-built-in-layers-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-models-built-in-layers-carrier-probe.md",
+          "title": "Evidence Log \u2014 Models Are Built in Layers Carrier Probe (2026-12-29): thesis HOLDS; hub-scale + sovereign-os charter carriers verified; April figures (14 models, OpenArms arc) rotated as frozen historical state",
+          "ingested": "2026-12-29"
+        }
+      ],
       "layer": 4,
       "maturity": "growing",
       "derived_from": [
@@ -30713,6 +30721,10 @@
         {
           "verb": "BUILDS ON",
           "target": "LLM Wiki Standards \u2014 What Good Looks Like"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Evidence Log \u2014 Models Are Built in Layers Carrier Probe (2026-12-29)"
         },
         {
           "verb": "RELATES TO",
@@ -47800,6 +47812,56 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-models-built-in-layers-carrier-probe.md",
+      "slug": "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Models Are Built in Layers, Not All at Once \u2014 thesis HOLDS: the SFIF layering this lesson prescribes is the live structure of the hub's own model system (17 registered models, maturity lifecycle seed\u2192growing\u2192mature\u2192canonical, no-auto-promotion invariant) and of sovereign-os's charter (SFIF verbatim sacrosanct discipline, sibling probe same window); April figures rotated (14 models \u2192 17; OpenArms enforcement arc frozen historical per 2026-12-21 deprecation directive)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "sfif",
+        "layers",
+        "models",
+        "maturity-lifecycle",
+        "carrier-rotation",
+        "sovereign-os",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-layers-carrier-2026-12-29",
+          "type": "observation",
+          "file": "wiki/spine/models/ + wiki/spine/references/model-registry.md + wiki/manifest.json (read-only)",
+          "description": "The lesson's own subject \u2014 layered model building \u2014 is verified live at hub scale. Filesystem census 2026-12-29: 17 model pages under wiki/spine/models/ (agent-config 4, depth 5, ecosystem 3, foundation 3, quality 2), all registered on the Model Registry page (refreshed 2026-12-24 with a dated census banner; the registry's own refresh is an instance of this lesson's thesis \u2014 layered annotation, April text retained). Manifest 2026-12-29: 1,460 pages / 4,941 relationships / 27 domains; maturity distribution seed 488 / growing 348 / mature 23 \u2014 the seed\u2192growing\u2192mature lifecycle the lesson's step-2 ('foundation: maturity + layer on ALL pages') introduced is now measurable system-wide. The no-auto-promotion invariant ('Human reviews maturity promotion' \u2014 model-knowledge-evolution page) is enforced in the lane doctrine itself: evolution-agent run-briefs forbid maturity promotion. Super-model page still says '16 models' in body \u2014 known drift item already banner-noted on the registry page, retained not fixed (adding \u2260 discarding)."
+        },
+        {
+          "id": "probe-sfif-external-carrier-2026-12-29",
+          "type": "observation",
+          "file": "~/sovereign-os/docs/sdd/000-charter.md (read-only, HEAD d9872b29)",
+          "description": "External carrier of the SFIF layering this lesson documents: sovereign-os charter \u00a7 'SFIF discipline (verbatim operator directive)' (line 102ff) enshrines scaffold\u2192foundation\u2192infrastructure\u2192features as sacrosanct with per-tier PR mapping and operator-confirmed stage gates, BUILDS ON (line 255) tracing to this hub's own raw/notes/2026-04-09 directive. Full detail in sibling probe wiki/log/2026-12-29-sfif-carrier-probe.md (same window) \u2014 the lesson's claim that 'the SFIF pattern IS the correction' now holds inside a downstream project's build law, not just this wiki."
+        },
+        {
+          "id": "probe-stale-flag-2026-12-29",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-29 run flags this lesson stale: all three DERIVED-FROM sources moved (Methodology Framework 2026-12-22, Scaffold \u2192 Foundation \u2192 Infrastructure \u2192 Features 2026-12-29, LLM Wiki Standards \u2014 What Good Looks Like 2026-12-28) while the lesson stayed at updated 2026-04-13. Among stale [lesson] entries it is among the oldest updated dates; sibling lanes refreshed other 2026-04-1x lessons earlier the same window \u2014 this probe covers the layers lesson."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-practice-what-it-documents-carrier-probe.md",
       "slug": "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "title": "Evidence Log \u2014 The Agent Must Practice What It Documents \u2014 Carrier Probe (2026-12-29)",
@@ -48567,8 +48629,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T08:43:39-0500",
-      "updated": "2026-12-29T08:43:39-0500",
+      "created": "2026-12-29T09:28:39-0500",
+      "updated": "2026-12-29T09:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50939,8 +51001,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T08:43:39-0500",
-      "updated": "2026-12-29T08:43:39-0500",
+      "created": "2026-12-29T09:28:39-0500",
+      "updated": "2026-12-29T09:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51885,6 +51947,29 @@
       "confidence": "high",
       "created": "2026-12-28T09:00:05-0500",
       "updated": "2026-12-28T09:00:05-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "upkeep",
+        "sovereign-os"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/upkeep-2026-12-29.md",
+      "slug": "log/ops/upkeep-2026-12-29",
+      "title": "sovereign-os upkeep 2026-12-29",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-29T09:00:08-0500",
+      "updated": "2026-12-29T09:00:08-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -91933,7 +92018,7 @@
     },
     "cross-domain": {
       "page_count": 417,
-      "relationship_count": 2176
+      "relationship_count": 2177
     },
     "ai-agents": {
       "page_count": 157,
@@ -91984,7 +92069,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 257,
+      "page_count": 258,
       "relationship_count": 92
     },
     "hardware": {
@@ -91996,7 +92081,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 113,
+      "page_count": 114,
       "relationship_count": 0
     },
     "agent-config": {
@@ -92660,6 +92745,7 @@
       "log/2026-04-09/models/2026-04-09-directive-models-are-not-documents",
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
       "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-29-models-built-in-layers-carrier-probe",
       "spine/references/model-registry",
       "spine/references/model-weights-manifest",
       "spine/super-model/super-model"
@@ -94516,6 +94602,7 @@
       "domains/cross-domain/methodology-framework/methodology-framework",
       "lessons/01_drafts/overcorrection-binary-fix-without-nuance-when-correcting-over-permissive-into-over-restrictive",
       "lessons/03_validated/methodology-quality/models-are-built-in-layers-not-all-at-once",
+      "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "patterns/03_validated/architecture/scaffold-foundation-infrastructure-features",
       "sources/cross-domain/src-2026-04-09-directive-raw-idea-flow-sfif-wiki-llm-ecosystem",
@@ -94838,6 +94925,7 @@
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
+      "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
@@ -94866,6 +94954,7 @@
       "log/ops/upkeep-2026-12-26",
       "log/ops/upkeep-2026-12-27",
       "log/ops/upkeep-2026-12-28",
+      "log/ops/upkeep-2026-12-29",
       "runbooks/m060-mirror-export-publish-anomalies",
       "runbooks/panel-live-reload",
       "sources/ai-models/src-gateway-large-context-transport-correction-2026-12-24",
@@ -96332,6 +96421,7 @@
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
@@ -99164,6 +99254,7 @@
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
@@ -102663,7 +102754,8 @@
     ],
     "layers": [
       "lessons/03_validated/methodology-quality/models-are-built-in-layers-not-all-at-once",
-      "log/2026-04-09/methodology/2026-04-09-directive-docs-layers-old-models"
+      "log/2026-04-09/methodology/2026-04-09-directive-docs-layers-old-models",
+      "log/2026-12-29-models-built-in-layers-carrier-probe"
     ],
     "depth": [
       "lessons/03_validated/methodology-quality/models-are-systems-not-documents",
@@ -105716,6 +105808,7 @@
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
@@ -105788,6 +105881,7 @@
       "log/2026-12-28-wiki-maintenance-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
@@ -105819,6 +105913,7 @@
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
@@ -106233,6 +106328,7 @@
     ],
     "carrier-rotation": [
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe"
     ],
     "executor-agnostic": [
@@ -106257,6 +106353,9 @@
     ],
     "selection": [
       "log/2026-12-29-methodology-framework-carrier-probe"
+    ],
+    "maturity-lifecycle": [
+      "log/2026-12-29-models-built-in-layers-carrier-probe"
     ],
     "build-lifecycle": [
       "log/2026-12-29-sfif-carrier-probe",
@@ -106446,7 +106545,8 @@
       "log/ops/upkeep-2026-12-25",
       "log/ops/upkeep-2026-12-26",
       "log/ops/upkeep-2026-12-27",
-      "log/ops/upkeep-2026-12-28"
+      "log/ops/upkeep-2026-12-28",
+      "log/ops/upkeep-2026-12-29"
     ],
     "dashboard": [
       "log/ops/DASHBOARD",
@@ -106701,7 +106801,8 @@
       "log/ops/upkeep-2026-12-25",
       "log/ops/upkeep-2026-12-26",
       "log/ops/upkeep-2026-12-27",
-      "log/ops/upkeep-2026-12-28"
+      "log/ops/upkeep-2026-12-28",
+      "log/ops/upkeep-2026-12-29"
     ],
     "modes": [
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
@@ -115659,6 +115760,12 @@
       "target": "Evidence Log \u2014 Methodology Framework Carrier Probe",
       "referenced_by": [
         "Methodology Is a Framework, Not a Fixed Pipeline"
+      ]
+    },
+    {
+      "target": "Evidence Log \u2014 Models Are Built in Layers Carrier Probe",
+      "referenced_by": [
+        "Models Are Built in Layers, Not All at Once"
       ]
     },
     {

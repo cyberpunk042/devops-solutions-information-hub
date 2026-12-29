@@ -13,12 +13,42 @@ derived_from:
   - "Scaffold → Foundation → Infrastructure → Features"
   - "LLM Wiki Standards — What Good Looks Like"
 created: 2026-04-09
-updated: 2026-04-13
-sources: []
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+authorship_note: "agent-authored; 2026-12-29 carrier-status refresh banner added by unattended evolution agent (historical text retained verbatim)"
+sources:
+  - id: probe-models-built-in-layers-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-models-built-in-layers-carrier-probe.md
+    title: "Evidence Log — Models Are Built in Layers Carrier Probe (2026-12-29): thesis HOLDS; hub-scale + sovereign-os charter carriers verified; April figures (14 models, OpenArms arc) rotated as frozen historical state"
+    ingested: 2026-12-29
 tags: [lesson, failure-lesson, models, process, sfif, layers, methodology]
 ---
 
 # Models Are Built in Layers, Not All at Once
+
+> [!warning] Carrier-status refresh — 2026-12-29 (ground-truth probe)
+> This page was frozen at `updated: 2026-04-13` while all three DERIVED-FROM
+> sources moved (Methodology Framework 2026-12-22; Scaffold → Foundation →
+> Infrastructure → Features 2026-12-29; LLM Wiki Standards 2026-12-28).
+> Read-only probe 2026-12-29 (evidence log
+> [[2026-12-29-models-built-in-layers-carrier-probe|Evidence Log — Models Are
+> Built in Layers Carrier Probe]]): **thesis HOLDS** — the SFIF layering this
+> lesson prescribes is the live structure of the hub's own model system
+> (census 2026-12-29: 17 model pages, all registered on the
+> [[model-registry|Model Registry]], refreshed 2026-12-24 by layered annotation
+> — the lesson's method applied to its own index; manifest maturity lifecycle
+> seed 488 / growing 348 / mature 23 of 1,460 pages; no-auto-promotion invariant
+> enforced by lane doctrine) and externally by the sovereign-os charter at HEAD
+> d9872b29 (SFIF verbatim sacrosanct discipline with per-tier stage gates — see
+> sibling probe [[2026-12-29-sfif-carrier-probe|SFIF carrier probe]]). Figure
+> rotation recorded, not scrubbed: April's "14 named models" → 17 live (17th,
+> Per-Project Assistant Profile, added 2026-05-09); super-model body's "16
+> models" is a known drift item already banner-noted on the registry page.
+> The OpenArms enforcement-layering evidence (v1-v8 → v9 → v10) is frozen
+> historical state — OpenArms deprecated per sacrosanct operator directive
+> 2026-12-21; the arc is retained verbatim as record. No body edit; no maturity
+> promotion.
 
 ## Summary
 
@@ -99,6 +129,7 @@ The critical insight: at step 1, we claimed "models are done" because entry poin
 - DERIVED FROM: [[methodology-framework|Methodology Framework]]
 - DERIVED FROM: [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
 - BUILDS ON: [[model-llm-wiki-standards|LLM Wiki Standards — What Good Looks Like]]
+- EVIDENCED BY: [[2026-12-29-models-built-in-layers-carrier-probe|Evidence Log — Models Are Built in Layers Carrier Probe (2026-12-29)]]
 - RELATES TO: [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 - RELATES TO: [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]]
 
@@ -107,6 +138,7 @@ The critical insight: at step 1, we claimed "models are done" because entry poin
 [[methodology-framework|Methodology Framework]]
 [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
 [[model-llm-wiki-standards|LLM Wiki Standards — What Good Looks Like]]
+[[Evidence Log — Models Are Built in Layers Carrier Probe (2026-12-29)]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 [[never-skip-stages-even-when-told-to-continue|Never Skip Stages Even When Told to Continue]]
 [[build-pipeline-via-sdd-tdd-real-bugs-caught-only-when-tests-execute-actual-renderers|Build Pipeline via SDD+TDD — Real Bugs Surface Only When Tests Execute Actual Renderers (Not Just Schema-Validate)]]
