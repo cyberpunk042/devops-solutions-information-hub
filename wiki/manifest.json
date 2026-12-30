@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T21:24:42.039459+00:00",
+  "generated": "2026-12-30T22:50:52.797558+00:00",
   "stats": {
-    "pages": 1506,
+    "pages": 1508,
     "domains": 27,
     "sources": 355,
     "comparisons": 15,
-    "relationships": 4995,
-    "tags_unique": 4856,
+    "relationships": 4996,
+    "tags_unique": 4857,
     "layers": {
       "3": 9,
       "5": 40,
@@ -49760,6 +49760,59 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-progressive-structural-enrichment-carrier-probe.md",
+      "slug": "log/2026-12-30-progressive-structural-enrichment-carrier-probe",
+      "title": "Evidence log 2026-12-30 \u2014 progressive-structural-enrichment carrier probe",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "progressive-structural-enrichment",
+        "agent-config",
+        "structural-patterns",
+        "carrier-rotation",
+        "hub-evolve",
+        "read-only",
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "probe-stale-flag-2026-12-30",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-30 run flags Progressive Structural Enrichment in Agent Config stale: updated 2026-04-22, oldest [pattern] in the stale list (23 weeks old), three DERIVED-FROM sources all refreshed 2026-12-29\u219230 (CLAUDE.md Structural Patterns 2026-12-29, Models Built in Layers 2026-12-29, Hardcoded Instances Fail 2026-12-29). The same run also flags sibling SFIF pattern as stale (updated 2026-12-29)."
+        },
+        {
+          "id": "probe-instance-carrier-2026-12-30",
+          "type": "observation",
+          "file": "/home/jfortin/openarms, /home/jfortin/OpenArms (absent), wiki/log/ references",
+          "description": "Instance 1 carrier (OpenArms AGENTS.md 471\u2192124\u2192144 trajectory) is retired: ~/openarms absent, no OpenArms clone on ai-workstation (re-verified 2026-12-30, consistent with sibling probes 2026-12-25/27/30). OpenArms deprecated per sacrosanct operator directive 2026-12-21 (verbatim): 'it still talk about openarms but that is deprecated, an old idea no longer needed.' The commit SHAs cited (0507a2ad, a6c13c8c, 73f89612, dce575f6, eb443df8, c9333c4e, bcb0aaa3) cannot be re-verified locally. Instance 2 carrier (Research Wiki CLAUDE.md) is the hub itself \u2014 live and measurable below."
+        },
+        {
+          "id": "probe-hub-live-carrier-2026-12-30",
+          "type": "observation",
+          "file": "CLAUDE.md, AGENTS.md, .claude/rules/ (direct reads, 2026-12-30)",
+          "description": "Live hub measurement 2026-12-30: CLAUDE.md 119 lines, 58 table rows across 9 structured sections (Operator Directives, Identity Profile, 4 Governing Principles, Hard Rules, Routing, Methodology Pointer, Self-Reference, Hook Layer, Pointers to Depth). AGENTS.md 178 lines, 24 table rows. Companion rule system: 7 files in .claude/rules/ (hook-architecture.md, ingestion.md, learnings.md, methodology.md, routing.md, self-reference.md, work-mode.md). The hub exemplifies the pattern: both files stay well under 200-line ceiling, all enrichment is structural (tables, not prose), the companion file system absorbs detailed content."
+        },
+        {
+          "id": "probe-pattern-page-2026-12-30",
+          "type": "observation",
+          "file": "wiki/patterns/01_drafts/progressive-structural-enrichment-in-agent-config.md (direct read)",
+          "description": "Pattern page maturity: growing (not promoted), status: synthesized, confidence: medium. Instances section carries two April-era examples: Instance 1 OpenArms AGENTS.md three-step trajectory (commits unverifiable locally), Instance 2 Research Wiki CLAUDE.md five-day enrichment. When-To-Apply and Self-Check sections remain valid and actionable. How-This-Connects navigation table intact (8 related patterns/principles). Relationships section declares 8 links (DERIVED FROM \u00d72, BUILDS ON \u00d71, PARALLELS \u00d71, RELATES TO \u00d72, FEEDS INTO \u00d72). Backlinks section lists 9 pages."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-30-schema-aspirationalism-carrier-probe.md",
       "slug": "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Lesson: Schema aspirationalism \u2014 thesis was RETROACTIVELY RESOLVED on the hub itself 8 days after it was written (validator wiring landed 2026-04-24 in bcc7d08), but the originating evidence base is now frozen-unverifiable: the carrier project OpenArms is deprecated (sacrosanct 2026-12-21 directive, verbatim quoted) and ~/openarms is absent; the prescribed remedy is the live, enforced standard the hub now runs by default",
@@ -50458,8 +50511,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T16:16:05-0500",
-      "updated": "2026-12-30T16:16:05-0500",
+      "created": "2026-12-30T17:46:05-0500",
+      "updated": "2026-12-30T17:46:05-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52476,6 +52529,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-30T173125.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-30T173125",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T17:26:25-0500",
+      "updated": "2026-12-30T17:26:25-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -53131,8 +53207,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T16:16:05-0500",
-      "updated": "2026-12-30T16:16:05-0500",
+      "created": "2026-12-30T17:46:05-0500",
+      "updated": "2026-12-30T17:46:05-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -59184,8 +59260,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-16",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "pattern",
         "agent-config",
@@ -59197,6 +59273,13 @@
         "openarms"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-pse-carrier-probe-2026-12-30",
+          "type": "note",
+          "file": "wiki/log/2026-12-30-progressive-structural-enrichment-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-30 lane-1 carrier probe \u2014 pattern HOLDS as portable design; April carriers retired (OpenArms deprecated 2026-12-21, commits unverifiable); hub's own CLAUDE.md (119 lines, 58 table rows, 9 structured sections) + AGENTS.md (178 lines, 24 table rows) + .claude/rules/ (7 companion files) are the live carrier; <200-line ceiling operational; enrichment exclusively structural",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "openarms-agents-restructure",
           "type": "file",
@@ -59237,6 +59320,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "Models Are Built in Layers, Not All at Once"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Evidence log 2026-12-30 \u2014 progressive-structural-enrichment carrier probe"
         },
         {
           "verb": "BUILDS ON",
@@ -94376,7 +94463,7 @@
     },
     "cross-domain": {
       "page_count": 418,
-      "relationship_count": 2193
+      "relationship_count": 2194
     },
     "ai-agents": {
       "page_count": 158,
@@ -94427,7 +94514,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 286,
+      "page_count": 287,
       "relationship_count": 111
     },
     "hardware": {
@@ -94439,7 +94526,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 126,
+      "page_count": 127,
       "relationship_count": 0
     },
     "agent-config": {
@@ -98874,6 +98961,7 @@
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-goldilocks-principle-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
+      "log/2026-12-30-progressive-structural-enrichment-carrier-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
@@ -108454,6 +108542,7 @@
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-goldilocks-principle-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
+      "log/2026-12-30-progressive-structural-enrichment-carrier-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
@@ -108510,6 +108599,7 @@
       "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-goldilocks-principle-carrier-probe",
+      "log/2026-12-30-progressive-structural-enrichment-carrier-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "log/2026-12-30-validation-matrix-upstream-reverification-probe"
@@ -108746,7 +108836,8 @@
       "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-30-block-with-reason-escalation-carrier-probe",
-      "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe"
+      "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe",
+      "log/2026-12-30-progressive-structural-enrichment-carrier-probe"
     ],
     "provider-economics": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
@@ -108966,7 +109057,8 @@
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
-      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
+      "log/2026-12-30-progressive-structural-enrichment-carrier-probe"
     ],
     "executor-agnostic": [
       "log/2026-12-29-automation-bridge-carrier-probe"
@@ -108999,6 +109091,7 @@
     ],
     "structural-patterns": [
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-30-progressive-structural-enrichment-carrier-probe",
       "patterns/03_validated/knowledge/claude-md-structural-patterns"
     ],
     "hardcoded-instances": [
@@ -109151,6 +109244,18 @@
     "idle-keeper": [
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
     ],
+    "progressive-structural-enrichment": [
+      "log/2026-12-30-progressive-structural-enrichment-carrier-probe"
+    ],
+    "agent-config": [
+      "log/2026-12-30-progressive-structural-enrichment-carrier-probe",
+      "patterns/01_drafts/progressive-structural-enrichment-in-agent-config",
+      "patterns/01_drafts/three-layer-agent-context-architecture",
+      "sources/ecosystem-projects/src-openfleet-claude",
+      "sources/src-skillmd-claudemd-agentsmd-three-layer-context",
+      "spine/models/agent-config/model-per-project-assistant-profile",
+      "spine/references/context-file-taxonomy"
+    ],
     "runbooks": [
       "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe"
     ],
@@ -109260,6 +109365,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T154136",
       "log/ops/reports/ALERT-cleared-2026-12-30T155121",
       "log/ops/reports/ALERT-cleared-2026-12-30T162135",
+      "log/ops/reports/ALERT-cleared-2026-12-30T173125",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -109419,6 +109525,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T154136",
       "log/ops/reports/ALERT-cleared-2026-12-30T155121",
       "log/ops/reports/ALERT-cleared-2026-12-30T162135",
+      "log/ops/reports/ALERT-cleared-2026-12-30T173125",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -109587,6 +109694,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T154136",
       "log/ops/reports/ALERT-cleared-2026-12-30T155121",
       "log/ops/reports/ALERT-cleared-2026-12-30T162135",
+      "log/ops/reports/ALERT-cleared-2026-12-30T173125",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
@@ -110300,14 +110408,6 @@
     ],
     "cross-subsystem": [
       "patterns/01_drafts/profile-as-coordination-bundle"
-    ],
-    "agent-config": [
-      "patterns/01_drafts/progressive-structural-enrichment-in-agent-config",
-      "patterns/01_drafts/three-layer-agent-context-architecture",
-      "sources/ecosystem-projects/src-openfleet-claude",
-      "sources/src-skillmd-claudemd-agentsmd-three-layer-context",
-      "spine/models/agent-config/model-per-project-assistant-profile",
-      "spine/references/context-file-taxonomy"
     ],
     "progressive-enrichment": [
       "patterns/01_drafts/progressive-structural-enrichment-in-agent-config"

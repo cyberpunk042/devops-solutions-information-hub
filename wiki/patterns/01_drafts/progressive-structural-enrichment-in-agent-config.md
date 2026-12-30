@@ -14,13 +14,21 @@ instances:
     context: "471 lines (encyclopedia, bullets only, 0 tables) → 124 lines (lean routing table + 12 companion rule files) → 144 lines (added Goldilocks identity table + Three Principles table with measured evidence). Two enrichment steps after the lean foundation. Each step added STRUCTURE, not prose. Compliance improvements measurable (5/8 CLAUDE.md Structural Patterns applied in one session)."
   - page: "Research Wiki CLAUDE.md 2026-04-11 to 2026-04-16 trajectory"
     context: "Started ~170 lines. Added gateway orient as first essential command, MCP tool count update, second-brain/sister context detection. Each change added structured content (tables, command lists) to the lean foundation. Stayed under 200 lines throughout — the <200 line target enforced the 'enrich structurally, not with prose' discipline."
+  - page: "Hub CLAUDE.md + AGENTS.md + .claude/rules/ (live carrier, measured 2026-12-30)"
+    context: "CLAUDE.md 119 lines (58 table rows, 9 structured sections, under 200-line ceiling); AGENTS.md 178 lines (24 table rows); 7 companion rule files in .claude/rules/. Enrichment exclusively structural — pattern operational on the hub itself (see 2026-12-30 carrier probe)."
 derived_from:
   - "CLAUDE.md Structural Patterns for Agent Compliance"
   - "Models Are Built in Layers, Not All at Once"
   - "Hardcoded Instances Fail — Build Frameworks Not Solutions"
 created: 2026-04-16
-updated: 2026-04-22
+updated: 2026-12-30
+last_reviewed: 2026-12-30
 sources:
+  - id: note-hub-evolve-pse-carrier-probe-2026-12-30
+    type: note
+    file: wiki/log/2026-12-30-progressive-structural-enrichment-carrier-probe.md
+    title: "Hub-evolve 2026-12-30 lane-1 carrier probe — pattern HOLDS as portable design; April carriers retired (OpenArms deprecated 2026-12-21, commits unverifiable); hub's own CLAUDE.md (119 lines, 58 table rows, 9 structured sections) + AGENTS.md (178 lines, 24 table rows) + .claude/rules/ (7 companion files) are the live carrier; <200-line ceiling operational; enrichment exclusively structural"
+    ingested: 2026-12-30
   - id: openarms-agents-restructure
     type: file
     project: openarms
@@ -39,6 +47,26 @@ tags: [pattern, agent-config, claude-md, agents-md, progressive-enrichment, stru
 ---
 
 # Progressive Structural Enrichment in Agent Config
+
+> [!warning] Carrier-status banner — 2026-12-30 (hub-evolve lane 1; historical text retained verbatim)
+> This page was frozen at `updated: 2026-04-22` (oldest stale [pattern] per
+> `pipeline evolve --stale`, 2026-12-30) while all three DERIVED-FROM sources
+> refreshed 2026-12-29→30. The pattern **HOLDS as portable design**, but its
+> Instance 1 carrier is retired: OpenArms is deprecated per operator directive
+> 2026-12-21 (verbatim, sacrosanct): *"it still talk about openarms but that is
+> deprecated, an old idea no longer needed"*. `~/openarms` is absent from this
+> host, so the April trajectory figures (471 → 124 → 144 lines, commit SHAs,
+> 12 companion rule files, 5/8 patterns) are **frozen April historical record**,
+> not live-re-verifiable state — retained verbatim, annotated not deleted.
+> The live carrier is now **this hub itself**: CLAUDE.md 119 lines (58 table
+> rows, 9 structured sections), AGENTS.md 178 lines (24 table rows), and 7
+> companion files in `.claude/rules/` — both config files stay under the
+> pattern's own <200-line ceiling and every enrichment is structural. Instance 2
+> (Research Wiki CLAUDE.md) describes the hub's own April history; the discipline
+> held (never exceeded 200 lines). Instance 3 added to frontmatter for the live
+> hub carrier. Evidence:
+> [[2026-12-30-progressive-structural-enrichment-carrier-probe|Evidence log
+> 2026-12-30 — progressive-structural-enrichment carrier probe]].
 
 ## Summary
 
@@ -156,6 +184,7 @@ The pattern has four structural steps — apply in order:
 
 - DERIVED FROM: [[claude-md-structural-patterns|CLAUDE.md Structural Patterns for Agent Compliance]]
 - DERIVED FROM: [[models-are-built-in-layers-not-all-at-once|Models Are Built in Layers, Not All at Once]]
+- EVIDENCED BY: [[2026-12-30-progressive-structural-enrichment-carrier-probe|Evidence log 2026-12-30 — progressive-structural-enrichment carrier probe]]
 - BUILDS ON: [[structured-context-governs-agent-behavior-more-than-content|Principle — Structured Context Governs Agent Behavior More Than Content]]
 - PARALLELS: [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
 - RELATES TO: [[execution-mode-is-consumer-property-not-project-property|Execution Mode Is a Consumer Property]]
@@ -167,6 +196,7 @@ The pattern has four structural steps — apply in order:
 
 [[claude-md-structural-patterns|CLAUDE.md Structural Patterns for Agent Compliance]]
 [[models-are-built-in-layers-not-all-at-once|Models Are Built in Layers, Not All at Once]]
+[[2026-12-30-progressive-structural-enrichment-carrier-probe|Evidence log 2026-12-30 — progressive-structural-enrichment carrier probe]]
 [[structured-context-governs-agent-behavior-more-than-content|Principle — Structured Context Governs Agent Behavior More Than Content]]
 [[scaffold-foundation-infrastructure-features|Scaffold → Foundation → Infrastructure → Features]]
 [[execution-mode-is-consumer-property-not-project-property|Execution Mode Is a Consumer Property]]
