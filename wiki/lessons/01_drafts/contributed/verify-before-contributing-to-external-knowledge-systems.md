@@ -9,8 +9,19 @@ maturity: growing
 derived_from:
   - "Principle — Declarations Are Aspirational Until Infrastructure Verifies Them"
 created: 2026-04-17
-updated: 2026-04-22
-sources: []
+updated: 2026-12-30
+last_reviewed: 2026-12-30
+sources:
+  - id: probe-verify-before-contributing-2026-12-30
+    type: wiki
+    file: wiki/log/2026-12-30-verify-before-contributing-carrier-probe.md
+    title: "Ground-truth probe 2026-12-30 — --verify-claim prescription never built; contributor repo (openfleet) absent from host; live anchors re-confirmed; lesson's own self-check applied to this refresh"
+    ingested: 2026-12-30
+  - id: openfleet-first-consumer-session
+    type: observation
+    file: raw/articles/ (historical — contributor repo /home/jfortin/openfleet absent from ai-workstation as of 2026-12-30)
+    title: "OpenFleet first-consumer session 2026-04-16 — the four self-failure instances documented in Evidence (frozen historical record)"
+sources_note: "pre-2026-12-30 sources field was empty ([]); entries added by the 2026-12-30 lane-1 refresh"
 tags: [contributed, inbox]
 contributed_by: "openfleet-solo-session"
 contribution_source: "/home/jfortin/openfleet"
@@ -21,6 +32,30 @@ contribution_reason: "First-consumer self-failure documented and turned into les
 ---
 
 # Verify Before Contributing to External Knowledge Systems
+
+> [!warning] Carrier-status refresh — 2026-12-30 (evolution-agent, layered not destructive)
+> Probe evidence: [[2026-12-30-verify-before-contributing-carrier-probe|carrier
+> probe 2026-12-30]]. The lesson HOLDS — its mechanism, evidence, and
+> self-check protocol are project-agnostic and unaffected. Two forward-looking
+> claims received dated annotation:
+> 1. **FEEDS INTO — never built.** The `gateway contribute --verify-claim`
+>    gate proposed below does not exist: `tools/gateway.py` has 0 `verify`
+>    occurrences and the contribute subparser takes only
+>    --type/--title/--content/--domain/--contributor/--source/--reason/--target.
+>    The prescription remains aspirational infrastructure — an on-page instance
+>    of the principle this lesson extends (declarations are aspirational until
+>    infrastructure verifies them).
+> 2. **Contributor context — historical.** The contributor repo
+>    (`/home/jfortin/openfleet`) is absent from ai-workstation (consistent with
+>    the 2026-12-27/30 sibling probes). The April evidence rows and the
+>    OpenFleet-side full-version pointer are frozen historical record; the
+>    contribution policy (v1.0, 2026-04-14) naming OpenArms v10 as a
+>    harness-trusted example likewise predates the 2026-12-21 deprecation.
+>    Live anchors re-confirmed 2026-12-30: `gateway contribute` works with its
+>    pending-review audit trail intact; the hub schema gate runs clean on system
+>    python3; no registered MCP consumer on this host (unchanged).
+> All text below retained verbatim (adding ≠ discarding); no maturity
+> promotion.
 
 ## Summary
 
@@ -133,12 +168,14 @@ Full version with formatted tables, foldable evidence callouts, and per-domain a
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-30-verify-before-contributing-carrier-probe|Ground-truth probe 2026-12-30 — Verify Before Contributing carrier status]]
 - RELATES TO: [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle — Declarations Aspirational Until Verified]]
 - RELATES TO: [[structural-compliance-is-not-operational-compliance|Structural Compliance Is Not Operational Compliance]] (schema-valid contribution with wrong content is analogous at the form-vs-content layer)
 - RELATES TO: [[model-registry|Model Registry]]
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-30 — Verify Before Contributing carrier status]]
 [[declarations-are-aspirational-until-infrastructure-verifies-them|Principle — Declarations Aspirational Until Verified]]
 [[structural-compliance-is-not-operational-compliance|Structural Compliance Is Not Operational Compliance]]
 [[model-registry|Model Registry]]

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T17:38:55.741363+00:00",
+  "generated": "2026-12-30T18:21:35.514511+00:00",
   "stats": {
-    "pages": 1495,
+    "pages": 1496,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4989,
-    "tags_unique": 4850,
+    "relationships": 4990,
+    "tags_unique": 4853,
     "layers": {
       "3": 9,
       "5": 40,
@@ -24896,13 +24896,27 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-17",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "contributed",
         "inbox"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "id": "probe-verify-before-contributing-2026-12-30",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-30-verify-before-contributing-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-30 \u2014 --verify-claim prescription never built; contributor repo (openfleet) absent from host; live anchors re-confirmed; lesson's own self-check applied to this refresh",
+          "ingested": "2026-12-30"
+        },
+        {
+          "id": "openfleet-first-consumer-session",
+          "type": "observation",
+          "file": "raw/articles/ (historical \u2014 contributor repo /home/jfortin/openfleet absent from ai-workstation as of 2026-12-30)",
+          "title": "OpenFleet first-consumer session 2026-04-16 \u2014 the four self-failure instances documented in Evidence (frozen historical record)"
+        }
+      ],
       "layer": 4,
       "maturity": "growing",
       "derived_from": [
@@ -24910,6 +24924,10 @@
       ],
       "aliases": [],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-30 \u2014 Verify Before Contributing carrier status"
+        },
         {
           "verb": "RELATES TO",
           "target": "Principle \u2014 Declarations Aspirational Until Verified"
@@ -49821,6 +49839,62 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-verify-before-contributing-carrier-probe.md",
+      "slug": "log/2026-12-30-verify-before-contributing-carrier-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Lesson: Verify Before Contributing to External Knowledge Systems (frozen at 2026-04-22): the FEEDS INTO prescription (--verify-claim gate) was never built; every factual anchor in the lesson was re-probed against live host state and re-classified (contributor repo absent = historical, hub-side anchors = corrected or re-confirmed); the lesson's own self-check protocol was applied to this very probe",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "probe",
+        "ground-truth",
+        "evidence-log",
+        "verify-before-contributing",
+        "contribution",
+        "gateway",
+        "openfleet",
+        "historical",
+        "self-check",
+        "evolution-agent",
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "probe-verify-claim-flag-2026-12-30",
+          "type": "observation",
+          "file": "tools/gateway.py (grep + argparse read 2026-12-30)",
+          "description": "The lesson's FEEDS INTO section prescribes a `gateway contribute --verify-claim <file> --claim '...'` flag to turn the self-check from agent discipline into gate enforcement (Principle 1 applied). Live read 2026-12-30: the flag does NOT exist \u2014 grep for 'verify' across tools/gateway.py returns 0 hits; the contribute subparser accepts only --type/--title/--content/--domain/--contributor/--source/--reason/--target; op_contribute() contains no verification logic. The prescription remains aspirational infrastructure \u2014 which is itself an instance of the principle the lesson teaches (declarations are aspirational until infrastructure verifies them), now on the lesson's own FEEDS INTO line."
+        },
+        {
+          "id": "probe-contributor-repo-2026-12-30",
+          "type": "observation",
+          "file": "ls /home/jfortin/openfleet (2026-12-30) + wiki/config/contribution-policy.yaml (read 2026-12-30)",
+          "description": "The lesson's contributor (/home/jfortin/openfleet, contributed_by openfleet-solo-session 2026-04-17) is ABSENT from ai-workstation \u2014 the repo does not exist on this host (same family as the 2026-12-27 probes finding ~/openfleet, ~/openarms, ~/devops-expert-local-ai, ~/devops-control-plane absent). The full-version pointer at the lesson's end ('OpenFleet wiki at wiki/lessons/00_inbox/...') therefore names an unverifiable carrier. Contribution policy v1.0 (last_updated 2026-04-14) still names OpenArms v10 as a harness-trusted tier example \u2014 historical, not live membership. The lesson's April evidence rows (4 self-failures, operator quotes) are frozen measurements from the first-consumer session; the lesson's PRESCRIPTION (self-check protocol before every contribution) is project-agnostic and unaffected by the contributor repo's absence."
+        },
+        {
+          "id": "probe-anchors-reclassified-2026-12-30",
+          "type": "observation",
+          "file": "grep/ls across hub tools + ~/.claude.json + host paths (2026-12-30)",
+          "description": "Anchor-by-anchor re-probe of claims the lesson or its ecosystem context makes about mutable state: (1) 'gateway contribute' exists \u2014 CONFIRMED (tools/gateway.py op_contribute, lands contributions in 00_inbox/log with contribution_status: pending-review audit trail intact). (2) The hub's own schema-validity gate is live \u2014 CONFIRMED (pipeline post runs validate on system python3; 2026-12-30 sibling probes measured 0 required-sections violations). (3) MCP consumer state \u2014 unchanged since the 2026-12-27/28/29 probes: no .mcp.json in the hub, ~/.claude.json mcpServers empty at top level and across both project entries. (4) The lesson's own frontmatter carries an escaped-quote artifact (review_note: \\\"...\\\") \u2014 a form-validity defect in the contribution's own schema, noted for operator; NOT lane-fixed (frontmatter surgery on a reviewed contribution is not this lane's)."
+        },
+        {
+          "id": "probe-self-check-applied-2026-12-30",
+          "type": "observation",
+          "file": "this probe's own procedure",
+          "description": "The lesson's self-check protocol was applied to this refresh itself: every factual anchor above was verified with a single tool call against current host state within the last minutes, per the lesson's own step 3 ('Did I run that verification in the last 5 minutes, against the current repo state?'). The banner added to the lesson page cites only anchors verified here or by named prior probes."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -50162,8 +50236,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T12:31:01-0500",
-      "updated": "2026-12-30T12:31:01-0500",
+      "created": "2026-12-30T13:16:02-0500",
+      "updated": "2026-12-30T13:16:02-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52720,8 +52794,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T12:31:01-0500",
-      "updated": "2026-12-30T12:31:01-0500",
+      "created": "2026-12-30T13:16:02-0500",
+      "updated": "2026-12-30T13:16:02-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -93895,7 +93969,7 @@
     },
     "cross-domain": {
       "page_count": 418,
-      "relationship_count": 2189
+      "relationship_count": 2190
     },
     "ai-agents": {
       "page_count": 158,
@@ -93946,7 +94020,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 281,
+      "page_count": 282,
       "relationship_count": 111
     },
     "hardware": {
@@ -94922,6 +94996,7 @@
       "domains/tools-and-platforms/openarms",
       "log/2026-12-28-gateway-centric-routing-carrier-probe",
       "log/2026-12-30-structural-compliance-carrier-probe",
+      "log/2026-12-30-verify-before-contributing-carrier-probe",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "sources/ai-agents/src-openarms-lesson-knowledge-tooling-gap",
       "sources/ai-agents/src-openarms-readme",
@@ -95521,6 +95596,7 @@
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-30-verify-before-contributing-carrier-probe",
       "patterns/03_validated/architecture/deterministic-shell-llm-core",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "patterns/03_validated/architecture/plan-execute-review-cycle",
@@ -98384,7 +98460,8 @@
       "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
-      "log/2026-12-30-t073-profile-validator-integration"
+      "log/2026-12-30-t073-profile-validator-integration",
+      "log/2026-12-30-verify-before-contributing-carrier-probe"
     ],
     "T075": [
       "backlog/tasks/T075-author-assistant-profile-canonical-example"
@@ -101248,6 +101325,7 @@
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "log/2026-12-30-t073-profile-validator-integration",
+      "log/2026-12-30-verify-before-contributing-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -107850,6 +107928,7 @@
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "log/2026-12-30-t073-profile-validator-integration",
+      "log/2026-12-30-verify-before-contributing-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -107942,7 +108021,8 @@
       "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
-      "log/2026-12-30-t073-profile-validator-integration"
+      "log/2026-12-30-t073-profile-validator-integration",
+      "log/2026-12-30-verify-before-contributing-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -108019,7 +108099,8 @@
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
-      "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe"
+      "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe",
+      "log/2026-12-30-verify-before-contributing-carrier-probe"
     ],
     "wikiops": [
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
@@ -108618,6 +108699,19 @@
     "t073": [
       "log/2026-12-30-t073-profile-validator-integration"
     ],
+    "verify-before-contributing": [
+      "log/2026-12-30-verify-before-contributing-carrier-probe"
+    ],
+    "contribution": [
+      "log/2026-12-30-verify-before-contributing-carrier-probe"
+    ],
+    "historical": [
+      "log/2026-12-30-verify-before-contributing-carrier-probe",
+      "log/archived/agent-directive-original"
+    ],
+    "self-check": [
+      "log/2026-12-30-verify-before-contributing-carrier-probe"
+    ],
     "archived": [
       "log/archived/agent-directive-original"
     ],
@@ -108625,9 +108719,6 @@
       "log/archived/agent-directive-original"
     ],
     "superseded": [
-      "log/archived/agent-directive-original"
-    ],
-    "historical": [
       "log/archived/agent-directive-original"
     ],
     "resolution": [
@@ -118646,6 +118737,12 @@
       "target": "Ground-truth probe 2026-12-30 \u2014 Schema aspirationalism carrier status",
       "referenced_by": [
         "Schema aspirationalism \u2014 defining required sections you never validate produces false confidence"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-30 \u2014 Verify Before Contributing carrier status",
+      "referenced_by": [
+        "Verify Before Contributing to External Knowledge Systems"
       ]
     },
     {
