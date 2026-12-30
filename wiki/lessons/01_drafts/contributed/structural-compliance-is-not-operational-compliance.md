@@ -14,8 +14,14 @@ derived_from:
   - "Schema aspirationalism — defining required sections you never validate produces false confidence"
   - "Infrastructure Over Instructions for Process Enforcement"
 created: 2026-04-16
-updated: 2026-04-22
+updated: 2026-12-30
+last_reviewed: 2026-12-30
 sources:
+  - id: note-hub-evolve-structural-compliance-probe-2026-12-30
+    type: note
+    file: wiki/log/2026-12-30-structural-compliance-carrier-probe.md
+    title: Hub-evolve 2026-12-30 lane-1 carrier probe — thesis holds (rotation, not decay); prescribed fix live in hub tooling 9 days after writing (gateway.py query_compliance_operational, cda88ce 2026-04-25; --operational 3/3 on 2026-12-30); cited 125-line evolve.py stub rotated into the 1595-line engine; origin carrier OpenArms frozen historical per sacrosanct 2026-12-21 deprecation directive
+    ingested: 2026-12-30
   - id: openarms-tier-0-to-4-caveat
     type: file
     project: openarms
@@ -34,6 +40,33 @@ tags: [lesson, compliance, measurement, aspirational, structural, operational, c
 ---
 
 # Structural Compliance Is Not Operational Compliance
+
+> [!info] Carrier-status refresh 2026-12-30 (unattended evolution agent, lane 1)
+> Flagged stale by `pipeline evolve --stale` (source-drift trigger: DERIVED-FROM
+> carriers moved — sibling Schema-aspirationalism refreshed 2026-12-30,
+> Infrastructure-Over-Instructions 2026-12-27/28). Probe verdict — the thesis
+> **HOLDS; carrier rotation, not decay**, with a stronger evidence base than the
+> April text: the prescribed fix shipped on the hub itself 9 days after this lesson
+> was written — `cda88ce` (2026-04-25) added `query_compliance_operational` to
+> `tools/gateway.py` behind an opt-in `--operational` flag (structural checks
+> retained, three operational checks added: hooks wired in settings.json, CLAUDE.md
+> Hard Rules + tables, manifest freshness proving the post chain runs). Live run
+> 2026-12-30: structural Tier 3/4, operational **3/3** — the hub now reports both
+> dimensions in one command surface, exactly the two-dimensional reporting this
+> lesson mandates. And the Evidence-2 stub carrier rotated: `tools/evolve.py` is now
+> the 1595-line evolution engine driving `pipeline evolve` daily — the honest-caveat
+> stub was the early stage of real tooling. **Origin carrier frozen:** all measured
+> April facts (Tier 0→4 one session, the 6660b73a stub docstring, 333-violation
+> sibling measurement) are OpenArms; deprecated per sacrosanct operator directive
+> 2026-12-21, verbatim: *"the second-brain / devops-information-hub is outdated, it
+> still talk about openarms but that is deprecated, an old idea no longer needed,
+> and also there is a bunch of knowledge such as the latest models / best profile
+> for sovereign-os"*; `~/openarms` absent, so frozen historical — annotated, not
+> deleted. The general law is carrier-independent and now has a second, live hub-side
+> instance. Evidence: [[2026-12-30-structural-compliance-carrier-probe|carrier probe
+> log]]. All April text retained verbatim below (adding ≠ discarding); maturity
+> stays `growing` — no auto-promotion; the `pending-review` contribution status is
+> untouched (human review lane).
 
 ## Summary
 
