@@ -10,8 +10,13 @@ domain: ai-models
 status: processing
 confidence: medium
 created: 2026-07-02
-updated: 2026-12-28
+updated: 2026-12-30
 sources:
+  - id: note-hub-evolve-registry-sync-2026-12-30
+    type: note
+    file: wiki/config/model-catalog/VERIFICATION-LOG.md
+    title: Hub-evolve 2026-12-30 lane-1 — narrative page counts re-synced to verified registry (106 models / 68 real / 11 unverified / 27 aspirational / 12 profiles)
+    ingested: 2026-12-30
   - id: note-hub-evolve-gemma4-litert-real-2026-12-28
     type: note
     file: wiki/config/model-catalog/VERIFICATION-LOG.md
@@ -62,8 +67,16 @@ tags: [ai-models, model-routing, complexity-routing, ternary, bitnet, 1bit, loca
 > and **routing profiles** — lives as config in
 > [`wiki/config/model-catalog/`](../../config/model-catalog/README.md). Adding a
 > model is a one-line data edit there; `tools/validate_model_catalog.py` checks
-> every group member and profile selection resolves. Current fleet: **93 models
-> (45 ternary/BitNet-1.58), 3 group models, 11 profiles** (2026-12-26: the
+> every group member and profile selection resolves. Current fleet: **106 models
+> (32 ternary/BitNet-marked), 3 group models, 12 profiles** (2026-12-30: narrative
+> counts re-synced to the verified registry after six subsequent lane-5 passes
+> 2026-12-28→30 — DeepSeek-V3 FP8 + R1-Distill-70B FP16 + Mistral-Large-2411
+> registered (sixth pass), BitNet-b1.58-3B + Qwen-32B-ternary-AWQ substitute
+> registered (seventh pass), unverified-ternary sweep + phi-3.5-mini-nvd-security-gguf
+> registered (eighth pass), Muse-Glimmer-1.5-30B-NVFP4 registered as the now-live
+> logic tier (lane-1 2026-12-28); the bold figures further down this banner
+> ("93 models…", "51 real…") are the 2026-12-26 snapshot retained verbatim —
+> superseded by this line, adding ≠ discarding. 2026-12-26: the
 > dspark Bonsai 1 registered — `prism-ml/Ternary-Bonsai-27B-gguf` HF-API
 > verified against the live 59 GB vault dir, deletion-candidate status recorded,
 > no routing binding; see VERIFICATION-LOG 2026-12-26 fifth pass. 2026-12-26: the
