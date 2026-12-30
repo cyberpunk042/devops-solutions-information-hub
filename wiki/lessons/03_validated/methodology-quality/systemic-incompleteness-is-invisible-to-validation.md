@@ -13,8 +13,15 @@ derived_from:
   - "Models Are Built in Layers, Not All at Once"
   - "Models Are Systems, Not Documents"
 created: 2026-04-10
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+authorship_note: "agent-authored; 2026-12-29 carrier-status refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: probe-systemic-incompleteness-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-systemic-incompleteness-carrier-probe.md
+    title: "Evidence Log — Systemic Incompleteness Carrier Probe (2026-12-29): thesis HOLDS, self-demonstrating at 8.5x scale (1473 pages, 0 gate errors, 33% still seed maturity); usability test partially institutionalized, no gate closes it — E020 human sweep remains"
+    ingested: 2026-12-29
   - id: directive-systemic-incompleteness
     type: log
     file: wiki/log/2026-04-09-directive-systemic-incompleteness.md
@@ -24,6 +31,20 @@ tags: [failure-lesson, quality, completeness, validation, depth, false-signals]
 ---
 
 # Systemic Incompleteness Is Invisible to Validation
+
+> [!warning] Carrier-status refresh — 2026-12-29 (ground-truth probe)
+> Flagged stale by `pipeline evolve --stale` (updated 2026-04-13) after all three
+> DERIVED-FROM carriers moved (Model Registry 2026-12-24; Models Are Built in Layers
+> and Models Are Systems, Not Documents 2026-12-29). Read-only probe
+> ([[2026-12-29-systemic-incompleteness-carrier-probe|evidence log]]): **thesis HOLDS —
+> and is self-demonstrating.** The April failure (128 pages, 0 validation errors, no
+> model finished) recurred in structure at hub scale: 1473 pages pass the post chain
+> with 0 errors daily while 33% of pages are still maturity seed and a model-page shape
+> outlier (row 17) was caught by human-style judgment, not by any gate. The usability
+> test has proxies (model-builder Quality Bar, `pipeline evolve --review`, registry
+> maturity census) but no automated closure — exactly as the lesson predicts: human
+> review (E020 Knowledge Sweep) remains the only completeness gate. Historical text
+> below retained verbatim (adding ≠ discarding); no maturity promotion.
 
 ## Summary
 
@@ -98,6 +119,7 @@ The agent's error was treating validation as a quality signal rather than a form
 - DERIVED FROM: [[model-registry|Model Registry]]
 - RELATES TO: [[models-are-built-in-layers-not-all-at-once|Models Are Built in Layers, Not All at Once]]
 - RELATES TO: [[models-are-systems-not-documents|Models Are Systems, Not Documents]]
+- EVIDENCED BY: [[2026-12-29-systemic-incompleteness-carrier-probe|Ground-truth probe 2026-12-29 — Systemic Incompleteness carrier status]]
 - RELATES TO: [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 - FEEDS INTO: [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 
@@ -106,6 +128,7 @@ The agent's error was treating validation as a quality signal rather than a form
 [[model-registry|Model Registry]]
 [[models-are-built-in-layers-not-all-at-once|Models Are Built in Layers, Not All at Once]]
 [[models-are-systems-not-documents|Models Are Systems, Not Documents]]
+[[Ground-truth probe 2026-12-29 — Systemic Incompleteness carrier status]]
 [[the-agent-must-practice-what-it-documents|The Agent Must Practice What It Documents]]
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 [[coverage-blindness-modeling-only-what-you-know|Coverage Blindness — Modeling Only What You Know]]

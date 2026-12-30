@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T01:55:42.974324+00:00",
+  "generated": "2026-12-30T02:40:34.723832+00:00",
   "stats": {
-    "pages": 1473,
+    "pages": 1474,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4959,
-    "tags_unique": 4831,
+    "relationships": 4960,
+    "tags_unique": 4832,
     "layers": {
       "3": 9,
       "5": 40,
@@ -30986,8 +30986,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-10",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "failure-lesson",
         "quality",
@@ -30997,6 +30997,13 @@
         "false-signals"
       ],
       "sources": [
+        {
+          "id": "probe-systemic-incompleteness-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-systemic-incompleteness-carrier-probe.md",
+          "title": "Evidence Log \u2014 Systemic Incompleteness Carrier Probe (2026-12-29): thesis HOLDS, self-demonstrating at 8.5x scale (1473 pages, 0 gate errors, 33% still seed maturity); usability test partially institutionalized, no gate closes it \u2014 E020 human sweep remains",
+          "ingested": "2026-12-29"
+        },
         {
           "id": "directive-systemic-incompleteness",
           "type": "log",
@@ -31027,6 +31034,10 @@
         {
           "verb": "RELATES TO",
           "target": "Models Are Systems, Not Documents"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-29 \u2014 Systemic Incompleteness carrier status"
         },
         {
           "verb": "RELATES TO",
@@ -48712,6 +48723,56 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-systemic-incompleteness-carrier-probe.md",
+      "slug": "log/2026-12-29-systemic-incompleteness-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Systemic Incompleteness Is Invisible to Validation \u2014 thesis HOLDS, and the hub is now a standing live carrier: the same 'format \u2260 completeness' failure recurred at 8.5\u00d7 scale (128 pages/0 errors in April \u2192 1473 pages this window) and was caught by human judgment, not by the gates; the lesson's usability test is partially institutionalized (model-builder Quality Bar, evolve --review) but no gate checks usability, exactly as predicted",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "completeness",
+        "validation",
+        "false-signals",
+        "usability-test",
+        "maturity",
+        "carrier-status",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-systemic-incompleteness-carrier-2026-12-29",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale + wiki/manifest.json (read-only)",
+          "description": "2026-12-29 run flags this lesson stale (updated 2026-04-13) while all three DERIVED-FROM carriers moved: Model Registry 2026-12-24, Models Are Built in Layers 2026-12-29, Models Are Systems 2026-12-29. Manifest at probe time: 1473 pages, 4959 relationships, maturity census seed 488 / growing 348 / mature 23. The April trigger (128 pages, 0 validation errors, agent claimed 'only new sources needed' while no model was finished) recurred in structure \u2014 not content \u2014 at hub scale in this very window: 1473 pages pass the post chain with 0 errors every time, yet maturity is still 33% seed and the model pages carry a documented shape outlier (row 17, surfaced by today's sibling probe). The gates that exist (post-chain lint, validate_model_catalog) check exactly what the lesson says they check: structure. Nothing checks usability. Verdict: thesis HOLDS; the lesson is unfalsified and the hub keeps generating fresh instances of it."
+        },
+        {
+          "id": "probe-usability-test-partial-institutionalization-2026-12-29",
+          "type": "observation",
+          "file": "skills/model-builder/skill.md + tools/evolve.py + wiki/spine/references/model-registry.md (read-only)",
+          "description": "Partial institutionalization of the lesson's completion test ('can someone else USE this?'): (1) model-builder skill Quality Bar codifies a \u2265150-line, sections-required, wikilinks-throughout gate with 'Define a SYSTEM, not list pages' \u2014 a judgment proxy, still structure-shaped; (2) 'pipeline evolve --review' is a maturity-review queue, i.e. a human-judgment stage, matching the lesson's conclusion that human review is a required stage; (3) Model Registry (refreshed 2026-12-24) tracks per-row maturity, keeping the seed/growing/mature census visible instead of counting pages as done. What is still absent, as the lesson predicts: any automated check of entry points + standards + adoption guidance + tested instances. E020 (Knowledge Sweep \u2014 Global Quality Confirmation by Human Review) remains the operator-owned completeness gate; the hub cannot close the lesson by adding lint."
+        },
+        {
+          "id": "probe-sibling-probe-window-2026-12-29",
+          "type": "observation",
+          "file": "wiki/log/2026-12-29-models-are-systems-not-documents-carrier-probe.md + wiki/log/2026-12-29-models-built-in-layers-carrier-probe.md (same-window sibling probes, read-only)",
+          "description": "The three DERIVED-FROM carriers each received carrier probes earlier on 2026-12-29: systems-not-documents verdict HOLDS (17/17 model pages are systems, 219\u2013923 lines, row-17 shape outlier surfaced for operator); built-in-layers verdict HOLDS with rotated counts. This probe completes the set from the lesson's side: what the carriers prove about structure, this lesson governs about completeness \u2014 the two are complements, and the registry row-17 outlier is the live joint instance."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-t072-profile-template-delivery.md",
       "slug": "log/2026-12-29-t072-profile-template-delivery",
       "title": "T072 profile template delivery \u2014 evidence log",
@@ -49328,8 +49389,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T20:43:39-0500",
-      "updated": "2026-12-29T20:43:39-0500",
+      "created": "2026-12-29T21:28:39-0500",
+      "updated": "2026-12-29T21:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51700,8 +51761,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T20:43:39-0500",
-      "updated": "2026-12-29T20:43:39-0500",
+      "created": "2026-12-29T21:28:39-0500",
+      "updated": "2026-12-29T21:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92768,7 +92829,7 @@
     },
     "cross-domain": {
       "page_count": 417,
-      "relationship_count": 2183
+      "relationship_count": 2184
     },
     "ai-agents": {
       "page_count": 158,
@@ -92819,7 +92880,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 269,
+      "page_count": 270,
       "relationship_count": 101
     },
     "hardware": {
@@ -94704,6 +94765,7 @@
       "lessons/03_validated/methodology-quality/systemic-incompleteness-is-invisible-to-validation",
       "log/2026-04-09/system/2026-04-09-directive-validate-second-brain-readiness",
       "log/2026-12-28-coverage-blindness-carrier-probe",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "sources/ai-agents/src-openarms-lesson-schema-aspirationalism"
     ],
     "annotations": [
@@ -97199,6 +97261,7 @@
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
@@ -100044,6 +100107,7 @@
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
@@ -101085,6 +101149,7 @@
     "maturity": [
       "domains/knowledge-systems/pkm-theory/knowledge-evolution-pipeline",
       "log/2026-12-29-progressive-distillation-carrier-probe",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "patterns/03_validated/architecture/progressive-distillation",
       "sources/knowledge-systems/src-2026-04-12-folder-structure-maturity-directive",
       "spine/models/depth/model-knowledge-evolution",
@@ -103591,10 +103656,12 @@
     ],
     "completeness": [
       "lessons/03_validated/methodology-quality/systemic-incompleteness-is-invisible-to-validation",
-      "log/2026-04-09/models/2026-04-09-directive-bottom-up-model-completion"
+      "log/2026-04-09/models/2026-04-09-directive-bottom-up-model-completion",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe"
     ],
     "false-signals": [
-      "lessons/03_validated/methodology-quality/systemic-incompleteness-is-invisible-to-validation"
+      "lessons/03_validated/methodology-quality/systemic-incompleteness-is-invisible-to-validation",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe"
     ],
     "bridge": [
       "lessons/03_validated/tools-architecture/automation-is-bridge-between-knowledge-and-action",
@@ -106620,6 +106687,7 @@
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-t072-profile-template-delivery",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-three-classes-carrier-probe",
@@ -106703,6 +106771,7 @@
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
@@ -106745,6 +106814,7 @@
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
@@ -107198,6 +107268,7 @@
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe"
     ],
     "cli-vs-mcp": [
@@ -107279,6 +107350,9 @@
     "model-registry": [
       "log/2026-12-29-super-model-census-refresh-probe",
       "sources/ai-models/src-sebastianraschka-llm-architecture-gallery"
+    ],
+    "usability-test": [
+      "log/2026-12-29-systemic-incompleteness-carrier-probe"
     ],
     "t072": [
       "log/2026-12-29-t072-profile-template-delivery"
@@ -117240,6 +117314,12 @@
       "target": "Ground-truth probe 2026-12-29 \u2014 Standards Must Preach by Example carrier status",
       "referenced_by": [
         "Standards Must Preach by Example"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-29 \u2014 Systemic Incompleteness carrier status",
+      "referenced_by": [
+        "Systemic Incompleteness Is Invisible to Validation"
       ]
     },
     {
