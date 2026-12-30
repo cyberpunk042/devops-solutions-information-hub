@@ -22,8 +22,13 @@ instances:
     context: "Agent built MCP tool with unsolicited max_* caps. Had this pattern existed and been triggered at design-time-parameter-selection, agent would have blocked when assigning any default cap value and emitted escalation with operator-justification options."
 contribution_status: accepted
 created: 2026-04-15
-updated: 2026-04-22
+updated: 2026-12-30
+last_reviewed: 2026-12-30
 sources:
+  - id: probe-block-with-reason-2026-12-30
+    type: observation
+    file: wiki/log/2026-12-30-block-with-reason-escalation-carrier-probe.md
+    description: "Read-only carrier probe 2026-12-30: April carriers (OpenArms/OpenFleet) retired (deprecated 2026-12-21, repos absent); hub .claude/hooks now carry Block+Reason+Offer (pre-bash.sh / pre-write-no-blockers.sh, hook-architecture.md cites this pattern by name); element-4 receipt pipeline still unbuilt — GAP unchanged, operator review. sovereign-os HEAD d9872b29 carries escalation at the policy layer (cockpit-permission-prompt rationale→Pending→Granted/Denied; PolicyDecision allow/deny/ask/sandbox/escalate; m054 ask_user/escalate_to_oracle; m057 escalate outcome)."
   - id: openarms-preliminary-placeholder
     type: observation
     project: openarms
@@ -52,6 +57,29 @@ tags: [pattern, enforcement, bypass, escalation, mindful, block-protocol, decisi
 ---
 
 # Block With Reason and Justified Escalation — The Bypass Mechanism for Mindful Enforcement
+
+> [!note] Carrier-status note — 2026-12-30 (evolution-agent lane-1 stale refresh)
+> The OpenArms/OpenFleet instance evidence below is **frozen April history**:
+> per operator directive 2026-12-21 (verbatim): *"it still talk about openarms
+> but that is deprecated, an old idea no longer needed"* — `~/OpenArms`,
+> `~/openarms`, `~/OpenFleet`, `~/openfleet` all absent from this host
+> (re-probed 2026-12-30). The pattern itself HOLDS and its carrier role has
+> moved: (1) this hub's own `.claude/hooks/` implement Block + Reason + Offer
+> (every block prints `BLOCKED … REASON …` + `INSTEAD:` alternative +
+> `REASON="<why>"` bypass recipe; `.claude/rules/hook-architecture.md` cites
+> this pattern by name), and `pre-bash.sh` documents "Pattern borrowed from
+> ~/openarms" — the April design survived its carrier; (2) the ecosystem
+> anchor sovereign-os (HEAD d9872b29, 2026-12-21) specifies escalation in its
+> policy fabric: `sovereign-cockpit-permission-prompt` (request with
+> rationale → Pending → Granted/Denied, sticky remember), PolicyDecision
+> `allow / deny / ask / sandbox / escalate` (m053), `ask_user /
+> escalate_to_oracle` (m054), task outcome `escalate` (m057). **Element 4
+> (Justification receipt pipeline) remains unbuilt everywhere** — hub REASON
+> bypasses are still silent (grep-verified 2026-12-30), so the
+> "Real Infrastructure" checklist below stays open; surfaced for operator
+> review, not lane-fixed. All April text retained verbatim
+> (adding≠discarding); maturity stays growing — no promotion. Evidence:
+> [[2026-12-30-block-with-reason-escalation-carrier-probe|carrier probe log]].
 
 ## Summary
 
@@ -230,6 +258,7 @@ At principle level this is a protocol. To run, each harness needs:
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-30-block-with-reason-escalation-carrier-probe|Evidence log 2026-12-30 — block-with-reason-escalation carrier probe]]
 - DERIVED FROM: [[enforcement-must-be-mindful-hard-blocks-need-justified-bypass|Enforcement Must Be Mindful — Hard Blocks Need Justified Bypass]]
 - DERIVED FROM: [[agent-failure-taxonomy-seven-classes-of-behavioral-failure|Agent Failure Taxonomy — Seven Classes of Behavioral Failure]]
 - DERIVED FROM: [[infrastructure-over-instructions-for-process-enforcement|Principle — Infrastructure Over Instructions for Process Enforcement]]
@@ -239,6 +268,7 @@ At principle level this is a protocol. To run, each harness needs:
 
 ## Backlinks
 
+[[Evidence log 2026-12-30 — block-with-reason-escalation carrier probe]]
 [[enforcement-must-be-mindful-hard-blocks-need-justified-bypass|Enforcement Must Be Mindful — Hard Blocks Need Justified Bypass]]
 [[agent-failure-taxonomy-seven-classes-of-behavioral-failure|Agent Failure Taxonomy — Seven Classes of Behavioral Failure]]
 [[infrastructure-over-instructions-for-process-enforcement|Principle — Infrastructure Over Instructions for Process Enforcement]]

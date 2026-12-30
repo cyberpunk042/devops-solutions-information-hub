@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T20:43:44.550046+00:00",
+  "generated": "2026-12-30T21:24:42.039459+00:00",
   "stats": {
-    "pages": 1503,
+    "pages": 1506,
     "domains": 27,
     "sources": 355,
     "comparisons": 15,
-    "relationships": 4994,
+    "relationships": 4995,
     "tags_unique": 4856,
     "layers": {
       "3": 9,
@@ -49466,6 +49466,45 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-block-with-reason-escalation-carrier-probe.md",
+      "slug": "log/2026-12-30-block-with-reason-escalation-carrier-probe",
+      "title": "Evidence log 2026-12-30 \u2014 block-with-reason-and-justified-escalation carrier probe",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "enforcement",
+        "escalation",
+        "bypass",
+        "carrier-probe",
+        "hub-evolve"
+      ],
+      "sources": [
+        {
+          "id": "probe-block-with-reason-2026-12-30-self",
+          "type": "observation",
+          "file": ".claude/hooks/pre-bash.sh",
+          "description": "Direct read of hub PreToolUse handlers + .claude/rules, 2026-12-30 (read-only)."
+        },
+        {
+          "id": "probe-block-with-reason-2026-12-30-sovereign-os",
+          "type": "observation",
+          "file": "/home/jfortin/sovereign-os/crates/sovereign-cockpit-permission-prompt/src/lib.rs",
+          "description": "Read-only probe of sovereign-os HEAD d9872b29 (2026-12-21) for live escalation-protocol carriers."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-30-claude-code-model-openarms-live-deployment-probe.md",
       "slug": "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve, lane 1) \u2014 Model \u2014 Claude Code: 'Real instance: OpenArms as a LIVE DEPLOYMENT' examples re-classified as frozen April historical record (page frozen at 2026-04-28 through the 2026-12-21 deprecation); enforcement thesis and all quantified figures HOLD \u2014 ~/openarms absent locally, private remote unresolvable, figures were never live-re-verifiable",
@@ -50419,8 +50458,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T15:31:04-0500",
-      "updated": "2026-12-30T15:31:04-0500",
+      "created": "2026-12-30T16:16:05-0500",
+      "updated": "2026-12-30T16:16:05-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52391,6 +52430,52 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-30T155121.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-30T155121",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T15:46:21-0500",
+      "updated": "2026-12-30T15:46:21-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-30T162135.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-30T162135",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T16:16:23-0500",
+      "updated": "2026-12-30T16:16:23-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -53046,8 +53131,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T15:31:04-0500",
-      "updated": "2026-12-30T15:31:04-0500",
+      "created": "2026-12-30T16:16:05-0500",
+      "updated": "2026-12-30T16:16:05-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -55358,8 +55443,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-15",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "pattern",
         "enforcement",
@@ -55371,6 +55456,12 @@
         "agent-autonomy-boundary"
       ],
       "sources": [
+        {
+          "id": "probe-block-with-reason-2026-12-30",
+          "type": "observation",
+          "file": "wiki/log/2026-12-30-block-with-reason-escalation-carrier-probe.md",
+          "description": "Read-only carrier probe 2026-12-30: April carriers (OpenArms/OpenFleet) retired (deprecated 2026-12-21, repos absent); hub .claude/hooks now carry Block+Reason+Offer (pre-bash.sh / pre-write-no-blockers.sh, hook-architecture.md cites this pattern by name); element-4 receipt pipeline still unbuilt \u2014 GAP unchanged, operator review. sovereign-os HEAD d9872b29 carries escalation at the policy layer (cockpit-permission-prompt rationale\u2192Pending\u2192Granted/Denied; PolicyDecision allow/deny/ask/sandbox/escalate; m054 ask_user/escalate_to_oracle; m057 escalate outcome)."
+        },
         {
           "id": "openarms-preliminary-placeholder",
           "type": "observation",
@@ -55418,6 +55509,10 @@
         "Block + Reason + Offer + Justification"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Evidence log 2026-12-30 \u2014 block-with-reason-escalation carrier probe"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Enforcement Must Be Mindful \u2014 Hard Blocks Need Justified Bypass"
@@ -94285,7 +94380,7 @@
     },
     "ai-agents": {
       "page_count": 158,
-      "relationship_count": 583
+      "relationship_count": 584
     },
     "ai-models": {
       "page_count": 63,
@@ -94332,7 +94427,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 285,
+      "page_count": 286,
       "relationship_count": 111
     },
     "hardware": {
@@ -94344,7 +94439,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 124,
+      "page_count": 126,
       "relationship_count": 0
     },
     "agent-config": {
@@ -96106,6 +96201,7 @@
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-quality-failure-prevention-carrier-probe",
+      "log/2026-12-30-block-with-reason-escalation-carrier-probe",
       "log/2026-12-30-goldilocks-principle-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
@@ -104674,6 +104770,7 @@
     "bypass": [
       "lessons/03_validated/enforcement-compliance/enforcement-must-be-mindful-hard-blocks-need-justified-bypass",
       "log/2026-12-27-mindful-enforcement-bypass-carrier-probe",
+      "log/2026-12-30-block-with-reason-escalation-carrier-probe",
       "patterns/01_drafts/block-with-reason-and-justified-escalation"
     ],
     "mindful": [
@@ -108352,6 +108449,7 @@
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-block-with-reason-escalation-carrier-probe",
       "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-goldilocks-principle-carrier-probe",
@@ -108593,7 +108691,8 @@
       "log/2026-12-28-infrastructure-reproducible-carrier-probe",
       "log/2026-12-28-machine-specific-config-portability-probe",
       "log/2026-12-28-multi-stage-ingestion-carrier-probe",
-      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe"
+      "log/2026-12-28-obsidian-knowledge-infrastructure-carrier-probe",
+      "log/2026-12-30-block-with-reason-escalation-carrier-probe"
     ],
     "async": [
       "log/2026-12-27-hooks-design-carrier-probe"
@@ -108646,6 +108745,7 @@
       "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
+      "log/2026-12-30-block-with-reason-escalation-carrier-probe",
       "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe"
     ],
     "provider-economics": [
@@ -109019,6 +109119,11 @@
     "observe-fix-verify": [
       "log/2026-12-30-artifact-path-verification-carrier-probe"
     ],
+    "escalation": [
+      "log/2026-12-30-block-with-reason-escalation-carrier-probe",
+      "patterns/01_drafts/block-with-reason-and-justified-escalation",
+      "sources/ai-agents/src-openarms-all-distilled-lessons"
+    ],
     "deprecation": [
       "log/2026-12-30-claude-code-model-openarms-live-deployment-probe"
     ],
@@ -109153,6 +109258,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T144617",
       "log/ops/reports/ALERT-cleared-2026-12-30T153132",
       "log/ops/reports/ALERT-cleared-2026-12-30T154136",
+      "log/ops/reports/ALERT-cleared-2026-12-30T155121",
+      "log/ops/reports/ALERT-cleared-2026-12-30T162135",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -109310,6 +109417,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T144617",
       "log/ops/reports/ALERT-cleared-2026-12-30T153132",
       "log/ops/reports/ALERT-cleared-2026-12-30T154136",
+      "log/ops/reports/ALERT-cleared-2026-12-30T155121",
+      "log/ops/reports/ALERT-cleared-2026-12-30T162135",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -109476,6 +109585,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T144617",
       "log/ops/reports/ALERT-cleared-2026-12-30T153132",
       "log/ops/reports/ALERT-cleared-2026-12-30T154136",
+      "log/ops/reports/ALERT-cleared-2026-12-30T155121",
+      "log/ops/reports/ALERT-cleared-2026-12-30T162135",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
@@ -109722,10 +109833,6 @@
     ],
     "mindful-enforcement-applied": [
       "patterns/01_drafts/blast-radius-classification-and-pre-action-severity-gate"
-    ],
-    "escalation": [
-      "patterns/01_drafts/block-with-reason-and-justified-escalation",
-      "sources/ai-agents/src-openarms-all-distilled-lessons"
     ],
     "block-protocol": [
       "patterns/01_drafts/block-with-reason-and-justified-escalation"
@@ -118514,6 +118621,12 @@
       "target": "Evidence Log \u2014 Three Classes of Methodology Output Carrier Probe",
       "referenced_by": [
         "Three Classes of Methodology Output"
+      ]
+    },
+    {
+      "target": "Evidence log 2026-12-30 \u2014 block-with-reason-escalation carrier probe",
+      "referenced_by": [
+        "Block With Reason and Justified Escalation \u2014 The Bypass Mechanism for Mindful Enforcement"
       ]
     },
     {
