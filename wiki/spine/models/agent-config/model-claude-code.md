@@ -10,8 +10,14 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-09
-updated: 2026-04-28
+updated: 2026-12-30
+last_reviewed: 2026-12-30
 sources:
+  - id: note-hub-evolve-claude-code-openarms-posture-2026-12-30
+    type: note
+    file: wiki/log/2026-12-30-claude-code-model-openarms-live-deployment-probe.md
+    title: "Hub-evolve 2026-12-30 lane-1 — OpenArms 'live deployment' examples re-classified as frozen April historical record; ~/openarms absent locally, private remote, figures never live-re-verifiable"
+    ingested: 2026-12-30
   - id: src-shanraisshan-claude-code-best-practice
     type: documentation
     url: https://github.com/shanraisshan/claude-code-best-practice
@@ -20,6 +26,27 @@ tags: [claude-code, model-definition, agent-architecture, skills, hooks, context
 ---
 
 # Model — Claude Code
+
+> [!warning] Carrier-status banner — 2026-12-30 (hub-evolve lane 1; historical text retained verbatim)
+> This page was frozen at `updated: 2026-04-28` and was MISSED by the
+> 2026-12-21/22/23 OpenArms-deprecation banner sweep. Per operator directive
+> 2026-12-21 (verbatim, sacrosanct): *"it still talk about openarms but that is
+> deprecated, an old idea no longer needed"*. Two example blocks below say
+> verbatim **"Real instance: OpenArms as a live deployment"** — that posture is
+> superseded; they are retained verbatim as **frozen April historical record**.
+> The quantified OpenArms figures on this page (4 hooks / 215 lines, 100% vs 25%
+> compliance, 351-line CLAUDE.md, 1,033-line stage validator, 50+ skills, 20%
+> clean completion) are April measurements against a repo this host cannot
+> reach (`~/openarms` absent; private remote 404) — frozen historical
+> measurements, NOT live-re-verifiable state. The page's theses (harness
+> engineering governs; hooks beat instructions; compaction is a reset event)
+> stand on independently-evidenced lesson pages and are unchanged. Live
+> ecosystem anchors: sovereign-os + selfdef — see
+> [[openarms|OpenArms (deprecated profile)]] and
+> [[ecosystem/_index|Ecosystem index]]. Evidence:
+> [[2026-12-30-claude-code-model-openarms-live-deployment-probe|Ground-truth
+> probe 2026-12-30]].
+
 ## Summary
 
 Claude Code is Anthropic's CLI coding agent — a tool-use loop that reads, writes, and reasons about codebases from the terminal. This model defines how the agent works as an extensible runtime: the core agent loop, the four-level extension system (CLAUDE.md, Skills, Hooks, Commands), the context management discipline that governs session quality, the MCP vs CLI+Skills decision that shapes tool integration, and the harness engineering concept that coordinates all layers into a governed system. This is the execution engine behind the research wiki's ingestion pipeline, every OpenFleet agent, and the primary human-to-system interface for the entire ecosystem. Understanding this model means knowing how to extend Claude Code correctly, constrain it safely, and keep its context window healthy.
@@ -544,6 +571,7 @@ Validated experience from operating Claude Code in this ecosystem.
 ## Relationships
 
 - BUILDS ON: [[claude-code|Claude Code]]
+- EVIDENCED BY: [[2026-12-30-claude-code-model-openarms-live-deployment-probe|Ground-truth probe 2026-12-30 — Model — Claude Code "OpenArms as a live deployment" carrier status]]
 - BUILDS ON: [[claude-code-skills|Claude Code Skills]]
 - BUILDS ON: [[hooks-lifecycle-architecture|Hooks Lifecycle Architecture]]
 - BUILDS ON: [[claude-code-best-practices|Claude Code Best Practices]]
@@ -562,6 +590,7 @@ Validated experience from operating Claude Code in this ecosystem.
 ## Backlinks
 
 [[claude-code|Claude Code]]
+[[Ground-truth probe 2026-12-30 — Model — Claude Code "OpenArms as a live deployment" carrier status]]
 [[claude-code-skills|Claude Code Skills]]
 [[hooks-lifecycle-architecture|Hooks Lifecycle Architecture]]
 [[claude-code-best-practices|Claude Code Best Practices]]

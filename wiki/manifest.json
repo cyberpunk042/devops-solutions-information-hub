@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T19:06:01.977964+00:00",
+  "generated": "2026-12-30T19:51:41.048658+00:00",
   "stats": {
-    "pages": 1498,
+    "pages": 1500,
     "domains": 27,
     "sources": 355,
     "comparisons": 15,
-    "relationships": 4991,
-    "tags_unique": 4853,
+    "relationships": 4992,
+    "tags_unique": 4856,
     "layers": {
       "3": 9,
       "5": 40,
@@ -49446,6 +49446,56 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-claude-code-model-openarms-live-deployment-probe.md",
+      "slug": "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve, lane 1) \u2014 Model \u2014 Claude Code: 'Real instance: OpenArms as a LIVE DEPLOYMENT' examples re-classified as frozen April historical record (page frozen at 2026-04-28 through the 2026-12-21 deprecation); enforcement thesis and all quantified figures HOLD \u2014 ~/openarms absent locally, private remote unresolvable, figures were never live-re-verifiable",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "openarms",
+        "deprecation",
+        "claude-code",
+        "model-page",
+        "carrier-status",
+        "frozen-historical-record",
+        "read-only",
+        "2026-12-30",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-live-deployment-absent-2026-12-30",
+          "type": "observation",
+          "file": "~/openarms (read-only filesystem probe)",
+          "description": "/home/jfortin/openarms ABSENT from ai-workstation 2026-12-30 (same probe window as the 2026-12-27/29/30 sibling probes for openfleet/openarms/aicp/devops-control-plane). The remote is a private repo (404 without auth, per the 2026-12-23 sister-projects.yaml annotation). Consequence: the quantified OpenArms figures on the carrier page (4 hooks / 215 lines, 100% vs 25% compliance, 351-line CLAUDE.md, 1,033-line stage validator, 50+ skills, 20% clean completion) were April measurements against a repo this host could not reach even when the project was nominally live \u2014 they are frozen historical measurements, NOT live-re-verifiable state, and must not be re-asserted as current."
+        },
+        {
+          "id": "probe-deprecation-directive-2026-12-21",
+          "type": "note",
+          "file": "raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md",
+          "description": "Operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed'. OpenArms is retired as an ecosystem member; live anchors are sovereign-os + selfdef. The deprecation banner sweep of 2026-12-21/22/23 covered ~90 pages but MISSED wiki/spine/models/agent-config/model-claude-code.md \u2014 frozen at updated 2026-04-28 with two verbatim 'Real instance: OpenArms as a live deployment' example blocks (lines ~386 and ~499) plus present-tense OpenArms claims in Key Insights and the enforcement-tier narrative."
+        },
+        {
+          "id": "probe-carrier-page-census-2026-12-30",
+          "type": "observation",
+          "file": "wiki/spine/models/agent-config/model-claude-code.md (read-only, pre-edit)",
+          "description": "Pre-edit census 2026-12-30: 8 OpenArms mentions, 0 deprecation banners, updated 2026-04-28. The two duplicate example blocks describe OpenArms as a 'live deployment' \u2014 false posture post-deprecation. The surrounding claims (harness engineering governs; hooks beat instructions; compaction resets behavior; enforcement tiers) are the page's core theses, carried by lessons that stand on their own evidence (infrastructure-enforcement-proves-instructions-fail, context-compaction-is-a-reset-event, enforcement-must-be-mindful) \u2014 none superseded by the deprecation."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-30-declarations-principle-cluster-probe.md",
       "slug": "log/2026-12-30-declarations-principle-cluster-probe",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Principle: Declarations Are Aspirational Until Infrastructure Verifies Them \u2014 cluster completion sweep: ALL FIVE layer-instances now carry December carrier-probe refreshes (schema 2026-12-30, skill-attribute 2026-12-27, VCS-config 2026-12-28, compliance-measurement 2026-12-30, variable-layer 2026-12-26), the generalizing sibling principle Infrastructure > Instructions refreshed 2026-12-27, and the parent principle itself was the last April-frozen carrier in the cluster \u2014 stale-flag trigger was pure source-drift (instances moved 2026-12-27\u219230 under it), so this probe documents cluster convergence, not new falsification",
@@ -50290,8 +50340,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T14:01:04-0500",
-      "updated": "2026-12-30T14:01:04-0500",
+      "created": "2026-12-30T14:46:04-0500",
+      "updated": "2026-12-30T14:46:04-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52193,6 +52243,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-30T144617.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-30T144617",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T14:41:17-0500",
+      "updated": "2026-12-30T14:41:17-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -52848,8 +52921,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T14:01:04-0500",
-      "updated": "2026-12-30T14:01:04-0500",
+      "created": "2026-12-30T14:46:04-0500",
+      "updated": "2026-12-30T14:46:04-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -88263,8 +88336,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-09",
-      "updated": "2026-04-28",
-      "last_reviewed": "",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "claude-code",
         "model-definition",
@@ -88278,6 +88351,13 @@
         "spine"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-claude-code-openarms-posture-2026-12-30",
+          "type": "note",
+          "file": "wiki/log/2026-12-30-claude-code-model-openarms-live-deployment-probe.md",
+          "title": "Hub-evolve 2026-12-30 lane-1 \u2014 OpenArms 'live deployment' examples re-classified as frozen April historical record; ~/openarms absent locally, private remote, figures never live-re-verifiable",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "src-shanraisshan-claude-code-best-practice",
           "type": "documentation",
@@ -88296,6 +88376,10 @@
         {
           "verb": "BUILDS ON",
           "target": "Claude Code"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-30 \u2014 Model \u2014 Claude Code \"OpenArms as a live deployment\" carrier status"
         },
         {
           "verb": "BUILDS ON",
@@ -94072,7 +94156,7 @@
     },
     "cross-domain": {
       "page_count": 418,
-      "relationship_count": 2190
+      "relationship_count": 2191
     },
     "ai-agents": {
       "page_count": 158,
@@ -94123,7 +94207,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 283,
+      "page_count": 284,
       "relationship_count": 111
     },
     "hardware": {
@@ -94135,7 +94219,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 121,
+      "page_count": 122,
       "relationship_count": 0
     },
     "agent-config": {
@@ -95234,6 +95318,7 @@
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
@@ -97872,6 +97957,7 @@
       "log/2026-12-23-opencode-skill-format",
       "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "log/2026-12-29-skills-dominant-pattern-carrier-probe",
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "patterns/01_drafts/skill-systems-orchestrator-plus-modular-child-skills-the-architecture-pattern-anthropic-wont-solve-for-you",
       "patterns/03_validated/architecture/agent-modes-three-mode-pattern-with-mode-aware-loop-cycles",
       "patterns/03_validated/enforcement/enforcement-hook-patterns",
@@ -98559,6 +98645,7 @@
       "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
       "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
@@ -101427,6 +101514,7 @@
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
@@ -108033,6 +108121,7 @@
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
@@ -108128,6 +108217,7 @@
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
@@ -108183,6 +108273,7 @@
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-structural-compliance-carrier-probe",
@@ -108623,6 +108714,7 @@
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-structural-compliance-carrier-probe",
@@ -108789,6 +108881,15 @@
     "observe-fix-verify": [
       "log/2026-12-30-artifact-path-verification-carrier-probe"
     ],
+    "deprecation": [
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe"
+    ],
+    "model-page": [
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe"
+    ],
+    "frozen-historical-record": [
+      "log/2026-12-30-claude-code-model-openarms-live-deployment-probe"
+    ],
     "cluster-convergence": [
       "log/2026-12-30-declarations-principle-cluster-probe"
     ],
@@ -108905,6 +109006,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T111414",
       "log/ops/reports/ALERT-cleared-2026-12-30T114650",
       "log/ops/reports/ALERT-cleared-2026-12-30T120600",
+      "log/ops/reports/ALERT-cleared-2026-12-30T144617",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -109059,6 +109161,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T111414",
       "log/ops/reports/ALERT-cleared-2026-12-30T114650",
       "log/ops/reports/ALERT-cleared-2026-12-30T120600",
+      "log/ops/reports/ALERT-cleared-2026-12-30T144617",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -109222,6 +109325,7 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T111414",
       "log/ops/reports/ALERT-cleared-2026-12-30T114650",
       "log/ops/reports/ALERT-cleared-2026-12-30T120600",
+      "log/ops/reports/ALERT-cleared-2026-12-30T144617",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
@@ -118849,6 +118953,12 @@
       "target": "Ground-truth probe 2026-12-30 \u2014 Declarations principle cluster completion",
       "referenced_by": [
         "Principle \u2014 Declarations Are Aspirational Until Infrastructure Verifies Them"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-30 \u2014 Model \u2014 Claude Code \"OpenArms as a live deployment\" carrier status",
+      "referenced_by": [
+        "Model \u2014 Claude Code"
       ]
     },
     {
