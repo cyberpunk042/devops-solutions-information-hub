@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T07:10:36.317262+00:00",
+  "generated": "2026-12-30T07:56:40.382542+00:00",
   "stats": {
-    "pages": 1480,
+    "pages": 1481,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4964,
+    "relationships": 4968,
     "tags_unique": 4838,
     "layers": {
       "3": 9,
@@ -24481,8 +24481,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-16",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "contributed",
         "inbox",
@@ -24492,6 +24492,13 @@
         "false-confidence"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-schema-aspirationalism-probe-2026-12-30",
+          "type": "note",
+          "file": "wiki/log/2026-12-30-schema-aspirationalism-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-30 lane-1 carrier probe \u2014 prescription retroactively resolved on the hub itself (required_sections validator wired 2026-04-23, bcc7d08; 0/1480 pages fail it live); origin carrier OpenArms frozen historical per sacrosanct 2026-12-21 deprecation directive",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "openarms-schema",
           "type": "observation",
@@ -24512,6 +24519,10 @@
       ],
       "aliases": [],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-30 \u2014 Schema aspirationalism carrier status"
+        },
         {
           "verb": "EXTENDS",
           "target": "Systemic Incompleteness Is Invisible to Validation"
@@ -49273,6 +49284,69 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-schema-aspirationalism-carrier-probe.md",
+      "slug": "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Lesson: Schema aspirationalism \u2014 thesis was RETROACTIVELY RESOLVED on the hub itself 8 days after it was written (validator wiring landed 2026-04-24 in bcc7d08), but the originating evidence base is now frozen-unverifiable: the carrier project OpenArms is deprecated (sacrosanct 2026-12-21 directive, verbatim quoted) and ~/openarms is absent; the prescribed remedy is the live, enforced standard the hub now runs by default",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "schema",
+        "validation",
+        "aspirational",
+        "false-confidence",
+        "carrier-status",
+        "openarms-deprecation",
+        "read-only",
+        "2026-12-30",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-schema-aspirationalism-carrier-2026-12-30",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-30 run flags 'Schema aspirationalism' (updated 2026-04-22) stale because its DERIVED-FROM source 'Systemic Incompleteness Is Invisible to Validation' was refreshed 2026-12-29 (carrier-probe banner). Same source-drift trigger as the sibling 2026-12-29 probes."
+        },
+        {
+          "id": "probe-retroactive-resolution-git-archaeology-2026-12-30",
+          "type": "observation",
+          "file": "git log/show on /home/jfortin/devops-solutions-information-hub + tools/validate.py (read-only)",
+          "description": "The lesson's prescription \u2014 'every required field needs a corresponding pipeline check' \u2014 was implemented on the hub within 8 days of the lesson being written. Timeline from git: e7ed531 2026-04-08 added tools/validate.py WITH the required_sections check already present (line 112 of that commit); c2f2563 2026-04-08 added config/schema.yaml including required_sections for 19 types; 911e4fe 2026-04-09 renamed schema.yaml\u2192wiki-schema.yaml; 247aebb 2026-04-12 moved config into wiki/config; bcc7d08 2026-04-23 'Optimize schema loading in validation process' is the commit where the pipeline's run_validate actually loads the schema and passes it to validate_page \u2014 i.e. the point at which required_sections checks became live in the post chain. Live verification 2026-12-30: validate_page over all 1480 pages returns required-section errors on 0 pages (the schema now requires Summary/Context/Insight/Evidence/Applicability/Relationships for lesson type, and every lesson passes \u2014 this contributed page included). The aspirational-schema failure mode the lesson describes did NOT persist in the hub; it was retired by wiring."
+        },
+        {
+          "id": "probe-origin-carrier-frozen-unverifiable-2026-12-30",
+          "type": "observation",
+          "file": "~/openarms (absent) + raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md + raw/notes/2026-04-16-openarms-first-consumer-integration-feedback.md (read-only)",
+          "description": "The lesson's entire evidence base is OpenArms (333 violations in ~/openarms/wiki/config/schema.yaml vs scripts/methodology/validate-stage.cjs). OpenArms is deprecated per sacrosanct operator directive 2026-12-21, verbatim: 'the second-brain / devops-information-hub is outdated, it still talk about openarms but that is deprecated, an old idea no longer needed, and also there is a bunch of knowledge such as the latest models / best profile for sovereign-os'. ~/openarms confirmed absent on this host 2026-12-30, so the 333-violation measurement is frozen historical \u2014 it cannot be re-run, and per the layered-deprecation convention it is annotated, not deleted. The April-frozen 'Cost of the gap' claim (technical debt disguised as specification) applies to OpenArms only; the hub's own equivalent drift was measured and closed the same month."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "Schema aspirationalism"
+        },
+        {
+          "verb": "DERIVED-FROM CARRIER",
+          "target": "Systemic Incompleteness Is Invisible to Validation"
+        },
+        {
+          "verb": "SIBLING PROBE",
+          "target": "Artifact Path Verification carrier probe 2026-12-30"
+        }
+      ]
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -49614,8 +49688,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T01:58:39-0500",
-      "updated": "2026-12-30T01:58:39-0500",
+      "created": "2026-12-30T02:43:39-0500",
+      "updated": "2026-12-30T02:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52033,8 +52107,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T01:58:39-0500",
-      "updated": "2026-12-30T01:58:39-0500",
+      "created": "2026-12-30T02:43:39-0500",
+      "updated": "2026-12-30T02:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -93123,7 +93197,7 @@
     },
     "cross-domain": {
       "page_count": 417,
-      "relationship_count": 2186
+      "relationship_count": 2187
     },
     "ai-agents": {
       "page_count": 158,
@@ -93174,8 +93248,8 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 274,
-      "relationship_count": 101
+      "page_count": 275,
+      "relationship_count": 104
     },
     "hardware": {
       "page_count": 1,
@@ -95064,6 +95138,7 @@
       "log/2026-04-09/system/2026-04-09-directive-validate-second-brain-readiness",
       "log/2026-12-28-coverage-blindness-carrier-probe",
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "sources/ai-agents/src-openarms-lesson-schema-aspirationalism"
     ],
     "annotations": [
@@ -100423,6 +100498,7 @@
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -101647,6 +101723,7 @@
       "lessons/03_validated/knowledge-systems/schema-is-the-real-product",
       "log/2026-04-09/models/2026-04-09-directive-model-quality-links-schema",
       "log/2026-12-28-schema-is-real-product-carrier-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
       "sources/ai-agents/src-openarms-lesson-schema-aspirationalism",
       "spine/models/foundation/model-llm-wiki",
@@ -102720,10 +102797,12 @@
       "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability",
       "lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them",
       "log/2026-12-28-bitnet-70b-aspirational-confirmation",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "patterns/01_drafts/aspirational-declaration-without-enforcement"
     ],
     "false-confidence": [
       "lessons/01_drafts/contributed/schema-aspirationalism-defining-required-sections-you-neve",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "sources/ai-agents/src-openarms-lesson-schema-aspirationalism"
     ],
@@ -107010,6 +107089,7 @@
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -107095,7 +107175,8 @@
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
-      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -107141,7 +107222,8 @@
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
-      "log/2026-12-30-artifact-path-verification-carrier-probe"
+      "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -107571,7 +107653,8 @@
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
-      "log/2026-12-30-artifact-path-verification-carrier-probe"
+      "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe"
     ],
     "carrier-rotation": [
       "log/2026-12-29-automation-bridge-carrier-probe",
@@ -107620,7 +107703,8 @@
       "log/2026-12-29-hardcoded-instances-carrier-probe"
     ],
     "openarms-deprecation": [
-      "log/2026-12-29-methodology-evolution-history-carrier-probe"
+      "log/2026-12-29-methodology-evolution-history-carrier-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe"
     ],
     "methodology-evolution": [
       "log/2026-12-29-methodology-evolution-history-carrier-probe"
@@ -107727,7 +107811,8 @@
     ],
     "2026-12-30": [
       "log/2026-12-30-artifact-path-verification-carrier-probe",
-      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe"
     ],
     "qwen2.5": [
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
@@ -116175,6 +116260,12 @@
       ]
     },
     {
+      "target": "Artifact Path Verification carrier probe 2026-12-30",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Lesson: Schema aspirationalism \u2014 thesis was RETROACTIVELY RESOLVED on the hub itself 8 days after it was written (validator wiring landed 2026-04-24 in bcc7d08), but the originating evidence base is now frozen-unverifiable: the carrier project OpenArms is deprecated (sacrosanct 2026-12-21 directive, verbatim quoted) and ~/openarms is absent; the prescribed remedy is the live, enforced standard the hub now runs by default"
+      ]
+    },
+    {
       "target": "Assistant Profile Schema",
       "referenced_by": [
         "Pattern \u2014 Spawn protocol for the generic Claude Agent SDK runtime: bridge a Per-Project Assistant Profile to a running assistant on `claude-agent-sdk` / `claude -p` (tool-agnostic Profile \u2192 concrete SDK consumption points)"
@@ -117719,6 +117810,12 @@
       "target": "Ground-truth probe 2026-12-29 \u2014 never-present-speculation carrier",
       "referenced_by": [
         "Never Present Speculation as Fact"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-30 \u2014 Schema aspirationalism carrier status",
+      "referenced_by": [
+        "Schema aspirationalism \u2014 defining required sections you never validate produces false confidence"
       ]
     },
     {
@@ -119335,7 +119432,8 @@
     {
       "target": "Schema aspirationalism",
       "referenced_by": [
-        "last_reviewed frontmatter field + evolve mark-reviewed CLI"
+        "last_reviewed frontmatter field + evolve mark-reviewed CLI",
+        "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Lesson: Schema aspirationalism \u2014 thesis was RETROACTIVELY RESOLVED on the hub itself 8 days after it was written (validator wiring landed 2026-04-24 in bcc7d08), but the originating evidence base is now frozen-unverifiable: the carrier project OpenArms is deprecated (sacrosanct 2026-12-21 directive, verbatim quoted) and ~/openarms is absent; the prescribed remedy is the live, enforced standard the hub now runs by default"
       ]
     },
     {

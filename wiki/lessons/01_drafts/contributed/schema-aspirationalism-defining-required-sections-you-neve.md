@@ -9,8 +9,14 @@ maturity: growing
 derived_from:
   - "Systemic Incompleteness Is Invisible to Validation"
 created: 2026-04-16
-updated: 2026-04-22
+updated: 2026-12-30
+last_reviewed: 2026-12-30
 sources:
+  - id: note-hub-evolve-schema-aspirationalism-probe-2026-12-30
+    type: note
+    file: wiki/log/2026-12-30-schema-aspirationalism-carrier-probe.md
+    title: Hub-evolve 2026-12-30 lane-1 carrier probe — prescription retroactively resolved on the hub itself (required_sections validator wired 2026-04-23, bcc7d08; 0/1480 pages fail it live); origin carrier OpenArms frozen historical per sacrosanct 2026-12-21 deprecation directive
+    ingested: 2026-12-30
   - id: openarms-schema
     type: observation
     project: openarms
@@ -27,6 +33,31 @@ contribution_status: accepted
 ---
 
 # Schema aspirationalism — defining required sections you never validate produces false confidence
+
+> [!info] Carrier-status refresh 2026-12-30 (unattended evolution agent, lane 1)
+> Flagged stale by `pipeline evolve --stale` (source-drift trigger: DERIVED-FROM
+> carrier Systemic Incompleteness refreshed 2026-12-29). Probe verdict — the
+> prescription **worked**, and this hub is the success story: git archaeology shows
+> `tools/validate.py` shipped 2026-04-08 (e7ed531) already containing the
+> `required_sections` check, and commit `bcc7d08` (2026-04-23) wired the pipeline's
+> `run_validate` to load and enforce it in the post chain. Live run 2026-12-30:
+> **0 of 1480 pages** violate `wiki/config/wiki-schema.yaml` required_sections
+> (19 types; lesson requires Summary/Context/Insight/Evidence/Applicability/
+> Relationships). The lesson's own remedy — "build the missing checks or remove the
+> unvalidated rules" — was executed 8 days after it was written. **Origin carrier
+> frozen:** every measured fact in the April text (333 violations,
+> validate-stage.cjs gap, 0/100 health score) is OpenArms; deprecated per sacrosanct
+> operator directive 2026-12-21, verbatim: *"the second-brain /
+> devops-information-hub is outdated, it still talk about openarms but that is
+> deprecated, an old idea no longer needed, and also there is a bunch of knowledge
+> such as the latest models / best profile for sovereign-os"*; `~/openarms` absent
+> on this host, so the measurement is frozen historical — annotated, not deleted.
+> The general law and Self-Check still stand for any future schema authoring; note
+> the sibling 2026-12-30 probe found a durable artifacts-check seam still unwired in
+> validate.py — coverage gaps are a cadence to watch, not a once-fixed bug. Evidence:
+> [[2026-12-30-schema-aspirationalism-carrier-probe|carrier probe log]]. All April
+> text retained verbatim below (adding ≠ discarding); maturity stays `growing` — no
+> auto-promotion.
 
 ## Summary
 
@@ -83,6 +114,7 @@ This lesson applies to three decisions:
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-30-schema-aspirationalism-carrier-probe|Ground-truth probe 2026-12-30 — Schema aspirationalism carrier status]] — retroactive resolution (validator wired bcc7d08, 0/1480 live violations) + frozen origin-carrier record
 - EXTENDS: [[systemic-incompleteness-is-invisible-to-validation|Systemic Incompleteness Is Invisible to Validation]] — same gap at the schema level
 - EXTENDED BY: [[aspirational-declaration-without-enforcement|Aspirational Declaration Produces False Confidence at Every Layer]] — the meta-pattern; this is the schema-layer instance
 - RELATES TO: [[model-llm-wiki|Model — LLM Wiki]] — wiki schema as the real product
@@ -92,6 +124,7 @@ This lesson applies to three decisions:
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-30 — Schema aspirationalism carrier status]]
 [[systemic-incompleteness-is-invisible-to-validation|Systemic Incompleteness Is Invisible to Validation]]
 [[aspirational-declaration-without-enforcement|Aspirational Declaration Produces False Confidence at Every Layer]]
 [[model-llm-wiki|Model — LLM Wiki]]
