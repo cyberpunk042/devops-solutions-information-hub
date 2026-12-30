@@ -19,8 +19,20 @@ derived_from:
   - "Agent Failure Taxonomy — Seven Classes of Behavioral Failure"
   - "Aspirational Naming in Lifecycle Code"
 created: 2026-04-16
-updated: 2026-04-22
+updated: 2026-12-30
+last_reviewed: 2026-12-30
+authorship_note: "agent-authored; 2026-12-30 carrier-status refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: probe-artifact-path-carrier-2026-12-30
+    type: wiki
+    file: wiki/log/2026-12-30-artifact-path-verification-carrier-probe.md
+    title: "Evidence Log — Artifact Path Verification Carrier Probe (2026-12-30): thesis HOLDS — rotation not decay; the hub's own 2026-12-29/30 observe→fix→verify arc is the newest instance; recount 161 declarations / 1 surviving TRUE phantom (e008-m003 first-light log, correctly blocking)"
+    ingested: 2026-12-30
+  - id: audit-backlog-artifact-paths-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-backlog-artifact-path-audit-and-repair.md
+    title: "Evidence Log — Backlog Artifact-Path Audit + Reference Repair (2026-12-29): 41 phantom/stale declarations across 17 files; 14 repaired, 3 left deliberately"
+    ingested: 2026-12-29
   - id: openarms-integration-notes
     type: file
     project: openarms
@@ -35,6 +47,28 @@ tags: [pattern, enforcement, gate-close, artifacts, readiness, verification, inf
 ---
 
 # Artifact Path Verification at Gate Close
+
+> [!warning] Carrier-status refresh — 2026-12-30 (ground-truth probe)
+> This page was frozen at `updated: 2026-04-22` (oldest stale [pattern] per
+> `pipeline evolve --stale`; DERIVED-FROM source Agent Failure Taxonomy moved
+> 2026-12-22). Read-only probe 2026-12-30 (evidence log
+> [[2026-12-30-artifact-path-verification-carrier-probe|Evidence Log — Artifact
+> Path Verification Carrier Probe]]): **thesis HOLDS — rotation, not decay.**
+> Instance 1 (OpenArms `verify-done-when.cjs`) is frozen historical — the project
+> is deprecated 2026-12-21 per the sacrosanct operator directive. Instance 2's
+> gap was observed and manually swept on 2026-12-29 (41 phantom/stale declared
+> paths across 17 files — the page's exact "readiness lies" class, arriving via
+> path rotation instead of phantom production; 14 files repaired, evidence log
+> [[2026-12-29-backlog-artifact-path-audit-and-repair|Backlog Artifact-Path Audit
+> + Reference Repair]]), and this probe's independent recount 24h later confirms
+> stability: **161 resolvable declarations, 1 missing** — the survivor is the
+> TRUE phantom (`wiki/log/2026-04-24-k2-6-local-first-light.md`, e008-m003,
+> readiness 70) that the pattern is designed to block; deleting it would launder
+> incomplete work, so it correctly stays. The hub itself is now the pattern's
+> newest instance via the three-day observe→fix→verify arc. The durable ~30-line
+> validate-chain fix remains unimplemented (verified: `tools/validate.py` has no
+> artifacts-vs-filesystem check) — tooling lane, surfaced not lane-fixed. No body
+> edit; no maturity promotion (growing → promotion stays with human review).
 
 ## Summary
 
@@ -160,6 +194,8 @@ This pattern closes a specific gap in the readiness-computed-not-claimed invaria
 - RELATES TO: [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 - FEEDS INTO: [[model-methodology|Model — Methodology]]
 - FEEDS INTO: [[methodology-adoption-guide|Methodology Adoption Guide]]
+- EVIDENCED BY: [[2026-12-30-artifact-path-verification-carrier-probe|Evidence Log — Artifact Path Verification Carrier Probe (2026-12-30)]]
+- EVIDENCED BY: [[2026-12-29-backlog-artifact-path-audit-and-repair|Evidence Log — Backlog Artifact-Path Audit + Reference Repair (2026-12-29)]]
 
 ## Backlinks
 
@@ -171,4 +207,6 @@ This pattern closes a specific gap in the readiness-computed-not-claimed invaria
 [[backlog-hierarchy-rules|Backlog Hierarchy Rules]]
 [[model-methodology|Model — Methodology]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
+[[Evidence Log — Artifact Path Verification Carrier Probe (2026-12-30)]]
+[[2026-12-29-backlog-artifact-path-audit-and-repair|Evidence Log — Backlog Artifact-Path Audit + Reference Repair (2026-12-29)]]
 [[aspirational-declaration-without-enforcement|Aspirational Declaration Produces False Confidence at Every Layer]]

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T05:42:20.189795+00:00",
+  "generated": "2026-12-30T07:10:36.317262+00:00",
   "stats": {
-    "pages": 1479,
+    "pages": 1480,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4962,
-    "tags_unique": 4836,
+    "relationships": 4964,
+    "tags_unique": 4838,
     "layers": {
       "3": 9,
       "5": 40,
@@ -14569,7 +14569,7 @@
       "status": "processing",
       "confidence": "medium",
       "created": "2026-07-02",
-      "updated": "2026-12-28",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -49177,6 +49177,65 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-artifact-path-verification-carrier-probe.md",
+      "slug": "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Pattern: Artifact Path Verification at Gate Close \u2014 oldest stale [pattern] (updated 2026-04-22); thesis HOLDS and the pattern just completed a full observe\u2192fix\u2192verify cycle on the hub itself: the 2026-12-29 manual sweep predicted the drift, this run re-measured it (161 declarations / 1 miss vs the audit's 183 / 41), and the one surviving miss is the TRUE phantom the pattern is designed to block",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "artifact-path-verification",
+        "gate-close",
+        "readiness-lies",
+        "backlog",
+        "phantom-artifacts",
+        "observe-fix-verify",
+        "carrier-status",
+        "evolution-agent",
+        "read-only",
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "probe-stale-flag-2026-12-30",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-30 run flags Artifact Path Verification at Gate Close (updated 2026-04-22) stale because DERIVED-FROM source 'Agent Failure Taxonomy \u2014 Seven Classes' moved 2026-12-22. Tied with Block With Reason and Progressive Structural Enrichment as the oldest updated [pattern] pages; this probe takes the one with the richest same-window evidence chain."
+        },
+        {
+          "id": "probe-recount-2026-12-30",
+          "type": "observation",
+          "file": "python3 recount over wiki/backlog/**/*.md frontmatter `artifacts:` lists vs os.path.exists (read-only)",
+          "description": "Independent re-measurement 2026-12-30: 131 backlog files scanned, 161 resolvable path declarations (annotations stripped per the 2026-12-29 repair convention), 1 missing \u2014 wiki/log/2026-04-24-k2-6-local-first-light.md declared by e008-m003-first-light-benchmark (readiness 70, stage design). The 2026-12-29 audit measured 183 declarations / 41 missing across 17 files BEFORE repair; the delta is the repair working, and the count difference (183 vs 161) reflects annotation-stripped and wikilink declarations that the audit's parser also counted."
+        },
+        {
+          "id": "probe-pattern-page-carrier",
+          "type": "wiki",
+          "file": "wiki/patterns/01_drafts/artifact-path-verification-at-gate-close.md",
+          "description": "The pattern page: Instance 1 (OpenArms verify-done-when.cjs, commit b4ed8349) frozen historical \u2014 the project is deprecated 2026-12-21 per sacrosanct operator directive; Instance 2 (Research Wiki gap \u2014 not yet implemented) was converted by the 2026-12-29 audit log from 'gap' to 'gap observed and manually swept once; durable fix still deferred to the tooling lane'. This probe re-verifies both statements as of 2026-12-30."
+        },
+        {
+          "id": "probe-tooling-defer-2026-12-30",
+          "type": "observation",
+          "file": "grep over tools/validate.py + tools/pipeline.py (read-only)",
+          "description": "The durable-fix deferral is still accurate: tools/validate.py (387 lines) contains no artifacts-vs-filesystem check; pipeline post does not read backlog `artifacts:` lists. The ~30-line validate-chain addition the 2026-12-29 log described remains unimplemented \u2014 tooling lane, not this write lane."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "Artifact Path Verification Carrier Probe 2026-12-30"
+      ],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe.md",
       "slug": "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 sovereign-os box now runs a sixth serving surface: Ollama 0.40.25 as enabled systemd service (:11434, CUDA-pinned to the RTX 4090) holding qwen2.5:14b (Q4_K_M, 8.4 GB) pulled 2026-12-24 \u2014 idle since, unbound by any orchestration profile; hub previously tracked Ollama only as Cloud pricing and AICP-rejected runtime",
@@ -49555,8 +49614,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T00:28:39-0500",
-      "updated": "2026-12-30T00:28:39-0500",
+      "created": "2026-12-30T01:58:39-0500",
+      "updated": "2026-12-30T01:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51974,8 +52033,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T00:28:39-0500",
-      "updated": "2026-12-30T00:28:39-0500",
+      "created": "2026-12-30T01:58:39-0500",
+      "updated": "2026-12-30T01:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -53679,8 +53738,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-16",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "pattern",
         "enforcement",
@@ -53692,6 +53751,20 @@
         "openarms"
       ],
       "sources": [
+        {
+          "id": "probe-artifact-path-carrier-2026-12-30",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-30-artifact-path-verification-carrier-probe.md",
+          "title": "Evidence Log \u2014 Artifact Path Verification Carrier Probe (2026-12-30): thesis HOLDS \u2014 rotation not decay; the hub's own 2026-12-29/30 observe\u2192fix\u2192verify arc is the newest instance; recount 161 declarations / 1 surviving TRUE phantom (e008-m003 first-light log, correctly blocking)",
+          "ingested": "2026-12-30"
+        },
+        {
+          "id": "audit-backlog-artifact-paths-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-backlog-artifact-path-audit-and-repair.md",
+          "title": "Evidence Log \u2014 Backlog Artifact-Path Audit + Reference Repair (2026-12-29): 41 phantom/stale declarations across 17 files; 14 repaired, 3 left deliberately",
+          "ingested": "2026-12-29"
+        },
         {
           "id": "openarms-integration-notes",
           "type": "file",
@@ -53750,6 +53823,14 @@
         {
           "verb": "FEEDS INTO",
           "target": "Methodology Adoption Guide"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Evidence Log \u2014 Artifact Path Verification Carrier Probe (2026-12-30)"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Evidence Log \u2014 Backlog Artifact-Path Audit + Reference Repair (2026-12-29)"
         }
       ]
     },
@@ -93042,7 +93123,7 @@
     },
     "cross-domain": {
       "page_count": 417,
-      "relationship_count": 2184
+      "relationship_count": 2186
     },
     "ai-agents": {
       "page_count": 158,
@@ -93093,7 +93174,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 273,
+      "page_count": 274,
       "relationship_count": 101
     },
     "hardware": {
@@ -97018,6 +97099,7 @@
       "domains/devops/backlog-hierarchy-rules",
       "log/2026-12-27-task-type-edge-cases-carrier-probe",
       "log/2026-12-29-backlog-artifact-path-audit-and-repair",
+      "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/ops/BACKLOG",
       "log/ops/DASHBOARD",
       "log/ops/backlog-2026-12-09",
@@ -100339,6 +100421,7 @@
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
@@ -106925,6 +107008,7 @@
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "spine/references/model-weights-manifest"
     ],
@@ -107010,6 +107094,7 @@
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
     ],
     "staleness-probe": [
@@ -107055,7 +107140,8 @@
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
-      "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "log/2026-12-30-artifact-path-verification-carrier-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -107484,7 +107570,8 @@
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
-      "log/2026-12-29-three-classes-carrier-probe"
+      "log/2026-12-29-three-classes-carrier-probe",
+      "log/2026-12-30-artifact-path-verification-carrier-probe"
     ],
     "carrier-rotation": [
       "log/2026-12-29-automation-bridge-carrier-probe",
@@ -107500,14 +107587,17 @@
       "log/2026-12-29-automation-bridge-carrier-probe"
     ],
     "artifact-path-verification": [
-      "log/2026-12-29-backlog-artifact-path-audit-and-repair"
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair",
+      "log/2026-12-30-artifact-path-verification-carrier-probe"
     ],
     "gate-close": [
       "log/2026-12-29-backlog-artifact-path-audit-and-repair",
+      "log/2026-12-30-artifact-path-verification-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close"
     ],
     "readiness-lies": [
-      "log/2026-12-29-backlog-artifact-path-audit-and-repair"
+      "log/2026-12-29-backlog-artifact-path-audit-and-repair",
+      "log/2026-12-30-artifact-path-verification-carrier-probe"
     ],
     "read-only-audit": [
       "log/2026-12-29-backlog-artifact-path-audit-and-repair"
@@ -107629,13 +107719,20 @@
     "refresh-completion": [
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
+    "phantom-artifacts": [
+      "log/2026-12-30-artifact-path-verification-carrier-probe"
+    ],
+    "observe-fix-verify": [
+      "log/2026-12-30-artifact-path-verification-carrier-probe"
+    ],
+    "2026-12-30": [
+      "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
+    ],
     "qwen2.5": [
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
     ],
     "idle-keeper": [
-      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
-    ],
-    "2026-12-30": [
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
     ],
     "archived": [
@@ -116990,6 +117087,18 @@
         "root-ghostproxy M008 \u2014 Smoke Test from Inside",
         "root-ghostproxy M009 \u2014 Worked Example: Ingest README into Second Brain",
         "root-ghostproxy M010 \u2014 sister-projects.yaml auto_connect Decision"
+      ]
+    },
+    {
+      "target": "Evidence Log \u2014 Artifact Path Verification Carrier Probe",
+      "referenced_by": [
+        "Artifact Path Verification at Gate Close"
+      ]
+    },
+    {
+      "target": "Evidence Log \u2014 Backlog Artifact-Path Audit + Reference Repair",
+      "referenced_by": [
+        "Artifact Path Verification at Gate Close"
       ]
     },
     {
