@@ -15,17 +15,25 @@ instances:
   - {'page': 'Structured Context Is Proto-Programming for AI Agents', 'context': '29 validation scenarios demonstrate the structural consistency principle — same skeleton across all injection types'}
   - {'page': 'Three Lines of Defense — Immune System for Agent Quality', 'context': "Validation matrix verifies that the immune system's context modifications produce correct structured output"}
 created: 2026-04-12
-updated: 2026-04-13
-last_reviewed: 2026-04-22
+updated: 2026-12-30
+last_reviewed: 2026-12-30
 sources:
   - id: openfleet-matrix
     type: observation
     file: raw/articles/openfleet-validation-matrix-samples.md
     description: OpenFleet validation-matrix/ — 29 scenario files (2,444 lines) defining expected context injection per condition
+  - id: probe-openfleet-vm-remote-2026-12-30
+    type: observation
+    file: "https://api.github.com/repos/cyberpunk042/openfleet/contents/validation-matrix (read-only)"
+    description: "GitHub API 2026-12-30: 29 scenario files confirmed upstream at HEAD 3d993f5c (TK×20/HB×7/FL×2); two-section structure confirmed on HB-03 raw fetch; repo dormant since 2026-04-22. Evidence log wiki/log/2026-12-30-validation-matrix-upstream-reverification-probe.md"
 tags: [validation-matrix, testing, context-injection, quality-assurance, structured-context, openfleet]
 ---
 
 # Validation Matrix — Test Suite for Context Injection
+
+> [!note] Carrier status — 2026-12-30 upstream re-verification
+>
+> Flagged stale by `pipeline evolve stale` (source drifted 2026-12-29 under a page frozen at 2026-04-13). Re-verified against the LIVE cyberpunk042/openfleet repo (public, not archived, dormant since 2026-04-22, HEAD 3d993f5c): the `validation-matrix/` directory carries **exactly the 29 scenario files** this page documents (TK×20 / HB×7 / FL×2), and a raw content fetch (HB-03) confirms the two-section structure verbatim. **The pattern's claims hold; no content superseded.** Two figures remain frozen April measurements, re-attributed rather than re-verified: the 2,444-line total (the hub's raw snapshot is 649 lines of samples) and the OpenArms non-adoption evidence block (OpenArms deprecated 2026-12-21 per sacrosanct operator directive — historical ecosystem evidence, not live state). `~/openfleet` remains absent locally; artifacts are re-verifiable upstream. Evidence: [[2026-12-30-validation-matrix-upstream-reverification-probe|Ground-truth probe 2026-12-30 — Validation Matrix vs live upstream]].
 
 ## Summary
 
@@ -159,6 +167,7 @@ The structural consistency principle: every scenario follows the SAME skeleton. 
 
 - DERIVED FROM: [[structured-context-is-proto-programming-for-ai-agents|Structured Context Is Proto-Programming for AI Agents]]
 - DERIVED FROM: [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
+- EVIDENCED BY: [[2026-12-30-validation-matrix-upstream-reverification-probe|Ground-truth probe 2026-12-30 — Validation Matrix vs live upstream]]
 - RELATES TO: [[tier-based-context-depth-trust-earned-through-approval-rates|Tier-Based Context Depth — Trust Earned Through Approval Rates]]
 - RELATES TO: [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop — Deterministic Agent Execution]]
 - RELATES TO: [[enforcement-hook-patterns|Enforcement Hook Patterns]]
@@ -169,6 +178,7 @@ The structural consistency principle: every scenario follows the SAME skeleton. 
 
 [[structured-context-is-proto-programming-for-ai-agents|Structured Context Is Proto-Programming for AI Agents]]
 [[three-lines-of-defense-immune-system-for-agent-quality|Three Lines of Defense — Immune System for Agent Quality]]
+[[Ground-truth probe 2026-12-30 — Validation Matrix vs live upstream]]
 [[tier-based-context-depth-trust-earned-through-approval-rates|Tier-Based Context Depth — Trust Earned Through Approval Rates]]
 [[harness-owned-loop-deterministic-agent-execution|Harness-Owned Loop — Deterministic Agent Execution]]
 [[enforcement-hook-patterns|Enforcement Hook Patterns]]

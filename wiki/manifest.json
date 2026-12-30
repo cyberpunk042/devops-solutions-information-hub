@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T18:21:35.514511+00:00",
+  "generated": "2026-12-30T19:06:01.977964+00:00",
   "stats": {
-    "pages": 1496,
+    "pages": 1498,
     "domains": 27,
-    "sources": 354,
+    "sources": 355,
     "comparisons": 15,
-    "relationships": 4990,
+    "relationships": 4991,
     "tags_unique": 4853,
     "layers": {
       "3": 9,
@@ -18,7 +18,7 @@
       "spine": 87
     },
     "maturity": {
-      "seed": 488,
+      "seed": 489,
       "growing": 348,
       "mature": 23
     }
@@ -49839,6 +49839,60 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-validation-matrix-upstream-reverification-probe.md",
+      "slug": "log/2026-12-30-validation-matrix-upstream-reverification-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve, lane 1) \u2014 Validation Matrix pattern page re-verified against live upstream: cyberpunk042/openfleet validation-matrix/ confirmed 29 scenario files at remote HEAD 3d993f5c (last push 2026-04-22, repo public, not archived); page's structural-consistency claims hold verbatim against the real artifacts (not just the raw/ sample snapshot); local ~/openfleet absence stands; OpenArms non-adoption evidence remains frozen deprecated-ecosystem history",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "validation-matrix",
+        "openfleet",
+        "github-verification",
+        "carrier-status",
+        "read-only",
+        "2026-12-30",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-openfleet-vm-remote-2026-12-30",
+          "type": "observation",
+          "file": "https://api.github.com/repos/cyberpunk042/openfleet/contents/validation-matrix (read-only)",
+          "description": "GitHub API 2026-12-30 ~19:1x UTC: validation-matrix/ directory exists upstream at HEAD with EXACTLY 29 entries, matching the page's headline count. Filenames span the page's three categories: FL-01/FL-03 (2 fleet), HB-01/02/03/04/05/06/20 (7 heartbeat), TK-01..TK-42 (20 task). Repo state re-confirmed unchanged since the 2026-12-28 infrastructure-enforcement probe: public, archived=false, default branch main, pushed_at 2026-04-22T22:25:21Z, remote HEAD 3d993f5c (WSL2\u2192VM migration guide, 2026-04-22)."
+        },
+        {
+          "id": "probe-vm-content-sample-2026-12-30",
+          "type": "observation",
+          "file": "https://raw.githubusercontent.com/cyberpunk042/openfleet/main/validation-matrix/HB-03-has-messages.md (read-only)",
+          "description": "Raw fetch 2026-12-30: HB-03 scenario file confirms the page's two-section structure verbatim \u2014 '**Expected behavior:**' assertion line at top, then '## fleet-context.md' fenced block carrying the metadata line ('# MODE: heartbeat | injection: full | generated: 20:24:15'), role declaration, PO DIRECTIVES/MESSAGES/ASSIGNED TASKS sections. Identical skeleton to the page's documented scenario contract. The page's 'structural consistency principle' (constant skeleton, varying content) is therefore re-verified against LIVE upstream artifacts, not only the raw/articles/openfleet-validation-matrix-samples.md 649-line snapshot (649 lines = samples, not the full 2,444-line matrix)."
+        },
+        {
+          "id": "probe-local-absence-2026-12-30",
+          "type": "observation",
+          "file": "ls ~/openfleet (read-only, ai-workstation)",
+          "description": "~/openfleet absent 2026-12-30 \u2014 local absence of the OpenFleet checkout stands (consistent with 2026-12-25/26/27/28 sibling probes). OpenFleet is DORMANT upstream + absent locally; the hub's page correctly cites the artifacts via the frozen raw/ snapshot, and the remote remains re-verifiable."
+        },
+        {
+          "id": "probe-openarms-vm-absence-2026-12-30",
+          "type": "observation",
+          "file": "operator directive 2026-12-21 + 2026-12-28 probe record (carried forward)",
+          "description": "The page's OpenArms non-adoption evidence block ('5 methodology skills but no validation matrix') was measured in the OpenArms ecosystem, deprecated per sacrosanct operator directive 2026-12-21 (verbatim: \"it still talk about openarms but that is deprecated, an old idea no longer needed\"); cyberpunk042/openarms GitHub 404 per 2026-12-28 probe. The block is frozen historical ecosystem evidence \u2014 retained verbatim, not re-verifiable, not treated as live state."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-30-verify-before-contributing-carrier-probe.md",
       "slug": "log/2026-12-30-verify-before-contributing-carrier-probe",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Lesson: Verify Before Contributing to External Knowledge Systems (frozen at 2026-04-22): the FEEDS INTO prescription (--verify-claim gate) was never built; every factual anchor in the lesson was re-probed against live host state and re-classified (contributor repo absent = historical, hub-side anchors = corrected or re-confirmed); the lesson's own self-check protocol was applied to this very probe",
@@ -50236,8 +50290,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T13:16:02-0500",
-      "updated": "2026-12-30T13:16:02-0500",
+      "created": "2026-12-30T14:01:04-0500",
+      "updated": "2026-12-30T14:01:04-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52794,8 +52848,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T13:16:02-0500",
-      "updated": "2026-12-30T13:16:02-0500",
+      "created": "2026-12-30T14:01:04-0500",
+      "updated": "2026-12-30T14:01:04-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -61910,8 +61964,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "validation-matrix",
         "testing",
@@ -61926,6 +61980,12 @@
           "type": "observation",
           "file": "raw/articles/openfleet-validation-matrix-samples.md",
           "description": "OpenFleet validation-matrix/ \u2014 29 scenario files (2,444 lines) defining expected context injection per condition"
+        },
+        {
+          "id": "probe-openfleet-vm-remote-2026-12-30",
+          "type": "observation",
+          "file": "https://api.github.com/repos/cyberpunk042/openfleet/contents/validation-matrix (read-only)",
+          "description": "GitHub API 2026-12-30: 29 scenario files confirmed upstream at HEAD 3d993f5c (TK\u00d720/HB\u00d77/FL\u00d72); two-section structure confirmed on HB-03 raw fetch; repo dormant since 2026-04-22. Evidence log wiki/log/2026-12-30-validation-matrix-upstream-reverification-probe.md"
         }
       ],
       "layer": 5,
@@ -61945,6 +62005,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "Three Lines of Defense \u2014 Immune System for Agent Quality"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-30 \u2014 Validation Matrix vs live upstream"
         },
         {
           "verb": "RELATES TO",
@@ -75794,6 +75858,45 @@
         "Synthesis \u2014 AutoBE: Compiler-Verified Backend Generation",
         "AutoBE Synthesis",
         "src-autobe-compiler-verified-backend-generation"
+      ],
+      "relationships": []
+    },
+    {
+      "path": "sources/src-awslabsaidlc-workflows.md",
+      "slug": "sources/src-awslabsaidlc-workflows",
+      "title": "Synthesis \u2014 AWS AI-DLC (AI-Driven Development Life Cycle) Workflows",
+      "type": "source-synthesis",
+      "domain": "devops",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "ai-dlc",
+        "spec-driven-development",
+        "agentic-coding",
+        "devops",
+        "methodology",
+        "workflow"
+      ],
+      "sources": [
+        {
+          "id": "awslabsaidlc-workflows",
+          "type": "documentation",
+          "title": "awslabs/aidlc-workflows \u2014 GitHub repository (README + 30 key files: AGENTS.md, docs/WORKING-WITH-AIDLC, ADMINISTRATIVE_GUIDE, DEVELOPERS_GUIDE, GENERATED_DOCS_REFERENCE, writing-inputs guides/examples)",
+          "author": "Amazon Web Services (awslabs)",
+          "url": "https://github.com/awslabs/aidlc-workflows",
+          "file": "raw/articles/awslabsaidlc-workflows.md",
+          "ingested": "2026-04-24"
+        }
+      ],
+      "layer": "",
+      "maturity": "seed",
+      "derived_from": [],
+      "aliases": [
+        "Synthesis \u2014 awslabs/aidlc-workflows",
+        "AWS AI-DLC methodology"
       ],
       "relationships": []
     },
@@ -93973,7 +94076,7 @@
     },
     "ai-agents": {
       "page_count": 158,
-      "relationship_count": 582
+      "relationship_count": 583
     },
     "ai-models": {
       "page_count": 63,
@@ -93984,7 +94087,7 @@
       "relationship_count": 75
     },
     "devops": {
-      "page_count": 25,
+      "page_count": 26,
       "relationship_count": 148
     },
     "tools-integration": {
@@ -94020,7 +94123,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 282,
+      "page_count": 283,
       "relationship_count": 111
     },
     "hardware": {
@@ -95596,6 +95699,7 @@
       "log/2026-12-26-tier-context-depth-live-instance-probe",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-30-validation-matrix-upstream-reverification-probe",
       "log/2026-12-30-verify-before-contributing-carrier-probe",
       "patterns/03_validated/architecture/deterministic-shell-llm-core",
       "patterns/03_validated/architecture/gateway-centric-routing",
@@ -95703,6 +95807,7 @@
       "sources/cross-domain/src-2026-05-08-pain-points-inventory-master-aggregate",
       "sources/devops/src-openarms-methodology-yaml-full-reference",
       "sources/ecosystem-projects/src-openfleet-claude",
+      "sources/src-awslabsaidlc-workflows",
       "sources/src-openarms-lesson-epic-readiness-sparse-children",
       "sources/src-openarms-lesson-harness-turncount-misnamed",
       "sources/src-openarms-lesson-hook-protects-operator-during-runs",
@@ -98461,6 +98566,7 @@
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "log/2026-12-30-t073-profile-validator-integration",
+      "log/2026-12-30-validation-matrix-upstream-reverification-probe",
       "log/2026-12-30-verify-before-contributing-carrier-probe"
     ],
     "T075": [
@@ -98739,6 +98845,7 @@
       "sources/claude-code/src-superpowers-end-of-vibe-coding",
       "sources/cross-domain/src-2026-05-05-gitignore-audit-vendor-mapping-spec-driven-development",
       "sources/cross-domain/src-2026-06-10-audit-gap1-six-file-playbook-provenance-closure",
+      "sources/src-awslabsaidlc-workflows",
       "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
       "sources/tools-integration/src-claude-os-repository-capture-brobertsaz",
       "sources/wiki-methodology/src-bmad-method-agile-ai-development-framework",
@@ -98827,6 +98934,7 @@
       "domains/devops/infrastructure-as-code-patterns",
       "domains/devops/stage-gate-methodology",
       "domains/devops/wsl2-development-patterns",
+      "sources/src-awslabsaidlc-workflows",
       "sources/wiki-methodology/methodology-artifact-taxonomy-research",
       "spine/domain-overviews/devops-domain-overview"
     ],
@@ -100743,6 +100851,7 @@
       "sources/claude-code/src-claude-slash-commands",
       "sources/claude-code/src-superpowers-end-of-vibe-coding",
       "sources/src-ai-workflow-rules",
+      "sources/src-awslabsaidlc-workflows",
       "sources/src-how-senior-engineers-actually-build-with-ai-in-2026-build-a-full-stack-systems-a",
       "sources/src-six-file-context-methodology"
     ],
@@ -101325,6 +101434,7 @@
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "log/2026-12-30-t073-profile-validator-integration",
+      "log/2026-12-30-validation-matrix-upstream-reverification-probe",
       "log/2026-12-30-verify-before-contributing-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
@@ -104236,7 +104346,8 @@
       "sources/wiki-methodology/src-fowler-structured-prompt-driven-development-spdd"
     ],
     "ai-dlc": [
-      "lessons/02_synthesized/spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts"
+      "lessons/02_synthesized/spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts",
+      "sources/src-awslabsaidlc-workflows"
     ],
     "methodology-process": [
       "lessons/02_synthesized/spec-driven-agentic-build-is-the-2026-convergent-pattern-prompts-are-first-class-artifacts",
@@ -106867,6 +106978,7 @@
     ],
     "validation-matrix": [
       "log/2026-05-08-per-axis-cross-reference-validation-matrix-58-pieces-orphan-detection",
+      "log/2026-12-30-validation-matrix-upstream-reverification-probe",
       "patterns/03_validated/knowledge/validation-matrix-test-suite-for-context-injection"
     ],
     "traceability-matrix": [
@@ -107928,6 +108040,7 @@
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "log/2026-12-30-t073-profile-validator-integration",
+      "log/2026-12-30-validation-matrix-upstream-reverification-probe",
       "log/2026-12-30-verify-before-contributing-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
@@ -108022,6 +108135,7 @@
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "log/2026-12-30-t073-profile-validator-integration",
+      "log/2026-12-30-validation-matrix-upstream-reverification-probe",
       "log/2026-12-30-verify-before-contributing-carrier-probe"
     ],
     "staleness-probe": [
@@ -108071,7 +108185,8 @@
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
-      "log/2026-12-30-structural-compliance-carrier-probe"
+      "log/2026-12-30-structural-compliance-carrier-probe",
+      "log/2026-12-30-validation-matrix-upstream-reverification-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -108412,7 +108527,8 @@
       "log/2026-12-28-harness-ownership-convergence-carrier-probe"
     ],
     "github-verification": [
-      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe"
+      "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-30-validation-matrix-upstream-reverification-probe"
     ],
     "correction": [
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
@@ -108509,7 +108625,8 @@
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
-      "log/2026-12-30-structural-compliance-carrier-probe"
+      "log/2026-12-30-structural-compliance-carrier-probe",
+      "log/2026-12-30-validation-matrix-upstream-reverification-probe"
     ],
     "carrier-rotation": [
       "log/2026-12-29-automation-bridge-carrier-probe",
@@ -111091,6 +111208,7 @@
       "sources/ai-models/src-anthropic-claude-opus-4-7-release-2026-04-16",
       "sources/ai-models/src-claude-opus-4-7-anthropic-frontier-2026-04-16",
       "sources/ai-models/src-gpt-5-5-openai-frontier-2026-04-23",
+      "sources/src-awslabsaidlc-workflows",
       "sources/src-meta-harness-end-to-end-optimization-of-model-harnesses",
       "sources/tools-integration/src-agentic-coding-harness-landscape-2026",
       "sources/tools-integration/src-alphaevolve-deepmind-evolutionary-coding-agent-2026-05-07",
@@ -118737,6 +118855,12 @@
       "target": "Ground-truth probe 2026-12-30 \u2014 Schema aspirationalism carrier status",
       "referenced_by": [
         "Schema aspirationalism \u2014 defining required sections you never validate produces false confidence"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-30 \u2014 Validation Matrix vs live upstream",
+      "referenced_by": [
+        "Validation Matrix \u2014 Test Suite for Context Injection"
       ]
     },
     {
