@@ -9,7 +9,7 @@ domain: ai-agents
 status: synthesized
 confidence: authoritative
 created: 2026-04-08
-updated: 2026-12-22
+updated: 2026-12-30
 sources:
   - id: src-shanraisshan-claude-code-best-practice
     type: documentation
@@ -34,6 +34,11 @@ sources:
     url: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
     title: "Claude Code CHANGELOG (live fetch 2026-12-22 — 2.1.354/2.1.355/2.1.356)"
     ingested: 2026-12-22
+  - id: cc-changelog-2026-12-30
+    type: documentation
+    url: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+    title: "Claude Code CHANGELOG (live fetch 2026-12-30 — 2.1.355/2.1.356/2.1.357/2.1.358 + host probe: installed 2.1.337, npm latest 2.1.358)"
+    ingested: 2026-12-30
 tags: [claude-code, ai-agent, coding-agent, anthropic, skills, hooks, mcp, subagents, context-management, automation]
 ---
 
@@ -68,6 +73,31 @@ tags: [claude-code, ai-agent, coding-agent, anthropic, skills, hooks, mcp, subag
 > Opus 4.7 release notes at
 > [[src-claude-opus-4-7-anthropic-frontier-2026-04-16|Synthesis — Claude Opus
 > 4.7]].
+
+> [!warning] Version-line drift — 2026-12-30 (live CHANGELOG fetch + host probe)
+> The 2026-12-22 banner above flagged the Opus/Sonnet 5.6 model-line move
+> (CLI 2.1.354). This refresh adds the version-line state as of 2026-12-30:
+> CHANGELOG releases 2.1.355-2.1.358 are bug-fix-only (npm latest 2.1.358,
+> published 2026-12-24 — no new features since 2.1.354), while the CLI
+> INSTALLED on ai-workstation is **2.1.337** (npm-global install; host probe
+> 2026-12-30) — roughly 20 releases behind. Two breaking changes since the
+> hub pages were written are worth carrying forward: 2.1.347 made
+> `CLAUDE_CONFIG_DIR` override `~/.claude` instruction loading (must re-@-import
+> manually), and tightened Bash allow rules (`Bash(rm *)` no longer covers
+> `rm` under `xargs`); 2.1.353 added retirement warnings for Opus 4.1 (retires
+> on Bedrock 2027-01-08, retired on Vertex 2026-09-14) and GA'd skills from MCP
+> servers. Also 2.1.347 added MCP tasks (long-running tool calls) and
+> `/eval-builder`; the self-hosted runner gained `--hide-token-from-sandbox`.
+> The ecosystem's "back up the version, keep a parallel old CLI" doctrine
+> (raw/notes/2026-04-16-research-claude-code-2.1.94-to-2.1.111-and-opus-4.7.md,
+> operator directive verbatim: *"openarms and openfleet might fail after an
+> update so we need to make sure a return to the old cli or even a parralel
+> existant with the old version is possible"*) now applies to the 2.1.337 →
+> 2.1.35x window. Dated annotation only; the 2026-12-22 banner and all
+> historical prose above/below are retained (adding ≠ discarding).
+> Sources: CHANGELOG.md (raw.githubusercontent.com/anthropics/claude-code/main,
+> fetched 2026-12-30); `claude --version` + `npm view
+> @anthropic-ai/claude-code version` on ai-workstation, 2026-12-30.
 
 ## Summary
 
