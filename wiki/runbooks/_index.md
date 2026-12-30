@@ -7,7 +7,7 @@ status: active
 confidence: high
 maturity: growing
 created: 2026-06-06
-updated: 2026-12-28
+updated: 2026-12-30
 sources:
   - id: selfdef-sdd-027-thru-031
     type: internal
@@ -19,10 +19,25 @@ sources:
     project: devops-solutions-information-hub
     path: raw/notes/
     note: "Operator standing direction — runbooks are the operator-facing layer where SDD contracts meet operational reality"
+  - id: note-hub-evolve-deployment-reality-probe-2026-12-30
+    type: note
+    file: wiki/log/2026-12-30-selfdef-runbook-family-deployment-reality-probe.md
+    title: "Ground-truth probe 2026-12-30 — metrics/runbook family verified against selfdef HEAD 520b94dc; deployment-context drift recorded for ai-workstation"
+    ingested: 2026-12-30
 tags: [index, runbook, operator-facing, selfdef, sovereign-os, friction-audit, perimeter, guardian, scheduler, ux-coherence]
 ---
 
 # Operator runbooks — index
+
+> [!note] Ground-truth verification — 2026-12-30 (hub-evolve lane 1)
+> The four metrics/responder runbooks (ingest-lag, correlator-lag,
+> responder-lag, circuit-breaker) were re-verified against selfdef source
+> (HEAD `520b94dc`): procedure content unchanged and current. Deployment
+> context has drifted since authorship — ai-workstation runs no `selfdefd`
+> and no Prometheus/Alertmanager, so those alerts have no firing path there;
+> the live autonomous-breaker carrier is sovereign `guardian-core` (Python,
+> different runbook family). Per-runbook banners carry the details.
+> Evidence: [[2026-12-30-selfdef-runbook-family-deployment-reality-probe]].
 
 ## Summary
 

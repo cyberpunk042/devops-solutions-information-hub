@@ -7,8 +7,13 @@ status: draft
 confidence: high
 maturity: seed
 created: 2026-07-02
-updated: 2026-07-02
+updated: 2026-12-30
 sources:
+  - id: note-hub-evolve-deployment-reality-probe-2026-12-30
+    type: note
+    file: wiki/log/2026-12-30-selfdef-runbook-family-deployment-reality-probe.md
+    title: "Ground-truth probe 2026-12-30 — procedure content verified against selfdef HEAD 520b94dc; deployment-context drift recorded (no selfdefd unit / no Prometheus on ai-workstation)"
+    ingested: 2026-12-30
   - id: selfdef-responder
     type: internal
     project: selfdef
@@ -33,6 +38,18 @@ tags: [runbook, observability, metrics, responder, circuit-breaker, rate-cap, fl
 ---
 
 # Operator runbook — selfdef responder circuit breaker tripped
+
+> [!note] Ground-truth verification — 2026-12-30 (hub-evolve lane 1)
+> Procedure content re-verified against selfdef source (HEAD `520b94dc`,
+> 2026-07-19): the `selfdef_responder_ratecap_tripped_total` counter, the
+> `[responder].max_destructive_actions_per_min` opt-in cap (default 0), the
+> `destructive-action rate cap reached (circuit breaker)` journal line, the
+> F-2026-114 split, and the `SelfdefResponderCircuitBreakerTripped` alert
+> expression are all unchanged — this runbook is current. **Deployment
+> context drift:** on ai-workstation there is no `selfdefd.service` unit and
+> no Prometheus/Alertmanager, so this alert has no firing path there (the
+> live autonomous-breaker carrier is sovereign `guardian-core`, Python —
+> different family). Evidence: [[2026-12-30-selfdef-runbook-family-deployment-reality-probe]].
 
 ## Summary
 

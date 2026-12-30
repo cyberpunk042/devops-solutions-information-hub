@@ -7,8 +7,13 @@ status: draft
 confidence: high
 maturity: seed
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-12-30
 sources:
+  - id: note-hub-evolve-deployment-reality-probe-2026-12-30
+    type: note
+    file: wiki/log/2026-12-30-selfdef-runbook-family-deployment-reality-probe.md
+    title: "Ground-truth probe 2026-12-30 — procedure content verified against selfdef HEAD 520b94dc; deployment-context drift recorded (no selfdefd unit / no Prometheus on ai-workstation)"
+    ingested: 2026-12-30
   - id: selfdef-metrics-handler
     type: internal
     project: selfdef
@@ -28,6 +33,15 @@ tags: [runbook, observability, metrics, correlator-lag, bus, prometheus, detecti
 ---
 
 # Operator runbook — selfdef correlator bus lag
+
+> [!note] Ground-truth verification — 2026-12-30 (hub-evolve lane 1)
+> Verified against selfdef source (HEAD `520b94dc`, 2026-07-19): the
+> `selfdef_correlator_lag_events_total` counter (metrics.rs, wired via
+> `set_lag_sources` in daemon main.rs) and the `SelfdefCorrelatorBusLag` alert
+> expression are unchanged — this runbook is current. **Deployment context
+> drift:** on ai-workstation there is no `selfdefd.service` and no
+> Prometheus/Alertmanager, so this alert has no firing path there. Evidence:
+> [[2026-12-30-selfdef-runbook-family-deployment-reality-probe]].
 
 ## Summary
 
