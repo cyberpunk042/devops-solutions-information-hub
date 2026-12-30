@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30T10:56:26.304440+00:00",
+  "generated": "2026-12-30T11:41:06.066853+00:00",
   "stats": {
-    "pages": 1484,
+    "pages": 1485,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
@@ -14682,6 +14682,12 @@
       ],
       "sources": [
         {
+          "id": "probe-serving-plane-stability-2026-12-30",
+          "type": "observation",
+          "file": "wiki/log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2.md",
+          "description": "Read-only probe 2026-12-30 ~11:39 UTC: muse-glimmer-qwen4-dual switch stable \u2014 same pids 3308370/3308791/3315057 as the 2026-12-29 row, GPU memory resident (90.9 GB oracle / 29.2 GB logic), vault 24 entries, 32 orchestration YAMLs, HEAD d9872b29, ollama 0.40.25 idle-resident."
+        },
+        {
           "id": "probe-ollama-idle-keeper-2026-12-30",
           "type": "observation",
           "file": "wiki/log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe.md",
@@ -22900,7 +22906,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-28",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "ecosystem",
@@ -22913,6 +22919,12 @@
         "two-ultimate-solutions"
       ],
       "sources": [
+        {
+          "id": "probe-serving-plane-2026-12-30",
+          "type": "observation",
+          "file": "wiki/log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2.md",
+          "description": "Read-only probe 2026-12-30 ~11:39 UTC: muse-glimmer-qwen4-dual switch stable; same pids 3308370/3308791/3315057 + Dec-25 embed/rerank pair; GPU memory resident 90.9 GB oracle / 29.2 GB logic; vault 24 entries; 32 orchestration YAMLs; HEAD d9872b29; ollama 0.40.25 idle-resident."
+        },
         {
           "id": "probe-serving-plane-2026-12-28",
           "type": "observation",
@@ -49488,6 +49500,40 @@
       ]
     },
     {
+      "path": "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2.md",
+      "slug": "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 serving plane + vault + profile catalog re-verification",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "sovereign-os",
+        "serving-plane",
+        "2026-12-30",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "live-probe-ai-workstation-2026-12-30",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os + ps + gateway /v1/models :8081-:8085 + ollama :11434 + nvidia-smi + /mnt/vault/models + ~/sovereign-os git (read-only)",
+          "description": "Read-only host probe 2026-12-30 ~11:39 UTC: active profile = muse-glimmer-qwen4-dual (file mtime 2026-12-28 08:35); five gateway-serving processes \u2014 llama-server 3308370 (:8081 BitNet GGUF, Dec28 08:35:02), vLLM 3308791 (:8083 gpu-oracle Qwen4-35B-A3B-NVFP4, Dec28 08:35:05), vLLM 3315057 (:8082 gpu-logic Muse-Glimmer-1.5-30B-NVFP4, Dec28 08:37:06), vLLM 5658 (:8084 bge-m3) + 5660 (:8085 bge-reranker-v2-m3), both Dec 25 17:51:57 with the boot fleet; nvidia-smi compute pids 3309135 (90936 MiB, oracle) + 3315367 (29198 MiB, logic) + 6758/6768 (embed/rerank) + 8586 (84 MiB, ollama idle-resident, ~0); ollama.service answers 0.40.25 on :11434 with no resident model context loaded; vault 24 entries; profiles/orchestration 32 YAMLs (26 tracked + 6 untracked incl. muse-glimmer-qwen4-dual.yaml and the default-profile pointer naming muse-glimmer-qwen4-dual, created Dec 29 08:49); ~/sovereign-os HEAD d9872b29, no commits since 2026-12-28; three-card fleet unchanged; boot still 2026-12-25 17:51:40."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-30-structural-compliance-carrier-probe.md",
       "slug": "log/2026-12-30-structural-compliance-carrier-probe",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Lesson: Structural Compliance Is Not Operational Compliance \u2014 thesis HOLDS (carrier rotation, not decay) and the prescribed fix is live in the hub's OWN tooling 9 days after the lesson was written: gateway.py gained query_compliance_operational in cda88ce (2026-04-25), 'compliance --operational' passes 3/3 today, and the structural Tier-3 evolve.py stub has grown into the hub's real 1595-line evolution engine; origin carrier OpenArms frozen historical per sacrosanct 2026-12-21 deprecation directive (~/openarms absent)",
@@ -49891,8 +49937,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T05:43:39-0500",
-      "updated": "2026-12-30T05:43:39-0500",
+      "created": "2026-12-30T06:28:39-0500",
+      "updated": "2026-12-30T06:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52310,8 +52356,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T05:43:39-0500",
-      "updated": "2026-12-30T05:43:39-0500",
+      "created": "2026-12-30T06:28:39-0500",
+      "updated": "2026-12-30T06:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -86468,13 +86514,19 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-08",
-      "updated": "2026-12-22",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "domain-overview",
         "ai-models"
       ],
       "sources": [
+        {
+          "id": "probe-serving-plane-2026-12-30",
+          "type": "observation",
+          "file": "wiki/log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2.md",
+          "description": "Read-only probe 2026-12-30 ~11:39 UTC: active profile muse-glimmer-qwen4-dual stable since 2026-12-28 \u2014 :8082 vLLM Muse-Glimmer-1.5-30B-NVFP4 (gpu-logic, 524288 ctx), :8083 vLLM Qwen4-35B-A3B-NVFP4 (gpu-oracle, 524288 ctx), :8081 BitNet GGUF, :8084/:8085 BGE unchanged."
+        },
         {
           "id": "sovereign-os-live-ground-truth-2026-12-22",
           "type": "observation",
@@ -93451,7 +93503,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 278,
+      "page_count": 279,
       "relationship_count": 108
     },
     "hardware": {
@@ -96328,6 +96380,7 @@
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
+      "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
       "log/ops/backlog-2026-12-21",
@@ -100709,6 +100762,7 @@
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
@@ -107307,6 +107361,7 @@
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
@@ -107396,6 +107451,7 @@
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe"
     ],
     "staleness-probe": [
@@ -107710,7 +107766,8 @@
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
-      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
+      "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2"
     ],
     "epic-review": [
       "log/2026-12-27-stage-gate-operational-carrier-probe"
@@ -108042,6 +108099,7 @@
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe"
     ],
     "cluster-convergence": [

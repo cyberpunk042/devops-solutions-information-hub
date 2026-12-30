@@ -8,8 +8,12 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-12-21
-updated: 2026-12-28
+updated: 2026-12-30
 sources:
+  - id: probe-serving-plane-2026-12-30
+    type: observation
+    file: wiki/log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2.md
+    description: "Read-only probe 2026-12-30 ~11:39 UTC: muse-glimmer-qwen4-dual switch stable; same pids 3308370/3308791/3315057 + Dec-25 embed/rerank pair; GPU memory resident 90.9 GB oracle / 29.2 GB logic; vault 24 entries; 32 orchestration YAMLs; HEAD d9872b29; ollama 0.40.25 idle-resident."
   - id: probe-serving-plane-2026-12-28
     type: observation
     file: wiki/log/2026-12-28-serving-plane-profile-catalog-probe.md
@@ -62,7 +66,22 @@ orchestrator, NOT a model registry — see the repo's IS-NOT boundaries.
 > | PM Level | Consumer/Task (default) | L1 | repo CLAUDE.md/AGENTS.md directives |
 > | Trust Tier | Consumer/Task (default) | operator-supervised | QCFA + user-approval standing mandates |
 
-## Live inference placement (SAIN-01 ground truth, 2026-12-21)
+## Live inference placement (SAIN-01 ground truth, 2026-12-30)
+
+> [!warning] Serving-plane update 2026-12-30 (evolution-agent, probe-verified)
+> The 2026-12-28 switch is now the stable baseline: `/etc/sovereign-os/
+> active-runtime-profile` = **`muse-glimmer-qwen4-dual`** — :8082 gpu-logic =
+> **Muse-Glimmer-1.5-30B-NVFP4** (vLLM, 524288 ctx, RTX 5090, pid 3315057,
+> 29.2 GB resident) + :8083 gpu-oracle = Qwen4-35B-A3B-NVFP4 (vLLM, 524288 ctx,
+> RTX PRO 6000, pid 3308791, 90.9 GB resident); pulse :8081 BitNet GGUF and
+> embed/rerank :8084/:8085 BGE unchanged. Stable across the 2026-12-29 and
+> 2026-12-30 re-probes. Vault 24 entries; profile catalog **32 YAMLs** (26
+> tracked + 6 untracked incl. `muse-glimmer-qwen4-dual.yaml`; the untracked
+> `default-profile` pointer names muse-glimmer-qwen4-dual). The table below
+> shows the prior-generation (2026-12-21→28) placement, preserved per adding ≠
+> discarding. Evidence: [[2026-12-30-serving-plane-muse-glimmer-stability-probe-2|Ground-truth probe 2026-12-30]] and
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> models & active profile (2026-12)]].
 
 Three-GPU layout (SDD-993 supersession of the original dual-GPU plan):
 

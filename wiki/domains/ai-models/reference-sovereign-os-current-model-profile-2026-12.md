@@ -11,6 +11,10 @@ confidence: high
 created: 2026-12-21
 updated: 2026-12-30
 sources:
+  - id: probe-serving-plane-stability-2026-12-30
+    type: observation
+    file: wiki/log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2.md
+    description: "Read-only probe 2026-12-30 ~11:39 UTC: muse-glimmer-qwen4-dual switch stable — same pids 3308370/3308791/3315057 as the 2026-12-29 row, GPU memory resident (90.9 GB oracle / 29.2 GB logic), vault 24 entries, 32 orchestration YAMLs, HEAD d9872b29, ollama 0.40.25 idle-resident."
   - id: probe-ollama-idle-keeper-2026-12-30
     type: observation
     file: wiki/log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe.md
@@ -63,6 +67,19 @@ tags: [ai-models, sovereign-os, sain-01, model-routing, qwen4, gpt-oss, nemotron
 # Sovereign-OS current models & active profile (2026-12)
 
 ## Summary
+
+> [!note] Re-verification 2026-12-30 (evolution-agent, on the box)
+> The muse-glimmer switch is **stable and unchanged** from the 2026-12-29
+> stability row: same serving processes (pids 3308370 pulse / 3308791 oracle /
+> 3315057 logic, all 2026-12-28), GPU memory still resident on both new
+> generation cards (nvidia-smi: 90936 MiB oracle + 29198 MiB logic + embed/rerank
+> pair + ~84 MiB ollama idle-resident); vault still 24 entries; profile catalog
+> still 32 YAMLs (26 tracked + 6 untracked); ~/sovereign-os HEAD still d9872b29;
+> boot generation still 2026-12-25 17:51. Ollama :11434 still answers 0.40.25
+> (idle keeper, unchanged). Evidence:
+> [[2026-12-30-serving-plane-muse-glimmer-stability-probe-2|Ground-truth probe
+> 2026-12-30 — serving plane + vault + profile catalog]] (adding ≠ discarding;
+> prior rows kept).
 
 > [!note] Addition 2026-12-30 (evolution-agent, on the box) — sixth serving
 > surface: Ollama idle keeper

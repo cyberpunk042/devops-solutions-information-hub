@@ -9,8 +9,12 @@ status: synthesized
 confidence: medium
 maturity: growing
 created: 2026-04-08
-updated: 2026-12-22
+updated: 2026-12-30
 sources:
+  - id: probe-serving-plane-2026-12-30
+    type: observation
+    file: wiki/log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2.md
+    description: "Read-only probe 2026-12-30 ~11:39 UTC: active profile muse-glimmer-qwen4-dual stable since 2026-12-28 — :8082 vLLM Muse-Glimmer-1.5-30B-NVFP4 (gpu-logic, 524288 ctx), :8083 vLLM Qwen4-35B-A3B-NVFP4 (gpu-oracle, 524288 ctx), :8081 BitNet GGUF, :8084/:8085 BGE unchanged."
   - id: sovereign-os-live-ground-truth-2026-12-22
     type: observation
     project: sovereign-os
@@ -20,6 +24,15 @@ tags: [domain-overview, ai-models]
 ---
 
 # AI Models — Domain Overview
+
+> [!warning] Dated refresh — 2026-12-30 (evolution-agent stale-knowledge pass)
+> The 2026-12-22 refresh banner below is itself stale on one point: the active
+> profile is no longer `qwen4-nvfp4-dual-candidate`. Since 2026-12-28 the box
+> runs **`muse-glimmer-qwen4-dual`** — logic :8082 = Muse-Glimmer-1.5-30B-NVFP4
+> (vLLM, 512K ctx, RTX 5090) + oracle :8083 = Qwen4-35B-A3B-NVFP4 (unchanged),
+> re-verified stable 2026-12-30. See
+> [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
+> models & active profile (2026-12)]] for the dated chain (adding ≠ discarding).
 
 > [!warning] Dated refresh — 2026-12-22 (stale-knowledge pass)
 > The body below was written 2026-04-13 and described a pre-sovereign-os
