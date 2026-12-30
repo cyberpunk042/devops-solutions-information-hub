@@ -9,8 +9,15 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+authorship_note: "2026-12-29 carrier-status refresh banner added by unattended evolution agent (historical text retained verbatim)"
 sources:
+  - id: note-hub-evolve-always-plan-carrier-probe-2026-12-29
+    type: note
+    file: wiki/log/2026-12-29-always-plan-before-executing-carrier-probe.md
+    title: "Ground-truth probe 2026-12-29 — carrier rotation verified; enforcement evidence upgraded via sovereign-os Plan Mode + User Approval standing directive (2026-07-11)"
+    ingested: 2026-12-29
   - id: src-harness-engineering-article
     type: article
     url: https://levelup.gitconnected.com/building-claude-code-with-harness-engineering-d2e8c0da85f0
@@ -36,6 +43,26 @@ tags: [planning, agent-behavior, harness-engineering, openfleet, claude-code, pl
 ---
 
 # Always Plan Before Executing
+
+> [!warning] Carrier-status refresh — 2026-12-29 (evolution-agent sweep)
+> Flagged stale by `pipeline evolve --stale` (all three DERIVED-FROM carriers
+> moved: Harness Engineering 2026-12-23, OpenFleet 2026-12-25, Claude Code
+> 2026-12-22). Read-only probe (evidence log
+> [[2026-12-29-always-plan-before-executing-carrier-probe|probe log]]): **thesis
+> HOLDS; evidence upgraded, not decayed.** The lesson's central anti-pattern —
+> planning as "an enforced workflow gate" rather than "a preamble that can be
+> skimmed or skipped" — is now live production doctrine on this box: sovereign-os
+> Plan Mode + User Approval standing directive (2026-07-11, sacrosanct operator
+> verbatim): *"Plan Mode and User Approval work together as a safety feature that
+> prevents the AI from making unreviewed edits."* The AI "explores + proposes a
+> plan without altering anything, PAUSES, and presents the plan for approval"
+> (`~/sovereign-os/docs/standing-directives/2026-07-11-plan-mode-user-approval.md`).
+> Carrier rotation: `~/openfleet`, `~/OpenArms`, `~/AICP` absent (2026-12-29
+> probe); OpenArms deprecated per operator directive 2026-12-21 (verbatim,
+> sacrosanct): *"it still talk about openarms but that is deprecated, an old idea
+> no longer needed"*. The OpenFleet/superpowers/OpenArms evidence below is frozen
+> historical record — retained verbatim (adding ≠ discarding). No maturity
+> promotion.
 
 ## Summary
 
@@ -131,6 +158,7 @@ Even at the individual agent level, Claude Code's best practices recommend using
 - RELATES TO: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 - ENABLES: [[rework-prevention|Rework Prevention]]
 - BUILDS ON: [[agent-orchestration-patterns|Agent Orchestration Patterns]]
+- EVIDENCED BY: [[2026-12-29-always-plan-before-executing-carrier-probe|Ground-truth probe 2026-12-29 — Always Plan Before Executing carrier status]]
 
 ## Backlinks
 
@@ -143,6 +171,7 @@ Even at the individual agent level, Claude Code's best practices recommend using
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 [[rework-prevention|Rework Prevention]]
 [[agent-orchestration-patterns|Agent Orchestration Patterns]]
+[[Ground-truth probe 2026-12-29 — Always Plan Before Executing carrier status]]
 [[E005-agent-compliance-framework|Agent Compliance Framework]]
 [[claude-md-structural-patterns|CLAUDE.md Structural Patterns for Agent Compliance]]
 [[context-management-is-primary-productivity-lever|Context Management Is the Primary LLM Productivity Lever]]

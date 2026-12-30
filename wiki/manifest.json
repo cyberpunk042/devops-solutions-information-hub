@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T02:40:34.723832+00:00",
+  "generated": "2026-12-30T03:25:24.054942+00:00",
   "stats": {
-    "pages": 1474,
+    "pages": 1475,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4960,
+    "relationships": 4961,
     "tags_unique": 4832,
     "layers": {
       "3": 9,
@@ -31058,8 +31058,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "planning",
         "agent-behavior",
@@ -31072,6 +31072,13 @@
         "spec-driven"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-always-plan-carrier-probe-2026-12-29",
+          "type": "note",
+          "file": "wiki/log/2026-12-29-always-plan-before-executing-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-29 \u2014 carrier rotation verified; enforcement evidence upgraded via sovereign-os Plan Mode + User Approval standing directive (2026-07-11)",
+          "ingested": "2026-12-29"
+        },
         {
           "id": "src-harness-engineering-article",
           "type": "article",
@@ -31142,6 +31149,10 @@
         {
           "verb": "BUILDS ON",
           "target": "Agent Orchestration Patterns"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-29 \u2014 Always Plan Before Executing carrier status"
         }
       ]
     },
@@ -47669,6 +47680,55 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-always-plan-before-executing-carrier-probe.md",
+      "slug": "log/2026-12-29-always-plan-before-executing-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Always Plan Before Executing \u2014 oldest stale [lesson] in the current evolve queue (updated 2026-04-13); thesis HOLDS and the enforcement evidence upgraded: the April 'skipping planning costs rework' argument now has a live production instance \u2014 sovereign-os's Plan Mode + User Approval standing directive (2026-07-11, sacrosanct operator verbatim) codifies plan-as-blocker-on-execution as doctrine; carrier rotation: OpenFleet/OpenArms/AICP local checkouts absent, OpenArms deprecated 2026-12-21",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "planning",
+        "plan-mode",
+        "agent-behavior",
+        "harness-engineering",
+        "carrier-status",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-always-plan-carrier-2026-12-29",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (hub root, read-only)",
+          "description": "2026-12-29 ~03:3x UTC: 'Always Plan Before Executing' (wiki/lessons/03_validated/tools-architecture/always-plan-before-executing.md, updated 2026-04-13) flagged stale \u2014 oldest stale [lesson] in the queue alongside follow-the-method-of-work (already refreshed by the same-day sibling probe). All three DERIVED-FROM carriers moved: Harness Engineering 2026-12-23 (10+-harness convergence banner), OpenFleet 2026-12-25 (ground-truth membership banner), Claude Code 2026-12-22."
+        },
+        {
+          "id": "probe-sovereign-os-plan-mode-doctrine-2026-12-29",
+          "type": "observation",
+          "file": "~/sovereign-os/CLAUDE.md + ~/sovereign-os/docs/standing-directives/2026-07-11-plan-mode-user-approval.md (read-only)",
+          "description": "The lesson's central anti-pattern ('treating planning as an optional courtesy step rather than an enforced workflow gate') now has a live production counter-instance in sovereign-os: the 2026-07-11 Plan Mode + User Approval standing directive (operator verbatim, sacrosanct): 'Plan Mode and User Approval work together as a safety feature that prevents the AI from making unreviewed edits' \u2014 the AI 'explores + proposes a plan without altering anything, PAUSES, and presents the plan for approval'. CLAUDE.md line 15 names 'Plan Mode + User Approval + QCFA + deliberate reasoning' as standing operator mandates. This is planning as a structural blocker on execution, enforced by doctrine + permission modes, exactly the lesson's prescription \u2014 upgraded from April's three design-stage observations to a fourth, production-enforced instance."
+        },
+        {
+          "id": "probe-carrier-rotation-2026-12-29",
+          "type": "observation",
+          "file": "ls ~/openfleet ~/OpenArms ~/AICP ~/selfdef (read-only) + sibling probes",
+          "description": "~/openfleet, ~/OpenArms, ~/AICP all absent from ai-workstation (2026-12-29 probe); ~/selfdef present. OpenArms deprecated per operator directive 2026-12-21 (verbatim, sacrosanct): 'it still talk about openarms but that is deprecated, an old idea no longer needed'. openfleet upstream public-but-dormant (pushed_at 2026-04-22) per sibling 2026-12-29 follow-method probe. The lesson's April evidence (OpenFleet 12-step readiness gating, superpowers plan-before-execute skills, OpenArms T066-T088 Done-When comparison) is frozen historical record \u2014 retained verbatim, annotated not deleted."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-automation-bridge-carrier-probe.md",
       "slug": "log/2026-12-29-automation-bridge-carrier-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Automation Is the Bridge Between Knowledge and Action \u2014 oldest stale [lesson] (updated 2026-04-10); thesis HOLDS and its carrier has rotated to the unattended scheduled-agent lanes themselves: post-chain live at tools/pipeline.py:177, all three DERIVED-FROM sources refreshed 2026-12-21/25/28, MCP consumer layer still aspirational (no .mcp.json; 28 wiki_* fns; watcher dormant; crontab empty) \u2014 executor-agnostic economics confirmed",
@@ -49389,8 +49449,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T21:28:39-0500",
-      "updated": "2026-12-29T21:28:39-0500",
+      "created": "2026-12-29T22:13:39-0500",
+      "updated": "2026-12-29T22:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51761,8 +51821,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T21:28:39-0500",
-      "updated": "2026-12-29T21:28:39-0500",
+      "created": "2026-12-29T22:13:39-0500",
+      "updated": "2026-12-29T22:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92833,7 +92893,7 @@
     },
     "ai-agents": {
       "page_count": 158,
-      "relationship_count": 575
+      "relationship_count": 576
     },
     "ai-models": {
       "page_count": 63,
@@ -92880,7 +92940,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 270,
+      "page_count": 271,
       "relationship_count": 101
     },
     "hardware": {
@@ -97243,6 +97303,7 @@
     ],
     "2026-12-29": [
       "backlog/tasks/T072-author-profile-template",
+      "log/2026-12-29-always-plan-before-executing-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
@@ -98992,7 +99053,8 @@
     ],
     "plan-mode": [
       "domains/ai-agents/claude-code/claude-code-best-practices",
-      "log/2026-12-26-plan-execute-review-live-instance-probe"
+      "log/2026-12-26-plan-execute-review-live-instance-probe",
+      "log/2026-12-29-always-plan-before-executing-carrier-probe"
     ],
     "subagents": [
       "domains/ai-agents/claude-code/claude-code-best-practices",
@@ -99259,6 +99321,7 @@
       "lessons/03_validated/knowledge-systems/agent-orchestration-is-highest-connected-concept",
       "lessons/03_validated/tools-architecture/always-plan-before-executing",
       "log/2026-05-16-flagged-pages-cline-sdk",
+      "log/2026-12-29-always-plan-before-executing-carrier-probe",
       "patterns/03_validated/architecture/plan-execute-review-cycle",
       "sources/claude-code/src-claude-code-hooks-reference",
       "sources/claude-code/src-claude-code-prompt-patcher-roman01la",
@@ -99563,6 +99626,7 @@
       "lessons/01_drafts/audit-numbers-age-fast-rebaseline-before-execute",
       "lessons/03_validated/context-engineering/context-management-is-primary-productivity-lever",
       "lessons/03_validated/tools-architecture/always-plan-before-executing",
+      "log/2026-12-29-always-plan-before-executing-carrier-probe",
       "sources/claude-code/src-shanraisshan-claude-code-best-practice",
       "sources/claude-code/src-superpowers-end-of-vibe-coding",
       "sources/src-project-overview"
@@ -99575,6 +99639,7 @@
       "lessons/03_validated/context-engineering/context-compaction-is-a-reset-event",
       "lessons/03_validated/methodology-process/the-agent-must-practice-what-it-documents",
       "lessons/03_validated/tools-architecture/always-plan-before-executing",
+      "log/2026-12-29-always-plan-before-executing-carrier-probe",
       "sources/ai-agents/src-openarms-agent-behavior-failures",
       "sources/ai-agents/src-openarms-all-distilled-lessons",
       "sources/ai-agents/src-openarms-methodology-scan",
@@ -100092,6 +100157,7 @@
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-always-plan-before-executing-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
@@ -106667,6 +106733,7 @@
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-always-plan-before-executing-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
@@ -106755,6 +106822,7 @@
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-always-plan-before-executing-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
@@ -106798,6 +106866,7 @@
       "log/2026-12-28-schema-is-real-product-carrier-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-28-wiki-maintenance-carrier-probe",
+      "log/2026-12-29-always-plan-before-executing-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
@@ -107232,6 +107301,20 @@
     "hub-mindset": [
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe"
     ],
+    "carrier-status": [
+      "log/2026-12-29-always-plan-before-executing-carrier-probe",
+      "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
+      "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-hardcoded-instances-carrier-probe",
+      "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-practice-what-it-documents-carrier-probe",
+      "log/2026-12-29-self-reference-drift-carrier-probe",
+      "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-standards-preach-by-example-carrier-probe",
+      "log/2026-12-29-structured-context-proto-programming-carrier-probe",
+      "log/2026-12-29-systemic-incompleteness-carrier-probe",
+      "log/2026-12-29-three-classes-carrier-probe"
+    ],
     "carrier-rotation": [
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-methodology-evolution-history-carrier-probe",
@@ -107257,19 +107340,6 @@
     ],
     "read-only-audit": [
       "log/2026-12-29-backlog-artifact-path-audit-and-repair"
-    ],
-    "carrier-status": [
-      "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
-      "log/2026-12-29-follow-method-of-work-carrier-probe",
-      "log/2026-12-29-hardcoded-instances-carrier-probe",
-      "log/2026-12-29-methodology-framework-carrier-probe",
-      "log/2026-12-29-practice-what-it-documents-carrier-probe",
-      "log/2026-12-29-self-reference-drift-carrier-probe",
-      "log/2026-12-29-skill-specification-carrier-probe",
-      "log/2026-12-29-standards-preach-by-example-carrier-probe",
-      "log/2026-12-29-structured-context-proto-programming-carrier-probe",
-      "log/2026-12-29-systemic-incompleteness-carrier-probe",
-      "log/2026-12-29-three-classes-carrier-probe"
     ],
     "cli-vs-mcp": [
       "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
@@ -117278,6 +117348,12 @@
       "target": "Ground-truth probe 2026-12-28 \u2014 setup.py intact, no manual drift, hub lanes are the live carrier",
       "referenced_by": [
         "Infrastructure Must Be Reproducible, Not Manual"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-29 \u2014 Always Plan Before Executing carrier status",
+      "referenced_by": [
+        "Always Plan Before Executing"
       ]
     },
     {
