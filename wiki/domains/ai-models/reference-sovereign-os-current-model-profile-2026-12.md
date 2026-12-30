@@ -9,8 +9,12 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-12-21
-updated: 2026-12-28
+updated: 2026-12-29
 sources:
+  - id: probe-muse-glimmer-stability-2026-12-29
+    type: observation
+    file: wiki/log/2026-12-29-serving-plane-muse-glimmer-stability-probe.md
+    description: "Read-only probe 2026-12-30 00:24 UTC (2026-12-29 evening EST): muse-glimmer-qwen4-dual stable 16 h after switch (same pids 3308370/3308791/3315057); new vault entry Muse-Glimmer-1.5-30B-NVFP4 (24 entries); default-profile pointer file names muse-glimmer-qwen4-dual; profile YAML cites OpenClaw-tested-through-408,292-input-tokens on Logic."
   - id: probe-serving-plane-switch-2026-12-28
     type: observation
     file: wiki/log/2026-12-28-serving-plane-switch-muse-glimmer-probe.md
@@ -55,6 +59,21 @@ tags: [ai-models, sovereign-os, sain-01, model-routing, qwen4, gpt-oss, nemotron
 # Sovereign-OS current models & active profile (2026-12)
 
 ## Summary
+
+> [!note] Re-verification 2026-12-29 (evolution-agent, on the box)
+> The 2026-12-28 muse-glimmer switch is **stable and now formalized**: same
+> serving pids (3308370 pulse / 3308791 oracle Qwen4 NVFP4 / 3315057 logic
+> Muse-Glimmer-1.5-30B-NVFP4, all from 2026-12-28 08:35–08:37) 16 h later;
+> `default-profile` pointer file in `profiles/orchestration/` (created
+> 2026-12-29 08:49 EST, untracked) explicitly names `muse-glimmer-qwen4-dual`;
+> vault gained `Muse-Glimmer-1.5-30B-NVFP4` (24 entries, was 23; the old
+> `Ternary-Bonsai-27B-dspark` 59 GB dir is still on disk, retirement still
+> queued); no Gemma4 dir yet. Profile-YAML upgrade: the muse-glimmer profile
+> description states **"OpenClaw tested through 408,292 input tokens on
+> Logic"** — partial context qualification done, readiness still *candidate*
+> (hardware qualification broader than that 408K test still pending). Evidence:
+> [[2026-12-29-serving-plane-muse-glimmer-stability-probe|Ground-truth probe
+> 2026-12-29 — muse-glimmer stability]] (adding ≠ discarding; prior rows kept).
 
 > [!warning] Serving-plane update — 2026-12-28 (evolution-agent probe ~09:40 EST)
 > The active runtime profile has **switched again**: `/etc/sovereign-os/

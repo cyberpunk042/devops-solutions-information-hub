@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-29T22:11:39.354435+00:00",
+  "generated": "2026-12-30T00:26:02.710458+00:00",
   "stats": {
-    "pages": 1469,
+    "pages": 1471,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4947,
-    "tags_unique": 4827,
+    "relationships": 4952,
+    "tags_unique": 4829,
     "layers": {
       "3": 9,
       "5": 40,
@@ -5438,7 +5438,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-05-09",
-      "updated": "2026-05-09",
+      "updated": "2026-12-29",
       "last_reviewed": "",
       "tags": [
         "module",
@@ -5470,6 +5470,12 @@
           "type": "wiki",
           "file": "wiki/spine/standards/per-project-assistant-profile-standards.md",
           "description": "First deliverable of this module \u2014 Profile Standards (the what-good-looks-like spec sister projects consume)"
+        },
+        {
+          "id": "filesystem-reconciliation-2026-12-29",
+          "type": "observation",
+          "file": "read-only ls/grep over wiki/spine/models/agent-config/, wiki/spine/standards/, wiki/domains/cross-domain/, wiki/config/templates/, wiki/spine/references/model-registry.md, wiki/spine/super-model/super-model.md (2026-12-29)",
+          "description": "Ground-truth reconciliation: Profile Model + Profile-Knowledge Integration deliverables verified present (both status: synthesized); Template delivered via sibling E024-M002/T072 (assistant-profile.yaml.template); Super-Model body update + schema page-type codification remain operator-gated; T084\u2013T089 have no authored task pages (table tracks module-internal items)."
         }
       ],
       "layer": "",
@@ -14652,7 +14658,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -14668,6 +14674,12 @@
         "live-ground-truth"
       ],
       "sources": [
+        {
+          "id": "probe-muse-glimmer-stability-2026-12-29",
+          "type": "observation",
+          "file": "wiki/log/2026-12-29-serving-plane-muse-glimmer-stability-probe.md",
+          "description": "Read-only probe 2026-12-30 00:24 UTC (2026-12-29 evening EST): muse-glimmer-qwen4-dual stable 16 h after switch (same pids 3308370/3308791/3315057); new vault entry Muse-Glimmer-1.5-30B-NVFP4 (24 entries); default-profile pointer file names muse-glimmer-qwen4-dual; profile YAML cites OpenClaw-tested-through-408,292-input-tokens on Logic."
+        },
         {
           "id": "probe-serving-plane-switch-2026-12-28",
           "type": "observation",
@@ -47947,6 +47959,64 @@
       ]
     },
     {
+      "path": "log/2026-12-29-methodology-evolution-history-carrier-probe.md",
+      "slug": "log/2026-12-29-methodology-evolution-history-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Methodology-evolution timeline carrier re-verification: April OpenArms roster frozen historical (sister repos absent, OpenArms deprecated per sacrosanct 2026-12-21 directive); the four April-era 'next frontiers' verified against live hub config \u2014 methodology engine v1.0 structure HOLDS with rotated counts (9 models / 5 stages, 4 domain profiles not 3, 19 schema types not 17, 22 template files); zero body text deleted",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "openarms-deprecation",
+        "methodology-evolution",
+        "carrier-rotation",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-evolution-history-2026-12-29",
+          "type": "observation",
+          "file": "wiki/spine/evolution-log/methodology-evolution-history.md + wiki/ecosystem/project_profiles/openarms/identity-profile.md + wiki/config/ (read-only)",
+          "description": "Read-only probe 2026-12-29 ~23:4x UTC. (a) The evolution-history page's timeline is an OpenArms-anchored record (v1\u2192v9) with an April-frozen 'Current State' section; its roster of sister repos was re-probed: ~/OpenArms, ~/openfleet, ~/AICP, ~/devops-control-plane all ABSENT; ~/selfdef PRESENT. OpenArms deprecated per sacrosanct operator directive 2026-12-21 (raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md). (b) 'Current State' frontiers verified against live config: methodology.yaml 9 models / 5 stages (unchanged, last touched 2026-04-15, commit d9fe31e); domain-profiles/ = 4 (typescript, python-wiki, infrastructure, + knowledge \u2014 April said 3); wiki-schema.yaml types = 19 (April said 17 page types); config/templates/ = 22 template files incl. 3 methodology/ subdir templates + assistant-profile.yaml.template; artifact-types.yaml 19 types, 10 stage_artifacts of which 6 domain_resolved; methodology-profiles/ = 4 (agile-ai, spec-driven, stage-gated, test-driven); sdlc-profiles/ = 3 (default, full, simplified)."
+        },
+        {
+          "id": "probe-sibling-banner-conventions-2026-12-29",
+          "type": "observation",
+          "file": "wiki/log/2026-12-29-super-model-census-refresh-probe.md + git log 7b61f1d (read-only)",
+          "description": "Sibling conventions confirmed: dated ecosystem-membership banners with the verbatim 2026-12-21 deprecation quote are the established lane-1 pattern (decision-matrix banner, sister-projects.yaml 2026-12-23 annotation); this probe extends the same pattern to the spine evolution-log page and the Model \u2014 Methodology model page, the two highest-traffic OpenArms-name-bearing spine pages that still lacked one (48 + 13 name hits, updated: 2026-04-28 / 2026-04-13)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "Evolution \u2014 Methodology System"
+        },
+        {
+          "verb": "EVIDENCES",
+          "target": "Model \u2014 Methodology"
+        },
+        {
+          "verb": "CONSISTENT WITH",
+          "target": "Super-Model census refresh probe (2026-12-29)"
+        },
+        {
+          "verb": "CONSISTENT WITH",
+          "target": "Ecosystem index"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-29-methodology-framework-carrier-probe.md",
       "slug": "log/2026-12-29-methodology-framework-carrier-probe",
       "title": "Evidence Log \u2014 Methodology Is a Framework, Not a Fixed Pipeline \u2014 Carrier Probe (2026-12-29)",
@@ -48217,6 +48287,41 @@
           "type": "observation",
           "file": "python3 -m tools.pipeline evolve --stale (read-only)",
           "description": "2026-12-29 run flags this lesson stale because its DERIVED-FROM source 'The Agent Must Practice What It Documents' moved 2026-12-29 (sibling lane refreshed it the same window) while this lesson stayed at updated 2026-04-27. Among stale [lesson] entries it has the newest updated date (2026-04-27) \u2014 the older April lessons were covered by earlier same-day sibling probes \u2014 and its subject (self-reference at the home project) makes it the highest-value remaining stale item: the lesson PREDICTED the carrier rotation its sister probes are documenting."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-29-serving-plane-muse-glimmer-stability-probe.md",
+      "slug": "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve, lane-1) \u2014 muse-glimmer-qwen4-dual stable 16 h after switch; default-profile pointer formalized; vault 24 entries",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "sovereign-os",
+        "serving-plane",
+        "muse-glimmer",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "live-probe-ai-workstation-2026-12-29-1924",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "/etc/sovereign-os + ps + gateway /v1/models :8081-:8085 + /mnt/vault/models + profiles/orchestration (read-only)",
+          "description": "Read-only host probe 2026-12-30 00:24 UTC (2026-12-29 ~19:24 EST): active profile still muse-glimmer-qwen4-dual; same pids 3308370/3308791/3315057 (started 2026-12-28 08:35-08:37) \u2014 switch stable 16 h; embed/rerank pids 5658/5660 unchanged from 2026-12-25 17:51 boot; profiles/orchestration 32 YAMLs + new default-profile pointer file (mtime 2026-12-29 08:49 EST) naming muse-glimmer-qwen4-dual; 7 untracked; vault 24 entries incl. Muse-Glimmer-1.5-30B-NVFP4 (dir mtime 2026-12-28 08:30); Ternary-Bonsai-27B-dspark still on disk; no Gemma4 dir; HEAD d9872b29; muse-glimmer profile YAML description cites 'OpenClaw tested through 408,292 input tokens on Logic'."
         }
       ],
       "layer": "",
@@ -49076,8 +49181,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T16:58:39-0500",
-      "updated": "2026-12-29T16:58:39-0500",
+      "created": "2026-12-29T19:13:39-0500",
+      "updated": "2026-12-29T19:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51448,8 +51553,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T16:58:39-0500",
-      "updated": "2026-12-29T16:58:39-0500",
+      "created": "2026-12-29T19:13:39-0500",
+      "updated": "2026-12-29T19:13:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -85934,7 +86039,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-11",
-      "updated": "2026-04-13",
+      "updated": "2026-12-29",
       "last_reviewed": "",
       "tags": [
         "evolution",
@@ -85944,6 +86049,13 @@
         "enforcement"
       ],
       "sources": [
+        {
+          "id": "probe-methodology-evolution-history-2026-12-29",
+          "type": "note",
+          "file": "wiki/log/2026-12-29-methodology-evolution-history-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-29 \u2014 timeline carrier re-verification; roster frozen historical, v1.0 structure holds with rotated counts",
+          "ingested": "2026-12-29"
+        },
         {
           "id": "openarms-evolution",
           "type": "file",
@@ -85964,6 +86076,10 @@
         "Evolution: Methodology System"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-29 \u2014 methodology-evolution timeline carrier re-verification"
+        },
         {
           "verb": "BUILDS ON",
           "target": "Model \u2014 Methodology"
@@ -87951,8 +88067,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-09",
-      "updated": "2026-04-28",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "methodology",
         "model",
@@ -87968,6 +88084,13 @@
         "multi-model"
       ],
       "sources": [
+        {
+          "id": "probe-model-methodology-2026-12-29",
+          "type": "note",
+          "file": "wiki/log/2026-12-29-methodology-evolution-history-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-29 \u2014 model-page membership banner; OpenArms citations frozen historical, engine structure holds with rotated counts",
+          "ingested": "2026-12-29"
+        },
         {
           "id": "src-openarms-methodology",
           "type": "documentation",
@@ -92498,7 +92621,7 @@
     },
     "cross-domain": {
       "page_count": 417,
-      "relationship_count": 2180
+      "relationship_count": 2181
     },
     "ai-agents": {
       "page_count": 158,
@@ -92549,8 +92672,8 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 265,
-      "relationship_count": 92
+      "page_count": 267,
+      "relationship_count": 96
     },
     "hardware": {
       "page_count": 1,
@@ -95415,6 +95538,7 @@
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
       "log/2026-12-29-claude-md-structural-patterns-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
@@ -96912,11 +97036,13 @@
       "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
+      "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
@@ -99756,9 +99882,11 @@
       "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
+      "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
@@ -106322,11 +106450,13 @@
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-hardcoded-instances-carrier-probe",
+      "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
+      "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
@@ -106404,9 +106534,11 @@
       "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
+      "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
+      "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
@@ -106441,6 +106573,7 @@
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-hardcoded-instances-carrier-probe",
+      "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
@@ -106712,7 +106845,8 @@
     "serving-plane": [
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
-      "log/2026-12-28-serving-plane-switch-muse-glimmer-probe"
+      "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
+      "log/2026-12-29-serving-plane-muse-glimmer-stability-probe"
     ],
     "epic-review": [
       "log/2026-12-27-stage-gate-operational-carrier-probe"
@@ -106856,7 +106990,8 @@
       "log/2026-12-28-wiki-maintenance-carrier-probe"
     ],
     "muse-glimmer": [
-      "log/2026-12-28-serving-plane-switch-muse-glimmer-probe"
+      "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
+      "log/2026-12-29-serving-plane-muse-glimmer-stability-probe"
     ],
     "source-ratio": [
       "log/2026-12-28-shallow-ingestion-ratio-gate-probe"
@@ -106866,6 +107001,7 @@
     ],
     "carrier-rotation": [
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
@@ -106916,6 +107052,12 @@
     ],
     "hardcoded-instances": [
       "log/2026-12-29-hardcoded-instances-carrier-probe"
+    ],
+    "openarms-deprecation": [
+      "log/2026-12-29-methodology-evolution-history-carrier-probe"
+    ],
+    "methodology-evolution": [
+      "log/2026-12-29-methodology-evolution-history-carrier-probe"
     ],
     "selection": [
       "log/2026-12-29-methodology-framework-carrier-probe"
@@ -116293,6 +116435,12 @@
       ]
     },
     {
+      "target": "Ecosystem index",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Methodology-evolution timeline carrier re-verification: April OpenArms roster frozen historical (sister repos absent, OpenArms deprecated per sacrosanct 2026-12-21 directive); the four April-era 'next frontiers' verified against live hub config \u2014 methodology engine v1.0 structure HOLDS with rotated counts (9 models / 5 stages, 4 domain profiles not 3, 19 schema types not 17, 22 template files); zero body text deleted"
+      ]
+    },
+    {
       "target": "Enforcement Must Be Mindful",
       "referenced_by": [
         "2026-05-17 \u2014 RGP profile v5.3 synergy iteration: output_governance + STEP 0 gates + mcp_discipline + worker_runtime_model + scope_tier_definitions + density_targets + operator_territory_overstep anti-pattern"
@@ -116921,6 +117069,12 @@
       "target": "Ground-truth probe 2026-12-29 \u2014 Wiki Maintenance refresh completion",
       "referenced_by": [
         "The Wiki Maintenance Problem Is Solved by LLM Automation"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-29 \u2014 methodology-evolution timeline carrier re-verification",
+      "referenced_by": [
+        "Evolution \u2014 Methodology System"
       ]
     },
     {
@@ -118682,6 +118836,12 @@
       "referenced_by": [
         "Synthesis \u2014 Operator Directives (2026-04-13): SDLC Is NOT Methodology, the SDLC Configs Were Slop, and the Configs Remain Drafts \u2014 The Layer Correction That Made SDLC Profiles Policy-Only",
         "Consumer Integration Roadmap \u2014 OpenArms Exemplar (First Full Plan)"
+      ]
+    },
+    {
+      "target": "Super-Model census refresh probe",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Methodology-evolution timeline carrier re-verification: April OpenArms roster frozen historical (sister repos absent, OpenArms deprecated per sacrosanct 2026-12-21 directive); the four April-era 'next frontiers' verified against live hub config \u2014 methodology engine v1.0 structure HOLDS with rotated counts (9 models / 5 stages, 4 domain profiles not 3, 19 schema types not 17, 22 template files); zero body text deleted"
       ]
     },
     {
