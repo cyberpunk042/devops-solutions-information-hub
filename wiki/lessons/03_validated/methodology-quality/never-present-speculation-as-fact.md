@@ -12,17 +12,41 @@ derived_from:
   - "Claude Code Context Management"
   - "Never Synthesize from Descriptions Alone"
 created: 2026-04-10
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
+authorship_note: "agent-authored; 2026-12-29 carrier re-verification banner added by unattended evolution agent (historical text retained verbatim; frontmatter source path repaired to relocated log path)"
 sources:
+  - id: probe-never-present-speculation-carrier-2026-12-29
+    type: observation
+    file: wiki/log/2026-12-29-never-present-speculation-carrier-probe.md
+    title: Hub-evolve 2026-12-29 read-only ground-truth probe (evidence intact; Layer-2 fix language live in carrier pages)
+    ingested: 2026-12-29
   - id: directive-stop-guessing
     type: log
-    file: wiki/log/2026-04-09-directive-stop-guessing-false-claims.md
+    file: wiki/log/2026-04-09/methodology/2026-04-09-directive-stop-guessing-false-claims.md
     title: Stop Guessing — False Claims in Models
     ingested: 2026-04-09
 tags: [failure-lesson, quality, honesty, false-claims, speculation, verification]
 ---
 
 # Never Present Speculation as Fact
+
+> [!warning] Carrier re-verification note — 2026-12-29 (evolution-agent sweep)
+> Flagged stale by `pipeline evolve --stale` (both DERIVED-FROM sources moved:
+> Claude Code Context Management 2026-12-22 cross-link hygiene; Never Synthesize
+> from Descriptions Alone 2026-12-28 carrier banner). Read-only probe verified
+> the evidence base INTACT — no carrier lost: (1) the Layer-1 directive evidence
+> survives, relocated per log taxonomy to
+> [[2026-04-09-directive-stop-guessing-false-claims|Stop Guessing — False Claims in Models]]
+> (`wiki/log/2026-04-09/methodology/`); this page's frontmatter source path was
+> pre-relocation and is repaired here (content untouched); (2) the Layer-2 fix
+> is LIVE — the context-management carrier page still carries the corrected
+> probabilistic threshold language with source attribution and explicit
+> "unverified" gap annotations; (3) the FEEDS INTO target on the
+> quality/failure-prevention model page is active (backlink verified).
+> Thesis HOLDS; all April text below retained verbatim.
+> Evidence log:
+> [[2026-12-29-never-present-speculation-carrier-probe|Ground-truth probe 2026-12-29 — never-present-speculation carrier]].
 
 ## Summary
 
@@ -56,7 +80,7 @@ The deeper failure: the agent didn't read what the operator pointed to. The oper
 
 **The fix:** Context Management page rewritten with probabilistic language: "one practitioner reported rough markers at 40%, 60%, 80% — but degradation is probabilistic, not deterministic." Every threshold in the wiki now carries its source attribution.
 
-**Source:** `wiki/log/2026-04-09-directive-stop-guessing-false-claims.md`
+**Source:** [[2026-04-09-directive-stop-guessing-false-claims|Stop Guessing — False Claims in Models]] (`wiki/log/2026-04-09/methodology/2026-04-09-directive-stop-guessing-false-claims.md`; original April path `wiki/log/2026-04-09-directive-stop-guessing-false-claims.md` relocated by log taxonomy reorganization)
 
 ## Applicability
 
@@ -93,6 +117,7 @@ The deeper failure: the agent didn't read what the operator pointed to. The oper
 
 - DERIVED FROM: [[claude-code-context-management|Claude Code Context Management]]
 - RELATES TO: [[never-synthesize-from-descriptions-alone|Never Synthesize from Descriptions Alone]]
+- EVIDENCED BY: [[2026-12-29-never-present-speculation-carrier-probe|Ground-truth probe 2026-12-29 — never-present-speculation carrier]]
 - RELATES TO: [[shallow-ingestion-is-systemic-not-isolated|Shallow Ingestion Is Systemic, Not Isolated]]
 - FEEDS INTO: [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 
@@ -100,6 +125,7 @@ The deeper failure: the agent didn't read what the operator pointed to. The oper
 
 [[claude-code-context-management|Claude Code Context Management]]
 [[never-synthesize-from-descriptions-alone|Never Synthesize from Descriptions Alone]]
+[[Ground-truth probe 2026-12-29 — never-present-speculation carrier]]
 [[shallow-ingestion-is-systemic-not-isolated|Shallow Ingestion Is Systemic, Not Isolated]]
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 [[2026-04-09-directive-stop-guessing-false-claims|Stop Guessing — False Claims in Models]]

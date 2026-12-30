@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T01:10:31.852465+00:00",
+  "generated": "2026-12-30T01:55:42.974324+00:00",
   "stats": {
-    "pages": 1472,
+    "pages": 1473,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4958,
-    "tags_unique": 4830,
+    "relationships": 4959,
+    "tags_unique": 4831,
     "layers": {
       "3": 9,
       "5": 40,
@@ -30853,8 +30853,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-10",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "failure-lesson",
         "quality",
@@ -30865,9 +30865,16 @@
       ],
       "sources": [
         {
+          "id": "probe-never-present-speculation-carrier-2026-12-29",
+          "type": "observation",
+          "file": "wiki/log/2026-12-29-never-present-speculation-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-29 read-only ground-truth probe (evidence intact; Layer-2 fix language live in carrier pages)",
+          "ingested": "2026-12-29"
+        },
+        {
           "id": "directive-stop-guessing",
           "type": "log",
-          "file": "wiki/log/2026-04-09-directive-stop-guessing-false-claims.md",
+          "file": "wiki/log/2026-04-09/methodology/2026-04-09-directive-stop-guessing-false-claims.md",
           "title": "Stop Guessing \u2014 False Claims in Models",
           "ingested": "2026-04-09"
         }
@@ -30889,6 +30896,10 @@
         {
           "verb": "RELATES TO",
           "target": "Never Synthesize from Descriptions Alone"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-29 \u2014 never-present-speculation carrier"
         },
         {
           "verb": "RELATES TO",
@@ -48211,6 +48222,61 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-never-present-speculation-carrier-probe.md",
+      "slug": "log/2026-12-29-never-present-speculation-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Never Present Speculation as Fact \u2014 staleness trigger is source-date drift, not carrier loss; Layer-1 directive evidence INTACT (relocated to wiki/log/2026-04-09/methodology/); Layer-2 live carriers (context-management page re-verified, quality-failure-prevention model page) confirm thesis HOLDS",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "never-present-speculation-as-fact",
+        "false-claims",
+        "speculation",
+        "verification",
+        "stale-lesson",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-never-present-speculation-stale-flag-2026-12-29",
+          "type": "observation",
+          "file": "pipeline evolve --stale output (read-only)",
+          "description": "2026-12-29 'pipeline evolve --stale' flags Lesson \u2014 Never Present Speculation as Fact (updated 2026-04-13, tied with Systemic Incompleteness, Always Plan Before Executing, Skills Architecture as oldest stale [lesson] entries) because both DERIVED-FROM sources moved: 'Claude Code Context Management' updated 2026-12-22 (commit 2dd17fa cross-link hygiene) and 'Never Synthesize from Descriptions Alone' updated 2026-12-28 (commit df33825 carrier re-verification banner). Sibling lanes refreshed those two sources; this probe covers the derived lesson."
+        },
+        {
+          "id": "probe-layer1-directive-evidence-relocated-2026-12-29",
+          "type": "observation",
+          "file": "wiki/log/2026-04-09/methodology/2026-04-09-directive-stop-guessing-false-claims.md (read-only)",
+          "description": "The lesson's Layer-1 evidence \u2014 the operator directive 'Stop Guessing \u2014 False Claims in Models' (2026-04-09, verbatim operator quotes intact: 'This is completley false... you are generalizing at which window it is more probably to have such an event but this is completly random... you could reach the 0% remaining without a single hickups...') \u2014 survives in-vault. Frontmatter source path `wiki/log/2026-04-09-directive-stop-guessing-false-claims.md` points to a pre-relocation location; the file was moved to `wiki/log/2026-04-09/methodology/` per the log taxonomy. The _index.md correctly links to the relocated path. Content verbatim: operator directive + 'What Failed' section + fix description."
+        },
+        {
+          "id": "probe-layer2-context-management-re-verified-2026-12-29",
+          "type": "observation",
+          "file": "wiki/domains/ai-agents/claude-code/claude-code-context-management.md (read-only, updated 2026-12-22)",
+          "description": "Layer-2 carrier (the page whose fabricated thresholds triggered the 2026-04-09 directive) survives and carries the fix verbatim: threshold table now states 'Quality degradation markers | 40%, 60%, 80% (probabilistic)' with explicit source attribution; body text 'one practitioner reported rough degradation markers at 40%, 60%, 80% context utilization (probabilistic, not deterministic)'. The lesson's core rule (unverified = say so; cite sources; mark gaps) is LIVE in current synthesis \u2014 line 130 marks the 5-minute TTL as 'unverified by Anthropic' with a (Requires:) gap annotation. The 2026-12-22 update (commit 2dd17fa) was cross-link hygiene, not knowledge change; all April-era probabilistic-language fixes remain intact."
+        },
+        {
+          "id": "probe-layer2-quality-failure-prevention-link-2026-12-29",
+          "type": "observation",
+          "file": "wiki/spine/models/quality/model-quality-failure-prevention.md (read-only, line 552)",
+          "description": "The lesson is a live backlink target on the Model \u2014 Quality and Failure Prevention page (FEEDS INTO relationship verified). That page's 2026-12-28 carrier re-verification (probe sibling) confirmed spine enforcement artifacts intact at sovereign-os HEAD d9872b29. The lesson's 'Self-Check \u2014 Am I About to Make This Mistake?' section remains a live navigational node for synthesis quality discipline."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-practice-what-it-documents-carrier-probe.md",
       "slug": "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "title": "Evidence Log \u2014 The Agent Must Practice What It Documents \u2014 Carrier Probe (2026-12-29)",
@@ -49262,8 +49328,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T19:58:39-0500",
-      "updated": "2026-12-29T19:58:39-0500",
+      "created": "2026-12-29T20:43:39-0500",
+      "updated": "2026-12-29T20:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51634,8 +51700,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T19:58:39-0500",
-      "updated": "2026-12-29T19:58:39-0500",
+      "created": "2026-12-29T20:43:39-0500",
+      "updated": "2026-12-29T20:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92702,7 +92768,7 @@
     },
     "cross-domain": {
       "page_count": 417,
-      "relationship_count": 2182
+      "relationship_count": 2183
     },
     "ai-agents": {
       "page_count": 158,
@@ -92753,7 +92819,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 268,
+      "page_count": 269,
       "relationship_count": 101
     },
     "hardware": {
@@ -96937,6 +97003,7 @@
       "lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them",
       "log/2026-12-23-inventory-models-script-verification",
       "log/2026-12-24-ktransformers-install",
+      "log/2026-12-29-never-present-speculation-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "sources/ai-agents/src-openarms-all-distilled-lessons",
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug"
@@ -97122,6 +97189,7 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-never-present-speculation-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
@@ -99968,6 +100036,7 @@
       "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-never-present-speculation-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
@@ -103504,10 +103573,12 @@
     ],
     "false-claims": [
       "lessons/03_validated/methodology-quality/never-present-speculation-as-fact",
-      "log/2026-04-09/methodology/2026-04-09-directive-stop-guessing-false-claims"
+      "log/2026-04-09/methodology/2026-04-09-directive-stop-guessing-false-claims",
+      "log/2026-12-29-never-present-speculation-carrier-probe"
     ],
     "speculation": [
-      "lessons/03_validated/methodology-quality/never-present-speculation-as-fact"
+      "lessons/03_validated/methodology-quality/never-present-speculation-as-fact",
+      "log/2026-12-29-never-present-speculation-carrier-probe"
     ],
     "integrity": [
       "lessons/03_validated/methodology-quality/standards-must-preach-by-example",
@@ -106539,6 +106610,7 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-never-present-speculation-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
@@ -106623,6 +106695,7 @@
       "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-never-present-speculation-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
@@ -106664,6 +106737,7 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
+      "log/2026-12-29-never-present-speculation-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
@@ -107051,7 +107125,8 @@
       "log/2026-12-28-never-synthesize-depth-verification-carrier-probe"
     ],
     "stale-lesson": [
-      "log/2026-12-28-never-synthesize-depth-verification-carrier-probe"
+      "log/2026-12-28-never-synthesize-depth-verification-carrier-probe",
+      "log/2026-12-29-never-present-speculation-carrier-probe"
     ],
     "notebooklm-py": [
       "log/2026-12-28-notebooklm-grounded-research-carrier-probe",
@@ -107161,6 +107236,9 @@
     "maturity-lifecycle": [
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe"
+    ],
+    "never-present-speculation-as-fact": [
+      "log/2026-12-29-never-present-speculation-carrier-probe"
     ],
     "reasoning-layer-gap": [
       "log/2026-12-29-self-reference-drift-carrier-probe"
@@ -117174,6 +117252,12 @@
       "target": "Ground-truth probe 2026-12-29 \u2014 methodology-evolution timeline carrier re-verification",
       "referenced_by": [
         "Evolution \u2014 Methodology System"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-29 \u2014 never-present-speculation carrier",
+      "referenced_by": [
+        "Never Present Speculation as Fact"
       ]
     },
     {
