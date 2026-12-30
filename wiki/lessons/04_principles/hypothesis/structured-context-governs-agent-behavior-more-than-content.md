@@ -20,7 +20,9 @@ derived_from:
   - "Context Compaction Is a Reset Event"
   - "Hardcoded Instances Fail — Build Frameworks Not Solutions"
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-30
+last_reviewed: 2026-12-30
+review_note: "2026-12-30 lane-1 stale-flag verified in the Goldilocks-principle carrier-probe pass (sibling stale [principle]); full carrier probe deferred to a sibling run per one-advance-per-run — see wiki/log/2026-12-30-goldilocks-principle-carrier-probe.md (verifies the linked pair's enforcement thesis live in sovereign-os; this page's own carriers not yet re-probed)."
 sources:
   - id: openarms-five-contexts
     type: observation

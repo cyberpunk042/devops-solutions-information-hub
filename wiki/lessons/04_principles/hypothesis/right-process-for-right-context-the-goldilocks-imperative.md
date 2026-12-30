@@ -21,8 +21,8 @@ derived_from:
   - "New Content Must Integrate Into Existing Pages"
   - "Models Are Built in Layers, Not All at Once"
 created: 2026-04-12
-updated: 2026-04-13
-last_reviewed: 2026-04-22
+updated: 2026-12-30
+last_reviewed: 2026-12-30
 sources:
   - id: operator-goldilocks
     type: directive
@@ -36,10 +36,38 @@ sources:
     type: article
     url: https://theleanstartup.com/principles
     description: "Lean Startup: limit scope of change as product matures — process rigor follows maturity"
+  - id: goldilocks-carrier-probe-2026-12-30
+    type: observation
+    file: wiki/log/2026-12-30-goldilocks-principle-carrier-probe.md
+    description: "Lane-1 carrier probe 2026-12-30 — principle HOLDS; enforcement thesis now live production doctrine in sovereign-os (Plan Mode + User Approval standing directive 2026-07-11, m065 SG1-SG5 stage gates); profile-selection machinery live in gateway.py; mutable figures re-measured"
 tags: [principle, goldilocks, adaptation, context-aware, right-process, scalability]
 ---
 
 # Principle — Right Process for Right Context — The Goldilocks Imperative
+
+> [!info] Carrier-status refresh 2026-12-30 (unattended evolution agent, lane 1)
+> Flagged stale by `pipeline evolve --stale` (source-drift trigger: all four
+> DERIVED-FROM carriers moved 2026-12-27→29 beneath this page frozen at 2026-04-13).
+> Probe verdict — the principle **HOLDS** and its enforcement thesis is now **live
+> production doctrine** in the ecosystem's anchor project: sovereign-os CLAUDE.md carries
+> the standing mandate *"Plan Mode + User Approval + QCFA + deliberate reasoning are
+> standing operator mandates for AI sessions here"* (2026-07-11/12, active), and
+> `config/agent/m065-stage-gates.yaml` implements SG1-SG5 as *"ExitPlanMode-style
+> checkpoint[s] where execution pauses, operator reviews, and explicitly authorizes the
+> next phase"* with the hard rule *"no PR opens past a gate without operator sign-off"* —
+> exactly this page's Boundaries clause ("Invariants are NOT Goldilocks... The Goldilocks
+> principle applies to DEGREE of process, not EXISTENCE of process") operating as
+> infrastructure on a 729-crate system (HEAD d9872b29, 2026-12-21). The prescribed
+> selection machinery is live hub tooling: `tools/gateway.py` auto-detects + merges
+> declared identity (declared authoritative), recommends the SDLC profile from
+> declared > phase×scale (execution mode deliberately excluded per the sacrosanct
+> 2026-04-15 consumer-property directive), and `--profile` loads all three
+> `wiki/config/sdlc-profiles/` YAMLs. Trust-tier verification (this page's open item)
+> remains open — no approval-rate data source for solo consumers; unchanged. Evidence:
+> [[2026-12-30-goldilocks-principle-carrier-probe|carrier probe log]]. All April text
+> retained verbatim below (adding ≠ discarding); maturity stays `growing` — no
+> auto-promotion.
+
 ## Summary
 
 Process must adapt to context. Too much process kills POC velocity. Too little process kills production quality. The "right" amount is a FUNCTION of identity (what am I?), phase (POC→Production), scale (10k→15M), PM level (L1→L3), and trust tier (trainee→expert). Hardcoding one process level for all situations is the same failure as hardcoding one artifact chain for all domains — it produces instances that don't transfer.
@@ -109,6 +137,7 @@ Process must adapt to context. Too much process kills POC velocity. Too little p
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-30-goldilocks-principle-carrier-probe|Ground-truth probe 2026-12-30 — Goldilocks principle carrier probe]]
 - DERIVED FROM: [[enforcement-must-be-mindful-hard-blocks-need-justified-bypass|Enforcement Must Be Mindful — Hard Blocks Need Justified Bypass]]
 - DERIVED FROM: [[hardcoded-instances-fail-build-frameworks-not-solutions|Hardcoded Instances Fail — Build Frameworks Not Solutions]]
 - DERIVED FROM: [[follow-the-method-of-work-not-the-methodology-label|Follow the Method of Work Not the Methodology Label]]
@@ -125,6 +154,7 @@ Process must adapt to context. Too much process kills POC velocity. Too little p
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-30 — Goldilocks principle carrier probe]]
 [[enforcement-must-be-mindful-hard-blocks-need-justified-bypass|Enforcement Must Be Mindful — Hard Blocks Need Justified Bypass]]
 [[hardcoded-instances-fail-build-frameworks-not-solutions|Hardcoded Instances Fail — Build Frameworks Not Solutions]]
 [[follow-the-method-of-work-not-the-methodology-label|Follow the Method of Work Not the Methodology Label]]

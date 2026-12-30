@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-30T19:51:41.048658+00:00",
+  "generated": "2026-12-30T20:43:44.550046+00:00",
   "stats": {
-    "pages": 1500,
+    "pages": 1503,
     "domains": 27,
     "sources": 355,
     "comparisons": 15,
-    "relationships": 4992,
+    "relationships": 4994,
     "tags_unique": 4856,
     "layers": {
       "3": 9,
@@ -17790,8 +17790,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "sdlc",
         "customization",
@@ -17806,6 +17806,12 @@
         "agentic-sdlc"
       ],
       "sources": [
+        {
+          "id": "sdlc-framework-carrier-probe-2026-12-30",
+          "type": "observation",
+          "file": "wiki/log/2026-12-30-goldilocks-principle-carrier-probe.md",
+          "description": "Lane-1 carrier probe 2026-12-30 \u2014 profile-selection machinery live in gateway.py (--profile/--identity/what-do-i-need, declared-over-detected); hub self-identity resolves to Default (matches this page's RESOLVED answer); '297 pages' figure re-measured at 1502 (banner); '7 questions' cross-ref corrected to nine"
+        },
         {
           "id": "operator-sdlc-vision",
           "type": "directive",
@@ -17850,6 +17856,10 @@
         "SDLC Customization Framework \u2014 Phases, Scale, and Profile Selection"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-30 \u2014 Goldilocks principle carrier probe"
+        },
         {
           "verb": "BUILDS ON",
           "target": "Model \u2014 Methodology"
@@ -31954,8 +31964,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "principle",
         "goldilocks",
@@ -31982,6 +31992,12 @@
           "type": "article",
           "url": "https://theleanstartup.com/principles",
           "description": "Lean Startup: limit scope of change as product matures \u2014 process rigor follows maturity"
+        },
+        {
+          "id": "goldilocks-carrier-probe-2026-12-30",
+          "type": "observation",
+          "file": "wiki/log/2026-12-30-goldilocks-principle-carrier-probe.md",
+          "description": "Lane-1 carrier probe 2026-12-30 \u2014 principle HOLDS; enforcement thesis now live production doctrine in sovereign-os (Plan Mode + User Approval standing directive 2026-07-11, m065 SG1-SG5 stage gates); profile-selection machinery live in gateway.py; mutable figures re-measured"
         }
       ],
       "layer": 5,
@@ -32003,6 +32019,10 @@
         "Goldilocks Imperative"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-30 \u2014 Goldilocks principle carrier probe"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Enforcement Must Be Mindful \u2014 Hard Blocks Need Justified Bypass"
@@ -32109,8 +32129,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-12",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "principle",
         "structured-context",
@@ -49605,6 +49625,65 @@
       ]
     },
     {
+      "path": "log/2026-12-30-goldilocks-principle-carrier-probe.md",
+      "slug": "log/2026-12-30-goldilocks-principle-carrier-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve, lane 1) \u2014 Goldilocks principle (Right Process for Right Context): April-frozen principle + its two application carriers re-verified against live host ground truth; the framework's enforcement thesis is NOW LIVE PRODUCTION DOCTRINE in sovereign-os (Plan Mode + User Approval standing directive 2026-07-11, SG1-SG5 ExitPlanMode stage gates, no-PR-past-unsigned-gate hard rule), the profile-selection machinery is live hub tooling (gateway --profile / --identity / what-do-i-need with declared-over-detected precedence), and every mutable figure on the carriers was re-measured (vault 1502 pages not 264/297; sovereign-os 729 crates HEAD d9872b29, 32 orchestration profiles, active runtime muse-glimmer-qwen4-dual); one stale cross-reference corrected (sdlc-customization-framework says '7 questions' where the protocol page has carried nine since 2026-05-04)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "goldilocks",
+        "sdlc",
+        "identity-profile",
+        "profile-selection",
+        "stage-gates",
+        "plan-mode",
+        "enforcement",
+        "carrier-status",
+        "sovereign-os",
+        "read-only",
+        "2026-12-30",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-stale-flag-right-process-2026-12-30",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-30 run lists 'Principle \u2014 Right Process for Right Context \u2014 The Goldilocks Imperative' (updated 2026-04-13, last_reviewed 2026-04-22) among 23 stale pages \u2014 source-drift trigger: DERIVED-FROM carriers 'Enforcement Must Be Mindful' (2026-12-27), 'Hardcoded Instances Fail' (2026-12-29), 'Follow the Method of Work' (2026-12-29), 'Models Are Built in Layers' (2026-12-29) all moved beneath the frozen April page. Sibling stale [principle] 'Structured Context Governs Agent Behavior' (updated 2026-04-13) verified in the same pass; the two principles are a linked pair (both reference each other under How This Connects)."
+        },
+        {
+          "id": "probe-sovereign-os-enforcement-live-2026-12-30",
+          "type": "observation",
+          "file": "~/sovereign-os CLAUDE.md + docs/standing-directives/INDEX.md + config/agent/m065-stage-gates.yaml + /etc/sovereign-os/active-runtime-profile + git log (read-only)",
+          "description": "Live host ground truth 2026-12-30: sovereign-os CLAUDE.md lines 14-18 carry the standing operator mandate 'Plan Mode + User Approval + QCFA + deliberate reasoning are standing operator mandates for AI sessions here' (directives 2026-07-11/2026-07-12, INDEX.md rows active); m065-stage-gates.yaml defines SG1-SG5 as 'ExitPlanMode-style checkpoint[s] where execution pauses, operator reviews, and explicitly authorizes the next phase' with hard rule 'no PR opens past a gate without operator sign-off' and sign-off audit trail (timestamp + actor + rationale). This is the principle's 'stage boundaries are hard / invariants are NOT Goldilocks' boundary clause operating as live infrastructure in the ecosystem's anchor project \u2014 enforcement depth is real (L2/L3-class) even though the hub's own profile stays L1/Default."
+        },
+        {
+          "id": "probe-hub-tooling-live-2026-12-30",
+          "type": "observation",
+          "file": "python3 -m tools.gateway query --profile default + query --identity + what-do-i-need + tools/gateway.py source reads (read-only)",
+          "description": "Profile-selection machinery is live: gateway.py auto_detect_identity() + declared-over-detected merge (declared authoritative, heuristics as sanity signals), recommended_profile logic (declared > phase\u00d7scale heuristics; execution mode deliberately NOT an input per the 2026-04-15 consumer-property directive), --profile <name> loading wiki/config/sdlc-profiles/{simplified,default,full}.yaml (all three present and queryable), what-do-i-need routing (orient \u2192 what-do-i-need) live. query --identity returns the hub's declared identity (type=system, domain=knowledge, phase=production, scale=medium, pm_level=L1, trust_tier=operator-supervised, second_brain=self) \u2014 matching the sdlc-customization-framework RESOLVED answer (Default profile) verbatim in substance."
+        },
+        {
+          "id": "probe-figures-recount-2026-12-30",
+          "type": "observation",
+          "file": "find/wiki page counts + ~/sovereign-os crate/profile counts + git log (read-only)",
+          "description": "Mutable figures re-measured 2026-12-30: hub vault 1502 pages total (manifest; 1050 non-log pages) vs the carriers' frozen self-scales '264 pages' (protocol page line ~200) and '297 pages' (sdlc-customization-framework RESOLVED answer) \u2014 both stale by ~5x; sovereign-os HEAD d9872b29 (2026-12-21), 729 crates (267,380 Rust LOC), profiles/ = 5 top-level + 32 orchestration + runtime/ family; /etc/sovereign-os/active-runtime-profile = muse-glimmer-qwen4-dual (consistent with the 2026-12-30 sibling serving-plane probes)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe.md",
       "slug": "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 sovereign-os box now runs a sixth serving surface: Ollama 0.40.25 as enabled systemd service (:11434, CUDA-pinned to the RTX 4090) holding qwen2.5:14b (Q4_K_M, 8.4 GB) pulled 2026-12-24 \u2014 idle since, unbound by any orchestration profile; hub previously tracked Ollama only as Cloud pricing and AICP-rejected runtime",
@@ -50340,8 +50419,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T14:46:04-0500",
-      "updated": "2026-12-30T14:46:04-0500",
+      "created": "2026-12-30T15:31:04-0500",
+      "updated": "2026-12-30T15:31:04-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52266,6 +52345,52 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-30T153132.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-30T153132",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T15:26:20-0500",
+      "updated": "2026-12-30T15:26:20-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-30T154136.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-30T154136",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T15:36:20-0500",
+      "updated": "2026-12-30T15:36:20-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -52921,8 +53046,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T14:46:04-0500",
-      "updated": "2026-12-30T14:46:04-0500",
+      "created": "2026-12-30T15:31:04-0500",
+      "updated": "2026-12-30T15:31:04-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -94156,7 +94281,7 @@
     },
     "cross-domain": {
       "page_count": 418,
-      "relationship_count": 2191
+      "relationship_count": 2193
     },
     "ai-agents": {
       "page_count": 158,
@@ -94207,7 +94332,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 284,
+      "page_count": 285,
       "relationship_count": 111
     },
     "hardware": {
@@ -94219,7 +94344,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 122,
+      "page_count": 124,
       "relationship_count": 0
     },
     "agent-config": {
@@ -95113,6 +95238,7 @@
       "lessons/01_drafts/execution-mode-is-consumer-property-not-project-property",
       "lessons/04_principles/hypothesis/right-process-for-right-context-the-goldilocks-imperative",
       "log/2026-05-20-avx-plus-plus-dump-tail-backward-sweep-review",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "runbooks/scheduler-not-running",
       "sources/cross-domain/src-2026-04-12-restart-full-chain-methodology-framework-directives",
       "sources/cross-domain/src-2026-04-13-domain-chains-bias-directive",
@@ -95980,6 +96106,7 @@
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
       "log/2026-12-28-overcorrection-binary-fix-carrier-probe",
       "log/2026-12-28-quality-failure-prevention-carrier-probe",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/01_drafts/block-with-reason-and-justified-escalation",
@@ -96816,6 +96943,7 @@
       "domains/cross-domain/methodology-framework/readiness-vs-progress",
       "domains/cross-domain/methodology-framework/sdlc-customization-framework",
       "domains/cross-domain/methodology-framework/three-pm-levels",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "sources/cross-domain/src-2026-04-13-sdlc-methodology-layer-correction-directives",
       "sources/wiki-methodology/methodology-artifact-taxonomy-research",
       "sources/wiki-methodology/src-sdlc-frameworks-research"
@@ -97095,6 +97223,7 @@
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/ops/BACKLOG",
       "log/ops/backlog-2026-12-17",
@@ -98647,6 +98776,7 @@
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
@@ -100387,7 +100517,8 @@
     "plan-mode": [
       "domains/ai-agents/claude-code/claude-code-best-practices",
       "log/2026-12-26-plan-execute-review-live-instance-probe",
-      "log/2026-12-29-always-plan-before-executing-carrier-probe"
+      "log/2026-12-29-always-plan-before-executing-carrier-probe",
+      "log/2026-12-30-goldilocks-principle-carrier-probe"
     ],
     "subagents": [
       "domains/ai-agents/claude-code/claude-code-best-practices",
@@ -101516,6 +101647,7 @@
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
@@ -101971,7 +102103,8 @@
       "domains/cross-domain/methodology-framework/readiness-vs-progress"
     ],
     "profile-selection": [
-      "domains/cross-domain/methodology-framework/sdlc-customization-framework"
+      "domains/cross-domain/methodology-framework/sdlc-customization-framework",
+      "log/2026-12-30-goldilocks-principle-carrier-probe"
     ],
     "project-lifecycle": [
       "domains/cross-domain/methodology-framework/sdlc-customization-framework"
@@ -104890,6 +105023,7 @@
     "stage-gates": [
       "lessons/03_validated/methodology-process/never-skip-stages-even-when-told-to-continue",
       "log/2026-12-29-sfif-carrier-probe",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "sources/src-devops-expert-local-ai-agents",
       "spine/models/quality/model-quality-failure-prevention",
       "spine/standards/model-standards/model-quality-failure-prevention-standards"
@@ -108123,6 +108257,7 @@
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
@@ -108219,6 +108354,7 @@
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
@@ -108275,6 +108411,7 @@
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "log/2026-12-30-validation-matrix-upstream-reverification-probe"
@@ -108716,6 +108853,7 @@
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-claude-code-model-openarms-live-deployment-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "log/2026-12-30-structural-compliance-carrier-probe",
       "log/2026-12-30-validation-matrix-upstream-reverification-probe"
@@ -108896,6 +109034,12 @@
     "four-project-ecosystem": [
       "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe"
     ],
+    "identity-profile": [
+      "log/2026-12-30-goldilocks-principle-carrier-probe",
+      "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
+      "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
+      "sources/ecosystem-projects/src-openfleet-claude"
+    ],
     "qwen2.5": [
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
     ],
@@ -109007,6 +109151,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T114650",
       "log/ops/reports/ALERT-cleared-2026-12-30T120600",
       "log/ops/reports/ALERT-cleared-2026-12-30T144617",
+      "log/ops/reports/ALERT-cleared-2026-12-30T153132",
+      "log/ops/reports/ALERT-cleared-2026-12-30T154136",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -109162,6 +109308,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T114650",
       "log/ops/reports/ALERT-cleared-2026-12-30T120600",
       "log/ops/reports/ALERT-cleared-2026-12-30T144617",
+      "log/ops/reports/ALERT-cleared-2026-12-30T153132",
+      "log/ops/reports/ALERT-cleared-2026-12-30T154136",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -109326,6 +109474,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-30T114650",
       "log/ops/reports/ALERT-cleared-2026-12-30T120600",
       "log/ops/reports/ALERT-cleared-2026-12-30T144617",
+      "log/ops/reports/ALERT-cleared-2026-12-30T153132",
+      "log/ops/reports/ALERT-cleared-2026-12-30T154136",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
@@ -111201,11 +111351,6 @@
     ],
     "layer-2-context": [
       "sources/ai-infrastructure/src-devops-expert-local-ai-claude"
-    ],
-    "identity-profile": [
-      "sources/ai-infrastructure/src-devops-expert-local-ai-claude",
-      "sources/cross-domain/src-2026-07-19-rename-root-modules-sister-key-and-profile-path",
-      "sources/ecosystem-projects/src-openfleet-claude"
     ],
     "config-profiles": [
       "sources/ai-infrastructure/src-devops-expert-local-ai-claude"
@@ -118953,6 +119098,13 @@
       "target": "Ground-truth probe 2026-12-30 \u2014 Declarations principle cluster completion",
       "referenced_by": [
         "Principle \u2014 Declarations Are Aspirational Until Infrastructure Verifies Them"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-30 \u2014 Goldilocks principle carrier probe",
+      "referenced_by": [
+        "SDLC Customization Framework \u2014 Phases, Scale, and Profile Selection",
+        "Principle \u2014 Right Process for Right Context \u2014 The Goldilocks Imperative"
       ]
     },
     {

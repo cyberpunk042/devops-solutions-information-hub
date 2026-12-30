@@ -8,8 +8,13 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-12
-updated: 2026-04-13
+updated: 2026-12-30
+last_reviewed: 2026-12-30
 sources:
+  - id: sdlc-framework-carrier-probe-2026-12-30
+    type: observation
+    file: wiki/log/2026-12-30-goldilocks-principle-carrier-probe.md
+    description: "Lane-1 carrier probe 2026-12-30 — profile-selection machinery live in gateway.py (--profile/--identity/what-do-i-need, declared-over-detected); hub self-identity resolves to Default (matches this page's RESOLVED answer); '297 pages' figure re-measured at 1502 (banner); '7 questions' cross-ref corrected to nine"
   - id: operator-sdlc-vision
     type: directive
     file: raw/notes/2026-04-12-mega-vision-directive.md
@@ -38,6 +43,24 @@ tags: [sdlc, customization, framework, phases, scale, profile-selection, methodo
 ---
 
 # SDLC Customization Framework — Phases, Scale, and Profile Selection
+
+> [!info] Carrier-status refresh 2026-12-30 (unattended evolution agent, lane 1)
+> Frozen at 2026-04-13 while its application machinery became live: `tools/gateway.py`
+> now implements this page's profile-selection model end-to-end — declared identity is
+> authoritative over filesystem heuristics, `recommended_profile` is computed from
+> declared > phase×scale (execution mode deliberately NOT an input, per the sacrosanct
+> 2026-04-15 consumer-property directive), and `--profile <name>` loads all three
+> `wiki/config/sdlc-profiles/` YAMLs (simplified/default/full, all queryable today).
+> The hub's own declared identity (type=system, domain=knowledge, phase=production,
+> scale=medium, pm_level=L1) resolves to **Default** — this page's RESOLVED answer holds
+> live. Mutable figure re-measured: the '297 pages' in the RESOLVED answer below is a
+> frozen April figure; the vault is **1502 pages** (manifest, 2026-12-30) — the Default
+> conclusion is unaffected (scale band unchanged). Cross-reference corrected in-line:
+> the protocol page has carried **nine** identity questions since 2026-05-04 (Type +
+> Group added per operator directive), not the '7 questions' originally written here.
+> Evidence: [[2026-12-30-goldilocks-principle-carrier-probe|carrier probe log]]. All
+> April text retained verbatim below (adding ≠ discarding); maturity stays `growing` —
+> no auto-promotion.
 
 ## Summary
 
@@ -163,7 +186,7 @@ The models and profiles are ORTHOGONAL dimensions. Every model × profile combin
 >
 > | Direction | Go To |
 > |-----------|-------|
-> | **What identity determines my profile?** | [[project-self-identification-protocol|Project Self-Identification Protocol — The Goldilocks Framework]] — 7 questions → profile selection |
+> | **What identity determines my profile?** | [[project-self-identification-protocol|Project Self-Identification Protocol — The Goldilocks Framework]] — 7 questions → profile selection *(corrected 2026-12-30: the protocol page carries **nine** questions since 2026-05-04 — Type + Group added per operator directive; original '7' text retained)* |
 > | **What enforcement matches each profile?** | Simplified → L1 advisory. Default → L2 hooks+commands. Full → L3 immune system+fleet. See [[three-pm-levels|Three PM Levels — Wiki to Fleet to Full Tool]] |
 > | **How does readiness/progress work per profile?** | [[readiness-vs-progress|Readiness vs Progress — Two-Dimensional Work Tracking]] — both dimensions at every level, gates tighter on full profile |
 > | **What global standards validate this?** | CMMI Levels 1-5 map to our profiles. Lean Startup BML maps to our phases. See [[src-sdlc-frameworks-research|Synthesis — SDLC Frameworks Research — CMMI, Lean Startup, and Agentic SDLC]] |
@@ -187,6 +210,7 @@ The models and profiles are ORTHOGONAL dimensions. Every model × profile combin
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-30-goldilocks-principle-carrier-probe|Ground-truth probe 2026-12-30 — Goldilocks principle carrier probe]]
 - BUILDS ON: [[model-methodology|Model — Methodology]]
 - BUILDS ON: [[methodology-framework|Methodology Framework]]
 - RELATES TO: [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]
@@ -196,6 +220,7 @@ The models and profiles are ORTHOGONAL dimensions. Every model × profile combin
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-30 — Goldilocks principle carrier probe]]
 [[model-methodology|Model — Methodology]]
 [[methodology-framework|Methodology Framework]]
 [[skyscraper-pyramid-mountain|Skyscraper, Pyramid, Mountain]]
