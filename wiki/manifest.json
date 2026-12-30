@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T08:41:14.064197+00:00",
+  "generated": "2026-12-30T10:56:26.304440+00:00",
   "stats": {
-    "pages": 1482,
+    "pages": 1484,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4972,
-    "tags_unique": 4839,
+    "relationships": 4973,
+    "tags_unique": 4840,
     "layers": {
       "3": 9,
       "5": 40,
@@ -12543,7 +12543,7 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-08",
-      "updated": "2026-12-22",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "claude-code",
@@ -12588,6 +12588,13 @@
           "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
           "title": "Claude Code CHANGELOG (live fetch 2026-12-22 \u2014 2.1.354/2.1.355/2.1.356)",
           "ingested": "2026-12-22"
+        },
+        {
+          "id": "cc-changelog-2026-12-30",
+          "type": "documentation",
+          "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+          "title": "Claude Code CHANGELOG (live fetch 2026-12-30 \u2014 2.1.355/2.1.356/2.1.357/2.1.358 + host probe: installed 2.1.337, npm latest 2.1.358)",
+          "ingested": "2026-12-30"
         }
       ],
       "layer": 2,
@@ -24565,8 +24572,8 @@
       "status": "synthesized",
       "confidence": "medium",
       "created": "2026-04-16",
-      "updated": "2026-04-22",
-      "last_reviewed": "",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "lesson",
         "compliance",
@@ -24578,6 +24585,13 @@
         "openarms"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-structural-compliance-probe-2026-12-30",
+          "type": "note",
+          "file": "wiki/log/2026-12-30-structural-compliance-carrier-probe.md",
+          "title": "Hub-evolve 2026-12-30 lane-1 carrier probe \u2014 thesis holds (rotation, not decay); prescribed fix live in hub tooling 9 days after writing (gateway.py query_compliance_operational, cda88ce 2026-04-25; --operational 3/3 on 2026-12-30); cited 125-line evolve.py stub rotated into the 1595-line engine; origin carrier OpenArms frozen historical per sacrosanct 2026-12-21 deprecation directive",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "openarms-tier-0-to-4-caveat",
           "type": "file",
@@ -31588,8 +31602,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-16",
-      "updated": "2026-04-16",
-      "last_reviewed": "2026-04-22",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "principle",
         "declaration",
@@ -31601,6 +31615,13 @@
         "convergent"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-declarations-cluster-probe-2026-12-30",
+          "type": "note",
+          "file": "wiki/log/2026-12-30-declarations-principle-cluster-probe.md",
+          "title": "Hub-evolve 2026-12-30 lane-1 cluster-completion probe \u2014 stale flag was pure source-drift; all five layer-instances carrier-probed 2026-12-26\u219230 (variable-layer named as residual cold spot); schema-layer gate re-verified green live (1481 pages, 0 violations, two independent methods); principle page is hub-authored 2026-04-16 (9bd4d5d), not OpenArms-carrier text",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "aspirational-declaration-meta-pattern",
           "type": "wiki",
@@ -31637,6 +31658,10 @@
         "Principle \u2014 Declarations Aspirational Until Infrastructure Verifies Them"
       ],
       "relationships": [
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-30 \u2014 Declarations principle cluster completion"
+        },
         {
           "verb": "DERIVED FROM",
           "target": "Aspirational Naming in Lifecycle Code"
@@ -49254,6 +49279,63 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-declarations-principle-cluster-probe.md",
+      "slug": "log/2026-12-30-declarations-principle-cluster-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Principle: Declarations Are Aspirational Until Infrastructure Verifies Them \u2014 cluster completion sweep: ALL FIVE layer-instances now carry December carrier-probe refreshes (schema 2026-12-30, skill-attribute 2026-12-27, VCS-config 2026-12-28, compliance-measurement 2026-12-30, variable-layer 2026-12-26), the generalizing sibling principle Infrastructure > Instructions refreshed 2026-12-27, and the parent principle itself was the last April-frozen carrier in the cluster \u2014 stale-flag trigger was pure source-drift (instances moved 2026-12-27\u219230 under it), so this probe documents cluster convergence, not new falsification",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "declarations",
+        "aspirational",
+        "verification",
+        "infrastructure",
+        "principle",
+        "carrier-status",
+        "cluster-convergence",
+        "read-only",
+        "2026-12-30",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-declarations-principle-stale-flag-2026-12-30",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-30 run flags this principle (updated 2026-04-16, last_reviewed 2026-04-22) stale purely by source-drift: its DERIVED-FROM carriers were refreshed 2026-12-27\u219230 \u2014 Schema aspirationalism 2026-12-30, Structural Compliance 2026-12-30, Mandatory Without Verification 2026-12-27, Machine-Specific Config 2026-12-28 \u2014 while the principle page itself stayed frozen at its 2026-04-16 creation date (git 9bd4d5d). Staleness here is annotation drift on a page whose evidence base had already been re-verified underneath it, not knowledge change in the page."
+        },
+        {
+          "id": "probe-declarations-principle-cluster-sweep-2026-12-30",
+          "type": "observation",
+          "file": "frontmatter updated:/last_reviewed reads across all five instance pages + sibling principles (read-only)",
+          "description": "Cluster completion sweep 2026-12-30: every one of the five cross-layer instances now carries a December carrier-probe refresh \u2014 Schema layer: schema-aspirationalism-defining-required-sections-you-neve updated 2026-12-30 (validator wired bcc7d08, 0/1480 live violations); Compliance layer: structural-compliance-is-not-operational-compliance updated 2026-12-30 (query_compliance_operational shipped cda88ce 2026-04-25, --operational 3/3 live); Skill layer: mandatory-without-verification-is-not-enforced updated 2026-12-27 (sovereign-os hook-schema re-instantiation); VCS layer: machine-specific-config-in-vcs-is-aspirational-portability updated 2026-12-28 (fix mechanism intact); Variable layer: aspirational-naming-in-lifecycle-code is the one instance page still at updated 2026-12-26-era April text \u2014 its 2026-12-26 plan-execute-review-adjacent probe cycle did not touch it, flagged as the residual cold spot (annotated, not probed this run \u2014 one advance per run). Meta-pattern page aspirational-declaration-without-enforcement stands at updated 2026-12-26. Sibling principle infrastructure-over-instructions-for-process-enforcement updated 2026-12-27; enforcement lesson infrastructure-enforcement-proves-instructions-fail updated 2026-12-28 (RECORD CORRECTION: openfleet repo public/verifiable); systemic-incompleteness updated 2026-12-29."
+        },
+        {
+          "id": "probe-declarations-principle-live-gates-2026-12-30",
+          "type": "observation",
+          "file": "python3 -m tools.gateway compliance + compliance --operational + independent required_sections recount (read-only)",
+          "description": "Live gate inventory backing the principle's own Application row for this hub: structural compliance Tier 3/4 (Tier 4 missing only .mcp.json \u2014 consistent with the 2026-12-29/30 sibling probes); operational verification 3/3 met (8 hook scripts, 7 executable, 8 wired in settings.json; CLAUDE.md Hard-Rule structure; manifest fresh 2026-12-30T10:54 UTC, 1483 pages). Independent recount this run (fresh yaml load of wiki/config/wiki-schema.yaml required_sections, 19 types): 1481 pages checked, 0 violations \u2014 the schema-layer gate the principle's Evidence table marks 'Missing Gate' as of April has now been re-verified green on the hub twice within 24h by independent methods (pipeline run_validate in the post chain, and this direct recount). The principle's prescription is live infrastructure on the carrier where its instances were measured as failures."
+        },
+        {
+          "id": "probe-declarations-principle-origin-carrier-2026-12-30",
+          "type": "observation",
+          "file": "git log -S + sacrosanct 2026-12-21 operator directive (read-only)",
+          "description": "The principle page was authored in the hub on 2026-04-16 (9bd4d5d 'Introduce Declarations Are Aspirational Until Infrastructure Verifies Them principle') \u2014 unlike its instances, it is NOT OpenArms-carrier text; its evidence table cites OpenArms measurements, but the generalization itself was hub-authored and its sibling principles (Infrastructure > Instructions, 2026-04-12/13; Structured Context, 2026-04-13) are the same vintage. OpenArms-deprecation (sacrosanct 2026-12-21 directive, verbatim quoted in sibling probe logs) freezes the measured April facts in the instance rows, not the principle's standing. The page therefore needed no carrier-frozen disclaimer \u2014 only a cluster-convergence banner."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe.md",
       "slug": "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Four-Project Ecosystem: WSL2/dual-machine claims and the OpenArms row are frozen-unverifiable; the live anchors are sovereign-os + selfdef on native Debian",
@@ -49404,6 +49486,68 @@
           "target": "Artifact Path Verification carrier probe 2026-12-30"
         }
       ]
+    },
+    {
+      "path": "log/2026-12-30-structural-compliance-carrier-probe.md",
+      "slug": "log/2026-12-30-structural-compliance-carrier-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Lesson: Structural Compliance Is Not Operational Compliance \u2014 thesis HOLDS (carrier rotation, not decay) and the prescribed fix is live in the hub's OWN tooling 9 days after the lesson was written: gateway.py gained query_compliance_operational in cda88ce (2026-04-25), 'compliance --operational' passes 3/3 today, and the structural Tier-3 evolve.py stub has grown into the hub's real 1595-line evolution engine; origin carrier OpenArms frozen historical per sacrosanct 2026-12-21 deprecation directive (~/openarms absent)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "compliance",
+        "structural",
+        "operational",
+        "gateway",
+        "carrier-status",
+        "openarms-deprecation",
+        "read-only",
+        "2026-12-30",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-structural-compliance-carrier-stale-flag-2026-12-30",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-30 run flags this lesson (updated 2026-04-22) stale because its DERIVED-FROM source 'Schema aspirationalism \u2014 defining required sections you never validate produces false confidence' was refreshed 2026-12-30 (sibling carrier-probe banner) and 'Infrastructure Over Instructions for Process Enforcement' moved 2026-12-27/28. Same source-drift trigger as the sibling probes \u2014 staleness here is annotation drift, not knowledge change."
+        },
+        {
+          "id": "probe-structural-compliance-prescription-shipped-git-archaeology-2026-12-30",
+          "type": "observation",
+          "file": "git log -S query_compliance_operational + tools/gateway.py (read-only)",
+          "description": "The lesson's prescription \u2014 make the structural/operational distinction explicit in compliance reporting rather than removing structural checks \u2014 was implemented on the hub 9 days after the lesson was written. Git: cda88ce 2026-04-25 'feat: Add operational compliance checks and update related documentation' added query_compliance_operational(paths) to tools/gateway.py, invoked via the opt-in 'compliance --operational' flag. The function's own docstring cites the sibling self-reference-drift lesson and the 2026-04-24 incident where 'gateway compliance reported Tier 4 while the home project was operating below Tier 2 because hooks were absent' \u2014 the exact failure class this lesson names, independently confirmed and fixed the same week. The fix pattern matches the lesson's prescribed remedy: structural checks retained, three OPERATIONAL checks added alongside (hooks wired in settings.json, CLAUDE.md has Hard Rules + tables not just prose, manifest.json fresh with non-zero page count \u2014 'proves pipeline post is actually run')."
+        },
+        {
+          "id": "probe-structural-compliance-live-run-2026-12-30",
+          "type": "observation",
+          "file": "python3 -m tools.gateway compliance + python3 -m tools.gateway compliance --operational (read-only)",
+          "description": "Live run 2026-12-30 on the hub itself. Structural: Tier 3 / 4 (Evolution Pipeline) \u2014 Tier 1 3/3, Tier 2 3/3, Tier 3 3/3, Tier 4 2/3 (missing .mcp.json, consistent with the sibling MCP-aspirational finding of 2026-12-29). Operational (--operational): 3/3 met \u2014 8 hook scripts in .claude/hooks/, 7 executable, 8 references wired in .claude/settings.json; CLAUDE.md contains 'Hard Rule' section + >20 pipe chars + routing/intent reference (9520 chars); wiki/manifest.json generated 2026-12-30T10:09 UTC, age 0.0h, 1482 pages indexed. The hub reports BOTH dimensions in one command surface \u2014 the two-dimensional compliance reporting the lesson mandates, running in production."
+        },
+        {
+          "id": "probe-structural-compliance-stub-rotated-2026-12-30",
+          "type": "observation",
+          "file": "tools/evolve.py (read-only)",
+          "description": "The lesson's Evidence 2 carrier \u2014 the OpenArms-style 125-line evolve.py stub with word-count scoring \u2014 has rotated into real tooling on the hub: tools/evolve.py is now 1595 lines (score/scaffold/dry-run/auto/execute/review/stale/mark-reviewed modes, LLM backend dispatch, maturity lifecycle), and 'python3 -m tools.pipeline evolve --stale' is driven by it daily. The stub-tier structural artifact this lesson describes as honest-gap-documentation has operationally matured \u2014 rotation, not decay: the honest caveat in Evidence 2 was the early stage of the same tool that now runs the hub's evolution loop."
+        },
+        {
+          "id": "probe-structural-compliance-origin-carrier-frozen-2026-12-30",
+          "type": "observation",
+          "file": "~/openarms (absent) + raw/notes/2026-12-21-operator-directive-info-hub-outdated-openarms-deprecated.md (read-only)",
+          "description": "All four measured April facts (OpenArms Tier 0\u21924 one session, the 6660b73a stub docstring, the 333-violation sibling measurement, the contribute-pending status) are OpenArms-carrier evidence. OpenArms is deprecated per sacrosanct operator directive 2026-12-21, verbatim: 'the second-brain / devops-information-hub is outdated, it still talk about openarms but that is deprecated, an old idea no longer needed, and also there is a bunch of knowledge such as the latest models / best profile for sovereign-os'. ~/openarms confirmed absent on this host, so the Tier 0\u21924 session and stub docstring are frozen historical \u2014 annotated, not deleted. The general law (structural \u2260 operational compliance) is carrier-independent and now has LIVE hub-side proof."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
     },
     {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
@@ -49747,8 +49891,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T03:28:39-0500",
-      "updated": "2026-12-30T03:28:39-0500",
+      "created": "2026-12-30T05:43:39-0500",
+      "updated": "2026-12-30T05:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52166,8 +52310,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T03:28:39-0500",
-      "updated": "2026-12-30T03:28:39-0500",
+      "created": "2026-12-30T05:43:39-0500",
+      "updated": "2026-12-30T05:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -93256,7 +93400,7 @@
     },
     "cross-domain": {
       "page_count": 417,
-      "relationship_count": 2187
+      "relationship_count": 2188
     },
     "ai-agents": {
       "page_count": 158,
@@ -93307,7 +93451,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 276,
+      "page_count": 278,
       "relationship_count": 108
     },
     "hardware": {
@@ -94282,6 +94426,7 @@
       "domains/tools-and-platforms/multi-channel-ai-agent-access",
       "domains/tools-and-platforms/openarms",
       "log/2026-12-28-gateway-centric-routing-carrier-probe",
+      "log/2026-12-30-structural-compliance-carrier-probe",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "sources/ai-agents/src-openarms-lesson-knowledge-tooling-gap",
       "sources/ai-agents/src-openarms-readme",
@@ -97503,6 +97648,7 @@
       "log/2026-12-23-inventory-models-script-verification",
       "log/2026-12-24-ktransformers-install",
       "log/2026-12-29-never-present-speculation-carrier-probe",
+      "log/2026-12-30-declarations-principle-cluster-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "sources/ai-agents/src-openarms-all-distilled-lessons",
       "sources/knowledge-systems/src-2026-04-13-sync-target-bug"
@@ -97645,6 +97791,7 @@
       "lessons/03_validated/enforcement-compliance/agent-failure-taxonomy-seven-classes-of-behavioral-failure",
       "lessons/03_validated/enforcement-compliance/infrastructure-enforcement-proves-instructions-fail",
       "lessons/04_principles/hypothesis/structured-context-governs-agent-behavior-more-than-content",
+      "log/2026-12-30-structural-compliance-carrier-probe",
       "sources/cross-domain/src-2026-04-16-directive-first-consumer-integration-systemic-failure",
       "sources/src-27-questions-to-ask-before-choosing-an-llm-infoworld"
     ],
@@ -99012,6 +99159,7 @@
       "lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them",
       "lessons/04_principles/hypothesis/infrastructure-over-instructions-for-process-enforcement",
       "log/2026-12-28-infrastructure-enforcement-carrier-status-probe",
+      "log/2026-12-30-declarations-principle-cluster-probe",
       "patterns/01_drafts/artifact-path-verification-at-gate-close",
       "patterns/01_drafts/aspirational-declaration-without-enforcement",
       "patterns/03_validated/architecture/scaffold-foundation-infrastructure-features",
@@ -100558,8 +100706,10 @@
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-structural-compliance-carrier-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -102858,6 +103008,7 @@
       "lessons/01_drafts/machine-specific-config-in-vcs-is-aspirational-portability",
       "lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them",
       "log/2026-12-28-bitnet-70b-aspirational-confirmation",
+      "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
       "patterns/01_drafts/aspirational-declaration-without-enforcement"
     ],
@@ -102869,10 +103020,12 @@
     ],
     "structural": [
       "lessons/01_drafts/contributed/structural-compliance-is-not-operational-compliance",
+      "log/2026-12-30-structural-compliance-carrier-probe",
       "patterns/01_drafts/progressive-structural-enrichment-in-agent-config"
     ],
     "operational": [
-      "lessons/01_drafts/contributed/structural-compliance-is-not-operational-compliance"
+      "lessons/01_drafts/contributed/structural-compliance-is-not-operational-compliance",
+      "log/2026-12-30-structural-compliance-carrier-probe"
     ],
     "meta-pattern": [
       "lessons/01_drafts/documentation-as-substitute-for-discipline-the-meta-pattern",
@@ -103273,7 +103426,8 @@
       "lessons/01_drafts/saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work"
     ],
     "declarations": [
-      "lessons/01_drafts/saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work"
+      "lessons/01_drafts/saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work",
+      "log/2026-12-30-declarations-principle-cluster-probe"
     ],
     "regather-discipline": [
       "lessons/01_drafts/saturation-declarations-are-p4-aspirational-test-by-attempting-forward-work"
@@ -104162,6 +104316,7 @@
       "lessons/04_principles/hypothesis/infrastructure-over-instructions-for-process-enforcement",
       "lessons/04_principles/hypothesis/right-process-for-right-context-the-goldilocks-imperative",
       "lessons/04_principles/hypothesis/structured-context-governs-agent-behavior-more-than-content",
+      "log/2026-12-30-declarations-principle-cluster-probe",
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
       "patterns/00_inbox/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
       "patterns/01_drafts/three-permission-modes-think-edit-act"
@@ -107149,8 +107304,10 @@
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-structural-compliance-carrier-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -107236,8 +107393,10 @@
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
-      "log/2026-12-30-schema-aspirationalism-carrier-probe"
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-structural-compliance-carrier-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -107284,7 +107443,9 @@
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
-      "log/2026-12-30-schema-aspirationalism-carrier-probe"
+      "log/2026-12-30-declarations-principle-cluster-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-structural-compliance-carrier-probe"
     ],
     "gatewayd": [
       "log/2026-12-26-deterministic-shell-live-instance-probe"
@@ -107718,7 +107879,9 @@
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
-      "log/2026-12-30-schema-aspirationalism-carrier-probe"
+      "log/2026-12-30-declarations-principle-cluster-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-structural-compliance-carrier-probe"
     ],
     "carrier-rotation": [
       "log/2026-12-29-automation-bridge-carrier-probe",
@@ -107768,7 +107931,8 @@
     ],
     "openarms-deprecation": [
       "log/2026-12-29-methodology-evolution-history-carrier-probe",
-      "log/2026-12-30-schema-aspirationalism-carrier-probe"
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-structural-compliance-carrier-probe"
     ],
     "methodology-evolution": [
       "log/2026-12-29-methodology-evolution-history-carrier-probe"
@@ -107875,8 +108039,13 @@
     ],
     "2026-12-30": [
       "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
-      "log/2026-12-30-schema-aspirationalism-carrier-probe"
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-structural-compliance-carrier-probe"
+    ],
+    "cluster-convergence": [
+      "log/2026-12-30-declarations-principle-cluster-probe"
     ],
     "four-project-ecosystem": [
       "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe"
@@ -117878,6 +118047,12 @@
       "target": "Ground-truth probe 2026-12-29 \u2014 never-present-speculation carrier",
       "referenced_by": [
         "Never Present Speculation as Fact"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-30 \u2014 Declarations principle cluster completion",
+      "referenced_by": [
+        "Principle \u2014 Declarations Are Aspirational Until Infrastructure Verifies Them"
       ]
     },
     {

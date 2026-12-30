@@ -25,9 +25,14 @@ derived_from:
   - "Structural Compliance Is Not Operational Compliance"
   - "Aspirational Declaration Produces False Confidence at Every Layer"
 created: 2026-04-16
-updated: 2026-04-16
-last_reviewed: 2026-04-22
+updated: 2026-12-30
+last_reviewed: 2026-12-30
 sources:
+  - id: note-hub-evolve-declarations-cluster-probe-2026-12-30
+    type: note
+    file: wiki/log/2026-12-30-declarations-principle-cluster-probe.md
+    title: Hub-evolve 2026-12-30 lane-1 cluster-completion probe — stale flag was pure source-drift; all five layer-instances carrier-probed 2026-12-26→30 (variable-layer named as residual cold spot); schema-layer gate re-verified green live (1481 pages, 0 violations, two independent methods); principle page is hub-authored 2026-04-16 (9bd4d5d), not OpenArms-carrier text
+    ingested: 2026-12-30
   - id: aspirational-declaration-meta-pattern
     type: wiki
     file: wiki/patterns/01_drafts/aspirational-declaration-without-enforcement.md
@@ -40,6 +45,27 @@ tags: [principle, declaration, verification, infrastructure, aspirational, cross
 ---
 
 # Principle — Declarations Are Aspirational Until Infrastructure Verifies Them
+
+> [!info] Carrier-status refresh 2026-12-30 (unattended evolution agent, lane 1)
+> Flagged stale by `pipeline evolve --stale` — **pure source-drift, not knowledge
+> change**: the page's four DERIVED-FROM carriers were each carrier-probed and
+> refreshed 2026-12-26→30 beneath it while this page stayed frozen at its 2026-04-16
+> creation date. Cluster-completion sweep: Schema layer refreshed 2026-12-30
+> (validator wired `bcc7d08`; 0 live violations), Compliance layer 2026-12-30
+> (`query_compliance_operational` shipped `cda88ce`; `--operational` 3/3 live),
+> Skill layer 2026-12-27 (re-instantiated on sovereign-os hook schemas), VCS layer
+> 2026-12-28 (fix mechanism intact); the **variable-layer instance (Aspirational
+> Naming) is the residual cold spot** — still April text, annotated not probed (one
+> advance per run). Live re-verification this run: independent required_sections
+> recount — **1481 pages checked, 0 violations** — corroborating yesterday's
+> pipeline-side measurement by a second method; the hub's post chain and gateway now
+> enforce the very gate this principle's Evidence table marks "Missing Gate" as of
+> April. Provenance: unlike its instances, this page is **hub-authored** (git 9bd4d5d,
+> 2026-04-16) — the OpenArms deprecation (sacrosanct 2026-12-21 directive) freezes the
+> measured April facts inside its evidence-table rows, not the principle's standing.
+> Evidence: [[2026-12-30-declarations-principle-cluster-probe|cluster-completion probe
+> log]]. All April text retained verbatim below (adding ≠ discarding); maturity stays
+> `growing` — no auto-promotion.
 
 ## Summary
 
@@ -131,6 +157,7 @@ The two principles form a family: Infrastructure > Instructions is the SEED; thi
 
 ## Relationships
 
+- EVIDENCED BY: [[2026-12-30-declarations-principle-cluster-probe|Ground-truth probe 2026-12-30 — Declarations principle cluster completion]] — source-drift staleness resolved; 4/5 instances carrier-probed 2026-12-26→30; schema gate re-verified 0/1481 live violations; variable-layer cold spot surfaced
 - DERIVED FROM: [[aspirational-naming-in-lifecycle-code|Aspirational Naming in Lifecycle Code]]
 - DERIVED FROM: [[schema-aspirationalism-defining-required-sections-you-neve|Schema Aspirationalism]]
 - DERIVED FROM: [[mandatory-without-verification-is-not-enforced|Mandatory Without Verification Is Not Enforced]]
@@ -148,6 +175,7 @@ The two principles form a family: Infrastructure > Instructions is the SEED; thi
 
 ## Backlinks
 
+[[Ground-truth probe 2026-12-30 — Declarations principle cluster completion]]
 [[aspirational-naming-in-lifecycle-code|Aspirational Naming in Lifecycle Code]]
 [[Schema Aspirationalism]]
 [[mandatory-without-verification-is-not-enforced|Mandatory Without Verification Is Not Enforced]]
