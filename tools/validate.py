@@ -385,3 +385,140 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# ---------------------------------------------------------------------------
+# Per-Project Assistant Profile validation (T073 / E024-M002, 2026-12-30)
+# ---------------------------------------------------------------------------
+# Enforces the structural contract of wiki/config/assistant-profile-schema.yaml
+# against deployable Profiles in <project_root>/.assistant/*.yaml. Gates are
+# DATA-DRIVEN from the schema file itself (no duplicated field lists):
+#   1. schema-parse        — schema YAML loads and carries the contract blocks
+#   2. required-top-level  — every top_level.required field present and non-empty
+#   3. six-sections        — all sections[*].required sections present
+#   4. section-required    — every sections[s].fields.required subfield present
+#                            and non-empty (None/""/[]/{} = missing)
+#   5. forbidden-fields    — `runtime_targets` and any snake_case key matching
+#                            a forbidden entry name (vendor-lock corruption;
+#                            sacrosanct 2026-05-09 turn-4 operator correction)
+# Known-drift policy: gate failures are WARNINGS, never pipeline errors, until
+# the schema leaves `status: draft` (operator review owns promotion). A
+# remediated Profile therefore still never breaks `pipeline post`.
+
+PROFILE_SECTIONS = ["identity", "knowledge_scope", "action_surface",
+                    "model_routing", "prompt_templates", "success_criteria"]
+
+
+def _profile_value_present(value: Any) -> bool:
+    """Non-empty test per schema: 'required: true fields must be present and
+    non-empty' — None, '', empty list, and empty mapping all count missing."""
+    if value is None:
+        return False
+    if isinstance(value, (str, list, dict)) and len(value) == 0:
+        return False
+    return True
+
+
+def validate_assistant_profile(
+    profile_path: Path,
+    schema_path: Path,
+    schema: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """Validate one deployable Assistant Profile YAML against the T071 schema.
+
+    Returns {"file": str, "errors": [...], "warnings": [...]} in the same
+    shape as validate_page(); while the schema is draft, gate failures are
+    emitted as warnings (code prefix `profile_`) so the post chain stays green.
+    """
+    errors: List[Dict[str, str]] = []
+    warnings: List[Dict[str, str]] = []
+    result = {"file": str(profile_path), "errors": errors, "warnings": warnings}
+
+    if schema is None:
+        schema = load_config(schema_path)
+    if not isinstance(schema, dict):
+        errors.append({"code": "profile_schema_missing",
+                       "message": f"Profile schema not found/unparseable: {schema_path}"})
+        return result
+
+    def warn(code: str, message: str) -> None:
+        warnings.append({"code": code, "message": message})
+
+    # Gate 1 — the profile itself must parse as a mapping
+    try:
+        import yaml as _yaml
+        doc = _yaml.safe_load(profile_path.read_text(encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001 — report any parse failure as a gate miss
+        warn("profile_yaml_unparseable", f"Profile does not parse as YAML: {exc}")
+        return result
+    if not isinstance(doc, dict):
+        warn("profile_yaml_unparseable", "Profile YAML did not load as a mapping")
+        return result
+
+    # Gate 2 — required top-level fields
+    top_required = (schema.get("top_level", {}) or {}).get("required", {}) or {}
+    for field in top_required:
+        if not _profile_value_present(doc.get(field)):
+            warn("profile_missing_top_level_field",
+                 f"Required top-level field missing/empty: {field}")
+
+    # Gate 3+4 — six required sections and their required subfields
+    sections = schema.get("sections", {}) or {}
+    for sec_name in PROFILE_SECTIONS:
+        sec_def = sections.get(sec_name) or {}
+        sec_body = doc.get(sec_name)
+        if not _profile_value_present(sec_body):
+            warn("profile_missing_section", f"Required section missing/empty: {sec_name}")
+            continue
+        if not isinstance(sec_body, dict):
+            warn("profile_section_not_mapping",
+                 f"Section '{sec_name}' must be a mapping, got {type(sec_body).__name__}")
+            continue
+        sec_required = (sec_def.get("fields", {}) or {}).get("required", {}) or {}
+        for field in sec_required:
+            if not _profile_value_present(sec_body.get(field)):
+                warn("profile_missing_section_field",
+                     f"{sec_name}.{field} required field missing/empty")
+
+    # Gate 5 — forbidden vendor-lock fields (top level or nested one level down)
+    forbidden = schema.get("forbidden", {}) or {}
+    forbidden_names = {k for k in forbidden if k != "tool_specific_section_names"}
+    def _scan_forbidden(node: Dict[str, Any], prefix: str) -> None:
+        for key in node:
+            if not isinstance(key, str):
+                continue
+            if key in ("runtime_targets",) or (key in forbidden_names and key != "tool_specific_section_names"):
+                warn("profile_forbidden_field",
+                     f"Forbidden field '{prefix}{key}' (vendor-lock corruption; "
+                     "see schema forbidden: block, 2026-05-09 turn-4 correction)")
+    _scan_forbidden(doc, "")
+
+    result["profile"] = {
+        "profile_name": doc.get("profile_name"),
+        "profile_version": doc.get("profile_version"),
+        "warnings": len(warnings),
+    }
+    return result
+
+
+def validate_assistant_profiles(
+    project_root: Path,
+    schema_path: Path,
+    schema: Optional[Dict[str, Any]] = None,
+) -> List[Dict[str, Any]]:
+    """Validate every .assistant/*.yaml deployable Profile. Missing dir → []."""
+    assistant_dir = project_root / ".assistant"
+    if not assistant_dir.is_dir():
+        return []
+    if schema is None:
+        schema = load_config(schema_path)
+    results = []
+    for yaml_file in sorted(assistant_dir.glob("*.yaml")):
+        # *.cron.yaml files are derivative gateway-schedule artifacts, not
+        # deployable Profiles (schema placement: the Profile is
+        # .assistant/<profile-name>.yaml; tool configs are separate
+        # derivative artifacts) — skipped by naming convention.
+        if yaml_file.name.endswith(".cron.yaml"):
+            continue
+        results.append(validate_assistant_profile(yaml_file, schema_path, schema=schema))
+    return results

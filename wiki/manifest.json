@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-30T11:41:06.066853+00:00",
+  "generated": "2026-12-30T16:14:19.202198+00:00",
   "stats": {
-    "pages": 1485,
+    "pages": 1492,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4973,
-    "tags_unique": 4840,
+    "relationships": 4980,
+    "tags_unique": 4848,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
-      "2": 134,
+      "2": 135,
       "1": 251,
       "4": 90,
       "0": 4,
@@ -8225,6 +8225,89 @@
         },
         {
           "verb": "ENABLES",
+          "target": "Pattern \u2014 Per-Project Assistant Profile"
+        }
+      ]
+    },
+    {
+      "path": "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema.md",
+      "slug": "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
+      "title": "T073 \u2014 Extend pipeline post to validate Profile schema",
+      "type": "task",
+      "domain": "backlog",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "task",
+        "T073",
+        "e024",
+        "per-project-assistant",
+        "profile-schema",
+        "validator",
+        "pipeline-post",
+        "2026-12-30",
+        "draft"
+      ],
+      "sources": [
+        {
+          "id": "e024-m002-module",
+          "type": "wiki",
+          "file": "wiki/backlog/modules/e024-m002-per-project-assistant-profile-pattern-and-schema.md",
+          "description": "Parent module E024-M002 \u2014 task delivers validator integration via pipeline post"
+        },
+        {
+          "id": "profile-schema-v1",
+          "type": "wiki",
+          "file": "wiki/config/assistant-profile-schema.yaml",
+          "description": "T071 schema (v1, draft) \u2014 validator gates are data-driven from this file"
+        },
+        {
+          "id": "t075-revalidation-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-t075-profile-revalidation.md",
+          "description": "Prior manual gate run whose verdicts (CR/PS/RGP PASS, CK v3 FAIL\u00d74) the automated validator independently reproduces"
+        },
+        {
+          "id": "t073-verification-log",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-30-t073-profile-validator-integration.md",
+          "description": "Verification run log \u2014 live post-chain evidence"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "PART OF",
+          "target": "E024-M002 \u2014 Profile Pattern + Schema"
+        },
+        {
+          "verb": "PART OF",
+          "target": "E024 \u2014 Per-Project Assistant Configurations"
+        },
+        {
+          "verb": "DEPENDS ON",
+          "target": "T071 \u2014 Profile Schema Formal Definition"
+        },
+        {
+          "verb": "ENABLES",
+          "target": "T075 \u2014 Canonical Profile Example"
+        },
+        {
+          "verb": "DEMONSTRATES BY",
+          "target": "2026-12-30 verification run log"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "T072 \u2014 Profile Template"
+        },
+        {
+          "verb": "RELATES TO",
           "target": "Pattern \u2014 Per-Project Assistant Profile"
         }
       ]
@@ -49500,6 +49583,43 @@
       ]
     },
     {
+      "path": "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe.md",
+      "slug": "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve, lane 1) \u2014 selfdef runbook family: procedure content verified live, but the alert-firing deployment context has drifted since 2026-06/07 authorship (no selfdefd unit on this host, no Prometheus server; sovereign guardian/perimeter/scheduler API hosts run instead)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "runbooks",
+        "selfdef",
+        "deployment-reality",
+        "guardian-core",
+        "prometheus",
+        "alerting",
+        "2026-12-30",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-selfdef-runbook-deployment-2026-12-30",
+          "type": "observation",
+          "file": "read-only probes 2026-12-30: systemctl list-units/is-active/cat (selfdefd, sovereign-guardian-*, sovereign-perimeter-api, sovereign-scheduler-api, sovereign-ms022-sse-quota-api, sovereign-selfdef-sync); /usr/local/bin/guardian-core header; ~/selfdef packaging/systemd + crates + alert template; ss -tln; /etc/selfdef presence",
+          "description": "Findings recorded below."
+        }
+      ],
+      "layer": 2,
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2.md",
       "slug": "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 serving plane + vault + profile catalog re-verification",
@@ -49593,6 +49713,57 @@
       "maturity": "",
       "derived_from": [],
       "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/2026-12-30-t073-profile-validator-integration.md",
+      "slug": "log/2026-12-30-t073-profile-validator-integration",
+      "title": "T073 Verification Run Log \u2014 Assistant Profile validator wired into pipeline post",
+      "type": "note",
+      "domain": "cross-domain",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "e024",
+        "t073",
+        "assistant-profile",
+        "schema-v1",
+        "validator",
+        "pipeline-post",
+        "evolution-agent",
+        "2026-12-30"
+      ],
+      "sources": [
+        {
+          "id": "t073-task",
+          "type": "wiki",
+          "file": "wiki/backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema.md",
+          "description": "The task page this log verifies (validator integration into pipeline post)."
+        },
+        {
+          "id": "t075-revalidation-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-t075-profile-revalidation.md",
+          "description": "Prior manual gate run whose verdicts the automated validator independently reproduces."
+        },
+        {
+          "id": "gate-run-2026-12-30",
+          "type": "observation",
+          "file": ".assistant/*.yaml + wiki/config/assistant-profile-schema.yaml + tools/validate.py + tools/pipeline.py",
+          "description": "Live run 2026-12-30: standalone probe + full post chain; system python3 (host has no .venv)."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "T073 profile validator integration verification"
+      ],
       "relationships": []
     },
     {
@@ -49885,13 +50056,13 @@
     {
       "path": "log/ops/BACKLOG.md",
       "slug": "log/ops/BACKLOG",
-      "title": "sovereign-os backlog analyst \u2014 2026-12-27",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-30",
       "type": "note",
       "domain": "ops",
       "status": "draft",
       "confidence": "high",
-      "created": "2026-12-27T07:00:00-0500",
-      "updated": "2026-12-27T07:00:00-0500",
+      "created": "2026-12-30T07:00:00-0500",
+      "updated": "2026-12-30T07:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "backlog",
@@ -49937,8 +50108,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T06:28:39-0500",
-      "updated": "2026-12-30T06:28:39-0500",
+      "created": "2026-12-30T11:13:40-0500",
+      "updated": "2026-12-30T11:13:40-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -49956,13 +50127,13 @@
     {
       "path": "log/ops/DIGEST.md",
       "slug": "log/ops/DIGEST",
-      "title": "Ops daily digest 2026-12-29",
+      "title": "Ops daily digest 2026-12-30",
       "type": "note",
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T08:00:00-0500",
-      "updated": "2026-12-29T08:00:00-0500",
+      "created": "2026-12-30T08:00:00-0500",
+      "updated": "2026-12-30T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50644,13 +50815,60 @@
     {
       "path": "log/ops/backlog-2026-12-27.md",
       "slug": "log/ops/backlog-2026-12-27",
-      "title": "sovereign-os backlog analyst \u2014 2026-12-27",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-30",
       "type": "note",
       "domain": "ops",
       "status": "draft",
       "confidence": "high",
-      "created": "2026-12-27T07:00:00-0500",
-      "updated": "2026-12-27T07:00:00-0500",
+      "created": "2026-12-30T07:00:00-0500",
+      "updated": "2026-12-30T07:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "backlog",
+        "analyst",
+        "sovereign-os"
+      ],
+      "sources": [
+        {
+          "id": "scan-output",
+          "type": "file",
+          "file": "/home/jfortin/.openclaw/workspace/ops/backlog_scan.py"
+        },
+        {
+          "id": "milestone-files",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "backlog/milestones/*.md"
+        },
+        {
+          "id": "git-log",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "backlog/SHIPPED.md"
+        },
+        {
+          "id": "contract-tests",
+          "type": "project",
+          "project": "sovereign-os",
+          "path": "tests/lint/test_m0*.py"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/backlog-2026-12-30.md",
+      "slug": "log/ops/backlog-2026-12-30",
+      "title": "sovereign-os backlog analyst \u2014 2026-12-30",
+      "type": "note",
+      "domain": "ops",
+      "status": "draft",
+      "confidence": "high",
+      "created": "2026-12-30T07:00:00-0500",
+      "updated": "2026-12-30T07:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "backlog",
@@ -51701,6 +51919,52 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-30T074814.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-30T074814",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T07:43:13-0500",
+      "updated": "2026-12-30T07:43:13-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-30T111414.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-30T111414",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T11:09:10-0500",
+      "updated": "2026-12-30T11:09:10-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -52356,8 +52620,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T06:28:39-0500",
-      "updated": "2026-12-30T06:28:39-0500",
+      "created": "2026-12-30T11:13:40-0500",
+      "updated": "2026-12-30T11:13:40-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52842,6 +53106,29 @@
       "confidence": "high",
       "created": "2026-12-29T08:00:00-0500",
       "updated": "2026-12-29T08:00:00-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "digest",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/digest-2026-12-30.md",
+      "slug": "log/ops/reports/digest-2026-12-30",
+      "title": "Ops daily digest 2026-12-30",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T08:00:00-0500",
+      "updated": "2026-12-30T08:00:00-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -62163,7 +62450,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-06-09",
-      "updated": "2026-06-09",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "runbook",
@@ -62178,6 +62465,13 @@
         "ips"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-deployment-reality-probe-2026-12-30",
+          "type": "note",
+          "file": "wiki/log/2026-12-30-selfdef-runbook-family-deployment-reality-probe.md",
+          "title": "Ground-truth probe 2026-12-30 \u2014 procedure content verified against selfdef HEAD 520b94dc; deployment-context drift recorded (no selfdefd unit / no Prometheus on ai-workstation)",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "selfdef-metrics-handler",
           "type": "internal",
@@ -62215,7 +62509,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-06-08",
-      "updated": "2026-06-08",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "runbook",
@@ -62230,6 +62524,13 @@
         "ips"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-deployment-reality-probe-2026-12-30",
+          "type": "note",
+          "file": "wiki/log/2026-12-30-selfdef-runbook-family-deployment-reality-probe.md",
+          "title": "Ground-truth probe 2026-12-30 \u2014 procedure content verified against selfdef HEAD 520b94dc; deployment-context drift recorded (no selfdefd unit / no Prometheus on ai-workstation)",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "selfdef-metrics-handler",
           "type": "internal",
@@ -62267,7 +62568,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-06-09",
-      "updated": "2026-06-09",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "runbook",
@@ -62282,6 +62583,13 @@
         "ips"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-deployment-reality-probe-2026-12-30",
+          "type": "note",
+          "file": "wiki/log/2026-12-30-selfdef-runbook-family-deployment-reality-probe.md",
+          "title": "Ground-truth probe 2026-12-30 \u2014 procedure content verified against selfdef HEAD 520b94dc; deployment-context drift recorded (no selfdefd unit / no Prometheus on ai-workstation)",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "selfdef-metrics-handler",
           "type": "internal",
@@ -62816,7 +63124,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-07-02",
-      "updated": "2026-07-02",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "runbook",
@@ -62832,6 +63140,13 @@
         "ips"
       ],
       "sources": [
+        {
+          "id": "note-hub-evolve-deployment-reality-probe-2026-12-30",
+          "type": "note",
+          "file": "wiki/log/2026-12-30-selfdef-runbook-family-deployment-reality-probe.md",
+          "title": "Ground-truth probe 2026-12-30 \u2014 procedure content verified against selfdef HEAD 520b94dc; deployment-context drift recorded (no selfdefd unit / no Prometheus on ai-workstation)",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "selfdef-responder",
           "type": "internal",
@@ -93447,11 +93762,11 @@
   ],
   "domains": {
     "backlog": {
-      "page_count": 127,
-      "relationship_count": 643
+      "page_count": 128,
+      "relationship_count": 650
     },
     "cross-domain": {
-      "page_count": 417,
+      "page_count": 418,
       "relationship_count": 2188
     },
     "ai-agents": {
@@ -93503,7 +93818,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 279,
+      "page_count": 280,
       "relationship_count": 108
     },
     "hardware": {
@@ -93511,11 +93826,11 @@
       "relationship_count": 3
     },
     "ops": {
-      "page_count": 17,
+      "page_count": 18,
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 116,
+      "page_count": 119,
       "relationship_count": 0
     },
     "agent-config": {
@@ -94769,6 +95084,7 @@
       "backlog/modules/e024-m003-assistant-profile-canonical-example",
       "backlog/tasks/T071-author-per-project-assistant-profile-schema-formal-definition",
       "backlog/tasks/T072-author-profile-template",
+      "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
       "decisions/01_drafts/strategic-response-to-anthropic-programmatic-credit-pool-via-per-project-assistant-profiles",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
       "patterns/01_drafts/spawn-protocol-generic-agent-sdk",
@@ -94777,6 +95093,7 @@
     "assistant-profile": [
       "backlog/epics/milestone-v2/e024-per-project-assistant-configurations-to-capture-programmatic-credit-and-enable-ecosystem-spawn",
       "log/2026-12-29-t075-profile-revalidation",
+      "log/2026-12-30-t073-profile-validator-integration",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes"
     ],
     "openclaw": [
@@ -94872,6 +95189,7 @@
       "backlog/modules/e024-m006-cross-project-profile-catalog-everywhere-integration",
       "backlog/tasks/T071-author-per-project-assistant-profile-schema-formal-definition",
       "backlog/tasks/T072-author-profile-template",
+      "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
       "backlog/tasks/T075-author-assistant-profile-canonical-example",
       "backlog/tasks/T078-author-spawn-protocol-generic-agent-sdk",
       "decisions/01_drafts/strategic-response-to-anthropic-programmatic-credit-pool-via-per-project-assistant-profiles",
@@ -96388,6 +96706,7 @@
       "log/ops/backlog-2026-12-24",
       "log/ops/backlog-2026-12-25",
       "log/ops/backlog-2026-12-27",
+      "log/ops/backlog-2026-12-30",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -96885,6 +97204,7 @@
     "prometheus": [
       "backlog/modules/e011-m005-routing-metric-and-review-ritual",
       "backlog/tasks/T027-verify-metrics-capture-k2-6-backends",
+      "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
       "runbooks/federated-destructive-action-refused",
       "runbooks/m060-mirror-export-publish-anomalies",
       "runbooks/metrics-correlator-lag",
@@ -97010,6 +97330,7 @@
     ],
     "profile-schema": [
       "backlog/modules/e024-m002-per-project-assistant-profile-pattern-and-schema",
+      "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
       "sources/cross-domain/src-2026-05-16-sovereign-os-arc-opening-directive-and-plan"
     ],
     "pattern": [
@@ -97452,6 +97773,7 @@
       "log/ops/backlog-2026-12-24",
       "log/ops/backlog-2026-12-25",
       "log/ops/backlog-2026-12-27",
+      "log/ops/backlog-2026-12-30",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -97568,6 +97890,7 @@
       "backlog/tasks/T070-design-adapter-training-datasets",
       "backlog/tasks/T071-author-per-project-assistant-profile-schema-formal-definition",
       "backlog/tasks/T072-author-profile-template",
+      "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
       "backlog/tasks/T075-author-assistant-profile-canonical-example",
       "backlog/tasks/T078-author-spawn-protocol-generic-agent-sdk",
       "decisions/02_validated/methodology/when-to-use-milestone-vs-epic-vs-module-vs-task",
@@ -97868,8 +98191,10 @@
     ],
     "e024": [
       "backlog/tasks/T072-author-profile-template",
+      "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
       "log/2026-12-29-t072-profile-template-delivery",
       "log/2026-12-29-t075-profile-revalidation",
+      "log/2026-12-30-t073-profile-validator-integration",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-2-hermes-clarification-frontier-pulling-classify-existing-approaches",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-3-sdd-skills-context-hooks-harness-unification-call",
       "sources/cross-domain/src-2026-05-09-operator-directive-turn-8-common-cross-project-cursor-state-surface"
@@ -97905,6 +98230,28 @@
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
+    ],
+    "T073": [
+      "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema"
+    ],
+    "validator": [
+      "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
+      "log/2026-12-30-t073-profile-validator-integration"
+    ],
+    "pipeline-post": [
+      "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
+      "log/2026-12-30-t073-profile-validator-integration"
+    ],
+    "2026-12-30": [
+      "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
+      "log/2026-12-30-artifact-path-verification-carrier-probe",
+      "log/2026-12-30-declarations-principle-cluster-probe",
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
+      "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
+      "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
+      "log/2026-12-30-structural-compliance-carrier-probe",
+      "log/2026-12-30-t073-profile-validator-integration"
     ],
     "T075": [
       "backlog/tasks/T075-author-assistant-profile-canonical-example"
@@ -98310,6 +98657,7 @@
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
       "log/2026-12-27-adapters-never-raise-carrier-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
+      "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
       "patterns/01_drafts/ms5a-state-journal-vs-enforcement-layer-separation",
       "patterns/01_drafts/paired-enforcement-primitive-five-milestone-architecture",
       "runbooks/federated-destructive-action-refused",
@@ -100762,8 +101110,10 @@
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
+      "log/2026-12-30-t073-profile-validator-integration",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -107361,8 +107711,10 @@
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
       "log/2026-12-30-structural-compliance-carrier-probe",
+      "log/2026-12-30-t073-profile-validator-integration",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -107451,8 +107803,10 @@
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe",
+      "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe",
       "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
-      "log/2026-12-30-structural-compliance-carrier-probe"
+      "log/2026-12-30-structural-compliance-carrier-probe",
+      "log/2026-12-30-t073-profile-validator-integration"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -108065,7 +108419,8 @@
       "log/2026-12-29-t075-profile-revalidation"
     ],
     "schema-v1": [
-      "log/2026-12-29-t075-profile-revalidation"
+      "log/2026-12-29-t075-profile-revalidation",
+      "log/2026-12-30-t073-profile-validator-integration"
     ],
     "gate-validation": [
       "log/2026-12-29-t075-profile-revalidation"
@@ -108094,14 +108449,6 @@
     "observe-fix-verify": [
       "log/2026-12-30-artifact-path-verification-carrier-probe"
     ],
-    "2026-12-30": [
-      "log/2026-12-30-artifact-path-verification-carrier-probe",
-      "log/2026-12-30-declarations-principle-cluster-probe",
-      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
-      "log/2026-12-30-schema-aspirationalism-carrier-probe",
-      "log/2026-12-30-serving-plane-muse-glimmer-stability-probe-2",
-      "log/2026-12-30-structural-compliance-carrier-probe"
-    ],
     "cluster-convergence": [
       "log/2026-12-30-declarations-principle-cluster-probe"
     ],
@@ -108113,6 +108460,21 @@
     ],
     "idle-keeper": [
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
+    ],
+    "runbooks": [
+      "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe"
+    ],
+    "deployment-reality": [
+      "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe"
+    ],
+    "guardian-core": [
+      "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe"
+    ],
+    "alerting": [
+      "log/2026-12-30-selfdef-runbook-family-deployment-reality-probe"
+    ],
+    "t073": [
+      "log/2026-12-30-t073-profile-validator-integration"
     ],
     "archived": [
       "log/archived/agent-directive-original"
@@ -108139,7 +108501,8 @@
       "log/ops/backlog-2026-12-23",
       "log/ops/backlog-2026-12-24",
       "log/ops/backlog-2026-12-25",
-      "log/ops/backlog-2026-12-27"
+      "log/ops/backlog-2026-12-27",
+      "log/ops/backlog-2026-12-30"
     ],
     "ops": [
       "log/ops/DASHBOARD",
@@ -108188,6 +108551,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-25T160751",
       "log/ops/reports/ALERT-cleared-2026-12-25T162253",
       "log/ops/reports/ALERT-cleared-2026-12-25T175706",
+      "log/ops/reports/ALERT-cleared-2026-12-30T074814",
+      "log/ops/reports/ALERT-cleared-2026-12-30T111414",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -108237,6 +108602,7 @@
       "log/ops/reports/digest-2026-12-27",
       "log/ops/reports/digest-2026-12-28",
       "log/ops/reports/digest-2026-12-29",
+      "log/ops/reports/digest-2026-12-30",
       "log/ops/upkeep-2026-12-03",
       "log/ops/upkeep-2026-12-05",
       "log/ops/upkeep-2026-12-07",
@@ -108337,6 +108703,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-25T160751",
       "log/ops/reports/ALERT-cleared-2026-12-25T162253",
       "log/ops/reports/ALERT-cleared-2026-12-25T175706",
+      "log/ops/reports/ALERT-cleared-2026-12-30T074814",
+      "log/ops/reports/ALERT-cleared-2026-12-30T111414",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -108385,7 +108753,8 @@
       "log/ops/reports/digest-2026-12-26",
       "log/ops/reports/digest-2026-12-27",
       "log/ops/reports/digest-2026-12-28",
-      "log/ops/reports/digest-2026-12-29"
+      "log/ops/reports/digest-2026-12-29",
+      "log/ops/reports/digest-2026-12-30"
     ],
     "digest": [
       "log/ops/DIGEST",
@@ -108409,7 +108778,8 @@
       "log/ops/reports/digest-2026-12-26",
       "log/ops/reports/digest-2026-12-27",
       "log/ops/reports/digest-2026-12-28",
-      "log/ops/reports/digest-2026-12-29"
+      "log/ops/reports/digest-2026-12-29",
+      "log/ops/reports/digest-2026-12-30"
     ],
     "shipped-tracker": [
       "log/ops/backlog-2026-12-09",
@@ -108494,6 +108864,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-25T160751",
       "log/ops/reports/ALERT-cleared-2026-12-25T162253",
       "log/ops/reports/ALERT-cleared-2026-12-25T175706",
+      "log/ops/reports/ALERT-cleared-2026-12-30T074814",
+      "log/ops/reports/ALERT-cleared-2026-12-30T111414",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
@@ -116338,6 +116710,12 @@
       ]
     },
     {
+      "target": "2026-12-30 verification run log",
+      "referenced_by": [
+        "T073 \u2014 Extend pipeline post to validate Profile schema"
+      ]
+    },
+    {
       "target": "21",
       "referenced_by": [
         "E107 \u2014 Weaver State Fabric"
@@ -117364,6 +117742,7 @@
         "E024-M003 \u2014 this project Second-Brain Assistant Profile (the canonical tailored example)",
         "E024-M004 \u2014 Spawn Protocols per Runtime (the bridge layer: Profile \u2192 running Assistant on Multica / OpenClaw / Hermes / Claude Code CLI / generic Agent SDK)",
         "E024-M006 \u2014 this-project Meta-Layer for Per-Project Profiles (standards \u00b7 model \u00b7 integration \u00b7 super-model) \u2014 the unique this project contribution; sister projects author their OWN Profiles consuming this meta-layer",
+        "T073 \u2014 Extend pipeline post to validate Profile schema",
         "Decision \u2014 Strategic response to Anthropic Programmatic Credit Pool (2026-06-15): adopt per-project Assistant Profiles as the value-capture mechanism for the $200/month Max 20x credit"
       ]
     },
@@ -117385,7 +117764,8 @@
         "E024-M003 \u2014 this project Second-Brain Assistant Profile (the canonical tailored example)",
         "E024-M004 \u2014 Spawn Protocols per Runtime (the bridge layer: Profile \u2192 running Assistant on Multica / OpenClaw / Hermes / Claude Code CLI / generic Agent SDK)",
         "T071 \u2014 Author Per-Project Assistant Profile schema formal definition (YAML schema for the 6 sections)",
-        "T072 \u2014 Author profile template at wiki/config/templates/assistant-profile.yaml.template"
+        "T072 \u2014 Author profile template at wiki/config/templates/assistant-profile.yaml.template",
+        "T073 \u2014 Extend pipeline post to validate Profile schema"
       ]
     },
     {
@@ -121099,9 +121479,21 @@
       ]
     },
     {
+      "target": "T071 \u2014 Profile Schema Formal Definition",
+      "referenced_by": [
+        "T073 \u2014 Extend pipeline post to validate Profile schema"
+      ]
+    },
+    {
       "target": "T072",
       "referenced_by": [
         "T071 \u2014 Author Per-Project Assistant Profile schema formal definition (YAML schema for the 6 sections)"
+      ]
+    },
+    {
+      "target": "T072 \u2014 Profile Template",
+      "referenced_by": [
+        "T073 \u2014 Extend pipeline post to validate Profile schema"
       ]
     },
     {
@@ -121120,6 +121512,12 @@
       "target": "T075 \u2014 Author this project Second-Brain Assistant Profile",
       "referenced_by": [
         "Ground-truth re-validation 2026-12-29 \u2014 T075 reconciliation: four live .assistant/ Profiles re-gated against schema v1 (CR/PS/RGP PASS, CK FAILS same 4 gates); canonical example = existing fourfold, not a fifth profile"
+      ]
+    },
+    {
+      "target": "T075 \u2014 Canonical Profile Example",
+      "referenced_by": [
+        "T073 \u2014 Extend pipeline post to validate Profile schema"
       ]
     },
     {

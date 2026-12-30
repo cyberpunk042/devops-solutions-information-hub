@@ -48,7 +48,7 @@ from tools.common import (
 )
 from tools.ingest import ingest_url, list_raw
 from tools.manifest import build_manifest
-from tools.validate import validate_page
+from tools.validate import validate_page, validate_assistant_profiles
 from tools.lint import lint_wiki, LintConfig
 from tools.integrations import obsidian, notebooklm, status_report as integrations_status
 
@@ -118,6 +118,23 @@ def run_validate(wiki_dir: Path, schema_path: Path) -> Dict[str, Any]:
             details.append(result)
         all_errors += len(errors)
         all_warnings += len(warnings)
+
+    # T073 (E024-M002): validate deployable Assistant Profiles in .assistant/*.yaml
+    # against wiki/config/assistant-profile-schema.yaml. While the schema is
+    # draft, gate failures surface as warnings (never post-chain errors) — the
+    # schema's own versioning policy makes promotion operator-territory.
+    assistant_schema_path = wiki_dir / "config" / "assistant-profile-schema.yaml"
+    if assistant_schema_path.exists():
+        profile_schema = load_config(assistant_schema_path)
+        wiki_root = wiki_dir.parent
+        for presult in validate_assistant_profiles(wiki_root, assistant_schema_path,
+                                                   schema=profile_schema):
+            errors = presult.get("errors", [])
+            warnings = presult.get("warnings", [])
+            if errors or warnings:
+                details.append(presult)
+            all_errors += len(errors)
+            all_warnings += len(warnings)
 
     return {"errors": all_errors, "warnings": all_warnings, "details": details}
 

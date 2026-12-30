@@ -40,8 +40,19 @@ Foundational module of E024 that finalizes the Per-Project Assistant Profile pat
 |------|-------|-----------|----------|--------|
 | T071 | Author Profile schema formal definition (YAML schema for the 6 sections) | 40% | 0% | draft |
 | T072 | Author profile template at `wiki/config/templates/assistant-profile.md` | 20% | 0% | draft |
-| T073 | Extend `pipeline post` to validate Profile schema | 10% | 0% | draft |
+| T073 | Extend `pipeline post` to validate Profile schema | 90% | 75% | draft |
 | T074 | Document schema versioning policy + migration path | 10% | 0% | draft |
+
+> [!note] **2026-12-30 layered update (evolution-agent, unattended, lane 3)** —
+> T073 implemented: `pipeline post` now validates `.assistant/*.yaml` Profiles
+> against the T071 schema (data-driven gates; warnings-not-errors while the
+> schema is `draft`; automated verdicts reproduce the manual 2026-12-23/29 gate
+> runs). Task page created at
+> [[T073-extend-pipeline-post-to-validate-profile-schema|T073]] (the module
+> table previously referenced T073 with no task page); evidence log
+> [[2026-12-30-t073-profile-validator-integration|T073 verification run log]].
+> T073 status stays `draft` — operator review owns promotion and the
+> schema-drift flip-to-blocking decision.
 
 ## Dependencies
 

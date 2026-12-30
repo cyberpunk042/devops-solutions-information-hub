@@ -43,6 +43,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-07T19:35:00-0500 | [sovereign-os upkeep 2026-12-07](ops/upkeep-2026-12-07.md) | note | `ops`, `upkeep`, `sovereign-os` |
 | 2026-12-05T09:00:00-0500 | [sovereign-os upkeep 2026-12-05](ops/upkeep-2026-12-05.md) | note | `ops`, `upkeep`, `sovereign-os` |
 | 2026-12-03T15:20:00-0500 | [sovereign-os upkeep 2026-12-03](ops/upkeep-2026-12-03.md) | note | `ops`, `upkeep`, `sovereign-os` |
+| 2026-12-30T08:00:00-0500 | [Ops daily digest 2026-12-30](ops/reports/digest-2026-12-30.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-29T08:00:00-0500 | [Ops daily digest 2026-12-29](ops/reports/digest-2026-12-29.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-28T08:00:00-0500 | [Ops daily digest 2026-12-28](ops/reports/digest-2026-12-28.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-27T08:00:00-0500 | [Ops daily digest 2026-12-27](ops/reports/digest-2026-12-27.md) | note | `ops`, `digest`, `sovereign` |
@@ -64,7 +65,7 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11T08:00:00-0500 | [Ops daily digest 2026-12-11](ops/reports/digest-2026-12-11.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-10T08:00:00-0500 | [Ops daily digest 2026-12-10](ops/reports/digest-2026-12-10.md) | note | `ops`, `digest`, `sovereign` |
 | 2026-12-09T12:57:07-0500 | [Ops daily digest 2026-12-09](ops/reports/digest-2026-12-09.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-30T06:28:39-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-30.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-30T11:13:40-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-30.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-29T23:58:39-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-29.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-28T23:58:39-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-28.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-27T23:58:38-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-27.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
@@ -92,6 +93,8 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-05T23:50:56-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-05.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-04T23:50:53-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-04.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
 | 2026-12-03T23:50:51-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/reports/dashboard-2026-12-03.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-30T11:09:10-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-30T111414.md) | note | `ops`, `alert`, `sovereign` |
+| 2026-12-30T07:43:13-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-30T074814.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-25T17:52:06-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-25T175706.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-25T16:17:52-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-25T162253.md) | note | `ops`, `alert`, `sovereign` |
 | 2026-12-25T16:02:50-0500 | [ACTIVE ALERT](ops/reports/ALERT-cleared-2026-12-25T160751.md) | note | `ops`, `alert`, `sovereign` |
@@ -136,7 +139,8 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-05T00:00:52-0500 | [Health log 2026-12-05](ops/health-2026-12-05.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-04T00:00:50-0500 | [Health log 2026-12-04](ops/health-2026-12-04.md) | note | `ops`, `healthwatch`, `sovereign` |
 | 2026-12-03T15:03:00-0500 | [Health log 2026-12-03](ops/health-2026-12-03.md) | note | `ops`, `healthwatch`, `sovereign` |
-| 2026-12-27T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-27](ops/backlog-2026-12-27.md) | note | `backlog`, `analyst`, `sovereign-os` |
+| 2026-12-30T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-30](ops/backlog-2026-12-30.md) | note | `backlog`, `analyst`, `sovereign-os` |
+| 2026-12-30T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-30](ops/backlog-2026-12-27.md) | note | `backlog`, `analyst`, `sovereign-os` |
 | 2026-12-25T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-25](ops/backlog-2026-12-25.md) | note | `backlog`, `analyst`, `sovereign-os`, `dflash` |
 | 2026-12-25T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-25](ops/backlog-2026-12-24.md) | note | `backlog`, `analyst`, `sovereign-os`, `dflash` |
 | 2026-12-23T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-23](ops/backlog-2026-12-23.md) | note | `backlog`, `analyst`, `sovereign-os`, `dflash` |
@@ -152,9 +156,9 @@ Operator directives, session summaries, and task completion notes.
 | 2026-12-11 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-11.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-10 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-10.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
 | 2026-12-09 | [Backlog analyst report — candidates for SHIPPED.md](ops/backlog-2026-12-09.md) | note | `backlog`, `shipped-tracker`, `candidate-audit` |
-| 2026-12-29T08:00:00-0500 | [Ops daily digest 2026-12-29](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
-| 2026-12-30T06:28:39-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
-| 2026-12-27T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-27](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os` |
+| 2026-12-30T08:00:00-0500 | [Ops daily digest 2026-12-30](ops/DIGEST.md) | note | `ops`, `digest`, `sovereign` |
+| 2026-12-30T11:13:40-0500 | [Sovereign AI Powerhouse — Live Dashboard](ops/DASHBOARD.md) | note | `ops`, `dashboard`, `sovereign`, `backlog` |
+| 2026-12-30T07:00:00-0500 | [sovereign-os backlog analyst — 2026-12-30](ops/BACKLOG.md) | note | `backlog`, `analyst`, `sovereign-os` |
 | 2026-04-18 | [OpenFleet identity profile — AGENTS.md Layer-1 upgrade completed 2026-04-17 (was 'candidate')](openfleet-identity-profile-agents-md-layer-1-upgrade-compl.md) | session | `contributed`, `correction` |
 | 2026-04-12 | [Obsidian Links Failing](obsidian-links-failing.md) | directive | `obsidian`, `wikilinks`, `resolution` |
 | 2026-04-17 | [Gateway identity parser fragility + forwarder contribute-target bug (2026-04-17)](gateway-identity-parser-fragility-forwarder-contribute-tar.md) | session | `contributed`, `remark` |
@@ -165,8 +169,10 @@ Operator directives, session summaries, and task completion notes.
 | 2026-04-17 | [AICP Stage 3 hardware unlocked 2026-04-17 — 19GB VRAM dual-GPU](aicp-stage-3-hardware-unlocked-2026-04-17-19gb-vram-dual-g.md) | session | `contributed`, `remark` |
 | 2026-04-17 | [AICP identity-profile.md needs reconciliation per consumer-property doctrine + outdated facts](aicp-identity-profile.md-needs-reconciliation-per-consumer-p.md) | session | `contributed`, `correction` |
 | 2026-04-18 | [5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)](5-candidate-behavioral-failure-detection-rules-from-openflee.md) | session | `contributed`, `remark` |
+| 2026-12-30 | [T073 Verification Run Log — Assistant Profile validator wired into pipeline post](2026-12-30-t073-profile-validator-integration.md) | completion | `evidence-log`, `ground-truth`, `e024`, `t073`, `assistant-profile`, `schema-v1`, `validator`, `pipeline-post`, `evolution-agent`, `2026-12-30` |
 | 2026-12-30 | [Ground-truth probe 2026-12-30 (hub-evolve) — Lesson: Structural Compliance Is Not Operational Compliance — thesis HOLDS (carrier rotation, not decay) and the prescribed fix is live in the hub's OWN tooling 9 days after the lesson was written: gateway.py gained query_compliance_operational in cda88ce (2026-04-25), 'compliance --operational' passes 3/3 today, and the structural Tier-3 evolve.py stub has grown into the hub's real 1595-line evolution engine; origin carrier OpenArms frozen historical per sacrosanct 2026-12-21 deprecation directive (~/openarms absent)](2026-12-30-structural-compliance-carrier-probe.md) | note | `evidence-log`, `ground-truth`, `compliance`, `structural`, `operational`, `gateway`, `carrier-status`, `openarms-deprecation`, `read-only`, `2026-12-30`, `evolution-agent` |
 | 2026-12-30 | [Ground-truth probe 2026-12-30 (hub-evolve) — serving plane + vault + profile catalog re-verification](2026-12-30-serving-plane-muse-glimmer-stability-probe-2.md) | note | `evidence-log`, `ground-truth`, `sovereign-os`, `serving-plane`, `2026-12-30`, `evolution-agent` |
+| 2026-12-30 | [Ground-truth probe 2026-12-30 (hub-evolve, lane 1) — selfdef runbook family: procedure content verified live, but the alert-firing deployment context has drifted since 2026-06/07 authorship (no selfdefd unit on this host, no Prometheus server; sovereign guardian/perimeter/scheduler API hosts run instead)](2026-12-30-selfdef-runbook-family-deployment-reality-probe.md) | note | `evidence-log`, `ground-truth`, `runbooks`, `selfdef`, `deployment-reality`, `guardian-core`, `prometheus`, `alerting`, `2026-12-30`, `evolution-agent` |
 | 2026-12-30 | [Ground-truth probe 2026-12-30 (hub-evolve) — Lesson: Schema aspirationalism — thesis was RETROACTIVELY RESOLVED on the hub itself 8 days after it was written (validator wiring landed 2026-04-24 in bcc7d08), but the originating evidence base is now frozen-unverifiable: the carrier project OpenArms is deprecated (sacrosanct 2026-12-21 directive, verbatim quoted) and ~/openarms is absent; the prescribed remedy is the live, enforced standard the hub now runs by default](2026-12-30-schema-aspirationalism-carrier-probe.md) | note | `evidence-log`, `ground-truth`, `schema`, `validation`, `aspirational`, `false-confidence`, `carrier-status`, `openarms-deprecation`, `read-only`, `2026-12-30`, `evolution-agent` |
 | 2026-12-30 | [Ground-truth probe 2026-12-30 (hub-evolve) — sovereign-os box now runs a sixth serving surface: Ollama 0.40.25 as enabled systemd service (:11434, CUDA-pinned to the RTX 4090) holding qwen2.5:14b (Q4_K_M, 8.4 GB) pulled 2026-12-24 — idle since, unbound by any orchestration profile; hub previously tracked Ollama only as Cloud pricing and AICP-rejected runtime](2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe.md) | note | `evidence-log`, `ground-truth`, `ollama`, `serving-plane`, `qwen2.5`, `rtx-4090`, `idle-keeper`, `2026-12-30`, `evolution-agent` |
 | 2026-12-30 | [Ground-truth probe 2026-12-30 (hub-evolve) — Four-Project Ecosystem: WSL2/dual-machine claims and the OpenArms row are frozen-unverifiable; the live anchors are sovereign-os + selfdef on native Debian](2026-12-30-four-project-ecosystem-wsl-carrier-probe.md) | note | `log`, `probe`, `evidence`, `ecosystem`, `four-project-ecosystem`, `hub-evolve` |
