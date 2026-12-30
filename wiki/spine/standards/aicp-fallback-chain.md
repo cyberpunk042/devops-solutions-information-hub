@@ -11,8 +11,13 @@ status: draft
 confidence: high
 maturity: seed
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 sources:
+  - id: aicp-ground-truth-probe-2026-12-30
+    type: log
+    file: wiki/log/2026-12-30-aicp-fallback-chain-live-repo-reverification.md
+    title: "Ground-truth re-verification against live aicp git-remote HEAD 50f47ac (2026-04-27): breaker code matches design; config drifted (k2_6_local threshold 1->3, new rlm_local backend, profile-varied failover chains)"
+    ingested: 2026-12-30
   - id: e011-m004-circuit-breakers-and-fallback-chain
     type: wiki
     file: wiki/backlog/modules/e011-m004-circuit-breakers-and-fallback-chain.md
@@ -53,6 +58,23 @@ tags: [standard, spine, aicp, fallback-chain, circuit-breaker, failover, reliabi
 > [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current
 > models & active profile (2026-12)]] — this standard governs the AICP
 > orchestration layer, not the sovereign-os gateway tiers.
+>
+> [!success] Live re-verification — 2026-12-30 (hub-evolve, lane-1 stale-knowledge refresh)
+> Re-checked against the live aicp git-remote (shallow clone of
+> `github.com/cyberpunk042/devops-expert-local-ai`, HEAD `50f47ac`, dated
+> 2026-04-27 — the repo's last commit): **the breaker code matches this
+> standard** (CLOSED/OPEN/HALF_OPEN, `build_breakers()` with `per_backend`
+> deep-merge overrides — E011-M004/T024 shipped as specified), but **the config
+> drifted since authoring** on three points, corrected inline below with dated
+> banners (nothing superseded — adding ≠ discarding): (1) `k2_6_local`
+> failure_threshold is **3, not 1** ("llama.cpp cold-start can appear to fail;
+> retry before opening"); (2) a **`rlm_local`** backend (Recursive Language
+> Model, added in HEAD) carries its own breaker entry (threshold 3 / 15 s);
+> (3) the failover chain is **profile-varied**, not one 5-tier chain — 9
+> shipped profiles in `config/profiles/`, and `k2_6_local` is
+> sovereignty-fallback-only (0.045–0.10 tok/s measured on Tier 0 hardware,
+> 2026-04-24), deliberately OUT of the default chain. Evidence log:
+> [[2026-12-30-aicp-fallback-chain-live-repo-reverification|live-repo re-verification log]].
 
 ## Summary
 
@@ -98,7 +120,7 @@ router consumes.
 | # | Backend | Role | Expected latency | Cost ratio | Failure semantics |
 |---|---------|------|------------------|-----------|-------------------|
 | 1 | `local` | LocalAI routine ops (Think/Edit light) | ~1–5 s | $0 | Process up/down; fast fail, fast recovery |
-| 2 | `k2_6_local` | KTransformers local K2.6 (batch-frontier) | ~30–120 s | $0 | TCP-refused if not warm — one fail = broken |
+| 2 | `k2_6_local` | KTransformers local K2.6 (batch-frontier) | ~30–120 s | $0 | TCP-refused if not warm — ~~one fail = broken~~ **2026-12-30 correction: live config sets threshold 3** (llama.cpp cold-start tolerance) and this tier is sovereignty-fallback-only, out of default chains |
 | 3 | `k2_6_openrouter` | K2.6 via OpenRouter — **default for agentic/coding** | ~5–30 s | ~1/20th of Opus | Transient network hiccups common |
 | 4 | `openrouter` | Classic Opus/GPT via OpenRouter | ~5–30 s | High | Same transport as tier 3, different upstream |
 | 5 | `claude` | Anthropic-direct — hard-gated last resort | ~5–30 s | Highest | Open prematurely only when everything else failed |
@@ -129,6 +151,16 @@ flowchart TD
 > The full `failover_chain` order is the tier-1→5 list above; lighter bands
 > enter at `local` and fall through the same way.
 
+> [!note] 2026-12-30 live-repo correction: chains are **per-profile**, not global.
+> Live `config/profiles/` (HEAD `50f47ac`) ships 9 profiles with varied
+> `failover_chain` orderings — e.g. `default`/`thorough`/`dual-gpu`:
+> `[local, fleet, k2_6_openrouter, openrouter, claude]`; `fast`/`code-review`:
+> `[local, openrouter, claude]`; `offline`/`fleet-light`: `[local, fleet]`.
+> `fleet` is a special aggregated backend absent from the design table above.
+> `k2_6_local` is sovereignty-fallback-only (measured 0.045–0.10 tok/s on
+> Tier 0, 2026-04-24) and is deliberately NOT in the default chain — opt-in
+> via `--backend k2_6_local`.
+
 ### Breaker states and transitions
 
 | State | Meaning | Entry condition | Exit |
@@ -142,8 +174,16 @@ flowchart TD
 | Backend | `failure_threshold` | `recovery_timeout` | Why |
 |---------|--------------------:|-------------------:|-----|
 | global default | 3 | 30 s | Fallback for any tier without an override |
+
+> [!note] 2026-12-30 live-config correction: the table below records the
+> E011-M004 **design** values. The shipped `config/default.yaml` (HEAD
+> `50f47ac`) now differs in two cells: `k2_6_local` failure_threshold is **3**
+> (design said 1 — "llama.cpp cold-start can appear to fail; retry before
+> opening"), and `rlm_local` (3 / 15 s) was added after design. Design
+> rationale is retained; live config is authoritative for runtime behavior.
 | `local` | 2 | 10 s | Local should recover fast; fail fast |
 | `k2_6_local` | 1 | 15 s | `is_available()` TCP probe already filtered; one fail = broken, and warm-up is cheap to re-attempt |
+| `rlm_local` | 3 | 15 s | **2026-12-30 addition (live config):** Recursive Language Model backend added in HEAD `50f47ac`; llama.cpp restarts tolerated |
 | `k2_6_openrouter` | 3 | 30 s | Transient network hiccups common on the paid route |
 | `openrouter` | 3 | 30 s | Same transport, same tolerance |
 | `claude` | 5 | 120 s | Last-resort; avoid opening prematurely — it must stay reachable |
@@ -206,6 +246,7 @@ fall-through event, not an exception. Operationally, OPEN on tier N means:
 - PART OF: [[E011-routing-integration-aicp-tiers|E011 — Routing Integration (AICP Tiers Updated for K2.6 + Local Stack)]]
 - PART OF: [[e011-m004-circuit-breakers-and-fallback-chain|E011 M004 — Circuit Breakers and Fallback Chain]]
 - DERIVED FROM: [[T026-document-aicp-fallback-chain-standard|T026 — Document AICP Fallback Chain as Standard Page]]
+- VERIFIED BY: [[2026-12-30-aicp-fallback-chain-live-repo-reverification|Live aicp git-remote re-verification (2026-12-30)]]
 - RELATES TO: [[T023-add-per-backend-circuit-breaker-config|T023 — Per-Backend circuit_breaker Config]]
 - RELATES TO: [[T024-extend-build-breakers-for-per-backend-overrides|T024 — Extend build_breakers() for per_backend Overrides]]
 - FEEDS INTO: [[e011-m005-routing-metric-and-review-ritual|E011 M005 — Routing-Split Metric and Weekly Review Ritual]]
@@ -219,6 +260,7 @@ fall-through event, not an exception. Operationally, OPEN on tier N means:
 [[E011-routing-integration-aicp-tiers|E011 — Routing Integration (AICP Tiers Updated for K2.6 + Local Stack)]]
 [[E011 M004 — Circuit Breakers and Fallback Chain]]
 [[T026-document-aicp-fallback-chain-standard|T026 — Document AICP Fallback Chain as Standard Page]]
+[[Live aicp git-remote re-verification (2026-12-30)]]
 [[T023 — Per-Backend circuit_breaker Config]]
 [[T024 — Extend build_breakers() for per_backend Overrides]]
 [[e011-m005-routing-metric-and-review-ritual|E011 M005 — Routing-Split Metric and Weekly Review Ritual]]
@@ -227,3 +269,4 @@ fall-through event, not an exception. Operationally, OPEN on tier N means:
 [[reference-sovereign-os-current-model-profile-2026-12|Sovereign-OS current models & active profile (2026-12)]]
 [[aicp|AICP]]
 [[routing-review-ritual|AICP Routing Review Ritual — Weekly Routing-Split Review Standard]]
+[[2026-12-30-aicp-fallback-chain-live-repo-reverification|Ground-truth probe 2026-12-30 (hub-evolve, lane 1) — aicp-fallback-chain standard re-verified against live git-remote HEAD 50f47ac: breaker code matches design; shipped config drifted (k2_6_local threshold 1→3, rlm_local added, failover chains are per-profile)]]
