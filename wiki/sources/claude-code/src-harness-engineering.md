@@ -81,3 +81,4 @@ Harness engineering is the practice of building structured control systems aroun
 [[cli-tools-beat-mcp-for-token-efficiency|CLI Tools Beat MCP for Token Efficiency]]
 [[context-management-is-primary-productivity-lever|Context Management Is the Primary LLM Productivity Lever]]
 [[mcp-vs-cli-for-tool-integration|Decision — MCP vs CLI for Tool Integration]]
+[[src-effective-harnesses-for-long-running-agents-anthropic|Synthesis — Effective harnesses for long-running agents — Anthropic Engineering]]

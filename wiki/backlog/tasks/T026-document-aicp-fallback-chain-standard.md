@@ -105,3 +105,4 @@ python3 -m tools.pipeline post
 [[e011-m004-circuit-breakers-and-fallback-chain|e011-m004-circuit-breakers-and-fallback-chain]]
 [[E011-routing-integration-aicp-tiers|E011-routing-integration-aicp-tiers]]
 [[aicp-fallback-chain|AICP Fallback Chain — The 5-Tier Backend Cascade Standard]]
+[[2026-12-30-aicp-fallback-chain-live-repo-reverification|Ground-truth probe 2026-12-30 (hub-evolve, lane 1) — aicp-fallback-chain standard re-verified against live git-remote HEAD 50f47ac: breaker code matches design; shipped config drifted (k2_6_local threshold 1→3, rlm_local added, failover chains are per-profile)]]

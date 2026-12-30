@@ -6,7 +6,7 @@ status: synthesized
 confidence: high
 maturity: seed
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-12-30
 sources:
   - id: effective-harnesses-for-long-running-agents-anthropic
     type: article
@@ -23,15 +23,16 @@ tags:
   - incremental-progress
   - environment-scaffolding
 relationships:
-  - verb: enables
+  - verb: ENABLES
     targets:
-      - Claude Agent SDK
-      - Long-Context Engineering
-      - Agent Skills
-  - verb: complements
+      - "[[harness-engineering|Harness Engineering]]"
+  - verb: COMPLEMENTS
     targets:
-      - Meta-Harness
-      - Recursive Language Models
+      - "[[src-building-claude-code-harness-engineering|Synthesis — Claude Code Harness Engineering]]"
+  - verb: RELATES TO
+    targets:
+      - "[[agent-orchestration-patterns|Agent Orchestration Patterns]]"
+      - "[[claude-code-context-management|Claude Code Context Management]]"
 ---
 
 # Effective harnesses for long-running agents
@@ -62,12 +63,15 @@ This research led to the harness pattern used in the Claude Agent SDK for reliab
 
 4. **Session onboarding matters** — Each coding agent should run a basic verification script before starting new work to catch undocumented bugs introduced by previous sessions.
 
+> [!note] Layered update — 2026-12-30 (evolution-agent, cross-link closure)
+> The relationship list below previously used placeholder `[[wikilink:...]]` targets that matched no pages in this vault. Per the hub's cross-link doctrine they are replaced with real vault links (adding ≠ discarding — the placeholder intent is preserved in each annotation). The source's own subject (the Claude Agent SDK harness) has no dedicated page; that is recorded, not invented.
+
 ## Relationships
 
-- [[wikilink:ai-agents]] — This page belongs to the AI agents domain
-- [[wikilink:agent-design-patterns]] — Contains patterns for building reliable, multi-session agents
-- [[wikilink:long-context-reasoning]] — Addresses challenges of working across limited context windows
-- [[wikilink:claude-agent-sdk]] — The harness described here is used in the Claude Agent SDK
+- FEEDS INTO: [[harness-engineering|Harness Engineering]] — the initializer-agent + coding-agent two-part pattern is the long-running-agent evidence underpinning the page's convergence thesis; the page's own 2026-12-23 dated update predates this link
+- RELATES TO: [[agent-orchestration-patterns|Agent Orchestration Patterns]] — the JSON feature-list + progress-file handoff is a concrete cross-session orchestration artifact; the "declaring victory too early" failure mode is the orchestration anti-pattern the patterns page names structurally
+- RELATES TO: [[claude-code-context-management|Claude Code Context Management]] — "compaction isn't sufficient" is direct evidence for the context-management page's claim that context control, not window size, is the productivity lever
+- RELATES TO: [[src-building-claude-code-harness-engineering|Synthesis — Claude Code Harness Engineering]] — sibling harness synthesis: this source covers long-running session management, that one covers guardrails and workflow verbs; both argue durable agent behavior comes from the control plane around the model
 
 ## Future work
 
@@ -81,4 +85,8 @@ Authored by Justin Young, with contributions from multiple Anthropic teams inclu
 
 ## Backlinks
 
+[[harness-engineering|Harness Engineering]]
+[[agent-orchestration-patterns|Agent Orchestration Patterns]]
+[[claude-code-context-management|Claude Code Context Management]]
+[[src-harness-engineering|Synthesis — Claude Code Harness Engineering]]
 [[src-firecrawl-firecrawl|Synthesis — Firecrawl (firecrawl/firecrawl): Web Data API for AI Agents]]

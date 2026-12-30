@@ -223,6 +223,7 @@ The cost asymmetry is why autonomous systems need proactive enforcement. In an i
 - PARALLELS: [[openfleet|OpenFleet]]
 - PARALLELS: [[src-opencode-harness-features|OpenCode Harness Features (2026)]] — second activated harness in operator stack
 - RELATES TO: [[src-agentic-coding-harness-landscape-2026|Agentic Coding Harness Landscape 2026]] — 11-harness ecosystem comparison
+- RELATES TO: [[src-effective-harnesses-for-long-running-agents-anthropic|Synthesis — Effective harnesses for long-running agents — Anthropic Engineering]] — the initializer-agent + coding-agent two-part pattern: Anthropic's own evidence that harnesses must bridge context windows (feature-list JSON, progress files, end-to-end testing)
 - RELATES TO: [[immune-system-rules|Immune System Rules]]
 - RELATES TO: [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 - RELATES TO: [[mcp-integration-architecture|MCP Integration Architecture]]
@@ -239,6 +240,7 @@ The cost asymmetry is why autonomous systems need proactive enforcement. In an i
 [[openfleet|OpenFleet]]
 [[OpenCode Harness Features (2026)]]
 [[src-agentic-coding-harness-landscape-2026|Agentic Coding Harness Landscape 2026]]
+[[src-effective-harnesses-for-long-running-agents-anthropic|Synthesis — Effective harnesses for long-running agents — Anthropic Engineering]]
 [[immune-system-rules|Immune System Rules]]
 [[research-pipeline-orchestration|Research Pipeline Orchestration]]
 [[mcp-integration-architecture|MCP Integration Architecture]]

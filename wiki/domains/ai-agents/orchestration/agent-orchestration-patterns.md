@@ -223,5 +223,6 @@ Cross-referencing the `Harness Engineering` and `Plan Execute Review Cycle` page
 [[automation-is-bridge-between-knowledge-and-action|Lesson — Automation Is the Bridge Between Knowledge and Action]]
 [[multi-channel-ai-agent-access|Multi-Channel AI Agent Access]]
 [[spec-driven-development|Spec-Driven Development]]
+[[src-effective-harnesses-for-long-running-agents-anthropic|Synthesis — Effective harnesses for long-running agents — Anthropic Engineering]]
 [[src-openfleet-core-project-docs|Synthesis — OpenFleet Core Project Docs: README, AGENTS.md, and docs/architecture.md — Vibe Managing Paradigm, Gateway-First Design, and Fleet Evolution]]
 [[task-lifecycle-stage-gating|Task Lifecycle Stage-Gating]]

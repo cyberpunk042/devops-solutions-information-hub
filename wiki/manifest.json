@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-30T16:14:19.202198+00:00",
+  "generated": "2026-12-30T17:38:55.741363+00:00",
   "stats": {
-    "pages": 1492,
+    "pages": 1495,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4980,
-    "tags_unique": 4848,
+    "relationships": 4989,
+    "tags_unique": 4850,
     "layers": {
       "3": 9,
       "5": 40,
       "6": 28,
-      "2": 135,
+      "2": 136,
       "1": 251,
       "4": 90,
       "0": 4,
@@ -13213,6 +13213,10 @@
         {
           "verb": "RELATES TO",
           "target": "Agentic Coding Harness Landscape 2026"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Effective harnesses for long-running agents \u2014 Anthropic Engineering"
         },
         {
           "verb": "RELATES TO",
@@ -49315,6 +49319,56 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-aicp-fallback-chain-live-repo-reverification.md",
+      "slug": "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve, lane 1) \u2014 aicp-fallback-chain standard re-verified against live git-remote HEAD 50f47ac: breaker code matches design; shipped config drifted (k2_6_local threshold 1\u21923, rlm_local added, failover chains are per-profile)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "aicp",
+        "fallback-chain",
+        "circuit-breaker",
+        "e011-m004",
+        "rlm-local",
+        "k2-6",
+        "2026-12-30",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-aicp-fallback-chain-2026-12-30",
+          "type": "observation",
+          "file": "read-only probes 2026-12-30: git clone --depth 1 https://github.com/cyberpunk042/devops-expert-local-ai.git (HEAD 50f47ac112ec31bf7fd589e4c47d611933a1e617, commit date 2026-04-27); aicp/core/circuit_breaker.py; aicp/core/controller.py; config/default.yaml; config/profiles/*.yaml",
+          "description": "Findings recorded below."
+        }
+      ],
+      "layer": 2,
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "VERIFIES",
+          "target": "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "T026 \u2014 Document AICP Fallback Chain as Standard Page"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "E011 M004 \u2014 Circuit Breakers and Fallback Chain"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-30-artifact-path-verification-carrier-probe.md",
       "slug": "log/2026-12-30-artifact-path-verification-carrier-probe",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Pattern: Artifact Path Verification at Gate Close \u2014 oldest stale [pattern] (updated 2026-04-22); thesis HOLDS and the pattern just completed a full observe\u2192fix\u2192verify cycle on the hub itself: the 2026-12-29 manual sweep predicted the drift, this run re-measured it (161 declarations / 1 miss vs the audit's 183 / 41), and the one surviving miss is the TRUE phantom the pattern is designed to block",
@@ -50108,8 +50162,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T11:13:40-0500",
-      "updated": "2026-12-30T11:13:40-0500",
+      "created": "2026-12-30T12:31:01-0500",
+      "updated": "2026-12-30T12:31:01-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51965,6 +52019,52 @@
       "relationships": []
     },
     {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-30T114650.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-30T114650",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T11:41:50-0500",
+      "updated": "2026-12-30T11:41:50-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/ALERT-cleared-2026-12-30T120600.md",
+      "slug": "log/ops/reports/ALERT-cleared-2026-12-30T120600",
+      "title": "ACTIVE ALERT",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T12:00:59-0500",
+      "updated": "2026-12-30T12:00:59-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "alert",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/dashboard-2026-12-03.md",
       "slug": "log/ops/reports/dashboard-2026-12-03",
       "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
@@ -52620,8 +52720,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T11:13:40-0500",
-      "updated": "2026-12-30T11:13:40-0500",
+      "created": "2026-12-30T12:31:01-0500",
+      "updated": "2026-12-30T12:31:01-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -76114,7 +76214,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-15",
-      "updated": "2026-04-15",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "agent-design",
@@ -76139,7 +76239,24 @@
       "maturity": "seed",
       "derived_from": [],
       "aliases": [],
-      "relationships": []
+      "relationships": [
+        {
+          "verb": "FEEDS INTO",
+          "target": "Harness Engineering"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Agent Orchestration Patterns"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Claude Code Context Management"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Synthesis \u2014 Claude Code Harness Engineering"
+        }
+      ]
     },
     {
       "path": "sources/src-firecrawl-firecrawl.md",
@@ -91438,7 +91555,7 @@
       "status": "draft",
       "confidence": "high",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "standard",
@@ -91455,6 +91572,13 @@
         "tier-cascade"
       ],
       "sources": [
+        {
+          "id": "aicp-ground-truth-probe-2026-12-30",
+          "type": "log",
+          "file": "wiki/log/2026-12-30-aicp-fallback-chain-live-repo-reverification.md",
+          "title": "Ground-truth re-verification against live aicp git-remote HEAD 50f47ac (2026-04-27): breaker code matches design; config drifted (k2_6_local threshold 1->3, new rlm_local backend, profile-varied failover chains)",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "e011-m004-circuit-breakers-and-fallback-chain",
           "type": "wiki",
@@ -91508,6 +91632,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "T026 \u2014 Document AICP Fallback Chain as Standard Page"
+        },
+        {
+          "verb": "VERIFIED BY",
+          "target": "Live aicp git-remote re-verification (2026-12-30)"
         },
         {
           "verb": "RELATES TO",
@@ -93767,11 +93895,11 @@
     },
     "cross-domain": {
       "page_count": 418,
-      "relationship_count": 2188
+      "relationship_count": 2189
     },
     "ai-agents": {
       "page_count": 158,
-      "relationship_count": 577
+      "relationship_count": 582
     },
     "ai-models": {
       "page_count": 63,
@@ -93818,8 +93946,8 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 280,
-      "relationship_count": 108
+      "page_count": 281,
+      "relationship_count": 111
     },
     "hardware": {
       "page_count": 1,
@@ -93830,7 +93958,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 119,
+      "page_count": 121,
       "relationship_count": 0
     },
     "agent-config": {
@@ -95272,6 +95400,7 @@
       "log/2026-12-23-routing-integration-first-week-STUB",
       "log/2026-12-26-local-vs-cloud-decision-staleness-probe",
       "log/2026-12-27-boilerplate-skill-lesson-rebaseline-probe",
+      "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "log/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
       "patterns/00_inbox/single-active-backend-with-lru-eviction",
       "patterns/00_inbox/three-permission-modes-think-edit-act-operator-selected-ai-authority-tiers",
@@ -95998,6 +96127,7 @@
       "comparisons/kimi-k2-6-access-paths-openrouter-ollama-cloud-local",
       "log/2026-04-23-k2-6-q2-download-complete",
       "log/2026-12-26-kimi-k2-6-hf-verification-and-local-tier-probe",
+      "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "sources/tools-integration/src-kimi-k2-6-moonshot-agent-swarm",
       "spine/references/ai-infrastructure-decision-framework-2026",
       "spine/references/ai-model-provider-harness-decision-matrix-2026",
@@ -96009,6 +96139,7 @@
       "backlog/tasks/T023-add-per-backend-circuit-breaker-config",
       "backlog/tasks/T024-extend-build-breakers-for-per-backend-overrides",
       "domains/tools-and-platforms/aicp",
+      "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "patterns/01_drafts/per-backend-circuit-breaker-with-failover-chain",
       "runbooks/responder-circuit-breaker-tripped",
       "sources/ai-infrastructure/src-aicp-reliability-stack-patterns-circuit-breaker-dlq-2026-04-19",
@@ -98006,6 +98137,7 @@
     "fallback-chain": [
       "backlog/tasks/T025-fallback-chain-integration-test",
       "backlog/tasks/T026-document-aicp-fallback-chain-standard",
+      "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "spine/standards/aicp-fallback-chain"
     ],
     "integration-test": [
@@ -98244,6 +98376,7 @@
     ],
     "2026-12-30": [
       "backlog/tasks/T073-extend-pipeline-post-to-validate-profile-schema",
+      "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
@@ -101106,6 +101239,7 @@
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
@@ -107707,6 +107841,7 @@
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
@@ -107799,6 +107934,7 @@
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "log/2026-12-30-aicp-fallback-chain-live-repo-reverification",
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-declarations-principle-cluster-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
@@ -108443,6 +108579,12 @@
     "refresh-completion": [
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
+    "e011-m004": [
+      "log/2026-12-30-aicp-fallback-chain-live-repo-reverification"
+    ],
+    "rlm-local": [
+      "log/2026-12-30-aicp-fallback-chain-live-repo-reverification"
+    ],
     "phantom-artifacts": [
       "log/2026-12-30-artifact-path-verification-carrier-probe"
     ],
@@ -108553,6 +108695,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-25T175706",
       "log/ops/reports/ALERT-cleared-2026-12-30T074814",
       "log/ops/reports/ALERT-cleared-2026-12-30T111414",
+      "log/ops/reports/ALERT-cleared-2026-12-30T114650",
+      "log/ops/reports/ALERT-cleared-2026-12-30T120600",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -108705,6 +108849,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-25T175706",
       "log/ops/reports/ALERT-cleared-2026-12-30T074814",
       "log/ops/reports/ALERT-cleared-2026-12-30T111414",
+      "log/ops/reports/ALERT-cleared-2026-12-30T114650",
+      "log/ops/reports/ALERT-cleared-2026-12-30T120600",
       "log/ops/reports/dashboard-2026-12-03",
       "log/ops/reports/dashboard-2026-12-04",
       "log/ops/reports/dashboard-2026-12-05",
@@ -108866,6 +109012,8 @@
       "log/ops/reports/ALERT-cleared-2026-12-25T175706",
       "log/ops/reports/ALERT-cleared-2026-12-30T074814",
       "log/ops/reports/ALERT-cleared-2026-12-30T111414",
+      "log/ops/reports/ALERT-cleared-2026-12-30T114650",
+      "log/ops/reports/ALERT-cleared-2026-12-30T120600",
       "runbooks/m060-mirror-export-publish-anomalies"
     ],
     "upkeep": [
@@ -117662,6 +117810,7 @@
     {
       "target": "E011 M004 \u2014 Circuit Breakers and Fallback Chain",
       "referenced_by": [
+        "Ground-truth probe 2026-12-30 (hub-evolve, lane 1) \u2014 aicp-fallback-chain standard re-verified against live git-remote HEAD 50f47ac: breaker code matches design; shipped config drifted (k2_6_local threshold 1\u21923, rlm_local added, failover chains are per-profile)",
         "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
       ]
     },
@@ -119009,6 +119158,12 @@
       "target": "Lesson \u2014 settings.local.json hot-reloads; settings.json caches",
       "referenced_by": [
         "Lesson \u2014 Claude Code hook output channel is event-specific; `hookSpecificOutput.additionalContext` is valid for only 6 events (PostCompact / Stop / SessionEnd / others reject it)"
+      ]
+    },
+    {
+      "target": "Live aicp git-remote re-verification",
+      "referenced_by": [
+        "AICP Fallback Chain \u2014 The 5-Tier Backend Cascade Standard"
       ]
     },
     {
