@@ -9,8 +9,14 @@ status: synthesized
 confidence: high
 maturity: growing
 created: 2026-04-08
-updated: 2026-04-13
+updated: 2026-12-29
+last_reviewed: 2026-12-29
 sources:
+  - id: probe-skills-dominant-carrier-2026-12-29
+    type: wiki
+    file: wiki/log/2026-12-29-skills-dominant-pattern-carrier-probe.md
+    title: "Ground-truth probe 2026-12-29 — carrier re-verification evidence log (77 live SKILL.md skills across 4 ecosystems; skill-creator convergent dual-existence; MCP layer still unwired)"
+    ingested: 2026-12-29
   - id: src-obsidian-claude-code-second-brain
     type: youtube-transcript
     url: https://www.youtube.com/watch?v=Y2rpFa43jTo
@@ -22,6 +28,27 @@ derived_from:
 ---
 
 # Skills Architecture Is the Dominant LLM Extension Pattern
+
+> [!success] Carrier-status refresh — 2026-12-29 (hub-evolve lane 1)
+> Thesis **HOLDS — carrier rotation, not decay.** Stale flag was
+> source-side movement (Claude Code Skills / Claude Code Best Practices both
+> moved 2026-12-24). Read-only probe 2026-12-29 (evidence log
+> [[2026-12-29-skills-dominant-pattern-carrier-probe|Ground-truth probe —
+> Skills Architecture carrier status]]): the dominance claim now has a larger
+> carrier footprint than at writing — the host runs **77 live SKILL.md-format
+> skills across four ecosystems** (OpenClaw npm bundle 50 + custodian 4 +
+> plugin-skills 2 + host workspace customs 4 + Claude-synced bundle 16 + this
+> hub's own skills/ dir 5), including a `skill-creator` skill that exists
+> independently in BOTH the Claude-synced and OpenClaw ecosystems —
+> uncoordinated convergent evolution, the strongest instance yet of the
+> gravity-well mechanism. The MCP counter-layer remains aspirational: every
+> `mcpServers` map in `~/.claude.json` empty, no hub `.mcp.json`, 28 `wiki_*`
+> functions with no registered consumer (sibling probes 2026-12-28/29) —
+> skills are still the working extension default, exactly the economic split
+> this lesson predicted. April applicability carriers rotated (openfleet
+> dormant, AICP absent, OpenArms deprecated per sacrosanct 2026-12-21
+> directive); the project-agnostic prescriptions stand. All April text
+> retained verbatim (adding ≠ discarding); no maturity promotion.
 
 ## Summary
 
@@ -97,6 +124,7 @@ The skills-beat-MCP finding is independently confirmed in the harness engineerin
 - RELATES TO: [[harness-engineering|Harness Engineering]]
 - FEEDS INTO: [[openfleet|OpenFleet]]
 - FEEDS INTO: [[aicp|AICP]]
+- EVIDENCED BY: [[2026-12-29-skills-dominant-pattern-carrier-probe|Ground-truth probe 2026-12-29 — Skills Architecture carrier status]]
 
 ## Backlinks
 
@@ -110,6 +138,7 @@ The skills-beat-MCP finding is independently confirmed in the harness engineerin
 [[harness-engineering|Harness Engineering]]
 [[openfleet|OpenFleet]]
 [[aicp|AICP]]
+[[Ground-truth probe 2026-12-29 — Skills Architecture carrier status]]
 [[identity-profile|AICP — Identity Profile]]
 [[model-claude-code|Model — Claude Code]]
 [[per-role-command-architecture|Per-Role Command Architecture]]

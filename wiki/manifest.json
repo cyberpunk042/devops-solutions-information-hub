@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T03:25:24.054942+00:00",
+  "generated": "2026-12-30T04:56:07.659281+00:00",
   "stats": {
-    "pages": 1475,
+    "pages": 1476,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4961,
-    "tags_unique": 4832,
+    "relationships": 4962,
+    "tags_unique": 4833,
     "layers": {
       "3": 9,
       "5": 40,
@@ -31473,8 +31473,8 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-04-08",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "skills",
         "llm-extension",
@@ -31485,6 +31485,13 @@
         "agent-configuration"
       ],
       "sources": [
+        {
+          "id": "probe-skills-dominant-carrier-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-skills-dominant-pattern-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-29 \u2014 carrier re-verification evidence log (77 live SKILL.md skills across 4 ecosystems; skill-creator convergent dual-existence; MCP layer still unwired)",
+          "ingested": "2026-12-29"
+        },
         {
           "id": "src-obsidian-claude-code-second-brain",
           "type": "youtube-transcript",
@@ -31541,6 +31548,10 @@
         {
           "verb": "FEEDS INTO",
           "target": "AICP"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Ground-truth probe 2026-12-29 \u2014 Skills Architecture carrier status"
         }
       ]
     },
@@ -48657,6 +48668,58 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-skills-dominant-pattern-carrier-probe.md",
+      "slug": "log/2026-12-29-skills-dominant-pattern-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Skills Architecture Is the Dominant LLM Extension Pattern \u2014 thesis HOLDS: eight months on, the dominant-extension-pattern claim survives a marketplace-wide format war \u2014 SKILL.md is the convergent packaging layer (50 OpenClaw bundled skills, 16 Claude-synced skills, 2 OpenClaw plugin-skills, 4 host workspace skills, 5 hub skills/, all live on ai-workstation), a second skill-creator exists independently in both ecosystems, and the hub's own MCP-first layer stays aspirational with zero live MCP consumers (CLI-first confirmed by the same-window sibling probe)",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "skills",
+        "llm-extension",
+        "mcp",
+        "skillmd",
+        "openclaw",
+        "claude-code",
+        "convergent-evolution",
+        "carrier-status",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-skills-dominant-carrier-2026-12-29",
+          "type": "observation",
+          "file": "~/.npm-global/lib/node_modules/openclaw/skills/ + ~/.openclaw/plugin-skills/ + ~/.openclaw/workspace/skills/ + ~/.claude/skills/synced/ + hub skills/ (read-only census)",
+          "description": "SKILL.md-format skill inventory re-measured 2026-12-29 (read-only): OpenClaw 2026.9.1 npm package ships 50 SKILL.md skills (50 SKILL.md files counted; weather, tmux, healthcheck, skill-creator, clawhub, \u2026) plus 4 custodian-skills (add-model-provider, cloud-image-bake, configure-channel, diagnose-gateway); 2 OpenClaw plugin-skills (browser-automation, canvas); 4 custom host workspace skills (gpu-workload-qualification-on-live-host, nspawn-tests-on-live-host, ops-cron-worker, trace-live-output-markers \u2014 all name+description frontmatter); 16 Claude-synced skills under ~/.claude/skills/synced/ (deep-research, skill-creator, docx, pptx, xlsx, pdf, mcp-builder, computer-use, \u2026); the hub's own skills/ dir carries 5 skill.md workflow skills (checkin, distill, model-builder, notebooklm, wiki-agent). Convergent-evolution datum: a skill literally named skill-creator exists independently in BOTH the Claude-synced bundle and the OpenClaw package \u2014 two ecosystems converging on one name and one format without coordination, the same shape of evidence as the April lesson's four-independent-contexts observation."
+        },
+        {
+          "id": "probe-mcp-layer-still-aspirational-2026-12-29",
+          "type": "observation",
+          "file": "~/.claude.json (projects.*.mcpServers all empty, top-level mcpServers []) + hub .mcp.json absent + tools/mcp_server.py (28 wiki_* functions) + workspace AGENTS.md 'NO live MCP wired' note (read-only)",
+          "description": "The lesson's cost/complexity argument has not been falsified by the MCP layer maturing: on ai-workstation there is still NO live MCP consumer \u2014 every per-project mcpServers map in ~/.claude.json is empty, the hub has no .mcp.json, and the hub's 28-tool mcp_server.py remains the aspirational discoverability layer (sibling probes 2026-12-28/29: watcher dormant, live execution path is the pipeline CLI invoked directly by scheduled agents). The workspace AGENTS.md sovereign-os note states it plainly: 'Code intelligence: NO live MCP wired\u2026 Wiring a live MCP = optional upgrade (Q-019), not done.' Eight months after the lesson, skills remain the working extension default and MCP remains the not-yet-wired option \u2014 the exact economic split the April lesson predicted (skill-first for 80% of value; MCP reserved for bidirectional streaming / complex resource negotiation)."
+        },
+        {
+          "id": "probe-derived-source-rotation-2026-12-29",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-29 run flags this lesson stale: both DERIVED-FROM sources moved \u2014 Claude Code Skills and Claude Code Best Practices each carry updated 2026-12-24 (source-side movement, thesis untouched). Among stale [lesson] entries this was one of the two oldest updated dates (2026-04-13, tied with sibling lessons already refreshed this window); this probe covers the dominant-extension-pattern lesson."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/2026-12-29-standards-preach-by-example-carrier-probe.md",
       "slug": "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Standards Must Preach by Example \u2014 oldest stale [lesson] in the current evolve queue (updated 2026-04-13); thesis HOLDS with a rotation-not-decay verdict: every April carrier it named is still live, and the process-as-skill directive was fulfilled as commands rather than skills",
@@ -49449,8 +49512,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T22:13:39-0500",
-      "updated": "2026-12-29T22:13:39-0500",
+      "created": "2026-12-29T23:43:39-0500",
+      "updated": "2026-12-29T23:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51821,8 +51884,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T22:13:39-0500",
-      "updated": "2026-12-29T22:13:39-0500",
+      "created": "2026-12-29T23:43:39-0500",
+      "updated": "2026-12-29T23:43:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92893,7 +92956,7 @@
     },
     "ai-agents": {
       "page_count": 158,
-      "relationship_count": 576
+      "relationship_count": 577
     },
     "ai-models": {
       "page_count": 63,
@@ -92940,7 +93003,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 271,
+      "page_count": 272,
       "relationship_count": 101
     },
     "hardware": {
@@ -93961,6 +94024,7 @@
       "log/2026-12-28-mcp-integration-carrier-probe",
       "log/2026-12-28-wiki-hub-not-silo-carrier-probe",
       "log/2026-12-29-automation-bridge-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe",
       "log/user-directive-mcp-cost-analysis",
       "patterns/03_validated/architecture/gateway-centric-routing",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
@@ -94227,6 +94291,7 @@
       "log/2026-12-27-context-compaction-reset-event-carrier-probe",
       "log/2026-12-27-context-management-primary-lever-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe",
       "openclaw-command-center",
       "openclaw-subscription-billing-proxy-source-raw-articles-zacdcookopenclaw-billing",
       "patterns/01_drafts/per-project-assistant-profile-pattern-tailored-config-to-spawn-ecosystem-runtimes",
@@ -94792,6 +94857,7 @@
       "log/2026-04-09/system/2026-04-09-directive-record-process-skills-supermodel",
       "log/2026-12-23-opencode-skill-format",
       "log/2026-12-27-extension-system-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe",
       "log/user-directive-mcp-cost-analysis",
       "patterns/03_validated/enforcement/stage-aware-skill-injection",
       "patterns/03_validated/knowledge/context-aware-tool-loading",
@@ -96666,6 +96732,7 @@
       "log/2026-12-12-claude-code-hook-stamp-bug-cached-settings-local-hot-reload",
       "log/2026-12-23-opencode-skill-format",
       "log/2026-12-27-context-management-primary-lever-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe",
       "patterns/01_drafts/skill-systems-orchestrator-plus-modular-child-skills-the-architecture-pattern-anthropic-wont-solve-for-you",
       "patterns/03_validated/architecture/agent-modes-three-mode-pattern-with-mode-aware-loop-cycles",
       "patterns/03_validated/enforcement/enforcement-hook-patterns",
@@ -97319,6 +97386,7 @@
       "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
@@ -100171,6 +100239,7 @@
       "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
@@ -103768,7 +103837,8 @@
       "lessons/03_validated/tools-architecture/skill-specification-is-key-to-interoperability"
     ],
     "llm-extension": [
-      "lessons/03_validated/tools-architecture/skills-architecture-is-dominant-extension-pattern"
+      "lessons/03_validated/tools-architecture/skills-architecture-is-dominant-extension-pattern",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe"
     ],
     "principle": [
       "lessons/04_principles/hypothesis/declarations-are-aspirational-until-infrastructure-verifies-them",
@@ -106751,6 +106821,7 @@
       "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
@@ -106837,6 +106908,7 @@
       "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
@@ -106881,6 +106953,7 @@
       "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe",
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
@@ -107310,6 +107383,7 @@
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
       "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe",
       "log/2026-12-29-standards-preach-by-example-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
@@ -107401,12 +107475,16 @@
       "sources/tools-integration/src-hermes-agent-nousresearch-self-improving-personal-agent"
     ],
     "skillmd": [
-      "log/2026-12-29-skill-specification-carrier-probe"
+      "log/2026-12-29-skill-specification-carrier-probe",
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe"
     ],
     "clawhub": [
       "log/2026-12-29-skill-specification-carrier-probe",
       "sources/ai-agents/src-openarms-vision",
       "sources/tools-integration/src-venturebeat-agent-integration-layer-supply-chain-poisoning-cli-anything-skill-md-2026"
+    ],
+    "convergent-evolution": [
+      "log/2026-12-29-skills-dominant-pattern-carrier-probe"
     ],
     "preach-by-example": [
       "log/2026-12-29-standards-preach-by-example-carrier-probe"
@@ -117384,6 +117462,12 @@
       "target": "Ground-truth probe 2026-12-29 \u2014 Skill Specification carrier status",
       "referenced_by": [
         "Skill Specification Is the Key to Ecosystem Interoperability"
+      ]
+    },
+    {
+      "target": "Ground-truth probe 2026-12-29 \u2014 Skills Architecture carrier status",
+      "referenced_by": [
+        "Skills Architecture Is the Dominant LLM Extension Pattern"
       ]
     },
     {
