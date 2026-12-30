@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T07:56:40.382542+00:00",
+  "generated": "2026-12-30T08:41:14.064197+00:00",
   "stats": {
-    "pages": 1481,
+    "pages": 1482,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4968,
-    "tags_unique": 4838,
+    "relationships": 4972,
+    "tags_unique": 4839,
     "layers": {
       "3": 9,
       "5": 40,
@@ -19842,8 +19842,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-08",
-      "updated": "2026-12-21",
-      "last_reviewed": "",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
       "tags": [
         "devops",
         "ecosystem",
@@ -19857,6 +19857,13 @@
         "integration"
       ],
       "sources": [
+        {
+          "id": "probe-2026-12-30-wsl-carrier",
+          "type": "log",
+          "file": "wiki/log/2026-12-30-four-project-ecosystem-wsl-carrier-probe.md",
+          "title": "Ground-truth probe 2026-12-30 \u2014 WSL2/dual-machine + OpenArms cast frozen-unverifiable; live host is native Debian anchored on sovereign-os + selfdef",
+          "ingested": "2026-12-30"
+        },
         {
           "id": "src-openfleet-local",
           "type": "documentation",
@@ -49247,6 +49254,58 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe.md",
+      "slug": "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Four-Project Ecosystem: WSL2/dual-machine claims and the OpenArms row are frozen-unverifiable; the live anchors are sovereign-os + selfdef on native Debian",
+      "type": "note",
+      "domain": "log",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "2026-12-30",
+      "tags": [
+        "log",
+        "probe",
+        "evidence",
+        "ecosystem",
+        "four-project-ecosystem",
+        "hub-evolve"
+      ],
+      "sources": [
+        {
+          "id": "host-probe-2026-12-30",
+          "type": "file",
+          "file": "wiki/domains/devops/four-project-ecosystem.md",
+          "title": "Read-only host + repo probe backing the layered refresh banner on the Four-Project Ecosystem page"
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [
+        "Four-Project Ecosystem carrier probe 2026-12-30"
+      ],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "Four-Project Ecosystem"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Ecosystem index"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Two ultimate solutions \u2014 canonical architecture index"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "OpenArms \u2014 Identity Profile"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe.md",
       "slug": "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 sovereign-os box now runs a sixth serving surface: Ollama 0.40.25 as enabled systemd service (:11434, CUDA-pinned to the RTX 4090) holding qwen2.5:14b (Q4_K_M, 8.4 GB) pulled 2026-12-24 \u2014 idle since, unbound by any orchestration profile; hub previously tracked Ollama only as Cloud pricing and AICP-rejected runtime",
@@ -49688,8 +49747,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T02:43:39-0500",
-      "updated": "2026-12-30T02:43:39-0500",
+      "created": "2026-12-30T03:28:39-0500",
+      "updated": "2026-12-30T03:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -52107,8 +52166,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-30T02:43:39-0500",
-      "updated": "2026-12-30T02:43:39-0500",
+      "created": "2026-12-30T03:28:39-0500",
+      "updated": "2026-12-30T03:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -93248,8 +93307,8 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 275,
-      "relationship_count": 104
+      "page_count": 276,
+      "relationship_count": 108
     },
     "hardware": {
       "page_count": 1,
@@ -94782,6 +94841,7 @@
       "ecosystem/two-ultimate-solutions-canonical-index",
       "lessons/03_validated/knowledge-systems/the-wiki-is-a-hub-not-a-silo",
       "lessons/03_validated/methodology-quality/bug-vs-systemic-bug-nuance-systemic-bugs-live-at-the-meta-level-harness-ecosystem-brain-files",
+      "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe",
       "patterns/01_drafts/sister-project-propagation-pattern-from-second-brain-to-5-project-ecosystem",
       "patterns/03_validated/knowledge/ecosystem-feedback-loop-wiki-as-source-of-truth",
       "sources/cross-domain/src-2026-04-10-directive-first-supermodel",
@@ -96420,6 +96480,7 @@
       "log/2026-12-23-routing-integration-first-week-STUB",
       "log/2026-12-26-harness-contract-compliance-suite",
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
+      "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe",
       "spine/standards/note-page-standards"
     ],
     "contract": [
@@ -107250,7 +107311,8 @@
       "log/2026-12-29-methodology-framework-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
-      "log/2026-12-29-three-classes-carrier-probe"
+      "log/2026-12-29-three-classes-carrier-probe",
+      "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe"
     ],
     "wikiops": [
       "log/2026-12-26-ecosystem-feedback-loop-live-carrier-probe",
@@ -107296,7 +107358,8 @@
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-structured-context-proto-programming-carrier-probe",
       "log/2026-12-29-t072-profile-template-delivery",
-      "log/2026-12-29-three-classes-carrier-probe"
+      "log/2026-12-29-three-classes-carrier-probe",
+      "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe"
     ],
     "live-carrier": [
       "log/2026-12-26-three-lines-defense-live-carrier-probe",
@@ -107451,7 +107514,8 @@
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-backlog-artifact-path-audit-and-repair",
       "log/2026-12-29-cli-vs-mcp-token-efficiency-carrier-probe",
-      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe"
+      "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
+      "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe"
     ],
     "provider-economics": [
       "log/2026-12-27-ollama-cloud-pricing-structure-probe",
@@ -107813,6 +107877,9 @@
       "log/2026-12-30-artifact-path-verification-carrier-probe",
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "log/2026-12-30-schema-aspirationalism-carrier-probe"
+    ],
+    "four-project-ecosystem": [
+      "log/2026-12-30-four-project-ecosystem-wsl-carrier-probe"
     ],
     "qwen2.5": [
       "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
@@ -117130,7 +117197,8 @@
     {
       "target": "Ecosystem index",
       "referenced_by": [
-        "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Methodology-evolution timeline carrier re-verification: April OpenArms roster frozen historical (sister repos absent, OpenArms deprecated per sacrosanct 2026-12-21 directive); the four April-era 'next frontiers' verified against live hub config \u2014 methodology engine v1.0 structure HOLDS with rotated counts (9 models / 5 stages, 4 domain profiles not 3, 19 schema types not 17, 22 template files); zero body text deleted"
+        "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Methodology-evolution timeline carrier re-verification: April OpenArms roster frozen historical (sister repos absent, OpenArms deprecated per sacrosanct 2026-12-21 directive); the four April-era 'next frontiers' verified against live hub config \u2014 methodology engine v1.0 structure HOLDS with rotated counts (9 models / 5 stages, 4 domain profiles not 3, 19 schema types not 17, 22 template files); zero body text deleted",
+        "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Four-Project Ecosystem: WSL2/dual-machine claims and the OpenArms row are frozen-unverifiable; the live anchors are sovereign-os + selfdef on native Debian"
       ]
     },
     {
@@ -120904,6 +120972,12 @@
       "target": "TurboQuant",
       "referenced_by": [
         "Synthesis \u2014 Kimi K2.6: Agentic Coding on Ollama Cloud"
+      ]
+    },
+    {
+      "target": "Two ultimate solutions \u2014 canonical architecture index",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 Four-Project Ecosystem: WSL2/dual-machine claims and the OpenArms row are frozen-unverifiable; the live anchors are sovereign-os + selfdef on native Debian"
       ]
     },
     {

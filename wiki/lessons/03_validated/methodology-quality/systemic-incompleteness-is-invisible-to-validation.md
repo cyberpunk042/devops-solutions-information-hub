@@ -133,6 +133,7 @@ The agent's error was treating validation as a quality signal rather than a form
 [[model-quality-failure-prevention|Model — Quality and Failure Prevention]]
 [[coverage-blindness-modeling-only-what-you-know|Coverage Blindness — Modeling Only What You Know]]
 [[first-consumer-integration-reveals-systematic-gaps-between-k|First consumer integration reveals systematic gaps between knowledge and tooling]]
+[[2026-12-30-schema-aspirationalism-carrier-probe|Ground-truth probe 2026-12-30 (hub-evolve) — Lesson: Schema aspirationalism — thesis was RETROACTIVELY RESOLVED on the hub itself 8 days after it was written (validator wiring landed 2026-04-24 in bcc7d08), but the originating evidence base is now frozen-unverifiable: the carrier project OpenArms is deprecated (sacrosanct 2026-12-21 directive, verbatim quoted) and ~/openarms is absent; the prescribed remedy is the live, enforced standard the hub now runs by default]]
 [[schema-aspirationalism-defining-required-sections-you-neve|Schema aspirationalism — defining required sections you never validate produces false confidence]]
 [[2026-04-09-directive-stop-claiming-readiness|Stop Claiming Readiness Without Proof]]
 [[2026-04-09-directive-systemic-incompleteness|Systemic Incompleteness — No Model Is Finished]]

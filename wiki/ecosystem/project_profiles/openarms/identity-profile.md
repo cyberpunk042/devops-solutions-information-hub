@@ -244,3 +244,4 @@ The integration exposed that the tools were built for self-use, not consumer use
 [[artifact-chains-by-model|Artifact Chains by Methodology Model]]
 [[src-omnivoice-tts-600-languages|Synthesis — OmniVoice: Open-Source TTS Supporting 600+ Languages]]
 [[consumer-integration-roadmap-exemplar|Consumer Integration Roadmap — OpenArms Exemplar (First Full Plan)]]
+[[2026-12-30-four-project-ecosystem-wsl-carrier-probe|Ground-truth probe 2026-12-30 (hub-evolve) — Four-Project Ecosystem: WSL2/dual-machine claims and the OpenArms row are frozen-unverifiable; the live anchors are sovereign-os + selfdef on native Debian]]

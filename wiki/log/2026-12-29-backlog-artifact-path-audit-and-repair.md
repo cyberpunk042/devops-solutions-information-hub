@@ -118,3 +118,7 @@ deferred to the hub's tooling lane, not this write lane.
 
 `python3 -m tools.pipeline post` — result recorded in the commit message for
 this run (requirement: 0 validation errors).
+
+## Backlinks
+
+[[artifact-path-verification-at-gate-close|Artifact Path Verification at Gate Close]]

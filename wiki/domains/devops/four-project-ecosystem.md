@@ -9,8 +9,14 @@ domain: devops
 status: synthesized
 confidence: authoritative
 created: 2026-04-08
-updated: 2026-12-21
+updated: 2026-12-30
+last_reviewed: 2026-12-30
 sources:
+  - id: probe-2026-12-30-wsl-carrier
+    type: log
+    file: wiki/log/2026-12-30-four-project-ecosystem-wsl-carrier-probe.md
+    title: Ground-truth probe 2026-12-30 — WSL2/dual-machine + OpenArms cast frozen-unverifiable; live host is native Debian anchored on sovereign-os + selfdef
+    ingested: 2026-12-30
   - id: src-openfleet-local
     type: documentation
     project: openfleet
@@ -60,6 +66,34 @@ tags: [devops, ecosystem, openfleet, aicp, devops-control-plane, openarms, resea
 > live anchors are now sovereign-os + selfdef (the two ultimate solutions); see
 > [[ecosystem/_index|Ecosystem index]] and [[sovereign-os — Identity Profile]].
 > Historical text below is retained (adding ≠ discarding).
+
+> [!warning] Ground-truth refresh — 2026-12-30 (hub-evolve, lane 1)
+> Read-only probe of the live host (evidence:
+> [[2026-12-30-four-project-ecosystem-wsl-carrier-probe|carrier probe log]])
+> supersedes three claims below **as live state** (the historical text is
+> retained verbatim per adding ≠ discarding):
+> 1. **"All projects run in WSL2 on a single machine" is false for the live
+>    host.** `ai-workstation` runs native Debian (Linux 7.0.0-28-generic;
+>    `/usr/lib/wsl` absent). The WSL2 framing + the dual-machine (Alpha +
+>    Bravo) aspiration describe the April-era machine and are historical only.
+> 2. **None of the four original projects has a local clone on this host** —
+>    `~/openarms`, `~/openfleet`, `~/devops-expert-local-ai` (AICP), and
+>    `~/devops-control-plane` are all absent (2026-12-30 `ls`). Per
+>    `wiki/config/sister-projects.yaml`: openarms/openfleet/aicp carry
+>    `status: deprecated` (2026-12-21/26 annotations). devops-control-plane is
+>    deliberately NOT deprecated — no operator directive exists, and the
+>    2026-12-27 probe found its GitHub repo public + active with only the local
+>    clone missing.
+> 3. **The live ecosystem anchors are sovereign-os + selfdef** (the operator's
+>    "two ultimate solutions"): `~/sovereign-os` HEAD `d9872b29` 2026-12-21 and
+>    `~/selfdef` HEAD `520b94dc` 2026-07-19 both present; the active serving
+>    profile is `muse-glimmer-qwen4-dual`
+>    (`/etc/sovereign-os/active-runtime-profile`). Canonical membership state
+>    lives in [[ecosystem/_index|Ecosystem index]] and
+>    [[two-ultimate-solutions-canonical-index|Two ultimate solutions — canonical
+>    architecture index]]; the integration map, quick-reference table, and
+>    per-project tables below are a frozen 2026-04 snapshot, kept for
+>    provenance.
 
 ## Summary
 
@@ -263,6 +297,7 @@ The four-project ecosystem is a personal devops infrastructure built by a single
 [[root-ghostproxy-sfif-rollout-and-second-brain-integration-2026-05|Epic — root-ghostproxy SFIF Rollout + Second-Brain Integration (2026-05)]]
 [[execution-mode-is-consumer-property-not-project-property|Execution Mode Is a Consumer Property, Not a Project Property — Guard Against Conflation Drift]]
 [[execution-modes-and-end-conditions|Execution Modes and End Conditions]]
+[[2026-12-30-four-project-ecosystem-wsl-carrier-probe|Ground-truth probe 2026-12-30 (hub-evolve) — Four-Project Ecosystem: WSL2/dual-machine claims and the OpenArms row are frozen-unverifiable; the live anchors are sovereign-os + selfdef on native Debian]]
 [[mcp-runtime-signaling|MCP Runtime Signaling — Integration Guide for Consumers]]
 [[methodology-adoption-guide|Methodology Adoption Guide]]
 [[methodology-framework|Methodology Framework]]
