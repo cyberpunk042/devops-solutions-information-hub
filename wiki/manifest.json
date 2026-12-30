@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T04:56:07.659281+00:00",
+  "generated": "2026-12-30T05:42:20.189795+00:00",
   "stats": {
-    "pages": 1476,
+    "pages": 1479,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
     "relationships": 4962,
-    "tags_unique": 4833,
+    "tags_unique": 4836,
     "layers": {
       "3": 9,
       "5": 40,
@@ -14658,7 +14658,7 @@
       "status": "synthesized",
       "confidence": "high",
       "created": "2026-12-21",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "last_reviewed": "",
       "tags": [
         "ai-models",
@@ -14674,6 +14674,12 @@
         "live-ground-truth"
       ],
       "sources": [
+        {
+          "id": "probe-ollama-idle-keeper-2026-12-30",
+          "type": "observation",
+          "file": "wiki/log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe.md",
+          "description": "Read-only probe 2026-12-30 ~05:4x UTC: a SIXTH local serving surface the page did not previously track \u2014 ollama.service (enabled, pid 5649, up with the 2026-12-25 boot fleet; drop-in gpu-pin.conf \u2192 CUDA_VISIBLE_DEVICES=2, the RTX 4090) serving Ollama 0.40.25 on :11434 with exactly one model, qwen2.5:14b (Q4_K_M, ~8.4 GB, pulled 2026-12-24 09:45 EST). Idle: no model resident in GPU memory at probe time, no inference loads in the journal since 2026-12-24, and zero references to ollama/11434 in any orchestration profile YAML (only a commented-out allowlist line in profiles/sain-01.yaml + the M068/R242 toolchain-catalog backlog flag). Consumer unknown; no retirement recommendation made."
+        },
         {
           "id": "probe-muse-glimmer-stability-2026-12-29",
           "type": "observation",
@@ -49171,6 +49177,43 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe.md",
+      "slug": "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
+      "title": "Ground-truth probe 2026-12-30 (hub-evolve) \u2014 sovereign-os box now runs a sixth serving surface: Ollama 0.40.25 as enabled systemd service (:11434, CUDA-pinned to the RTX 4090) holding qwen2.5:14b (Q4_K_M, 8.4 GB) pulled 2026-12-24 \u2014 idle since, unbound by any orchestration profile; hub previously tracked Ollama only as Cloud pricing and AICP-rejected runtime",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "ollama",
+        "serving-plane",
+        "qwen2.5",
+        "rtx-4090",
+        "idle-keeper",
+        "2026-12-30",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "live-probe-ai-workstation-2026-12-30",
+          "type": "observation",
+          "project": "sovereign-os",
+          "path": "systemctl + journalctl + curl :11434 + nvidia-smi (read-only)",
+          "description": "Read-only host probe 2026-12-30 ~05:4x UTC: systemctl status ollama (enabled, active since Fri 2026-12-25 17:51:57 EST with the boot fleet, drop-in /etc/systemd/system/ollama.service.d/gpu-pin.conf sets CUDA_VISIBLE_DEVICES=2 \u2192 RTX 4090); curl :11434/api/version \u2192 0.40.25; /api/tags \u2192 single model qwen2.5:14b (digest 7cdf5a01\u2026, GGUF Q4_K_M, 14.8B params, 32768 ctx, 8,988,124,069 bytes \u2248 8.4 GB on disk under /usr/share/ollama/.ollama/models); journalctl shows the first service start 2026-12-24 09:40:49 EST, /api/pull completing 09:45:54 (4m30s), model loaded 09:47:25 and again 10:00:33 \u2014 no model loads since; last month of journal traffic is GET /api/version + /api/tags (including this probe) plus one 499 POST /api/generate at 00:40:41 EST 2026-12-30 (the probe's own generation attempt against an idle keeper); nvidia-smi shows no ollama compute process resident (idle keeper); grep of ~/sovereign-os/profiles/*.yaml + profiles/orchestration/*.yaml finds ZERO ollama/11434 references \u2014 only a commented-out /usr/local/bin/ollama line in profiles/sain-01.yaml's extra_allowed_binaries (fence allowlist, inert) and a toolchain-catalog backlog flag (M068/R242, flagged UNDONE 2026-05-19). No host mutation by this probe."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/5-candidate-behavioral-failure-detection-rules-from-openflee.md",
       "slug": "log/5-candidate-behavioral-failure-detection-rules-from-openflee",
       "title": "5 candidate behavioral-failure detection rules from OpenFleet doctor.py (2026-04-18)",
@@ -49512,8 +49555,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T23:43:39-0500",
-      "updated": "2026-12-29T23:43:39-0500",
+      "created": "2026-12-30T00:28:39-0500",
+      "updated": "2026-12-30T00:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -50885,6 +50928,29 @@
       "relationships": []
     },
     {
+      "path": "log/ops/health-2026-12-30.md",
+      "slug": "log/ops/health-2026-12-30",
+      "title": "Health log 2026-12-30",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T00:03:13-0500",
+      "updated": "2026-12-30T00:03:13-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "healthwatch",
+        "sovereign"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
       "path": "log/ops/reports/ALERT-cleared-2026-12-03T150242.md",
       "slug": "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "title": "ACTIVE ALERT",
@@ -51884,8 +51950,32 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T23:43:39-0500",
-      "updated": "2026-12-29T23:43:39-0500",
+      "created": "2026-12-29T23:58:39-0500",
+      "updated": "2026-12-29T23:58:39-0500",
+      "last_reviewed": "",
+      "tags": [
+        "ops",
+        "dashboard",
+        "sovereign",
+        "backlog"
+      ],
+      "sources": [],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": []
+    },
+    {
+      "path": "log/ops/reports/dashboard-2026-12-30.md",
+      "slug": "log/ops/reports/dashboard-2026-12-30",
+      "title": "Sovereign AI Powerhouse \u2014 Live Dashboard",
+      "type": "note",
+      "domain": "operations",
+      "status": "active",
+      "confidence": "high",
+      "created": "2026-12-30T00:28:39-0500",
+      "updated": "2026-12-30T00:28:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -93003,7 +93093,7 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 272,
+      "page_count": 273,
       "relationship_count": 101
     },
     "hardware": {
@@ -93015,7 +93105,7 @@
       "relationship_count": 0
     },
     "operations": {
-      "page_count": 114,
+      "page_count": 116,
       "relationship_count": 0
     },
     "agent-config": {
@@ -93278,6 +93368,7 @@
       "backlog/epics/pre-milestone/post-anthropic-stack-3-layer-assembly-multica-aicp-3090",
       "domains/ai-models/reference-local-model-routing-catalog",
       "domains/devops/concept-vfio-gpu-isolation-amd-iommu",
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "sources/ai-models/src-2026-07-02-operator-model-routing-catalog-handwritten-verbatim"
     ],
     "blackwell": [
@@ -96972,6 +97063,7 @@
       "log/ops/reports/dashboard-2026-12-27",
       "log/ops/reports/dashboard-2026-12-28",
       "log/ops/reports/dashboard-2026-12-29",
+      "log/ops/reports/dashboard-2026-12-30",
       "sources/src-openarms-lesson-hook-protects-operator-during-runs",
       "spine/models/foundation/model-methodology",
       "spine/standards/epic-page-standards",
@@ -98687,6 +98779,7 @@
     "ollama": [
       "decisions/01_drafts/localai-over-ollama-vllm-for-multi-model-orchestration",
       "domains/ai-models/local-llm-quantization",
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "sources/src-openaigpt-oss",
       "sources/tools-integration/src-gemma4-searxng-openclaw"
     ],
@@ -100246,6 +100339,7 @@
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "spine/references/operator-workstation-storage-tiering"
     ],
     "2026-12-26": [
@@ -106831,6 +106925,7 @@
       "log/2026-12-29-three-classes-carrier-probe",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe",
       "spine/references/model-weights-manifest"
     ],
     "harness-neutrality": [
@@ -106914,7 +107009,8 @@
       "log/2026-12-29-systemic-incompleteness-carrier-probe",
       "log/2026-12-29-t075-profile-revalidation",
       "log/2026-12-29-universal-stages-domain-specific-artifacts-carrier-probe",
-      "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
+      "log/2026-12-29-wiki-maintenance-refresh-completion-probe",
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
     ],
     "staleness-probe": [
       "log/2026-12-26-artifact-taxonomy-and-chains-staleness-probe",
@@ -107220,7 +107316,8 @@
       "log/2026-12-27-serving-plane-reboot-probe",
       "log/2026-12-28-serving-plane-profile-catalog-probe",
       "log/2026-12-28-serving-plane-switch-muse-glimmer-probe",
-      "log/2026-12-29-serving-plane-muse-glimmer-stability-probe"
+      "log/2026-12-29-serving-plane-muse-glimmer-stability-probe",
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
     ],
     "epic-review": [
       "log/2026-12-27-stage-gate-operational-carrier-probe"
@@ -107532,6 +107629,15 @@
     "refresh-completion": [
       "log/2026-12-29-wiki-maintenance-refresh-completion-probe"
     ],
+    "qwen2.5": [
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
+    ],
+    "idle-keeper": [
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
+    ],
+    "2026-12-30": [
+      "log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe"
+    ],
     "archived": [
       "log/archived/agent-directive-original"
     ],
@@ -107589,6 +107695,7 @@
       "log/ops/health-2026-12-27",
       "log/ops/health-2026-12-28",
       "log/ops/health-2026-12-29",
+      "log/ops/health-2026-12-30",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -107632,6 +107739,7 @@
       "log/ops/reports/dashboard-2026-12-27",
       "log/ops/reports/dashboard-2026-12-28",
       "log/ops/reports/dashboard-2026-12-29",
+      "log/ops/reports/dashboard-2026-12-30",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -107703,7 +107811,8 @@
       "log/ops/reports/dashboard-2026-12-26",
       "log/ops/reports/dashboard-2026-12-27",
       "log/ops/reports/dashboard-2026-12-28",
-      "log/ops/reports/dashboard-2026-12-29"
+      "log/ops/reports/dashboard-2026-12-29",
+      "log/ops/reports/dashboard-2026-12-30"
     ],
     "sovereign": [
       "log/ops/DASHBOARD",
@@ -107735,6 +107844,7 @@
       "log/ops/health-2026-12-27",
       "log/ops/health-2026-12-28",
       "log/ops/health-2026-12-29",
+      "log/ops/health-2026-12-30",
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",
       "log/ops/reports/ALERT-cleared-2026-12-09T112816",
       "log/ops/reports/ALERT-cleared-2026-12-09T125701",
@@ -107778,6 +107888,7 @@
       "log/ops/reports/dashboard-2026-12-27",
       "log/ops/reports/dashboard-2026-12-28",
       "log/ops/reports/dashboard-2026-12-29",
+      "log/ops/reports/dashboard-2026-12-30",
       "log/ops/reports/digest-2026-12-09",
       "log/ops/reports/digest-2026-12-10",
       "log/ops/reports/digest-2026-12-11",
@@ -107887,7 +107998,8 @@
       "log/ops/health-2026-12-26",
       "log/ops/health-2026-12-27",
       "log/ops/health-2026-12-28",
-      "log/ops/health-2026-12-29"
+      "log/ops/health-2026-12-29",
+      "log/ops/health-2026-12-30"
     ],
     "alert": [
       "log/ops/reports/ALERT-cleared-2026-12-03T150242",

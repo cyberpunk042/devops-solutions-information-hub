@@ -9,8 +9,12 @@ domain: ai-models
 status: synthesized
 confidence: high
 created: 2026-12-21
-updated: 2026-12-29
+updated: 2026-12-30
 sources:
+  - id: probe-ollama-idle-keeper-2026-12-30
+    type: observation
+    file: wiki/log/2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe.md
+    description: "Read-only probe 2026-12-30 ~05:4x UTC: a SIXTH local serving surface the page did not previously track — ollama.service (enabled, pid 5649, up with the 2026-12-25 boot fleet; drop-in gpu-pin.conf → CUDA_VISIBLE_DEVICES=2, the RTX 4090) serving Ollama 0.40.25 on :11434 with exactly one model, qwen2.5:14b (Q4_K_M, ~8.4 GB, pulled 2026-12-24 09:45 EST). Idle: no model resident in GPU memory at probe time, no inference loads in the journal since 2026-12-24, and zero references to ollama/11434 in any orchestration profile YAML (only a commented-out allowlist line in profiles/sain-01.yaml + the M068/R242 toolchain-catalog backlog flag). Consumer unknown; no retirement recommendation made."
   - id: probe-muse-glimmer-stability-2026-12-29
     type: observation
     file: wiki/log/2026-12-29-serving-plane-muse-glimmer-stability-probe.md
@@ -59,6 +63,23 @@ tags: [ai-models, sovereign-os, sain-01, model-routing, qwen4, gpt-oss, nemotron
 # Sovereign-OS current models & active profile (2026-12)
 
 ## Summary
+
+> [!note] Addition 2026-12-30 (evolution-agent, on the box) — sixth serving
+> surface: Ollama idle keeper
+> The box runs a **sixth local inference surface outside the :8081–:8085
+> gateway**: `ollama.service` (enabled; pid 5649, up with the 2026-12-25 boot
+> fleet) serving **Ollama 0.40.25 on :11434**, GPU-pinned via drop-in
+> `gpu-pin.conf` (`CUDA_VISIBLE_DEVICES=2` → the RTX 4090), holding exactly one
+> model — **`qwen2.5:14b`** (GGUF Q4_K_M, ~8.4 GB, pulled 2026-12-24 09:45
+> EST). It is **idle**: no model resident in GPU memory at probe time, no
+> journal inference loads since 2026-12-24, and **no orchestration profile or
+> gateway tier references it** (only a commented-out fence-allowlist line in
+> `profiles/sain-01.yaml` and the M068/R242 toolchain-catalog backlog flag).
+> Consumer unknown — recorded as observation only; no retirement recommendation
+> (asset retirement stays with the operator). Evidence:
+> [[2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe|Ground-truth
+> probe 2026-12-30 — Ollama idle keeper]] (adding ≠ discarding; everything
+> below retained).
 
 > [!note] Re-verification 2026-12-29 (evolution-agent, on the box)
 > The 2026-12-28 muse-glimmer switch is **stable and now formalized**: same
@@ -394,6 +415,7 @@ profile mirrors exactly this table and is the reality baseline for cockpit/D-21.
 - PART OF [[two-ultimate-solutions-canonical-index|Two ultimate solutions index]].
 - RELATED [[concept-speculative-decoding-block-diffusion|DFlash / block-diffusion spec-decode]] — still OFF on this box (no dflash binary); 4090 draft-accel role dormant. Note: Bonsai 2.5's built-in MTP draft head IS a shipping speculative-decoding path on this box's future logic tier (downloaded, not yet serving) — see the concept page's 2026-12-23 update.
 - RELATED [[src-m083-dflash-speculative-decoding-contract-2026-12-25|Synthesis — M083 DFlash Contract Materialized (2026-12-25)]] — M083 plumbing (gated wrapper `dflash-wrap.sh`, contract YAML, contract test, `ORACLE_DFLASH_DRAFT` start-script knob) is on disk and lint-locked, but serving state verified still OFF 2026-12-25: `/opt/dflash` absent, `ORACLE_DFLASH_DRAFT` unset, live oracle vLLM argv carries no `--speculative-config` — designed dormant state per E0804 graceful degradation.
+- RELATED [[2026-12-30-ollama-idle-keeper-qwen25-14b-ground-truth-probe|Ground-truth probe 2026-12-30 — Ollama idle keeper (qwen2.5:14b on the 4090, :11434)]] — sixth local serving surface outside the gateway tiers; idle, unbound by any profile.
 
 ## Backlinks
 
