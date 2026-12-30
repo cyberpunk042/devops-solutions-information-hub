@@ -60,3 +60,4 @@ A model is NOT a reading list. A model is:
 
 [[models-are-systems-not-documents|Models Are Systems, Not Documents]]
 [[models-are-built-in-layers-not-all-at-once|Models Are Built in Layers, Not All at Once]]
+[[2026-12-29-models-are-systems-not-documents-carrier-probe|Ground-truth probe 2026-12-29 (hub-evolve) — Lesson: Models Are Systems, Not Documents — thesis HOLDS: the document-vs-system test survives eight months as the hub's own enforced model standard; live census 17/17 model pages are systems (219–923 lines, Key Pages/Lessons Learned/State of Knowledge/How to Adopt sections, wikilink graph); April figures rotated (14 failed → 16 rebuilt → 17 live); 100%-section outlier (16/17) surfaced for operator, NOT lane-fixed]]

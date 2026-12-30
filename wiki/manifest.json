@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-30T00:26:02.710458+00:00",
+  "generated": "2026-12-30T01:10:31.852465+00:00",
   "stats": {
-    "pages": 1471,
+    "pages": 1472,
     "domains": 27,
     "sources": 354,
     "comparisons": 15,
-    "relationships": 4952,
-    "tags_unique": 4829,
+    "relationships": 4958,
+    "tags_unique": 4830,
     "layers": {
       "3": 9,
       "5": 40,
@@ -30785,8 +30785,8 @@
       "status": "synthesized",
       "confidence": "authoritative",
       "created": "2026-04-10",
-      "updated": "2026-04-13",
-      "last_reviewed": "",
+      "updated": "2026-12-29",
+      "last_reviewed": "2026-12-29",
       "tags": [
         "models",
         "quality",
@@ -30797,6 +30797,13 @@
         "failure-lesson"
       ],
       "sources": [
+        {
+          "id": "probe-systems-not-documents-2026-12-29",
+          "type": "wiki",
+          "file": "wiki/log/2026-12-29-models-are-systems-not-documents-carrier-probe.md",
+          "title": "Evidence Log \u2014 Models Are Systems, Not Documents Carrier Probe (2026-12-29): thesis HOLDS; lesson codified as model-builder Quality Bar; 17/17 live model pages are systems; April figures rotated (14 failed \u2192 16 rebuilt \u2192 17 live); row-17 section-shape outlier surfaced for operator",
+          "ingested": "2026-12-29"
+        },
         {
           "id": "directive-models-not-documents",
           "type": "log",
@@ -30818,6 +30825,10 @@
         {
           "verb": "DERIVED FROM",
           "target": "Model Registry"
+        },
+        {
+          "verb": "EVIDENCED BY",
+          "target": "Evidence Log \u2014 Models Are Systems, Not Documents Carrier Probe (2026-12-29)"
         },
         {
           "verb": "RELATES TO",
@@ -48080,6 +48091,76 @@
       "relationships": []
     },
     {
+      "path": "log/2026-12-29-models-are-systems-not-documents-carrier-probe.md",
+      "slug": "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
+      "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Models Are Systems, Not Documents \u2014 thesis HOLDS: the document-vs-system test survives eight months as the hub's own enforced model standard; live census 17/17 model pages are systems (219\u2013923 lines, Key Pages/Lessons Learned/State of Knowledge/How to Adopt sections, wikilink graph); April figures rotated (14 failed \u2192 16 rebuilt \u2192 17 live); 100%-section outlier (16/17) surfaced for operator, NOT lane-fixed",
+      "type": "note",
+      "domain": "log",
+      "status": "synthesized",
+      "confidence": "high",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "last_reviewed": "",
+      "tags": [
+        "evidence-log",
+        "ground-truth",
+        "models",
+        "document-vs-system",
+        "model-builder",
+        "quality-bar",
+        "carrier-rotation",
+        "read-only",
+        "2026-12-29",
+        "evolution-agent"
+      ],
+      "sources": [
+        {
+          "id": "probe-systems-not-documents-carrier-2026-12-29",
+          "type": "observation",
+          "file": "wiki/spine/models/ + skills/model-builder/skill.md + wiki/spine/references/model-registry.md (read-only)",
+          "description": "The lesson's own subject \u2014 the document-vs-system test \u2014 verified live at hub scale. Filesystem census 2026-12-29: 17 model pages under wiki/spine/models/, all far above the April 80\u2013110-line reading-list failure band (range 219\u2013923 lines, 7,245 total). Rows 1\u201316 carry the four standard sections the lesson prescribes (Key Pages / Lessons Learned / State of Knowledge / How to Adopt) \u2014 the model-builder skill's Quality Bar (\u2265150 lines, Summary/Key Insights/Deep Analysis/Open Questions/Relationships, wikilinks throughout, 'Define a SYSTEM, not list pages') codifies exactly this lesson as standing gate. Model Registry (refreshed 2026-12-24) lists all 17 rows with per-row maturity; the registry refresh itself was layered annotation, an instance of the sibling layers lesson."
+        },
+        {
+          "id": "probe-outlier-row17-2026-12-29",
+          "type": "observation",
+          "file": "wiki/spine/models/agent-config/model-per-project-assistant-profile.md (read-only)",
+          "description": "Shape outlier surfaced for operator, not fixed in-lane: the 17th model page (authored 2026-05-09, registered 2026-12-24 at maturity seed) is the ONLY model page lacking the four standard sections \u2014 it follows the newer Summary/Key Insights/Deep Analysis shape (219 lines, well past the \u2265150 floor, has Relationships/Backlinks) but no Key Pages table, no Lessons Learned table, no State of Knowledge section, no How to Adopt section. Model Registry row 17 itself already banners this ('has its companion standards page but is at maturity: seed'). Rebuilding it into the four-section shape is a model-content edit, not annotation \u2014 outside this lane's write scope; recorded here as the live instance of the lesson's own test applied to the model added AFTER the lesson."
+        },
+        {
+          "id": "probe-stale-flag-2026-12-29",
+          "type": "observation",
+          "file": "python3 -m tools.pipeline evolve --stale (read-only)",
+          "description": "2026-12-29 run flags this lesson stale: both DERIVED-FROM sources moved (Model Registry 2026-12-24; Models Are Built in Layers 2026-12-29) while the lesson stayed at updated 2026-04-13. Among stale [lesson] entries it is among the oldest updated dates (tie with Never Present Speculation as Fact, Systemic Incompleteness, Always Plan Before Executing, Skills Architecture); sibling lanes refreshed other 2026-04-1x lessons earlier the same window \u2014 this probe covers the systems-not-documents lesson."
+        }
+      ],
+      "layer": "",
+      "maturity": "",
+      "derived_from": [],
+      "aliases": [],
+      "relationships": [
+        {
+          "verb": "EVIDENCES",
+          "target": "Models Are Systems, Not Documents"
+        },
+        {
+          "verb": "EVIDENCES",
+          "target": "Model Registry"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Models Are Built in Layers carrier probe (same window)"
+        },
+        {
+          "verb": "RELATES TO",
+          "target": "Super-Model census refresh probe (same window)"
+        },
+        {
+          "verb": "DERIVED FROM",
+          "target": "Models Are Not Documents \u2014 They Must Be Usable Systems"
+        }
+      ]
+    },
+    {
       "path": "log/2026-12-29-models-built-in-layers-carrier-probe.md",
       "slug": "log/2026-12-29-models-built-in-layers-carrier-probe",
       "title": "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Models Are Built in Layers, Not All at Once \u2014 thesis HOLDS: the SFIF layering this lesson prescribes is the live structure of the hub's own model system (17 registered models, maturity lifecycle seed\u2192growing\u2192mature\u2192canonical, no-auto-promotion invariant) and of sovereign-os's charter (SFIF verbatim sacrosanct discipline, sibling probe same window); April figures rotated (14 models \u2192 17; OpenArms enforcement arc frozen historical per 2026-12-21 deprecation directive)",
@@ -49181,8 +49262,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T19:13:39-0500",
-      "updated": "2026-12-29T19:13:39-0500",
+      "created": "2026-12-29T19:58:39-0500",
+      "updated": "2026-12-29T19:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -51553,8 +51634,8 @@
       "domain": "operations",
       "status": "active",
       "confidence": "high",
-      "created": "2026-12-29T19:13:39-0500",
-      "updated": "2026-12-29T19:13:39-0500",
+      "created": "2026-12-29T19:58:39-0500",
+      "updated": "2026-12-29T19:58:39-0500",
       "last_reviewed": "",
       "tags": [
         "ops",
@@ -92621,7 +92702,7 @@
     },
     "cross-domain": {
       "page_count": 417,
-      "relationship_count": 2181
+      "relationship_count": 2182
     },
     "ai-agents": {
       "page_count": 158,
@@ -92672,8 +92753,8 @@
       "relationship_count": 0
     },
     "log": {
-      "page_count": 267,
-      "relationship_count": 96
+      "page_count": 268,
+      "relationship_count": 101
     },
     "hardware": {
       "page_count": 1,
@@ -93352,6 +93433,7 @@
       "log/2026-04-09/models/2026-04-09-directive-models-are-not-documents",
       "log/2026-04-09/models/2026-04-09-directive-quality-models-hub-mindset",
       "log/2026-12-23-inventory-models-script-verification",
+      "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "spine/references/model-registry",
       "spine/references/model-weights-manifest",
@@ -97038,6 +97120,7 @@
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
@@ -99883,6 +99966,7 @@
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-evolution-history-carrier-probe",
+      "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
@@ -102009,7 +102093,8 @@
       "lessons/01_drafts/build-pipeline-via-sdd-tdd-real-bugs-caught-only-when-tests-execute-actual-renderers"
     ],
     "quality-bar": [
-      "lessons/01_drafts/build-pipeline-via-sdd-tdd-real-bugs-caught-only-when-tests-execute-actual-renderers"
+      "lessons/01_drafts/build-pipeline-via-sdd-tdd-real-bugs-caught-only-when-tests-execute-actual-renderers",
+      "log/2026-12-29-models-are-systems-not-documents-carrier-probe"
     ],
     "sovereign-os-arc": [
       "lessons/01_drafts/build-pipeline-via-sdd-tdd-real-bugs-caught-only-when-tests-execute-actual-renderers"
@@ -106452,6 +106537,7 @@
       "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
@@ -106535,6 +106621,7 @@
       "log/2026-12-29-e102-epic-zfs-ground-truth-refresh-probe",
       "log/2026-12-29-follow-method-of-work-carrier-probe",
       "log/2026-12-29-methodology-evolution-history-carrier-probe",
+      "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-self-reference-drift-carrier-probe",
@@ -106575,6 +106662,7 @@
       "log/2026-12-29-hardcoded-instances-carrier-probe",
       "log/2026-12-29-methodology-evolution-history-carrier-probe",
       "log/2026-12-29-methodology-framework-carrier-probe",
+      "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-practice-what-it-documents-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
@@ -107002,6 +107090,7 @@
     "carrier-rotation": [
       "log/2026-12-29-automation-bridge-carrier-probe",
       "log/2026-12-29-methodology-evolution-history-carrier-probe",
+      "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-progressive-distillation-carrier-probe",
       "log/2026-12-29-sfif-carrier-probe",
@@ -107062,6 +107151,13 @@
     "selection": [
       "log/2026-12-29-methodology-framework-carrier-probe"
     ],
+    "document-vs-system": [
+      "log/2026-12-29-models-are-systems-not-documents-carrier-probe"
+    ],
+    "model-builder": [
+      "log/2026-12-29-models-are-systems-not-documents-carrier-probe",
+      "log/2026-12-29-standards-preach-by-example-carrier-probe"
+    ],
     "maturity-lifecycle": [
       "log/2026-12-29-models-built-in-layers-carrier-probe",
       "log/2026-12-29-super-model-census-refresh-probe"
@@ -107094,9 +107190,6 @@
       "sources/tools-integration/src-venturebeat-agent-integration-layer-supply-chain-poisoning-cli-anything-skill-md-2026"
     ],
     "preach-by-example": [
-      "log/2026-12-29-standards-preach-by-example-carrier-probe"
-    ],
-    "model-builder": [
       "log/2026-12-29-standards-preach-by-example-carrier-probe"
     ],
     "commands-as-skills": [
@@ -116506,6 +116599,12 @@
       ]
     },
     {
+      "target": "Evidence Log \u2014 Models Are Systems, Not Documents Carrier Probe",
+      "referenced_by": [
+        "Models Are Systems, Not Documents"
+      ]
+    },
+    {
       "target": "Evidence Log \u2014 Practice What It Documents Carrier Probe",
       "referenced_by": [
         "The Agent Must Practice What It Documents"
@@ -117927,6 +118026,12 @@
       ]
     },
     {
+      "target": "Models Are Built in Layers carrier probe",
+      "referenced_by": [
+        "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Models Are Systems, Not Documents \u2014 thesis HOLDS: the document-vs-system test survives eight months as the hub's own enforced model standard; live census 17/17 model pages are systems (219\u2013923 lines, Key Pages/Lessons Learned/State of Knowledge/How to Adopt sections, wikilink graph); April figures rotated (14 failed \u2192 16 rebuilt \u2192 17 live); 100%-section outlier (16/17) surfaced for operator, NOT lane-fixed"
+      ]
+    },
+    {
       "target": "Multica self-hosted memory",
       "referenced_by": [
         "Comparison \u2014 Assistant Platforms & Frameworks Frontier (2026-05-09): Claude OS \u00b7 Obsidian PM \u00b7 Multica \u00b7 OpenClaw Command Center / OCMC \u2014 by Type and Frontier"
@@ -118841,7 +118946,8 @@
     {
       "target": "Super-Model census refresh probe",
       "referenced_by": [
-        "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Methodology-evolution timeline carrier re-verification: April OpenArms roster frozen historical (sister repos absent, OpenArms deprecated per sacrosanct 2026-12-21 directive); the four April-era 'next frontiers' verified against live hub config \u2014 methodology engine v1.0 structure HOLDS with rotated counts (9 models / 5 stages, 4 domain profiles not 3, 19 schema types not 17, 22 template files); zero body text deleted"
+        "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Methodology-evolution timeline carrier re-verification: April OpenArms roster frozen historical (sister repos absent, OpenArms deprecated per sacrosanct 2026-12-21 directive); the four April-era 'next frontiers' verified against live hub config \u2014 methodology engine v1.0 structure HOLDS with rotated counts (9 models / 5 stages, 4 domain profiles not 3, 19 schema types not 17, 22 template files); zero body text deleted",
+        "Ground-truth probe 2026-12-29 (hub-evolve) \u2014 Lesson: Models Are Systems, Not Documents \u2014 thesis HOLDS: the document-vs-system test survives eight months as the hub's own enforced model standard; live census 17/17 model pages are systems (219\u2013923 lines, Key Pages/Lessons Learned/State of Knowledge/How to Adopt sections, wikilink graph); April figures rotated (14 failed \u2192 16 rebuilt \u2192 17 live); 100%-section outlier (16/17) surfaced for operator, NOT lane-fixed"
       ]
     },
     {
