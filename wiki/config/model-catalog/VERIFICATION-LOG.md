@@ -986,3 +986,59 @@ Changes (layered, dated):
   67 real · 11 unverified · 27 aspirational · 12 profiles**.
 
 `validate_model_catalog`: see run output. Post chain: see run output.
+
+## 2026-12-30 (hub-evolve lane-5, eighth pass) — unverified-ternary sweep: 9 base repos re-confirmed, security-tuned Phi-3.5 GGUF registered
+
+HF-API direct probes (Rule 5/6, system curl/python3, 2026-12-29 late EST).
+Scope: sweep the remaining `status: unverified` handwritten-ternary entries
+against live HF ground truth — re-confirm each base repo, then search for any
+new ternary/bitnet/security-tune artifacts that landed since the 2026-12-25
+and 2026-12-29 passes.
+
+1. **Base-repo re-verification (all 9 distinct bases behind the 11 unverified
+   entries) — all live, no drift:**
+   microsoft/Phi-3-mini-4k-instruct (sha f39ac1d2, ~249K dl) ·
+   meta-llama/Llama-3.1-8B (sha d04e592b, gated=manual, ~354K dl) ·
+   deepseek-ai/DeepSeek-V3 (sha e815299b, ~1.05M dl) ·
+   deepseek-ai/DeepSeek-R1-Distill-Llama-8B (sha 6a6f4aa4, ~69K dl) ·
+   meta-llama/Llama-3.2-3B-Instruct (sha 0cb88a4f, gated=manual, ~443K dl) ·
+   mistralai/Ministral-8B-Instruct-2410 (sha 2f494a19, ~292K dl) ·
+   Qwen/Qwen2.5-32B (sha 1818d358, ~10K dl) ·
+   codellama/CodeLlama-34b-Instruct-hf (sha d4c1c474, ~12K dl) ·
+   mistralai/Mistral-Large-Instruct-2411 (sha d1490ce9, ~13K dl).
+
+2. **Ternary/bitnet artifact searches** (phi-3-mini, deepseek-v3,
+   qwen2.5-32b, llama-3.2-3b, ministral, code-llama, mistral-large,
+   "uniform ternary"/"triton uniform"): **no new full-weight ternary
+   artifacts** for any of the 11 unverified targets. Family-context hits
+   only (e.g. liminerity BitNet-Mistral 70M-class slerps, TernaryNet
+   T-DeepSeek-V4.1-Flash GGUFs) — none on a target base at target size.
+
+3. **Llama-3.1-8B entry — ApexCaleb inspected in full + new community
+   bitnet runs:** ApexCaleb/Llama-3.1-8B-Instruct-Ternary-LoRA (sha
+   bcc0aa1c, created 2026-07-09) is a transformers safetensors SFT/TRL
+   artifact (`base_model:finetune:meta-llama/Llama-3.1-8B-Instruct`, 0 dl,
+   no license) — still a trainer-export LoRA, not ternary weights; does not
+   change the entry. New family-context artifacts logged in the entry notes:
+   huyrua1996/Llama3-8B-1.58-100B-tokens-bitnet (sha 7c787217, GGUF, ~77 dl,
+   created 2024-11-14, no license) and viraatdas/bitnet-llama3-8b-1.58 (0 dl).
+
+4. **Security-tune coverage registered (search-before-hedging payoff):**
+   the `phi-3` security sweep surfaced real security-tuned Phi artifacts on
+   the neighboring Phi-3.5 base — AnamayaVyas/phi3-mini-nvd-security-qlora
+   (sha a1534663, mit, QLoRA, NVD-CVE instruction tuning, created 2026-04-11,
+   ~12 dl) + merged GGUF AnamayaVyas/nvd-security-phi35-gguf (sha b1ca0c46,
+   mit, ~93 dl). New entry **`phi-3.5-mini-nvd-security-gguf`** (status real,
+   confidence medium, coarse ternary quant-class marker) added to cover the
+   security-tune half of `security-phi-3-mini`; the exact target (Phi-3-MINI
+   base + ternary) stays unverified — different base, quant unconfirmed.
+
+Changes (layered, dated):
+- Two existing entries annotated with dated 2026-12-29/30 evidence
+  (`llama3-8b-ternary`, `security-phi-3-mini`); no status flips, no
+  deletions; promotion stays with human review per lane rules.
+- ONE new `models.yaml` entry appended: `phi-3.5-mini-nvd-security-gguf`
+  (status real). Registry now **106 models · 68 real · 11 unverified ·
+  27 aspirational · 12 profiles**.
+
+`validate_model_catalog`: PASS, referential integrity clean. Post chain: see run output.

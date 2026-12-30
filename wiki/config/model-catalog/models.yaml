@@ -124,7 +124,7 @@ models:
     source: null
     base_model: "meta-llama/Llama-3.1-8B"
     confidence: medium
-    notes: "base verified real on HF 2026-07-02 (8030M, gated); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (meta-llama/Llama-3.1-8B, gated=manual); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] base meta-llama/Llama-3.1-8B re-confirmed live (sha d04e592b, gated=manual, ~356K downloads). No Llama-3.1-8B full-ternary repo found; closest real artifacts: liminerity/llama3-8b-1.58bit-gguf (sha 85d47934, ~176 dl, own mm4.more.star base), HF1BitLLM/Llama3-8B-1.58-Linear-10B-tokens (sha 7767977c, 10B-token training run on Meta-Llama-3-8B-Instruct), ApexCaleb/Llama-3.1-8B-Instruct-Ternary-LoRA (sha bcc0aa1c, LoRA not weights). Quant remains a target; status unchanged."
+    notes: "base verified real on HF 2026-07-02 (8030M, gated); ternary quant is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (meta-llama/Llama-3.1-8B, gated=manual); ternary variant itself unconfirmed [HF-API re-verified 2026-12-25] base meta-llama/Llama-3.1-8B re-confirmed live (sha d04e592b, gated=manual, ~356K downloads). No Llama-3.1-8B full-ternary repo found; closest real artifacts: liminerity/llama3-8b-1.58bit-gguf (sha 85d47934, ~176 dl, own mm4.more.star base), HF1BitLLM/Llama3-8B-1.58-Linear-10B-tokens (sha 7767977c, 10B-token training run on Meta-Llama-3-8B-Instruct), ApexCaleb/Llama-3.1-8B-Instruct-Ternary-LoRA (sha bcc0aa1c, LoRA not weights). Quant remains a target; status unchanged. [HF-API re-verified 2026-12-29] base meta-llama/Llama-3.1-8B re-confirmed live (sha d04e592b, gated=manual, ~354K dl). ApexCaleb repo inspected in full: transformers safetensors SFT/TRL artifact, base_model:finetune:meta-llama/Llama-3.1-8B-Instruct, created 2026-07-09, 0 dl / 0 likes, no license field — a trainer-export LoRA, not a ternary weight artifact; still not counts as the quant. New community bitnet-on-Llama-3 evidence (family context, different training runs): huyrua1996/Llama3-8B-1.58-100B-tokens-bitnet (sha 7c787217, GGUF, created 2024-11-14, ~77 dl, no license) and viraatdas/bitnet-llama3-8b-1.58 (0 dl). Full-weight Llama-3.1-8B ternary remains upstream-absent; status unchanged."
   - id: mistral-2b-ternary
     name: "Mistral-2B-Ternary"
     family: mistral
@@ -596,7 +596,7 @@ models:
     source: null
     base_model: "microsoft/Phi-3-mini-4k-instruct"
     confidence: medium
-    notes: "security-tuned Phi-3-mini; base verified real on HF 2026-07-02; the ternary + security-tune is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (microsoft/Phi-3-mini-4k-instruct); security-tuned variant itself unconfirmed [HF-API re-verified 2026-12-25] base microsoft/Phi-3-mini-4k-instruct re-confirmed live (sha f39ac1d2). No security-tuned Phi-3-mini ternary exists; nearest security-tuned Phi artifacts are different bases/sizes (iprotect6cydef/RaiseGuard_Phi35_Security, AnamayaVyas/phi3-mini-nvd-security-qlora). Quant+tune remains a target; status unchanged."
+    notes: "security-tuned Phi-3-mini; base verified real on HF 2026-07-02; the ternary + security-tune is a target [live check 2026-12-21] base re-confirmed live on HF 2026-12-21 (microsoft/Phi-3-mini-4k-instruct); security-tuned variant itself unconfirmed [HF-API re-verified 2026-12-25] base microsoft/Phi-3-mini-4k-instruct re-confirmed live (sha f39ac1d2). No security-tuned Phi-3-mini ternary exists; nearest security-tuned Phi artifacts are different bases/sizes (iprotect6cydef/RaiseGuard_Phi35_Security, AnamayaVyas/phi3-mini-nvd-security-qlora). Quant+tune remains a target; status unchanged. [HF-API re-verified 2026-12-29] base microsoft/Phi-3-mini-4k-instruct re-confirmed live (sha f39ac1d2, ~249K dl). Security-tuned ecosystem sweep (phi-3/phi-3.5 security searches) now names concrete real artifacts on the adjacent Phi-3.5 base: AnamayaVyas/phi3-mini-nvd-security-qlora (sha a1534663, mit, QLoRA over microsoft/Phi-3.5-mini-instruct, NVD-CVE instruction-tuning, created 2026-04-11, ~12 dl) and its merged GGUF AnamayaVyas/nvd-security-phi35-gguf (sha b1ca0c46, mit, ~93 dl) — different base (Phi-3.5 not Phi-3-mini) and no ternary quant, so this entry's exact target (security-tuned Phi-3-MINI ternary) remains unverified; the two artifacts are registered as real coverage of the security-tune half on the neighboring base."
   - id: starcoder2-3b
     name: "StarCoder2-3B"
     family: other
@@ -1316,3 +1316,15 @@ models:
     confidence: high
     context_window: 32768
     notes: "HF-API verified 2026-12-29 (hub-evolve lane-5, sovereign-os catalog diff closure): the sovereign-os catalog entry Qwen-32B-Ternary-Quant (logic tier, vllm-vulkan, §18.2 high-concurrency-burst translator_01) is itself status aspirational — 'No ternary-quantized 32B Qwen on HF; AWQ 4-bit is the operator substitute' — and that substitute is now registered as a real artifact: Qwen/Qwen2.5-32B-Instruct-AWQ live, sha 5c7cb76a, apache-2.0, ~580K downloads / 103 likes, lastModified 2024-10-09. int4 = the registry's coarse weight class for AWQ. Composes with the existing qwen25-32b-trit-uniform entry (same Qwen/Qwen2.5-32B base, ternary target, still unverified). ~24 GiB min VRAM per the sovereign-os operator note (vllm-vulkan, RTX 4090 compatible). Status real = upstream existence of the substitute only; no vault copy, no profile binding, no serving recommendation."
+  - id: phi-3.5-mini-nvd-security-gguf
+    name: "Phi-3.5-Mini NVD-Security GGUF (security-tuned)"
+    family: phi
+    params: "3.8B"
+    quantization: ternary
+    roles: [security, chat, general]
+    tiers: [cpu, rtx-4090]
+    source: "https://huggingface.co/AnamayaVyas/nvd-security-phi35-gguf"
+    base_model: "microsoft/Phi-3.5-mini-instruct"
+    status: real
+    confidence: medium
+    notes: "HF-API verified 2026-12-29 (hub-evolve lane-5, registry hygiene): repo AnamayaVyas/nvd-security-phi35-gguf live, sha b1ca0c46, mit, ~93 dl / 0 likes, created + lastModified 2026-04-11. GGUF over base_model:quantized:microsoft/Phi-3.5-mini-instruct, NVD-CVE cybersecurity instruction-tuning (dataset AnamayaVyas/nvd-security-instructions); companion QLoRA adapter AnamayaVyas/phi3-mini-nvd-security-qlora (sha a1534663, mit, ~12 dl). Closest real coverage of the security-tune half of the unverified security-phi-3-mini target — on the neighboring Phi-3.5 base, not Phi-3-mini, and the quantization class is the registry's coarse ternary label for small-GGUF quants (exact quant unconfirmed — verify before serving). quantization field is a coarse class marker only; NOT a serving recommendation. Status real = upstream existence only; no vault copy, no group/profile bindings."
